@@ -34,6 +34,15 @@ archive unless a verified copy is explicitly required.
   duplicate PDFs.
 - `99_QUARANTINE/` is a controlled holding area, not a deletion queue.
 
+## Domain navigation
+
+Legal, government, media, and research workstreams use generated CSV
+navigation indexes in their respective folders. Those indexes reference the
+single canonical file under `07_DOCUMENT_ARCHIVE/` (or the applicable derived
+layer); they do not create duplicate originals. Their provisional routing
+labels are not evidence classifications and must be reviewed before canonical
+register allocation.
+
 ## Proposed register set
 
 The Phase 3 registers will be created only after the Phase 1 inventory and
@@ -56,7 +65,8 @@ records. They will not be silently replaced by normalized rows.
 | Controlled migration | Copy files only through a reviewed migration map and append-only manifest. |
 | Validation | Reconcile hashes, references, provenance, classifications, and orphan records. |
 
-The structure scaffold commit opened no migration gate. Batch A is limited to
-metadata, derived material, administrative files, and ordinary hydrated files;
-the original-evidence hydration gate and canonical-ID/register gate remain
-closed until review and reconciliation.
+The structure scaffold commit opened no migration gate. Batches A and B were
+subsequently limited to additive, hash-reconciled material and their
+dispositions are recorded in append-only-style manifests. Domain navigation
+indexes are provisional. The canonical-ID/register gate remains closed until
+review and reconciliation.

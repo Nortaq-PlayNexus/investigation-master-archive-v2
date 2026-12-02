@@ -6,16 +6,17 @@ source and has not been altered.
 
 ## Current state
 
-**Phase 1 complete; Batch A additive migration complete.**
+**Phase 1 complete; Batches A and B additive migration complete.**
 
 The structure scaffold and repository-level Phase 1 inventory are complete.
 Batch A copied 3,477 non-pointer source, register, report, tool, and
-administrative records with SHA-256 verification. LFS pointer-only originals,
-generated backups, and restricted material remain explicitly deferred and
-recorded in the migration manifest.
+administrative records with SHA-256 verification. Batch B added 627 hydrated
+LFS-backed originals with SHA-256 verification. Generated backups, represented
+Phase 1 outputs, and one executable security candidate remain explicitly
+recorded with their dispositions in the migration manifests.
 
 The next controlled step is review of the inventory and migration policy,
-followed by separate LFS evidence hydration and reconciliation batches. Entity
+followed by domain navigation review and canonical register population. Entity
 resolution and canonical register population remain gated.
 
 Phase 1 outputs:
@@ -25,6 +26,10 @@ Phase 1 outputs:
 - `MASTER_ARCHIVE_STRUCTURE_REPORT.md`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_A_METADATA_DERIVED_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_A_METADATA_DERIVED_RECONCILIATION.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_B_LFS_ORIGINALS_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_B_LFS_ORIGINALS_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/ARCHIVE_MIGRATION_COVERAGE.md`
+- `01_MASTER_INDEX/INDEXES/DOMAIN_NAVIGATION_SUMMARY.csv`
 
 ## Navigation axes
 
