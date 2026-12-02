@@ -93,6 +93,10 @@ def is_generated(relative: str, filename: str) -> bool:
     )
 
 
+def is_untrusted_executable(filename: str) -> bool:
+    return filename.lower().endswith((".exe", ".msi", ".dll"))
+
+
 def destination_for(
     record: dict[str, object],
     include_lfs_hydrated: bool = False,
@@ -105,6 +109,8 @@ def destination_for(
         return "", "restricted local-only path; retain source and manifest only"
     if is_generated(relative, filename):
         return "", "generated/cache/bytecode material is excluded from first batch"
+    if is_untrusted_executable(filename):
+        return "", "executable/binary retained at source pending security review"
     if bool(record["lfs_pointer"]) and not include_lfs_hydrated:
         return "", "LFS pointer-only source deferred until controlled hydration"
     root = DESTINATION_ROOTS.get(str(record["archive_layer"]))
@@ -209,13 +215,18 @@ def main() -> int:
             include_lfs_hydrated=args.include_lfs_hydrated,
         )
         if not destination:
-            row["status"] = (
-                "deferred-lfs-hydration"
-                if bool(record["lfs_pointer"])
-                else "deferred-review"
-                if "review" in reason or "restricted" in reason
-                else "not-copied-represented-or-generated"
-            )
+            if (
+                "LFS pointer-only" in reason
+                and not args.include_lfs_hydrated
+            ):
+                row["status"] = "deferred-lfs-hydration"
+            elif any(
+                marker in reason
+                for marker in ("review", "restricted", "security")
+            ):
+                row["status"] = "deferred-review"
+            else:
+                row["status"] = "not-copied-represented-or-generated"
             row["reason"] = reason
             manifest.append(row)
             statuses[str(row["status"])] += 1

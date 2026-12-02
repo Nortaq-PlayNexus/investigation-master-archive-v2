@@ -10,13 +10,16 @@
 
 | Status | Records |
 |---|---:|
-| `copied-and-hash-verified` | 3,477 |
+| `initial copied-and-hash-verified` | 3,477 |
+| `re-run confirmed already-present-same-hash` | 3,477 |
 | `deferred-lfs-hydration` | 628 |
 | `not-copied-represented-or-generated` | 29 |
 | **Total inventory rows** | **4,134** |
 
-All 3,477 copied rows matched the source SHA-256 recorded in the Phase 1
-inventory. No destination was overwritten.
+The initial copy verified all 3,477 destination hashes. A later safe rerun
+confirmed all 3,477 destinations still contained the same hashes; it
+overwrote none. The current manifest records the rerun status
+`already-present-same-hash` for those rows.
 
 The copied material is distributed by provisional archive layer:
 
