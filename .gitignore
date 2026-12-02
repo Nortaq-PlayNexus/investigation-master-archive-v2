@@ -1,0 +1,26 @@
+# Private archive safety defaults.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/secrets/
+**/credentials/
+**/private_keys/
+
+# Runtime and generated noise.
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+
+# Local-only working areas must not be published accidentally.
+99_QUARANTINE/SENSITIVE_LOCAL_ONLY/*
+!99_QUARANTINE/SENSITIVE_LOCAL_ONLY/.gitkeep
+

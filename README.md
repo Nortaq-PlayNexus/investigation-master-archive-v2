@@ -1,0 +1,63 @@
+# Investigation Master Archive — Reorganised
+
+This is the new private, structure-first archive for the authorised
+investigation material. The prior archive remains a separate authoritative
+source and has not been altered.
+
+## Current state
+
+**Phase 0 — architecture scaffold only.**
+
+This repository currently contains directory contracts, preservation policies,
+identifier rules, and empty directory markers. No source documents, reports,
+register rows, evidence, or original files have been copied into it.
+
+The next controlled step is **Phase 1: complete inventory** of the existing
+private archive. The inventory must be reviewed before any file migration or
+entity-resolution work begins.
+
+## Navigation axes
+
+The archive is designed to be navigable by:
+
+1. **Entity:** person, organisation, location/property, relationship, event, or
+   case.
+2. **Evidence:** immutable document, source, acquisition event, hash,
+   provenance, verification status, and linked claim.
+
+Entity folders contain canonical profiles and references to permanent IDs.
+They must not become duplicate document stores.
+
+## Top-level structure
+
+| Directory | Contract |
+|---|---|
+| `00_ADMINISTRATION` | Governance, policies, controls, and archive tooling. |
+| `01_MASTER_INDEX` | Schemas, registers, indexes, and controlled vocabularies. |
+| `02_PEOPLE` | Canonical person profiles and aliases. |
+| `03_ORGANISATIONS` | Canonical organisation profiles and aliases. |
+| `04_LOCATIONS_PROPERTIES` | Canonical locations, properties, and spatial references. |
+| `05_RELATIONSHIPS_NETWORKS` | Structured relationships and network views. |
+| `06_CASES_EVENTS` | Cases, proceedings, and historical events. |
+| `07_DOCUMENT_ARCHIVE` | Central document store separated by document state. |
+| `08_LEGAL_RECORDS` | Court, inquest, judgment, and filing material. |
+| `09_GOVERNMENT_RECORDS` | FOI, regulatory, archival, and government records. |
+| `10_MEDIA_ARCHIVE` | Images, audio, video, and captures. |
+| `11_RESEARCH_ANALYSIS` | Reports, chronologies, notes, hypotheses, and unresolved work. |
+| `12_EVIDENCE_CROSS_REFERENCES` | Claims, evidence links, and entity/document links. |
+| `13_ACQUISITION_LOGS` | Source acquisition, retrieval, and provenance records. |
+| `14_AUDITS_VALIDATION` | Hash manifests, duplicate analysis, and validation results. |
+| `15_EXPORTS_REPORTS` | Reviewed exports and publication-safe report packages. |
+| `99_QUARANTINE` | Unclassified, duplicate, or restricted material awaiting review. |
+
+## Preservation rules
+
+- Never delete, overwrite, silently rename, or modify source material.
+- Preserve existing Git history, hashes, URLs, retrieval dates, classifications,
+  duplicates, and provenance.
+- Keep allegations, hypotheses, leads, and unresolved identities explicitly
+  classified; do not upgrade them through filing or summarisation.
+- Do not place secrets, caches, browser profiles, or unnecessary sensitive
+  personal information in the repository.
+- Use Git LFS or another controlled evidence store for large immutable files.
+
