@@ -1,0 +1,397 @@
+{
+  "generated": "2026-11-15",
+  "nodes": [
+    {
+      "id": "E001",
+      "name": "The Family",
+      "type": "organisation",
+      "aliases": "The Brotherhood; Great White Brotherhood; Santiniketan Park Association (aliases/related names to evidence)",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E002",
+      "name": "Anne Hamilton-Byrne",
+      "type": "person",
+      "aliases": "Evelyn Grace Victoria Edwards (reported birth name); also known as Fiona McDonald (per S017, as recorded, pending visual verification)",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E003",
+      "name": "Anouree Crawford",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E004",
+      "name": "Ben Shenton",
+      "type": "person",
+      "aliases": "formerly Benjamin Saul Hamilton-Byrne",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E005",
+      "name": "Lex de Man",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E006",
+      "name": "William (Bill) Hamilton-Byrne",
+      "type": "person",
+      "aliases": "Bill Hamilton-Byrne",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E007",
+      "name": "Kai Lama",
+      "type": "site",
+      "aliases": "Uptop",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E008",
+      "name": "Lake Eildon",
+      "type": "place",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E009",
+      "name": "Santiniketan Park Association / Santiniketan Lodge / Santiniketan",
+      "type": "organisation_site",
+      "aliases": "Santiniketan; Santiniketan Park",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E010",
+      "name": "Newhaven Hospital (Newhaven Clinic)",
+      "type": "organisation",
+      "aliases": "Newhaven Hospital, Kew",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E011",
+      "name": "Operation Forest",
+      "type": "event_operation",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E012",
+      "name": "Joy",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E013",
+      "name": "Raynor Johnson",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E014",
+      "name": "Peter Kibby",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E015",
+      "name": "Sarah Hamilton-Byrne / Sarah Moore",
+      "type": "person",
+      "aliases": "Sarah Moore",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E016",
+      "name": "Elizabeth Whitaker",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E017",
+      "name": "Margot MacLellan",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E018",
+      "name": "Joy Travellyn",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E019",
+      "name": "Helen Buchanan",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E020",
+      "name": "Pat MacFarlane",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E021",
+      "name": "Marion Villimek",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E022",
+      "name": "John Mackay",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E023",
+      "name": "Howard Whitaker",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E024",
+      "name": "Rebecca Cook-Hamilton",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E025",
+      "name": "Cynthia Chan",
+      "type": "person",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    },
+    {
+      "id": "E026",
+      "name": "Life For All Creatures Ltd",
+      "type": "organisation",
+      "aliases": "",
+      "verification": "reviewed_existing_record_2026-11-15"
+    }
+  ],
+  "edges": [
+    {
+      "id": "R001",
+      "source": "E002",
+      "target": "E001",
+      "type": "alleged_leadership/foundership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S001;S003;S005;S008;S011"
+    },
+    {
+      "id": "R002",
+      "source": "E003",
+      "target": "E001",
+      "type": "reported_former_membership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S003"
+    },
+    {
+      "id": "R003",
+      "source": "E004",
+      "target": "E001",
+      "type": "reported_former_membership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S001;S005"
+    },
+    {
+      "id": "R004",
+      "source": "E007",
+      "target": "E008",
+      "type": "located_in",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S014"
+    },
+    {
+      "id": "R005",
+      "source": "E007",
+      "target": "E001",
+      "type": "property_association",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008"
+    },
+    {
+      "id": "R006",
+      "source": "E011",
+      "target": "E001",
+      "type": "investigation_related_to",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S005;S008;S010;S011;S012"
+    },
+    {
+      "id": "R007",
+      "source": "E009",
+      "target": "E001",
+      "type": "name_or_organisational_association",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S002;S005;S008"
+    },
+    {
+      "id": "R008",
+      "source": "E010",
+      "target": "E001",
+      "type": "relationship_to_investigate",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S015"
+    },
+    {
+      "id": "R009",
+      "source": "E012",
+      "target": "E004",
+      "type": "family_relationship",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S001"
+    },
+    {
+      "id": "R010",
+      "source": "E006",
+      "target": "E002",
+      "type": "spousal/associate (reported)",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S005;S008;S009;S014"
+    },
+    {
+      "id": "R011",
+      "source": "E013",
+      "target": "E009",
+      "type": "early_association (reported)",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008"
+    },
+    {
+      "id": "R012",
+      "source": "E014",
+      "target": "E001",
+      "type": "reported_membership_and_professional_association",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S005;S008;S010;S011;S012"
+    },
+    {
+      "id": "R013",
+      "source": "E015",
+      "target": "E001",
+      "type": "reported_former_membership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008"
+    },
+    {
+      "id": "R014",
+      "source": "E005",
+      "target": "E011",
+      "type": "investigative_role (reported)",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S005;S010;S011;S012"
+    },
+    {
+      "id": "R015",
+      "source": "E016",
+      "target": "E001",
+      "type": "reported_membership/association",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S014"
+    },
+    {
+      "id": "R016",
+      "source": "E017",
+      "target": "E001",
+      "type": "reported_membership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S014"
+    },
+    {
+      "id": "R017",
+      "source": "E018",
+      "target": "E001",
+      "type": "reported_membership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S014"
+    },
+    {
+      "id": "R018",
+      "source": "E019",
+      "target": "E001",
+      "type": "reported_membership",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S014"
+    },
+    {
+      "id": "R019",
+      "source": "E020",
+      "target": "E001",
+      "type": "reported_former_membership/witness",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S010"
+    },
+    {
+      "id": "R020",
+      "source": "E021",
+      "target": "E010",
+      "type": "management/ownership_association (alleged)",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S015"
+    },
+    {
+      "id": "R021",
+      "source": "E022",
+      "target": "E010",
+      "type": "professional_association (alleged)",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S015"
+    },
+    {
+      "id": "R022",
+      "source": "E023",
+      "target": "E010",
+      "type": "professional_association (alleged)",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S008;S015"
+    },
+    {
+      "id": "R023",
+      "source": "E026",
+      "target": "E001",
+      "type": "legal_entity_association_to_evidence",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S014"
+    },
+    {
+      "id": "R024",
+      "source": "E002",
+      "target": "E026",
+      "type": "association_to_evidence",
+      "verification_category": "Independently reported (secondary) / reported",
+      "source_ids": "S014"
+    },
+    {
+      "id": "R025",
+      "source": "E014",
+      "target": "E009",
+      "type": "litigant_against_in_property_dispute (1998)",
+      "verification_category": "Court-documented",
+      "source_ids": "S016"
+    },
+    {
+      "id": "R026",
+      "source": "E002",
+      "target": "E026",
+      "type": "testamentary_reference_and_recorded_liability_context (probate 2019, as recorded)",
+      "verification_category": "Officially recorded",
+      "source_ids": "S017"
+    }
+  ]
+}

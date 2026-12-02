@@ -1,0 +1,17 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM30-001,Control,Phase 30 additive boundary,COMPLETE,PHASE30_README.md; PHASE30_ACTIVITY_LOG.md,Preserve Phases 1-27 and prior manifests,No legacy file overwritten
+CM30-002,Judgment,Creese judgment analysis,COMPLETE_WITH_GAPS,CREESE_2022_JUDGMENT_ANALYSIS.md,Use exact paragraph/line locators for later updates,Settlement approval kept separate from merits
+CM30-003,Kai Lama,Kai Lama property identification,COMPLETE_WITH_GAPS,KAI_LAMA_PROPERTY_IDENTIFICATION.md; KAI_LAMA_SOURCE_REGISTER.csv,Recover a documentary address/title discriminator,No ownership or identity conclusion made
+CM30-004,Olinda,Title reconstruction,COMPLETE_WITH_GAPS,OLINDA_TITLE_RECONSTRUCTION.csv; OLINDA_TRANSFER_INSTRUMENT_REGISTER.csv,Obtain certified titles and instruments,Two Olinda titles kept separate from all other title workstreams
+CM30-005,Corporate,LFAC corporate history,COMPLETE_WITH_GAPS,LFAC_CORPORATE_HISTORY.md,Obtain an approved historical company extract,Failed registry routes not treated as negative evidence
+CM30-006,Proceedings,Earlier proceedings register,COMPLETE_WITH_GAPS,EARLIER_PROCEEDINGS_REGISTER.csv,Verify court identifiers and settlement orders,Duplicate 03561 identifier preserved
+CM30-007,Financial,Estate financial reconciliation,COMPLETE_WITH_GAPS,ESTATE_FINANCIAL_RECONCILIATION.csv,Obtain complete accounts and bank/creditor records,No missing-money or wrongdoing finding
+CM30-008,Legal,s 172 evidence matrix,COMPLETE_WITH_GAPS,SECTION_172_EVIDENCE_MATRIX.csv,"Seek pleadings, titles and merits records if lawfully available","No s 172 merits outcome inferred"
+CM30-009,Chronology,Creese chronology,COMPLETE_WITH_GAPS,CREESE_CHRONOLOGY.csv,Update only when primary records add dates,Unknown dates and source limits preserved
+CM30-010,Cross-reference,Existing investigation cross-reference,COMPLETE_WITH_GAPS,CREESE_EXISTING_INVESTIGATION_CROSSREF.csv,Recover document-level bridges,No Operation Forest/property/corporate merge made
+CM30-011,Gaps,Missing documents register,COMPLETE,CREESE_MISSING_DOCUMENTS_REGISTER.csv,Use approved routes only,Unavailable records remain gaps
+CM30-012,Red team,Red-team review,COMPLETE,CREESE_RED_TEAM_REVIEW.md,Re-run after any new primary record,No unsupported allegation upgraded
+CM30-013,Reporting,Phase 30 investigation update,COMPLETE_WITH_GAPS,PHASE30_INVESTIGATION_UPDATE.md,Reassess after title/court/corporate retrieval,Bounded conclusions only
+CM30-014,Source control,Source register and search log,COMPLETE,PHASE30_SOURCE_REGISTER.csv; PHASE30_SEARCH_LOG.csv,Append new source-linked rows,Route failures clearly labelled
+CM30-015,Integrity,Validation report,COMPLETE_WITH_GAPS,PHASE30_VALIDATION_REPORT.md,"Re-run if any Phase 30 file changes","Structural/source/classification checks pass; prior Phase 26 manifest mismatches are preserved"
+CM30-016,Integrity,SHA-256 hash manifest,COMPLETE,PHASE30_HASH_MANIFEST.csv,"Regenerate after any Phase 30 edit","Manifest excludes itself and all final Phase 30 files are hashed"

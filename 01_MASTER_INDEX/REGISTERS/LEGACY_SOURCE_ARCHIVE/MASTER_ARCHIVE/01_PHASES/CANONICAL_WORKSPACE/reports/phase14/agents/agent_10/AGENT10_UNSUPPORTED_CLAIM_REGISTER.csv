@@ -1,0 +1,11 @@
+id,claim_or_finding,agent_source,issue,severity,required_action
+UR14-001,"Any S017 page content treated as visually verified (dates, names, signatures, stamps, handwriting, clause text)","01,05,06",No in-session visual inspection; S017 PDFs image-only; rendered copies not inspected,CRITICAL,Mark NOT_VISUALLY_INSPECTED/TRANSCRIPTION_ONLY; require human/vision exam
+UR14-002,William Hamilton-Byrne death 16 May 2001 or probate grant 3 Oct 2000 confirmed,02,Transcription plus tertiary memorial lead only; no authoritative PROV/SCV/BDM record,CRITICAL,Keep UNVERIFIED with alternatives; do not resolve
+UR14-003,"Power of Attorney contents, execution, use, validity, or custody established",03,Only transcription reference to listed/dispatched item; no document recovered,HIGH,State listed/mentioned only; no inference
+UR14-004,UK documents received/examined/returned/stored/located,04,Dispatch/listing stated in transcription; no receipt/custody evidence,HIGH,Maintain separated status matrix; no upgrade
+UR14-005,Inventory $0.00 total gross value indicates wrongdoing/understatement,05,Form meaning and visible value unverified; transcription-only arithmetic,HIGH,Present alternatives (OCR/label/classification/inconsistency); no misconduct inference
+UR14-006,"Will/Codicil versions identical, revised, or clause 10 determined",06,No visual/text comparison performed,HIGH,Keep UNABLE_TO_DETERMINE
+UR14-007,"400-page US package, affidavits, or exhibits recovered/identified as held",07,No document obtained; pathways only,CRITICAL,State NOT RECOVERED; electronic absence != non-existence
+UR14-008,R v Catanzariti [1995] SASC 5298 relevant to Hamilton-Byrne investigation or full text reviewed,08,Full text not retrieved; identity/relevance unconfirmed; possible different matter,HIGH,Do not cite as reviewed/relevant; mark unverified
+UR14-009,[1995] 1 VR 129 holdings/grounds reviewed,08,Full text not accessed,HIGH,Index/citation only
+UR14-010,Newspaper/broadcast/government/web archive evidence recovered,09,No verified items captured; mostly pathways,MEDIUM,Record NO_RESULT/NOT_SEARCHED accurately

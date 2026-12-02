@@ -1,0 +1,26 @@
+{
+  "audit_date": "2026-11-15",
+  "workspace": "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family",
+  "backups_identified": [
+    "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family_phase3_backup_2026-11-15",
+    "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family_full_backup_2026-11-15_pre_master"
+  ],
+  "key_artifacts_present": {
+    "source_registry": "sources/source_registry.csv",
+    "entities": "data/entities.csv (E001-E026)",
+    "relationships": "data/relationships.csv",
+    "timeline": "data/timeline_events.csv",
+    "legal_proceedings": "data/legal_proceedings.csv (LP001-LP013)",
+    "evidence_gaps": "data/evidence_gaps.csv (EG001-EG010)",
+    "primary_document_requests": "data/primary_document_requests.csv (PDR001-PDR014)",
+    "unresolved_legal_questions": "unresolved_legal_questions.md",
+    "phase4_app": "phase4_visual_intelligence_app/"
+  },
+  "notable_findings": [
+    "S009 extradition opinion captured from secondary host; official copy not obtained",
+    "S014 Creese primary PDFs/notices extracted (PDR003 substantially obtained)",
+    "S016 [1998] VSC 148 captured; civil property/vesting only, not LP013 outcome",
+    "Primary AU 1993-94, welfare-fraud, Kibby perjury/discipline, Operation Forest/raid, inquest/regulatory, adoption/other civil files remain outstanding"
+  ],
+  "preservation": "No prior findings removed; changes logged."
+}

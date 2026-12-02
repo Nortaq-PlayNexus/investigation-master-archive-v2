@@ -1,0 +1,10 @@
+negative_id,date,target,method_or_location,query_or_action,result,document_recovered,limitation,next_action
+N20-001,2026-11-17,Full [1995] 1 VR 129 judgment,Victorian Reports metadata endpoint,Metadata response says hasContent true but canViewFull false and canDownload false,No,Publisher access controls; metadata is not content,Retain official metadata and truncated view; no absence claim
+N20-002,2026-11-17,Full [1995] 1 VR 129 judgment,Victorian Reports view endpoint,Response marked truncated=true,No,Only an excerpt was returned,Do not reconstruct missing pages or orders
+N20-003,2026-11-17,Full [1995] 1 VR 129 judgment,Victorian Reports PDF route,HTTP 500 observed in prior route check,No,Server response only; no absence claim,Use lawful alternative access if approved
+N20-004,2026-11-17,Full [1995] 1 VR 129 judgment,AustLII direct route,HTTP 403 Cloudflare response,No,Access failure only,No absence claim
+N20-005,2026-11-17,Operation Forest target files,PROV API text:"Operation Forest",Three forestry or forest-operations records; no Hamilton-Byrne target,No,Phrase collision and catalogue metadata limits,Search agency series and file identifiers
+N20-006,2026-11-17,Judgment stated-case bundle and 1993 affidavits,Phase 20 workspace inventory and source review,No full judgment stated-case bundle or affidavits present,No,Local inventory cannot establish external absence,Keep as unrecovered components and pursue only lawful approved pathways
+N20-007,2026-11-17,VPRS 18582/C5/178 underlying file,PROV record page,Page exposes catalogue context but no file bytes and says physical record cannot be separately ordered,No,Metadata and orderability are different from possession,Do not label record open or acquired
+N20-008,2026-11-17,Australian solicitor identity,S009 versus S011 and S016 comparison,No signature block exhibit index or named affidavit author was located,No,Name and role overlap is not authorship proof,Retain anonymous status
+N20-009,2026-11-17,Exhibit 10,Review of S016 judgment and existing registers,Judgment reference found; exhibit and index not recovered,No,Reference is not holding confirmation,Keep as referenced exhibit only

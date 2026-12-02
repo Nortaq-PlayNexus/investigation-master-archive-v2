@@ -1,0 +1,9 @@
+```mermaid
+flowchart LR
+  SALE["Sale cash flow\nAUD 1,456,797\nP36-S018"] --> GAIN["Disposal gain\nAUD 581,797\nP36-S018"]
+  SALE --> CARRY["Implied carrying value\nAUD 875,000\nDerived arithmetic"]
+  CARRY --> LAND["Comparative land/buildings\nAUD 1,100,000\nP36-S018"]
+  LAND --> REVAL["Revaluation\nAUD 255,000\nP36-S018"]
+  REVAL --> CLOSE["Remaining land/buildings\nAUD 480,000\nP36-S016 P36-S018"]
+  CARRY --> CLOSE
+```

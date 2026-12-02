@@ -1,0 +1,23 @@
+# Secrets and credentials must never enter the repository.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/secrets/
+**/credentials/
+**/private_keys/
+
+# Local execution and generated noise.
+MASTER_ARCHIVE/05_DASHBOARD/*.log
+MASTER_ARCHIVE/05_DASHBOARD.zip
+*.tmp
+*.bak.tmp
+Thumbs.db
+desktop.ini
+
+# Explicit local-only staging area.
+MASTER_ARCHIVE/06_SECURITY/LOCAL_ONLY/
+MASTER_ARCHIVE/02_RAW_EVIDENCE/LOCAL_ONLY/

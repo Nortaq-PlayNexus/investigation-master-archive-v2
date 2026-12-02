@@ -1,0 +1,685 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-38074279-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-38074279-1');
+    </script>
+    <title>
+	
+    FOIA: U.S. State Department
+
+</title><link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+    <script src="/scripts/jquery-3.7.1.min.js"></script>
+    <script src="/scripts/bootstrap.min.js"></script>
+    <script src="/scripts/FOIA2.js"></script>
+    <script src="/scripts/uswds-init.min.js"></script>
+    
+    
+
+    <script type="text/javascript">
+        $(function () {
+            $(document).ready(function () {
+                $("#btnSiteSearch").click(searchSite);
+                $("#txtSiteSearch").keydown(onKeyDown);
+                $("#btnSiteSearch2").click(searchSite2);
+                $("#txtSiteSearch2").keydown(onKeyDown2);
+                onLoad();
+                
+                
+            })
+            function onKeyDown(e) {
+                if (e.keyCode == 13) {
+                    // Prevent form submission on enter
+                    event.preventDefault();
+                    searchSite();
+                }
+            }
+
+            function onKeyDown2(e) {
+                if (e.keyCode == 13) {
+                    // Prevent form submission on enter
+                    event.preventDefault();
+                    searchSite2();
+                }
+            }
+
+            function searchSite() {
+                var sText;
+
+                sText = $("#txtSiteSearch").val();
+                if (sText.length < 1) {
+                    $("#txtSiteSearch").attr("placeholder", "text required").val("").focus().blur();
+                    // $('#alertError').show();
+                    return false;
+                }
+                location.href = "/FOIALIBRARY/SiteResults2.aspx?q=" + sText;
+                return false;
+            }
+
+            function searchSite2() {
+                var sText;
+
+                sText = $("#txtSiteSearch2").val();
+                if (sText.length < 1) {
+                    $("#txtSiteSearch2").attr("placeholder", "text required").val("").focus().blur();
+                    // $('#alertError').show();
+                    return false;
+                }
+                location.href = "/FOIALIBRARY/SiteResults2.aspx?q=" + sText;
+                return false;
+            }
+        })
+    </script>
+
+    
+
+
+
+    
+
+    
+     <script src="/scripts/Annoucements2.js"></script>
+     <script src="/scripts/pal.js"></script>
+     <script src="/scripts/moment.js"></script>
+    
+        <script>
+            $(document).ready(function () {
+                var html = GetAnnouncements();
+                
+                
+                
+                // $('#results').append(html);
+            });
+
+        </script>
+    <meta property="og:description" content="Access Department of State records and discover how to request U.S. Department of State records under the Department’s information access programs." />
+<link rel="stylesheet" href="/Content/uswds.min.css" /><link href="/Content/bootstrap.min.css" rel="stylesheet" /><link href="/Content/site4_7.css" rel="stylesheet" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOS"></script>
+</head>
+<body>
+    <section
+          class="usa-banner"
+          aria-label="Official website of the United States government"
+        >
+          <div class="usa-accordion">
+            <header class="usa-banner__header">
+              <div class="usa-banner__inner">
+                <div class="grid-col-auto">
+                  <img
+                    aria-hidden="true"
+                    class="usa-banner__header-flag"
+                    src="/images/us_flag_small.png"
+                    alt=""
+                  />
+                </div>
+                <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+                  <p class="usa-banner__header-text">
+                    An official website of the United States government
+                  </p>
+                  <p class="usa-banner__header-action">Here’s how you know</p>
+                </div>
+                <button
+                  type="button"
+                  class="usa-accordion__button usa-banner__button"
+                  aria-expanded="false"
+                  aria-controls="gov-banner-default"
+                >
+                  <span class="usa-banner__button-text">Here’s how you know</span>
+                </button>
+              </div>
+            </header>
+            <div
+              class="usa-banner__content usa-accordion__content"
+              id="gov-banner-default"
+            >
+              <div class="grid-row grid-gap-lg">
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                  <img
+                    class="usa-banner__icon usa-media-block__img"
+                    src="/images/icon-dot-gov.svg"
+                    role="img"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <div class="usa-media-block__body">
+                    <p>
+                      <strong>Official websites use .gov</strong><br />A
+                      <strong>.gov</strong> website belongs to an official government
+                      organization in the United States.
+                    </p>
+                  </div>
+                </div>
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                  <img
+                    class="usa-banner__icon usa-media-block__img"
+                    src="/images/icon-https.svg"
+                    role="img"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <div class="usa-media-block__body">
+                    <p>
+                      <strong>Secure .gov websites use HTTPS</strong><br />A
+                      <strong>lock</strong> (
+                      <span class="icon-lock"
+                        ><svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="52"
+                          height="64"
+                          viewBox="0 0 52 64"
+                          class="usa-banner__lock-image"
+                          role="img"
+                          aria-labelledby="banner-lock-description-default"
+                          focusable="false"
+                        >
+                          <title id="banner-lock-title-default">Lock</title>
+                          <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                          <path
+                            fill="#000000"
+                            fill-rule="evenodd"
+                            d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                          />
+                        </svg> </span
+                      >) or <strong>https://</strong> means you’ve safely connected to
+                      the .gov website. Share sensitive information only on official,
+                      secure websites.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+    <input type="checkbox" id="toggle" />
+    <nav class="headernav">
+    
+    <div class="menu-bar">
+    
+        <div class="menu-left">
+            <a class="state-logo" href="https://www.state.gov" >
+                
+                
+               <img class="state-logo-img" src="/images/flag-and-dos-seal.svg" background-color="#fff" alt="Site Title Department of State" />              
+               <img class="state-logo-img" src="/images/statedept-logotype-black.svg" background-color="#fff" alt="Site Title Department of State" />
+               
+                               
+            </a> 
+            
+        </div>
+       
+        <div class="menu-container">
+
+            <div class="super-top">
+                <ul>
+                    <li><a class="Link-External" href="https://www.state.gov/newsroom/">Newsroom</a></li>
+                    <li><a class="Link-External" href="https://www.state.gov/business/">Business</a></li>
+                    <li><a class="Link-External" href="https://www.state.gov/employees/">Employees</a></li>
+                    <li><a class="Link-External" href="https://www.state.gov/job-seekers/">Job Seekers</a></li>
+                    <li><a class="Link-External" href="https://www.state.gov/students/">Students</a></li>
+                    <li><a class="Link-External" href="https://www.state.gov/travelers/">Travelers</a></li>                    
+                    <li><a class="Link-External" href="https://www.state.gov/visas/">Visas</a></li>
+                </ul>
+                
+
+				<!-- Primary Social Media Networks -->
+
+				<div class="frame">		
+							<a href="https://www.facebook.com/statedept" class="fa-brands fa-facebook" target="_blank" title="Facebook" aria-label="State Department on Facebook"></a>
+
+							
+                            <a href="https://twitter.com/StateDept" class="fa-brands fa-x-twitter" target="_blank" title="X" aria-label="State Department on Twitter"></a>
+						
+							<a href="https://www.instagram.com/statedept/" class="fa-brands fa-instagram" target="_blank" title="Instagram" aria-label="State Department on Instagram"></a>
+
+							<a href="https://www.youtube.com/user/statevideo" class="fa-brands fa-youtube" target="_blank" title="YouTube"aria-label="State Department on YouTube"></a>
+
+							<a id="flickrTop" href="https://www.flickr.com/photos/statephotos/" class="Link-External" target="_blank" aria-label="State Department on Flickr">
+			<svg class="flickr" width="100%" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Flickr</title><path d="M5.334 6.666C2.3884 6.666 0 9.055 0 12c0 2.9456 2.3884 5.334 5.334 5.334 2.9456 0 5.332-2.3884 5.332-5.334 0-2.945-2.3864-5.334-5.332-5.334zm13.332 0c-2.9456 0-5.332 2.389-5.332 5.334 0 2.9456 2.3864 5.334 5.332 5.334C21.6116 17.334 24 14.9456 24 12c0-2.945-2.3884-5.334-5.334-5.334Z"/></svg></a>
+
+							<a href="https://www.state.gov/department-email-updates/" class="fa fa-envelope" target="_blank" aria-label="State Department on GovDelivery"></a>
+
+				</div>		
+					
+				
+			
+            </div>
+        
+            <div class="menu-top">
+            
+                
+                     
+                   
+                
+                <form tabindex="1" class="search-form" id="searchform">
+                    <input id="txtSiteSearch" class="search-form-text" type="text" placeholder="Search this website" name="q"/>
+                    
+                    <button id="btnSiteSearch" class="button-top-Search" type="submit"><i class="fa fa-search"></i></button>
+                </form>   
+
+          </div>   
+       
+   
+    <label tabindex="0" class="hamburger" for="toggle">
+         <span class="bar"></span>
+         <span class="bar"></span>
+         <span class="bar"></span>
+     </label>   
+            
+            
+    
+    
+    
+    
+            
+
+    </div>
+        </div>
+    <div class="mega-box" id="megabox1">
+		    <br />
+		    <br />
+            <div class="contentMega">               
+                <div class="row" > 
+                    <form tabindex="1" class="search-form" id="searchform2">
+                        <input id="txtSiteSearch2" class="search-form-text" type="text" placeholder="Search this website" name="q"/>
+                        
+                        <button id="btnSiteSearch2" class="button-top-Search" type="submit"><i class="fa fa-search"></i></button>
+                    </form> 
+                    <br />
+                    <br />
+                    <ul class="mega-links" >                         
+                        <li><a class="Link-External" href="https://www.state.gov/newsroom/">Newsroom</a></li>
+                        <li><a class="Link-External" href="https://www.state.gov/business/">Business</a></li>
+                        <li><a class="Link-External" href="https://www.state.gov/employees/">Employees</a></li>
+                        <li><a class="Link-External" href="https://www.state.gov/job-seekers/">Job Seekers</a></li>
+                        <li><a class="Link-External" href="https://www.state.gov/students/">Students</a></li>
+                        <li><a class="Link-External" href="https://www.state.gov/travelers/">Travelers</a></li>                    
+                        <li><a class="Link-External" href="https://www.state.gov/visas/">Visas</a></li>
+                                                                
+                    </ul>
+                    <hr />
+                    <ul class="mega-links">
+                        <li><a href="https://www.facebook.com/statedept" class="fa-brands fa-facebook" target="_blank" title="Facebook" aria-label="State Department on Facebook"></a></li>
+							
+                        <li><a href="https://twitter.com/StateDept" class="fa-brands fa-x-twitter" target="_blank" title="X" aria-label="State Department on Twitter"></a></li>
+						
+						<li><a href="https://www.instagram.com/statedept/" class="fa-brands fa-instagram" target="_blank" title="Instagram"aria-label="State Department on Instagram"></a></li>
+
+						<li><a href="https://www.youtube.com/user/statevideo" class="fa-brands fa-youtube" target="_blank" title="YouTube" aria-label="State Department on YouTube"></a></li>
+
+						<li><a href="https://www.flickr.com/photos/statephotos/" class="Link-External" target="_blank" aria-label="State Department on Flickr">
+						<svg class="flickr" width="100%" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Flickr</title><path d="M5.334 6.666C2.3884 6.666 0 9.055 0 12c0 2.9456 2.3884 5.334 5.334 5.334 2.9456 0 5.332-2.3884 5.332-5.334 0-2.945-2.3864-5.334-5.332-5.334zm13.332 0c-2.9456 0-5.332 2.389-5.332 5.334 0 2.9456 2.3864 5.334 5.332 5.334C21.6116 17.334 24 14.9456 24 12c0-2.945-2.3884-5.334-5.334-5.334Z"/></svg></a></li>
+
+						<li><a href="https://www.state.gov/department-email-updates/" class="fa fa-envelope" target="_blank" aria-label="State Department on GovDelivery"></a></li>
+
+                    </ul>
+                        
+                </div>
+
+            </div>  
+    </div>
+    
+</nav>
+
+    <div class="toggle-container">
+        <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="toggle dark mode">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"                          
+                    viewBox="0 0 496 496"                     
+                >
+                    <path
+                        fill="currentColor"                            
+                        d="M8,256C8,393,119,504,256,504S504,393,504,256,393,8,256,8,8,119,8,256ZM256,440V72a184,184,0,0,1,0,368Z"
+                        transform="translate(-8 -8)"
+                    />
+                </svg>
+                <span class="toggle-text">Toggle Dark Mode</span>
+         </button>
+        <br />
+         <button id="font-mode-toggle" class="font-mode-toggle" aria-label="font-mode-toggle">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"                          
+                    viewBox="0 0 24 24"                     
+                >
+                    <path
+                        fill="currentColor"                            
+                        d="M10.2117996,17.11 L15.0431923,3.49912344 C15.2655277,2.87273643 16.1123594,2.83593533 16.4081048,3.38865641 L16.456812,3.49920006 L21.9568006,18.999686 C22.0953136,19.3900539 21.8911449,19.8187965 21.5007771,19.9573094 C21.14294,20.0842797 20.7528573,19.9233021 20.5836383,19.5949082 L20.5431537,19.5012859 L18.9457996,15 L12.5517996,15 L10.9724231,19.4521469 C10.9199434,19.6396056 10.7952983,19.804822 10.617297,19.9044945 L10.5251332,19.9481977 C10.171909,20.087487 9.7764843,19.9401182 9.59599148,19.6177829 L9.55228824,19.5256192 L8.5557996,17 L4.4427996,17 L3.44747776,19.5208817 C3.30788849,19.8739875 2.9301318,20.0620782 2.57143476,19.9736808 L2.47427411,19.9426336 C2.1211683,19.8030443 1.93307758,19.4252876 2.02147501,19.0665906 L2.05252224,18.9694299 L5.80613337,9.47427411 C6.0415216,8.87883471 6.84863764,8.84414583 7.1508398,9.36975012 L7.20132289,9.47486675 L10.2117996,17.11 L15.0431923,3.49912344 L10.2117996,17.11 Z M6.50274363,11.792264 L5.0357996,15.5 L7.9637996,15.5 L6.50274363,11.792264 Z M15.7498671,5.99248097 L13.0837996,13.5 L18.4137996,13.5 L15.7498671,5.99248097 Z"
+						
+                        
+                    />
+                </svg>
+                <span class="toggle-text">Toggle Font Size</span>
+         </button>
+    </div>
+
+
+
+    
+    
+    
+<div class="container-sub-top">
+            <ul class="subheader">
+
+                <li id="firstheader"><a href="/">FOIA Home</a></li>
+                <li id="mkRequest" ><a href="/request/request2.aspx">Making a FOIA Request</a>
+                    
+
+                </li>
+                <li id="foiaLIB">
+                    <a href="\FOIALIBRARY\FOIALIB2.aspx">FOIA Library</a>
+                    
+                </li>
+                
+                
+                <li id="recordsManagementLink"><a href="\RecordsManagement\RecordsManagement2.aspx">Records Management</a>
+                    
+                </li>
+                <li id="mdrlink"><a href="\MDR\MDR2.aspx">Mandatory Declassification Review</a></li>
+                
+                <li id="lastheader"><a href="/Contact/Contact2.aspx">About Us/Contact Us</a></li>
+
+            </ul>
+            
+   </div>
+    
+    <div class="container-head">
+        
+            <img src="../images/shutterstock_2333746569.jpg"/ alt="Picture of earth image source shutterstock_2333746569">
+		<h2 id="HeaderText">Freedom of Information Act (FOIA) </h2>
+		
+		
+		
+		
+       	
+	
+    </div>
+
+
+	
+
+        
+       
+
+    	
+	
+
+    
+
+
+
+        <div class="container-body">
+        <div class="imgpair">
+            <div class="imgTop" id="topPair">
+                <div class="imgLeft" id="leftTop">
+                    <div class="center"><img class="threestarsBig" src="../images/stars_gold.png"/></div>
+                    <div class="center"> <h5>Announcements</h5></div>         
+                    <h6 class="shortGold">______________________</h6>
+            
+                    <div id="results2"></div>
+                    
+                    
+                    <button id="expand1" class="expandButton" type = "button" onclick =
+                    "expandTop()" aria-label="More button expands Text">More ...</button>
+                    
+                </div>
+                <div class="imgRight" id="quickLinkTop">
+                    <div class="center"><img class="threestarsBig" src="../images/stars_gold.png"/></div>
+                    <div class="center"> <h5>Quick Links</h5></div>         
+                    <h6 class="shortGold">______________________</h6>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a  href="https://pal.foia.state.gov"><u>Public Access Link (PAL)</u></a> <br />
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a  href="/FOIALIBRARY/Reports2.aspx"><u>FOIA Reports​</u></a><br />
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a  href="https://www.state.gov/system-of-records-notices-privacy-office/"><u>System of Records Notices (SORN)​</u></a><br />
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a  href="https://www.state.gov/privacy-impact-assessments-privacy-office/"><u>Privacy Impact Assessments (PIA)​</u></a><br />
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a  href="/RecordsManagement/MIS2.aspx"><u>Major Information Systems (MIS)​</u></a><br />
+		    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://social-archive.state.gov"><u>Publication of Archived <br /> Department X Content​</u></a><br />
+                    
+                                                         
+                     
+                    
+                    
+                    
+                    <br />
+                   
+                
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>   
+        
+    
+    <div class="container-body">   
+        
+        <hr />
+        <div class="imgpair">
+            <div class="imgTop">
+                <div class="imgLeft">
+                    <a  class="Link-External" href="/request/request2.aspx" >
+                        <img  class="pictures" src="/images/docPress.jpg" background-color="#062135" alt="Pal Picture" />                               
+                    </a>
+                </div>
+                <div class="imgRight">
+                    <h5>
+                        <a href="/request/request2.aspx"><u><strong>Making a FOIA Request</strong></u></a>
+                    </h5>
+                    <br />
+                    <ul>
+                       
+                        <li>
+                            <p>Request Department of State Records</p>
+                        </li>
+                        <li>
+                            <p>Request personal information</p>
+                        </li>
+                        <li>
+                            <p>Request Visa Records​</p>
+                        </li>
+                        <li>
+                            <p>Learn about FOIA and the Privacy Act​</p>
+                        </li>
+                   </ul>
+                
+                </div>
+            </div>
+            
+        </div>  
+        <hr />
+        <div class="imgpair">
+            <div class="imgTop">
+                <div class="imgLeft">
+                    <a  href="\FOIALIBRARY\FOIALIB2.aspx" >
+                        <img  class="pictures" src="/images/shutterstock_83045623-e1555360482941-1024x340.jpg" background-color="#062135" alt="Foia Library Picture" />                               
+                    </a>                    
+                </div>
+                <div class="imgRight">
+                    
+                    
+                    <h5>
+                        <a href="\FOIALIBRARY\FOIALIB2.aspx"><u><strong>FOIA Library</strong></u></a>
+                    </h5>
+                    
+                    
+                    <br />
+                    <ul>
+                        
+                        <li>
+                            <p>Search over 560,000 released documents​</p>
+                        </li>
+                        <li>
+                            <p>Access Administrative Rulings, Policy Statements, and Department Reports and Publications​</p>
+                        </li>                       
+                        <li>
+                            <p>View the FOIA Logs​</p>
+                        </li>
+                        
+                    </ul>
+                   
+                
+                </div>
+            </div>
+            
+            
+        </div>
+             
+        <hr />
+        <div class="imgpair">
+            <div class="imgTop">
+                <div class="imgLeft">
+                    <a href="\RecordsManagement\RecordsManagement2.aspx" >
+                        <img  class="pictures" src="/images/management.jpg" background-color="#062135" alt="Records Management picture" />                               
+                    </a>                    
+                </div>
+                <div class="imgRight">
+                    <h5>
+                       <a href="\RecordsManagement\RecordsManagement2.aspx"><u><strong>Records Management​</strong></u></a>
+                    </h5>
+                    <br />
+                    <ul>
+                        
+                        <li>
+                            <p>Learn about the policies and procedures concerning Department of State records​</p>
+                        </li>
+                        <li>
+                            <p>Learn about Major Information Systems ​</p>
+                        </li>
+                        <li>
+                            <p>View Records Disposition Schedules ​</p>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+            
+            
+        </div> 
+        <hr />
+        <div class="imgpair">
+            <div class="imgTop">
+                <div class="imgLeft">
+                    <a href="/MDR/MDR2.aspx" >
+                        <img  class="pictures" src="/images/drawers.jpg" background-color="#062135" alt="Mandatory folders picture" />                               
+                    </a>                    
+                </div>
+                <div class="imgRight">
+                    <h5>
+                       <a href="/MDR/MDR2.aspx"><u><strong>Mandatory Declassification Review (MDR)​</strong></u></a>
+                    </h5>
+                    <br />
+                    <ul>
+                        <li>
+                            <p>
+                                Learn about MDR​
+                            </p>
+                        </li>
+                        <li>
+                            <p>Request MDR</p>
+                        </li>
+                    </ul>
+                    
+                    
+                </div>
+            </div>
+            
+           
+        </div> 
+        
+                                      
+        
+        
+        <br />
+        <br />
+        
+    </div>
+    <div class="container-text2">
+        <p class="lastDate">
+            Last modified on: 07/31/2026
+        </p>
+    </div>
+       
+    
+
+
+   
+
+
+    <footer id="siteFooter" class="bg-state-dark d-print-none">
+      
+   <div class="container">
+      
+       <ul id="footer2" class="nav justify-content-center">
+            <li class="nav-item"><a class="nav-link" href="/SiteMap2.aspx">Site Map</a></li>
+            <li class="nav-item"><a class="nav-link" href="/Disclaimers2.aspx" title="Privacy and Disclaimers">Privacy &amp; Disclaimers</a></li>
+            <li class="nav-item"><a class="nav-link" href="https://www.foia.gov/" title="FOIA Website">FOIA.gov</a></li>
+            <li class="nav-item"><a class="nav-link" href="https://www.state.gov/" title="State Department Website">State.gov</a></li>
+            
+            <li class="nav-item"><a class="nav-link" href="https://get.adobe.com/reader/" target="_blank">Link to download Acrobat</a></li>            
+        </ul> 
+       <ul id="footer1" class="nav justify-content-center">
+            
+            <li class="nav-item"><a id="whiteHouseLink" class="nav-link" href="https://www.whitehouse.gov/" title="Link to white house">White House</a></li>
+            <li class="nav-item"><a id="usaLink" class="nav-link" href="https://www.usa.gov/" title="United States of America Website">USA.gov</a></li>
+            <li class="nav-item">
+                <a id="oigLink" class="nav-link" href="https://www.stateoig.gov/" target="_blank" title="Office of Inspector General for the Department of State and the Broadcasting Board of Governors">Office of the Inspector General
+                
+                </a>
+            </li>
+            <li class="nav-item"><a id="archiveLink" class="nav-link" href="https://www.state.gov/u-s-department-of-state-archive-websites/" title="Department of State Archives">Archives</a></li>
+             
+            <li class="nav-item"><a id="contactLink" class="nav-link" href="/Contact/Contact2.aspx">Contact</a></li>
+                     
+        </ul>
+       
+       <div class="nav-item">
+          
+                    <div class="frame">	
+                        <h5>FOLLOW US</h5>
+                            <div class="brand-center">
+							    <a href="https://www.facebook.com/statedept" class="fa-brands fa-facebook" target="_blank" title="Facebook" aria-label="State Department on Facebook"></a>
+
+							    <a href="https://twitter.com/StateDept" class="fa-brands fa-x-twitter" target="_blank" title="X" aria-label="State Department on Twitter"></a>
+
+						
+							    <a href="https://www.instagram.com/statedept/" class="fa-brands fa-instagram" target="_blank" title="Instagram" aria-label="State Department on Instagram"></a>
+
+							    <a href="https://www.youtube.com/user/statevideo" class="fa-brands fa-youtube" target="_blank" title="YouTube" aria-label="State Department on YouTube"></a>
+
+							    <a id="flickrBottom" href="https://www.flickr.com/photos/statephotos/" class="Link-External" target="_blank" aria-label="State Department on Flickr">
+							<svg class="flickr" width="100%" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Flickr</title><path d="M5.334 6.666C2.3884 6.666 0 9.055 0 12c0 2.9456 2.3884 5.334 5.334 5.334 2.9456 0 5.332-2.3884 5.332-5.334 0-2.945-2.3864-5.334-5.332-5.334zm13.332 0c-2.9456 0-5.332 2.389-5.332 5.334 0 2.9456 2.3864 5.334 5.332 5.334C21.6116 17.334 24 14.9456 24 12c0-2.945-2.3884-5.334-5.334-5.334Z"/></svg></a>
+
+							    <a href="https://www.state.gov/department-email-updates/" class="fa fa-envelope" target="_blank" aria-label="State Department on GovDelivery"></a>
+                            </div>
+                        
+               <a class="nav-link" href="https://www.state.gov/privacy-policy/">Privacy Policy</a>
+                <a class="nav-link" href="https://www.state.gov/section-508-accessibility-statement/">Accessibility Statement</a>
+                <a class="nav-link" href="https://www.state.gov/copyright-information/">Copyright Information</a>
+               <a class="nav-link" href="https://foia.state.gov/">FOIA</a>
+                <a class="nav-link" href="https://www.state.gov/key-topics-office-of-civil-rights/eeo-no-fear-act-whistleblower-protection-acts/">No FEAR Act</a>
+           
+
+				</div>	
+          
+           </div>
+
+    </div>
+  
+        <span id="lblLoadCount" class="hidden"></span>
+</footer>
+    <script src="/scripts/uswds.min.js"></script>
+</body>
+    
+    <script src="/scripts/hamburger.js"></script>
+    <script src="/scripts/darkmode.js"></script>
+    <script src="/scripts/largeFontmode.js"></script>
+
+</html>

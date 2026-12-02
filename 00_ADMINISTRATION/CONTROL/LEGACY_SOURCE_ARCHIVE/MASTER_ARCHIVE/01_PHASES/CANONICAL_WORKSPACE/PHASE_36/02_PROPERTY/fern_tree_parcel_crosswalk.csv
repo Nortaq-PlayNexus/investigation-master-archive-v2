@@ -1,0 +1,8 @@
+crosswalk_id,reported_reference,official_reference,source_scope,match_status,what_is_supported,what_is_not_supported,next_record
+P36-X001,35 Belgrave-Ferny Creek Road,PFI 209660358,P36-S002,spatial reference only,An official public address geometry exists,It is not mapped to a registered title or historical transaction,Correct Lot 2 geometry and approved title route
+P36-X002,TP827991 Lot 1,PFI 172985973,P36-S001;P36-S007,official parcel reference,Lot 1 is returned by the public plan and geometry route,No owner or transfer chain is returned,Certified title or instrument
+P36-X003,TP827991 Lot 2,PFI 1620587,P36-S001,official parcel reference,Lot 2 is returned by the public plan route,Geometry capture failed once and ownership is unknown,Retry geometry and preserve response
+P36-X004,Vol 4668 Fol 495,TP827991 Lot 1 or Lot 2,P35-S028;P36-S001,unresolved,The historic court reference and modern plan both exist in separate sources,No source maps the volume folio to either lot,Registered title history
+P36-X005,Tibetan Cultural Society,Tibet Cultural Centre Limited ABN 40133541330,P34-X002;P36-S015,unresolved entity relation,The ACNC legal entity has a public profile,Legal equivalence to the reported transferee is not established,Title instrument and historical entity records
+P36-X006,1445 Mount Dandenong Tourist Road,Vol 10962 Fol 794-795,P34-X003;P36-S004,unresolved,Prior volume folios and address lead are retained,The public address query does not resolve title identity,Certified title route
+P36-X007,1447 Mount Dandenong Tourist Road,Vol 11229 Fol 763,P34-X004;P36-S005,unresolved,Prior volume folio lead is retained,The public address query does not resolve title identity,Certified title route

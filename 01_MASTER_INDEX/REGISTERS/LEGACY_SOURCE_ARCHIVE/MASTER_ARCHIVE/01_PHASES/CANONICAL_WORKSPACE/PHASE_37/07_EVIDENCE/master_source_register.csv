@@ -1,0 +1,24 @@
+source_id,source_name,source_class,independence_group,local_locator,source_url_or_route,phase,status,limitation
+P37-S001,Kibby official court archive PDF,P3,SG-037-KIBBY,PHASE_37\11_RAW_DOCUMENTS\P37-R001_Kibby_1998_VSC148.pdf,https://aucc.sirsidynix.net.au/Judgments/VSC/1998/T0148.pdf,37,captured,Limited civil title/vesting scope
+P37-S002,ABR Tibet page,P2,SG-037-ENTITY,PHASE_37\11_RAW_DOCUMENTS\P37-R002_ABR_Tibet_ABN40133541330.html,https://abr.business.gov.au/ABN/View?abn=40133541330,37,captured,Current entity record only
+P37-S003,ABR LFAC page,P2,SG-037-ENTITY,PHASE_37\11_RAW_DOCUMENTS\P37-R003_ABR_LFAC_ABN16096549003.html,https://abr.business.gov.au/ABN/View?abn=16096549003,37,captured,Current entity record only
+P37-S004,OnTheHouse 35 page,A2,SG-037-SECONDARY-PROPERTY,PHASE_37\11_RAW_DOCUMENTS\P37-R004_OnTheHouse_35_Belgrave.html,https://www.onthehouse.com.au/property/vic/ferny-creek-3786/35-belgrave--ferny-creek-rd-ferny-creek-vic-3786-9954739,37,captured,Aggregator not title evidence
+P37-S005,Age property report mirror,A2,SG-037-SECONDARY-PROPERTY,PHASE_37\11_RAW_DOCUMENTS\P37-R005_Age_Santiniketan_lead.html,https://culteducation.com/group/918-anne-hamilton-byrne-the-family/38331-former-headquarters-of-notorious-cult-up-for-sale-in-melbourne-boasting-endless-possibilities.html,37,captured,Secondary and attributed listing language
+P37-S006,Saturday Paper report,A2,SG-037-SECONDARY-PROPERTY,PHASE_37\11_RAW_DOCUMENTS\P37-R006_SaturdayPaper_Santiniketan_lead.html,https://www.thesaturdaypaper.com.au/news/law-crime/2021/03/06/santiniketan-lodge-and-the-family/161494920011213,37,captured,Journalistic report not title evidence
+P37-S007,LANDATA route,P2,SG-037-TITLE,PHASE_37\11_RAW_DOCUMENTS\P37-R007_LANDATA_volfol_route.html,https://www.landata.online/order/property-search/?tab=volfol,37,captured,No order or payment
+P37-S008,CAV association route,P2,SG-037-ENTITY,PHASE_37\11_RAW_DOCUMENTS\P37-R008_CAV_legacy_route.html,https://registers.consumer.vic.gov.au/IaSearch,37,captured,Generic route; no verified SPA result
+P37-S009,Prior Tibet AIS comparison,LOCAL_PRIOR_PHASE_REGISTER,SG-035-FINANCE,PHASE_35\09_NEXT_PHASE\phase36_acnc_financial_reconciliation.csv,Local prior-phase file,35,inherited,Prior AIS comparison; self-reported fields and malformed historical context must remain bounded
+P37-S010,Prior Tibet property finance comparison,LOCAL_PRIOR_PHASE_REGISTER,SG-035-FINANCE,PHASE_35\09_NEXT_PHASE\phase36_property_finance_reconciliation.csv,Local prior-phase file,35,inherited,Prior derivative; not independent of P36-S018
+P37-S011,Prior Ferny Creek title/transaction leads,LOCAL_PRIOR_PHASE_REGISTER,SG-032-PROPERTY,PHASE_32\01_FERNY_CREEK\title_chronology.csv; PHASE_32\01_FERNY_CREEK\property_reconstruction.csv,Local prior-phase files,32,inherited,Secondary leads and court references; not title instruments
+P36-S001,LASSI TP827991 plan search,P2,SG-036-PROPERTY,PHASE_36\11_RAW_DOCUMENTS\P36-R001_LASSI_TP827991.json,public LASSI API,36,inherited,Spatial response only
+P36-S002,LASSI 35 address search,P2,SG-036-PROPERTY,PHASE_36\11_RAW_DOCUMENTS\P36-R002_LASSI_35_Belgrave.json,public LASSI API,36,inherited,Address geometry only
+P36-S006,LASSI 35 geometry,P2,SG-036-PROPERTY,PHASE_36\11_RAW_DOCUMENTS\P36-R006_LASSI_35_geometry.json,public LASSI API,36,inherited,Spatial geometry only
+P36-S007,LASSI Lot 1 geometry,P2,SG-036-PROPERTY,PHASE_36\11_RAW_DOCUMENTS\P36-R007_LASSI_Lot1_geometry.json,public LASSI API,36,inherited,Spatial geometry only
+P36-S008,LASSI Lot 2 geometry,P2,SG-036-PROPERTY,PHASE_36\11_RAW_DOCUMENTS\P36-R008_LASSI_Lot2_geometry.json,public LASSI API,36,inherited,Spatial geometry only
+P36-S015,ACNC Tibet profile,P2,SG-036-FINANCE,PHASE_36\11_RAW_DOCUMENTS\P36-R015_Tibet_ACNC_profile.json,ACNC API,36,inherited,Current charity identity only
+P36-S016,ACNC Tibet AIS 2025,P2,SG-036-FINANCE,PHASE_36\11_RAW_DOCUMENTS\P36-R016_Tibet_ACNC_2025.json,ACNC API,36,inherited,Submitted AIS only
+P36-S018,Tibet 2025-26 compiled report,P2,SG-036-FINANCE,PHASE_36\11_RAW_DOCUMENTS\P36-R018_Tibet_2025_26_report.pdf,ACNC public file,36,inherited,No assurance; no title or purchaser
+P35-S028,Kibby prior lineage,P3,SG-035-KIBBY,PHASE_35\00_ADMIN\source_register.csv; sources\S016_kibby_v_registrar_of_titles_1998.md,Local prior-phase source,35,inherited,Local source lineage; official P37 copy is separate
+P35-S016,S002 Cusack academic source,A2,SG-035-SECONDARY,PHASE_35\00_ADMIN\source_register.csv; sources\extracted_text\S002_extracted.txt,Local prior-phase source,35,inherited,Secondary source used only for historical context
+P36-S012,ACNC LFAC profile,P2,SG-036-FINANCE,PHASE_36\11_RAW_DOCUMENTS\P36-R012_LFAC_ACNC_profile.json,ACNC API,36,inherited,Current public identity only
+P36-S017,LFAC 2023-24 financial report,P2,SG-036-FINANCE,PHASE_36\11_RAW_DOCUMENTS\P36-R017_LFAC_2023_24_report.pdf,ACNC public file,36,inherited,Special-purpose audited report; no Tibet proceeds link

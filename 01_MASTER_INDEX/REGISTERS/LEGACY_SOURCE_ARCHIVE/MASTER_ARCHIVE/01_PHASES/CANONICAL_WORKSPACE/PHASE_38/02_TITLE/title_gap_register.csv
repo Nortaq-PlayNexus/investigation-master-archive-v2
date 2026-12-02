@@ -1,0 +1,9 @@
+gap_id,priority,missing_record,identifier_or_period,why_it_matters,lawful_route,status,restriction,dependencies
+P38-GAP-001,1,Current title for TP827991 Lot 1,TP827991 Lot 1 / PFI 172985973,Identifies registered owner and encumbrances,LANDATA lot-on-plan or approved title order,NOT OBTAINED,Payment and approval required,None
+P38-GAP-002,1,Current title for TP827991 Lot 2,TP827991 Lot 2 / PFI 1620587,Identifies registered owner and encumbrances,LANDATA lot-on-plan or approved title order,NOT OBTAINED,Payment and approval required,None
+P38-GAP-003,1,Historical title and instruments,Vol 4668 Folio 495,Tests whether Kibby historic reference maps to modern lots,LANDATA volume/folio order,NOT OBTAINED,Payment and approval required,P38-GAP-001;P38-GAP-002
+P38-GAP-004,1,Plan/subdivision/parent instruments,TP827991,Establishes creation and parcel continuity,LANDATA plan/instrument route,NOT OBTAINED,Payment and approval required,Title identifiers
+P38-GAP-005,1,2020 transfer instrument,Reported 2 June 2020,Identifies transferor; transferee; legal form and registration date,LANDATA title history after approval,NOT OBTAINED,No external application without approval,P38-GAP-001;P38-GAP-002
+P38-GAP-006,1,2025 transfer instrument,Reported 7 November 2025,Tests purchaser; consideration and aggregator lead,LANDATA title history after approval,NOT OBTAINED,No external application without approval,P38-GAP-001;P38-GAP-002
+P38-GAP-007,2,Separate Olinda title histories,Vol 10962 Folios 794-795; Vol 11229 Folio 763,Separates LFAC property context from Ferny Creek,LANDATA approved volume/folio route,NOT OBTAINED,Payment and approval required,None
+P38-GAP-008,2,Settlement or contract disclosure,2025-2026,Reconciles AUD 1490000 and AUD 1456797,Official public source only,NOT OBTAINED,No private contact or bank request,Title instrument preferred

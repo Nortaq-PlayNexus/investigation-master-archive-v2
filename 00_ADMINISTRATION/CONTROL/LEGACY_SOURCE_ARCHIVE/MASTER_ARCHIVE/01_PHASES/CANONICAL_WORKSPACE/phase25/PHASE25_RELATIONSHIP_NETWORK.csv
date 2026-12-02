@@ -1,0 +1,18 @@
+edge_id,from_node,to_node,relationship,edge_style,evidence_classification,status_code,source_ids,exact_basis,limitations
+P25-R-001,E002,E001,"reported leadership/foundership",dashed,SECONDARY REPORT,L1,S001;S005;S008,"Existing entity/relationship records",Reported association is not a responsibility finding.
+P25-R-002,E005,E011,"reported investigative role",dashed,WITNESS EVIDENCE,C2,S005;S010;S011,"Parliamentary testimony and interview","Rank, command and dates need primary records."
+P25-R-003,E011,E002,"investigation related to",dashed,SECONDARY REPORT,L1,S005;S006;S009;S011,"Operation Forest reports and extradition context",Official investigative scope and evidence absent.
+P25-R-004,E014,P25-PROP-001,"plaintiff/registered proprietor context",solid,COURT FINDING,J5,S016,"Kibby judgment paras 1 and 7",Does not connect Kibby to criminal outcome or anonymous affidavit.
+P25-R-005,E002,E026,"probate and civil proceeding context",dashed,DOCUMENTARY FACT,X,S014;S017,"Creese defendant context and S017 testamentary references",Distinct contexts; S017 visual verification pending.
+P25-R-006,E002,P25-PROP-004,"testatrix/property reference",dashed,DOCUMENTARY FACT,X,S017,"Will transcription refers to Belgrave-Ferny Creek Road property",Exact title/address not established.
+P25-R-007,P25-PER-002,P25-PER-003,"applicant/coronal subject relationship",dashed,PROCEDURAL FACT,U0,P25-PROMPT-001,"Prompt describes John Helmer's application concerning Cypra",No local judgment or independent record.
+P25-R-008,P25-PER-007,P25-LP-001,"unnamed officer affidavit in proceeding",dashed,WITNESS EVIDENCE,U0,P25-PROMPT-001,"Prompt reports former officer affidavit",Officer identity and affidavit content unknown.
+P25-R-009,P25-PER-007,E011,"possible Operation Forest or related investigation role",dashed,IDENTITY HYPOTHESIS,U0,P25-PROMPT-001,"Prompt says 1989-1994 investigation involving Hamilton-Byrne group; does not name operation",Do not merge with Operation Forest or Lex de Man without records.
+P25-R-010,P25-PER-010,P25-PER-012,"possible identity match",dashed,IDENTITY HYPOTHESIS,X,N010;P25-PROMPT-001,"Michael Stevenson / Helmer variants versus Stevenson-Helmer witness",No primary identity discriminator.
+P25-R-011,P25-PER-013,P25-PER-013,"John Howie possible LSC Mr Howie match",dashed,IDENTITY HYPOTHESIS,X,N012;P25-PROMPT-001,"Prompt proposes name match",LSC file and signature/address comparison required.
+P25-R-012,P25-PER-014,P25-PROP-004,"life-tenancy beneficiary/property reference",dashed,DOCUMENTARY FACT,X,S017;N014,"Will transcription names Di Sutherland",Full name/title/interest not verified.
+P25-R-013,P25-PROP-002,P25-PROP-001,"possible title/property relationship",dashed,PROPERTY HYPOTHESIS,X,P24-PROMPT-001;S016,"Both use Belgrave-Ferny road wording but have different folios",No plan or instrument bridge.
+P25-R-014,E026,P25-PROP-006,"named defendant/transfer beneficiary context",dashed,PARTY ALLEGATION,J5,S014,"Creese judgment records pleaded property-transfer allegations",No merits finding.
+P25-R-015,P25-PER-018,P25-LP-007,"possible cross-case person match",dashed,IDENTITY HYPOTHESIS,U0,P25-PROMPT-001,"Tobin name appears in supplied cross-case lead",No Exhibit A7 or direct identity evidence.
+P25-R-016,P25-LOCAL-003,E002,"extradition evidence subject",solid,PROCEDURAL FACT,C2,S009,"Captured opinion concerns Hamilton-Byrne extradition",Local copy is secondary-host capture.
+P25-R-017,P25-LP-009,P25-PROP-001,"proceeding concerns title",solid,COURT FINDING,J5,S016,"Kibby case title and Ferny Creek land",Not a Tecoma connection.

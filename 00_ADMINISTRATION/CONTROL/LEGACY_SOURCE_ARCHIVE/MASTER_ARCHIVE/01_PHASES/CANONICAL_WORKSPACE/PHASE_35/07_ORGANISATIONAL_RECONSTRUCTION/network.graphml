@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="status" for="node" attr.name="status" attr.type="string"/>
+  <key id="relationship" for="edge" attr.name="relationship" attr.type="string"/>
+  <key id="period" for="edge" attr.name="period" attr.type="string"/>
+  <key id="sources" for="edge" attr.name="sources" attr.type="string"/>
+  <key id="evidence" for="edge" attr.name="evidence" attr.type="string"/>
+  <key id="status_edge" for="edge" attr.name="status" attr.type="string"/>
+  <graph id="phase35_network" edgedefault="directed">
+    <node id="N-001"><data key="label">Anne Hamilton-Byrne</data><data key="type">public_historical_person</data><data key="status">publicly_named_historical_subject</data></node>
+    <node id="N-002"><data key="label">William Hamilton-Byrne</data><data key="type">public_historical_person</data><data key="status">publicly_named_historical_subject</data></node>
+    <node id="N-003"><data key="label">Raynor Johnson</data><data key="type">public_historical_person</data><data key="status">publicly_named_historical_subject</data></node>
+    <node id="N-004"><data key="label">The Family or Brotherhood</data><data key="type">group</data><data key="status">public_group_label</data></node>
+    <node id="N-005"><data key="label">Ferny Creek and Santiniketan Lodge</data><data key="type">place_or_group_site</data><data key="status">reported_site_layer</data></node>
+    <node id="N-006"><data key="label">Lake Eildon Kai Lama or Uptop</data><data key="type">place_or_group_site</data><data key="status">reported_child_setting_layer</data></node>
+    <node id="N-007"><data key="label">Newhaven</data><data key="type">medical_institution</data><data key="status">documentary_lead_only</data></node>
+    <node id="N-008"><data key="label">Victoria Police and child services</data><data key="type">institutional_actor</data><data key="status">reported_institutional_response</data></node>
+    <node id="N-009"><data key="label">Operation Forest</data><data key="type">investigation</data><data key="status">unverified_record_group</data></node>
+    <node id="N-010"><data key="label">Life For All Creatures Limited</data><data key="type">legal_entity</data><data key="status">documented_legal_layer</data></node>
+    <node id="N-011"><data key="label">1445 Mount Dandenong Tourist Road</data><data key="type">property_layer</data><data key="status">partially_documented</data></node>
+    <node id="N-012"><data key="label">1447 Mount Dandenong Tourist Road</data><data key="type">property_layer</data><data key="status">partially_documented</data></node>
+    <node id="N-013"><data key="label">Anne Hamilton-Byrne estate</data><data key="type">estate_layer</data><data key="status">partially_documented</data></node>
+    <node id="N-014"><data key="label">Creese group proceeding</data><data key="type">legal_proceeding</data><data key="status">procedurally_documented</data></node>
+    <node id="N-015"><data key="label">Victorian Parliament inquiry</data><data key="type">public_inquiry</data><data key="status">public_transcript</data></node>
+    <node id="N-016"><data key="label">New Zealand registration lead</data><data key="type">record_lead</data><data key="status">unverified_lead</data></node>
+    <node id="N-017"><data key="label">adult faithful-member accounts</data><data key="type">aggregate_account_group</data><data key="status">aggregate_countervailing_source</data></node>
+    <edge id="E-001" source="N-001" target="N-004"><data key="relationship">central leadership or teacher relationship</data><data key="period">1963 onward</data><data key="sources">P35-S014;P35-S015;P35-S016;P35-S017</data><data key="evidence">public account testimony and secondary</data><data key="status_edge">reported_pattern</data></edge>
+    <edge id="E-002" source="N-003" target="N-004"><data key="relationship">reported co-founder or respected authority relationship</data><data key="period">1963 onward</data><data key="sources">P35-S015;P35-S016;P35-S017</data><data key="evidence">testimony secondary and promotional</data><data key="status_edge">reported_pattern</data></edge>
+    <edge id="E-003" source="N-004" target="N-005"><data key="relationship">meeting or worship-site association</data><data key="period">1963-1987</data><data key="sources">P35-S016;P35-S017;P35-S019</data><data key="evidence">secondary promotional and judgment reference</data><data key="status_edge">reported_association</data></edge>
+    <edge id="E-004" source="N-004" target="N-006"><data key="relationship">child-residential association</data><data key="period">1968-1987</data><data key="sources">P35-S014;P35-S015;P35-S016;P35-S017;P35-S019</data><data key="evidence">account testimony secondary and pleading</data><data key="status_edge">reported_association</data></edge>
+    <edge id="E-005" source="N-004" target="N-007"><data key="relationship">reported professional or institutional interface</data><data key="period">1960s-1990s</data><data key="sources">P35-S015;P35-S016;P35-S017;P35-S021</data><data key="evidence">testimony secondary promotional and catalogue</data><data key="status_edge">lead_only</data></edge>
+    <edge id="E-006" source="N-008" target="N-009"><data key="relationship">reported investigative relationship</data><data key="period">1989-1994</data><data key="sources">P35-S015;P35-S017;P35-S026</data><data key="evidence">testimony promotional and archival lead</data><data key="status_edge">reported_records_missing</data></edge>
+    <edge id="E-007" source="N-004" target="N-008"><data key="relationship">reported intervention and removal relationship</data><data key="period">1987</data><data key="sources">P35-S014;P35-S015;P35-S017</data><data key="evidence">account testimony and promotional</data><data key="status_edge">reported_event</data></edge>
+    <edge id="E-008" source="N-001" target="N-010"><data key="relationship">legal or estate association</data><data key="period">2001-2019</data><data key="sources">P35-S019;P35-S020;P35-S009</data><data key="evidence">judgment ABR and probate copy</data><data key="status_edge">documented_association</data></edge>
+    <edge id="E-009" source="N-001" target="N-011"><data key="relationship">reported transfer or estate property relationship</data><data key="period">2005 onward</data><data key="sources">P35-S019;P35-S020</data><data key="evidence">judgment and copy probate</data><data key="status_edge">documented_legal_layer</data></edge>
+    <edge id="E-010" source="N-001" target="N-012"><data key="relationship">reported transfer relationship</data><data key="period">2008 onward</data><data key="sources">P35-S019</data><data key="evidence">judgment</data><data key="status_edge">procedurally_documented</data></edge>
+    <edge id="E-011" source="N-010" target="N-014"><data key="relationship">defendant or settlement relationship</data><data key="period">2017-2022</data><data key="sources">P35-S019</data><data key="evidence">primary procedural judgment</data><data key="status_edge">procedurally_documented</data></edge>
+    <edge id="E-012" source="N-015" target="N-001"><data key="relationship">testimony about historical group</data><data key="period">2025</data><data key="sources">P35-S015</data><data key="evidence">official transcript</data><data key="status_edge">testimony_only</data></edge>
+    <edge id="E-013" source="N-017" target="N-004"><data key="relationship">countervailing adult-member source family</data><data key="period">1960s onward</data><data key="sources">P35-S016</data><data key="evidence">academic secondary</data><data key="status_edge">source_family_only</data></edge>
+    <edge id="E-014" source="N-016" target="N-004"><data key="relationship">reported identity-document lead</data><data key="period">1970s-1980s</data><data key="sources">P35-S015;P35-S016;P35-S017;P35-S025</data><data key="evidence">testimony secondary promotional and reported opinion</data><data key="status_edge">unverified_hypothesis</data></edge>
+  </graph>
+</graphml>

@@ -1,0 +1,19 @@
+claim_id,claim_text,evidence_class,source_ids,independence_group,status,confidence,limitation,next_decisive_record
+C39-001,LASSI currently returns two TP827991 lots with PFIs 172985973 and 1620587,P2,P39-S001,SG-039-PARCEL,VERIFIED current spatial record,high,No title proprietor or instrument,Certified title and plan
+C39-002,LASSI currently returns address PFI 209660358 and EPSG 7899 geometry,P2,P39-S002,SG-039-PARCEL,VERIFIED current spatial record,high,Geometry is not title evidence,Certified title and plan
+C39-003,The address geometry equals the union of both lot geometries,P2,P39-S002;P39-S018;P39-S019,SG-039-PARCEL,VERIFIED spatially,high,No legal title conclusion,Certified title and subdivision instruments
+C39-004,Vol 4668 Folio 495 is a historic title reference in Kibby,P3,P39-S011,SG-039-KIBBY,VERIFIED LIMITED,high,Judgment is not full title,Certified historical title
+C39-005,SPA was not entitled to be recorded as proprietor in the Kibby outcome,P3,P39-S011,SG-039-KIBBY,VERIFIED LIMITED,high,Limited to vesting application,Later title records
+C39-006,No current title for Lot 1 was captured,P2/U1,P39-S001;P39-S007,SG-039-TITLE,UNRESOLVED,high,LASSI and LANDATA route do not expose title,Certified current title
+C39-007,No current title for Lot 2 was captured,P2/U1,P39-S001;P39-S007,SG-039-TITLE,UNRESOLVED,high,LASSI and LANDATA route do not expose title,Certified current title
+C39-008,The reported 2020 transfer has no captured instrument,A2/U1,P39-S015;P39-S016;P39-S017,SG-039-SECONDARY-PROPERTY,REPORTED ONLY,medium,Secondary dates and legal forms conflict,2020 transfer instrument
+C39-009,The reported 2025 sale has no captured instrument or purchaser,A2/U1,P39-S015;P39-S007,SG-039-TITLE,REPORTED ONLY,high,Aggregator and paid route limits,2025 transfer instrument
+C39-010,Tibet current ABR and ACNC identity is ABN 40133541330 and ACN 133541330,P2,P39-S003;P39-S005,SG-039-ENTITY,VERIFIED CURRENT IDENTITY,high,Current identity does not prove title,ASIC history and title instrument
+C39-011,LFAC current ABR and ACNC identity is ABN 16096549003 and ACN 096549003,P2,P39-S004;P39-S006,SG-039-ENTITY,VERIFIED CURRENT IDENTITY,high,Current identity does not prove proceeds receipt,Title and accounting bridge
+C39-012,No captured record equates Tibetan Cultural Society with Tibet Cultural Centre Limited,U1/A2,P39-S003;P39-S005;P39-S015;P39-S016;P39-S017,SG-039-ENTITY,UNRESOLVED,high,Absence is not proof of different legal person,Primary identity or title record
+C39-013,Tibet report records AUD 1456797 cash flow for the address,P2,P39-S012,SG-039-TIBET,VERIFIED FINANCIAL DISCLOSURE,high,Not necessarily gross consideration,Title and settlement record
+C39-014,The aggregator AUD 1490000 figure differs from the accounting line by AUD 33203,C1,P39-S015;P39-S012,SG-039-CROSSDOMAIN,UNRESOLVED,high,May compare different concepts,Contract and settlement record
+C39-015,The report gain implies AUD 875000 carrying value,P2/H1,P39-S012,SG-039-TIBET,INFERRED,medium,Not separately identified,Asset schedule or valuation
+C39-016,The report contains AUD 201 profit discrepancy and printed 166.937 formatting issue,P2/C1,P39-S012,SG-039-TIBET,VERIFIED CONTRADICTION OR PRESENTATION ISSUE,high,Cause not disclosed,Original workpapers
+C39-017,No captured record connects LFAC to disposal proceeds,U1,P39-S012;P39-S013;P39-S014,SG-039-LFAC,NOT ESTABLISHED,high,No title accounting or settlement bridge,Title and transaction records
+C39-018,No captured record maps Vol 4668 Folio 495 to TP827991,U1,P39-S001;P39-S007;P39-S011,SG-039-TITLE,UNRESOLVED,high,Modern title product not obtained,Historical title and plan instruments

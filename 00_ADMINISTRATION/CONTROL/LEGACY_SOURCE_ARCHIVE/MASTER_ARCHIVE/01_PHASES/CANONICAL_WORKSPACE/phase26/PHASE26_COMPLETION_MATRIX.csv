@@ -1,0 +1,13 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM26-001,Control,Phase 26 starting state and additive boundary,COMPLETE,PHASE26_README.md,Preserve Phases 1-25,No external action or private contact
+CM26-002,Audit,Workspace/source/register audit,COMPLETE,PHASE26_SEARCH_LOG.csv; PHASE26_SOURCE_REGISTER.csv,Append only source-linked results,No legacy evidence overwritten
+CM26-003,Creese,Investigative activity register,COMPLETE_WITH_GAPS,PHASE26_INVESTIGATIVE_ACTIVITY_REGISTER.csv,Obtain underlying affidavits/discovery/FOI work product,Judgment records activity but not results
+CM26-004,Property,Property and financial register,COMPLETE_WITH_GAPS,PHASE26_PROPERTY_FINANCIAL_REGISTER.csv; PROPERTY_AND_FINANCIAL_TIMELINE.md,Obtain certified titles/sale/bank/estate records,No financial discrepancy treated as wrongdoing
+CM26-005,Identity,Identity and alias register,COMPLETE_WITH_GAPS,IDENTITY_AND_ALIAS_REGISTER.md,Obtain discriminating primary identity records,No name-only merge
+CM26-006,Legal,Legal proceedings register,COMPLETE_WITH_GAPS,LEGAL_PROCEEDINGS_REGISTER.md,Retrieve unavailable judgments through approved routes,No holdings inferred from citations or snippets
+CM26-007,Police,Operation Forest comparison,COMPLETE_WITH_GAPS,OPERATION_FOREST_COMPARISON.md,Compare police archive with Creese discovery/FOI records,Unavailable records are not evidence of police failure
+CM26-008,Graph,Machine-readable evidence graph,COMPLETE,PHASE26_EVIDENCE_GRAPH.csv; PHASE26_EVIDENCE_GRAPH.dot,Add edges only with exact locators,Solid/dashed distinction preserved
+CM26-009,Missing documents,Priority missing-document register,COMPLETE,MISSING_DOCUMENTS_REGISTER.md,Use lawful access pathways,No restricted request made
+CM26-010,Plan,Next investigation plan,COMPLETE,NEXT_INVESTIGATION_PLAN.md,Start with Creese work product and title chain,Approval/privacy gates preserved
+CM26-011,Reporting,Investigation update and new leads,COMPLETE_WITH_GAPS,INVESTIGATION_UPDATE.md; NEW_LEADS_REGISTER.md,Reassess after primary retrieval,No predetermined conclusion
+CM26-012,Validation,Structural and integrity validation,COMPLETE,PHASE26_VALIDATION_REPORT.md; PHASE26_HASH_MANIFEST.csv,Rerun if Phase 26 files change,Hash manifest excludes itself

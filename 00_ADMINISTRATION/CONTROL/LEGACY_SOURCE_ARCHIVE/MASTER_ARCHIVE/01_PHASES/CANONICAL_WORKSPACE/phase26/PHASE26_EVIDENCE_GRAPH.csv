@@ -1,0 +1,15 @@
+edge_id,from_node,to_node,relationship_type,edge_style,evidence_classification,status_code,source_ids,exact_locator,limitations
+P26-R-001,E002,P26-PROP-002,"registered proprietor to Olinda transfer context",solid,PROCEDURAL FACT,J5,S014,"Judgment paras 8-9; Volume 10962 Folios 794-795",No finding of intent to defraud or broader control.
+P26-R-002,E002,P26-PROP-003,"registered proprietor to Olinda transfer context",solid,PROCEDURAL FACT,J5,S014,"Judgment paras 8-9; Volume 11229 Folio 763",No finding of intent to defraud or broader control.
+P26-R-003,E026,P26-PROP-002,"remainder/settlement-security property context",solid,PROCEDURAL FACT,J5,S014,"Judgment paras 8, 14-15",Full title and later sale records unavailable.
+P26-R-004,E026,P26-PROP-003,"absolute transferee/property context",solid,PROCEDURAL FACT,J5,S014,"Judgment para 8(b)",Underlying transfer instrument and later history unavailable.
+P26-R-005,E002,P26-PROP-001,"testamentary Belgrave-Ferny Creek reference",dashed,DOCUMENTARY FACT,X,S017,"Will clause 6; G09/G18/G48 guide and OCR",Exact title and relationship to S016 not established.
+P26-R-006,E002,P26-PROP-004,"probate-recorded 2012 asset estimate",dashed,WITNESS EVIDENCE,X,S017,"Howie letter G36-G37; Victoria Grove estimate",Letter does not provide title or independent valuation.
+P26-R-007,E014,P26-PROP-005,"registered proprietor/title proceeding",solid,COURT FINDING,J5,S016,"Judgment title history and 1968 transfer",Proceeding scope does not establish criminal or professional outcome.
+P26-R-008,P25-PROP-001,P26-PROP-005,"possible title relationship",dashed,PROPERTY HYPOTHESIS,X,P25-PROMPT-001;S016,"Different Ferny Creek/Tecoma and Folio references",No plan or instrument bridge; not a confirmed connection.
+P26-R-009,P25-PER-007,P25-LP-001,"unnamed officer affidavit lead",dashed,WITNESS EVIDENCE,U0,P25-PROMPT-001,"Helmer court file 4580 of 2009 lead",Officer identity and affidavit unavailable.
+P26-R-010,E002,P26-ACT-005,"asset investigation documented in civil proceeding",solid,DOCUMENTARY FACT,J5,S014,"Judgment paras 72-74",The activity is established; its results are not.
+P26-R-011,E002,P26-ACT-006,"alias-related asset investigation documented in civil proceeding",dashed,WITNESS EVIDENCE,U0,S014,"Judgment para 73",No alias is named and no unlawful use is established.
+P26-R-012,P26-ACT-003,E011,"possible overlap with police investigation records",dashed,INVESTIGATIVE LEAD,X,S014;S005;S011,"S014 police-record review compared with Operation Forest lead",Records and scope have not been compared.
+P26-R-013,P26-ACT-004,E011,"possible FOI record pathway",dashed,INVESTIGATIVE LEAD,X,S014;P25-PROMPT-001,"S014 numerous FOI applications and Phase 25 acquisition lead",Agencies and results unknown.
+P26-R-014,P25-PROP-004,P26-PROP-002,"possible address/property relationship",dashed,PROPERTY HYPOTHESIS,X,P25-PROMPT-001;S017,"Belgrave-Ferny Creek Road will lead versus Olinda title",No documentary bridge.

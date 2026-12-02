@@ -1,0 +1,8 @@
+test_id,test,inputs,calculation_or_observation,result,evidence_status,source_ids,limitation
+P38-BRIDGE-TEST-001,Sale less gain implies carrying value,1456797 and 581797,1456797 - 581797 = 875000,Arithmetic implication only,INFERRED,P38-S012,Not separately identified in report
+P38-BRIDGE-TEST-002,Opening cash plus operating cash flow,166937 and 1452667,166937 + 1452667 = 1619604,Reconciles reported closing cash,VERIFIED arithmetic,P38-S012,Opening value is printed as 166.937 in one line
+P38-BRIDGE-TEST-003,Land/buildings movement,1100000; 255000; 875000,1100000 + 255000 - 875000 = 480000,Conditional reconciliation,INFERRED/PENDING,P38-S012,Asset identity and valuation are not disclosed
+P38-BRIDGE-TEST-004,Statement versus directors-report profit,832667 and 832466,832667 - 832466 = 201,Confirmed reporting discrepancy,CONTRADICTED,P38-S011;P38-S012,Cause undisclosed
+P38-BRIDGE-TEST-005,Aggregator versus accounting sale figure,1490000 and 1456797,1490000 - 1456797 = 33203,Unexplained observed discrepancy,UNRESOLVED,P38-S006;P38-S012,May compare gross/net or different events
+P38-BRIDGE-TEST-006,LFAC proceeds bridge,LFAC current identity/report versus Tibet disclosure,No shared title; instrument; accounting or settlement identifier found,No bridge established,NOT ESTABLISHED,P38-S012;P38-S013;P38-S014;P38-S015,Absence is not proof of no relationship
+P38-BRIDGE-TEST-007,Entity alias bridge,Tibetan Cultural Society versus Tibet Cultural Centre Limited,No ABN/ACN or primary continuity record captured,Unresolved alias test,UNRESOLVED,P38-S006;P38-S007;P38-S008;P38-S009;P38-S010,Requires incorporation or title record

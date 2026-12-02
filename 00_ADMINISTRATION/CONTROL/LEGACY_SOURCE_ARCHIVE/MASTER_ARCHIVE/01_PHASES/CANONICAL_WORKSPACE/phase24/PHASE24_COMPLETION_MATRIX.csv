@@ -1,0 +1,10 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM24-001,Control,Isolated Phase 24 directory and evidence boundary,COMPLETE,phase24/PHASE24_README.md,Keep Phase 1-23 unchanged,No external action
+CM24-002,Inventory,Local source and filename inventory,COMPLETE,phase24/PHASE24_SEARCH_LOG.csv; phase24/PHASE24_SOURCE_REGISTER.csv,Append only completed local actions,No external action
+CM24-003,Property,Required property lead register entries,COMPLETE,phase24/PHASE24_PROPERTY_LEAD_REGISTER.csv,Update only with source and locator,No unsupported connection
+CM24-004,Title,Separate title history and relationship comparison,COMPLETE_WITH_GAPS,phase24/PHASE24_TITLE_HISTORY_REGISTER.csv; phase24/PHASE24_TITLE_FIRE_PROBATE_COMPARISON.csv,Obtain original title chains and plans,No title request made
+CM24-005,Fire and probate,Fire-date and will comparison,COMPLETE_WITH_GAPS,phase24/PHASE24_FIRE_REGISTER.csv; phase24/PHASE24_TECCOMA_PROPERTY_REPORT.md,Visually verify S017 and retrieve original fire records,No arson or responsibility finding
+CM24-006,Judgments,Seven priority judgment retrieval queue,OPEN,phase24/PHASE24_JUDGMENT_RETRIEVAL_PRIORITY.csv,Obtain complete judgments through approved lawful public pathways,No external request made
+CM24-007,Ownership,Historical Volume 10702 Folio 115 ownership table,OPEN,phase24/PHASE24_TITLE_HISTORY_REGISTER.csv,Obtain title,plan and instrument records,No ownership inferred
+CM24-008,Red team,Alternative explanations and stop conditions,COMPLETE,phase24/PHASE24_RED_TEAM_REVIEW.md,Apply before any connection claim,No criminal inference
+CM24-009,Validation,Phase 24 CSV, provenance and integrity checks,COMPLETE,phase24/PHASE24_VALIDATION_REPORT.md; phase24/PHASE24_HASH_MANIFEST.csv,Regenerate manifest only when Phase 24 files change,Protected baselines untouched

@@ -1,0 +1,6 @@
+observation_id,source_id,observation,classification,interpretive_limit
+P36-D001-01,P36-S001,TP827991 returns Lot 1 PFI 172985973 and Lot 2 PFI 1620587,P2,No title owner or transfer chain
+P36-D001-02,P36-S002,35 Belgrave-Ferny Creek Road returns PFI 209660358 with geometry,P2,Address geometry is not title proof
+P36-D001-03,P36-S003,31 Belgrave-Ferny Creek Road exact query returns zero,P2,Zero result is not historical non-occurrence
+P36-D001-04,P36-S004;P36-S005,1445 and 1447 Mount Dandenong Tourist Road exact queries return zero,P2,Prior volume folio leads remain unresolved
+P36-D001-05,P36-S007;P36-S008,Lot 1 and Lot 2 geometry responses are now both captured,P2,Spatial comparison does not establish title ownership or historical identity

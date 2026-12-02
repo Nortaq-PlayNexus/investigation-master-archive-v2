@@ -1,0 +1,35 @@
+{
+  "generated": "2026-11-15",
+  "checks": {
+    "entity_count": 26,
+    "legal_proceeding_count": 13,
+    "source_count": 16,
+    "claim_count": 15,
+    "allegation_count": 5,
+    "pdr_count": 14,
+    "evidence_gap_count": 10,
+    "duplicate_entities": [],
+    "claims_with_missing_source_ids": [],
+    "missing_local_deliverables": []
+  },
+  "privacy_review": "No confidential adoption/private files accessed. Registers limited to publicly documented identifiers and aggregate/non-graphic descriptions; no non-public survivor identities intentionally added. Manual review recommended before external sharing.",
+  "allegation_fact_separation": "Reports and registers distinguish allegations/testimony/reported outcomes from retrieved court findings. Key unadjudicated matters explicitly marked (e.g. Creese settlement no merits findings; LP003/LP004 reported-unverified).",
+  "remaining_gaps_summary": [
+    "PDR001: outstanding",
+    "PDR002: partially_obtained_text_captured_secondary_host",
+    "PDR003: substantially_obtained_primary_documents",
+    "PDR004: outstanding",
+    "PDR005: outstanding",
+    "PDR006: outstanding",
+    "PDR007: outstanding",
+    "PDR008: outstanding",
+    "PDR009: outstanding",
+    "PDR010: outstanding",
+    "PDR011: outstanding",
+    "PDR012: outstanding",
+    "PDR013: outstanding",
+    "PDR014: outstanding"
+  ],
+  "issues": [],
+  "overall_status": "pass_with_gaps"
+}

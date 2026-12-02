@@ -1,0 +1,41 @@
+{
+  "generated": "2026-11-15",
+  "phase": 4,
+  "summary": {
+    "errors": 0,
+    "warnings": 3,
+    "phase3_warnings_audited": 23,
+    "phase3_warnings_resolved_in_data_or_format": 23
+  },
+  "warning_audit_file": "reports/phase_4_warning_audit.csv",
+  "lead_queue_file": "data/lead_discovery_queue.csv",
+  "issues": [
+    {
+      "severity": "warning",
+      "category": "date_format_unusual",
+      "item": "uit:EV012",
+      "message": "1994 (circa)"
+    },
+    {
+      "severity": "warning",
+      "category": "date_format_unusual",
+      "item": "uit:LP013-STAGE-INVESTIGATION",
+      "message": "c.1990-1994 (reported context)"
+    },
+    {
+      "severity": "warning",
+      "category": "date_format_unusual",
+      "item": "uit:LP013-STAGE-CHARGE",
+      "message": "c.1990-1994 (reported context)"
+    }
+  ],
+  "corrections_log": [
+    {
+      "timestamp": "2026-11-15",
+      "scope": "Phase 4 data integrity and warning audit",
+      "action": "Corrected evidence_gaps.csv column alignment and normalized UIT descriptive stage dates with date_raw preserved. Audited all 23 Phase 3 warnings individually.",
+      "historical_claim_changed": "no",
+      "notes": "Substantive evidentiary gaps/contradictions remain preserved in records."
+    }
+  ]
+}

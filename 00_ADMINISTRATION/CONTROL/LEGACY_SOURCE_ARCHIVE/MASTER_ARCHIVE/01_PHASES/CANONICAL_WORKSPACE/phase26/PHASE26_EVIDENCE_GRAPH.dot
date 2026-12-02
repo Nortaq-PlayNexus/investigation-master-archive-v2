@@ -1,0 +1,39 @@
+digraph Phase26Evidence {
+  rankdir=LR;
+  graph [label="Phase 26 evidence graph", labelloc=t, fontsize=18];
+  node [shape=box, style=rounded];
+
+  E002 [label="Anne Hamilton-Byrne"];
+  E014 [label="Peter Kibby"];
+  E026 [label="Life For All Creatures Ltd"];
+  E011 [label="Operation Forest"];
+  P26_PROP_001 [label="Will: Belgrave-Ferny Creek Road"];
+  P26_PROP_002 [label="1445 Olinda\nVol 10962 Fols 794-795"];
+  P26_PROP_003 [label="1447 Olinda\nVol 11229 Fol 763"];
+  P26_PROP_004 [label="2012 Victoria Grove estimate"];
+  P26_PROP_005 [label="Kibby Ferny Creek\nVol 4668 Fol 495"];
+  P25_PROP_001 [label="Tecoma lead\nVol 10702 Fol 115"];
+  P25_PER_007 [label="Unnamed former officer"];
+  P25_LP_001 [label="Helmer VSC 25\nfile 4580/2009"];
+  P26_ACT_003 [label="Police-record review"];
+  P26_ACT_004 [label="FOI applications"];
+  P26_ACT_005 [label="Asset investigation"];
+  P26_ACT_006 [label="Alias-related asset investigation"];
+
+  E002 -> P26_PROP_002 [label="transfer context", style=solid];
+  E002 -> P26_PROP_003 [label="transfer context", style=solid];
+  E026 -> P26_PROP_002 [label="remainder/security context", style=solid];
+  E026 -> P26_PROP_003 [label="absolute transferee", style=solid];
+  E002 -> P26_PROP_001 [label="will clause 6", style=dashed];
+  E002 -> P26_PROP_004 [label="2012 letter estimate", style=dashed];
+  E014 -> P26_PROP_005 [label="registered proprietor/title case", style=solid];
+  P25_PROP_001 -> P26_PROP_005 [label="possible title relationship", style=dashed];
+  P25_PER_007 -> P25_LP_001 [label="reported affidavit", style=dashed];
+  E002 -> P26_ACT_005 [label="activity recorded in Creese", style=solid];
+  E002 -> P26_ACT_006 [label="alias activity recorded in Creese", style=dashed];
+  P26_ACT_003 -> E011 [label="possible records overlap", style=dashed];
+  P26_ACT_004 -> E011 [label="possible archival/FOI pathway", style=dashed];
+  P25_PROP_001 -> P26_PROP_002 [label="possible address overlap", style=dashed];
+
+  legend [shape=note, label="Solid = proceeding/documentary relationship\nDashed = unverified, prompt-level or unresolved hypothesis"];
+}

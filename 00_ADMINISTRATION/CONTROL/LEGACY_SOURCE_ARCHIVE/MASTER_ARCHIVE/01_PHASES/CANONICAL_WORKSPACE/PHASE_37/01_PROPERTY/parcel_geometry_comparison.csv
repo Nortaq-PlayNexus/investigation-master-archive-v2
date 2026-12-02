@@ -1,0 +1,6 @@
+comparison_id,geometry_a,geometry_b,crs,area_a_m2,area_b_m2,intersection_m2,area_a_covered_by_b,area_b_covered_by_a,iou,relationship,source_ids,limitation
+P37-G001,Address PFI 209660358,Lot 1 PFI 172985973,EPSG:7899,30884.1264816795,29023.3336879769,29023.3336879769,0.9397492173,1.0000000000,0.9397492173,Lot 1 fully contained by address polygon,P36-S006;P36-S007,Spatial comparison is not title proof
+P37-G002,Address PFI 209660358,Lot 2 PFI 1620587,EPSG:7899,30884.1264816795,1860.7927937026,1860.7927937026,0.0602507827,1.0000000000,0.0602507827,Lot 2 fully contained by address polygon,P36-S006;P36-S008,Spatial comparison is not title proof
+P37-G003,Lot 1 PFI 172985973,Lot 2 PFI 1620587,EPSG:7899,29023.3336879769,1860.7927937026,0,0,0,0,No positive-area intersection; shared boundary segment,P36-S007;P36-S008,Zero area does not describe title relationship
+P37-G004,Address PFI 209660358,Lot 1 union Lot 2,EPSG:7899,30884.1264816795,30884.1264816795,30884.1264816795,1,1,1.0000000000,Exact spatial union from captured polygons,P36-S006;P36-S007;P36-S008,Union is a reproducible spatial result only
+P37-G005,Address geometry embedded in P36-R002,Address geometry P36-R006,EPSG:7899,30884.1264816795,30884.1264816795,30884.1264816795,1,1,1.0000000000,Exact duplicate geometry,P36-S002;P36-S006,Duplicate response is not independent evidence

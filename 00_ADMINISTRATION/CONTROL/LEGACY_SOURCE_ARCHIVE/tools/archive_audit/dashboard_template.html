@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="dark">
+<title>Lake Eildon Archive Atlas</title>
+<style>
+:root {
+  color-scheme: dark;
+  --ink: #e9eee9;
+  --muted: #91a09a;
+  --faint: #66736e;
+  --bg: #0d1114;
+  --bg-deep: #090c0e;
+  --panel: #151b1e;
+  --panel-raised: #1b2427;
+  --panel-soft: #11181b;
+  --line: #2d3a3b;
+  --line-soft: #243033;
+  --gold: #d7a75c;
+  --gold-bright: #f2d29b;
+  --mint: #93c6aa;
+  --blue: #92bbd9;
+  --orange: #e0a66c;
+  --red: #df8e82;
+  --violet: #b7a3d8;
+  --shadow: 0 18px 60px rgba(0, 0, 0, .22);
+  --radius: 5px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 82% -10%, rgba(43, 75, 69, .42), transparent 34rem),
+    radial-gradient(circle at 3% 42%, rgba(41, 54, 79, .18), transparent 28rem),
+    linear-gradient(180deg, var(--bg-deep), var(--bg));
+  color: var(--ink);
+  font: 14px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body::before {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  opacity: .16;
+  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: linear-gradient(to bottom, black, transparent 75%);
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover, a:focus-visible { color: var(--gold-bright); text-decoration: underline; }
+button, input, select { font: inherit; }
+button, select, input {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #0f1517;
+  color: var(--ink);
+}
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible, canvas:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.skip-link { position: absolute; left: -9999px; top: 8px; z-index: 20; padding: 8px 12px; background: var(--gold); color: #1b1710; }
+.skip-link:focus { left: 8px; }
+.shell { width: min(1660px, 100%); margin: 0 auto; padding: 30px 28px 60px; }
+.topbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; padding-bottom: 25px; border-bottom: 1px solid var(--line); }
+.eyebrow, .section-kicker { color: var(--gold); font-size: 10px; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }
+.eyebrow { margin-bottom: 8px; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { margin-bottom: 8px; font: 700 clamp(34px, 5vw, 66px)/.96 Georgia, serif; letter-spacing: -.045em; }
+h1 em { color: var(--gold-bright); font-style: normal; }
+h2 { margin-bottom: 6px; font: 700 23px/1.1 Georgia, serif; letter-spacing: -.02em; }
+h3 { margin-bottom: 6px; font-size: 15px; }
+.subtitle { max-width: 780px; margin-bottom: 0; color: var(--muted); font-size: 15px; }
+.top-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 7px; min-width: 245px; }
+.badge, .pill, .token { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 8px; white-space: nowrap; font-size: 10px; letter-spacing: .07em; text-transform: uppercase; }
+.badge { border-color: #7e653d; background: #231d15; color: var(--gold-bright); font-weight: 800; }
+.badge.muted { border-color: #42544e; background: #101816; color: var(--mint); }
+.button { padding: 8px 10px; color: var(--muted); }
+.button:hover, .button.active { border-color: var(--gold); color: var(--gold-bright); }
+.notice { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; margin: 19px 0 15px; padding: 13px 15px; border: 1px solid #584832; background: linear-gradient(110deg, rgba(66, 50, 27, .65), rgba(24, 28, 27, .9)); }
+.notice-mark { display: grid; place-items: center; width: 31px; height: 31px; border: 1px solid #9b7946; border-radius: 50%; color: var(--gold-bright); font-weight: 800; }
+.notice strong { display: block; color: var(--gold-bright); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.notice p { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
+.notice a { color: var(--gold-bright); font-size: 12px; white-space: nowrap; }
+.reconciliation-strip { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 16px; align-items: center; margin: 0 0 15px; padding: 13px 15px; border: 1px solid #38524b; background: linear-gradient(110deg, rgba(25, 50, 43, .64), rgba(18, 27, 27, .92)); }
+.reconciliation-strip strong { display: block; margin-top: 4px; color: var(--mint); font-size: 14px; }
+.reconciliation-strip p { margin: 3px 0 0; color: var(--muted); font-size: 11px; }
+.reconciliation-strip > a { color: var(--gold-bright); font-size: 12px; white-space: nowrap; }
+.reconciliation-meta { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.reconciliation-meta span { min-width: 78px; padding: 6px 8px; border: 1px solid var(--line-soft); background: rgba(8, 15, 16, .55); text-align: center; }
+.reconciliation-meta b, .reconciliation-meta small { display: block; }
+.reconciliation-meta b { color: var(--gold-bright); font: 700 16px/1 Georgia, serif; }
+.reconciliation-meta small { margin-top: 3px; color: var(--faint); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+.metrics { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 9px; margin: 0 0 15px; }
+.metric, .panel { border: 1px solid var(--line); background: linear-gradient(145deg, rgba(25, 33, 36, .96), rgba(16, 21, 23, .97)); box-shadow: var(--shadow); }
+.metric { min-height: 91px; padding: 14px 13px; }
+.metric b { display: block; color: var(--gold-bright); font: 700 24px/1 Georgia, serif; }
+.metric span { display: block; margin-top: 7px; color: var(--muted); font-size: 11px; line-height: 1.2; }
+.panel { padding: 19px; }
+.section-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 15px; }
+.section-head p { max-width: 700px; margin: 5px 0 0; color: var(--muted); font-size: 12px; }
+.section-head .section-kicker { margin-bottom: 7px; }
+.stamp { color: var(--faint); font-size: 11px; text-align: right; }
+.two-col { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(320px, .55fr); gap: 15px; align-items: start; }
+.status-list { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.status-list li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line-soft); color: var(--muted); font-size: 12px; }
+.status-list li:last-child { border-bottom: 0; }
+.status-list b { color: var(--ink); font-weight: 600; text-align: right; }
+.status-pass { color: var(--mint) !important; }
+.status-warn { color: var(--orange) !important; }
+.status-fail { color: var(--red) !important; }
+.validation-detail { display: grid; gap: 5px; margin-top: 12px; padding-top: 11px; border-top: 1px solid var(--line-soft); }
+.validation-detail div { display: grid; grid-template-columns: minmax(125px, .55fr) minmax(0, 1fr); gap: 8px; color: var(--muted); font-size: 10px; }
+.validation-detail b { font-weight: 700; }
+.lanes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; }
+.lane { min-height: 140px; padding: 13px; border: 1px solid var(--line-soft); background: rgba(13, 19, 21, .72); }
+.lane-index { color: var(--gold); font: 700 22px Georgia, serif; }
+.lane h3 { margin: 7px 0 4px; }
+.lane p { min-height: 38px; margin-bottom: 11px; color: var(--muted); font-size: 11px; }
+.lane a { display: block; padding: 4px 0; border-top: 1px solid var(--line-soft); font-size: 11px; }
+.map-panel { margin-top: 15px; }
+.map-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(280px, .55fr); gap: 14px; }
+.map-stage { position: relative; overflow: hidden; min-height: 530px; border: 1px solid #34474a; background: radial-gradient(circle at 52% 46%, rgba(40, 73, 69, .34), transparent 38%), #0b1113; }
+.map-stage::after { position: absolute; inset: 0; pointer-events: none; content: ""; border: 1px solid rgba(215, 167, 92, .09); box-shadow: inset 0 0 90px rgba(0,0,0,.55); }
+#network-canvas { display: block; width: 100%; height: 530px; cursor: grab; }
+#network-canvas:active { cursor: grabbing; }
+.map-toolbar { position: absolute; top: 12px; left: 12px; right: 12px; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.map-toolbar .select { min-width: 190px; padding: 7px 8px; }
+.map-hint { position: absolute; right: 13px; bottom: 11px; z-index: 2; padding: 4px 7px; border: 1px solid var(--line-soft); background: rgba(7, 12, 13, .76); color: var(--muted); font-size: 10px; }
+.map-readout { display: flex; gap: 8px; align-items: center; margin-top: 8px; color: var(--faint); font-size: 11px; }
+.inspector { min-height: 530px; padding: 16px; border: 1px solid var(--line-soft); background: rgba(12, 18, 20, .8); }
+.inspector.empty { display: grid; align-content: center; color: var(--muted); }
+.inspector-title { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.inspector-title h3 { color: var(--gold-bright); font: 700 22px/1.05 Georgia, serif; }
+.detail-list { display: grid; gap: 8px; margin: 16px 0 0; }
+.detail-list div { padding-bottom: 8px; border-bottom: 1px solid var(--line-soft); }
+.detail-list dt { color: var(--faint); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+.detail-list dd { margin: 2px 0 0; color: var(--ink); font-size: 12px; overflow-wrap: anywhere; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 15px; margin-top: 10px; color: var(--muted); font-size: 11px; }
+.legend span::before { display: inline-block; width: 8px; height: 8px; margin-right: 5px; border-radius: 50%; content: ""; background: var(--blue); }
+.legend .person::before { background: var(--gold); }
+.legend .organisation::before { background: var(--mint); }
+.legend .site::before { background: var(--orange); }
+.legend .institution::before { background: var(--violet); }
+.legend .other::before { background: var(--blue); }
+.phase-panel { margin-top: 15px; }
+.phase-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; }
+.phase-card { width: 100%; min-height: 89px; padding: 10px; border: 1px solid var(--line-soft); background: #11181a; color: var(--ink); text-align: left; }
+.phase-card:hover, .phase-card.active { border-color: var(--gold); background: #1b201d; }
+.phase-card strong { color: var(--gold-bright); font-size: 12px; }
+.phase-card small { display: block; min-height: 31px; margin-top: 4px; color: var(--muted); font-size: 10px; line-height: 1.35; }
+.bar { height: 4px; margin-top: 8px; background: #263234; }
+.bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--mint)); }
+.data-panel { margin-top: 15px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.tab { padding: 7px 10px; color: var(--muted); }
+.tab.active { border-color: var(--gold); background: #231e16; color: var(--gold-bright); }
+.controls { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-bottom: 10px; }
+.controls input, .controls select { min-height: 35px; padding: 7px 9px; }
+.controls input { flex: 1 1 260px; min-width: 180px; }
+.controls select { min-width: 150px; }
+.table-wrap { overflow: auto; max-height: 630px; border: 1px solid var(--line-soft); }
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th { position: sticky; top: 0; z-index: 1; background: #202a2d; color: #c7d0cb; font-size: 10px; letter-spacing: .08em; text-align: left; text-transform: uppercase; }
+th, td { padding: 9px 10px; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+td { color: var(--muted); }
+td strong, td .primary { color: var(--ink); }
+td.file { min-width: 230px; color: var(--gold-bright); overflow-wrap: anywhere; }
+td.path { max-width: 360px; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 10px; }
+td.long { min-width: 280px; max-width: 570px; color: var(--ink); line-height: 1.45; }
+.record-button, .token { border: 0; background: transparent; color: var(--blue); }
+.record-button { padding: 0; text-align: left; }
+.record-button:hover, .token:hover { color: var(--gold-bright); text-decoration: underline; }
+.token { display: inline-flex; margin: 1px 3px 1px 0; padding: 1px 5px; border: 1px solid #3b5660; border-radius: 3px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 10px; text-transform: none; }
+.pill { border-color: #496556; color: var(--mint); }
+.pill.warn { border-color: #75583b; color: var(--orange); }
+.pill.blue { border-color: #405b70; color: var(--blue); }
+.pill.red { border-color: #724641; color: var(--red); }
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; color: var(--muted); font-size: 11px; }
+.pager-actions { display: flex; gap: 6px; }
+.pager button { padding: 6px 9px; }
+.pager button:disabled { cursor: not-allowed; opacity: .35; }
+.record-inspector { display: none; margin-top: 12px; padding: 14px; border: 1px solid #42574f; background: rgba(21, 36, 30, .38); }
+.record-inspector.open { display: block; }
+.record-inspector h3 { color: var(--gold-bright); }
+.record-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.record-grid div { min-width: 0; }
+.record-grid small { display: block; color: var(--faint); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+.record-grid span { display: block; margin-top: 2px; color: var(--ink); font-size: 12px; overflow-wrap: anywhere; }
+.timeline { display: grid; gap: 8px; }
+.event { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 15px; padding: 13px 0; border-bottom: 1px solid var(--line-soft); }
+.event:last-child { border-bottom: 0; }
+.event-date { color: var(--gold-bright); font: 700 17px Georgia, serif; }
+.event-date small { display: block; margin-top: 4px; color: var(--faint); font: 10px ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.event h3 { margin-bottom: 4px; color: var(--ink); }
+.event p { margin-bottom: 7px; color: var(--muted); font-size: 12px; }
+.event-meta { display: flex; flex-wrap: wrap; gap: 5px; color: var(--faint); font-size: 11px; }
+.dataset-grid { display: grid; gap: 8px; }
+.dataset-card { border: 1px solid var(--line-soft); background: rgba(12, 18, 20, .72); }
+.dataset-card summary { padding: 11px 12px; cursor: pointer; color: var(--gold-bright); font-size: 12px; }
+.dataset-card summary:hover { background: rgba(35, 47, 49, .45); }
+.dataset-card summary span { float: right; color: var(--muted); font-size: 10px; }
+.dataset-card .table-wrap { margin: 0 10px 10px; max-height: 390px; }
+.dataset-card .note { margin: 0 12px 10px; }
+.dataset-table { min-width: 760px; }
+.link-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: 16px; }
+.link-list { display: grid; gap: 6px; }
+.link-card { display: flex; justify-content: space-between; gap: 14px; padding: 9px 10px; border: 1px solid var(--line-soft); background: rgba(12, 18, 20, .72); }
+.link-card strong { display: block; color: var(--ink); font-size: 12px; }
+.link-card small { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; }
+.link-card::after { content: "open"; align-self: center; color: var(--gold); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+.stack { display: grid; gap: 7px; }
+.stack-row { padding: 8px 0; border-bottom: 1px solid var(--line-soft); }
+.stack-row strong { color: var(--gold-bright); font-size: 12px; }
+.stack-row span { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+.empty { padding: 28px; color: var(--muted); text-align: center; }
+.mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 10px; }
+.note, .muted { color: var(--muted); font-size: 12px; }
+footer { margin-top: 17px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--faint); font-size: 11px; }
+@media (max-width: 1250px) { .metrics { grid-template-columns: repeat(5, minmax(0, 1fr)); } .phase-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 1020px) { .topbar, .two-col, .map-layout, .link-grid, .reconciliation-strip { display: block; } .top-actions { justify-content: flex-start; margin-top: 18px; } .status-panel { margin-top: 15px; } .map-layout > * + * { margin-top: 14px; } .inspector { min-height: 0; } .lanes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .phase-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .reconciliation-meta { justify-content: flex-start; margin: 12px 0; } .stack { margin-top: 18px; } }
+@media (max-width: 680px) { .shell { padding: 22px 13px 45px; } h1 { font-size: 39px; } .notice { grid-template-columns: auto 1fr; } .notice a { grid-column: 2; } .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lanes, .phase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panel { padding: 14px; } .map-stage, #network-canvas { min-height: 410px; height: 410px; } .event { grid-template-columns: 1fr; gap: 5px; } .record-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stamp { text-align: left; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to archive navigator</a>
+<div class="shell">
+  <header class="topbar">
+    <div>
+      <div class="eyebrow">Private preservation archive / offline atlas</div>
+      <h1>Lake Eildon <em>Archive Atlas</em></h1>
+      <p class="subtitle">A working surface for the preserved Lake Eildon / The Family investigation: orient first, inspect provenance, move through phases, then follow claims, entities, relationships and chronology back to the source files.</p>
+    </div>
+    <div class="top-actions">
+      <span class="badge">READ-ONLY VIEW</span>
+      <span class="badge muted">No network</span>
+      <button class="button" id="reset-view" type="button">Reset view</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="notice" aria-label="Archive handling notice">
+      <div class="notice-mark" aria-hidden="true">!</div>
+      <div><strong>Preservation boundary</strong><p>This interface is a navigation layer, not a new finding layer. Original workspaces remain untouched. Sensitive material, uncertain allegations and source-only containers remain private and explicitly marked.</p></div>
+      <a href="../06_SECURITY/SECURITY_AND_PRIVACY.md">Read handling controls</a>
+    </section>
+
+    <section class="reconciliation-strip" aria-label="Cross-workspace reconciliation status">
+      <div><div class="section-kicker">19 November 2026 / reconciliation</div><strong>Cross-workspace recovery indexed</strong><p>The manifest and bounded audit reports are available without changing the underlying source workspaces.</p></div>
+      <div class="reconciliation-meta" id="reconciliation-meta" aria-live="polite"></div>
+      <a href="../04_REPORTS/FINAL_STATUS.md">Open final status</a>
+    </section>
+
+    <section class="metrics" id="metrics" aria-label="Archive metrics"></section>
+
+    <section class="two-col">
+      <section class="panel" aria-labelledby="start-heading">
+        <div class="section-head"><div><div class="section-kicker">01 / orient</div><h2 id="start-heading">Start with the archive lanes</h2><p>Use the shortest path for the task in front of you. Every lane ends at an underlying local record.</p></div><div class="stamp">Generated<br><span id="generated"></span></div></div>
+        <div class="lanes" id="lanes"></div>
+      </section>
+      <aside class="panel status-panel" aria-labelledby="status-heading">
+         <div class="section-head"><div><div class="section-kicker">02 / control</div><h2 id="status-heading">Integrity state</h2></div></div>
+         <ul class="status-list" id="status-list"></ul>
+         <div class="validation-detail" id="validation-detail" aria-label="Validation gate details"></div>
+       </aside>
+    </section>
+
+    <section class="panel map-panel" id="map-section" aria-labelledby="map-heading">
+      <div class="section-head"><div><div class="section-kicker">03 / semantic topology</div><h2 id="map-heading">Entity and relationship map</h2><p>Perspective view of the inherited entity and relationship registers. It is a visual index of recorded relationships, not an inference engine or a proof graph.</p></div><div class="stamp" id="graph-count"></div></div>
+      <div class="map-layout">
+        <div>
+          <div class="map-stage">
+            <div class="map-toolbar">
+              <select class="select" id="entity-focus" aria-label="Focus an entity"><option value="">Focus an entity</option></select>
+              <button class="button active" id="toggle-orbit" type="button">Pause orbit</button>
+              <button class="button" id="reset-map" type="button">Reset map</button>
+            </div>
+            <canvas id="network-canvas" tabindex="0" aria-label="Interactive three-dimensional entity relationship map"></canvas>
+            <div class="map-hint">Drag to orbit / wheel to zoom / click a node</div>
+          </div>
+          <div class="map-readout"><span class="pill blue">Canvas perspective</span><span>Dependency-free local renderer. No remote model, CDN or telemetry.</span></div>
+          <div class="legend" aria-label="Entity type legend"><span class="person">Person</span><span class="organisation">Organisation</span><span class="site">Site</span><span class="institution">Institution</span><span class="other">Other</span></div>
+        </div>
+        <aside class="inspector empty" id="entity-inspector" aria-live="polite">Select a node to inspect its registered identity, status, uncertainty flags and linked relationship rows.</aside>
+      </div>
+    </section>
+
+    <section class="panel phase-panel" id="phase-section" aria-labelledby="phase-heading">
+      <div class="section-head"><div><div class="section-kicker">04 / coverage</div><h2 id="phase-heading">Phase coverage</h2><p>Cards are filters into the source register. The synthetic UNASSIGNED card keeps records without a phase discoverable; a phase with no migrated rows is a review prompt, not proof of absence.</p></div></div>
+      <div class="phase-grid" id="phase-grid"></div>
+    </section>
+
+    <section class="panel data-panel" id="semantic-section" aria-labelledby="semantic-heading">
+      <div class="section-head"><div><div class="section-kicker">05 / meaning layer</div><h2 id="semantic-heading">Semantic registers</h2><p>Search the inherited entity, claim, allegation and relationship ledgers. Source IDs remain the bridge back to the file-level register.</p></div></div>
+      <div class="tabs" role="tablist" aria-label="Semantic registers">
+        <button class="tab active" data-semantic-tab="entities" role="tab" aria-selected="true" type="button">Entities</button>
+        <button class="tab" data-semantic-tab="claims" role="tab" aria-selected="false" type="button">Claims</button>
+         <button class="tab" data-semantic-tab="allegations" role="tab" aria-selected="false" type="button">Allegations</button>
+         <button class="tab" data-semantic-tab="relationships" role="tab" aria-selected="false" type="button">Relationships</button>
+         <button class="tab" data-semantic-tab="legacyEvidence" role="tab" aria-selected="false" type="button">Legacy sources</button>
+      </div>
+      <div class="controls"><input id="semantic-query" type="search" placeholder="Search the current register" aria-label="Search semantic register"><button class="button" id="clear-semantic" type="button">Clear</button></div>
+      <p class="note" id="semantic-note" aria-live="polite"></p>
+      <div class="table-wrap"><table><thead id="semantic-head"></thead><tbody id="semantic-body"></tbody></table></div>
+       <div class="pager" id="semantic-pager"></div>
+     </section>
+
+    <section class="panel data-panel" id="phase40-section" aria-labelledby="phase40-heading">
+      <div class="section-head"><div><div class="section-kicker">06 / current workstream</div><h2 id="phase40-heading">Phase 40 registers</h2><p>Current Phase 40 and Phase 41 CSV registers are embedded as browsable tables. Their local CSV files remain authoritative and the evidence boundary remains unchanged.</p></div><div class="stamp"><span id="phase40-count"></span></div></div>
+      <div class="controls"><input id="phase40-query" type="search" placeholder="Search current Phase 40 datasets" aria-label="Search Phase 40 datasets"><button class="button" id="clear-phase40" type="button">Clear</button></div>
+      <p class="note" id="phase40-note" aria-live="polite"></p>
+      <div class="dataset-grid" id="phase40-list"></div>
+    </section>
+
+    <section class="panel data-panel" id="source-section" aria-labelledby="source-heading">
+      <div class="section-head"><div><div class="section-kicker">07 / provenance</div><h2 id="source-heading">Source register</h2><p>All migrated and source-only records are searchable here. Open preserved copies only after reviewing their status and provenance class.</p></div></div>
+      <div class="controls">
+        <input id="source-query" type="search" placeholder="Search ID, file, original path, hash or note" aria-label="Search source register">
+        <select id="source-type" aria-label="Filter by source type"><option value="">All source types</option></select>
+        <select id="source-phase" aria-label="Filter by phase"><option value="">All phases</option></select>
+        <select id="source-status" aria-label="Filter by migration status"><option value="">All states</option></select>
+        <button class="button" id="clear-source" type="button">Clear</button>
+      </div>
+      <p class="note" id="source-note" aria-live="polite"></p>
+      <div class="table-wrap"><table><thead><tr><th>ID</th><th>File / evidence</th><th>Phase</th><th>Type</th><th>State</th><th>Original path</th></tr></thead><tbody id="source-body"></tbody></table></div>
+      <div class="pager" id="source-pager"></div>
+      <div class="record-inspector" id="source-inspector" aria-live="polite"></div>
+    </section>
+
+    <section class="panel data-panel" id="timeline-section" aria-labelledby="timeline-heading">
+      <div class="section-head"><div><div class="section-kicker">08 / chronology</div><h2 id="timeline-heading">Timeline register</h2><p>Events retain their inherited date precision, status basis and source IDs. Search is deliberately text-first because chronology remains subject to verification.</p></div></div>
+      <div class="controls"><input id="timeline-query" type="search" placeholder="Search date, event, place, actor or source" aria-label="Search timeline"><button class="button" id="clear-timeline" type="button">Clear</button></div>
+      <p class="note" id="timeline-note" aria-live="polite"></p>
+      <div class="timeline" id="timeline-list"></div>
+    </section>
+
+    <section class="panel data-panel" id="audit-section" aria-labelledby="audit-heading">
+      <div class="section-head"><div><div class="section-kicker">09 / triage</div><h2 id="audit-heading">Duplicate and exclusion queues</h2><p>Exact duplicates are preserved, not deleted. Exclusions are first-pass review items with source paths and next actions.</p></div></div>
+      <div class="tabs" role="tablist" aria-label="Audit registers"><button class="tab active" data-audit-tab="duplicates" type="button">Duplicate occurrences</button><button class="tab" data-audit-tab="exclusions" type="button">Exclusion queue</button></div>
+      <div class="controls"><input id="audit-query" type="search" placeholder="Search the current audit register" aria-label="Search audit register"><button class="button" id="clear-audit" type="button">Clear</button></div>
+      <p class="note" id="audit-note" aria-live="polite"></p>
+      <div class="table-wrap"><table><thead id="audit-head"></thead><tbody id="audit-body"></tbody></table></div>
+      <div class="pager" id="audit-pager"></div>
+    </section>
+
+    <section class="panel data-panel" id="links-section" aria-labelledby="links-heading">
+      <div class="section-head"><div><div class="section-kicker">10 / handoff</div><h2 id="links-heading">Archive links and local stack</h2><p>The interface is intentionally self-contained. The underlying Markdown, CSV, JSON and preserved files remain the authoritative working materials.</p></div></div>
+      <div class="link-grid"><div class="link-list" id="archive-links"></div><div><div class="section-kicker">Rendering stack</div><div class="stack" id="stack-list"></div></div></div>
+    </section>
+  </main>
+
+  <footer>Embedded archive data is generated from the local registers. This page makes no network requests, creates no new factual findings and does not replace the source files, migration manifest, security controls or validation records.</footer>
+</div>
+
+<script id="archive-data" type="application/json">__ARCHIVE_DATA__</script>
+<script>
+const data = JSON.parse(document.getElementById('archive-data').textContent);
+const state = {
+  sourcePage: 0,
+  sourcePageSize: 50,
+  sourceQuery: '',
+  sourceType: '',
+  sourcePhase: '',
+  sourceStatus: '',
+  sourceToken: '',
+  selectedSource: '',
+  semanticTab: 'entities',
+  semanticPage: 0,
+  semanticQuery: '',
+  semanticPageSize: 24,
+  phase40Query: '',
+  timelineQuery: '',
+  auditTab: 'duplicates',
+  auditPage: 0,
+  auditQuery: '',
+  auditPageSize: 30
+};
+const fmt = value => new Intl.NumberFormat().format(Number(value || 0));
+const bytes = value => {
+  let n = Number(value || 0);
+  const units = ['B', 'KB', 'MB', 'GB'];
+  let i = 0;
+  while (n >= 1024 && i < units.length - 1) { n /= 1024; i += 1; }
+  return `${n.toFixed(i ? 1 : 0)} ${units[i]}`;
+};
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
+const text = value => String(value ?? '').trim();
+const splitIds = value => text(value).split(/[;,]/).map(item => item.trim()).filter(Boolean);
+const pill = (value, className = '') => `<span class="pill ${className}">${esc(value || 'unrecorded')}</span>`;
+const sourceTokens = value => splitIds(value).map(id => `<button class="token" data-source-token="${esc(id)}" type="button">${esc(id)}</button>`).join(' ') || '<span class="muted">None recorded</span>';
+const linkFor = path => path ? esc(path) : '';
+const sourceById = new Map((data.sources || []).map(source => [source.id, source]));
+const entityById = new Map((data.entities || []).map(entity => [entity.entity_id, entity]));
+const entityName = id => entityById.get(id)?.name || id || 'unrecorded';
+const sourceMatchesToken = (source, token) => {
+  const normalized = text(token).toUpperCase();
+  const legacyIds = Array.isArray(source.legacyIds) ? source.legacyIds : [source.legacyIds];
+  return text(source.id).toUpperCase() === normalized || legacyIds.some(id => text(id).toUpperCase() === normalized);
+};
+
+function renderMetrics() {
+  const metricRows = [
+    ['discoveryRows', 'Discovery rows'],
+    ['sources', 'Migration records'],
+    ['verified', 'Hash-verified copies'],
+    ['unassignedSources', 'Unassigned records'],
+    ['phase40Rows', 'Current Phase 40 rows'],
+    ['entities', 'Registered entities'],
+    ['claims', 'Claim ledger rows'],
+    ['timeline', 'Timeline events'],
+    ['duplicateGroups', 'Duplicate groups'],
+    ['exclusions', 'Review queue']
+  ];
+  document.getElementById('metrics').innerHTML = metricRows.map(([key, label]) => `<div class="metric"><b>${fmt(data.metrics[key])}</b><span>${esc(label)}</span></div>`).join('');
+  document.getElementById('generated').textContent = new Date(data.generated).toLocaleString();
+}
+
+function renderReconciliation() {
+  const metrics = data.metrics || {};
+  const rows = [
+    ['recoveryRows', 'Recovery rows'],
+    ['recoveryWorkspaces', 'Workspaces'],
+    ['recoveryPlaceholders', 'Placeholders'],
+    ['recoveryPendingHashes', 'Pending hashes']
+  ];
+  document.getElementById('reconciliation-meta').innerHTML = rows.map(([key, label]) => `<span><b>${fmt(metrics[key])}</b><small>${esc(label)}</small></span>`).join('');
+}
+
+function renderLanes() {
+  const lanes = [
+    { index: 'A', title: 'Orient', copy: 'Confirm what was selected, preserved and deliberately left source-only.', links: [['Executive summary', '../04_REPORTS/EXECUTIVE_SUMMARY.md'], ['Canonical decision', '../11_ARCHIVE_MIGRATION/CANONICAL_WORKSPACE_DECISION.md']] },
+    { index: 'B', title: 'Verify', copy: 'Move from a claim or allegation to the source IDs and uncertainty status.', links: [['Claims register', '#semantic-section'], ['Validation summary', '../07_VALIDATION/VALIDATION_SUMMARY.md']] },
+    { index: 'C', title: 'Browse', copy: 'Use phases, the 3D topology, chronology or the complete file-level register.', links: [['Phase coverage', '#phase-section'], ['Source register', '#source-section']] },
+    { index: 'D', title: 'Handoff', copy: 'Review unresolved records, exclusions and the next evidence-acquisition plan.', links: [['Final reconciliation status', '../04_REPORTS/FINAL_STATUS.md'], ['Next priorities', '../04_REPORTS/NEXT_INVESTIGATION_PRIORITIES.md']] }
+  ];
+  document.getElementById('lanes').innerHTML = lanes.map(lane => `<article class="lane"><div class="lane-index">${lane.index}</div><h3>${esc(lane.title)}</h3><p>${esc(lane.copy)}</p>${lane.links.map(([label, href]) => `<a href="${linkFor(href)}">${esc(label)}</a>`).join('')}</article>`).join('');
+}
+
+function renderStatus() {
+  const validation = data.validation || [];
+  const overall = data.metrics.validationOverall || 'PASS_WITH_WARNINGS';
+  const overallClass = overall === 'FAIL' ? 'status-fail' : overall === 'PASS_WITH_WARNINGS' ? 'status-warn' : 'status-pass';
+  const rows = [
+    ['Overall', overall, overallClass],
+    ['Copied and verified', `${fmt(data.metrics.verified)} / ${fmt(data.metrics.manifestRows)}`, 'status-pass'],
+    ['Source-only containers', fmt(data.metrics.sourceOnly), 'status-warn'],
+    ['External candidates', fmt(data.metrics.external), 'status-warn'],
+    ['Known discovery warning', data.metrics.hashWarnings === 1 ? '1 locked database' : `${fmt(data.metrics.hashWarnings)} recorded`, 'status-warn'],
+    ['Dashboard gates', validation.filter(row => row.status === 'PASS').length + ' pass / ' + validation.filter(row => row.status === 'WARN').length + ' warn / ' + validation.filter(row => row.status === 'FAIL').length + ' fail', validation.some(row => row.status === 'FAIL') ? 'status-fail' : 'status-pass']
+  ];
+  document.getElementById('status-list').innerHTML = rows.map(([label, value, className]) => `<li><span>${esc(label)}</span><b class="${className}">${esc(value)}</b></li>`).join('');
+  document.getElementById('validation-detail').innerHTML = validation.length ? validation.map(row => {
+    const className = row.status === 'FAIL' ? 'status-fail' : row.status === 'WARN' ? 'status-warn' : 'status-pass';
+    return `<div><b class="${className}">${esc(row.gate)}</b><span>${esc(row.detail || row.status)}</span></div>`;
+  }).join('') : '<div><span>No validation rows embedded.</span></div>';
+}
+
+function renderPhases() {
+  const max = Math.max(...data.phases.map(phase => Number(phase.total || Number(phase.canonical) + Number(phase.snapshots) + Number(phase.external) + Number(phase.sourceOnly || 0))), 1);
+  document.getElementById('phase-grid').innerHTML = data.phases.map(phase => {
+    const total = Number(phase.total || Number(phase.canonical) + Number(phase.snapshots) + Number(phase.external) + Number(phase.sourceOnly || 0));
+    const active = state.sourcePhase === phase.phase ? ' active' : '';
+    const width = Math.max(2, Math.round(total / max * 100));
+    return `<button class="phase-card${active}" data-phase="${esc(phase.phase)}" type="button"><strong>${esc(phase.phase)}</strong><small>${esc(phase.status)} / ${fmt(total)} records</small><div class="bar"><i style="width:${width}%"></i></div></button>`;
+  }).join('');
+  document.querySelectorAll('[data-phase]').forEach(button => button.addEventListener('click', () => {
+    state.sourcePhase = state.sourcePhase === button.dataset.phase ? '' : button.dataset.phase;
+    state.sourcePage = 0;
+    document.getElementById('source-phase').value = state.sourcePhase;
+    renderPhases();
+    renderSources();
+    document.getElementById('source-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
+}
+
+function entityColor(kind) {
+  const value = text(kind).toLowerCase();
+  if (value.includes('person')) return '#d7a75c';
+  if (value.includes('organisation') || value.includes('organization')) return '#93c6aa';
+  if (value.includes('site') || value.includes('property') || value.includes('location')) return '#e0a66c';
+  if (value.includes('institution')) return '#b7a3d8';
+  return '#92bbd9';
+}
+
+const canvas = document.getElementById('network-canvas');
+const context = canvas.getContext('2d');
+const graphNodes = (data.graph?.nodes || []).map((node, index, all) => {
+  const ratio = (index + .5) / Math.max(all.length, 1);
+  const y = 1 - ratio * 2;
+  const radius = Math.sqrt(Math.max(0, 1 - y * y));
+  const theta = Math.PI * (1 + Math.sqrt(5)) * index;
+  return { ...node, x: radius * Math.cos(theta), y, z: radius * Math.sin(theta), baseX: radius * Math.cos(theta), baseY: y, baseZ: radius * Math.sin(theta) };
+});
+const graphEdges = (data.graph?.edges || []).filter(edge => graphNodes.some(node => node.id === edge.from) && graphNodes.some(node => node.id === edge.to));
+let graphRotation = { x: -.18, y: .42 };
+let graphZoom = 1;
+let graphOrbit = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let graphPointer = null;
+let graphProjected = [];
+let graphSelected = '';
+
+function projectNode(node, width, height) {
+  const cosY = Math.cos(graphRotation.y), sinY = Math.sin(graphRotation.y);
+  const cosX = Math.cos(graphRotation.x), sinX = Math.sin(graphRotation.x);
+  const x1 = node.x * cosY - node.z * sinY;
+  const z1 = node.x * sinY + node.z * cosY;
+  const y1 = node.y * cosX - z1 * sinX;
+  const z2 = node.y * sinX + z1 * cosX;
+  const perspective = 1 / (2.65 - z2 * .7);
+  const scale = Math.min(width, height) * .66 * graphZoom;
+  return { ...node, px: width / 2 + x1 * scale * perspective, py: height / 2 + y1 * scale * perspective, depth: z2, radius: Math.max(3.5, 7.5 * perspective) };
+}
+
+function renderGraph() {
+  const rect = canvas.getBoundingClientRect();
+  const ratio = window.devicePixelRatio || 1;
+  const width = Math.max(260, rect.width);
+  const height = Math.max(260, rect.height);
+  if (canvas.width !== Math.round(width * ratio) || canvas.height !== Math.round(height * ratio)) { canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio); }
+  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  context.clearRect(0, 0, width, height);
+  context.fillStyle = 'rgba(6, 12, 14, .22)';
+  context.fillRect(0, 0, width, height);
+  graphProjected = graphNodes.map(node => projectNode(node, width, height));
+  const lookup = new Map(graphProjected.map(node => [node.id, node]));
+  const edgeProjection = graphEdges.map(edge => ({ edge, from: lookup.get(edge.from), to: lookup.get(edge.to) })).sort((a, b) => ((a.from.depth + a.to.depth) / 2) - ((b.from.depth + b.to.depth) / 2));
+  edgeProjection.forEach(({ edge, from, to }) => {
+    const alpha = Math.max(.12, Math.min(.68, .25 + ((from.depth + to.depth + 2) / 4) * .35));
+    context.beginPath();
+    context.moveTo(from.px, from.py);
+    context.lineTo(to.px, to.py);
+    context.strokeStyle = `rgba(146, 187, 217, ${alpha})`;
+    context.lineWidth = edge.edge?.id === graphSelected ? 2.2 : 1;
+    context.stroke();
+  });
+  graphProjected.sort((a, b) => a.depth - b.depth).forEach(node => {
+    const selected = node.id === graphSelected;
+    const alpha = Math.max(.32, Math.min(1, .55 + (node.depth + 1) * .25));
+    if (selected) { context.beginPath(); context.arc(node.px, node.py, node.radius + 7, 0, Math.PI * 2); context.fillStyle = 'rgba(242, 210, 155, .16)'; context.fill(); }
+    context.beginPath();
+    context.arc(node.px, node.py, node.radius, 0, Math.PI * 2);
+    context.fillStyle = entityColor(node.entityType);
+    context.globalAlpha = alpha;
+    context.fill();
+    context.globalAlpha = 1;
+    context.strokeStyle = selected ? '#f2d29b' : 'rgba(255,255,255,.48)';
+    context.lineWidth = selected ? 2 : 1;
+    context.stroke();
+    if (selected || node.radius > 6.1 || node.depth > .25) {
+      context.font = `${selected ? '700 ' : ''}11px ui-sans-serif, system-ui, sans-serif`;
+      context.fillStyle = selected ? '#f2d29b' : '#c8d2cc';
+      context.globalAlpha = selected ? 1 : Math.max(.45, alpha);
+      context.fillText(node.label, node.px + node.radius + 5, node.py + 4);
+      context.globalAlpha = 1;
+    }
+  });
+  document.getElementById('graph-count').textContent = `${fmt(graphNodes.length)} nodes / ${fmt(graphEdges.length)} registered relationships`;
+  if (graphOrbit) { graphRotation.y += .0017; window.requestAnimationFrame(renderGraph); }
+}
+
+function selectEntity(id) {
+  graphSelected = id || '';
+  const entity = entityById.get(graphSelected);
+  const inspector = document.getElementById('entity-inspector');
+  if (!entity) { inspector.className = 'inspector empty'; inspector.textContent = 'Select a node to inspect its registered identity, status, uncertainty flags and linked relationship rows.'; renderGraph(); return; }
+  const related = graphEdges.filter(edge => edge.from === graphSelected || edge.to === graphSelected);
+  inspector.className = 'inspector';
+  inspector.innerHTML = `<div class="inspector-title"><div><div class="section-kicker">Registered entity</div><h3>${esc(entity.name)}</h3></div>${pill(entity.entity_type || 'other', 'blue')}</div><div class="detail-list"><div><dt>Entity ID</dt><dd class="mono">${esc(entity.entity_id)}</dd></div><div><dt>Aliases</dt><dd>${esc(entity.aliases || 'None recorded')}</dd></div><div><dt>Context</dt><dd>${esc(entity.public_role_or_context || 'None recorded')}</dd></div><div><dt>Verification</dt><dd>${esc(entity.verification_status || 'Unrecorded')} / ${esc(entity.status_basis || 'status basis not recorded')}</dd></div><div><dt>Uncertainty flags</dt><dd>${esc(entity.uncertainty_flags || 'None recorded')}</dd></div><div><dt>Source IDs</dt><dd>${sourceTokens(entity.source_ids)}</dd></div><div><dt>Relationships (${related.length})</dt><dd>${related.length ? related.map(edge => `${esc(edge.relationship_type)}: ${esc(entityName(edge.from === graphSelected ? edge.to : edge.from))}`).join('<br>') : 'No relationship rows recorded.'}</dd></div></div>`;
+  document.getElementById('entity-focus').value = graphSelected;
+  renderGraph();
+}
+
+function setupGraph() {
+  document.getElementById('entity-focus').innerHTML += graphNodes.slice().sort((a, b) => a.label.localeCompare(b.label)).map(node => `<option value="${esc(node.id)}">${esc(node.label)}</option>`).join('');
+  document.getElementById('entity-focus').addEventListener('change', event => selectEntity(event.target.value));
+  document.getElementById('toggle-orbit').addEventListener('click', event => { graphOrbit = !graphOrbit; event.currentTarget.textContent = graphOrbit ? 'Pause orbit' : 'Resume orbit'; event.currentTarget.classList.toggle('active', graphOrbit); if (graphOrbit) renderGraph(); });
+  document.getElementById('reset-map').addEventListener('click', () => { graphRotation = { x: -.18, y: .42 }; graphZoom = 1; graphSelected = ''; document.getElementById('entity-focus').value = ''; selectEntity(''); if (!graphOrbit) renderGraph(); });
+  canvas.addEventListener('pointerdown', event => { graphPointer = { x: event.clientX, y: event.clientY, moved: false }; canvas.setPointerCapture(event.pointerId); });
+  canvas.addEventListener('pointermove', event => { if (!graphPointer) return; const dx = event.clientX - graphPointer.x; const dy = event.clientY - graphPointer.y; if (Math.abs(dx) + Math.abs(dy) > 2) graphPointer.moved = true; graphRotation.y += dx * .009; graphRotation.x += dy * .009; graphPointer.x = event.clientX; graphPointer.y = event.clientY; if (graphOrbit) { graphOrbit = false; document.getElementById('toggle-orbit').textContent = 'Resume orbit'; document.getElementById('toggle-orbit').classList.remove('active'); } renderGraph(); });
+  canvas.addEventListener('pointerup', event => { if (graphPointer && !graphPointer.moved) { const rect = canvas.getBoundingClientRect(); const hit = graphProjected.slice().reverse().find(node => Math.hypot(node.px - (event.clientX - rect.left), node.py - (event.clientY - rect.top)) <= node.radius + 7); if (hit) selectEntity(hit.id); } graphPointer = null; canvas.releasePointerCapture(event.pointerId); });
+  canvas.addEventListener('pointercancel', () => { graphPointer = null; });
+  canvas.addEventListener('wheel', event => { event.preventDefault(); graphZoom = Math.max(.65, Math.min(2.2, graphZoom * (event.deltaY > 0 ? .92 : 1.08))); renderGraph(); }, { passive: false });
+  canvas.addEventListener('keydown', event => { if (event.key.toLowerCase() === 'r') { graphRotation = { x: -.18, y: .42 }; graphZoom = 1; renderGraph(); } if (event.key === ' ') { event.preventDefault(); document.getElementById('toggle-orbit').click(); } });
+  window.addEventListener('resize', () => { if (!graphOrbit) renderGraph(); });
+  renderGraph();
+}
+
+function renderPager(target, page, total, pageSize, onChange) {
+  const pages = Math.max(1, Math.ceil(total / pageSize));
+  const host = document.getElementById(target);
+  host.innerHTML = `<span>Page ${total ? page + 1 : 0} of ${total ? pages : 0} / ${fmt(total)} rows</span><span class="pager-actions"><button class="button" data-pager-prev type="button" ${page <= 0 ? 'disabled' : ''}>Previous</button><button class="button" data-pager-next type="button" ${page >= pages - 1 || !total ? 'disabled' : ''}>Next</button></span>`;
+  host.querySelector('[data-pager-prev]').addEventListener('click', () => onChange(Math.max(0, page - 1)));
+  host.querySelector('[data-pager-next]').addEventListener('click', () => onChange(Math.min(pages - 1, page + 1)));
+}
+
+function renderSources() {
+  const query = state.sourceQuery.toLowerCase();
+  let rows = data.sources.filter(source => {
+    const legacyIds = Array.isArray(source.legacyIds) ? source.legacyIds : [source.legacyIds];
+    return (!state.sourceType || source.sourceType === state.sourceType) && (!state.sourcePhase || source.phase === state.sourcePhase) && (!state.sourceStatus || source.status === state.sourceStatus) && (!state.sourceToken || sourceMatchesToken(source, state.sourceToken)) && (!query || [source.id, ...legacyIds, source.phase, source.file, source.sourceType, source.status, source.evidence, source.hash, source.original, source.notes].join(' ').toLowerCase().includes(query));
+  });
+  rows.sort((a, b) => `${a.phase} ${a.file}`.localeCompare(`${b.phase} ${b.file}`));
+  const total = rows.length;
+  const start = state.sourcePage * state.sourcePageSize;
+  const visible = rows.slice(start, start + state.sourcePageSize);
+  const tokenNote = state.sourceToken ? ` resolved from legacy/source token ${state.sourceToken} using filename/path candidates` : '';
+  document.getElementById('source-note').textContent = `${fmt(total)} matching source records${state.sourcePhase ? ` in ${state.sourcePhase}` : ''}${tokenNote}. Click an ID to inspect its provenance and local copy.`;
+  document.getElementById('source-body').innerHTML = visible.length ? visible.map(source => `<tr><td><button class="record-button mono" data-source-id="${esc(source.id)}" type="button">${esc(source.id)}</button></td><td class="file">${source.href ? `<a href="${linkFor(source.href)}">${esc(source.file)}</a>` : esc(source.file)}<br>${pill(source.evidence, source.sourceType === 'external Downloads candidate' ? 'warn' : '')}</td><td>${esc(source.phase)}</td><td>${esc(source.sourceType)}</td><td>${pill(source.status, source.status.includes('source-only') ? 'warn' : '')}</td><td class="path" title="${esc(source.original)}">${esc(source.original)}</td></tr>`).join('') : '<tr><td colspan="6" class="empty">No source records match the current filters.</td></tr>';
+  renderPager('source-pager', state.sourcePage, total, state.sourcePageSize, page => { state.sourcePage = page; renderSources(); });
+  document.querySelectorAll('[data-source-id]').forEach(button => button.addEventListener('click', () => inspectSource(button.dataset.sourceId)));
+}
+
+function inspectSource(id) {
+  const source = sourceById.get(id);
+  const inspector = document.getElementById('source-inspector');
+  if (!source) return;
+  state.selectedSource = id;
+  inspector.className = 'record-inspector open';
+   inspector.innerHTML = `<div class="section-head"><div><div class="section-kicker">Source record ${esc(source.id)}</div><h3>${esc(source.file)}</h3><p>${esc(source.evidence || 'No evidentiary status recorded.')}</p></div>${pill(source.status, source.status.includes('source-only') ? 'warn' : '')}</div><div class="record-grid"><div><small>Phase</small><span>${esc(source.phase)}</span></div><div><small>Source type</small><span>${esc(source.sourceType)}</span></div><div><small>Size</small><span>${bytes(source.size)}</span></div><div><small>SHA-256</small><span class="mono">${esc(source.hash)}</span></div><div><small>Legacy ID candidates</small><span>${sourceTokens((source.legacyIds || []).join(';'))}</span></div><div><small>Associated entities</small><span>${sourceTokens(source.associatedEntities)}</span></div><div><small>Associated claims</small><span>${sourceTokens(source.associatedClaims)}</span></div><div><small>Original path</small><span class="mono">${esc(source.original)}</span></div><div><small>Destination</small><span class="mono">${esc(source.destination || 'Source-only; no copied destination')}</span></div><div><small>Notes</small><span>${esc(source.notes || 'None recorded')}</span></div></div>${source.href ? `<p style="margin:13px 0 0"><a class="button" href="${linkFor(source.href)}">Open preserved copy</a></p>` : ''}`;
+  inspector.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function setupSourceFilters() {
+  const typeOptions = [...new Set(data.sources.map(source => source.sourceType).filter(Boolean))].sort();
+  const statusOptions = [...new Set(data.sources.map(source => source.status).filter(Boolean))].sort();
+  document.getElementById('source-type').innerHTML += typeOptions.map(value => `<option value="${esc(value)}">${esc(value)}</option>`).join('');
+  document.getElementById('source-status').innerHTML += statusOptions.map(value => `<option value="${esc(value)}">${esc(value)}</option>`).join('');
+  document.getElementById('source-phase').innerHTML += data.phases.map(phase => `<option value="${esc(phase.phase)}">${esc(phase.phase)}</option>`).join('');
+   document.getElementById('source-query').addEventListener('input', event => { state.sourceQuery = event.target.value; state.sourceToken = ''; state.sourcePage = 0; renderSources(); });
+   document.getElementById('source-type').addEventListener('change', event => { state.sourceType = event.target.value; state.sourceToken = ''; state.sourcePage = 0; renderSources(); });
+   document.getElementById('source-phase').addEventListener('change', event => { state.sourcePhase = event.target.value; state.sourceToken = ''; state.sourcePage = 0; renderPhases(); renderSources(); });
+   document.getElementById('source-status').addEventListener('change', event => { state.sourceStatus = event.target.value; state.sourceToken = ''; state.sourcePage = 0; renderSources(); });
+   document.getElementById('clear-source').addEventListener('click', () => { state.sourceQuery = ''; state.sourceToken = ''; state.sourceType = ''; state.sourcePhase = ''; state.sourceStatus = ''; state.sourcePage = 0; document.getElementById('source-query').value = ''; document.getElementById('source-type').value = ''; document.getElementById('source-phase').value = ''; document.getElementById('source-status').value = ''; renderPhases(); renderSources(); });
+}
+
+const semanticConfig = {
+  entities: { rows: data.entities || [], columns: [['entity_id', 'ID'], ['name', 'Name'], ['entity_type', 'Type'], ['public_role_or_context', 'Context'], ['verification_status', 'Verification'], ['uncertainty_flags', 'Uncertainty'], ['source_ids', 'Sources']] },
+  claims: { rows: data.claims || [], columns: [['claim_id', 'ID'], ['claim', 'Claim'], ['claim_classification', 'Class'], ['corroboration', 'Corroboration'], ['contradictions', 'Contradictions'], ['confidence', 'Confidence'], ['source_id', 'Sources']] },
+  allegations: { rows: data.allegations || [], columns: [['allegation_id', 'ID'], ['subject_names', 'Subjects'], ['allegation_summary_non_graphic', 'Summary'], ['corroboration_status', 'Corroboration'], ['court_findings', 'Court findings'], ['evidence_classification', 'Classification'], ['source_ids', 'Sources']] },
+  relationships: { rows: data.relationships || [], columns: [['rel_id', 'ID'], ['from_entity_id', 'From'], ['to_entity_id', 'To'], ['relationship_type', 'Type'], ['description', 'Description'], ['status_basis', 'Status basis'], ['verification_status', 'Verification'], ['source_ids', 'Sources']] },
+  legacyEvidence: { rows: data.legacyEvidence || [], columns: [['evidence_id', 'ID'], ['record_type', 'Type'], ['title_or_claim', 'Title / claim'], ['source_or_doc_ids', 'Source IDs'], ['date', 'Date'], ['evidence_classification', 'Classification'], ['verification_status', 'Verification'], ['notes', 'Notes']] }
+};
+
+function semanticValue(key, value) {
+  if (key === 'source_ids' || key === 'source_id' || key === 'source_or_doc_ids') return sourceTokens(value);
+  if (key === 'from_entity_id' || key === 'to_entity_id') { const id = text(value); return id ? `<button class="token" data-entity-token="${esc(id)}" type="button">${esc(id)} / ${esc(entityName(id))}</button>` : '<span class="muted">Unrecorded</span>'; }
+  const valueText = text(value);
+  if (!valueText) return '<span class="muted">Unrecorded</span>';
+  const long = valueText.length > 180 ? ' class="long"' : '';
+  return `<span${long}>${esc(valueText)}</span>`;
+}
+
+function renderSemantic() {
+  const config = semanticConfig[state.semanticTab];
+  const query = state.semanticQuery.toLowerCase();
+  const rows = config.rows.filter(row => !query || Object.values(row).join(' ').toLowerCase().includes(query));
+  const start = state.semanticPage * state.semanticPageSize;
+  const visible = rows.slice(start, start + state.semanticPageSize);
+  document.getElementById('semantic-head').innerHTML = `<tr>${config.columns.map(([, label]) => `<th>${esc(label)}</th>`).join('')}</tr>`;
+   document.getElementById('semantic-body').innerHTML = visible.length ? visible.map(row => `<tr>${config.columns.map(([key]) => `<td${['claim', 'allegation_summary_non_graphic', 'description', 'public_role_or_context', 'title_or_claim', 'notes'].includes(key) ? ' class="long"' : ''}>${semanticValue(key, row[key])}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${config.columns.length}" class="empty">No rows match this register search.</td></tr>`;
+  document.getElementById('semantic-note').textContent = `${fmt(rows.length)} matching ${state.semanticTab} rows. The underlying CSV register remains authoritative.`;
+  renderPager('semantic-pager', state.semanticPage, rows.length, state.semanticPageSize, page => { state.semanticPage = page; renderSemantic(); });
+  document.querySelectorAll('[data-entity-token]').forEach(button => button.addEventListener('click', () => { selectEntity(button.dataset.entityToken); document.getElementById('map-section').scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  document.querySelectorAll('[data-source-token]').forEach(button => button.addEventListener('click', () => focusSourceToken(button.dataset.sourceToken)));
+}
+
+function focusSourceToken(id) {
+  state.sourceQuery = '';
+  state.sourceToken = id;
+  state.sourcePage = 0;
+  state.sourcePhase = '';
+  document.getElementById('source-query').value = '';
+  document.getElementById('source-phase').value = '';
+  renderPhases();
+  renderSources();
+  document.getElementById('source-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function setupSemanticTabs() {
+  document.querySelectorAll('[data-semantic-tab]').forEach(button => button.addEventListener('click', () => { state.semanticTab = button.dataset.semanticTab; state.semanticPage = 0; document.querySelectorAll('[data-semantic-tab]').forEach(item => { item.classList.toggle('active', item === button); item.setAttribute('aria-selected', item === button ? 'true' : 'false'); }); renderSemantic(); }));
+  document.getElementById('semantic-query').addEventListener('input', event => { state.semanticQuery = event.target.value; state.semanticPage = 0; renderSemantic(); });
+  document.getElementById('clear-semantic').addEventListener('click', () => { state.semanticQuery = ''; state.semanticPage = 0; document.getElementById('semantic-query').value = ''; renderSemantic(); });
+}
+
+function renderPhase40() {
+  const query = state.phase40Query.toLowerCase();
+  const datasets = (data.phase40 || []).map(dataset => {
+    const rows = (dataset.rows || []).filter(row => !query || [dataset.label, dataset.path, JSON.stringify(row)].join(' ').toLowerCase().includes(query));
+    return { ...dataset, filteredRows: rows };
+  }).filter(dataset => !query || dataset.filteredRows.length);
+  const totalMatches = datasets.reduce((sum, dataset) => sum + dataset.filteredRows.length, 0);
+  document.getElementById('phase40-count').textContent = `${fmt((data.phase40 || []).length)} datasets / ${fmt(data.metrics.phase40Rows)} rows`;
+  document.getElementById('phase40-note').textContent = `${fmt(totalMatches)} matching rows across ${fmt(datasets.length)} current datasets. Each dataset links to its authoritative local CSV.`;
+  document.getElementById('phase40-list').innerHTML = datasets.length ? datasets.map(dataset => {
+    const rows = dataset.filteredRows;
+    const columns = [...new Set((dataset.rows || []).flatMap(row => Object.keys(row)))];
+    return `<details class="dataset-card"${query ? ' open' : ''}><summary>${esc(dataset.label)} <span>${fmt(rows.length)} / ${fmt(dataset.rowCount)} rows</span></summary><p class="note"><a href="${linkFor(dataset.href)}">Open authoritative CSV</a> <span class="mono">${esc(dataset.path)}</span></p><div class="table-wrap"><table class="dataset-table"><thead><tr>${columns.map(column => `<th>${esc(column)}</th>`).join('')}</tr></thead><tbody>${rows.length ? rows.map(row => `<tr>${columns.map(column => `<td class="long">${esc(row[column] || 'Unrecorded')}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${columns.length || 1}" class="empty">No rows match this dataset search.</td></tr>`}</tbody></table></div></details>`;
+  }).join('') : '<div class="empty">No current Phase 40 register rows match this search.</div>';
+}
+
+function setupPhase40() {
+  document.getElementById('phase40-query').addEventListener('input', event => { state.phase40Query = event.target.value; renderPhase40(); });
+  document.getElementById('clear-phase40').addEventListener('click', () => { state.phase40Query = ''; document.getElementById('phase40-query').value = ''; renderPhase40(); });
+}
+
+function renderTimeline() {
+  const query = state.timelineQuery.toLowerCase();
+  const rows = (data.timeline || []).filter(event => !query || Object.values(event).join(' ').toLowerCase().includes(query));
+  document.getElementById('timeline-note').textContent = `${fmt(rows.length)} matching timeline events. Date precision and status basis are preserved from the timeline register.`;
+  document.getElementById('timeline-list').innerHTML = rows.length ? rows.map(event => `<article class="event"><div class="event-date">${esc(event.date || 'Undated')}<small>${esc(event.date_precision || 'precision unrecorded')}</small></div><div><h3>${esc(event.title || 'Untitled event')}</h3><p>${esc(event.description || 'No description recorded.')}</p><div class="event-meta">${event.location ? `<span>${esc(event.location)}</span>` : ''}${event.event_type ? `<span>${pill(event.event_type, 'blue')}</span>` : ''}${event.status_basis ? `<span>${pill(event.status_basis, event.status_basis.toLowerCase().includes('verify') || event.status_basis.toLowerCase().includes('lead') ? 'warn' : '')}</span>` : ''}${sourceTokens(event.source_ids)}</div></div></article>`).join('') : '<div class="empty">No timeline events match the current search.</div>';
+  document.querySelectorAll('[data-source-token]').forEach(button => button.addEventListener('click', () => focusSourceToken(button.dataset.sourceToken)));
+}
+
+function setupTimeline() {
+  document.getElementById('timeline-query').addEventListener('input', event => { state.timelineQuery = event.target.value; renderTimeline(); });
+  document.getElementById('clear-timeline').addEventListener('click', () => { state.timelineQuery = ''; document.getElementById('timeline-query').value = ''; renderTimeline(); });
+}
+
+const auditConfig = {
+  duplicates: { rows: data.duplicates || [], columns: [['duplicate_group_id', 'Group'], ['sha256', 'SHA-256'], ['occurrence_count', 'Count'], ['duplicate_status', 'Duplicate status'], ['conflict_status', 'Conflict'], ['source_path', 'Source path'], ['destination_path', 'Destination']] },
+  exclusions: { rows: data.exclusions || [], columns: [['exclusion_id', 'ID'], ['phase_or_area', 'Area'], ['source_kind', 'Source kind'], ['size_bytes', 'Size'], ['exclusion_status', 'Status'], ['reason', 'Reason'], ['next_action', 'Next action'], ['source_path', 'Source path']] }
+};
+
+function renderAudit() {
+  const config = auditConfig[state.auditTab];
+  const query = state.auditQuery.toLowerCase();
+  const rows = config.rows.filter(row => !query || Object.values(row).join(' ').toLowerCase().includes(query));
+  const visible = rows.slice(state.auditPage * state.auditPageSize, state.auditPage * state.auditPageSize + state.auditPageSize);
+  document.getElementById('audit-head').innerHTML = `<tr>${config.columns.map(([, label]) => `<th>${esc(label)}</th>`).join('')}</tr>`;
+  document.getElementById('audit-body').innerHTML = visible.length ? visible.map(row => `<tr>${config.columns.map(([key]) => { const value = key === 'size_bytes' ? bytes(row[key]) : row[key]; return `<td${['source_path', 'destination_path'].includes(key) ? ' class="path"' : ['reason', 'next_action', 'conflict_status', 'duplicate_status'].includes(key) ? ' class="long"' : ''}>${esc(value || 'Unrecorded')}</td>`; }).join('')}</tr>`).join('') : `<tr><td colspan="${config.columns.length}" class="empty">No audit rows match this search.</td></tr>`;
+  document.getElementById('audit-note').textContent = `${fmt(rows.length)} matching ${state.auditTab} rows. All rows remain linked to the underlying register.`;
+  renderPager('audit-pager', state.auditPage, rows.length, state.auditPageSize, page => { state.auditPage = page; renderAudit(); });
+}
+
+function setupAuditTabs() {
+  document.querySelectorAll('[data-audit-tab]').forEach(button => button.addEventListener('click', () => { state.auditTab = button.dataset.auditTab; state.auditPage = 0; document.querySelectorAll('[data-audit-tab]').forEach(item => item.classList.toggle('active', item === button)); renderAudit(); }));
+  document.getElementById('audit-query').addEventListener('input', event => { state.auditQuery = event.target.value; state.auditPage = 0; renderAudit(); });
+  document.getElementById('clear-audit').addEventListener('click', () => { state.auditQuery = ''; state.auditPage = 0; document.getElementById('audit-query').value = ''; renderAudit(); });
+}
+
+function renderLinks() {
+  document.getElementById('archive-links').innerHTML = (data.links || []).map(item => `<a class="link-card" href="${linkFor(item.href)}"><span><strong>${esc(item.label)}</strong><small>${esc(item.description || '')}</small></span></a>`).join('');
+  document.getElementById('stack-list').innerHTML = (data.stack || []).map(item => `<div class="stack-row">${item.href ? `<a href="${linkFor(item.href)}"><strong>${esc(item.name)}</strong></a>` : `<strong>${esc(item.name)}</strong>`}<span>${esc(item.role)}</span></div>`).join('');
+}
+
+function resetView() {
+  state.sourcePage = 0; state.sourceQuery = ''; state.sourceToken = ''; state.sourceType = ''; state.sourcePhase = ''; state.sourceStatus = ''; state.semanticPage = 0; state.semanticQuery = ''; state.phase40Query = ''; state.timelineQuery = ''; state.auditPage = 0; state.auditQuery = ''; graphSelected = ''; graphRotation = { x: -.18, y: .42 }; graphZoom = 1;
+  ['source-query', 'semantic-query', 'phase40-query', 'timeline-query', 'audit-query'].forEach(id => { document.getElementById(id).value = ''; });
+  ['source-type', 'source-phase', 'source-status'].forEach(id => { document.getElementById(id).value = ''; });
+  document.getElementById('entity-focus').value = '';
+  document.getElementById('source-inspector').className = 'record-inspector';
+  selectEntity(''); renderPhases(); renderSources(); renderSemantic(); renderTimeline(); renderAudit();
+}
+
+document.getElementById('reset-view').addEventListener('click', resetView);
+renderMetrics();
+renderReconciliation();
+renderLanes();
+renderStatus();
+setupGraph();
+setupSourceFilters();
+setupSemanticTabs();
+setupPhase40();
+setupTimeline();
+setupAuditTabs();
+renderPhases();
+renderSources();
+renderSemantic();
+renderPhase40();
+renderTimeline();
+renderAudit();
+renderLinks();
+</script>
+</body>
+</html>

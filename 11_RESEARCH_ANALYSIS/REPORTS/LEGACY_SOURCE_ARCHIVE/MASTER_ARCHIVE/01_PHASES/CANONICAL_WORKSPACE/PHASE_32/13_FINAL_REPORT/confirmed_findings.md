@@ -1,0 +1,11 @@
+﻿# Confirmed Findings (Phase 32)
+*Findings supported by accessible evidence in this phase; confidence and classification noted.*
+
+1. **Archive baseline established:** existing investigation materials located at C:\Users\PlayNexus\investigations\lake-eildon-the-family including PHASE_31 and prior phase registers/logs/manifests. No PHASE_30 directory identified by name. (Local inspection; OFFICIAL_GOVERNMENT_RECORD/N/A local evidence)
+2. **Creese group proceeding context:** Supreme Court of Victoria lists/accessible summaries confirm *Creese v Hamilton-Byrne* S CI 2017 03007 and settlement approval *Creese v Life for All Creatures Ltd* [2022] VSC 153 (Moore J, 29 March 2022) involving LFAC and executors of Anne Hamilton-Byrne's estate. (OFFICIAL_GOVERNMENT_RECORD listing / SECONDARY_REPORT summary)
+3. **PHASE_31 Kibby treatment:** PHASE_31 recorded Kibby v Registrar of Titles [1998] VSC 148 / [1999] 1 VR 861 as corroboration/duplicate of existing S016 material; Phase 32 maintains this as non-new. (Archive record)
+4. **Secondary evidence exists for Ferny Creek 2020/2025 and Olinda 1445 transaction leads:** media and property aggregators report a 2020 transfer involving 31-35 Belgrave-Ferny Creek Rd and 2025 sale/asking data (including 35 Belgrave-Ferny Creek Rd reported sold 07 Nov 2025 ,490,000), and 2021/2025 Olinda 1445 sale-related reports. These are **not** title-verified. (CONTEMPORARY_NEWS_REPORT / SECONDARY_REPORT)
+5. **Official court archive judgments verified:** Direct official archive copies establish the proceeding-limited outcomes in *Helmer* [2011] VSC 25, *Spear* [2018] VSC 169, *Matsoukatidou* [2013] VSC 299 and [2017] VSC 61. Official archive copies of *Kibby* [1998] VSC 148 and *Creese* [2022] VSC 153 independently confirm existing local captures. (OFFICIAL_COURT_JUDGMENT; Phase 32 provenance log)
+6. **Access constraints documented:** AustLII full-text retrieval for [2022] VSC 153 encountered 403 in-session; no land title instruments, court file copies, or ACNC original AIS downloaded. Lawful access pathways recorded. (Provenance logs)
+
+**No other major factual claims (entity identities, 2012/2014 sales, S ECI 2020 02646 details, alias transactions, foundation identity, overseas assets, proceeds tracing, Helmer court-file contents or Cypra records) were independently verified from primary records.**

@@ -1,0 +1,28 @@
+item,type,status,evidence_or_path,notes
+PHASE19_EXECUTIVE_SUMMARY.md,required report,complete,reports/phase19/PHASE19_EXECUTIVE_SUMMARY.md,States no target primary record recovered and records new catalogue leads.
+PHASE19_METHODOLOGY.md,required report,complete,reports/phase19/PHASE19_METHODOLOGY.md,Defines evidence tiers and search/access rules.
+PHASE19_BASELINE_INVENTORY.md,required report,complete,reports/phase19/PHASE19_BASELINE_INVENTORY.md,Documents the pre-existing workspace baseline.
+PHASE19_SEARCH_LOG.csv,required register,complete,reports/phase19/PHASE19_SEARCH_LOG.csv,Exact searches URLs results and limitations recorded.
+PHASE19_SOURCE_REGISTER.csv,required register,complete,reports/phase19/PHASE19_SOURCE_REGISTER.csv,New and inherited source provenance recorded.
+PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,required register,complete,reports/phase19/PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,Priority target status recorded.
+PHASE19_CUSTODIAN_REGISTER.csv,required register,complete,reports/phase19/PHASE19_CUSTODIAN_REGISTER.csv,Official pathways and non-contact status recorded.
+PHASE19_ARCHIVAL_HOLDINGS_REGISTER.csv,required register,complete,reports/phase19/PHASE19_ARCHIVAL_HOLDINGS_REGISTER.csv,Official PROV metadata separated from physical recovery.
+PHASE19_COURT_FILE_REGISTER.csv,required register,complete,reports/phase19/PHASE19_COURT_FILE_REGISTER.csv,Court and archive identifiers recorded.
+PHASE19_NEGATIVE_SEARCH_REGISTER.csv,required register,complete,reports/phase19/PHASE19_NEGATIVE_SEARCH_REGISTER.csv,Access failures and false positives bounded.
+PHASE19_CONTRADICTION_REGISTER.csv,required register,complete,reports/phase19/PHASE19_CONTRADICTION_REGISTER.csv,Unresolved evidence conflicts recorded.
+PHASE19_REQUEST_COORDINATION_REGISTER.csv,required register,complete,reports/phase19/PHASE19_REQUEST_COORDINATION_REGISTER.csv,Prior statuses preserved and duplicates prevented.
+PHASE19_EVIDENCE_PROVENANCE_REPORT.md,required report,complete,reports/phase19/PHASE19_EVIDENCE_PROVENANCE_REPORT.md,Acquisition chain and hashes documented.
+PHASE19_UNRESOLVED_QUESTIONS.md,required report,complete,reports/phase19/PHASE19_UNRESOLVED_QUESTIONS.md,Open questions grouped by workstream.
+PHASE19_NEXT_ACTIONS.md,required report,complete,reports/phase19/PHASE19_NEXT_ACTIONS.md,Research-only and approval-gated actions separated.
+PHASE19_RED_TEAM_AUDIT.md,required report,complete,reports/phase19/PHASE19_RED_TEAM_AUDIT.md,Red-team review completed with open gaps.
+PHASE19_COMPLETION_MATRIX.csv,required register,complete,reports/phase19/PHASE19_COMPLETION_MATRIX.csv,Phase 19 deliverables tracked.
+PHASE19_OUTPUT_HASHES.csv,integrity artifact,complete,data/phase19/PHASE19_OUTPUT_HASHES.csv,Final Phase 19 reports data logs and evidence hashed; this file excludes itself.
+workstream-A,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No SDNY package or authenticated case file.
+workstream-B,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No 365-page statement; probate catalogue lead only.
+workstream-C,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,Exhibit 10 not recovered; new related catalogue lead.
+workstream-D,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No Operation Forest originals.
+workstream-E,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No raid records.
+workstream-F,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No full cited judgment or New Zealand primary records.
+workstream-G,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No primary accounting/title records.
+workstream-H,workstream,open,PHASE19_DOCUMENT_RECOVERY_REGISTER.csv,No international primary records.
+workstream-I,workstream,partial,PHASE19_SOURCE_REGISTER.csv,Existing testimony preserved; primary corroboration incomplete.

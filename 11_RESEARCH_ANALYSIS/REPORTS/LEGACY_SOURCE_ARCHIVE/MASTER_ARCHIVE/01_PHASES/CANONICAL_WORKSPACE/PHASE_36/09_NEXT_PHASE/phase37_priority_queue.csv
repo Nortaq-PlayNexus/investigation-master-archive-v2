@@ -1,0 +1,13 @@
+priority_id,priority,record_target,lawful_route,question,required_identifier,status,scope_control
+P37-001,1,Registered title and instruments for Vol 4668 Fol 495 and TP827991 Lots 1/2,Approved Land Use Victoria or LANDATA route,Map historic folio to modern lots and establish registered parties,Volume folio and plan/lot references,not obtained,No fee or order without approval
+P37-002,1,Certified title and instruments for 1445 and 1447 Mount Dandenong Tourist Road,Approved title route,Resolve separate Olinda chains and transfer dates,Vol 10962 Fol 794-795 and Vol 11229 Fol 763,not obtained,Title records only
+P37-003,1,Permitted index and public orders for S ECI 2020 02646,Supreme Court registry route,Separate proceeding parties orders and disposition,Case number,not obtained,Do not infer parties
+P37-004,1,Permitted pleadings or index for S CI 2017 03007,Supreme Court file route,Identify the two Ferny Creek properties and evidence basis,Case number,not obtained,Respect confidentiality and suppression orders
+P37-005,1,Page-level extraction of Tibet 2025-26 report,Local PDF extraction and cross-check,Reconcile disposal and cash figures,Report pages and AIS definitions,in progress,Public financial report only
+P37-006,2,ASIC historical extracts for LFAC and relevant entities,Official ASIC route if accessible,Resolve legal continuity and officeholders,ABNs and legal names,blocked,No bypass of HTTP 403
+P37-007,2,Probate originals and permitted estate-account material,PROV or approved court route,Test copy probate and estate reconciliation,Probate 18130/2019 and Vilimek index,not obtained,Redact private financial data
+P37-008,2,Newhaven open catalogue and civil/trust records,PROV approved route,Resolve foundation and entity history,VPRS leads in Phase 35,not obtained,No patient or adoption records
+P37-009,2,Operation Forest public series/item inventory,PROV/NAA/public Victoria Police guidance,Verify custody and scope,Agency and date range,not obtained,Exclude child-identifying material
+P37-010,2,Australian 1993-1994 public criminal record identifiers,Approved court archive route,Verify charge plea sentence and disposition,Case number to be discovered,not obtained,Public historical records only
+P37-011,3,Correct Lot 2 LASSI geometry capture,Public LASSI API,Complete spatial comparison,PFI 1620587,completed,Spatial comparison is not title proof
+P37-012,3,Public source-family and prior CSV defect controls,Local validation,Prevent duplicate or malformed data from inflating findings,Phase 35 audit outputs,completed,Do not repair prior files in place

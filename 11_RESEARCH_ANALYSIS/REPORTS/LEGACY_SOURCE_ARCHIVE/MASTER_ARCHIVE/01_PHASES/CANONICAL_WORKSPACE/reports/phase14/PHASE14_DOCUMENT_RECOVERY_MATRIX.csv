@@ -1,0 +1,14 @@
+recovery_id,document,custodian_or_source,recovery_status,evidence_or_search_note,next_lawful_pathway,responsible_agent
+DRM-001,S017 probate PDFs (parts 1-3),PROV/project originals,RECOVERED (already held),Local access verified; hashes unchanged; image-only scans,N/A,01
+DRM-002,S017 requested-page rendered copies,Derived from S017 PDFs,RECOVERED_AS_DERIVATIVE,27 PNG 2x renders created with manifest; originals unchanged,Use for human visual exam,01
+DRM-003,William Hamilton-Byrne authoritative probate grant record,PROV/SCV,NOT_RECOVERED,Pathways reviewed; no interactive/authenticated retrieval; no result in searched public guidance context,Approved PROV/SCV lawful search/request (draft only),02
+DRM-004,William Hamilton-Byrne authoritative death record,BDM Victoria,NOT_RECOVERED,Pathway identified; no record retrieved,Approved BDM access pathway (draft only),02
+DRM-005,Power of Attorney document (G36 item c),Unknown (possible S017 enclosure/UK or AU custodian),NOT_RECOVERED,Transcription reference only; no document located,Visual verify S017; custodian-specific lawful search,03
+DRM-006,UK dispatch/receipt/return/custody records (2012 trail),UK courts/archives/solicitors/land records (unknown),NOT_RECOVERED,No verifiable records in limited public search,Identify custodian; lawful archive/court/property search,04
+DRM-007,400-page Australian Government papers package (SDNY 9 July 1993),SDNY/NARA/DOJ/USMS/AGD/NAA possible,NOT_RECOVERED,"No package, filing, exhibit receipt, or custody record obtained",Track NAA/PROV148202; approved SDNY/NARA/DOJ/AGD pathways (draft only),07
+DRM-008,Australian police officer affidavit (extradition package),Possible package custodians above,NOT_RECOVERED,Not independently located,Same as DRM-007,07
+DRM-009,Australian solicitor affidavit (extradition package),Possible package custodians above,NOT_RECOVERED,Not independently located (not conflated with 2012 UK solicitor),Same as DRM-007,07
+DRM-010,Exhibits/exhibit inventory (extradition package),Possible package custodians above,NOT_RECOVERED,Not located,Same as DRM-007,07
+DRM-011,Full text [1995] 1 VR 129,Victorian Reports/authorised library databases,NOT_RECOVERED,Index located; full text not accessed,Law library/authorised database access,08
+DRM-012,Full authoritative text R v Catanzariti [1995] SASC 5298 (identity-confirmed),AustLII/SA sources/authorised library,NOT_RECOVERED,Not retrieved; identity/relevance unconfirmed,Authoritative SA source/law library,08
+DRM-013,New primary newspaper/broadcast/parliamentary/gazette/web-archive items (target periods),SLV/NLA/ABC/NFSA/Parliament/Gazette/web archives,NOT_RECOVERED,No verified items captured; access/search limitations,Licensed/on-site/interactive targeted searches,09

@@ -1,0 +1,24 @@
+flowchart TD
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+
+    V["Vol 4668 Folio 495\nKibby historic reference"]:::verified
+    J["1968 seven joint proprietors\nregistered 17 Sep 1968"]:::verified
+    A["SPA application U191789H\n29 Apr 1996"]:::verified
+    C["Peter Kibby caveat\n19 Jul 1996"]:::verified
+    O["1998 court outcome\nSPA not recorded"]:::verified
+    Q["TP827991\nparent title and subdivision unknown"]:::unresolved
+    L1["Lot 1 PFI 172985973"]:::unresolved
+    L2["Lot 2 PFI 1620587"]:::unresolved
+    R["2020 and 2025 reported events"]:::reported
+
+    V --> J
+    J --> A
+    A --> C
+    C --> O
+    O -.-> Q
+    Q -.-> L1
+    Q -.-> L2
+    L1 -.-> R
+    L2 -.-> R

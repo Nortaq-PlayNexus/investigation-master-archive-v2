@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Lake Eildon / The Family — Investigation Dashboard</title>
+<link rel="stylesheet" href="styles.css"/></head>
+<body>
+<header>
+  <h1>Lake Eildon / The Family — Investigation Dashboard</h1>
+  <p class="sub">Evidence-led, source-traceable viewer. Distinguishes <b>allegation/testimony</b>, <b>reported outcomes</b>, and <b>established findings</b>. No styling implies guilt where not established. Missing records remain marked missing.</p>
+  <p class="sub">Data: workspace master registers (2026-11-15). Run locally: <code>python -m http.server 8000</code> in this folder.</p>
+</header>
+<div id="legend" class="legend"></div>
+<nav id="tabs" class="tabs"></nav>
+<main id="view"></main>
+<aside id="detail"><h2>Details & Evidence</h2><div id="detail-body" class="small">Select an item to open supporting evidence, source IDs, page refs, verification, and traceability fields. Relationships/events shown here must be read with linked evidence.</div></aside>
+<script src="app.js"></script>
+</body></html>

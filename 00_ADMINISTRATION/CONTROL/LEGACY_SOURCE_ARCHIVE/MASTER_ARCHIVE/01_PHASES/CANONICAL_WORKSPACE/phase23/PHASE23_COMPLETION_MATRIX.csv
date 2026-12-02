@@ -1,0 +1,13 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM23-001,Control,Phase 23 isolated directory and starting state,COMPLETE,phase23/PHASE23_STARTING_STATE.md,Keep freeze measurement with manifest,No external action
+CM23-002,Downloads,Selected Downloads audit and SHA-256 classifications,COMPLETE,phase23/PHASE23_DOWNLOADS_AUDIT.csv,Compare unresolved variants locally,No external action
+CM23-003,Structured data,State Library XLSX register,COMPLETE,phase23/PHASE23_SPREADSHEET_REGISTER.csv,Use only as catalogue leads,No underlying works acquired
+CM23-004,Provenance,Document genealogy,COMPLETE,phase23/PHASE23_DOCUMENT_GENEALOGY.md,Preserve duplicate and derivative boundaries,No authenticity claim
+CM23-005,Evidence,Evidence register,COMPLETE,phase23/PHASE23_EVIDENCE_REGISTER.csv,Add exact locators only after verification,No unsupported allegation
+CM23-006,Legal and probate,Probate/legal integration report,COMPLETE,phase23/PHASE23_PROBATE_LEGAL_INTEGRATION.md,Visually verify S017 and parse RTF candidates,Approval-gated and privacy-preserving
+CM23-007,Research control,Phase 23 search log,COMPLETE,phase23/PHASE23_SEARCH_LOG.csv,Append only completed local actions,No external action
+CM23-008,Open questions,Unresolved questions and resolution standard,COMPLETE,phase23/PHASE23_UNRESOLVED_QUESTIONS.md,Resolve only with source IDs and locators,No failed-search absence claims
+CM23-009,Red team,Independent red-team review,COMPLETE,phase23/PHASE23_RED_TEAM_REVIEW.md,Apply safeguards to later integration,No responsibility finding
+CM23-010,Reporting,Phase 23 executive report,COMPLETE,phase23/PHASE23_EXECUTIVE_REPORT.md,Use with registers and limits,No unsupported finding
+CM23-011,Integrity,Phase 23 SHA-256 hash manifest,COMPLETE,phase23/PHASE23_HASH_MANIFEST.csv,Regenerate only if a Phase 23 file changes,Manifest excludes itself
+CM23-012,QA,CSV parsing and protected-baseline recheck,COMPLETE,phase23/PHASE23_VALIDATION_REPORT.md,Re-run only if a protected or Phase 23 file changes,No external action

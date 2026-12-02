@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="kind" for="node" attr.name="kind" attr.type="string"/>
+  <key id="relationship" for="edge" attr.name="relationship" attr.type="string"/>
+  <key id="status" for="edge" attr.name="status" attr.type="string"/>
+  <key id="source" for="edge" attr.name="source" attr.type="string"/>
+  <graph id="phase37" edgedefault="directed">
+    <node id="vol4668"><data key="label">Vol 4668 Folio 495</data><data key="kind">historic_title_reference</data></node>
+    <node id="plan_tp827991"><data key="label">TP827991</data><data key="kind">official_plan</data></node>
+    <node id="lot1"><data key="label">Lot 1 PFI 172985973</data><data key="kind">official_spatial_parcel</data></node>
+    <node id="lot2"><data key="label">Lot 2 PFI 1620587</data><data key="kind">official_spatial_parcel</data></node>
+    <node id="address35"><data key="label">35 Belgrave-Ferny Creek Road PFI 209660358</data><data key="kind">official_address_geometry</data></node>
+    <node id="spa"><data key="label">Santiniketan Park Association Inc</data><data key="kind">court_party</data></node>
+    <node id="tcs"><data key="label">Tibetan Cultural Society</data><data key="kind">secondary_entity_name</data></node>
+    <node id="tcc"><data key="label">Tibet Cultural Centre Limited ABN 40133541330</data><data key="kind">official_entity</data></node>
+    <node id="lfac"><data key="label">Life For All Creatures Ltd ABN 16096549003</data><data key="kind">official_entity</data></node>
+    <node id="unknown_buyer"><data key="label">Unknown purchaser</data><data key="kind">unresolved_entity</data></node>
+    <node id="sale_account"><data key="label">Tibet report sale cash flow AUD 1456797</data><data key="kind">official_financial_disclosure</data></node>
+    <edge id="e1" source="plan_tp827991" target="lot1"><data key="relationship">plan contains</data><data key="status">verified spatial</data><data key="source">P36-S001</data></edge>
+    <edge id="e2" source="plan_tp827991" target="lot2"><data key="relationship">plan contains</data><data key="status">verified spatial</data><data key="source">P36-S001</data></edge>
+    <edge id="e3" source="lot1" target="address35"><data key="relationship">address contains full geometry</data><data key="status">verified spatial</data><data key="source">P36-S006;P36-S007</data></edge>
+    <edge id="e4" source="lot2" target="address35"><data key="relationship">address contains full geometry</data><data key="status">verified spatial</data><data key="source">P36-S006;P36-S008</data></edge>
+    <edge id="e5" source="vol4668" target="plan_tp827991"><data key="relationship">possible historic-to-modern mapping</data><data key="status">unresolved</data><data key="source">P37-S001;P36-S001</data></edge>
+    <edge id="e6" source="spa" target="vol4668"><data key="relationship">vesting applicant in court matter</data><data key="status">verified limited</data><data key="source">P37-S001</data></edge>
+    <edge id="e7" source="spa" target="tcs"><data key="relationship">reported 2020 transfer</data><data key="status">secondary only</data><data key="source">P37-S004;P37-S005;P37-S006</data></edge>
+    <edge id="e8" source="tcs" target="tcc"><data key="relationship">possible legal identity relation</data><data key="status">unresolved</data><data key="source">P37-S002;P37-S004;P37-S005</data></edge>
+    <edge id="e9" source="tcc" target="sale_account"><data key="relationship">reporting entity records sale line</data><data key="status">verified financial disclosure</data><data key="source">P36-S016;P36-S018</data></edge>
+    <edge id="e10" source="sale_account" target="address35"><data key="relationship">named address in cash flow</data><data key="status">verified report wording</data><data key="source">P36-S018</data></edge>
+    <edge id="e11" source="address35" target="unknown_buyer"><data key="relationship">reported disposal counterparty</data><data key="status">unresolved</data><data key="source">P36-S018;P37-S004</data></edge>
+    <edge id="e12" source="lfac" target="sale_account"><data key="relationship">possible proceeds connection</data><data key="status">not established</data><data key="source">P36-S012;P37-S003;P36-S018</data></edge>
+  </graph>
+</graphml>

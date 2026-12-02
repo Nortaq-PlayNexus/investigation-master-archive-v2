@@ -1,0 +1,42 @@
+digraph OperationHamiltonByrne {
+  rankdir=LR;
+  graph [label="Operation Hamilton-Byrne - Phase 25 evidence network", labelloc=t, fontname="Arial"];
+  node [shape=box, style="rounded", fontname="Arial"];
+  edge [fontname="Arial", fontsize=9];
+
+  E001 [label="The Family"];
+  E002 [label="Anne Hamilton-Byrne"];
+  E005 [label="Lex de Man"];
+  E011 [label="Operation Forest"];
+  E014 [label="Peter Kibby"];
+  E026 [label="Life For All Creatures Ltd"];
+  P25_PER_002 [label="John Helmer"];
+  P25_PER_003 [label="Cypra Ann Helmer"];
+  P25_PER_007 [label="Unnamed former Victoria Police officer"];
+  P25_PER_010 [label="Michael Stevenson"];
+  P25_PER_012 [label="Michael Braham Stevenson-Helmer"];
+  P25_PER_013 [label="John Anthony Howie"];
+  P25_PER_014 [label="D.I. Sutherland"];
+  P25_PROP_001 [label="Vol 4668 Fol 495\nFerny Creek"];
+  P25_PROP_002 [label="Vol 10702 Fol 115\n132 Belgrave-Ferny Creek Rd"];
+  P25_PROP_004 [label="Will's Belgrave-Ferny Creek\nproperty reference"];
+  P25_LP_001 [label="Helmer v State Coroner\n[2011] VSC 25"];
+  P25_LP_007 [label="Creese\n[2022] VSC 153"];
+
+  E002 -> E001 [label="reported leader", style=dashed];
+  E005 -> E011 [label="reported investigator", style=dashed];
+  E011 -> E002 [label="reported investigation subject", style=dashed];
+  E014 -> P25_PROP_001 [label="litigant/title context", style=solid];
+  E002 -> E026 [label="probate/civil context", style=dashed];
+  E002 -> P25_PROP_004 [label="will reference", style=dashed];
+  P25_PER_002 -> P25_PER_003 [label="application concerns death", style=dashed];
+  P25_PER_007 -> P25_LP_001 [label="reported affidavit", style=dashed];
+  P25_PER_007 -> E011 [label="possible same investigation", style=dashed];
+  P25_PER_010 -> P25_PER_012 [label="possible identity match", style=dashed];
+  P25_PER_013 -> P25_LP_007 [label="possible solicitor/case overlap", style=dashed];
+  P25_PER_014 -> P25_PROP_004 [label="life-tenancy reference", style=dashed];
+  P25_PROP_002 -> P25_PROP_001 [label="title relationship unresolved", style=dashed];
+  E026 -> P25_LP_007 [label="named defendant", style=dashed];
+
+  legend [shape=note, label="Solid = proceeding/documentary relationship\nDashed = reported, prompt-only or unresolved hypothesis"];
+}

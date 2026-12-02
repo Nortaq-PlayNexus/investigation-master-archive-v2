@@ -1,0 +1,12 @@
+finding_id,finding_summary,source_type_mix,evidence_quality,verdict,rationale
+F14-001,S017 PDFs accessible and rendered to 2x copies for requested pages (no content inspection),primary files + derivative copies,Process verified; content unverified,PARTIALLY_CORROBORATED,Rendering/file access confirmed; visual content not inspected
+F14-002,S017 G36 chronology anomaly (death 16 May 2001 vs probate grant 3 Oct 2000) as transcribed,transcription/secondary,Low for facts; contradiction noted,LEAD_ONLY,No visual verification; no authoritative probate/BDM record
+F14-003,William death date 16 May 2001 in tertiary memorial,tertiary,Low,LEAD_ONLY,Crowdsourced; matches transcription but not authoritative/identity-confirmed
+F14-004,PoA listed as dispatched item in G36 transcription,transcription,Low,LEAD_ONLY,No visual/document recovery; custody unknown
+F14-005,UK dispatch trail items stated in correspondence,transcription,Low,LEAD_ONLY,Dispatch stated != receipt/return; no corroborating records
+F14-006,2019 inventory figures as transcribed and arithmetic difference,transcription/calculation,Low-medium for arithmetic on stated numbers,UNVERIFIED,Values/form meaning not visually verified
+F14-007,Will/Codicil version relationships and clause 10,none verified,None,NOT_VISUALLY_INSPECTED,No comparison performed
+F14-008,~400-page package described in 831 F. Supp. 287 presented 9 July 1993,secondary judgment capture,Medium for case description; none for recovery,NOT_RECOVERED (description STRONGLY_CORROBORATED as reported in prior source),Package/affidavits/exhibits not obtained
+F14-009,[1995] 1 VR 129 exists as citation/index,index sources,Medium for existence as citation,PARTIALLY_CORROBORATED,Full text not retrieved
+F14-010,R v Catanzariti [1995] SASC 5298 relevance to investigation,secondary snippets,Low,DISPUTED / UNVERIFIED,Identity and relevance unconfirmed; possible different matter
+F14-011,Protected baseline unchanged (206/206 scoped),hash comparison,High within scope,VERIFIED (scoped),Baseline recheck matched

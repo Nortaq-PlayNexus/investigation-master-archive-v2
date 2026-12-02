@@ -1,0 +1,12 @@
+```mermaid
+flowchart LR
+  A["Vol 4668 Folio 495\nP37-S001"] -->|unknown mapping| B["TP827991 parent/subdivision\nP36-S001"]
+  B --> C["Lot 1 PFI 172985973\nP36-S007"]
+  B --> D["Lot 2 PFI 1620587\nP36-S008"]
+  C --> E["35 address PFI 209660358\nP36-S002 P36-S006"]
+  D --> E
+  E -->|missing title instrument| F["Registered owner before disposal\nUNKNOWN"]
+  F -->|missing transfer instrument| G["Purchaser and registration date\nUNKNOWN"]
+  classDef unknown fill:#fdd,stroke:#900,stroke-dasharray: 5 5;
+  class A,B,F,G unknown;
+```

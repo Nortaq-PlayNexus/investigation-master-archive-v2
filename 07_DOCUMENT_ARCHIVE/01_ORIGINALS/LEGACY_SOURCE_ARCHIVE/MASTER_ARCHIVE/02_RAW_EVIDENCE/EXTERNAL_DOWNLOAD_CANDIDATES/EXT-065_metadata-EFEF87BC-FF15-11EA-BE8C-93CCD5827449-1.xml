@@ -1,0 +1,37 @@
+<vers:SignedObject vers:VEOVersion="2.0">
+<vers:ObjectMetadata><vers:ObjectType>Modified VEO</vers:ObjectType>
+<vers:ObjectTypeDescription>This object contains a VEO which has been modified. The modified VEO may be a Record VEO, a File VEO, or another Modified VEO.</vers:ObjectTypeDescription>
+<vers:ObjectCreationDate>2017-02-13T11:49:21+11:00</vers:ObjectCreationDate>
+</vers:ObjectMetadata><vers:ObjectContent><vers:ModifiedVEO vers:OriginalVEOType="Record"><vers:DateTimeModified>2017-12-28T12:36:30+10:00</vers:DateTimeModified>
+<vers:RevisedVEO vers:id="Revision-2">
+  <vers:SignedObject vers:VEOVersion="2.0">
+    <vers:ObjectMetadata>
+      <vers:ObjectType>Record</vers:ObjectType>
+      <vers:ObjectTypeDescription>This object contains a record; that is a collection of information
+that must be preserved for a period of time.</vers:ObjectTypeDescription>
+      <vers:ObjectCreationDate>2017-02-13T11:49:21+11:00</vers:ObjectCreationDate>
+    </vers:ObjectMetadata>
+    <vers:ObjectContent>
+      <vers:Record>
+        <vers:RecordMetadata>
+          <naa:Agent>
+            <naa:AgentType>Record Creator</naa:AgentType>
+            <naa:Jurisdiction>VIC</naa:Jurisdiction>
+            <naa:CorporateId>VA 5075</naa:CorporateId>
+            <naa:CorporateName>Royal Commission into Family Violence</naa:CorporateName>
+          </naa:Agent>
+          <naa:Agent>
+            <naa:AgentType>Witness</naa:AgentType>
+            <naa:CorporateName>Royal Commission Witness</naa:CorporateName>
+            <naa:PersonalName>Fiona Margaret McCormack and Alison Vina MacDonald</naa:PersonalName>
+          </naa:Agent>
+          <naa:RightsManagement>
+            <naa:SecurityClassification>Unclassified</naa:SecurityClassification>
+            <naa:AccessStatus>Published</naa:AccessStatus>
+          </naa:RightsManagement>
+          <naa:Title>
+            <naa:SchemeType>Free Text</naa:SchemeType>
+            <naa:SchemeName>None</naa:SchemeName>
+            <naa:TitleWords>Attachment DV-2 to the Statement of Fiona Margaret McCormack and Alison Vina MacDonald - Code of Practice: For Specialist Family Violence Services for Women and Children - &apos;Enhancing the Safety of Women and Children in Victoria&apos;</naa:TitleWords>
+          </naa:Title>
+          <naa:Description>Statement drafted by Royal Commission into Family Violence 

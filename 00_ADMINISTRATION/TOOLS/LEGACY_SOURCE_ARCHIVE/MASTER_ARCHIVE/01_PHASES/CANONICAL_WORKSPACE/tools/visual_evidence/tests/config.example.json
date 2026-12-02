@@ -1,0 +1,27 @@
+{
+  "workspace": "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family",
+  "reports_dir": "reports\\phase16a",
+  "data_dir": "data\\phase16a",
+  "db_path": "data\\phase16a\\db\\visual_evidence.sqlite",
+  "default_dpi": 200,
+  "ocr": {
+    "preferred_engines": ["tesseract", "easyocr", "paddleocr"],
+    "language": "eng",
+    "compare_engines": true,
+    "fail_if_unavailable": false
+  },
+  "preprocessing": {
+    "enabled": false,
+    "operations": ["grayscale", "contrast", "denoise"]
+  },
+  "vision_adapter": {
+    "provider": "none",
+    "model": null,
+    "endpoint": null,
+    "api_key_env": null
+  },
+  "provenance": {
+    "hash_algorithm": "sha256",
+    "record_tool_versions": true
+  }
+}

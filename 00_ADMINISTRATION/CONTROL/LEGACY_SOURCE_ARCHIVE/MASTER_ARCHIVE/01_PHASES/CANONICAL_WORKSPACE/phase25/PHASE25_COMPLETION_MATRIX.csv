@@ -1,0 +1,17 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM25-001,Control,Starting state and additive boundary,COMPLETE,phase25/PHASE25_STARTING_STATE.md; phase25/PHASE25_README.md,Preserve all prior phases,No external action
+CM25-002,Provenance,Source register and local search log,COMPLETE,phase25/PHASE25_SOURCE_REGISTER.csv; phase25/PHASE25_SEARCH_LOG.csv,Append only completed local searches,No unsupported source upgrade
+CM25-003,Chronology,Master chronology,COMPLETE_WITH_GAPS,phase25/PHASE25_MASTER_CHRONOLOGY.csv,Add exact citations only when primary records are obtained,Prompt and secondary entries remain labelled
+CM25-004,People,People and alias register,COMPLETE_WITH_GAPS,phase25/PHASE25_PEOPLE_ALIAS_REGISTER.csv,Resolve only with discriminating primary evidence,Do not merge names
+CM25-005,Property,Property and title register,COMPLETE_WITH_GAPS,phase25/PHASE25_PROPERTY_TITLE_REGISTER.csv,Obtain title chains and verify S017,Keep Folio 10702/115 and 4668/495 separate
+CM25-006,Legal,Legal proceedings register,COMPLETE_WITH_GAPS,phase25/PHASE25_LEGAL_PROCEEDINGS_REGISTER.csv,"Retrieve Helmer, Spear, Tecoma and Helco judgments",Do not infer holdings from citations/snippets
+CM25-007,Police,Police investigation comparison,COMPLETE_WITH_GAPS,phase25/PHASE25_POLICE_INVESTIGATION_COMPARISON.csv,"Compare original Operation Forest, extradition and Creese records",Missing records are not evidence of non-investigation
+CM25-008,Coronial,Helmer/Cypra coronial report,COMPLETE_WITH_GAPS,phase25/PHASE25_CORONIAL_INVESTIGATION_REPORT.md,Obtain court/coroner records and officer affidavit,No forgery/police-failure conclusion
+CM25-009,Claims,Evidence and claims ledger,COMPLETE_WITH_GAPS,phase25/PHASE25_CLAIMS_LEDGER.csv,Attach exact pages/paragraphs after retrieval,Prompt claims remain U0
+CM25-010,Network,Relationship graph,COMPLETE_WITH_GAPS,phase25/PHASE25_RELATIONSHIP_NETWORK.csv; phase25/PHASE25_RELATIONSHIP_NETWORK.dot,Render or update only with cited edges,Solid versus dashed edges preserved
+CM25-011,Questions,Unresolved question register,COMPLETE,phase25/PHASE25_UNRESOLVED_QUESTIONS.csv,Prioritize document acquisition,No external action
+CM25-012,Acquisition,Priority document acquisition list,COMPLETE,phase25/PHASE25_PRIORITY_DOCUMENT_ACQUISITION.csv,Map lawful access routes before any request,Approval-gated and privacy-preserving
+CM25-013,Audit,Research audit,COMPLETE,phase25/PHASE25_RESEARCH_AUDIT.csv,Append later searches and false positives,No external retrieval performed
+CM25-014,Review,New discoveries and missed-connections review,COMPLETE,phase25/PHASE25_NEW_DISCOVERIES_REVIEW.md,Reassess after primary retrieval,No predetermined theory
+CM25-015,Reporting,Executive investigation report,COMPLETE_WITH_GAPS,phase25/PHASE25_EXECUTIVE_INVESTIGATION_REPORT.md,Do not declare historical investigation complete until acquisition gaps are addressed,Clear stopping point recorded
+CM25-016,Validation,Structural and integrity validation,COMPLETE,phase25/PHASE25_VALIDATION_REPORT.md; phase25/PHASE25_HASH_MANIFEST.csv,Re-run only if Phase 25 files change,Protected baselines must remain unchanged

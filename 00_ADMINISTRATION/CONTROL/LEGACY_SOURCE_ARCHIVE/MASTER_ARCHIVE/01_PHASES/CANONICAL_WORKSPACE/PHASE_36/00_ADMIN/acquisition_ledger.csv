@@ -1,0 +1,19 @@
+acquisition_id,source_id,requested_record,lawful_route,route_result,raw_path,access_date,hash_required,privacy_scope
+P36-A001,P36-S001,TP827991 lot search,LASSI public API,captured,11_RAW_DOCUMENTS\P36-R001_LASSI_TP827991.json,2026-11-18,yes,Public parcel metadata only
+P36-A002,P36-S002,35 Belgrave-Ferny Creek Road,LASSI public API,captured,11_RAW_DOCUMENTS\P36-R002_LASSI_35_Belgrave.json,2026-11-18,yes,Public address geometry only
+P36-A003,P36-S003,31 Belgrave-Ferny Creek Road,LASSI public API,zero result,11_RAW_DOCUMENTS\P36-R003_LASSI_31_Belgrave.json,2026-11-18,yes,No negative inference
+P36-A004,P36-S004,1445 Mount Dandenong Tourist Road,LASSI public API,zero result,11_RAW_DOCUMENTS\P36-R004_LASSI_1445_Olinda.json,2026-11-18,yes,No negative inference
+P36-A005,P36-S005,1447 Mount Dandenong Tourist Road,LASSI public API,zero result,11_RAW_DOCUMENTS\P36-R005_LASSI_1447_Olinda.json,2026-11-18,yes,No negative inference
+P36-A006,P36-S006,35 address geometry,LASSI public API,captured,11_RAW_DOCUMENTS\P36-R006_LASSI_35_geometry.json,2026-11-18,yes,Public geometry only
+P36-A007,P36-S007,Lot 1 geometry,LASSI public API,captured,11_RAW_DOCUMENTS\P36-R007_LASSI_Lot1_geometry.json,2026-11-18,yes,Public geometry only
+P36-A008,P36-S008,Lot 2 geometry,LASSI public API,captured,11_RAW_DOCUMENTS\P36-R008_LASSI_Lot2_geometry.json,2026-11-18,yes,Public geometry only
+P36-A009,P36-S009,Creese judgment,SCV public PDF,captured,11_RAW_DOCUMENTS\P36-R009_SCV_Creese_Judgment.pdf,2026-11-18,yes,Public judicial record
+P36-A010,P36-S010,Settlement approval notice,SCV public PDF,captured,11_RAW_DOCUMENTS\P36-R010_SCV_Approval_Notice.pdf,2026-11-18,yes,Public judicial record
+P36-A011,P36-S011,PROV catalogue route,PROV public catalogue,captured,11_RAW_DOCUMENTS\P36-R011_PROV_SCI1994_04660.html,2026-11-18,yes,No restricted file access
+P36-A012,P36-S012,LFAC public profile,ACNC public API,captured,11_RAW_DOCUMENTS\P36-R012_LFAC_ACNC_profile.json,2026-11-18,yes,Public entity data; omit personal contact data from derivatives
+P36-A013,P36-S013,LFAC public AIS 2024,ACNC public API,captured,11_RAW_DOCUMENTS\P36-R013_LFAC_ACNC_2024.json,2026-11-18,yes,Public entity data
+P36-A014,P36-S014,LFAC public AIS 2025,ACNC public API,captured,11_RAW_DOCUMENTS\P36-R014_LFAC_ACNC_2025.json,2026-11-18,yes,Public entity data
+P36-A015,P36-S015,Tibet public profile,ACNC public API,captured,11_RAW_DOCUMENTS\P36-R015_Tibet_ACNC_profile.json,2026-11-18,yes,Public entity data; omit personal contact data from derivatives
+P36-A016,P36-S016,Tibet public AIS 2025,ACNC public API,captured,11_RAW_DOCUMENTS\P36-R016_Tibet_ACNC_2025.json,2026-11-18,yes,Public entity data
+P36-A017,P36-S017,LFAC financial report,ACNC public file,captured,11_RAW_DOCUMENTS\P36-R017_LFAC_2023_24_report.pdf,2026-11-18,yes,Public financial report
+P36-A018,P36-S018,Tibet financial report,ACNC public file,captured,11_RAW_DOCUMENTS\P36-R018_Tibet_2025_26_report.pdf,2026-11-18,yes,Public financial report

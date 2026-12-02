@@ -1,0 +1,7 @@
+test_id,test,inputs,calculation,result,status,source_ids,limitation
+P39-FTEST-001,Sale less disposal gain,1456797 and 581797,1456797 - 581797 = 875000,Implied carrying value only,INFERRED,P39-S012,Not separately identified
+P39-FTEST-002,Opening cash plus net operating cash flow,166937 and 1452667,166937 + 1452667 = 1619604,Reconciles reported closing cash,VERIFIED ARITHMETIC,P39-S012,Printed source has 166.937
+P39-FTEST-003,Land and buildings movement,1100000 plus 255000 minus 875000,1100000 + 255000 - 875000 = 480000,Conditional reconciliation,INFERRED,P39-S012,Asset identity not disclosed
+P39-FTEST-004,Statement and directors report profit,832667 and 832466,832667 - 832466 = 201,Unexplained discrepancy,CONTRADICTED,P39-S012,No cause disclosed
+P39-FTEST-005,Aggregator versus accounting figure,1490000 and 1456797,1490000 - 1456797 = 33203,Unresolved discrepancy,UNRESOLVED,P39-S015;P39-S012,May compare different concepts
+P39-FTEST-006,Post-disposal cash trace,Closing cash 1619604 and no later report,No transaction-level destination evidence,Not established,UNRESOLVED,P39-S005;P39-S012,Closing balance is not a bank trail

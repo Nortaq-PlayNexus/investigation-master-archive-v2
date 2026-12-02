@@ -1,0 +1,412 @@
+{
+  "generated": "2026-11-15",
+  "lanes": {
+    "police_investigations": [
+      {
+        "id": "IA001",
+        "type": "institutional_action",
+        "title": "1987 raid and removal of children from Lake Eildon/Kai Lama property",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_secondary_leads",
+        "sources": [
+          "S001",
+          "S003",
+          "S005",
+          "S008",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "IA002",
+        "type": "institutional_action",
+        "title": "Operation Forest investigation into The Family/adoption and document offences",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "testimony_reported_secondary",
+        "sources": [
+          "S005",
+          "S006",
+          "S008",
+          "S010",
+          "S011",
+          "S012",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      }
+    ],
+    "institutional_responses": [
+      {
+        "id": "IA003",
+        "type": "institutional_action",
+        "title": "Charging and resolution decisions in Hamilton-Byrne prosecutions",
+        "status": "reported_unverified",
+        "evidence_classification": "reported_secondary",
+        "sources": [
+          "S006",
+          "S008",
+          "S010",
+          "S014",
+          "S001"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "IA006",
+        "type": "institutional_action",
+        "title": "Civil claims and settlements by former members/children",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_civil",
+        "sources": [
+          "S003",
+          "S008",
+          "S013",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "IA007",
+        "type": "institutional_action",
+        "title": "Inquiry into recruitment methods and impacts of cults and organised fringe groups",
+        "status": "partially_verified",
+        "evidence_classification": "verified_institutional_record_partial",
+        "sources": [
+          "S005",
+          "S011"
+        ],
+        "gap_marker": "documented"
+      }
+    ],
+    "regulatory_activity": [
+      {
+        "id": "IA004",
+        "type": "institutional_action",
+        "title": "Alleged practices and oversight at Newhaven Hospital, Kew",
+        "status": "unverified_leads",
+        "evidence_classification": "allegation_secondary_lead",
+        "sources": [
+          "S008",
+          "S015",
+          "S006"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "PG003",
+        "type": "prosecution_gap",
+        "title": "no_criminal_finding_identified_for_alleged_clinical_misconduct: Howard Whitaker",
+        "status": "unverified",
+        "evidence_classification": "allegation_unverified",
+        "sources": [
+          "S008",
+          "S015"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      },
+      {
+        "id": "PG004",
+        "type": "prosecution_gap",
+        "title": "no_criminal_finding_identified_for_alleged_clinical_misconduct: John Mackay",
+        "status": "unverified",
+        "evidence_classification": "allegation_unverified",
+        "sources": [
+          "S008",
+          "S015"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      },
+      {
+        "id": "PG005",
+        "type": "prosecution_gap",
+        "title": "no_criminal_finding_identified_for_alleged_institutional_role: Marion Villimek",
+        "status": "unverified",
+        "evidence_classification": "allegation_unverified",
+        "sources": [
+          "S008",
+          "S015"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      }
+    ],
+    "child_protection_activity": [
+      {
+        "id": "IA005",
+        "type": "institutional_action",
+        "title": "Adoption/registration irregularities and safeguarding around children in The Family",
+        "status": "reported_unverified",
+        "evidence_classification": "reported_testimony_secondary",
+        "sources": [
+          "S001",
+          "S005",
+          "S008",
+          "S011",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "PG008",
+        "type": "prosecution_gap",
+        "title": "possible_systemic_non_intervention_pre_1987: Child welfare/adoption/registry bodies (specific agencies unidentified)",
+        "status": "insufficient_evidence",
+        "evidence_classification": "gap_insufficient_evidence",
+        "sources": [
+          "S001",
+          "S003",
+          "S008",
+          "S011"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      }
+    ],
+    "criminal_proceedings": [
+      {
+        "id": "LP001",
+        "type": "legal_proceeding",
+        "title": "Extradition proceeding (US): Matter of Extradition of Hamilton-Byrne",
+        "status": "verified_text_captured_secondary_host",
+        "evidence_classification": "independently established finding (US court opinion text captured from secondary host; see S009 note)",
+        "sources": [
+          "S009",
+          "S014"
+        ],
+        "gap_marker": "documented"
+      },
+      {
+        "id": "LP002",
+        "type": "legal_proceeding",
+        "title": "Extradition proceeding (US): Matter of Extradition of Hamilton-Byrne",
+        "status": "verified_text_captured_secondary_host",
+        "evidence_classification": "independently established finding (US court opinion text captured from secondary host; see S009 note)",
+        "sources": [
+          "S009",
+          "S014"
+        ],
+        "gap_marker": "documented"
+      },
+      {
+        "id": "LP003",
+        "type": "legal_proceeding",
+        "title": "Australian criminal proceedings following extradition (Operation Forest-related document offences)",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_outcome_pending_primary_AU_record",
+        "sources": [
+          "S001",
+          "S005",
+          "S006",
+          "S008",
+          "S010",
+          "S011",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP004",
+        "type": "legal_proceeding",
+        "title": "Australian criminal proceedings following extradition (document offences)",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_outcome_pending_primary_AU_record",
+        "sources": [
+          "S001",
+          "S005",
+          "S006",
+          "S008",
+          "S010",
+          "S011",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP013",
+        "type": "legal_proceeding",
+        "title": "Perjury/false document matters and cooperation (reported/testimony)",
+        "status": "reported_unverified",
+        "evidence_classification": "testimony_reported_unverified",
+        "sources": [
+          "S005",
+          "S010",
+          "S011",
+          "S012"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "PG001",
+        "type": "prosecution_gap",
+        "title": "no_child_abuse_conviction_identified: Anne Hamilton-Byrne",
+        "status": "reported_unverified",
+        "evidence_classification": "allegation_and_reported_non_prosecution",
+        "sources": [
+          "S001",
+          "S003",
+          "S005",
+          "S008",
+          "S010",
+          "S011",
+          "S014"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      },
+      {
+        "id": "PG002",
+        "type": "prosecution_gap",
+        "title": "no_child_abuse_conviction_identified: William (Bill) Hamilton-Byrne",
+        "status": "reported_unverified",
+        "evidence_classification": "allegation_and_reported_non_prosecution",
+        "sources": [
+          "S006",
+          "S008",
+          "S010",
+          "S014"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      },
+      {
+        "id": "PG006",
+        "type": "prosecution_gap",
+        "title": "uncertain_prosecution_outcome: Peter Kibby",
+        "status": "reported_unverified",
+        "evidence_classification": "reported_testimony_secondary",
+        "sources": [
+          "S005",
+          "S010",
+          "S011",
+          "S012"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      },
+      {
+        "id": "PG007",
+        "type": "prosecution_gap",
+        "title": "potential_enabling_conduct_unindividuated: Unidentified professionals (doctors, lawyers, social workers)",
+        "status": "unverified",
+        "evidence_classification": "allegation_general_unattributed",
+        "sources": [
+          "S008",
+          "S014",
+          "S015"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      },
+      {
+        "id": "PG009",
+        "type": "prosecution_gap",
+        "title": "withdrawn_or_dropped_charges: Anne Hamilton-Byrne; William Hamilton-Byrne",
+        "status": "reported_unverified",
+        "evidence_classification": "reported_procedural_outcome",
+        "sources": [
+          "S006",
+          "S008",
+          "S010",
+          "S014",
+          "S011"
+        ],
+        "gap_marker": "negative_finding_or_documented_gap"
+      }
+    ],
+    "civil_proceedings": [
+      {
+        "id": "LP005",
+        "type": "legal_proceeding",
+        "title": "Creese v Life For All Creatures Ltd & Ors (group proceeding)",
+        "status": "partially_extracted_court_materials",
+        "evidence_classification": "court-supervised settlement (partially extracted court materials); no admission/no merits findings as stated",
+        "sources": [
+          "S014",
+          "S005"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP006",
+        "type": "legal_proceeding",
+        "title": "Crawford v Hamilton-Byrne (reported civil claim)",
+        "status": "verified_filing_reported_outcome_unknown",
+        "evidence_classification": "allegation_civil_claim_filed",
+        "sources": [
+          "S003",
+          "S013"
+        ],
+        "gap_marker": "documented"
+      },
+      {
+        "id": "LP007",
+        "type": "legal_proceeding",
+        "title": "Rebecca Cook-Hamilton v Anne Hamilton-Byrne (reported civil claim)",
+        "status": "reported_unverified",
+        "evidence_classification": "reported_civil_outcome_unverified",
+        "sources": [
+          "S008",
+          "S013"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP008",
+        "type": "legal_proceeding",
+        "title": "Cynthia Chan civil/property claims (reported)",
+        "status": "reported_unverified",
+        "evidence_classification": "reported_civil_outcome_unverified",
+        "sources": [
+          "S008",
+          "S013"
+        ],
+        "gap_marker": "gap_or_partial"
+      }
+    ],
+    "welfare_related_proceedings": [
+      {
+        "id": "LP009",
+        "type": "legal_proceeding",
+        "title": "Welfare/social security fraud prosecution (reported)",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_conviction_secondary",
+        "sources": [
+          "S008",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP010",
+        "type": "legal_proceeding",
+        "title": "Welfare/social security fraud prosecution (reported)",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_conviction_secondary",
+        "sources": [
+          "S008",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP011",
+        "type": "legal_proceeding",
+        "title": "Welfare/social security fraud prosecution (reported)",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_conviction_secondary",
+        "sources": [
+          "S008",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      },
+      {
+        "id": "LP012",
+        "type": "legal_proceeding",
+        "title": "Welfare/social security fraud prosecution (reported)",
+        "status": "reported_unverified_primary",
+        "evidence_classification": "reported_conviction_secondary",
+        "sources": [
+          "S008",
+          "S014"
+        ],
+        "gap_marker": "gap_or_partial"
+      }
+    ]
+  },
+  "note": "Documentary gaps and negative findings shown distinctly from documented actions/outcomes."
+}

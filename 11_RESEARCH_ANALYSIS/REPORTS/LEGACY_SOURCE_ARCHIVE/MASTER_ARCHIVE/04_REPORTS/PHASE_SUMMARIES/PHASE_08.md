@@ -1,0 +1,22 @@
+﻿# PHASE_08
+
+**Status:** canonical present
+
+| Measure | Count |
+| --- | ---: |
+| Canonical workspace files | 67 |
+| Snapshot files | 391 |
+| External candidate files | 0 |
+| Hash-verified migrated files | 458 |
+
+**Scope note:**
+
+
+Preserved file-level material; semantic completeness requires inherited phase registers and content audit.
+
+**Source locations:**
+
+
+C:/Users/PlayNexus/investigations/lake-eildon-the-family/logs; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_01; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_02; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_03; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_04; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_05; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_06; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_07; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_08; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_09; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_10; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_11; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_12; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_13; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_14; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_15; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/agents/agent_16; C:/Users/PlayNexus/investigations/lake-eildon-the-family/reports/phase8/pre_modification_backups; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/data; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/data/requests; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/data/visual_intelligence; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/dossiers/individuals; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/dossiers/institutions; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/journalist_package; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/logs; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/logs/phase6; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/notes; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/phase4_visual_intelligence_app; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/phase4_visual_intelligence_app/data_visual_intelligence; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/reports; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/reports/phase6; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/reports/phase7; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/scripts; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/sources; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/sources/extracted_text; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/sources/extracted_text/S017_page_images; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/sources/originals; C:/Users/PlayNexus/investigations/lake-eildon-the-family_phase8_backup_20261116_131414/sources/originals/preserved_S017_pre_verification
+
+This is an archive inventory summary, not a new factual finding. Claims, entities, chronology and evidentiary limits remain in the preserved source registers under `01_PHASES/CANONICAL_WORKSPACE`.

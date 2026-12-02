@@ -1,0 +1,12 @@
+# Visual Evidence Analysis subsystem (Phase 16A)
+# Core (present in audited env): Pillow, opencv-python, numpy, pymupdf/fitz, pdfplumber, pypdf, pytesseract
+Pillow>=10.0
+opencv-python>=4.8
+numpy>=1.26
+pymupdf>=1.23
+pdfplumber>=0.10
+pypdf>=4.0
+pytesseract>=0.3.10
+# Optional OCR engines (not installed in audited env): easyocr, paddleocr
+# Optional UI (do not install without approval): PySide6
+# Optional external binaries (manual install, approval required): tesseract-ocr, ocrmypdf, poppler

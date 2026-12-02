@@ -1,0 +1,14 @@
+item_id,category_or_item,amount_or_value_as_transcribed,page_references,basis,verification_status,notes
+I001,Real estate in Victoria,NIL,"G45 (Inventory p1, per guide)",NIL (as transcribed in supplied notes/OCR context),NOT VERIFIED,Scan required to confirm entry and any handwritten marks.
+I002,"Personal estate - Money at bank, Bendigo and Adelaide Bank","$36,177.35",G45,Amount per supplied notes/OCR excerpt; account identifier sensitive/omitted in summary,NOT VERIFIED,"Verify digits, cents, and account details on scan; do not republish sensitive identifiers."
+I003,"Personal estate - Jewellery, valued by Belmore Fine Jewellers","$19,832.00",G46,Per supplied notes,NOT VERIFIED,Verify amount and valuer name.
+I004,"Personal estate - Items at 1447 Mount Dandenong Tourist Road, Olinda (executor's estimate)",$500.00,G46,Per supplied notes,NOT VERIFIED,Verify address and amount.
+I005,Personal estate - Items at Bright Self Storage (executor's estimate),$750.00,G46,Per supplied notes,NOT VERIFIED,Verify facility name and amount.
+I006,"Personal estate - Refundable accommodation deposit, Royal Freemasons Ltd","$202,060.00",G46,Per supplied notes,NOT VERIFIED,Verify payee/entity and amount.
+I007,Total personal estate in Victoria (stated),"$259,319.35",G46,"Per supplied notes; sum of I002-I006 = $259,319.35 (arithmetically consistent with listed components)",PARTIALLY VERIFIED (arithmetic of transcribed figures) / values NOT VERIFIED against scan,Confirm stated total on form.
+I008,Assets outside Victoria,NIL,G46,Per supplied notes,NOT VERIFIED,
+I009,Total gross value line (form),$0.00 (as reported in supplied notes - possible discrepancy),G46,Supplied notes flag apparent 'TOTAL GROSS VALUE' showing $0.00 inconsistent with listed personal estate,NOT VERIFIED (presence/value and reason not visually confirmed),Must verify exact line on scan; do not infer misconduct from discrepancy alone.
+I010,Liability - Seutika Pharmacy,$142.42,G46,Per supplied notes,NOT VERIFIED,
+I011,Liability - Life For All Creatures Ltd,"$42,566.92",G46,Per supplied notes,NOT VERIFIED,Critical entity reference; verify exact creditor name and amount on scan.
+I012,Total liabilities (stated),"$42,709.34",G46,"Per supplied notes; $142.42+$42,566.92=$42,709.34 (arithmetically consistent)",PARTIALLY VERIFIED (arithmetic of transcribed figures) / values NOT VERIFIED against scan,
+I013,"Arithmetic difference (personal estate minus liabilities, calculated)","$216,610.01",G45-G46 (calculated from transcribed I007-I012),Calculated only from supplied figures; not a formally certified net estate value,NOT VERIFIED (depends on unverified inputs; not stated on form per notes),"Use only as calculation note, not fact of net estate."

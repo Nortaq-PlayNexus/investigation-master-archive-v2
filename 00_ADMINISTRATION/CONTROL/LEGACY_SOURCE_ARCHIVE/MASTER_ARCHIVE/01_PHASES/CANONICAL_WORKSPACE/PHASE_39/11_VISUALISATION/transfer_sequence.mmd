@@ -1,0 +1,20 @@
+flowchart LR
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef contradicted fill:#ead1dc,stroke:#741b47,color:#000
+
+    P["35 Belgrave-Ferny Creek Road\nPFI 209660358"]:::verified
+    T20["2 Jun 2020\nreported transfer"]:::reported
+    T25["7 Nov 2025\nreported sale AUD 1,490,000"]:::reported
+    T26["31 Mar 2026\nTibet sale cash flow AUD 1,456,797"]:::verified
+    X["Legal parties and instruments\nunknown"]:::unresolved
+    D["AUD 33,203 difference"]:::contradicted
+
+    P -.-> T20
+    P -.-> T25
+    P --> T26
+    T20 -.-> X
+    T25 -.-> X
+    T25 -.-> D
+    T26 -.-> D

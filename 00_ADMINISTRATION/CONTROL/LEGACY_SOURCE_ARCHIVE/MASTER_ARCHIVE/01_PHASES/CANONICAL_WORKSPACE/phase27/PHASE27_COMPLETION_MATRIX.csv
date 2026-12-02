@@ -1,0 +1,15 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM27-001,Control,Phase 27 additive boundary,COMPLETE,PHASE27_README.md,Preserve Phases 1-26 and their manifests,No legacy file overwritten
+CM27-002,Audit,Workspace and canonical-schema audit,COMPLETE,PHASE27_SEARCH_LOG.csv; PHASE27_SOURCE_REGISTER.csv,Append only new source-linked rows,No Git change ledger available
+CM27-003,S017,Selected scan visual verification,COMPLETE_WITH_LIMITS,PHASE27_S017_VISUAL_VERIFICATION.csv,Seek certified/original records if lawfully available,Copy scans and page limitation preserved
+CM27-004,Helco,Local RTF registration and provenance boundary,COMPLETE_WITH_LIMITS,PHASE27_SOURCE_REGISTER.csv; P27-LOCAL-002,Obtain official copy and exhibits,Local derivative not treated as authenticated official copy
+CM27-005,Acquisition,Document acquisition matrix,COMPLETE_WITH_GAPS,DOCUMENT_ACQUISITION_MATRIX.csv,Use approved routes for critical records,No private or restricted request made
+CM27-006,Property,Property ownership reconstruction,COMPLETE_WITH_GAPS,PROPERTY_OWNERSHIP_RECONSTRUCTION.csv,Obtain certified titles and instruments,Four workstreams remain separate
+CM27-007,Financial,Financial reconciliation,COMPLETE_WITH_GAPS,FINANCIAL_RECONCILIATION.csv,Obtain estate accounts and bank records,No difference treated as missing money or wrongdoing
+CM27-008,Identity,Identity hypothesis tests,COMPLETE_WITH_GAPS,IDENTITY_HYPOTHESIS_TESTS.csv,Obtain discriminating primary records,No name-only merge
+CM27-009,Police,Operation Forest evidence review,COMPLETE_WITH_GAPS,OPERATION_FOREST_EVIDENCE_REVIEW.md,Compare eventual police archive with Creese schedules,Unavailable records are not evidence of police failure
+CM27-010,Contradictions,Contradiction register,COMPLETE,CONTRADICTION_REGISTER.csv,Resolve only with primary records,Allegations and procedural outcomes remain distinct
+CM27-011,Gaps,Priority evidence-gap register,COMPLETE,EVIDENCE_GAPS_AND_PRIORITIES.md,Use lawful access pathways,No restricted request made
+CM27-012,Reporting,Investigation update,COMPLETE_WITH_GAPS,PHASE27_INVESTIGATION_UPDATE.md,Reassess after primary retrieval,No predetermined conclusion
+CM27-013,Validation,Structural and integrity validation,COMPLETE,PHASE27_VALIDATION_REPORT.md,"Re-run if any Phase 27 file changes","Strict CSV, provenance, boundary and cross-phase checks pass"
+CM27-014,Integrity,Phase 27 hash manifest,COMPLETE,PHASE27_HASH_MANIFEST.csv,"Hash final Phase 27 files and exclude the manifest itself",Manifest excludes itself and must be regenerated after any Phase 27 edit

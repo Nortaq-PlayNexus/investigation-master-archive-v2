@@ -1,0 +1,22 @@
+flowchart LR
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef inferred fill:#cfe2f3,stroke:#1155cc,color:#000
+
+    H1968["1968 Vol 4668 Folio 495\nseven joint proprietors per Kibby"]:::verified
+    H1996["1996 SPA vesting application\nU191789H"]:::verified
+    H1998["1998 SPA not entitled to be\nrecorded in Kibby outcome"]:::verified
+    U2020["2020 reported transfer\nparties and legal form unknown"]:::reported
+    U2025["2025 reported sale\nAUD 1,490,000"]:::reported
+    L1["TP827991 Lot 1\nregistered owner unknown"]:::unresolved
+    L2["TP827991 Lot 2\nregistered owner unknown"]:::unresolved
+    F2026["2026 Tibet report\naccounting disclosure only"]:::verified
+
+    H1968 --> H1996
+    H1996 --> H1998
+    H1998 -.-> U2020
+    U2020 -.-> U2025
+    U2025 -.-> F2026
+    F2026 -.-> L1
+    F2026 -.-> L2

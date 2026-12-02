@@ -1,0 +1,18 @@
+flowchart LR
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef separate fill:#d9d2e9,stroke:#674ea7,color:#000
+
+    SPA["Santiniketan Park Association Inc\nKibby party"]:::verified
+    TCS["Tibetan Cultural Society\nno identifier"]:::unresolved
+    TIB["Tibet Cultural Centre Limited\nABN 40 133 541 330"]:::verified
+    LFAC["Life For All Creatures Ltd\nABN 16 096 549 003"]:::separate
+    PROP["35 Belgrave-Ferny Creek Road\nfinancial disclosure"]:::verified
+    BUY["Purchaser\nunknown"]:::unresolved
+
+    SPA -.->|"reported 2020 role"| TCS
+    TCS -.->|"alias unresolved"| TIB
+    TIB -->|"report names sale line"| PROP
+    LFAC -.->|"no documentary bridge"| TIB
+    PROP -.->|"vendor and purchaser absent"| BUY

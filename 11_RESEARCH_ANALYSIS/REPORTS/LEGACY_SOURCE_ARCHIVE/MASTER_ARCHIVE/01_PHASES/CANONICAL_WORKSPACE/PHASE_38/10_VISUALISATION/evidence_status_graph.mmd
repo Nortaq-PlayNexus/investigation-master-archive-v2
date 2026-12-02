@@ -1,0 +1,27 @@
+flowchart TD
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef inferred fill:#cfe2f3,stroke:#1155cc,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef contradicted fill:#ead1dc,stroke:#741b47,color:#000
+
+    G["Official geometry\nPFI address = Lot 1 union Lot 2"]:::verified
+    K["Kibby court result\nlimited title context"]:::verified
+    S["Secondary 2020/2025 reports"]:::reported
+    F["Tibet financial disclosure"]:::verified
+    I["Tibet / society identity bridge"]:::unresolved
+    P["Registered owner and purchaser"]:::unresolved
+    C["AUD 1,490,000 vs AUD 1,456,797"]:::contradicted
+    H["AUD 875,000 implied carrying value"]:::inferred
+    L["LFAC proceeds bridge"]:::unresolved
+
+    G -->|"supports parcel lead"| P
+    K -.->|"historic lead only"| P
+    S -.->|"reported transaction leads"| P
+    F -->|"names address and amounts"| H
+    F -.->|"does not identify title"| P
+    S -.->|"entity names conflict"| I
+    F -.->|"current entity only"| I
+    S -.-> C
+    F -.-> C
+    F -.-> L

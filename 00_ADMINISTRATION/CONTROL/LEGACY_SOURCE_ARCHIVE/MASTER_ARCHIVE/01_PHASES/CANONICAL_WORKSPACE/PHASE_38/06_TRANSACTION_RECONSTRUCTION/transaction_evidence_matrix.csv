@@ -1,0 +1,12 @@
+matrix_id,transaction_id,source_id,source_statement,evidence_class,independence_group,relationship,status,limitation
+P38-TXM-001,P38-TXN-001,P38-S005,Kibby records 1968 transfer and seven joint proprietors,P3,SG-038-KIBBY,Direct limited court observation,VERIFIED limited,Not original title
+P38-TXM-002,P38-TXN-002,P38-S005,Kibby records SPA vesting application U191789H,P3,SG-038-KIBBY,Direct court observation,VERIFIED limited,Application was not allowed
+P38-TXM-003,P38-TXN-003,P38-S005,Kibby records SPA not entitled to be recorded as proprietor,P3,SG-038-KIBBY,Direct judgment result,VERIFIED,Limited to the proceeding
+P38-TXM-004,P38-TXN-004,P38-S006,OnTheHouse reports 2 June 2020 transfer,A2,SG-038-SECONDARY-PROPERTY,Secondary transaction lead,REPORTED only,No transferor/transferee instrument
+P38-TXM-005,P38-TXN-004,P38-S007,Age mirror reports non-monetary transfer to Tibet Cultural Centre Limited,A2,SG-038-SECONDARY-PROPERTY,Attributed secondary claim,REPORTED only,No public instrument captured
+P38-TXM-006,P38-TXN-004,P38-S008,Saturday Paper reports bequest to Victorian Tibetans,A2,SG-038-SECONDARY-PROPERTY,Alternative secondary narrative,REPORTED only,Legal terminology and entity identity conflict
+P38-TXM-007,P38-TXN-005,P38-S006,OnTheHouse reports 7 November 2025 sale for AUD 1490000,A2,SG-038-SECONDARY-PROPERTY,Aggregator event lead,REPORTED only,No title or settlement data
+P38-TXM-008,P38-TXN-006,P38-S012,2025-26 report names sale of address for AUD 1456797,P2,SG-038-TIBET,Official financial disclosure,VERIFIED disclosure,Not necessarily gross consideration
+P38-TXM-009,P38-TXN-006,P38-S011,ACNC AIS matches statement profit and key totals,P2,SG-038-TIBET,Corroborates reporting total,CORROBORATED,Self-reported AIS fields
+P38-TXM-010,P38-TXN-007,P38-S012,Report shows closing cash and land/buildings,P2,SG-038-TIBET,Post-disposal balance evidence,VERIFIED disclosure,No later destination or title mapping
+P38-TXM-011,P38-TXN-006,P38-S006,Aggregator price differs from accounting cash-flow line,C1,SG-038-CROSSDOMAIN,Observed discrepancy,CONTRADICTED or unresolved,May compare different concepts

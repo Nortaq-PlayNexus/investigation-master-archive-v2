@@ -1,0 +1,68 @@
+﻿# Phase 8 — Agent 14: Source Verification and Contradiction Auditor (Wave 2)
+
+**Project:** `C:\Users\PlayNexus\investigations\lake-eildon-the-family`  
+**Date:** 2026-11-16  
+**Scope audited (read-only):** `reports/phase8/agents/agent_02/`–`agent_13/` (REPORT.md, key CSVs where present), with baseline cross-checks against `reports/phase7/PHASE7_MASTER_REPORT.md`, `data/legal_proceedings.csv`, `data/master_claim_source_crossref.csv`, `sources/source_registry.csv`, `data/entities.csv`, `data/timeline_events.csv`.
+
+## 1. Summary
+- **Method:** Independent consistency/evidence audit (no master/shared register edits). Checked for unsupported allegations, identity/date/attribution errors, circular/duplicate sourcing treated as independent, contradictions, missing primary evidence, legal-terminology and inference overstatement, and improper upgrades (settlement≠admission/merits, allegation≠conviction, association≠participation/membership, missing doc≠concealment, catalogue/snippet≠recovery).
+- **Overall:** Wave 1 agents are largely disciplined: **no fabricated primary recoveries** detected, PDR001/PDR004/PDR005/PDR006-PDR011 remain correctly unresolved/reported in line with Phase 7 and `legal_proceedings.csv`, and Creese (S014/LP005) is consistently not upgraded to admission/merits. **No invented issues added.**
+- **Material issues found:** (a) **S017 verification labeling inconsistency** — agent_06 marks all 57 pages `PARTIALLY_VERIFIED` in `S017_PAGE_VERIFICATION_REGISTER.csv` despite stating no semantic/visual pixel inspection (risk of misread as partial visual verification); Phase 7/other agents state *not visually verified/pending*; (b) **citation/host-precision points** — agent_07 describes S009 extradition material as “directly documented…” but S009 is verified opinion text captured from secondary host (pending official/PACER) per baselines; agent_02 cites S021 wording but S021 is not present in `sources/source_registry.csv` (S001–S024) as audited; (c) persistent **primary-evidence gaps and duplicate secondary reporting** (AU 1993–94 outcomes, welfare-fraud convictions/amounts, Kibby disposition/discipline, Operation Forest specifics) correctly flagged by agents but must not be consolidated upward.
+
+## 2. Methodology
+1. Enumerated Wave 1 outputs and key CSVs (agents 02–13).  
+2. Read all agent REPORTs and sampled/inspected key CSVs: `agent_02/acquisition_matrix.csv`, `agent_03/identity_outcome_status.csv`, `agent_04/individual_outcome_records.csv`, `agent_05/chronology.csv`, `agent_06/S017_PAGE_VERIFICATION_REGISTER.csv` (57 rows, G01–G57), `agent_07/connections_evidence.csv`, `agent_08/masonic_evidence_matrix.csv`, `agent_09/survivor_bibliography.csv`, `agent_10/academic_sources.csv`, `agent_11/institutional_findings.csv`, `agent_12/financial_property_evidence.csv`, `agent_13/claim_origin_tracing.csv`/`newspaper_sources.csv`.  
+3. Cross-checked against baselines: `PHASE7_MASTER_REPORT.md` (no primary recoveries; S017 not visually verified; PDR statuses; Masonic/Creese limits), `data/legal_proceedings.csv` (LP001–LP013 classifications/statuses), `data/master_claim_source_crossref.csv` (CL014–CL018 incl. S014 verified limited, S017 pending visual), `sources/source_registry.csv` (S001–S024 coverage), plus `data/entities.csv`/`data/timeline_events.csv` for identity/event context.  
+4. Recorded issues/downgrades/confirmations in `audit_findings.csv` with file/row/item references.
+
+## 3. Findings per agent (issues / rejections / downgrades / confirmations)
+
+| Agent | Issues / corrections / downgrades | Confirmed / acceptable (with caveats) | Status for consolidation |
+|---|---|---|---|
+| **02 PDR001 (Vic criminal)** | **F001 (low, citation_precision):** cites S021 for venue wording (`REPORT.md` sec 3,6,8) but S021 not in `sources/source_registry.csv`; provenance not independently verified. **F002 (med):** 26 Sep 1994/$5k traced to secondary leads (Age unretrieved) — must remain reported/unverified (cf. `data/legal_proceedings.csv` LP003,LP004; Phase 7). | No primary recovered; elements (court/case no./statutes/plea/orders/sentencing/discontinuances/appeals) correctly unresolved/reported; duplicate repeats not treated as corroboration (`search_log.csv`, `acquisition_matrix.csv`). | **Safe as unresolved/reported lead summary only.** |
+| **03 Peter Kibby (PDR005)** | **F003 (med):** arrest/charge/cooperation remain testimony/reported; disposition/discipline unknown — no upgrade possible (LP013; Phase 7). Same-name caution appropriate. | Correct separation of arrest/charge vs conviction/finding/discipline; S016 not conflated with perjury/discipline; `identity_outcome_status.csv` consistent. | **Safe as testimony/reported + unresolved.** |
+| **04 Welfare fraud (PDR004)** | **F004 (med):** LP009–LP012 amounts/periods/convictions remain reported_unverified_primary; no primary recovered; duplicate secondary basis noted. | Per-person assessment, identity non-merge (“Travellyn Buchanan” unresolved), `individual_outcome_records.csv`/`acquisition_matrix.csv` cautious. | **Safe as reported_unverified only.** |
+| **05 Operation Forest (PDR006/011)** | **F005 (med):** raid date/site/count, warrants/seizures, mandates remain reported/testimony/disputed (C001,C002,C006; IA001–IA003); no primary recovered. | `chronology.csv` evidence-classified; access constraints noted. | **Safe as reported/disputed/unresolved.** |
+| **06 S017/probate** | **F006 (med, downgrade recommended):** `S017_PAGE_VERIFICATION_REGISTER.csv` sets `verification_status=PARTIALLY_VERIFIED` for 57/57 with no semantic/visual pixel inspection — misleading vs stated limitation and Phase 7 “NOT_VISUALLY_VERIFIED”. **F007 (high, guard):** originals/England dispatch/grant-on-copies are affidavit/probate-copy assertions pending visual verification; correctly warns missing originals ≠ forgery/concealment/tampering. | Structural mapping 57/57, priority pages flagged, cross-ref to CL016–CL018 (all pending visual) appropriate. | **Needs terminology downgrade for consolidation; content claims remain pending visual verification.** |
+| **07 International** | **F008 (low):** S009 framed as “directly documented…” though `legal_proceedings.csv` LP001/LP002 = `verified_text_captured_secondary_host` (pending official/PACER). **F009 (med):** S017-based properties/trusts/contacts pending visual; overseas presence/travel/property reported-unverified; no titles/filings recovered. | No Masonic membership inferred; distinctions (mention/payment/venue ≠ membership/control) maintained; `connections_evidence.csv`/`international_chronology.csv` largely classified. | **Safe with S009 host caveat and S017/reported caveats.** |
+| **08 Masonic** | **F010 (low, guarded):** no positive evidence found; negative search not proof of absence — correctly handled. | `masonic_evidence_matrix.csv` distinguishes provider/facility/property/ideological naming from fraternal membership/relationship; aligns with Phase 7. | **Safe to consolidate limited negative finding + caveats.** |
+| **09 Survivor literature** | **F011 (low):** memoir contents not read in workspace; metadata partly unverified; themes corroborated only at high level with C001–C004/C006 caveats. | No invented quotes/page numbers; `survivor_bibliography.csv` classifications reasonable. | **Safe as bibliography/testimony leads only.** |
+| **10 Academic/historical** | **F012 (low):** items A01–A07,SREF1–SREF3 mostly metadata/abstract/not-accessed or non-peer-reviewed genres; appropriately treated as leads, not case-proof. | Access limits stated (no paywalled full text claimed); S002 baseline noted. | **Safe as research leads/citation-chase.** |
+| **11 Institutional accountability** | **F013 (med):** 1992 Newhaven inquest via S008 reported-not-primary-verified; “no misconduct/child-abuse conviction identified in reviewed sources” not framed as exoneration; gaps unresolved. **F014 (info):** Creese correctly limited. | `institutional_findings.csv`/`acquisition_additions.csv` distinguish established/reported/testimony/gap; no presumption of deliberate corruption. | **Safe with reported/unresolved caveats preserved.** |
+| **12 Financial/property** | **F015 (low):** S014 terms documented (limited) but S017 figures/names/clauses pending visual; ACNC/ASIC/CAV pathways noted without overclaiming extraction. | `financial_property_evidence.csv` evidence-typed; no wrongdoing/ownership-control inference from testamentary text alone. | **Safe with S017-pending and access-limit caveats.** |
+| **13 Journalism/newspaper** | **F016 (med):** COT001–COT006 trace provenance and derivative repeats; **no primary scans/PDFs recovered** — correctly stated (e.g. `[1995] 1 VR 129` summary only, Age 17 Aug 1987 reprint lead). **F017 (low):** NS001–NS013 noted as registry candidates but not claimed captured. | `claim_origin_tracing.csv`/`newspaper_sources.csv` useful for provenance/next steps without upgrading facts. | **Safe as provenance leads only.** |
+
+## 4. Cross-agent contradictions and consistencies
+- **S017 status terminology (F018, med, contradiction):** `agent_06/S017_PAGE_VERIFICATION_REGISTER.csv` and report label `PARTIALLY_VERIFIED` (structural/OCR-guide only) vs Phase 7 (`reports/phase7/PHASE7_MASTER_REPORT.md` sec 6, S017 register baseline) and agents 07/08/10/12 wording *not visually verified/pending*. **Resolution:** standardize to “not visually verified; structural/OCR-guide mapping present”.
+- **S009 characterization (F008, low):** agent_07 “directly documented…” vs baselines’ “verified opinion text captured from secondary host” (`data/legal_proceedings.csv` LP001/LP002). **Resolution:** include host/PACER caveat.
+- **Consistent (no contradiction):** no Wave 1 agent claims recovery of AU primary criminal/welfare-fraud/Operation Forest records (**F019**); Creese settlement never treated as admission/merits finding (**F020, F014**; cf. CL014 in `data/master_claim_source_crossref.csv`, LP005); S017-derived facts (CL016–CL018) treated as pending visual verification outside agent_06 labeling; no Masonic membership/organisational relationship asserted; allegations/testimony not converted to convictions/findings.
+
+## 5. Evidence-classification corrections (recommended for consolidation)
+1. **Agent 06 S017 register/report:** reclassify/label all 57 rows as **not visually verified** (mapping/OCR-guide present) until scan-level visual review; do not present “PARTIALLY_VERIFIED” as visual confirmation.  
+2. **Agent 02 venue/date phrasing backed by S021:** treat as **reported/unverified secondary mention** unless S021 provenance/registry status is confirmed.  
+3. **Agent 07 extradition references to S009:** state **verified opinion text captured from secondary host (official/PACER copy pending)**, not unqualified primary retrieval.  
+4. **All agents (02–05,11,13):** AU 1993–94 outcomes (LP003/LP004), welfare-fraud convictions/details (LP009–LP012), Kibby charge/disposition/discipline (LP013), Operation Forest operational specifics — **reported/testimony/unresolved; no primary recovered**.  
+5. **S017 content claims (agents 06,07,12 and CL016–CL018):** **pending visual verification** (and external corroboration where applicable) — including limitation wording, originals/England custody, inventory figures/entities, property/testamentary text, facility/payee names.
+
+## 6. Items safe for consolidation vs must remain unresolved
+**Safe for consolidation (with stated limitations):**
+- No primary AU criminal/welfare/perjury/Operation Forest records recovered in Phase 7/8 Wave 1; PDR001/004/005/006/011 remain outstanding (Phase 7 sec 2–5; F019).  
+- *Matter of Extradition of Hamilton-Byrne*, 831 F. Supp. 287 — **opinion text captured from secondary host (S009), official/PACER pending** (LP001/LP002; F008).  
+- *Creese v LFAC* [2022] VSC 153 / S CI 2017 03007 — **settlement approved 29 Mar 2022, $600,000 incl. legal costs, no admission of liability, no merits findings** (LP005/CL014/S014).  
+- *Kibby v Santiniketan Park Association Inc* [1998] VSC 148 — verified civil judgment, **not** perjury/criminal/disciplinary disposition (S016).  
+- No reliable documentary evidence identified of AHB/The Family Masonic membership or Masonic organisational relationship in reviewed materials; name/facility/property/ideological collisions not affiliation (Phase 7 sec 7; F010).  
+- S017 scans enumerated/mapped (57 pages) but **not visually/semantically verified** (F006/F018).  
+- Bibliographic/academic/media provenance leads (agents 09,10,13) as **leads with access/content caveats**, not verified substantive claims (F011,F012,F016).
+
+**Must remain unresolved / not upgraded:**
+- AU 1993–94 Hamilton-Byrne case details/outcomes and Kibby/welfare-fraud legal/disposition outcomes absent primary records (LP003,LP004,LP009–LP013).  
+- Operation Forest raid particulars, warrants/seizures, orders, mandate/findings, and catalogue identifiers (IA001–IA003; C001,C002,C006).  
+- All S017 scan-content assertions (wording, limitation, custody/England chain, amounts/names/clauses, signatures/stamps) pending human/vision verification.  
+- Reported overseas properties/travel/organisational contacts without primary title/filing/correspondence corroboration.  
+- Any inference: settlement→admission/merits, allegation/testimony→conviction/finding, association/name mention→membership/participation/control, missing originals→concealment/forgery/tampering.
+
+## 7. Deliverables
+- `reports/phase8/agents/agent_14/REPORT.md`
+- `reports/phase8/agents/agent_14/audit_findings.csv` (20 findings: F001–F020)
+
+*No master/shared registers modified. No issues invented beyond evidenced discrepancies/gaps.*

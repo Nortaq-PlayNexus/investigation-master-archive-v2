@@ -1,0 +1,10 @@
+reconciliation_id,subject,reported_value,calculation_or_comparison,source_id,status,limitation
+P37-F001,Sale cash-flow line,AUD 1456797,Direct report line,P36-S018,verified financial disclosure,Not necessarily gross contract price or settlement amount
+P37-F002,Profit on disposal,AUD 581797,Direct income statement and Note 5 line,P36-S018,verified financial disclosure,Report does not identify asset title
+P37-F003,Implied carrying value,AUD 875000,1456797 minus 581797,P36-S018,inferred arithmetic,Only implied unless separately confirmed
+P37-F004,Comparative land and buildings,AUD 1100000,Statement of financial position 2025,P36-S018,verified financial disclosure,No parcel or valuation detail
+P37-F005,Property revaluation,AUD 255000,Income statement and Note 5 line,P36-S018,verified financial disclosure,Report does not establish which asset was revalued
+P37-F006,Closing land and buildings,AUD 480000,1100000 plus 255000 minus 875000,P36-S018,conditional reconciliation,Assumes same asset or portfolio and usual accounting treatment
+P37-F007,Closing cash,AUD 1619604,166937 plus 1452667,P36-S018,verified arithmetic,Opening figure has printed separator typo in cash-flow statement
+P37-F008,Directors report operating profit,AUD 832466,Compared with 832667 in statements,P36-S018,contradiction,No disclosed explanation for AUD 201 difference
+P37-F009,Statement/AIS profit,AUD 832667,Matches income statement Note 5 and AIS,P36-S016;P36-S018,verified,ACNC AIS does not reproduce director-report typo

@@ -1,0 +1,7 @@
+field_id,page,label_or_item_transcribed,transcribed_value,arithmetic_check_note,visual_verification_status,possible_explanation_class,confidence,notes
+INV-001,G45/G46,Total Personal Estate in Victoria,"AUD $259,319.35",numeric string as transcribed,NOT_VISUALLY_VERIFIED,OCR/transcription accurate OR error,TRANSCRIPTION_ONLY,Includes RAD/refundable deposit context per transcription aids
+INV-002,G45/G46,Real estate in Victoria,Nil,-,NOT_VISUALLY_VERIFIED,OCR/transcription accurate OR error,TRANSCRIPTION_ONLY,
+INV-003,G45/G46,Assets outside Victoria,Nil,-,NOT_VISUALLY_VERIFIED,OCR/transcription accurate OR error,TRANSCRIPTION_ONLY,
+INV-004,G45/G46,Liabilities (total),"AUD $42,709.34",components 16994.69+25714.65=42709.34 as transcribed,NOT_VISUALLY_VERIFIED,OCR/transcription accurate OR error,TRANSCRIPTION_ONLY,Components: Royal Freemasons/Centennial Lodge and Life For All Creatures Ltd (transcribed)
+INV-005,G45/G46,TOTAL GROSS VALUE (form line),AUD $0.00,"appears inconsistent with INV-001 if ordinary meaning assumed; 259319.35-42709.34=216610.01 (simple arithmetic, not a claimed form total)",NOT_VISUALLY_VERIFIED,OCR error / transcription error / form-layout or label misunderstanding / accounting classification / unexplained documentary inconsistency,TRANSCRIPTION_ONLY,Do not assume label meaning or allege understatement.
+INV-006,G44-G51,Stamps/handwritten entries/crossings/continuations,unknown,n/a,NOT_VISUALLY_VERIFIED,unknown,UNVERIFIED,Visual inspection required

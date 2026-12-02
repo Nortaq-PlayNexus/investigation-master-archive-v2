@@ -1,0 +1,294 @@
+{
+  "generated": "2026-11-15",
+  "method_note": "Dependency graph based on workspace provenance, source notes, and known citation/reproduction relationships. Not exhaustive; external citations in PDFs/articles not fully audited.",
+  "sources": {
+    "S001": {
+      "title": "The Family: 'Raised in a doomsday cult, I entered the real world at 15'",
+      "workspace_classification": "C - Supporting secondary evidence (reputable/news reporting or reprints; not independent primary proof of legal outcomes)",
+      "supported_claim_ids": [],
+      "origin": "Original BBC reporting/interview (2019)",
+      "reproduces": [],
+      "reproduced_by": [
+        "Media summaries (not indexed as separate source IDs)"
+      ],
+      "independently_verified_by": [
+        "Raid/removal context consistent with S003,S006,S008,S011,S014 leads but details differ (counts/site naming)"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Specific legal outcome wording/details without primary AU record"
+      ]
+    },
+    "S002": {
+      "title": "Revisiting Anne Hamilton-Byrne: New Evidence for Studying Australia's Most Notorious \\Cult\\\"\"",
+      "workspace_classification": "B - Strong secondary evidence (peer-reviewed/academic journal article; partial extraction)",
+      "supported_claim_ids": [
+        "CL001",
+        "CL013"
+      ],
+      "origin": "Cusack 2025, Journal of CESNUR (academic article)",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Some org/name/history elements echoed in S006/S008 (secondary)"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Claims dependent on bibliography/insider sources not fully audited in workspace"
+      ]
+    },
+    "S003": {
+      "title": "Cult leader accused of abuse",
+      "workspace_classification": "C - Supporting secondary evidence (reputable/news reporting or reprints; not independent primary proof of legal outcomes)",
+      "supported_claim_ids": [],
+      "origin": "ABC News report of 2004 civil filing",
+      "reproduces": [],
+      "reproduced_by": [
+        "S013/blog reproductions reference related reporting clusters (indirect)"
+      ],
+      "independently_verified_by": [
+        "Filing-stage fact consistent with S008/S013 leads; outcome unknown"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Abuse allegations (unadjudicated at time of report)"
+      ]
+    },
+    "S004": {
+      "title": "Cult Information and Family Support (CIFS) — website/resources",
+      "workspace_classification": "C/D - Archive/support website (relevant holdings not indexed)",
+      "supported_claim_ids": [],
+      "origin": "CIFS website/resources",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Holdings relevance not indexed"
+      ]
+    },
+    "S005": {
+      "title": "Inquiry into the recruitment methods and impacts of cults and organised fringe groups",
+      "workspace_classification": "B/C - Official inquiry portal/structure (partially captured); substantive findings not fully extracted",
+      "supported_claim_ids": [],
+      "origin": "Parliament of Victoria inquiry portal/materials",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "S011 transcript is part of inquiry record"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Specific findings/references pending full extraction"
+      ]
+    },
+    "S006": {
+      "title": "The Family — press kit (2016 film)",
+      "workspace_classification": "D/C - Promotional/secondary press kit (timeline claims require primary verification)",
+      "supported_claim_ids": [
+        "CL002",
+        "CL003",
+        "CL006",
+        "CL012"
+      ],
+      "origin": "2016 documentary press kit (promotional timeline)",
+      "reproduces": [
+        "Reported timelines from public accounts (not fully attributed in workspace)"
+      ],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Some dates consistent with S008/S009/S014 reporting; requires primary verification"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Official figures (e.g. 35,000 pages), precise charge/outcome characterisations"
+      ]
+    },
+    "S007": {
+      "title": "Publicly available historical reporting and court documentation",
+      "workspace_classification": "D - Placeholder collection (to collect/index)",
+      "supported_claim_ids": [],
+      "origin": "Placeholder collection/index",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "All (not compiled)"
+      ]
+    },
+    "S008": {
+      "title": "The Family (Australian New Age group)",
+      "workspace_classification": "D - Tertiary/compilation (use for leads/citation-chase only)",
+      "supported_claim_ids": [],
+      "origin": "Wikipedia compilation (tertiary)",
+      "reproduces": [
+        "Multiple cited secondary/primary sources (not all verified in workspace)"
+      ],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Some items corroborated by S001/S003/S009/S011/S014/S016; many remain leads"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Numerous claims require citation tracing and primary verification"
+      ]
+    },
+    "S009": {
+      "title": "Matter of Extradition of Hamilton-Byrne, 831 F. Supp. 287 (S.D.N.Y. 1993)",
+      "workspace_classification": "A - Primary evidence (court/archival record; with noted capture/verification limitations)",
+      "supported_claim_ids": [
+        "CL004",
+        "CL005"
+      ],
+      "origin": "US SDNY court opinion (Hamilton-Byrne extradition), captured via secondary host mirror",
+      "reproduces": [],
+      "reproduced_by": [
+        "Legal databases/mirrors; secondary reporting summaries"
+      ],
+      "independently_verified_by": [
+        "Consistent with reported extradition chronology in S006/S008/S014"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "AU affidavit exhibits and AU case outcomes not contained"
+      ]
+    },
+    "S010": {
+      "title": "Painful justice (Lex de Man interview)",
+      "workspace_classification": "C - Supporting secondary evidence (reputable/news reporting or reprints; not independent primary proof of legal outcomes)",
+      "supported_claim_ids": [],
+      "origin": "Herald Sun interview (Lex de Man) as reproduced on Cult Education Institute",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Kibby cooperation/document focus consistent in part with S011 testimony excerpts"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Attributed claims without primary records"
+      ]
+    },
+    "S011": {
+      "title": "Victorian Parliament transcript: Lex de Man & Ben Shenton (hearing)",
+      "workspace_classification": "A/B - Primary testimony record (parliamentary transcript excerpts; full page-cited extraction pending)",
+      "supported_claim_ids": [
+        "CL007",
+        "CL008",
+        "CL009",
+        "CL010"
+      ],
+      "origin": "Victorian Parliament public hearing transcript (Lex de Man & Ben Shenton)",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Some operational/legal context consistent with secondary reporting; requires records for factual assertions"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Operational figures, outcomes, institutional effects, and document handling assertions pending corroboration"
+      ]
+    },
+    "S012": {
+      "title": "48 Hours: Inside the Family cult (and related CBS reporting)",
+      "workspace_classification": "C - Supporting secondary evidence (reputable/news reporting or reprints; not independent primary proof of legal outcomes)",
+      "supported_claim_ids": [],
+      "origin": "CBS News broadcast/reporting",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Investigative narrative claims require corroboration"
+      ]
+    },
+    "S013": {
+      "title": "Payout for The Family sect victims / Herald Sun cluster (Aug 2009, via blog archive)",
+      "workspace_classification": "C - Supporting secondary evidence (reputable/news reporting or reprints; not independent primary proof of legal outcomes)",
+      "supported_claim_ids": [],
+      "origin": "Blog reproduction of Herald Sun cluster (archived/reproduced)",
+      "reproduces": [
+        "Herald Sun reporting (original not retrieved in workspace)"
+      ],
+      "reproduced_by": [],
+      "independently_verified_by": [],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Settlement amounts/outcomes; civil case details"
+      ]
+    },
+    "S014": {
+      "title": "Australia: Hamilton-Byrne's 'The Family' — case summary (Bound by Fear)",
+      "workspace_classification": "A - Primary evidence (court/archival record; with noted capture/verification limitations)",
+      "supported_claim_ids": [
+        "CL011",
+        "CL014"
+      ],
+      "origin": "Primary Creese court judgment/notices (retrieved) + Bound by Fear compilation context",
+      "reproduces": [
+        "Compilation summarizes proceedings; primary docs are original court materials in workspace copies"
+      ],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Primary terms confirmed by retrieved [2022] VSC 153 and notices"
+      ],
+      "contradicts": [
+        "Corrects earlier secondary timing confusion re approval date"
+      ],
+      "uncorroborated_claims": [
+        "Compilation statements beyond retrieved primary docs need verification"
+      ]
+    },
+    "S015": {
+      "title": "From Clinical Rooms to Cult Rituals... / Melbourne psychedelic history (Newhaven context)",
+      "workspace_classification": "D/C - Secondary historical narrative (claims require verification)",
+      "supported_claim_ids": [],
+      "origin": "Entheogenesis Australis / Primaldata article",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Newhaven/LSD/clearing allegations and historical claims"
+      ]
+    },
+    "S016": {
+      "title": "Kibby v Santiniketan Park Association Inc [1998] VSC 148 (also [1999] 1 VR 861)",
+      "workspace_classification": "A - Primary evidence (court/archival record; with noted capture/verification limitations)",
+      "supported_claim_ids": [
+        "CL015"
+      ],
+      "origin": "Supreme Court of Victoria judgment [1998] VSC 148 (primary)",
+      "reproduces": [],
+      "reproduced_by": [
+        "AustLII/VR reports/mirrors"
+      ],
+      "independently_verified_by": [
+        "Self-contained judicial findings within scope"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "Historical background recitals include evidence summaries; not all background facts independently adjudicated beyond proceeding"
+      ]
+    },
+    "S017": {
+      "title": "PROV probate file (copies): Will and Codicil of Anne Hamilton-Byrne (also known as Fiona McDonald), Supreme Court of Victoria 2019 (archive 9BF05092; court file notation 18130/2019, series VPRS 17379 inferred/unconfirmed)",
+      "workspace_classification": "A - Primary evidence (court/archival record; with noted capture/verification limitations)",
+      "supported_claim_ids": [
+        "CL016",
+        "CL017",
+        "CL018"
+      ],
+      "origin": "PROV/Supreme Court probate file copies (scanned) + user-supplied OCR/notes",
+      "reproduces": [],
+      "reproduced_by": [],
+      "independently_verified_by": [
+        "Internal consistency suggested by supplied summaries; pending visual verification of scans"
+      ],
+      "contradicts": [],
+      "uncorroborated_claims": [
+        "All transcribed fields pending visual verification; affidavit assertions not independent proof"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM22-001,Control,Phase 22 isolated directory and starting state,COMPLETE,phase22/PHASE22_STARTING_STATE.md,Use final protected-baseline comparison,No external action
+CM22-002,Recovery,ChatGPT research knowledge register,COMPLETE,phase22/CHATGPT_RESEARCH_KNOWLEDGE_REGISTER.csv,Add source captures only when independently obtained,Prompt material is not treated as primary evidence
+CM22-003,Recovery,ChatGPT research knowledge recovery report,COMPLETE,phase22/CHATGPT_RESEARCH_KNOWLEDGE_RECOVERY_REPORT.md,Preserve unavailable-material boundary,No hidden history or attachment access claimed
+CM22-004,Forensic review,Every Phase 21 file reviewed,COMPLETE,phase22/PHASE21_FORENSIC_FINDINGS_REVIEW.md,Regenerate only if Phase 21 changes,Phase 21 files preserved
+CM22-005,Claim control,Rumour to evidence register,COMPLETE,phase22/PHASE22_RUMOUR_TO_EVIDENCE_REGISTER.csv,Upgrade claims only with discriminating records,No unsupported allegations
+CM22-006,Responsibility,Individual responsibility matrix,COMPLETE,phase22/PHASE22_INDIVIDUAL_RESPONSIBILITY_MATRIX.csv,Keep anonymous authorship unresolved,No guilt by association
+CM22-007,Leads,New institutional and document leads report,COMPLETE,phase22/PHASE22_NEW_LEADS_REPORT.md,Develop identifiers before any approved request,No contact or personal-data collection
+CM22-008,Comparison,Cross-case analysis,COMPLETE,phase22/PHASE22_CROSS_CASE_ANALYSIS.md,Retain case separation and source limits,No cross-case identity inference
+CM22-009,Survivor justice,Survivor justice pathways,COMPLETE,phase22/PHASE22_SURVIVOR_JUSTICE_PATHWAYS.md,Use trusted adult and qualified professional review before action,User is a minor
+CM22-010,Recovery,Document recovery priorities,COMPLETE,phase22/PHASE22_DOCUMENT_RECOVERY_PRIORITIES.csv,Keep all targets approval-gated,No request or contact submitted
+CM22-011,Research control,Phase 22 search log,COMPLETE,phase22/PHASE22_SEARCH_LOG.csv,Append only genuinely completed read-only actions,No external action
+CM22-012,Open questions,Unresolved questions and resolution standard,COMPLETE,phase22/PHASE22_UNRESOLVED_QUESTIONS.md,Resolve only with source IDs and exact locators,Do not convert failed searches into absence
+CM22-013,Reporting,Phase 22 executive report,COMPLETE,phase22/PHASE22_EXECUTIVE_REPORT.md,Use as summary with source registers,No unsupported responsibility finding
+CM22-014,Documentation,Phase 22 README,COMPLETE,phase22/PHASE22_README.md,Keep status codes and controls stable,No external action
+CM22-015,Integrity,Phase 22 SHA-256 hash manifest,COMPLETE,phase22/PHASE22_HASH_MANIFEST.csv,Regenerate only if a Phase 22 file changes,Manifest excludes itself
+CM22-016,QA,CSV structure protected baseline and secret checks,COMPLETE,Phase 22 validation command output,No further action unless a Phase 22 file changes,No external action
+CM22-017,Recovery status,Unrecovered primary documents,PARTIAL_RECOVERY_DOCUMENTED,phase22/PHASE22_DOCUMENT_RECOVERY_PRIORITIES.csv,Recover only through approved lawful routes,Full judgment package statement archives and exhibits remain unavailable

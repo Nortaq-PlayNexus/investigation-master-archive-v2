@@ -1,0 +1,27 @@
+source_id,source_name,source_class,local_locator,independence_group,phase,status,limitations
+P36-S001,P36 LASSI TP827991 plan response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R001_LASSI_TP827991.json,SG-036-PROPERTY,36,captured,Spatial response only
+P36-S002,P36 LASSI 35 Belgrave address response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R002_LASSI_35_Belgrave.json,SG-036-PROPERTY,36,captured,Spatial response only
+P36-S003,P36 LASSI 31 Belgrave address response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R003_LASSI_31_Belgrave.json,SG-036-PROPERTY,36,captured,Zero result not negative proof
+P36-S004,P36 LASSI 1445 address response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R004_LASSI_1445_Olinda.json,SG-036-PROPERTY,36,captured,Zero result not negative proof
+P36-S005,P36 LASSI 1447 address response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R005_LASSI_1447_Olinda.json,SG-036-PROPERTY,36,captured,Zero result not negative proof
+P36-S006,P36 LASSI 35 geometry response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R006_LASSI_35_geometry.json,SG-036-PROPERTY,36,captured,Needs lot geometry comparison
+P36-S007,P36 LASSI Lot 1 geometry response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R007_LASSI_Lot1_geometry.json,SG-036-PROPERTY,36,captured,Spatial response only
+P36-S008,P36 LASSI Lot 2 geometry response,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R008_LASSI_Lot2_geometry.json,SG-036-PROPERTY,36,captured,Initial URL hostname error corrected
+P36-S009,SCV Creese judgment,P3,PHASE_36\11_RAW_DOCUMENTS\P36-R009_SCV_Creese_Judgment.pdf,SG-036-COURT,36,captured,Settlement and procedural scope
+P36-S010,SCV settlement approval notice,P3,PHASE_36\11_RAW_DOCUMENTS\P36-R010_SCV_Approval_Notice.pdf,SG-036-COURT,36,captured,Public notice only
+P36-S011,PROV catalogue route,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R011_PROV_SCI1994_04660.html,SG-036-NEWHAVEN,36,captured,JavaScript and restricted records
+P36-S012,ACNC LFAC profile,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R012_LFAC_ACNC_profile.json,SG-036-FINANCE,36,captured,Current profile only
+P36-S013,ACNC LFAC 2024 AIS,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R013_LFAC_ACNC_2024.json,SG-036-FINANCE,36,captured,Public AIS endpoint
+P36-S014,ACNC LFAC 2025 AIS,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R014_LFAC_ACNC_2025.json,SG-036-FINANCE,36,captured,Public AIS endpoint
+P36-S015,ACNC Tibet profile,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R015_Tibet_ACNC_profile.json,SG-036-FINANCE,36,captured,Current profile only
+P36-S016,ACNC Tibet 2025 AIS,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R016_Tibet_ACNC_2025.json,SG-036-FINANCE,36,captured,Public AIS endpoint
+P36-S017,LFAC 2023-24 report,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R017_LFAC_2023_24_report.pdf,SG-036-FINANCE,36,captured,Retained for comparison; no property claim based on it
+P36-S018,Tibet 2025-26 report,P2,PHASE_36\11_RAW_DOCUMENTS\P36-R018_Tibet_2025_26_report.pdf,SG-036-FINANCE,36,captured,Relevant pages recorded in financial reconstruction
+P35-S019,Creese prior extracted judgment,P3,PHASE_35\00_ADMIN\source_register.csv; sources\extracted_text\S014_VSC153_extracted.txt,SG-035-COURT,35,prior,Settlement without merits determination
+P35-S021,PROV Newhaven catalogue results,P2,PHASE_35\00_ADMIN\source_register.csv; PHASE_32\04_NEWHAVEN\prov_catalogue_search.md,SG-035-NEWHAVEN,35,prior,Catalogue metadata only
+P35-S028,Kibby judgment lineage,P3,PHASE_35\00_ADMIN\source_register.csv; sources\S016_kibby_v_registrar_of_titles_1998.md,SG-035-COURT,35,prior,Limited civil property scope
+P34-C002,Australian criminal matter reconciliation,LOCAL_SYNTHESIS,PHASE_34\02_RECONCILIATION\proceedings_reconciliation.csv,SG-034-SYNTHESIS,34,prior,Not an independent primary source
+P34-X002,TP827991 transaction crosswalk,LOCAL_SYNTHESIS,PHASE_34\02_RECONCILIATION\property_entity_crosswalk.csv,SG-034-SYNTHESIS,34,prior,Aggregator and media leads only
+P34-C011,Re Anne Hamilton-Byrne metadata reconciliation,LOCAL_SYNTHESIS,PHASE_34\02_RECONCILIATION\proceedings_reconciliation.csv,SG-034-SYNTHESIS,34,prior,Metadata is not full reasons or orders
+P34-C012,SCI 1994 04660 and VPRS 18582 catalogue reconciliation,LOCAL_SYNTHESIS,PHASE_34\02_RECONCILIATION\proceedings_reconciliation.csv,SG-034-SYNTHESIS,34,prior,Catalogue metadata is not file content
+P35-S026,Operation Forest records register,LOCAL_PRIOR_PHASE_REGISTER,PHASE_32\06_OPERATION_FOREST\archival_inventory.csv; PHASE_32\06_OPERATION_FOREST\operation_forest_missing_material.md,SG-035-OPERATION-FOREST,35,prior,No recovered Operation Forest file

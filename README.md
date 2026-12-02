@@ -6,15 +6,25 @@ source and has not been altered.
 
 ## Current state
 
-**Phase 0 — architecture scaffold only.**
+**Phase 1 complete; Batch A additive migration complete.**
 
-This repository currently contains directory contracts, preservation policies,
-identifier rules, and empty directory markers. No source documents, reports,
-register rows, evidence, or original files have been copied into it.
+The structure scaffold and repository-level Phase 1 inventory are complete.
+Batch A copied 3,477 non-pointer source, register, report, tool, and
+administrative records with SHA-256 verification. LFS pointer-only originals,
+generated backups, and restricted material remain explicitly deferred and
+recorded in the migration manifest.
 
-The next controlled step is **Phase 1: complete inventory** of the existing
-private archive. The inventory must be reviewed before any file migration or
-entity-resolution work begins.
+The next controlled step is review of the inventory and migration policy,
+followed by separate LFS evidence hydration and reconciliation batches. Entity
+resolution and canonical register population remain gated.
+
+Phase 1 outputs:
+
+- `MASTER_ARCHIVE_INVENTORY.csv`
+- `MASTER_ARCHIVE_INVENTORY.json`
+- `MASTER_ARCHIVE_STRUCTURE_REPORT.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_A_METADATA_DERIVED_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_A_METADATA_DERIVED_RECONCILIATION.md`
 
 ## Navigation axes
 
@@ -60,4 +70,3 @@ They must not become duplicate document stores.
 - Do not place secrets, caches, browser profiles, or unnecessary sensitive
   personal information in the repository.
 - Use Git LFS or another controlled evidence store for large immutable files.
-

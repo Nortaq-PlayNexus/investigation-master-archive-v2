@@ -1,0 +1,24 @@
+flowchart TD
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef inferred fill:#cfe2f3,stroke:#1155cc,color:#000
+    classDef contradicted fill:#ead1dc,stroke:#741b47,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+
+    SALE["Sale cash flow\nAUD 1,456,797"]:::verified
+    GAIN["Disposal gain\nAUD 581,797"]:::verified
+    CARRY["Implied carrying value\nAUD 875,000"]:::inferred
+    OPEN["Opening cash\nAUD 166,937\nprinted once as 166.937"]:::contradicted
+    FLOW["Net operating cash flow\nAUD 1,452,667"]:::verified
+    CLOSE["Closing cash\nAUD 1,619,604"]:::verified
+    REVAL["Property revaluation\nAUD 255,000"]:::verified
+    LAND["Closing land and buildings\nAUD 480,000"]:::verified
+    PRICE["Aggregator price\nAUD 1,490,000"]:::unresolved
+    DIFF["Difference\nAUD 33,203"]:::contradicted
+
+    SALE -->|"minus gain"| CARRY
+    OPEN --> FLOW
+    FLOW --> CLOSE
+    CARRY -.-> LAND
+    REVAL -.-> LAND
+    PRICE -.-> DIFF
+    SALE -.-> DIFF

@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-11-16T09:51:17.040331Z",
+  "originals_hash_verified": true,
+  "originals": [
+    {
+      "part": "P1",
+      "file": "PROV_9BF05092-FB6C-11EC-82E6-BB1C24F89678_part00001.pdf",
+      "path": "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family\\sources\\originals\\PROV_9BF05092-FB6C-11EC-82E6-BB1C24F89678_part00001.pdf",
+      "expected_sha256": "27402E8CCCD34127A7E7EE8455FBB28050754FC9CD48A82763F40CB084C9A830",
+      "actual_sha256": "27402E8CCCD34127A7E7EE8455FBB28050754FC9CD48A82763F40CB084C9A830",
+      "match": true,
+      "page_count_expected": 25
+    },
+    {
+      "part": "P2",
+      "file": "PROV_9BF05092-FB6C-11EC-82E6-BB1C24F89678_part00002.pdf",
+      "path": "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family\\sources\\originals\\PROV_9BF05092-FB6C-11EC-82E6-BB1C24F89678_part00002.pdf",
+      "expected_sha256": "85193DC71C08377E2EA2042F5E9E615BB7F5518377D599E39657B0CCAF7BE6CB",
+      "actual_sha256": "85193DC71C08377E2EA2042F5E9E615BB7F5518377D599E39657B0CCAF7BE6CB",
+      "match": true,
+      "page_count_expected": 25
+    },
+    {
+      "part": "P3",
+      "file": "PROV_9BF05092-FB6C-11EC-82E6-BB1C24F89678_part00003.pdf",
+      "path": "C:\\Users\\PlayNexus\\investigations\\lake-eildon-the-family\\sources\\originals\\PROV_9BF05092-FB6C-11EC-82E6-BB1C24F89678_part00003.pdf",
+      "expected_sha256": "70288D41AD09B249576F9CE7AA43A331B295B8B469963FBD3965003ADF5EAEC9",
+      "actual_sha256": "70288D41AD09B249576F9CE7AA43A331B295B8B469963FBD3965003ADF5EAEC9",
+      "match": true,
+      "page_count_expected": 7
+    }
+  ],
+  "extracted_page_images_count": 57,
+  "phase14_render_count": 27,
+  "phase16a_partial_run_note": "An initial full S017 runner pass was started and interrupted (timeout/manual stop) after creating 1 render, 1 OCR-attempt JSON, and DB file; registers here are generated from verified originals and preserved extracted page images for complete 57-page coverage."
+}

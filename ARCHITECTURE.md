@@ -56,5 +56,7 @@ records. They will not be silently replaced by normalized rows.
 | Controlled migration | Copy files only through a reviewed migration map and append-only manifest. |
 | Validation | Reconcile hashes, references, provenance, classifications, and orphan records. |
 
-No migration gate is open in this scaffold commit.
-
+The structure scaffold commit opened no migration gate. Batch A is limited to
+metadata, derived material, administrative files, and ordinary hydrated files;
+the original-evidence hydration gate and canonical-ID/register gate remain
+closed until review and reconciliation.

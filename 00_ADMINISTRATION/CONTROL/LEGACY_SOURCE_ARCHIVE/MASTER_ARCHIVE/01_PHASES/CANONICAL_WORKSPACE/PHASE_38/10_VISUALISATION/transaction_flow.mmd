@@ -1,0 +1,27 @@
+flowchart LR
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef inferred fill:#cfe2f3,stroke:#1155cc,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef contradicted fill:#ead1dc,stroke:#741b47,color:#000
+
+    A["35 Belgrave-Ferny Creek Road\nPFI 209660358"]:::verified
+    R2020["Reported 2020 transfer\nSPA / Tibet-related naming"]:::reported
+    R2025["Reported 2025 sale\nAUD 1,490,000"]:::reported
+    TIB["Tibet report\nAUD 1,456,797 cash flow"]:::verified
+    GAIN["Disposal gain\nAUD 581,797"]:::verified
+    CARRY["Implied carrying value\nAUD 875,000"]:::inferred
+    CASH["Closing cash\nAUD 1,619,604"]:::verified
+    BUYER["Purchaser and settlement\nunknown"]:::unresolved
+    DIFF["AUD 33,203 difference\nnot explained"]:::contradicted
+
+    A -.-> R2020
+    A -.-> R2025
+    A --> TIB
+    TIB --> GAIN
+    TIB --> CASH
+    TIB --> CARRY
+    R2025 -.-> DIFF
+    TIB -.-> DIFF
+    R2025 -.-> BUYER
+    TIB -.-> BUYER

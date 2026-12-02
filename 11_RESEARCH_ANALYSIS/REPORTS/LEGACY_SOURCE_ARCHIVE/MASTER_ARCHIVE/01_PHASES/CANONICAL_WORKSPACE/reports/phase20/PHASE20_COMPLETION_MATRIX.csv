@@ -1,0 +1,12 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM20-001,Control,Phase 20 baseline and protected-directory controls,COMPLETE,reports/phase20/PHASE20_BASELINE_INVENTORY.md; data/phase20/PHASE20_BASELINE_FILE_HASHES.csv,Use baseline for final change check,No external action
+CM20-002,F,Official Victorian Reports metadata and truncated view capture,COMPLETE,evidence/phase20/victorianreports/,Keep metadata and excerpt separate from full judgment,No external action
+CM20-003,F,Full judgment and stated-case recovery,BLOCKED_PUBLIC_ACCESS,reports/phase20/PHASE20_DOCUMENT_COMPONENT_REGISTER.csv,Research lawful access routes; do not submit requests,Approval required for institutional action
+CM20-004,A,PROV and Supreme Court file-lead mapping,COMPLETE,reports/phase20/PHASE20_DOCUMENT_COMPONENT_REGISTER.csv; PHASE20_CUSTODIAN_REGISTER.csv,Verify contents only through approved pathway,No request submitted
+CM20-005,D,Operation Forest record and false-positive register,COMPLETE,reports/phase20/PHASE20_OPERATION_FOREST_REGISTER.csv,Identify archival series or file numbers,Existing FOI only; no duplicate contact
+CM20-006,E,Australian solicitor identity register,COMPLETE,reports/phase20/PHASE20_SOLICITOR_IDENTITY_REGISTER.csv,Retain anonymous status until signature or index evidence exists,No identity inference or contact
+CM20-007,Comparison,Cross-case comparison and contradiction controls,COMPLETE,reports/phase20/PHASE20_CROSS_CASE_COMPARISON.csv; PHASE20_CONTRADICTION_REGISTER.csv,Use separate identifiers in future research,No external action
+CM20-008,Negative search,Search and access-failure register,COMPLETE,reports/phase20/PHASE20_SEARCH_LOG.csv; PHASE20_NEGATIVE_SEARCH_REGISTER.csv,Do not convert blocked searches into absence claims,No external action
+CM20-009,Coordination,External-request and duplicate guard,COMPLETE,reports/phase20/PHASE20_CUSTODIAN_REGISTER.csv; Phase 19 coordination register,Track existing requests only,Minor and trusted-adult approval controls remain active
+CM20-010,QA,Output validation and hashes,COMPLETE,data/phase20/PHASE20_OUTPUT_HASHES.csv,Structural validation and protected-baseline comparison passed,No external action
+CM20-011,Metadata,State Library Excel workbook comparison,COMPLETE,data/phase20/PHASE20_EXCEL_WORKBOOK_INVENTORY.csv; data/phase20/PHASE20_EXCEL_RECORD_COMPARISON.csv; reports/phase20/PHASE20_EXCEL_WORKBOOK_COMPARISON.md,Use stable bibliographic identifiers for lawful research only,No external action

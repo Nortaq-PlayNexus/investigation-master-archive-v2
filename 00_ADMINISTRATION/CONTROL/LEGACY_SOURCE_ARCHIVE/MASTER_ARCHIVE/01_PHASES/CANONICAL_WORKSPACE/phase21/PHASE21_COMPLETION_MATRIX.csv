@@ -1,0 +1,16 @@
+item_id,workstream,deliverable,status,evidence_or_output,next_action,approval_or_safety_state
+CM21-001,Control,Phase 21 isolated directory and starting state,COMPLETE,phase21/PHASE21_STARTING_STATE.md,Use protected Phase 20 baseline for final check,No external action
+CM21-002,Source capture,Public publisher and bibliographic records,COMPLETE,phase21/source_captures/SC21-001 through SC21-002,Retain metadata separately from full judgment,No external action
+CM21-003,Source capture,Library and dataset access routes,COMPLETE,phase21/source_captures/SC21-003 through SC21-006,Use only after approval if retrieval is desired,Approval required for onsite or paid action
+CM21-004,Index resolution,10 February 1994 entry,COMPLETE,phase21/source_captures/SC21-008_vr_index_entry_10_feb_1994.md,Keep Farrow case separate from Hamilton-Byrne,No external action
+CM21-005,Archival lead,PROV VPRS 18582 C5 178 and S CI 1994 04660,COMPLETE,phase21/source_captures/SC21-007_prov_court_file_lead.md,Verify contents only through approved route,No request submitted
+CM21-006,Recovery,Complete [1995] 1 VR 129,INCOMPLETE_PUBLIC_ACCESS,PHASE21_DOCUMENT_RECOVERY_REGISTER.csv DR21-001,Use NLA or Westlaw route only with approval,Publisher/library action approval-gated
+CM21-007,Recovery,9 July 1993 package and SDNY file,INCOMPLETE_NOT_LOCATED,PHASE21_DOCUMENT_RECOVERY_REGISTER.csv DR21-006 through DR21-010,Identify docket or exhibit index,No request submitted
+CM21-008,Recovery,Peter Kibby 365-page statement,INCOMPLETE_NOT_LOCATED,PHASE21_DOCUMENT_RECOVERY_REGISTER.csv DR21-012,Identify series or file number,No agency contact
+CM21-009,Recovery,Operation Forest originals and recommendation report,INCOMPLETE_NOT_LOCATED,PHASE21_DOCUMENT_RECOVERY_REGISTER.csv DR21-014 through DR21-015,Search identifiers and series,No duplicate FOI or contact
+CM21-010,Primary comparison,Kibby judgment local capture,COMPLETE_WITH_PROVENANCE_CAVEAT,phase21/source_captures/SC21-009_kibby_primary_capture.md,Preserve PDF and compare summaries,No external action
+CM21-011,Primary comparison,S011 official transcript local extraction,COMPLETE_WITH_SCOPE_LIMIT,phase21/source_captures/SC21-010_s011_official_transcript.md,Use page citations and seek underlying records separately,No external action
+CM21-012,Registers,Recovery case citation cross-case custodian search and contradiction registers,COMPLETE,phase21/PHASE21_*_REGISTER.csv files,Validate CSV schemas and hashes,No external action
+CM21-013,Reports,Executive research unresolved questions request drafts and next actions,COMPLETE,phase21/PHASE21_EXECUTIVE_SUMMARY.md; PHASE21_RESEARCH_REPORT.md; related reports,Review with trusted adult before any request,No external action
+CM21-014,QA,Source integrity audit and protected baseline comparison,COMPLETE,phase21/PHASE21_SOURCE_INTEGRITY_AUDIT.md; baseline check 1229 checked 0 missing 0 changed,No further action unless Phase 21 files change,No external action
+CM21-015,QA,Phase 21 SHA-256 manifest,COMPLETE,phase21/PHASE21_HASH_MANIFEST.csv,Regenerate if any Phase 21 file changes,No external action

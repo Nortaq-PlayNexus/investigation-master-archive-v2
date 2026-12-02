@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="kind" for="node" attr.name="kind" attr.type="string"/>
+  <key id="status" for="edge" attr.name="status" attr.type="string"/>
+  <key id="source" for="edge" attr.name="source" attr.type="string"/>
+  <key id="relationship" for="edge" attr.name="relationship" attr.type="string"/>
+  <graph id="phase36" edgedefault="directed">
+    <node id="plan_tp827991"><data key="label">TP827991</data><data key="kind">official_plan</data></node>
+    <node id="lot1_pfi_172985973"><data key="label">Lot 1 PFI 172985973</data><data key="kind">official_spatial_parcel</data></node>
+    <node id="lot2_pfi_1620587"><data key="label">Lot 2 PFI 1620587</data><data key="kind">official_spatial_parcel</data></node>
+    <node id="address_35_pfi_209660358"><data key="label">35 Belgrave-Ferny Creek Road PFI 209660358</data><data key="kind">official_address_geometry</data></node>
+    <node id="volume_4668_folio_495"><data key="label">Vol 4668 Fol 495</data><data key="kind">historic_court_reference</data></node>
+    <node id="creese_properties"><data key="label">Two unidentified Ferny Creek properties in Creese pleading</data><data key="kind">procedural_pleading_reference</data></node>
+    <node id="lfac_abn_16096549003"><data key="label">Life For All Creatures Ltd ABN 16096549003</data><data key="kind">official_acnc_entity</data></node>
+    <node id="tibet_abn_40133541330"><data key="label">Tibet Cultural Centre Limited ABN 40133541330</data><data key="kind">official_acnc_entity</data></node>
+    <node id="reported_tibetan_cultural_society"><data key="label">Tibetan Cultural Society reported in prior property accounts</data><data key="kind">secondary_entity_reference</data></node>
+    <node id="sci_2017_03007"><data key="label">S CI 2017 03007</data><data key="kind">settlement_approval_proceeding</data></node>
+    <node id="seci_2020_02646"><data key="label">S ECI 2020 02646</data><data key="kind">separate_proceeding_reference</data></node>
+    <node id="reported_2020_transfer"><data key="label">Reported 2020 TP827991 transfer</data><data key="kind">secondary_transaction_lead</data></node>
+    <node id="reported_2025_sale"><data key="label">Reported 2025 TP827991 sale</data><data key="kind">secondary_transaction_lead</data></node>
+    <edge id="e1" source="plan_tp827991" target="lot1_pfi_172985973"><data key="relationship">public plan contains</data><data key="status">verified limited</data><data key="source">P36-S001</data></edge>
+    <edge id="e2" source="plan_tp827991" target="lot2_pfi_1620587"><data key="relationship">public plan contains</data><data key="status">verified limited</data><data key="source">P36-S001</data></edge>
+    <edge id="e3" source="address_35_pfi_209660358" target="lot1_pfi_172985973"><data key="relationship">spatial comparison only</data><data key="status">unresolved</data><data key="source">P36-S002;P36-S007</data></edge>
+    <edge id="e4" source="address_35_pfi_209660358" target="lot2_pfi_1620587"><data key="relationship">spatial comparison only</data><data key="status">unresolved</data><data key="source">P36-S002;P36-S008</data></edge>
+    <edge id="e5" source="volume_4668_folio_495" target="lot1_pfi_172985973"><data key="relationship">not mapped by captured records</data><data key="status">unresolved</data><data key="source">P35-S028;P36-S001</data></edge>
+    <edge id="e6" source="volume_4668_folio_495" target="lot2_pfi_1620587"><data key="relationship">not mapped by captured records</data><data key="status">unresolved</data><data key="source">P35-S028;P36-S001</data></edge>
+    <edge id="e7" source="sci_2017_03007" target="creese_properties"><data key="relationship">judgment records pleading reference</data><data key="status">procedural only</data><data key="source">P36-S009</data></edge>
+    <edge id="e8" source="reported_2020_transfer" target="lot2_pfi_1620587"><data key="relationship">reported association</data><data key="status">unverified</data><data key="source">P34-X002</data></edge>
+    <edge id="e9" source="reported_2025_sale" target="lot2_pfi_1620587"><data key="relationship">reported association</data><data key="status">unverified</data><data key="source">P34-X002</data></edge>
+    <edge id="e10" source="reported_2020_transfer" target="reported_tibetan_cultural_society"><data key="relationship">reported transferee reference</data><data key="status">unverified</data><data key="source">P34-X002</data></edge>
+    <edge id="e11" source="reported_tibetan_cultural_society" target="tibet_abn_40133541330"><data key="relationship">possible entity relation</data><data key="status">unresolved</data><data key="source">P36-S015</data></edge>
+    <edge id="e12" source="sci_2017_03007" target="seci_2020_02646"><data key="relationship">judgment references separate proceeding context</data><data key="status">verified reference only</data><data key="source">P35-S019</data></edge>
+    <edge id="e13" source="lfac_abn_16096549003" target="creese_properties"><data key="relationship">cross-domain bridge not established</data><data key="status">hypothesis unresolved</data><data key="source">P36-S012;P36-S018</data></edge>
+    <edge id="e14" source="tibet_abn_40133541330" target="address_35_pfi_209660358"><data key="relationship">financial report records sale of named address</data><data key="status">verified limited</data><data key="source">P36-S016;P36-S018</data></edge>
+  </graph>
+</graphml>

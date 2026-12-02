@@ -1,0 +1,21 @@
+flowchart LR
+    classDef verified fill:#d9ead3,stroke:#38761d,color:#000
+    classDef reported fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef unresolved fill:#f4cccc,stroke:#990000,color:#000
+    classDef contradicted fill:#ead1dc,stroke:#741b47,color:#000
+
+    E1968["1968: Vol 4668 Folio 495\nseven joint proprietors"]:::verified
+    E1996["1996: SPA vesting application\nU191789H"]:::verified
+    E1998["1998: SPA not entitled to be\nrecorded in Kibby outcome"]:::verified
+    E2020["2020-06-02: reported transfer\nlegal form and parties unknown"]:::reported
+    E2025["2025-11-07: reported sale\nAUD 1,490,000"]:::reported
+    E2026["2026-03-31: Tibet report\nsale cash flow AUD 1,456,797"]:::verified
+    T["Modern title mapping\nTP827991 / Vol 4668 unresolved"]:::unresolved
+
+    E1968 --> E1996
+    E1996 --> E1998
+    E1998 -.-> E2020
+    E2020 -.-> E2025
+    E2025 -.-> E2026
+    E1968 -.-> T
+    E2026 -.-> T

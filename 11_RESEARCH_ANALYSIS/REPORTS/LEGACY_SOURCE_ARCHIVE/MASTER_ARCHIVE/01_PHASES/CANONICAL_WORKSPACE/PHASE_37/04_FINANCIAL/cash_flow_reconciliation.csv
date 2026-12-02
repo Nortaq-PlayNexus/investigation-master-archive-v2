@@ -1,0 +1,11 @@
+cash_id,period,line,amount_aud,formula_or_source,source_id,status,limitation
+P37-CF001,2026,Opening cash,166937,Statement of financial position and comparative cash,P36-S018,verified with printed typo note,Statement of cash flows prints 166.937
+P37-CF002,2026,Receipts from donations tours and other,3030,Direct cash-flow line,P36-S018,verified,No transaction detail
+P37-CF003,2026,Payments to suppliers,-11381,Direct cash-flow line,P36-S018,verified,No transaction detail
+P37-CF004,2026,Interest received,4221,Direct cash-flow line,P36-S018,verified,No transaction detail
+P37-CF005,2026,Sale of 35 Belgrave-Ferny Creek Road,1456797,Direct cash-flow line,P36-S018,verified financial disclosure,No settlement date or bank evidence
+P37-CF006,2026,Net operating cash flow,1452667,3030 minus 11381 plus 4221 plus 1456797,P36-S018,verified arithmetic,Accounting report only
+P37-CF007,2026,Other cash flows/security deposits held,0,Direct report line,P36-S018,verified limited,No bank statement
+P37-CF008,2026,Closing cash,1619604,166937 plus 1452667,P36-S018,verified arithmetic,No subsequent-period report captured
+P37-CF009,2025,Opening cash comparative,172236,Direct comparative cash-flow line,P36-S018,verified limited,Comparative presentation only
+P37-CF010,2025,Closing cash comparative,166937,Direct comparative balance-sheet and cash-flow line,P36-S018,verified limited,Does not identify source or destination of cash
