@@ -12,7 +12,7 @@ collection. These are collection indexes, not global master registers.
 - `NXIVM_EFTA_PAGE_COMPARISON.csv` — controlled page-comparison results.
 
 Global source/document identity remains governed by
-`../sources.csv`, `../documents.csv`, and
-`../identifier_allocation_register.csv` in the parent register directory.
+`../../sources.csv`, `../../documents.csv`, and
+`../../identifier_allocation_register.csv` in the parent register directory.
 No collection-specific schema, ID namespace, or priority supersedes global
 archive policy. Existing S/D identifiers and row contents are preserved.
