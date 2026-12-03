@@ -5,6 +5,7 @@
 - **Publication result:** four administrative Phase 1 metadata artifacts copied into the private v2 archive; no public publication
 - **Report handling:** exact local paths and inventory contents are not reproduced here
 - **Migration record:** `13_ACQUISITION_LOGS/PROVENANCE/BATCH_J_PRIVATE_ARCHIVE_PHASE1_METADATA_MIGRATION_MANIFEST.csv`
+- **Legacy integrity anchor:** refreshed to include these four additive paths; prior legacy bytes were not rewritten
 
 ## Decision
 

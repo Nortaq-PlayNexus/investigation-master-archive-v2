@@ -1,7 +1,7 @@
 # NXIVM/EFTA collection validation
 
 - **Status:** **PASS**
-- **Generated UTC:** `2026-12-03T12:27:52.071624+00:00`
+- **Generated UTC:** `2026-12-03T12:35:56.677019+00:00`
 - **Restricted derivative missing files allowed:** `false`
 - **Scope:** additive NXIVM/EFTA provenance, preservation, cross-reference,
   classification-boundary, privacy-path, and legacy-integrity checks.
@@ -44,7 +44,7 @@
 | `hash-manifest:restricted-derivatives` | **PASS** | all restricted derivatives present in this working archive |
 | `search-coverage:attachment-query` | **PASS** | 4 exact-query records retained |
 | `search-coverage:followup` | **PASS** | 16 follow-up queries retained |
-| `legacy-integrity:baseline` | **PASS** | 4149 files; aggregate 986b109c2878de4362a041194ad1e615b16a8f08cfe4f5a6a2a3a74923eec68e |
+| `legacy-integrity:baseline` | **PASS** | 4153 files; aggregate e2909d3cc6e9e2294f132c615877b14b6222c2839d923a7b9c35ae30a3c1dea4 |
 | `privacy:raw-derivatives-not-tracked` | **PASS** | 1 tracked paths under sensitive quarantine |
 
 ## Counts
@@ -59,7 +59,7 @@
 | Duplicate Rows | 7 |
 | Manifest Rows | 233 |
 | Restricted Derivatives Missing | 0 |
-| Legacy Files | 4,149 |
+| Legacy Files | 4,153 |
 
 The validation does not authenticate source-reported allegations, resolve identities,
 or allocate claim/entity/event/evidence/case IDs. Raw sensitive derivatives remain
