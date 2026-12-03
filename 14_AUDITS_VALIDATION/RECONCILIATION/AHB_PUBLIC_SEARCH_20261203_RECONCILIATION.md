@@ -29,3 +29,25 @@ Status: **PASS**
 - Near-duplicate visual groups retained and recorded: 5 groups / 12 files.
 
 The per-file destination hashes are in `AHB_PUBLIC_SEARCH_20261203_DESTINATION_HASHES.csv`.
+
+## Phase 2 source review
+
+Status: **COMPLETE — source-level review only**.
+
+- All 49 assets have a Phase 2 asset-review row and a source-to-observation
+  matrix row.
+- The records preserve the original 16-approved/33-excluded disposition and
+  the user-directed restoration of all 33 excluded items.
+- PDF rows include page citations; video rows include technical measurements
+  and keyframe timestamps; image rows include dimensions and source context.
+- Family Diaries OCR remains temporary OCR-assisted analysis requiring image
+  verification. Video review is a keyframe sample without an audio transcript.
+- No entity, relationship, location, event, claim, case, or evidence-item IDs
+  were allocated, and no allegation, identity, caption, date, location, or
+  legal conclusion was upgraded.
+
+Controlled outputs:
+
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.md`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.csv`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_SOURCE_OBSERVATION_MATRIX.csv`

@@ -4,3 +4,13 @@ Store derived reports, chronologies, research notes, hypotheses, and unresolved
 questions here. Analysis must reference source/document/claim IDs and must not
 upgrade the classification of an underlying assertion.
 
+The Hamilton-Byrne Phase 2 report and source-to-observation matrix are
+source-level review records only:
+
+- `REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.md`
+- `REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.csv`
+- `REPORTS/AHB_PUBLIC_SEARCH_20261203_SOURCE_OBSERVATION_MATRIX.csv`
+
+They preserve the original/amended review history and permanent `S`/`D`
+provenance links without allocating entity, claim, case, relationship, event,
+or evidence-item IDs.

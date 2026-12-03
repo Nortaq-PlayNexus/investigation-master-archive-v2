@@ -1,7 +1,7 @@
 # Canonical source and document register validation
 
 - **Status:** **PASS**
-- **Generated UTC:** `2026-12-03T09:12:34.401505+00:00`
+- **Generated UTC:** `2026-12-03T10:11:43.900970+00:00`
 - **Full destination rehash:** `true`
 - **Scope:** mechanical source/document registers only; no substantive
   identity, claim, case, or evidence classification was inferred.

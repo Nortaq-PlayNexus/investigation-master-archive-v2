@@ -1,6 +1,6 @@
 # Whole-PC archive continuation checkpoint
 
-- **Checkpoint UTC:** `2026-12-03`
+- **Checkpoint UTC:** `2026-12-03` (refreshed after Phase 2 source review)
 - **Operation:** controlled, append-only supplemental migration
 - **Legacy source mutation:** none
 - **Whole-PC completion:** **not established**
@@ -86,14 +86,33 @@ runtime state, manifests, reports, and the harvester language JSON marked
 `classified,pii` remain at source and were not copied. No source file was
 modified, moved, or deleted.
 
+## Batch H — master parliamentary-record review
+
+The separately inventoried parliamentary-record subset hashes **6** files and
+keeps all 6 deferred at source. No canonical copies or `D` document rows were
+created. The six source-only provenance rows are `S004677`–`S004682`.
+The review is recorded in
+`WHOLE_PC_MASTER_PARLIAMENTARY_RECORDS_REVIEW_2026-12-03.md`. This is a
+read-only review artifact, not a migration approval.
+
+| Result | Records |
+|---|---:|
+| Inventory rows | 6 |
+| SHA-256 verified | 6 |
+| Canonical copies | 0 |
+| Source-only rows | 6 |
+| Deferred-review rows | 6 |
+
 ## Canonical register result
 
 The mechanical register pass appended source/document provenance only:
 
-- coverage: **4,627** rows;
-- source rows: **4,627**;
-- hash-reconciled document rows: **4,140**;
-- exact-hash duplicate groups: **435**;
+- coverage: **4,682** rows;
+- source rows: **4,682**;
+- hash-reconciled document rows: **4,189**;
+- document/source crosswalk rows: **4,189**;
+- allocation-register rows: **8,871**;
+- exact-hash duplicate groups: **441**;
 - no person, organisation, location, relationship, event, claim,
   evidence-item, or case IDs allocated.
 
@@ -101,11 +120,39 @@ Canonical validation with full destination rehash passed. Existing NXIVM/EFTA
 supplemental coverage was preserved as an explicit input and remains a
 separate research stream.
 
+These archive-wide register totals must not be read as whole-PC completion
+totals. The whole-PC continuation has **484 hashed files** (38 in Batch E,
+405 in Batch F, 35 in Batch G, and 6 in Batch H), of which **21** have
+canonical copies (7 in Batch E and 14 in Batch G). The separate external
+Hamilton-Byrne public-search acquisition contains **49** hash-verified assets
+and is not a whole-PC batch.
+
+## Hamilton-Byrne Phase 2 source review
+
+All **49** Hamilton-Byrne assets were reviewed at source level: 4 PDFs, 6
+videos, and 39 images. The original disposition remains visible as 16
+approved and 33 excluded; all 33 were restored at the user's direction.
+The Phase 2 records provide PDF page citations, video timestamps and technical
+measurements, image dimensions/context, source attribution, sensitivity flags,
+and row-level limitations:
+
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.md`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.csv`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_SOURCE_OBSERVATION_MATRIX.csv`
+
+This review allocates no entity, relationship, location, event, claim, case,
+or evidence-item IDs. Family Diaries OCR remains temporary OCR-assisted
+analysis requiring image verification. Video rows are keyframe-sample
+observations without audio transcripts. No allegation, caption, identity,
+date, location, or legal conclusion was upgraded.
+
 ## Remaining work
 
-- Of the **366,328** Phase 1 baseline rows, **478** have now been hashed in
-  Batches E-G; **365,850** remain un-hashed. The 405 Newhaven rows and 21
-  deferred GovDocs rows are among the hashed rows but remain un-migrated.
+- Of the **366,328** Phase 1 baseline rows, **484** have now been hashed in
+  the whole-PC continuation subsets; **365,844** remain un-hashed. The 405
+  Newhaven rows, 31 deferred Assange rows, 21 deferred GovDocs rows, and 6
+  deferred parliamentary-record rows are among the hashed rows but remain
+  un-migrated.
 - The next safe review target is a small source-only subset of another named
   workspace, selected from the preserved Phase 1 inventory after current-path
   and privacy review.

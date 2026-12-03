@@ -7,8 +7,10 @@ source and has not been altered.
 ## Current state
 
 **Phase 1 complete; Batches A and B additive migration complete; the
-NXIVM/EFTA supplemental acquisition and whole-PC continuation batches E-G are
-preserved, audited, and validated. Whole-PC archival is not complete.**
+NXIVM/EFTA supplemental acquisition, whole-PC continuation batches E-G, and
+the Batch H parliamentary-record review are preserved, audited, and
+validated. The Hamilton-Byrne public-search acquisition and Phase 2
+source-level review are complete. Whole-PC archival is not complete.**
 
 The structure scaffold and repository-level Phase 1 inventory are complete.
 Batch A copied 3,477 non-pointer source, register, report, tool, and
@@ -32,6 +34,9 @@ Batch F hashes all 405 files in the Project Newhaven workspace and defers them:
 local-only, with no central copies. Batch G hashes 35 government-document
 harvester files, copies 14 reviewed public-document captures with destination
 hash verification, and defers 21 runtime, backup, manifest, and sensitive rows.
+The Batch H parliamentary-record review hashes 6 files, creates source-only
+provenance rows, and defers all 6 without canonical copies because provenance
+and privacy review remain outstanding.
 The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundary
 and next batch decision are recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
@@ -44,9 +49,16 @@ The 33 items initially marked for exclusion were retained at the user's
 direction; the original review record remains preserved alongside the
 amendment.
 
-The next controlled step is substantive review of the collection and
-entity/claim reconciliation. Entity resolution and substantive claim/case
-registers remain gated.
+The Phase 2 review records source-level observations for all 49 assets with
+page, timestamp, dimension, attribution, sensitivity, and limitation fields.
+It does not allocate entity, claim, case, relationship, event, or evidence-item
+IDs. Entity resolution and substantive claim/case registers remain gated.
+
+The archive-wide mechanical registers currently contain 4,682 coverage/source
+rows, 4,189 hash-reconciled document/crosswalk rows, and 8,871 allocation
+rows. These totals do not establish whole-PC completion: 484 whole-PC files
+have been hashed (21 copied), while the 49 Hamilton-Byrne assets are a
+separate external public-search acquisition.
 
 Current controlled outputs:
 
@@ -77,6 +89,8 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_G_WHOLE_PC_GOVDOCS_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_SENSITIVITY_REVIEW.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_MASTER_PARLIAMENTARY_RECORDS_INVENTORY.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_MASTER_PARLIAMENTARY_RECORDS_REVIEW_2026-12-03.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`
 - `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_DOCUMENT_REGISTER.csv`
 - `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_SOURCE_REGISTER.csv`
@@ -86,6 +100,9 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/RETRIEVAL_LOGS/HAMILTON_BYRNE_PUBLIC_SEARCH_20261203_REVIEW_AMENDMENT.csv`
 - `14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/AHB_PUBLIC_SEARCH_20261203_DUPLICATE_ANALYSIS.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/AHB_PUBLIC_SEARCH_20261203_RECONCILIATION.md`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.md`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.csv`
+- `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_SOURCE_OBSERVATION_MATRIX.csv`
 
 ## Navigation axes
 
