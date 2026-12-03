@@ -40,8 +40,10 @@ Status: **COMPLETE — source-level review only**.
   the user-directed restoration of all 33 excluded items.
 - PDF rows include page citations; video rows include technical measurements
   and keyframe timestamps; image rows include dimensions and source context.
-- Family Diaries OCR remains temporary OCR-assisted analysis requiring image
-  verification. Video review is a keyframe sample without an audio transcript.
+- Family Diaries page-level content was manually checked against all nine page
+  images on 2026-12-03. OCR remains a reading aid rather than a verified
+  line-level transcription; video review is a keyframe sample without an audio
+  transcript.
 - No entity, relationship, location, event, claim, case, or evidence-item IDs
   were allocated, and no allegation, identity, caption, date, location, or
   legal conclusion was upgraded.

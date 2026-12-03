@@ -141,8 +141,9 @@ and row-level limitations:
 - `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_SOURCE_OBSERVATION_MATRIX.csv`
 
 This review allocates no entity, relationship, location, event, claim, case,
-or evidence-item IDs. Family Diaries OCR remains temporary OCR-assisted
-analysis requiring image verification. Video rows are keyframe-sample
+or evidence-item IDs. The nine Family Diaries page images were manually checked
+on 2026-12-03, confirming the page-level synopsis; OCR remains a reading aid
+rather than a verified line-level transcription. Video rows are keyframe-sample
 observations without audio transcripts. No allegation, caption, identity,
 date, location, or legal conclusion was upgraded.
 

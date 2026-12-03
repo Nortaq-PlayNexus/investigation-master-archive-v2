@@ -25,7 +25,7 @@ No source, hash, URL, canonical path, or permanent `S`/`D` ID was changed.
 
 ## Review method and locators
 
-- **PDFs:** page-level text/page review with PDF page citations. `family_diaries_part_one_wayback_20140912.pdf` is image-only; its temporary OCR was used only to identify review targets and must be checked against the page images before quoting.
+- **PDFs:** page-level text/page review with PDF page citations. `family_diaries_part_one_wayback_20140912.pdf` is image-only; all nine page images were manually checked on 2026-12-03 against the temporary OCR. The page-level synopsis is confirmed, but the OCR remains a reading aid rather than a verified line-level transcription.
 - **Videos:** `ffprobe` dimensions/frame-rate/duration plus a five-point keyframe sample. The timestamps in the CSV are the review locators. No audio transcript was prepared; sampled frames are not an exhaustive review.
 - **Images:** direct pixel review with recorded dimensions and the originating page or caption context. Context labels and captions are retained as source context, not independently authenticated identity/date/location findings.
 
@@ -40,7 +40,7 @@ The matrix uses the following controlled tokens; semicolon-separated tokens indi
 | `EDITORIAL` | Article, review, press-kit, graphic, caption, or other editorial context. |
 | `UNRESOLVED` | Identity, date, provenance, OCR wording, or other interpretation remains unresolved. |
 
-Token counts are non-exclusive: `SOURCE_REPORTED` 7, `VISUAL` 45, `EDITORIAL` 42, `UNRESOLVED` 2.
+Token counts are non-exclusive: `SOURCE_REPORTED` 7, `VISUAL` 46, `EDITORIAL` 42, `UNRESOLVED` 2.
 
 ## Sensitivity and limitations
 
@@ -58,5 +58,28 @@ sample; `YES` means minors are visibly present; `YES_FLAGGED` preserves an
 original minor-sensitive review flag where the recorded sample is
 predominantly adult; `TEXTUAL_SENSITIVE` marks sensitive abuse, trauma, or
 spiritual-account content in a text source.
+
+### Family Diaries page-image verification
+
+The nine page images for `S004631` / `D004144` were checked directly on
+2026-12-03. The following records only page-level content visible in the scan;
+it does not treat the narrator's account as independently authenticated:
+
+| PDF page | Confirmed page-level source report |
+|---:|---|
+| 1 | Dedication and introduction; an anonymous first-person narrator describes permission in 1978 to write a separate account of the Master's life, anonymity, a Master-pupil relationship, and a personal spiritual background. |
+| 2 | The “Meeting” section dates a meeting to 22 December 1962 and describes the narrator's planned India lecture/travel and a visitor who identifies herself as Anne. |
+| 3 | The narrator reports warnings about his wife's health and a return from India to Melbourne in February 1963 after illness; “Early Months (1963)” begins. |
+| 4 | The narrator reports background about Anne, Don, and Judy, bereavement, spiritual teaching, and a 4 May 1963 car accident involving Judy. |
+| 5 | The account continues with reported hospital treatment and recovery, the narrator's “undoubted miracle” characterization, and further teachings attributed to Anne. |
+| 6 | The narrator reports “prototyping,” a seven-year pattern, meditation/fasting guidance, and accounts involving Christ and Babaji. |
+| 7 | The narrator reports a planned seven-person group, 1963 meditation/Kriya Yoga, a 22 July experience, and an initiation timeframe. The image reads “September 15th-18th”; the temporary OCR read “15th-16th.” |
+| 8 | The narrator reports beliefs about the Great White Brotherhood and initiation, then begins “Initiation and Afterwards.” |
+| 9 | The narrator describes the Path of Desire and Path of Light and an account of a 15 September service that he characterizes as initiation. |
+
+The page-level review confirms the synopsis used in the CSV and matrix. It
+does **not** verify every word, spelling, punctuation mark, quotation, identity,
+date, medical or spiritual claim, or relationship. Exact quotations require a
+separate line-level transcription against the page images.
 
 This phase does **not** allocate or update entity, relationship, location, event, claim, case, or evidence-item IDs. It does not authenticate allegations, identity, captions, dates, locations, legal effect, or relationships. Any later reconciliation must use the permanent source/document IDs and independently verified primary records.
