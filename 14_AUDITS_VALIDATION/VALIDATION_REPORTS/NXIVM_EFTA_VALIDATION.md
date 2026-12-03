@@ -1,7 +1,7 @@
 # NXIVM/EFTA collection validation
 
 - **Status:** **PASS**
-- **Generated UTC:** `2026-12-03T12:10:04.107939+00:00`
+- **Generated UTC:** `2026-12-03T12:27:52.071624+00:00`
 - **Restricted derivative missing files allowed:** `false`
 - **Scope:** additive NXIVM/EFTA provenance, preservation, cross-reference,
   classification-boundary, privacy-path, and legacy-integrity checks.
