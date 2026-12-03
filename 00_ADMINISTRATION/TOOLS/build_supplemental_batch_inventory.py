@@ -73,6 +73,9 @@ SENSITIVITY_DEFER_REASONS = {
     "sources/underground_dreyfus_readingroo.txt": (
         "local-only: password strings identified during sensitivity review; values not reproduced"
     ),
+    "docs/ff90fc0c53d7d8bf0920.json": (
+        "local-only: harvester sensitivity markers identify classified/PII content; values not reproduced"
+    ),
 }
 
 INVENTORY_FIELDS = [
@@ -233,6 +236,41 @@ def classify(
         policy = "retain at source; local-only review before any migration"
         selection = "deferred-review"
         reason = "identity-resolution derivative deferred for privacy and substantive review"
+    elif (
+        lower.startswith("extracted/")
+        or "/extracted/" in lower
+        or lower.startswith("page_images/")
+        or "/page_images/" in lower
+    ):
+        layer = "security-and-control"
+        disposition = "restricted-review"
+        basis = (
+            "Generated OCR, text, metadata, or page-image derivative; raw "
+            "derivatives require separate privacy and provenance review."
+        )
+        policy = "retain at source and ignored local-only quarantine; do not publish"
+        selection = "deferred-review"
+        reason = "generated/raw derivative deferred from the controlled source batch"
+        flags.append("raw-derivative-local-only")
+    elif lower.startswith("docs/"):
+        layer = "source-or-evidence"
+        disposition = "preserve-central-candidate"
+        basis = (
+            "Downloaded public-document capture under the government-document "
+            "harvester docs path; source URL and acquisition metadata remain in "
+            "the source workspace manifest."
+        )
+        policy = "preserve and copy after hash verification"
+        selection = (
+            "selected-for-copy"
+            if any(lower.startswith(prefix.lower()) for prefix in selected_prefixes)
+            else "deferred-review"
+        )
+        reason = (
+            "selected public-document subset for controlled additive copy"
+            if selection == "selected-for-copy"
+            else "outside the selected path subset"
+        )
     elif lower == "sources/ug_test.txt":
         layer = "source-or-evidence"
         disposition = "review-required"
@@ -373,13 +411,13 @@ def main() -> int:
     parser.add_argument(
         "--selected-prefix",
         action="append",
-        default=["sources/"],
+        default=None,
         help="Relative path prefix eligible for the controlled copy (repeatable).",
     )
     parser.add_argument(
         "--defer-relative",
         action="append",
-        default=list(DEFAULT_DEFERRED_RELATIVES),
+        default=None,
         help="Relative path explicitly deferred even when under a selected prefix.",
     )
     parser.add_argument("--inventory-path", type=Path, default=DEFAULT_INVENTORY_PATH)
@@ -396,6 +434,20 @@ def main() -> int:
     if not source_root.is_dir():
         raise SystemExit(f"Source root does not exist or is not a directory: {source_root}")
 
+    selected_prefixes = (
+        list(args.selected_prefix)
+        if args.selected_prefix is not None
+        else (["sources/"] if args.scope_key.upper() == "ASSANGE" else [])
+    )
+    deferred_relatives = (
+        list(args.defer_relative)
+        if args.defer_relative is not None
+        else (
+            list(DEFAULT_DEFERRED_RELATIVES)
+            if args.scope_key.upper() == "ASSANGE"
+            else []
+        )
+    )
     scope_prefix = (
         f"WPC-{re.sub(r'[^A-Za-z0-9]+', '-', args.scope_key.upper()).strip('-')}-"
     )
@@ -422,11 +474,11 @@ def main() -> int:
         layer, disposition, basis, policy, selection, reason, flags = classify(
             relative,
             extension,
-            tuple(args.selected_prefix),
-            set(args.defer_relative),
+            tuple(selected_prefixes),
+            set(deferred_relatives),
             {
                 relative_path: SENSITIVITY_DEFER_REASONS[relative_path]
-                for relative_path in args.defer_relative
+                for relative_path in deferred_relatives
                 if relative_path in SENSITIVITY_DEFER_REASONS
             },
         )
@@ -527,8 +579,8 @@ def main() -> int:
         "source_root": normalise_path(source_root),
         "operation": "read-only scoped inventory with SHA-256 hashing",
         "source_files_changed": False,
-        "selected_prefixes": args.selected_prefix,
-        "explicitly_deferred": args.defer_relative,
+        "selected_prefixes": selected_prefixes,
+        "explicitly_deferred": deferred_relatives,
         "record_count": len(records),
         "selection_counts": dict(
             Counter(str(row["selection_status"]) for row in records)

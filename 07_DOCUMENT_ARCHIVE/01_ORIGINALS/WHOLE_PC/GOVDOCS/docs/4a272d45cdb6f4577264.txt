@@ -1,0 +1,21 @@
+Sitemap: https://www.oalj.dol.gov/sitemap.xml
+
+User-agent: archive.org_bot
+Disallow:/LIBDOT.HTM
+Disallow:/*.PDF$
+
+User-agent: *
+
+Crawl-delay: 10
+Disallow: / 
+Disallow:/img/
+Disallow:/PUBLIC/BLACK_LUNG/DECISIONS/
+Disallow:/PUBLIC/LONGSHORE/DECISIONS/
+Disallow:/DECISIONS/
+Disallow:/PUBLIC/FOIA/
+Disallow:/.git/
+Disallow:*/.git/
+Disallow:/*.git$
+Disallow:/.git/config
+Disallow:/.git/HEAD
+

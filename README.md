@@ -7,8 +7,8 @@ source and has not been altered.
 ## Current state
 
 **Phase 1 complete; Batches A and B additive migration complete; the
-NXIVM/EFTA supplemental acquisition and the first whole-PC source-only batch
-are preserved and validated. Whole-PC archival is not complete.**
+NXIVM/EFTA supplemental acquisition and whole-PC continuation batches E-G are
+preserved, audited, and validated. Whole-PC archival is not complete.**
 
 The structure scaffold and repository-level Phase 1 inventory are complete.
 Batch A copied 3,477 non-pointer source, register, report, tool, and
@@ -27,6 +27,11 @@ with destination hash verification, and records 31 deferred rows. Six
 token/password-bearing files remain local-only after sensitivity review; their
 redacted disposition is recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_E_WHOLE_PC_ASSANGE_SENSITIVITY_REVIEW.md`.
+Batch F hashes all 405 files in the Project Newhaven workspace and defers them:
+371 generated OCR/text/page-image derivatives and one identity derivative remain
+local-only, with no central copies. Batch G hashes 35 government-document
+harvester files, copies 14 reviewed public-document captures with destination
+hash verification, and defers 21 runtime, backup, manifest, and sensitive rows.
 The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundary
 and next batch decision are recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
@@ -56,6 +61,14 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_E_WHOLE_PC_ASSANGE_SOURCES_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_E_WHOLE_PC_ASSANGE_SOURCES_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_E_WHOLE_PC_ASSANGE_SENSITIVITY_REVIEW.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_NEWHAVEN_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_F_WHOLE_PC_NEWHAVEN_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_F_WHOLE_PC_NEWHAVEN_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_F_WHOLE_PC_NEWHAVEN_SENSITIVITY_REVIEW.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_GOVDOCS_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_G_WHOLE_PC_GOVDOCS_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_SENSITIVITY_REVIEW.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`
 - `01_MASTER_INDEX/REGISTERS/NXIVM_EFTA_DOCUMENT_REGISTER.csv`
 - `01_MASTER_INDEX/REGISTERS/NXIVM_EFTA_SOURCE_REGISTER.csv`

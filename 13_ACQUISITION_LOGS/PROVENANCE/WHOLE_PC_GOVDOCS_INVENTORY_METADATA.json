@@ -1,0 +1,24 @@
+{
+  "inventory_version": "whole-pc-supplemental-batch-2026-12-03",
+  "generated_utc": "2026-12-03T03:07:36.979803+00:00",
+  "source_scope_id": "government_document_harvester",
+  "source_root": "C:/Users/PlayNexus/govdoc-harvester/govdocs",
+  "operation": "read-only scoped inventory with SHA-256 hashing",
+  "source_files_changed": false,
+  "selected_prefixes": [
+    "docs/"
+  ],
+  "explicitly_deferred": [
+    "docs/ff90fc0c53d7d8bf0920.json"
+  ],
+  "record_count": 35,
+  "selection_counts": {
+    "deferred-review": 21,
+    "selected-for-copy": 14
+  },
+  "hash_status_counts": {
+    "sha256-verified": 35
+  },
+  "duplicate_group_count": 3,
+  "duplicate_analysis_path": "14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_G_WHOLE_PC_GOVDOCS_DUPLICATE_ANALYSIS.csv"
+}

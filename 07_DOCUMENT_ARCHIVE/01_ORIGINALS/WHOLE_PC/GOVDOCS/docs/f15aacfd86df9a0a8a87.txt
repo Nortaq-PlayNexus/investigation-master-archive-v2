@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+Disallow: /app/
+
+Allow: /app/tsa-precheck-ktn-look-up
+Allow: /app/tsa-precheck-status
+Allow: /app/tsa-precheck-status-ktn
+Allow: /app/apply-for-tsa-precheck
+Allow: /app/renew-tsa-precheck
+Allow: /app/renew-tsa-precheck-ktn
+
+Sitemap: https://tsaprecheckbytelos.tsa.dhs.gov/sitemap.xml
+
+Crawl-delay: 10

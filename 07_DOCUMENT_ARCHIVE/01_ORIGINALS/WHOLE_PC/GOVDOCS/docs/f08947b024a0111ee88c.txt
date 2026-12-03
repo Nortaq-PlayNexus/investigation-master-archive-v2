@@ -1,0 +1,30 @@
+Sitemap: http://vault.fbi.gov/sitemap.xml
+
+User-agent: Googlebot
+Disallow: /*.js$
+Disallow: /*.css$
+
+User-agent: *
+Disallow: /audio/
+Disallow: /cgi-bin/
+Disallow: /includes/
+Disallow: /Includes/
+Disallow: /images/
+Disallow: /scripts/
+Disallow: /test/
+Disallow: /login
+Disallow: /help/
+Disallow: /javascript/
+Disallow: /css/
+Disallow: /redirects/
+Disallow: /cgi/
+Disallow: /error/
+Disallow: /esi/
+Disallow: /graphics/
+Disallow: /js/
+Disallow: /swf/
+Disallow: /xml/
+Disallow: /sitemap.html
+Disallow: /*sendto_form$
+Disallow: /*folder_factories$
+

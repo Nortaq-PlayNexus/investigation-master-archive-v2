@@ -139,21 +139,6 @@ def write_new(path: Path, fields: list[str], rows: list[dict[str, object]], refr
     path.write_text(content, encoding="utf-8", newline="")
 
 
-def inventory_sort_key(source_inventory_id: str) -> tuple[int, str]:
-    match = re.search(r"(\d+)$", source_inventory_id)
-    if source_inventory_id.startswith("REP-"):
-        prefix_order = 0
-    elif source_inventory_id.startswith("EXT-"):
-        prefix_order = 1
-    elif source_inventory_id.startswith("WPC-"):
-        prefix_order = 2
-    else:
-        prefix_order = 3
-    if match:
-        return (prefix_order * 10**12 + int(match.group(1)), source_inventory_id)
-    return (prefix_order * 10**12 + 10**11, source_inventory_id)
-
-
 def load_existing_allocations() -> tuple[
     dict[tuple[str, str], str], list[dict[str, str]]
 ]:
@@ -210,11 +195,36 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    coverage = sorted(
-        read_csv(COVERAGE_PATH),
-        key=lambda row: inventory_sort_key(row["source_inventory_id"]),
-    )
+    # The coverage generator preserves the established legacy order and
+    # appends each reviewed supplemental inventory.  Consume that order
+    # directly so new source/document rows and allocations remain append-only
+    # across batches.
+    coverage = read_csv(COVERAGE_PATH)
     existing, allocation_rows = load_existing_allocations()
+    existing_source_rows = (
+        read_csv(SOURCE_REGISTER_PATH) if SOURCE_REGISTER_PATH.exists() else []
+    )
+    existing_document_rows = (
+        read_csv(DOCUMENT_REGISTER_PATH) if DOCUMENT_REGISTER_PATH.exists() else []
+    )
+    existing_crosswalk_rows = (
+        read_csv(CROSSWALK_PATH) if CROSSWALK_PATH.exists() else []
+    )
+    existing_source_ids = {
+        row["source_inventory_id"] for row in existing_source_rows
+    }
+    existing_document_ids = {
+        row["source_inventory_id"] for row in existing_document_rows
+    }
+    existing_crosswalk_ids = {
+        row["source_inventory_id"] for row in existing_crosswalk_rows
+    }
+    if len(existing_source_ids) != len(existing_source_rows):
+        raise RuntimeError("existing source register contains duplicate inventory IDs")
+    if len(existing_document_ids) != len(existing_document_rows):
+        raise RuntimeError("existing document register contains duplicate inventory IDs")
+    if len(existing_crosswalk_ids) != len(existing_crosswalk_rows):
+        raise RuntimeError("existing crosswalk contains duplicate inventory IDs")
     source_next = next_number(existing, "SOURCE")
     document_next = next_number(existing, "DOCUMENT")
     allocation_time = datetime.now(timezone.utc).isoformat()
@@ -271,9 +281,15 @@ def main() -> int:
     # notes rather than reconstructing or rewriting historical ID decisions.
     allocation_rows.extend(new_allocations)
 
-    source_rows: list[dict[str, object]] = []
-    document_rows: list[dict[str, object]] = []
-    crosswalk_rows: list[dict[str, object]] = []
+    # Existing generated rows are preserved verbatim.  New coverage rows are
+    # appended in coverage order so a rerun cannot reorder legacy provenance.
+    source_rows: list[dict[str, object]] = [dict(row) for row in existing_source_rows]
+    document_rows: list[dict[str, object]] = [
+        dict(row) for row in existing_document_rows
+    ]
+    crosswalk_rows: list[dict[str, object]] = [
+        dict(row) for row in existing_crosswalk_rows
+    ]
     for row in coverage:
         inventory_id = row["source_inventory_id"]
         source_id = source_ids[inventory_id]
@@ -281,77 +297,80 @@ def main() -> int:
         verification_status, disposition_note = disposition(row)
         destination = row["canonical_destination_relative_path"] or "NOT_APPLICABLE"
         duplicate_group = row["duplicate_group"] or "UNKNOWN"
-        source_rows.append(
-            {
-                "source_id": source_id,
-                "source_inventory_id": inventory_id,
-                "source_relative_path": row["source_relative_path"],
-                "file_name": row["file_name"],
-                "source_type": row["archive_layer"],
-                "archive_layer": row["archive_layer"],
-                "sha256": row["source_sha256"],
-                "declared_size_bytes": row["declared_size_bytes"],
-                "source_lfs_tracked": row["source_lfs_tracked"],
-                "source_lfs_pointer": row["source_lfs_pointer"],
-                "duplicate_group": duplicate_group,
-                "migration_batch": row["selected_batch"] or "UNKNOWN",
-                "migration_status": row["migration_status"] or "UNKNOWN",
-                "coverage_state": row["coverage_state"],
-                "destination_path": destination,
-                "document_id": document_id,
-                "evidence_classification": "UNKNOWN",
-                "verification_status": verification_status,
-                "provenance_status": "INVENTORY_PATH_HASH_AND_MIGRATION_RECORDED",
-                "source_url": "UNKNOWN",
-                "retrieval_date": "UNKNOWN",
-                "notes": (
-                    f"{disposition_note}; no substantive classification or identity "
-                    "inference made."
-                ),
-            }
-        )
+        if inventory_id not in existing_source_ids:
+            source_rows.append(
+                {
+                    "source_id": source_id,
+                    "source_inventory_id": inventory_id,
+                    "source_relative_path": row["source_relative_path"],
+                    "file_name": row["file_name"],
+                    "source_type": row["archive_layer"],
+                    "archive_layer": row["archive_layer"],
+                    "sha256": row["source_sha256"],
+                    "declared_size_bytes": row["declared_size_bytes"],
+                    "source_lfs_tracked": row["source_lfs_tracked"],
+                    "source_lfs_pointer": row["source_lfs_pointer"],
+                    "duplicate_group": duplicate_group,
+                    "migration_batch": row["selected_batch"] or "UNKNOWN",
+                    "migration_status": row["migration_status"] or "UNKNOWN",
+                    "coverage_state": row["coverage_state"],
+                    "destination_path": destination,
+                    "document_id": document_id,
+                    "evidence_classification": "UNKNOWN",
+                    "verification_status": verification_status,
+                    "provenance_status": "INVENTORY_PATH_HASH_AND_MIGRATION_RECORDED",
+                    "source_url": "UNKNOWN",
+                    "retrieval_date": "UNKNOWN",
+                    "notes": (
+                        f"{disposition_note}; no substantive classification or identity "
+                        "inference made."
+                    ),
+                }
+            )
         if document_id == "NOT_APPLICABLE":
             continue
-        document_rows.append(
-            {
-                "document_id": document_id,
-                "source_id": source_id,
-                "source_inventory_id": inventory_id,
-                "title_or_filename": row["file_name"],
-                "document_type": row["file_type"],
-                "document_state": "ORIGINAL_MIGRATED_HASH_VERIFIED",
-                "canonical_path": row["canonical_destination_relative_path"],
-                "original_source_path": row["source_relative_path"],
-                "sha256": row["source_sha256"],
-                "size_bytes": row["declared_size_bytes"],
-                "extension": row["extension"],
-                "archive_layer": row["archive_layer"],
-                "duplicate_group": duplicate_group,
-                "source_lfs_tracked": row["source_lfs_tracked"],
-                "source_lfs_pointer": row["source_lfs_pointer"],
-                "evidence_classification": "UNKNOWN",
-                "verification_status": "HASH_VERIFIED_DESTINATION",
-                "source_url": "UNKNOWN",
-                "retrieval_date": "UNKNOWN",
-                "notes": (
-                    "Mechanical file-level record; filename is not treated as an "
-                    "interpreted title."
-                ),
-            }
-        )
-        crosswalk_rows.append(
-            {
-                "document_id": document_id,
-                "source_id": source_id,
-                "source_inventory_id": inventory_id,
-                "relationship_type": "DOCUMENT_SOURCE_PROVENANCE",
-                "canonical_document_path": row["canonical_destination_relative_path"],
-                "source_sha256": row["source_sha256"],
-                "destination_sha256": row["destination_sha256"],
-                "hash_reconciled": row["hash_reconciled"],
-                "notes": "One source row and one document row retained for this inventory item.",
-            }
-        )
+        if inventory_id not in existing_document_ids:
+            document_rows.append(
+                {
+                    "document_id": document_id,
+                    "source_id": source_id,
+                    "source_inventory_id": inventory_id,
+                    "title_or_filename": row["file_name"],
+                    "document_type": row["file_type"],
+                    "document_state": "ORIGINAL_MIGRATED_HASH_VERIFIED",
+                    "canonical_path": row["canonical_destination_relative_path"],
+                    "original_source_path": row["source_relative_path"],
+                    "sha256": row["source_sha256"],
+                    "size_bytes": row["declared_size_bytes"],
+                    "extension": row["extension"],
+                    "archive_layer": row["archive_layer"],
+                    "duplicate_group": duplicate_group,
+                    "source_lfs_tracked": row["source_lfs_tracked"],
+                    "source_lfs_pointer": row["source_lfs_pointer"],
+                    "evidence_classification": "UNKNOWN",
+                    "verification_status": "HASH_VERIFIED_DESTINATION",
+                    "source_url": "UNKNOWN",
+                    "retrieval_date": "UNKNOWN",
+                    "notes": (
+                        "Mechanical file-level record; filename is not treated as an "
+                        "interpreted title."
+                    ),
+                }
+            )
+        if inventory_id not in existing_crosswalk_ids:
+            crosswalk_rows.append(
+                {
+                    "document_id": document_id,
+                    "source_id": source_id,
+                    "source_inventory_id": inventory_id,
+                    "relationship_type": "DOCUMENT_SOURCE_PROVENANCE",
+                    "canonical_document_path": row["canonical_destination_relative_path"],
+                    "source_sha256": row["source_sha256"],
+                    "destination_sha256": row["destination_sha256"],
+                    "hash_reconciled": row["hash_reconciled"],
+                    "notes": "One source row and one document row retained for this inventory item.",
+                }
+            )
 
     write_new(ALLOCATION_PATH, ALLOCATION_FIELDS, allocation_rows, args.refresh_generated)
     write_new(SOURCE_REGISTER_PATH, SOURCE_FIELDS, source_rows, args.refresh_generated)

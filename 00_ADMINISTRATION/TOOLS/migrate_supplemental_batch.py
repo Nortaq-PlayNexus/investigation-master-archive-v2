@@ -59,7 +59,11 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
-def destination_for(layer: str, relative: str) -> str:
+def destination_for(
+    layer: str,
+    relative: str,
+    collection_root: str = COLLECTION_ROOT,
+) -> str:
     roots = {
         "source-or-evidence": "07_DOCUMENT_ARCHIVE/01_ORIGINALS",
         "register-or-index": "01_MASTER_INDEX/REGISTERS",
@@ -73,7 +77,7 @@ def destination_for(layer: str, relative: str) -> str:
     root = roots.get(layer)
     if not root:
         raise ValueError(f"no approved destination mapping for archive layer {layer!r}")
-    return f"{root}/{COLLECTION_ROOT}/{relative}"
+    return f"{root}/{collection_root}/{relative}"
 
 
 def manifest_row(
@@ -256,6 +260,14 @@ def main() -> int:
         "--batch",
         default="BATCH_E_WHOLE_PC_ASSANGE_SOURCES",
     )
+    parser.add_argument(
+        "--collection-root",
+        default=COLLECTION_ROOT,
+        help=(
+            "Relative collection root below each archive-layer destination; "
+            "defaults to the Assange supplemental collection."
+        ),
+    )
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
 
@@ -309,6 +321,7 @@ def main() -> int:
         destination = destination_for(
             record["archive_layer"],
             record["source_relative_path"],
+            args.collection_root,
         )
         row["destination_relative_path"] = destination
         target = args.destination_root / Path(destination)

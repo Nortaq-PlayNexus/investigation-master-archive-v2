@@ -25,7 +25,7 @@ calculate content hashes and did not copy source files.
 
 These are inventory dispositions, not evidence classifications.
 
-## Last completed whole-PC batch
+## Completed whole-PC batches
 
 `BATCH_E_WHOLE_PC_ASSANGE_SOURCES` hashed all **38** files in the named
 session workspace and recorded a controlled selection:
@@ -48,14 +48,52 @@ their hashes and prior copy disposition are recorded in
 draft was staged. The duplicate pair remains as two source/document rows with
 separate provenance.
 
+## Batch F — Project Newhaven workspace
+
+`BATCH_F_WHOLE_PC_NEWHAVEN` hashed all **405** files in the named workspace.
+No file was selected for central copy:
+
+| Result | Records |
+|---|---:|
+| SHA-256 inventory rows | 405 |
+| Additive, hash-verified copies | 0 |
+| Deferred-review rows | 405 |
+| Raw OCR/text/page-image derivatives local-only | 371 |
+| Identity-resolution derivatives local-only | 1 |
+| Exact-hash duplicate groups involving the batch | 8 |
+
+The workspace contained generated derivatives, registers, reports, and scripts,
+but no PDF or archive-container original suitable for this source-only migration.
+No source file was modified or moved. No substantive entity, organisation,
+location, relationship, event, claim, evidence-item, or case IDs were allocated.
+
+## Batch G — government-document harvester workspace
+
+`BATCH_G_WHOLE_PC_GOVDOCS` hashed all **35** files and copied **14** reviewed
+public-document captures:
+
+| Result | Records |
+|---|---:|
+| SHA-256 inventory rows | 35 |
+| Additive, hash-verified copies | 14 |
+| Deferred-review rows | 21 |
+| Sensitivity-deferred rows | 1 |
+| Exact-hash duplicate groups involving the batch | 3 |
+
+The copied captures are under
+`07_DOCUMENT_ARCHIVE/01_ORIGINALS/WHOLE_PC/GOVDOCS/docs/`. Database backups,
+runtime state, manifests, reports, and the harvester language JSON marked
+`classified,pii` remain at source and were not copied. No source file was
+modified, moved, or deleted.
+
 ## Canonical register result
 
 The mechanical register pass appended source/document provenance only:
 
-- coverage: **4,187** rows;
-- source rows: **4,187**;
-- hash-reconciled document rows: **4,126**;
-- exact-hash duplicate groups: **425**;
+- coverage: **4,627** rows;
+- source rows: **4,627**;
+- hash-reconciled document rows: **4,140**;
+- exact-hash duplicate groups: **435**;
 - no person, organisation, location, relationship, event, claim,
   evidence-item, or case IDs allocated.
 
@@ -65,11 +103,12 @@ separate research stream.
 
 ## Remaining work
 
-- The remaining **366,290** Phase 1 rows have not been hashed or migrated by
-  this operation.
-- The next safe review target is a small source-only subset of the
-  `PROJECT_NEWHAVEN_CROSS_ARCHIVE` or another named workspace, selected from
-  the preserved Phase 1 inventory after current-path and privacy review.
+- Of the **366,328** Phase 1 baseline rows, **478** have now been hashed in
+  Batches E-G; **365,850** remain un-hashed. The 405 Newhaven rows and 21
+  deferred GovDocs rows are among the hashed rows but remain un-migrated.
+- The next safe review target is a small source-only subset of another named
+  workspace, selected from the preserved Phase 1 inventory after current-path
+  and privacy review.
 - Downloads, broad home-directory review-required rows, generated/runtime
   material, credentials, archive containers, and large files remain deferred
   or excluded according to the Phase 1 boundary.
