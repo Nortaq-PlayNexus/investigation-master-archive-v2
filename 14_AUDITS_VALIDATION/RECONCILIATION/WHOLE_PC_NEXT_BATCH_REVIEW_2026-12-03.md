@@ -76,10 +76,12 @@ existing extradition records, and existing derived/provenance outputs.
 Of the 34 non-matching rows, **16** are named Newhaven research dossiers,
 investigator logs, prompts, or other derived/user-generated material. Those
 remain deferred and are not in the map. The remaining **18** are possible
-public originals or public-record candidates and are recorded in the map;
-every row remains `deferred-review` with `NOT_APPROVED` as its destination.
+public originals or public-record candidates and are recorded in the map.
+At preparation time, every possible-public row remained `deferred-review` with
+`NOT_APPROVED` as its destination; the subsequent bounded approval below is
+recorded separately from this initial read-only classification.
 
-The possible-public set consists of:
+The possible-public set consisted of:
 
 - seven EFTA PDFs, including two alternate supplied renderings already
   documented in the Hamilton-Byrne/EFTA P0 workspace;
@@ -87,7 +89,7 @@ The possible-public set consists of:
 - one Newhaven memoir candidate; and
 - two institutional-abuse/public-policy documents.
 
-The map records hashes and source paths only. It does not establish
+The initial map recorded hashes and source paths only. It did not establish
 publication status, legal authenticity, relevance, or privacy clearance.
 
 ## Current Downloads boundary
@@ -122,10 +124,11 @@ No Case Study 35 source, retained HTML, sidecar, database, report, or
 download was copied by this review. The existing blocked status and all
 source-workspace provenance remain authoritative.
 
-## Proposed next gate
+## Preparation-time proposed next gate
 
-There is no approved next migration batch. Before any row in the prepared map
-can become selected:
+At the time this preparation report was written there was no approved next
+migration batch. Before a row in the prepared map could become selected, the
+following gates were required:
 
 1. approve a bounded path list and assign a batch identifier;
 2. record source URL, retrieval/acquisition record, and source context for
@@ -138,4 +141,22 @@ can become selected:
 6. copy only hash-verified selected rows; then update coverage/registers
    append-only and run both existing validators in isolated output.
 
-Until those gates are met, the map remains a **deferred review artifact**.
+## Approved bounded follow-on batch
+
+The gate was subsequently completed for **one** low-risk public-policy
+candidate only:
+
+- `DL-PREP-002` — `Easy English Senate inquiry  violence abuse and neglectfinal.pdf`
+- official Australian Parliament static URL recorded in the acquisition log
+- SHA-256 and size matched the prepared map; no exact canonical hash duplicate
+- privacy review found no MIP labels, encryption, attachments, or JavaScript;
+  one public `aph.gov.au` contact pattern was noted without reproducing its value
+- dedicated inventory: `WHOLE_PC_PUBLIC_POLICY_INVENTORY.csv`
+- batch: `BATCH_I_WHOLE_PC_PUBLIC_POLICY`
+- destination: `07_DOCUMENT_ARCHIVE/01_ORIGINALS/WHOLE_PC/PUBLIC_POLICY/`
+- result: one additive copy, destination SHA-256 verified
+
+The EFTA, PROV, Newhaven, and all newer out-of-scope Downloads candidates
+remain deferred. No source file was deleted, moved, renamed, or overwritten,
+and no person, organisation, location, relationship, event, claim,
+evidence-item, or case IDs were allocated.

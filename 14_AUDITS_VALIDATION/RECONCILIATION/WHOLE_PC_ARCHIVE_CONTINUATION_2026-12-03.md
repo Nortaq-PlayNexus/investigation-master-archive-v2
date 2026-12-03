@@ -1,6 +1,6 @@
 # Whole-PC archive continuation checkpoint
 
-- **Checkpoint UTC:** `2026-12-03` (refreshed after Phase 2 source review)
+- **Checkpoint UTC:** `2026-12-03` (refreshed after Batch I source-only copy)
 - **Operation:** controlled, append-only supplemental migration
 - **Legacy source mutation:** none
 - **Whole-PC completion:** **not established**
@@ -103,15 +103,34 @@ read-only review artifact, not a migration approval.
 | Source-only rows | 6 |
 | Deferred-review rows | 6 |
 
+## Batch I — bounded public-policy Downloads source
+
+`BATCH_I_WHOLE_PC_PUBLIC_POLICY` reviewed one named Phase 1 Downloads
+candidate after official-URL, provenance, duplicate, and privacy checks:
+
+| Result | Records |
+|---|---:|
+| Inventory rows | 1 |
+| SHA-256 verified | 1 |
+| Additive, hash-verified copies | 1 |
+| Deferred-review rows | 0 |
+| Exact-hash duplicate groups involving the batch | 0 |
+
+The public Australian Parliament PDF is preserved unchanged under
+`07_DOCUMENT_ARCHIVE/01_ORIGINALS/WHOLE_PC/PUBLIC_POLICY/`. The source URL is
+recorded in the Batch I acquisition log and canonical source/document rows.
+The source path remained untouched; all EFTA, PROV, Newhaven, and newer
+out-of-scope Downloads candidates remain deferred.
+
 ## Canonical register result
 
 The mechanical register pass appended source/document provenance only:
 
-- coverage: **4,682** rows;
-- source rows: **4,682**;
-- hash-reconciled document rows: **4,189**;
-- document/source crosswalk rows: **4,189**;
-- allocation-register rows: **8,871**;
+- coverage: **4,683** rows;
+- source rows: **4,683**;
+- hash-reconciled document rows: **4,190**;
+- document/source crosswalk rows: **4,190**;
+- allocation-register rows: **8,873**;
 - exact-hash duplicate groups: **441**;
 - no person, organisation, location, relationship, event, claim,
   evidence-item, or case IDs allocated.
@@ -121,9 +140,10 @@ supplemental coverage was preserved as an explicit input and remains a
 separate research stream.
 
 These archive-wide register totals must not be read as whole-PC completion
-totals. The whole-PC continuation has **484 hashed files** (38 in Batch E,
-405 in Batch F, 35 in Batch G, and 6 in Batch H), of which **21** have
-canonical copies (7 in Batch E and 14 in Batch G). The separate external
+totals. The whole-PC continuation has **485 hashed files** (38 in Batch E,
+405 in Batch F, 35 in Batch G, 6 in Batch H, and 1 in Batch I), of which
+**22** have canonical copies (7 in Batch E, 14 in Batch G, and 1 in Batch I).
+The separate external
 Hamilton-Byrne public-search acquisition contains **49** hash-verified assets
 and is not a whole-PC batch.
 
@@ -156,14 +176,14 @@ or legal conclusion was upgraded.
 
 ## Remaining work
 
-- Of the **366,328** Phase 1 baseline rows, **484** have now been hashed in
-  the whole-PC continuation subsets; **365,844** remain un-hashed. The 405
+- Of the **366,328** Phase 1 baseline rows, **485** have now been hashed in
+  the whole-PC continuation subsets; **365,843** remain un-hashed. The 405
   Newhaven rows, 31 deferred Assange rows, 21 deferred GovDocs rows, and 6
   deferred parliamentary-record rows are among the hashed rows but remain
-  un-migrated.
-- The next safe review target is a small source-only subset of another named
-  workspace, selected from the preserved Phase 1 inventory after current-path
-  and privacy review.
+  un-migrated; the single Batch I public-policy file is the only new copy in
+  this continuation checkpoint.
+- Further review remains limited to a small source-only subset selected from
+  the preserved Phase 1 inventory after current-path and privacy review.
 - Downloads, broad home-directory review-required rows, generated/runtime
   material, credentials, archive containers, and large files remain deferred
   or excluded according to the Phase 1 boundary.
