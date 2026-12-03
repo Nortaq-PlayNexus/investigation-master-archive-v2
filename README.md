@@ -7,7 +7,7 @@ source and has not been altered.
 ## Current state
 
 **Phase 1 complete; Batches A and B additive migration complete; the
-NXIVM/EFTA supplemental acquisition and whole-PC continuation batches E-G are
+NXIVM/EFTA supplemental acquisition and whole-PC continuation batches E-H are
 preserved, audited, and validated. Whole-PC archival is not complete.**
 
 The structure scaffold and repository-level Phase 1 inventory are complete.
@@ -32,6 +32,11 @@ Batch F hashes all 405 files in the Project Newhaven workspace and defers them:
 local-only, with no central copies. Batch G hashes 35 government-document
 harvester files, copies 14 reviewed public-document captures with destination
 hash verification, and defers 21 runtime, backup, manifest, and sensitive rows.
+Batch H hashes 23 files in the separate WHOI Titanic archival investigation,
+copies four documented public catalogue captures with destination hash
+verification, and defers 19 reports, registers, scripts, generated files, and
+supporting material. The WHOI workspace is supplemental to the Phase 1
+366,328-row baseline and contains no copied original archival media.
 The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundary
 and next batch decision are recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
@@ -69,6 +74,10 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_G_WHOLE_PC_GOVDOCS_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_SENSITIVITY_REVIEW.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_WHOI_TITANIC_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_H_WHOLE_PC_WHOI_TITANIC_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_H_WHOLE_PC_WHOI_TITANIC_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_H_WHOLE_PC_WHOI_TITANIC_SENSITIVITY_REVIEW.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`
 - `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_DOCUMENT_REGISTER.csv`
 - `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_SOURCE_REGISTER.csv`

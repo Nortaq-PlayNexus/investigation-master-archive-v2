@@ -86,14 +86,36 @@ runtime state, manifests, reports, and the harvester language JSON marked
 `classified,pii` remain at source and were not copied. No source file was
 modified, moved, or deleted.
 
+## Batch H — WHOI Titanic archival investigation
+
+`BATCH_H_WHOLE_PC_WHOI_TITANIC` hashed all **23** files in the separate
+`C:\Users\PlayNexus\WHOI_ARCHIVAL_INVESTIGATION` workspace and copied **4**
+documented public catalogue captures:
+
+| Result | Records |
+|---|---:|
+| SHA-256 inventory rows | 23 |
+| Additive, hash-verified copies | 4 |
+| Deferred-review rows | 19 |
+| Raw public catalogue captures copied | 4 |
+| Exact-hash duplicate groups involving the batch | 3 |
+
+The copied files are structured public WHOI catalogue/search captures under
+`07_DOCUMENT_ARCHIVE/01_ORIGINALS/WHOLE_PC/WHOI_ARCHIVAL_INVESTIGATION/raw/`.
+The source workspace documents that no original archival media was publicly
+exposed; reports, registers, scripts, bytecode, supporting logs, and the empty
+download area remain at source. The workspace was not part of the original
+366,328-row Phase 1 baseline, so its 23 hashed files do not reduce the
+Phase 1 un-hashed count.
+
 ## Canonical register result
 
 The mechanical register pass appended source/document provenance only:
 
-- coverage: **4,627** rows;
-- source rows: **4,627**;
-- hash-reconciled document rows: **4,140**;
-- exact-hash duplicate groups: **435**;
+- coverage: **4,650** rows;
+- source rows: **4,650**;
+- hash-reconciled document rows: **4,144**;
+- exact-hash duplicate groups: **438**;
 - no person, organisation, location, relationship, event, claim,
   evidence-item, or case IDs allocated.
 
@@ -106,9 +128,14 @@ separate research stream.
 - Of the **366,328** Phase 1 baseline rows, **478** have now been hashed in
   Batches E-G; **365,850** remain un-hashed. The 405 Newhaven rows and 21
   deferred GovDocs rows are among the hashed rows but remain un-migrated.
-- The next safe review target is a small source-only subset of another named
-  workspace, selected from the preserved Phase 1 inventory after current-path
-  and privacy review.
+  Batch H is a separate 23-file supplemental workspace and is not included in
+  that Phase 1 denominator.
+- The next safe review target remains a small source-only subset of another
+  named workspace, selected from the preserved Phase 1 inventory after
+  current-path and privacy review. `investigation-hq`, `Royal Commision`,
+  `efta`, `epstein-investigation`, old archive workspaces, and selected
+  Downloads material still require separate bounded review; credentials,
+  derivatives, and unrelated runtime material remain deferred.
 - Downloads, broad home-directory review-required rows, generated/runtime
   material, credentials, archive containers, and large files remain deferred
   or excluded according to the Phase 1 boundary.

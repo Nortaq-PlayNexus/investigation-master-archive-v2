@@ -252,6 +252,25 @@ def classify(
         selection = "deferred-review"
         reason = "generated/raw derivative deferred from the controlled source batch"
         flags.append("raw-derivative-local-only")
+    elif lower.startswith("raw/"):
+        layer = "source-or-evidence"
+        disposition = "preserve-central-candidate"
+        basis = (
+            "Structured capture of public catalogue or search responses under a "
+            "named archival investigation raw-capture path; it is not treated "
+            "as a copy of the original archival media."
+        )
+        policy = "preserve and copy after hash verification"
+        selection = (
+            "selected-for-copy"
+            if any(lower.startswith(prefix.lower()) for prefix in selected_prefixes)
+            else "deferred-review"
+        )
+        reason = (
+            "selected public catalogue-capture subset for controlled additive copy"
+            if selection == "selected-for-copy"
+            else "outside the selected path subset"
+        )
     elif lower.startswith("docs/"):
         layer = "source-or-evidence"
         disposition = "preserve-central-candidate"
