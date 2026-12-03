@@ -67,6 +67,8 @@ records. They will not be silently replaced by normalized rows.
 
 The structure scaffold commit opened no migration gate. Batches A and B were
 subsequently limited to additive, hash-reconciled material and their
-dispositions are recorded in append-only-style manifests. Domain navigation
-indexes are provisional. The canonical-ID/register gate remains closed until
-review and reconciliation.
+dispositions are recorded in append-only-style manifests. Mechanical `S`
+source and `D` document IDs are now allocated from that reconciled coverage.
+Domain navigation indexes are provisional. Substantive entity, claim,
+relationship, event, evidence-item, and case register gates remain closed
+until review and reconciliation.

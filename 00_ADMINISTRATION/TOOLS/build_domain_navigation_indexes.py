@@ -569,10 +569,11 @@ def main() -> int:
     report_lines.extend(
         [
             "",
-            "Source inventory IDs in these indexes are inventory references, not",
-            "new `D`, `S`, `EV`, person, organisation, location, case, or event IDs.",
-            "Canonical register allocation remains gated by the archive review and",
-            "reconciliation process.",
+            "Source inventory IDs in these indexes remain inventory references.",
+            "The separate mechanical source/document pass provides stable `S` and",
+            "`D` crosswalks in `01_MASTER_INDEX/REGISTERS/`; allocation of `EV`, person,",
+            "organisation, location, relationship, claim, case, or event IDs remains",
+            "gated by substantive archive review and reconciliation.",
             "",
         ]
     )

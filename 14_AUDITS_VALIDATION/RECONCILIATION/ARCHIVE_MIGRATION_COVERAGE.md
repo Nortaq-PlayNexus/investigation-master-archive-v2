@@ -1,6 +1,6 @@
 # Archive migration coverage and domain navigation
 
-- **Generated UTC:** `2026-12-02T20:45:26.423386+00:00`
+- **Generated UTC:** `2026-12-03T00:57:37.094016+00:00`
 - **Inputs:** `MASTER_ARCHIVE_INVENTORY.json` and all migration manifests under `13_ACQUISITION_LOGS/PROVENANCE/`
 - **Operation:** generated indexes only; no source file was copied, moved, renamed, or overwritten
 
@@ -49,7 +49,8 @@ altering the original migration record.
 | `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REPORT_NAVIGATION.csv` | 1,248 |
 | `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REGISTER_NAVIGATION.csv` | 630 |
 
-Source inventory IDs in these indexes are inventory references, not
-new `D`, `S`, `EV`, person, organisation, location, case, or event IDs.
-Canonical register allocation remains gated by the archive review and
-reconciliation process.
+Source inventory IDs in these indexes remain inventory references.
+The separate mechanical source/document pass provides stable `S` and
+`D` crosswalks in `01_MASTER_INDEX/REGISTERS/`; allocation of `EV`, person,
+organisation, location, relationship, claim, case, or event IDs remains
+gated by substantive archive review and reconciliation.

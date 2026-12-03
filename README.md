@@ -15,11 +15,11 @@ LFS-backed originals with SHA-256 verification. Generated backups, represented
 Phase 1 outputs, and one executable security candidate remain explicitly
 recorded with their dispositions in the migration manifests.
 
-The next controlled step is review of the inventory and migration policy,
-followed by domain navigation review and canonical register population. Entity
-resolution and canonical register population remain gated.
+The next controlled step is review of the mechanical source/document registers
+and domain navigation, followed by substantive entity and claim reconciliation.
+Entity resolution and substantive claim/case registers remain gated.
 
-Phase 1 outputs:
+Current controlled outputs:
 
 - `MASTER_ARCHIVE_INVENTORY.csv`
 - `MASTER_ARCHIVE_INVENTORY.json`
@@ -30,6 +30,12 @@ Phase 1 outputs:
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_B_LFS_ORIGINALS_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/ARCHIVE_MIGRATION_COVERAGE.md`
 - `01_MASTER_INDEX/INDEXES/DOMAIN_NAVIGATION_SUMMARY.csv`
+- `01_MASTER_INDEX/REGISTERS/sources.csv`
+- `01_MASTER_INDEX/REGISTERS/documents.csv`
+- `01_MASTER_INDEX/REGISTERS/identifier_allocation_register.csv`
+- `12_EVIDENCE_CROSS_REFERENCES/document_source_crosswalk.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/CANONICAL_SOURCE_DOCUMENT_REGISTER_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/CANONICAL_SOURCE_DOCUMENT_REGISTER_VALIDATION.md`
 
 ## Navigation axes
 
