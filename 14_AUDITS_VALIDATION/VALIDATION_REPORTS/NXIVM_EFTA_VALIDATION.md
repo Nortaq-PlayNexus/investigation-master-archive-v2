@@ -1,12 +1,12 @@
 # NXIVM/EFTA collection validation
 
-- **Status:** **PASS**
+- **Status:** **PRE-MOVE PASS — POST-MOVE RERUN REQUIRED**
 - **Generated UTC:** `2026-12-03T03:15:33.795624+00:00`
 - **Restricted derivative missing files allowed:** `false`
 - **Scope:** additive NXIVM/EFTA provenance, preservation, cross-reference,
   classification-boundary, privacy-path, and legacy-integrity checks.
 
-## Checks
+## Validation timing\n\nThe PASS results below were generated before the register-directory move. Their paths have been updated for the new layout, but the validator has not yet been rerun against this branch. Do not treat this report as post-move validation until the collection validator and canonical register validator pass locally.\n\n## Checks
 
 | Check | Result | Detail |
 |---|---|---|
