@@ -10,4 +10,4 @@ The controlled comparison covers the five records in the EFTA01660880 API-relate
 - EFTA00129111 and EFTA01681961 are retained because the API identified them as related image records. The page-level comparison did **not** establish common content between either record and the mailed-letter package, or between the two external records. Their API relation is therefore not upgraded to a content-duplicate finding.
 - No page comparison allocates a relationship, claim, event, evidence-item, or case ID.
 
-The structured summary is `01_MASTER_INDEX/REGISTERS/NXIVM_EFTA_PAGE_COMPARISON.csv`; the top five page-pair metrics for each record pair are in `12_EVIDENCE_CROSS_REFERENCES/DOCUMENT_LINKS/NXIVM_EFTA_PAGE_COMPARISON_DETAIL.csv`.
+The structured summary is `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_PAGE_COMPARISON.csv`; the top five page-pair metrics for each record pair are in `12_EVIDENCE_CROSS_REFERENCES/DOCUMENT_LINKS/NXIVM_EFTA_PAGE_COMPARISON_DETAIL.csv`.

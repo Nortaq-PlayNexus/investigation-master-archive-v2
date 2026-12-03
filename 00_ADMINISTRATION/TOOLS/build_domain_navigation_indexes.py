@@ -130,6 +130,8 @@ def supplemental_record(row: dict[str, str]) -> dict[str, object]:
         "lfs_tracked": row.get("source_lfs_tracked", "False"),
         "lfs_pointer": row.get("source_lfs_pointer", "False"),
         "duplicate_group": row.get("duplicate_group", ""),
+        "selection_status": row.get("selection_status", ""),
+        "selection_reason": row.get("selection_reason", ""),
     }
 
 
@@ -442,7 +444,10 @@ def select_manifest_rows(
     return selected, provenance
 
 
-def coverage_state(row: dict[str, str]) -> tuple[str, str]:
+def coverage_state(
+    row: dict[str, str],
+    record: dict[str, object] | None = None,
+) -> tuple[str, str]:
     status = row.get("status", "")
     reason = row.get("reason", "")
     destination = row.get("destination_relative_path", "")
@@ -458,6 +463,13 @@ def coverage_state(row: dict[str, str]) -> tuple[str, str]:
         return "excluded-generated-or-backup", reason
     if status:
         return status, reason
+    if record:
+        selection_status = str(record.get("selection_status", ""))
+        selection_reason = str(record.get("selection_reason", ""))
+        if selection_status == "deferred-review":
+            return "deferred-review", selection_reason
+        if selection_status == "excluded-generated-or-backup":
+            return "excluded-generated-or-backup", selection_reason
     return "unrecorded", "no migration manifest row selected"
 
 
@@ -527,7 +539,7 @@ def main() -> int:
     for source_id in ordered_inventory_ids:
         record = inventory_records[source_id]
         migration = selected.get(source_id, {})
-        state, state_reason = coverage_state(migration)
+        state, state_reason = coverage_state(migration, record)
         source_hash = str(record["sha256"])
         destination_hash = migration.get("destination_sha256", "")
         hash_reconciled = (
@@ -554,7 +566,7 @@ def main() -> int:
                 "source_lfs_pointer": record["lfs_pointer"],
                 "duplicate_group": record["duplicate_group"],
                 "selected_batch": migration.get("batch", ""),
-                "migration_status": migration.get("status", "unrecorded"),
+                "migration_status": migration.get("status", state),
                 "migration_reason": migration_reason,
                 "canonical_destination_relative_path": migration.get(
                     "destination_relative_path", ""

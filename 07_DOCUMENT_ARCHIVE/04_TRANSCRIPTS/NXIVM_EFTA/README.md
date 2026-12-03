@@ -8,7 +8,7 @@ derivatives under `transcripts/`. A separate
 Seven reader-contributed human-transcription records were found: six covering
 EFTA00129247 pages and one covering EFTA01660880 page 1. Their raw text and
 query responses remain local-only. The tracked
-`01_MASTER_INDEX/REGISTERS/NXIVM_EFTA_TRANSCRIPTION_REGISTER.csv` preserves
+`01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_TRANSCRIPTION_REGISTER.csv` preserves
 record-level provenance without publishing the text.
 
 These transcriptions are derivatives of acquired page images, not original

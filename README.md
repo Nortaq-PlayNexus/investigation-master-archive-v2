@@ -36,6 +36,14 @@ The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundar
 and next batch decision are recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
 
+The Hamilton-Byrne public-search acquisition adds 49 public assets
+(4 PDFs, 6 videos, and 39 images) under the canonical originals layer.
+All 49 have hash-verified source/document provenance, acquisition records,
+review-amendment records, duplicate analysis, and destination reconciliation.
+The 33 items initially marked for exclusion were retained at the user's
+direction; the original review record remains preserved alongside the
+amendment.
+
 The next controlled step is substantive review of the collection and
 entity/claim reconciliation. Entity resolution and substantive claim/case
 registers remain gated.
@@ -73,6 +81,11 @@ Current controlled outputs:
 - `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_DOCUMENT_REGISTER.csv`
 - `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_SOURCE_REGISTER.csv`
 - `14_AUDITS_VALIDATION/VALIDATION_REPORTS/NXIVM_EFTA_VALIDATION.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/HAMILTON_BYRNE_PUBLIC_SEARCH_20261203_MANIFEST.csv`
+- `13_ACQUISITION_LOGS/RETRIEVAL_LOGS/HAMILTON_BYRNE_PUBLIC_SEARCH_20261203_ACQUISITION.csv`
+- `13_ACQUISITION_LOGS/RETRIEVAL_LOGS/HAMILTON_BYRNE_PUBLIC_SEARCH_20261203_REVIEW_AMENDMENT.csv`
+- `14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/AHB_PUBLIC_SEARCH_20261203_DUPLICATE_ANALYSIS.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/AHB_PUBLIC_SEARCH_20261203_RECONCILIATION.md`
 
 ## Navigation axes
 

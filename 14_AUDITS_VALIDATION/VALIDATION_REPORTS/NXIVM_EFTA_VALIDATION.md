@@ -1,22 +1,22 @@
 # NXIVM/EFTA collection validation
 
-- **Status:** **PRE-MOVE PASS — POST-MOVE RERUN REQUIRED**
-- **Generated UTC:** `2026-12-03T03:15:33.795624+00:00`
+- **Status:** **PASS**
+- **Generated UTC:** `2026-12-03T09:13:43.259186+00:00`
 - **Restricted derivative missing files allowed:** `false`
 - **Scope:** additive NXIVM/EFTA provenance, preservation, cross-reference,
   classification-boundary, privacy-path, and legacy-integrity checks.
 
-## Validation timing\n\nThe PASS results below were generated before the register-directory move. Their paths have been updated for the new layout, but the validator has not yet been rerun against this branch. Do not treat this report as post-move validation until the collection validator and canonical register validator pass locally.\n\n## Checks
+## Checks
 
 | Check | Result | Detail |
 |---|---|---|
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_DOCUMENT_REGISTER.csv` | **PASS** | present |
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_SOURCE_REGISTER.csv` | **PASS** | present |
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_PAGE_REGISTER.csv` | **PASS** | present |
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_RELATION_REGISTER.csv` | **PASS** | present |
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_ATTACHMENT_REGISTER.csv` | **PASS** | present |
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_TRANSCRIPTION_REGISTER.csv` | **PASS** | present |
-| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_PAGE_COMPARISON.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_DOCUMENT_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_SOURCE_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_PAGE_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_RELATION_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_ATTACHMENT_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_TRANSCRIPTION_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\COLLECTIONS\NXIVM_EFTA\NXIVM_EFTA_PAGE_COMPARISON.csv` | **PASS** | present |
 | `file:14_AUDITS_VALIDATION\DUPLICATE_ANALYSIS\NXIVM_EFTA_DUPLICATE_REPORT.csv` | **PASS** | present |
 | `file:14_AUDITS_VALIDATION\HASH_MANIFESTS\NXIVM_EFTA_SHA256_MANIFEST.csv` | **PASS** | present |
 | `file:14_AUDITS_VALIDATION\RECONCILIATION\NXIVM_EFTA_SEARCH_COVERAGE.json` | **PASS** | present |
