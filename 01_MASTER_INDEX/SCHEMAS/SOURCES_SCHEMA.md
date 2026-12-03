@@ -1,8 +1,8 @@
 # Canonical `sources.csv` schema
 
-`sources.csv` contains one acquisition/source row for every Phase 1 inventory
-row, including source-only and excluded rows. It is a provenance register, not
-a claim or identity register.
+`sources.csv` contains one acquisition/source row for every migration-coverage
+row, including original inventory rows and explicitly reviewed supplemental
+acquisitions. It is a provenance register, not a claim or identity register.
 
 | Field | Meaning |
 |---|---|

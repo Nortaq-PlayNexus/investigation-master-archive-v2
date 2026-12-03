@@ -1,0 +1,59 @@
+# NXIVM/EFTA collection validation
+
+- **Status:** **PASS**
+- **Generated UTC:** `2026-12-03T01:42:55.725622+00:00`
+- **Restricted derivative missing files allowed:** `false`
+- **Scope:** additive NXIVM/EFTA provenance, preservation, cross-reference,
+  classification-boundary, privacy-path, and legacy-integrity checks.
+
+## Checks
+
+| Check | Result | Detail |
+|---|---|---|
+| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_DOCUMENT_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_SOURCE_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_PAGE_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_RELATION_REGISTER.csv` | **PASS** | present |
+| `file:01_MASTER_INDEX\REGISTERS\NXIVM_EFTA_ATTACHMENT_REGISTER.csv` | **PASS** | present |
+| `file:14_AUDITS_VALIDATION\DUPLICATE_ANALYSIS\NXIVM_EFTA_DUPLICATE_REPORT.csv` | **PASS** | present |
+| `file:14_AUDITS_VALIDATION\HASH_MANIFESTS\NXIVM_EFTA_SHA256_MANIFEST.csv` | **PASS** | present |
+| `file:14_AUDITS_VALIDATION\RECONCILIATION\NXIVM_EFTA_SEARCH_COVERAGE.json` | **PASS** | present |
+| `file:14_AUDITS_VALIDATION\RECONCILIATION\NXIVM_LEGACY_BASELINE.json` | **PASS** | present |
+| `collection:document-count` | **PASS** | 13 rows / 13 expected |
+| `collection:source-count` | **PASS** | 13 rows / 13 expected |
+| `collection:document-ids` | **PASS** | unique permanent D IDs in canonical format |
+| `collection:source-ids` | **PASS** | unique permanent S IDs in canonical format |
+| `collection:classification-vocabulary` | **PASS** | collection classifications use the controlled taxonomy |
+| `collection:no-entity-or-claim-ids` | **PASS** | collection registers allocate only existing S/D IDs |
+| `originals:hashes-and-paths` | **PASS** | 0 failures |
+| `provenance:collection-register-links` | **PASS** | 0 document/source link failures |
+| `provenance:urls` | **PASS** | 0 invalid or missing URLs |
+| `references:page-bates` | **PASS** | 0 documents have incomplete or invalid page/Bates maps |
+| `references:related-records` | **PASS** | 0 dangling relation rows |
+| `attachments:explicit-occurrences` | **PASS** | 4 explicit attachment filename occurrences |
+| `attachments:no-fabricated-document` | **PASS** | attachment bytes and a separate D ID were not inferred |
+| `duplicates:exact-hashes` | **PASS** | all acquired collection PDFs have distinct exact hashes |
+| `duplicates:near-duplicate-report` | **PASS** | 5 relation/candidate rows retained without collapse |
+| `hash-manifest:tracked-originals` | **PASS** | 0 manifest mismatches |
+| `hash-manifest:restricted-derivatives` | **PASS** | all restricted derivatives present in this working archive |
+| `search-coverage:attachment-query` | **PASS** | 4 exact-query records retained |
+| `legacy-integrity:baseline` | **PASS** | 4100 files; aggregate 5ff07305c09c7bc53258b8af4ee3330c5591a5282f95b2f2f5af8d5b8a894cfe |
+| `privacy:raw-derivatives-not-tracked` | **PASS** | 1 tracked paths under sensitive quarantine |
+
+## Counts
+
+| Measure | Count |
+|---|---:|
+| Documents | 13 |
+| Sources | 13 |
+| Pages | 80 |
+| Relations | 26 |
+| Attachments | 4 |
+| Duplicate Rows | 5 |
+| Manifest Rows | 158 |
+| Restricted Derivatives Missing | 0 |
+| Legacy Files | 4,100 |
+
+The validation does not authenticate source-reported allegations, resolve identities,
+or allocate claim/entity/event/evidence/case IDs. Raw sensitive derivatives remain
+outside ordinary tracked publication paths.

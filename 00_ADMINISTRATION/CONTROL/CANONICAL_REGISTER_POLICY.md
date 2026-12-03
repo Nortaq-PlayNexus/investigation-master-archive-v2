@@ -1,12 +1,14 @@
 # Canonical source and document register policy
 
-The first canonical register pass is deliberately mechanical. It is built
-only from `01_MASTER_INDEX/INDEXES/ARCHIVE_MIGRATION_COVERAGE.csv` and the
-hash-reconciled migration manifests.
+The canonical register pass is deliberately mechanical. It is built only from
+`01_MASTER_INDEX/INDEXES/ARCHIVE_MIGRATION_COVERAGE.csv` and the
+hash-reconciled migration manifests. The coverage register may be extended by
+an explicitly reviewed supplemental acquisition (for example, an external
+public-record batch) without changing the legacy inventory rows.
 
 ## Allocated records
 
-- Every inventory row receives one stable `S` acquisition/source ID.
+- Every migration-coverage row receives one stable `S` acquisition/source ID.
 - Every `verified-copy` row with a matching destination hash receives one
   stable `D` document ID.
 - Exact-hash duplicates receive separate source and document rows. They are
@@ -16,7 +18,8 @@ hash-reconciled migration manifests.
   document record.
 
 The allocation crosswalk is append-only. IDs are never reused or renumbered;
-future reruns must preserve existing allocations.
+future reruns must preserve existing allocations. Supplemental rows must use a
+distinct, auditable `source_inventory_id` and migration batch.
 
 `00_ADMINISTRATION/TOOLS/validate_canonical_source_document_registers.py`
 rechecks register links, destination paths and sizes, duplicate preservation,

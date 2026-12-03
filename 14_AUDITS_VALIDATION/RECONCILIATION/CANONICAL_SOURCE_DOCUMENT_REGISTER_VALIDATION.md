@@ -1,7 +1,7 @@
 # Canonical source and document register validation
 
 - **Status:** **PASS**
-- **Generated UTC:** `2026-12-03T01:00:56.087043+00:00`
+- **Generated UTC:** `2026-12-03T01:42:49.991941+00:00`
 - **Full destination rehash:** `true`
 - **Scope:** mechanical source/document registers only; no substantive
   identity, claim, case, or evidence classification was inferred.
@@ -15,11 +15,11 @@
 | `file:01_MASTER_INDEX\REGISTERS\documents.csv` | **PASS** | present |
 | `file:01_MASTER_INDEX\REGISTERS\identifier_allocation_register.csv` | **PASS** | present |
 | `file:12_EVIDENCE_CROSS_REFERENCES\document_source_crosswalk.csv` | **PASS** | present |
-| `count:sources` | **PASS** | 4134 / 4134 |
-| `count:documents` | **PASS** | 4104 / 4104 |
-| `count:crosswalk` | **PASS** | 4104 / 4104 |
-| `count:allocations` | **PASS** | 8238 / 8238 |
-| `unique:coverage-inventory` | **PASS** | 4134 unique / 4134 rows |
+| `count:sources` | **PASS** | 4147 / 4147 |
+| `count:documents` | **PASS** | 4117 / 4117 |
+| `count:crosswalk` | **PASS** | 4117 / 4117 |
+| `count:allocations` | **PASS** | 8264 / 8264 |
+| `unique:coverage-inventory` | **PASS** | 4147 unique / 4147 rows |
 | `unique:source-ids` | **PASS** | no duplicate source IDs |
 | `unique:document-ids` | **PASS** | no duplicate document IDs |
 | `unique:allocation-ids` | **PASS** | no duplicate allocation IDs |
@@ -46,15 +46,15 @@
 
 | Measure | Count |
 |---|---:|
-| Coverage rows | 4,134 |
-| Source rows | 4,134 |
-| Document rows | 4,104 |
-| Crosswalk rows | 4,104 |
-| Allocation rows | 8,238 |
+| Coverage rows | 4,147 |
+| Source rows | 4,147 |
+| Document rows | 4,117 |
+| Crosswalk rows | 4,117 |
+| Allocation rows | 8,264 |
 | Exact-hash duplicate groups | 424 |
-| Destination files checked | 4,104 |
-| Destination sizes checked | 4,104 |
-| Destinations rehashed | 4,104 |
+| Destination files checked | 4,117 |
+| Destination sizes checked | 4,117 |
+| Destinations rehashed | 4,117 |
 
 Existing source evidence, legacy registers, classifications, and Git
 history were not modified by validation.

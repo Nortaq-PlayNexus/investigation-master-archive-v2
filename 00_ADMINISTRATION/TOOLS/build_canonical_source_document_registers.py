@@ -1,7 +1,8 @@
 """Build mechanical canonical source and document registers.
 
 This pass allocates only S (source/acquisition) and D (document) IDs from the
-hash-reconciled migration coverage. It never reads names as identities,
+hash-reconciled migration coverage. The coverage may contain the original
+repository inventory and explicitly reviewed supplemental acquisitions. It never reads names as identities,
 creates claims, assigns evidence classifications, or modifies legacy files.
 Existing allocations are preserved when the tool is rerun.
 """
@@ -225,7 +226,7 @@ def main() -> int:
                     "record_type": "SOURCE",
                     "source_inventory_id": inventory_id,
                     "source_sha256": row["source_sha256"],
-                    "allocation_basis": "one stable source ID per Phase 1 inventory row",
+                    "allocation_basis": "one stable source ID per migration coverage row",
                     "allocation_status": "ACTIVE",
                     "allocated_utc": allocation_time,
                     "notes": "Does not merge exact-hash duplicates.",
@@ -381,7 +382,7 @@ def main() -> int:
         [
             "",
             f"Exact-hash duplicate groups retained: **{len(duplicate_groups):,}**.",
-            "Every inventory row has an `S` source ID. Only the 4,104 rows with a",
+            f"Every migration-coverage row has an `S` source ID. Only the {len(document_rows):,} rows with a",
             "hash-reconciled destination have a `D` document ID.",
             "",
             "## Deliberate gate",
