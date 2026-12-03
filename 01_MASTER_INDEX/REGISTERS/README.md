@@ -7,8 +7,10 @@ This directory contains the new archive's canonical file-level registers:
 - `identifier_allocation_register.csv` — append-only ID permanence crosswalk.
 
 The coverage input may also contain explicitly reviewed supplemental
-acquisitions. The NXIVM/EFTA collection is indexed separately in the
-`NXIVM_EFTA_*` registers; those rows retain the same canonical `S`/`D`
+acquisitions. Subject-specific registers are kept under
+`REGISTERS/COLLECTIONS/<COLLECTION>/`, never alongside the global registers.
+The NXIVM/EFTA collection is indexed in
+`REGISTERS/COLLECTIONS/NXIVM_EFTA/`; its rows retain canonical `S`/`D`
 provenance links and do not alter the preserved legacy register set.
 
 The legacy register set remains under
