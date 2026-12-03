@@ -1,6 +1,6 @@
 # Archive migration coverage and domain navigation
 
-- **Generated UTC:** `2026-12-03T12:26:20.652523+00:00`
+- **Generated UTC:** `2026-12-03T12:58:40.062993+00:00`
 - **Inputs:** `MASTER_ARCHIVE_INVENTORY.json`, reviewed supplemental inventories under `13_ACQUISITION_LOGS/PROVENANCE/`, and all migration manifests under that directory
 - **Operation:** generated indexes only; no source file was copied, moved, renamed, or overwritten
 
@@ -8,12 +8,12 @@
 
 | Coverage state | Records |
 |---|---:|
-| `deferred-review` | 464 |
+| `deferred-review` | 465 |
 | `excluded-generated-or-backup` | 25 |
-| `verified-copy` | 4,194 |
-| **Inventory rows** | **4,683** |
+| `verified-copy` | 5,244 |
+| **Inventory rows** | **5,734** |
 
-Hash-reconciled copied records: **4,194**.
+Hash-reconciled copied records: **5,244**.
 The coverage CSV keeps source paths, declared sizes, hashes, LFS state,
 selected migration status, and canonical destination paths. It is a
 navigation and audit output, not a canonical document register.

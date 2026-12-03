@@ -1,0 +1,41 @@
+{
+  "inventory_version": "whole-pc-supplemental-batch-2026-12-03",
+  "generated_utc": "2026-12-03T12:51:49.898474+00:00",
+  "source_scope_id": "royal_commission_case_study_35",
+  "source_root": "C:/Users/PlayNexus/Downloads/RoyalCommission_CaseStudy35_PDFs",
+  "operation": "read-only scoped inventory with SHA-256 hashing against supplied official manifest",
+  "source_files_changed": false,
+  "selected_prefixes": [
+    "*.pdf (all PDFs named in the supplied combined manifest)"
+  ],
+  "explicitly_deferred": [
+    "VPOL.3037.004.0077_R.pdf (combined manifest source UNMANIFESTED; no official URL)",
+    "non-PDF acquisition and audit files retained under the provenance directory"
+  ],
+  "record_count": 1051,
+  "selected_record_count": 1050,
+  "total_pdf_bytes": 1567640926,
+  "official_manifest": "COMBINED_ARCHIVE_MANIFEST_20261123_220420.csv",
+  "official_manifest_row_count": 1051,
+  "official_manifest_local_hash_matches": 1051,
+  "official_manifest_sources": {
+    "DOWNLOAD_MANIFEST": 939,
+    "UNMANIFESTED": 1,
+    "RESUME_MANIFEST": 111
+  },
+  "retrieval_date_basis": "source folder and acquisition manifests dated 2026-11-23",
+  "selection_counts": {
+    "selected-for-copy": 1050,
+    "deferred-review": 1
+  },
+  "hash_status_counts": {
+    "sha256-verified": 1051
+  },
+  "duplicate_group_count": 18,
+  "duplicate_analysis_path": "C:/Users/PlayNexus/investigation-master-archive-v2/14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_K_WHOLE_PC_ROYAL_COMMISSION_CASE35_DUPLICATE_ANALYSIS.csv",
+  "provenance_directory": "C:/Users/PlayNexus/investigation-master-archive-v2/13_ACQUISITION_LOGS/PROVENANCE/BATCH_K_WHOLE_PC_ROYAL_COMMISSION_CASE35_SOURCE",
+  "deferred_record_count": 1,
+  "selected_pdf_bytes": 1541931500,
+  "deferred_pdf_bytes": 25709426,
+  "official_url_backed_count": 1050
+}

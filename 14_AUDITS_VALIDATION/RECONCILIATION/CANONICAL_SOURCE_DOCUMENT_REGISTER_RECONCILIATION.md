@@ -1,6 +1,6 @@
 # Canonical source and document register reconciliation
 
-- **Generated UTC:** `2026-12-03T12:26:26.631365+00:00`
+- **Generated UTC:** `2026-12-03T12:58:44.429707+00:00`
 - **Input:** `01_MASTER_INDEX/INDEXES/ARCHIVE_MIGRATION_COVERAGE.csv`
 - **Operation:** mechanical register creation from preserved paths and hashes
 - **Legacy source mutation:** none
@@ -9,21 +9,21 @@
 
 | Register | Rows |
 |---|---:|
-| `sources.csv` | 4,683 |
-| `documents.csv` | 4,194 |
-| `document_source_crosswalk.csv` | 4,194 |
-| `identifier_allocation_register.csv` | 8,877 |
+| `sources.csv` | 5,734 |
+| `documents.csv` | 5,244 |
+| `document_source_crosswalk.csv` | 5,244 |
+| `identifier_allocation_register.csv` | 10,978 |
 
 Coverage represented in `sources.csv`:
 
 | Coverage state | Rows |
 |---|---:|
-| `deferred-review` | 464 |
+| `deferred-review` | 465 |
 | `excluded-generated-or-backup` | 25 |
-| `verified-copy` | 4,194 |
+| `verified-copy` | 5,244 |
 
-Exact-hash duplicate groups retained: **441**.
-Every migration-coverage row has an `S` source ID. Only the 4,194 rows with a
+Exact-hash duplicate groups retained: **459**.
+Every migration-coverage row has an `S` source ID. Only the 5,244 rows with a
 hash-reconciled destination have a `D` document ID.
 
 ## Deliberate gate
