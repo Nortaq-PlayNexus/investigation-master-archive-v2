@@ -1,20 +1,20 @@
 # Archive migration coverage and domain navigation
 
-- **Generated UTC:** `2026-12-03T00:57:37.094016+00:00`
-- **Inputs:** `MASTER_ARCHIVE_INVENTORY.json` and all migration manifests under `13_ACQUISITION_LOGS/PROVENANCE/`
+- **Generated UTC:** `2026-12-03T02:47:34.695318+00:00`
+- **Inputs:** `MASTER_ARCHIVE_INVENTORY.json`, reviewed supplemental inventories under `13_ACQUISITION_LOGS/PROVENANCE/`, and all migration manifests under that directory
 - **Operation:** generated indexes only; no source file was copied, moved, renamed, or overwritten
 
 ## Coverage
 
 | Coverage state | Records |
 |---|---:|
-| `deferred-review` | 1 |
+| `deferred-review` | 32 |
 | `excluded-generated-or-backup` | 25 |
 | `represented-by-existing-archive-output` | 4 |
-| `verified-copy` | 4,104 |
-| **Inventory rows** | **4,134** |
+| `verified-copy` | 4,126 |
+| **Inventory rows** | **4,187** |
 
-Hash-reconciled copied records: **4,104**.
+Hash-reconciled copied records: **4,126**.
 The coverage CSV keeps source paths, declared sizes, hashes, LFS state,
 selected migration status, and canonical destination paths. It is a
 navigation and audit output, not a canonical document register.
@@ -34,7 +34,7 @@ altering the original migration record.
 
 | Navigation index | Records |
 |---|---:|
-| `08_LEGAL_RECORDS/COURT_PROCEEDINGS/LEGAL_DOCUMENT_NAVIGATION.csv` | 399 |
+| `08_LEGAL_RECORDS/COURT_PROCEEDINGS/LEGAL_DOCUMENT_NAVIGATION.csv` | 401 |
 | `08_LEGAL_RECORDS/FILINGS/FILING_AND_NOTICE_NAVIGATION.csv` | 40 |
 | `08_LEGAL_RECORDS/INQUESTS/INQUEST_NAVIGATION.csv` | 7 |
 | `08_LEGAL_RECORDS/JUDGMENTS/JUDGMENT_NAVIGATION.csv` | 11 |
@@ -43,7 +43,7 @@ altering the original migration record.
 | `09_GOVERNMENT_RECORDS/REGISTERS/GOVERNMENT_REGISTER_NAVIGATION.csv` | 28 |
 | `09_GOVERNMENT_RECORDS/REGULATORY/REGULATORY_NAVIGATION.csv` | 16 |
 | `10_MEDIA_ARCHIVE/AUDIO/MEDIA_AUDIO_NAVIGATION.csv` | 1 |
-| `10_MEDIA_ARCHIVE/CAPTURES/MEDIA_CAPTURE_NAVIGATION.csv` | 230 |
+| `10_MEDIA_ARCHIVE/CAPTURES/MEDIA_CAPTURE_NAVIGATION.csv` | 231 |
 | `10_MEDIA_ARCHIVE/IMAGES/MEDIA_IMAGE_NAVIGATION.csv` | 346 |
 | `10_MEDIA_ARCHIVE/VIDEO/MEDIA_VIDEO_NAVIGATION.csv` | 0 |
 | `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REPORT_NAVIGATION.csv` | 1,248 |

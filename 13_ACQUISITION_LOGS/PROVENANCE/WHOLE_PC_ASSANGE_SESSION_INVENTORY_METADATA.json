@@ -1,0 +1,30 @@
+{
+  "inventory_version": "whole-pc-supplemental-batch-2026-12-03",
+  "generated_utc": "2026-12-03T02:44:50.673181+00:00",
+  "source_scope_id": "assange_hamilton_byrne_session",
+  "source_root": "C:/Users/PlayNexus/ASSANGE_HAMILTON_BYRNE_4TH_SESSION_2026-12-03",
+  "operation": "read-only scoped inventory with SHA-256 hashing",
+  "source_files_changed": false,
+  "selected_prefixes": [
+    "sources/"
+  ],
+  "explicitly_deferred": [
+    "sources/ug_test.txt",
+    "sources/guardian_2010-07-25_profile_wayback.html",
+    "sources/guardian_2011-01-30_profile_wayback.html",
+    "sources/guardian_2011-02-05_reveal-everything_wayback.html",
+    "sources/guardian_2011-07-15_father-interview_wayback.html",
+    "sources/guardian_2012-08-24_who-is-julian-assange_wayback.html",
+    "sources/underground_dreyfus_readingroo.txt"
+  ],
+  "record_count": 38,
+  "selection_counts": {
+    "deferred-review": 31,
+    "selected-for-copy": 7
+  },
+  "hash_status_counts": {
+    "sha256-verified": 38
+  },
+  "duplicate_group_count": 1,
+  "duplicate_analysis_path": "C:/Users/PlayNexus/investigation-master-archive-v2/14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_E_WHOLE_PC_ASSANGE_SOURCES_DUPLICATE_ANALYSIS.csv"
+}

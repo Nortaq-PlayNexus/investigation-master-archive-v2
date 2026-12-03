@@ -18,9 +18,23 @@ from pathlib import Path
 SCRIPT_ROOT = Path(__file__).resolve().parents[2]
 INVENTORY_PATH = SCRIPT_ROOT / "MASTER_ARCHIVE_INVENTORY.json"
 MANIFEST_DIR = SCRIPT_ROOT / "13_ACQUISITION_LOGS" / "PROVENANCE"
+COVERAGE_PATH = (
+    SCRIPT_ROOT
+    / "01_MASTER_INDEX"
+    / "INDEXES"
+    / "ARCHIVE_MIGRATION_COVERAGE.csv"
+)
+SUPPLEMENTAL_INVENTORY_GLOB = "WHOLE_PC_*_INVENTORY.csv"
+PRESERVED_SUPPLEMENTAL_COVERAGE_PATH = (
+    SCRIPT_ROOT
+    / "13_ACQUISITION_LOGS"
+    / "PROVENANCE"
+    / "SUPPLEMENTAL_MIGRATION_COVERAGE.csv"
+)
 VERIFIED_STATUSES = {
     "copied-and-hash-verified",
     "already-present-same-hash",
+    "acquired-hash-verified",
 }
 MANIFEST_FIELDS = [
     "migration_id",
@@ -87,6 +101,112 @@ COVERAGE_FIELDS = [
 def read_csv(path: Path) -> list[dict[str, str]]:
     with path.open("r", encoding="utf-8-sig", newline="") as handle:
         return list(csv.DictReader(handle))
+
+
+def existing_coverage_order() -> list[str]:
+    """Return the prior generated order so regeneration is append-stable."""
+
+    if not COVERAGE_PATH.is_file():
+        return []
+    return [
+        row["source_inventory_id"]
+        for row in read_csv(COVERAGE_PATH)
+    ]
+
+
+def supplemental_record(row: dict[str, str]) -> dict[str, object]:
+    """Normalise a reviewed supplemental inventory row to repository shape."""
+
+    return {
+        "inventory_id": row["source_inventory_id"],
+        "repository_relative_path": row["source_relative_path"],
+        "absolute_path": row.get("source_absolute_path", ""),
+        "file_name": row["file_name"],
+        "extension": row["extension"],
+        "file_type": row["file_type"],
+        "archive_layer": row["archive_layer"],
+        "size_bytes": row["size_bytes"],
+        "sha256": row["sha256"],
+        "lfs_tracked": row.get("source_lfs_tracked", "False"),
+        "lfs_pointer": row.get("source_lfs_pointer", "False"),
+        "duplicate_group": row.get("duplicate_group", ""),
+    }
+
+
+def load_preserved_supplemental_coverage() -> tuple[
+    dict[str, dict[str, object]],
+    dict[str, dict[str, str]],
+    dict[str, list[str]],
+]:
+    """Load reviewed acquisitions that predate the generic migration manifest."""
+
+    if not PRESERVED_SUPPLEMENTAL_COVERAGE_PATH.is_file():
+        return {}, {}, {}
+    records: dict[str, dict[str, object]] = {}
+    migrations: dict[str, dict[str, str]] = {}
+    provenance: dict[str, list[str]] = {}
+    for row in read_csv(PRESERVED_SUPPLEMENTAL_COVERAGE_PATH):
+        inventory_id = row["source_inventory_id"]
+        records[inventory_id] = supplemental_record(
+            {
+                "source_inventory_id": inventory_id,
+                "source_relative_path": row["source_relative_path"],
+                "source_absolute_path": "",
+                "file_name": row["file_name"],
+                "extension": row["extension"],
+                "file_type": row["file_type"],
+                "archive_layer": row["archive_layer"],
+                "size_bytes": row["declared_size_bytes"],
+                "sha256": row["source_sha256"],
+                "source_lfs_tracked": row["source_lfs_tracked"],
+                "source_lfs_pointer": row["source_lfs_pointer"],
+                "duplicate_group": row["duplicate_group"],
+            }
+        )
+        migrations[inventory_id] = {
+            "batch": row["selected_batch"],
+            "status": row["migration_status"],
+            "source_inventory_id": inventory_id,
+            "source_relative_path": row["source_relative_path"],
+            "destination_relative_path": row[
+                "canonical_destination_relative_path"
+            ],
+            "destination_sha256": row["destination_sha256"],
+            "destination_size_bytes": row["destination_size_bytes"],
+            "reason": row["migration_reason"],
+            "recorded_utc": "PRESERVED",
+        }
+        provenance[inventory_id] = [row["selected_batch"]]
+    return records, migrations, provenance
+
+
+def load_inventory_records() -> tuple[
+    dict[str, dict[str, object]],
+    dict[str, dict[str, str]],
+    dict[str, list[str]],
+]:
+    inventory = json.loads(INVENTORY_PATH.read_text(encoding="utf-8"))
+    records = {
+        str(record["inventory_id"]): record for record in inventory["records"]
+    }
+    preserved_records, preserved_migrations, preserved_provenance = (
+        load_preserved_supplemental_coverage()
+    )
+    for inventory_id, record in preserved_records.items():
+        if inventory_id in records:
+            raise RuntimeError(
+                f"duplicate inventory ID across inventory inputs: {inventory_id}"
+            )
+        records[inventory_id] = record
+    for path in sorted(MANIFEST_DIR.glob(SUPPLEMENTAL_INVENTORY_GLOB)):
+        for row in read_csv(path):
+            inventory_id = row["source_inventory_id"]
+            if inventory_id in records:
+                raise RuntimeError(
+                    f"duplicate inventory ID across inventory inputs: {inventory_id}"
+                )
+            records[inventory_id] = supplemental_record(row)
+    return records, preserved_migrations, preserved_provenance
 
 
 def write_csv(path: Path, fields: list[str], rows: list[dict[str, object]]) -> None:
@@ -373,18 +493,39 @@ def navigation_row(
 
 
 def main() -> int:
-    inventory = json.loads(INVENTORY_PATH.read_text(encoding="utf-8"))
-    inventory_records = {
-        str(record["inventory_id"]): record for record in inventory["records"]
-    }
+    (
+        inventory_records,
+        preserved_migrations,
+        preserved_provenance,
+    ) = load_inventory_records()
     manifest_rows: list[dict[str, str]] = []
     for path in sorted(MANIFEST_DIR.glob("*_MIGRATION_MANIFEST.csv")):
         manifest_rows.extend(read_csv(path))
     selected, provenance = select_manifest_rows(manifest_rows)
+    for inventory_id, migration in preserved_migrations.items():
+        selected.setdefault(inventory_id, migration)
+        provenance.setdefault(
+            inventory_id,
+            preserved_provenance.get(inventory_id, []),
+        )
 
     coverage_rows: list[dict[str, object]] = []
     domains: defaultdict[str, list[dict[str, object]]] = defaultdict(list)
-    for source_id, record in sorted(inventory_records.items()):
+    # Preserve the established Phase 1/supplemental row order.  New
+    # supplemental inventories are appended after the existing inputs, so
+    # regeneration does not reorder legacy coverage rows.
+    prior_order = existing_coverage_order()
+    prior_ids = set(prior_order)
+    ordered_inventory_ids = [
+        source_id for source_id in prior_order if source_id in inventory_records
+    ]
+    ordered_inventory_ids.extend(
+        source_id
+        for source_id in inventory_records
+        if source_id not in prior_ids
+    )
+    for source_id in ordered_inventory_ids:
+        record = inventory_records[source_id]
         migration = selected.get(source_id, {})
         state, state_reason = coverage_state(migration)
         source_hash = str(record["sha256"])
@@ -394,6 +535,11 @@ def main() -> int:
             if destination_hash and destination_hash == source_hash
             else "false"
         )
+        migration_reason = (
+            migration.get("reason", "")
+            if source_id in preserved_migrations
+            else state_reason
+        ) or state_reason
         coverage_rows.append(
             {
                 "source_inventory_id": source_id,
@@ -409,7 +555,7 @@ def main() -> int:
                 "duplicate_group": record["duplicate_group"],
                 "selected_batch": migration.get("batch", ""),
                 "migration_status": migration.get("status", "unrecorded"),
-                "migration_reason": state_reason,
+                "migration_reason": migration_reason,
                 "canonical_destination_relative_path": migration.get(
                     "destination_relative_path", ""
                 ),
@@ -453,7 +599,7 @@ def main() -> int:
             )
 
     write_csv(
-        SCRIPT_ROOT / "01_MASTER_INDEX" / "INDEXES" / "ARCHIVE_MIGRATION_COVERAGE.csv",
+        COVERAGE_PATH,
         COVERAGE_FIELDS,
         coverage_rows,
     )
@@ -526,7 +672,7 @@ def main() -> int:
         "# Archive migration coverage and domain navigation",
         "",
         f"- **Generated UTC:** `{generated}`",
-        "- **Inputs:** `MASTER_ARCHIVE_INVENTORY.json` and all migration manifests under `13_ACQUISITION_LOGS/PROVENANCE/`",
+        "- **Inputs:** `MASTER_ARCHIVE_INVENTORY.json`, reviewed supplemental inventories under `13_ACQUISITION_LOGS/PROVENANCE/`, and all migration manifests under that directory",
         "- **Operation:** generated indexes only; no source file was copied, moved, renamed, or overwritten",
         "",
         "## Coverage",

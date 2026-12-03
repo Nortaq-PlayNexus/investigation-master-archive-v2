@@ -7,7 +7,8 @@ source and has not been altered.
 ## Current state
 
 **Phase 1 complete; Batches A and B additive migration complete; the
-NXIVM/EFTA supplemental acquisition is preserved and validated.**
+NXIVM/EFTA supplemental acquisition and the first whole-PC source-only batch
+are preserved and validated. Whole-PC archival is not complete.**
 
 The structure scaffold and repository-level Phase 1 inventory are complete.
 Batch A copied 3,477 non-pointer source, register, report, tool, and
@@ -19,6 +20,16 @@ The NXIVM/EFTA batch adds 13 hash-verified EFTA PDFs with separate collection
 registers, page/Bates mappings, acquisition records, duplicate analysis, and
 redacted research outputs. Raw API/OCR derivatives remain in the ignored
 `99_QUARANTINE/SENSITIVE_LOCAL_ONLY/NXIVM_EFTA/` area.
+
+The whole-PC continuation batch hashes 38 files from the separately inventoried
+Assange/Hamilton-Byrne session workspace, copies 7 reviewed source-path files
+with destination hash verification, and records 31 deferred rows. Six
+token/password-bearing files remain local-only after sensitivity review; their
+redacted disposition is recorded in
+`14_AUDITS_VALIDATION/RECONCILIATION/BATCH_E_WHOLE_PC_ASSANGE_SENSITIVITY_REVIEW.md`.
+The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundary
+and next batch decision are recorded in
+`14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
 
 The next controlled step is substantive review of the collection and
 entity/claim reconciliation. Entity resolution and substantive claim/case
@@ -41,6 +52,11 @@ Current controlled outputs:
 - `12_EVIDENCE_CROSS_REFERENCES/document_source_crosswalk.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/CANONICAL_SOURCE_DOCUMENT_REGISTER_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/CANONICAL_SOURCE_DOCUMENT_REGISTER_VALIDATION.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_ASSANGE_SESSION_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_E_WHOLE_PC_ASSANGE_SOURCES_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_E_WHOLE_PC_ASSANGE_SOURCES_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_E_WHOLE_PC_ASSANGE_SENSITIVITY_REVIEW.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`
 - `01_MASTER_INDEX/REGISTERS/NXIVM_EFTA_DOCUMENT_REGISTER.csv`
 - `01_MASTER_INDEX/REGISTERS/NXIVM_EFTA_SOURCE_REGISTER.csv`
 - `14_AUDITS_VALIDATION/VALIDATION_REPORTS/NXIVM_EFTA_VALIDATION.md`

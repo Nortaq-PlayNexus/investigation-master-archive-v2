@@ -141,7 +141,17 @@ def write_new(path: Path, fields: list[str], rows: list[dict[str, object]], refr
 
 def inventory_sort_key(source_inventory_id: str) -> tuple[int, str]:
     match = re.search(r"(\d+)$", source_inventory_id)
-    return (int(match.group(1)), source_inventory_id) if match else (10**12, source_inventory_id)
+    if source_inventory_id.startswith("REP-"):
+        prefix_order = 0
+    elif source_inventory_id.startswith("EXT-"):
+        prefix_order = 1
+    elif source_inventory_id.startswith("WPC-"):
+        prefix_order = 2
+    else:
+        prefix_order = 3
+    if match:
+        return (prefix_order * 10**12 + int(match.group(1)), source_inventory_id)
+    return (prefix_order * 10**12 + 10**11, source_inventory_id)
 
 
 def load_existing_allocations() -> tuple[
