@@ -1,0 +1,203 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154708.2188299,
+  "sha256": "402d81e8bf7e7ff3c187808b04be396c8a379f983e195b39bec35a973224d8ef",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0213.pdf",
+    "name": "CTJH.221.06060.0213.pdf",
+    "size": 216076,
+    "mtime": 1795423650.4041326,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0213.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0213.pdf",
+      "retrieved_at": "2026-12-01T19:51:47Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0213.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0213",
+      "CTJH.221.06060.0214",
+      "CTJH.221.06060.0215",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0213.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0213.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 216076,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "I†\u0002\b\tÓ-^\u000eÈ\bk€ÍE¢",
+      "Á3’p¹†:B‹\nèkÍbŸæ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004518+10'00'",
+      "/ModDate": "D:20151119095445+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0213",
+      "/csft_bates_NumEnd": "0215",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T14:45:18",
+      "xmp_modify_date": "2015-11-18T22:54:45",
+      "xmp_metadata_date": "2015-11-18T22:54:45",
+      "xmpmm_document_id": "uuid:789eb7ee-71f6-4146-acad-2be0474631c0",
+      "xmpmm_instance_id": "uuid:37844503-3e07-46ea-b9f7-274915b0e381",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2007,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1877,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 526,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6aa2b1494179059ff2f0fa0c04c8ce72b021769a5c440ebac2bac1b9a5c4a30a",
+    "text_chars": 4412,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\402d81e8bf7e7ff3c187808b04be396c8a379f983e195b39bec35a973224d8ef.v001.txt",
+    "text": "CTJH.221.06060.0213\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL \nADVISORY BOARD HELD AT THE DIOCESAN CENTRE \nON ~vEDNESDAY, 3RD JULY 1985 \nPRESENT: M;ost Reverend T.F. Little, D.D., K.B.E., \nMost Reverend J.A. Kelly, D. D. I V.G.,P.P., \nMost Reverend E.G. Perkins, V .G. , p .P. I \nMost Reverend J.P. O'Connell, D. D. , v. G. I \nReverend Mgr. P.J. Connors, D.C.L., V .G., \nReverend Mgr. J.W. Murray, E. v. I P.P., \nReverend w. O'Driscoll, p • p • I \nReverend J. Mullally, P.P., \nReverend M. Fitzpatrick \nReverend J. Grech \nAPOLOGIES: Reverend P. Dalton \nReverend w. Attard \nP.P., \nThe Minutes of the Meeting held on the 6th June 1985, were read \nand confirmed. \n1. Parish Responsibilities \nFather M. Fitzpatrick reported that Father R. Coghlan, P.P., \nwas seeking a transfer from the Parish. For the good of the \nParish and for himself, Father Coghl:an is to be assisted by \nFather Fitzpatrick to remain in the Parish at least until the \nend of the year. \n2. Corpus Christi College Staff \nBishop O'Connell informed the members that Fathers Paul Kean \nS.J., and Richard White S.J., will terminate their present \nappointments at the end of 1986. At the very most only one \nPriest will be replaced by the Society of Jesus. Also some \nconsideration must be given to the appointment of a Priest \nwho will act as Burser and Moderator to the first year \nstudents. A Sub-Committee comprising Bishop O'Connell, \nFathers M. Fitzpatrick and J. Grech will report back to the \nnext meeting. \n3. Parish of Newport \nFather Grech reported that Father Briffa is willing to remain \nin the Parish until a suitable appointment becomes available. \nHowever, Monsignor Murray reported that Father D. Cameron \nwould prefer to remain on his own rather than to retain \nFather Briffa. It was decided that the Archbishop would \ncontact Father Cameron. \n4. Papal Visit \nThe Archbishop informed the members that Father Kevin Dillon, \nP.P., had accepted the invitation to act as State Organiser \nof the forthcoming Papal Visit. \n\nCTJH.221.06060.0214\n- 2 -\n5. Chaplaincy Service at Ozanam House \nThe Director of the st. Vincent de Paul Society has asked \nthe Archbishop to provide a Chaplaincy Service at Ozanam \nHouse between 5 and 7 p.m. every evening. \nThe Provincial Superior of the Society of Jesus is to be asked \nto provide Priests for this service. \n6. Parish of Greensborough \nA Sub-Committee comprising Bishop Perkins and Father W. \nO'Driscoll with meet with the Parish Priest at Greensborough \nto determine the advisability of establishing a new Parish \nat Greensborough in 1986. \n7. Father M. Leach \nFather Leach has indicated his willingness to accept an \nappointment as fulltime Hospital Chaplain. Father M. \nFitzpatrick is to discuss the matter with Father Leach and \nencourage him to undertake a Clinical Pastoral Education \nCourse as soon as possible. \n8. Inner City Parish \nIt was agreed that Father B. Robinson be appointed to the Team \nMinistry of the inner city parish with responsibilities for \nthe pastoral care of the East Melbourne section. The Vicar \nGeneral is to make arrangements for another Priest to take up \nresidence in the East Melbourne Parish with Father Robinson. \n9. Parish of Dandenong \nAfter prolonged discussions the members, with the exception of \nBishop Kelly, advised the Archbishop to appoint Father W. \nBaker, P.P., to be Parish Priest of Dandenong. If Father \nBaker accepts this appointment, Father K. Mcintosh is to be \nappointed Parish Priest of Eltham. \n10. Father Ignatius Thambuswamy, C.Ss.R. \nFather Thambuswamy is to be appointed Assistant Priest in \neither the Parish of Kew or the Parish of East Bentleigh. \n11. Father Ian Ran.son \nFather Ranson, Assistant Priest of the Parish of Moreland, \nhas asked the Archbishop to give him leave of absence for \n6 to 7 months as from June 1986. His request is to be granted \nprovided he finds a fulltime Supply. \n\nCTJH.221.06060.0215\n- 3 -\n12. Father H. Morrissey, M.S.C. \nThe Provincial Superior of the Sacred Heart Fathers has made \nFather H. Morrissey available as Assistant Priest in the \nParish of Dallas. \nBishop O'Connell informed the members that Father Barry \nCaldwell has written in reply asking for certain assurances \nto be given before this arrangement can be finalised. \nThe next Meeting of the Archbishop's Personnel Advisory Board \nwill take place at 2.00 p.m. on Tuesday, 6th August, 1985, \nin the Archbishop's Boardroom. \n",
+    "text_excerpt": "CTJH.221.06060.0213\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL \nADVISORY BOARD HELD AT THE DIOCESAN CENTRE \nON ~vEDNESDAY, 3RD JULY 1985 \nPRESENT: M;ost Reverend T.F. Little, D.D., K.B.E., \nMost Reverend J.A. Kelly, D. D. I V.G.,P.P., \nMost Reverend E.G. Perkins, V .G. , p .P. I \nMost Reverend J.P. O'Connell, D. D. , v. G. I \nReverend Mgr. P.J. Connors, D.C.L., V .G., \nReverend Mgr. J.W. Murray, E. v. I P.P., \nReverend w. O'Driscoll, p • p • I \nReverend J. Mullally, P.P., \nReverend M. Fitzpatrick \nReverend J. Grech \nAPOLOGIES: Reverend P. Dalton \nReverend w. Attard \nP.P., \nThe Minutes of the Meeting held on the 6th June 1985, were read \nand confirmed. \n1. Parish Responsibilities \nFather M. Fitzpatrick reported that Father R. Coghlan, P.P., \nwas seeking a transfer from the Parish. For the good of the \nParish and for himself, Father Coghl:an is to be assisted by \nFather Fitzpatrick to remain in the Parish at least until the \nend of the year. \n2. Corpus Christi College Staff \nBishop O'Connell informed the members that Fathers Paul Kean \nS.J., and Richard White S.J., will terminate their present \nappointments at the end of 1986. At the very most only one \nPriest will be replaced by the Society of Jesus. Also some \nconsideration must be given to the appointment of a Priest \nwho will act as Burser and Moderator to the first year \nstudents. A Sub-Committee comprising Bishop O'Connell, \nFathers M. Fitzpatrick and J. Grech will report back to the \nnext meeting. \n3. Parish of Newport \nFather Grech reported that Father Briffa is willing to remain \nin the Parish until a suitable appointment becomes available. \nHowever, Monsignor Murray reported that Father D. Cameron \nwould prefer to remain on his own rather than to retain \nFather Briffa. It was decided that the Archbishop would \ncontact Father Cameron. \n4. Papal Visit \nThe Archbishop informed the members that Father Kevin Dillon, \nP.P., had accepted the invitation to act as State Organiser \nof the forthcoming Papal Visit. \n\nCTJH.221.06060.0214\n- 2 -\n5. Chaplaincy Service at Ozanam House \nThe Director of the st. Vincent de Paul Society has asked \nthe Archbishop to provide a Chaplaincy Service at Ozanam \nHouse between 5 and 7 p.m. every evening. \nThe Provincial Superior of the Society of Jesus is to be asked \nto provide Priests for this service. \n6. Parish of Greensborough \nA Sub-Committee comprising Bishop Perkins and Father W. \nO'Driscoll with meet with the Parish Priest at Greensborough \nto determine the advisability of establishing a new Parish \nat Greensborough in 1986. \n7. Father M. Leach \nFather Leach has indicated his willingness to accept an \nappointment as fulltime Hospital Chaplain. Father M. \nFitzpatrick is to discuss the matter with Father Leach and \nencourage him to undertake a Clinical Pastoral Education \nCourse as soon as possible. \n8. Inner City Parish \nIt was agreed that Father B. Robinson be appointed to the Team \nMinistry of the inner city parish with responsibilities for \nthe pastoral care of the East Melbourne section. The Vicar \nGeneral is to make arrangements for another Priest to take up \nresidence in the East Melbourne Parish with Father Robinson. \n9. Parish of Dandenong \nAfter prolonged discussions the members, with the exception of \nBishop Kelly, advised the Archbishop to appoint Father W. \nBaker, P.P., to be Parish Priest of Dandenong. If Father \nBaker accepts this appointment, Father K. Mcintosh is to be \nappointed Parish Priest of Eltham. \n10. Father Ignatius Thambuswamy, C.Ss.R. \nFather Thambuswamy is to be appointed Assistant Priest in \neither the Parish of Kew or the Parish of East Bentleigh. \n11. Father Ian Ran.son \nFather Ranson, Assistant Priest of the Parish of Moreland, \nhas asked the Archbishop to give him leave of absence for \n6 to 7 months as from June 1986. His request is to be granted \nprovided he finds a fulltime Supply. \n\nCTJH.221.06060.0215\n- 3 -\n12. Father H. Morrissey, M.S.C. \nThe Provincial Superior of the Sacred Heart Fathers has made \nFather H. Morrissey available as Assistant Priest in the \nParish of Dallas. \nBishop O'Connell informed the members that Father Barry \nCaldwell has written in reply asking for certain assurances \nto be given before this arrangement can be finalised. \nThe next Meeting of the Archbishop's Personnel Advisory Board \nwill take place at 2.00 p.m. on Tuesday, 6th August, 1985, \nin the Archbishop's Boardroom. \n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06060.0213",
+        "CTJH.221.06060.0214",
+        "CTJH.221.06060.0215"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06060.0213",
+        "CTJH.221.06060.0214",
+        "CTJH.221.06060.0215"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<4981020809D32D5E0EC8086BA0CD45A2><C1339070B9813A42880AE86BCD6298E6>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06060.0213 MINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL"
+    ]
+  },
+  "analysis_fingerprint": "a90db6d242153eae7f20767673619f6082c031c8a7dd3f49577fa3e1e20766b4",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\402d81e8bf7e7ff3c187808b04be396c8a379f983e195b39bec35a973224d8ef.v001.json"
+}

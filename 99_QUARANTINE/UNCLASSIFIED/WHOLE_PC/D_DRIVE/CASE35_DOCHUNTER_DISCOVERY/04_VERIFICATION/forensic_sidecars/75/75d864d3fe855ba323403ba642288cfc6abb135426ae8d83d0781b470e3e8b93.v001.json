@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149557.9972672,
+  "sha256": "75d864d3fe855ba323403ba642288cfc6abb135426ae8d83d0781b470e3e8b93",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0147.pdf",
+    "name": "CTJH.221.06046.0147.pdf",
+    "size": 37408,
+    "mtime": 1795422776.059223,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0147.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0147.pdf",
+      "retrieved_at": "2026-12-01T18:25:57Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0147.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06046.0147",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0147.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0147.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 37408,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "41cb9f322c52bd7d1b7c73b27e7d0f0d",
+        "truncated": false
+      },
+      "Ù=Ÿe\u0013\u000bx@€c²É7ý<‘"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230540+11'00'",
+      "/ModDate": "D:20150728110420+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0147",
+      "/csft_bates_NumEnd": "0147"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:05:40",
+      "xmp_modify_date": "2015-07-28T01:04:20",
+      "xmp_metadata_date": "2015-07-28T01:04:20",
+      "xmpmm_document_id": "uuid:32ae1612-4714-498f-b14b-6c6b1516d32f",
+      "xmpmm_instance_id": "uuid:2101e2a3-adee-43c3-abda-3bc128818a24",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 837,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 839.52,
+            "width": 592.32,
+            "height": 839.52
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 839.52,
+            "width": 592.32,
+            "height": 839.52
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "355bec42bb1b41a51e4d6612e0b3b721ccd63cd9f926caf45dec22c6615bf660",
+    "text_chars": 837,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\75\\75d864d3fe855ba323403ba642288cfc6abb135426ae8d83d0781b470e3e8b93.v001.txt",
+    "text": "Rev D Gannon \nVilla La Salle \n32 Bauer Street \nSOUTHPORT QLD 4215 \nDear Father Gannon, \n3 August 1993 \nI wish to advise that you do not have any faculties or priestly ministry \nin the Archdiocese of Melbourne at the present time. \nYou may celebrate Mass privately in circumstances which could not lead \nanyone to conclude that you have any current priestly appointment. \nYou are to advise any clergy who may request supply assistance that you \nare not available for any priestly activities. \nFollowing our discussions on Saturday, 31 July, you may consider seeking \nto make permanent a place of residence in your present location. \nHowever, if you wish to return to reside in Melbourne, please let me \nknow and we will see what can be done. . \nI remain. \nYours sincerely, \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \nCTJH.221.06046.0147\n",
+    "text_excerpt": "Rev D Gannon \nVilla La Salle \n32 Bauer Street \nSOUTHPORT QLD 4215 \nDear Father Gannon, \n3 August 1993 \nI wish to advise that you do not have any faculties or priestly ministry \nin the Archdiocese of Melbourne at the present time. \nYou may celebrate Mass privately in circumstances which could not lead \nanyone to conclude that you have any current priestly appointment. \nYou are to advise any clergy who may request supply assistance that you \nare not available for any priestly activities. \nFollowing our discussions on Saturday, 31 July, you may consider seeking \nto make permanent a place of residence in your present location. \nHowever, if you wish to return to reside in Melbourne, please let me \nknow and we will see what can be done. . \nI remain. \nYours sincerely, \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \nCTJH.221.06046.0147\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06046.0147"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06046.0147"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "3 August 1993"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<41CB9F322C52BD7D1B7C73B27E7D0F0D><D93D9865130B7840A063B2C937FD3C8F>",
+        "/ID [<41CB9F322C52BD7D1B7C73B27E7D0F0D> <D93D9865130B7840A063B2C937FD3C8F>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Rev D Gannon Villa La Salle"
+    ]
+  },
+  "analysis_fingerprint": "b5113f2331680143bbc62a03dca2340b79940d9733a8997e02eab192023089a9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\75\\75d864d3fe855ba323403ba642288cfc6abb135426ae8d83d0781b470e3e8b93.v001.json"
+}

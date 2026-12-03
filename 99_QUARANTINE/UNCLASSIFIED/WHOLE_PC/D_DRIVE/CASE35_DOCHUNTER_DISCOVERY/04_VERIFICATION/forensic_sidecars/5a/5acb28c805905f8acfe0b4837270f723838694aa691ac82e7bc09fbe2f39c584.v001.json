@@ -1,0 +1,159 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143003.980801,
+  "sha256": "5acb28c805905f8acfe0b4837270f723838694aa691ac82e7bc09fbe2f39c584",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0334.pdf",
+    "name": "CCI.0247.00002.0334.pdf",
+    "size": 52211,
+    "mtime": 1795421459.2624629,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0334.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0334.pdf",
+      "retrieved_at": "2026-12-01T16:36:43Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0334.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.01",
+      "CCI.0247.00002.0334"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 52211,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "iŁ«ð\u0007þH±©ﬁ\u0014 ™F|ò",
+      "Œ…\u0001¡ˆzÏF´@-r$h\n)"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201316-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172947+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:16",
+      "xmp_modify_date": "2015-06-30T07:29:47",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:29:47",
+      "xmpmm_document_id": "uuid:f81f2663-ea66-4329-977e-066de758d3a8",
+      "xmpmm_instance_id": "uuid:e7b55363-2752-4d0f-8935-10277d68904e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2757,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 614.16,
+            "top": 867.6,
+            "width": 614.16,
+            "height": 867.6
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 613.2,
+            "top": 867.12,
+            "width": 612.479999,
+            "height": 866.399999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "df77d3f4c8d5fb64ad72bd3e670d4d4cbac748422b22e4619f445ddf9f2f1001",
+    "text_chars": 2757,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5a\\5acb28c805905f8acfe0b4837270f723838694aa691ac82e7bc09fbe2f39c584.v001.txt",
+    "text": ") \ne \n>e \n•' \n21 Apri11994 \nPRIVATE & CONFIDENTIAL \nReverend B J Fleming \nPersonal Assistant \nOffice of the Archbishop \nSt Patrick's Cathedral \nMELBOURNE VIC 3002 \nDear Father \nI \nC 0 R RS \nCHAMBERS \nWESTGARTH \nSOLICITORS \nMelbourne Office \nWriter: A W Le P Darvall \nOur Ref: ROMA 5455-001 \nBY COURIER \nFATHER RONALD DENNIS PICKERING \nCCI.024 7.00002.0334 \nVIC.0026.0001.01 01 \nThank you for your memorandum of 14 April 1994. I have now read the two files. There \nis nothing of concern in the second, larger file, and the only matter of concern is the \nmention by Father Pickering in his letter to the Archbishop of 12 February 1988 of \"an \naroma of homo-sexuality\". \nAs I have said frequently, my only concern is that there might be in a particular priest's \nfile an indication that the Archbishop had some knowledge of a particular priest's \npropensities, whether they be homo-sexual or paedophilic. If pre-trial discovery were to \nbe obtained of a file from the Archdiocese, any such indication would be sufficient to \ncause the plaintiff's solicitors to join the Archbishop to any proceedings. \nI think at this time that you should supply Dunhill Madden Butler with both the files but \npoint out that you do not see the relevance of any of the documents which post date the \nend of the alleged relationship. They should be advised that no copy documents or no \ninformation from the files is to be given to anyone without your written consent as this \nwould enable us to review the matter with them before any document is handed over. \nI return both files to you. \nWith kind regards \n~ AWLe~all \nWPLITID/295/AWD/CAW/132 \nSYDNEY MELBOURNE BRISBANE PERTH CANBERRA GOLD COAST LONDON \nPrudent~IBuildi\"'l Bourl<l: Place Com~co Place Commonwealth Banks Building LevelS Seabank Centre 2nd Floor \n39 Marlin Place 600 Bourke Street 12CrnekStreet 1SO St George's Terrace \"''vance Bank Centrn 12·14 Mame Parade 103 Cannon Strnet \nSydney NSW 2000 Melbourne VIC 3000 BriSbane OLD 4000 PerthWA6000 60 Marcus Clarke Street Southport OLD 421S London EC4N SAD \nGPO Box 9925 NSW 2001 GPO Box 9925 Vie 3001 GPO Box 9925 OLD 4001 GPO Box 9925 WA 6001 Canberra ACT 2601 PO Box 3073 En~and \nTel (02) 210 6500 T~ (03) 672 3000 Tel(07) 228 8333 Tei(09) 311 8531 GPO Box 9925 ACT 16ll1 Southport OLD 421 S Tei(071) 929 4955 \n1nl ..S111106SDO lnt ..613 672 3000 lnt ..617 218 8333 lnt..S193218531 T~ (06) 1S7 7566 Te! (D7S) 91 sm lnt >4471 929 4955 \nFax (02) 223 3022 Fax (03) 602 S544 Fax (07) 229 2844 Fax (09) 322 69S3 lnt +616 2S7 756li lnt +617S 91 S777 Fax (071) 929 4164 \nOX 133 Sydney OX 336 l.lelbOIJne DX135Br~ne ox 126 Perth Fax (06) 2S77S63 Fax(D7S) 329169 \nUnk/Keylink ld:Corrs.Syd Link/Ke~ink ld:Corrs.Mel Llnk/K~ink ID:Corrs.Per OX S746 Canberra OX 41537 Soothport ",
+    "text_excerpt": ") \ne \n>e \n•' \n21 Apri11994 \nPRIVATE & CONFIDENTIAL \nReverend B J Fleming \nPersonal Assistant \nOffice of the Archbishop \nSt Patrick's Cathedral \nMELBOURNE VIC 3002 \nDear Father \nI \nC 0 R RS \nCHAMBERS \nWESTGARTH \nSOLICITORS \nMelbourne Office \nWriter: A W Le P Darvall \nOur Ref: ROMA 5455-001 \nBY COURIER \nFATHER RONALD DENNIS PICKERING \nCCI.024 7.00002.0334 \nVIC.0026.0001.01 01 \nThank you for your memorandum of 14 April 1994. I have now read the two files. There \nis nothing of concern in the second, larger file, and the only matter of concern is the \nmention by Father Pickering in his letter to the Archbishop of 12 February 1988 of \"an \naroma of homo-sexuality\". \nAs I have said frequently, my only concern is that there might be in a particular priest's \nfile an indication that the Archbishop had some knowledge of a particular priest's \npropensities, whether they be homo-sexual or paedophilic. If pre-trial discovery were to \nbe obtained of a file from the Archdiocese, any such indication would be sufficient to \ncause the plaintiff's solicitors to join the Archbishop to any proceedings. \nI think at this time that you should supply Dunhill Madden Butler with both the files but \npoint out that you do not see the relevance of any of the documents which post date the \nend of the alleged relationship. They should be advised that no copy documents or no \ninformation from the files is to be given to anyone without your written consent as this \nwould enable us to review the matter with them before any document is handed over. \nI return both files to you. \nWith kind regards \n~ AWLe~all \nWPLITID/295/AWD/CAW/132 \nSYDNEY MELBOURNE BRISBANE PERTH CANBERRA GOLD COAST LONDON \nPrudent~IBuildi\"'l Bourl<l: Place Com~co Place Commonwealth Banks Building LevelS Seabank Centre 2nd Floor \n39 Marlin Place 600 Bourke Street 12CrnekStreet 1SO St George's Terrace \"''vance Bank Centrn 12·14 Mame Parade 103 Cannon Strnet \nSydney NSW 2000 Melbourne VIC 3000 BriSbane OLD 4000 PerthWA6000 60 Marcus Clarke Street Southport OLD 421S London EC4N SAD \nGPO Box 9925 NSW 2001 GPO Box 9925 Vie 3001 GPO Box 9925 OLD 4001 GPO Box 9925 WA 6001 Canberra ACT 2601 PO Box 3073 En~and \nTel (02) 210 6500 T~ (03) 672 3000 Tel(07) 228 8333 Tei(09) 311 8531 GPO Box 9925 ACT 16ll1 Southport OLD 421 S Tei(071) 929 4955 \n1nl ..S111106SDO lnt ..613 672 3000 lnt ..617 218 8333 lnt..S193218531 T~ (06) 1S7 7566 Te! (D7S) 91 sm lnt >4471 929 4955 \nFax (02) 223 3022 Fax (03) 602 S544 Fax (07) 229 2844 Fax (09) 322 69S3 lnt +616 2S7 756li lnt +617S 91 S777 Fax (071) 929 4164 \nOX 133 Sydney OX 336 l.lelbOIJne DX135Br~ne ox 126 Perth Fax (06) 2S77S63 Fax(D7S) 329169 \nUnk/Keylink ld:Corrs.Syd Link/Ke~ink ld:Corrs.Mel Llnk/K~ink ID:Corrs.Per OX S746 Canberra OX 41537 Soothport "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.01"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "14 April 1994",
+        "12 February 1988"
+      ],
+      "bates_or_control": [
+        "Ref: ROMA",
+        "file from",
+        "documents",
+        "document"
+      ],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6995ABF007FE48B1A993142092467CF2><968301A11A7ACF46B4402D7224680A29>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      ") e"
+    ]
+  },
+  "analysis_fingerprint": "2a26cb6b71449bd098f826e30baa0254681d9c303d7a66050dc984226409eac2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5a\\5acb28c805905f8acfe0b4837270f723838694aa691ac82e7bc09fbe2f39c584.v001.json"
+}

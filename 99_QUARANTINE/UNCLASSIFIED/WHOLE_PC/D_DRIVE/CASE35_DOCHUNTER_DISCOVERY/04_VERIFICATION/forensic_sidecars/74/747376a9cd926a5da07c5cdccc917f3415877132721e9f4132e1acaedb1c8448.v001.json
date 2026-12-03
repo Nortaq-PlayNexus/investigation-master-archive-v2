@@ -1,0 +1,191 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150980.1918333,
+  "sha256": "747376a9cd926a5da07c5cdccc917f3415877132721e9f4132e1acaedb1c8448",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0045_E_R.pdf",
+    "name": "CTJH.221.06052.0045_E_R.pdf",
+    "size": 3225749,
+    "mtime": 1795423200.3891888,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0045_E_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0045_E_R.pdf",
+      "retrieved_at": "2026-12-01T18:49:39Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0045_E_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06052.0045_E",
+      "CTJH.221.06052.0046_E",
+      "CTJH.221.06052.0045_E_R",
+      "CTJH.221.06052.0046_E_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0045_E_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0045_E_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 3225749,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "f65931cc9fd6844e83a9ea23243added",
+        "truncated": false
+      },
+      "P®2v±žÌNª;\u000eˇÀ-¥˝"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130134447+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130134447+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "30/11/2015",
+      "/iCourts.Stamper.Time": "1:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T02:44:47",
+      "xmp_modify_date": "2015-11-30T02:44:47",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T02:44:47",
+      "xmpmm_document_id": "uuid:549a2d9a-233e-494c-941c-24fb782ba5ad",
+      "xmpmm_instance_id": "uuid:512425c4-82ad-4e74-ace8-fedac9c03994",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2230,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 887.08,
+            "width": 644.0,
+            "height": 900.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 887.08,
+            "width": 644.0,
+            "height": 900.08
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1867,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 887.08,
+            "width": 644.0,
+            "height": 900.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 887.08,
+            "width": 644.0,
+            "height": 900.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d55f24a3ba33d2c2757dd93ac262788bc5935f0e0a7bf8a709e73e12725d74cd",
+    "text_chars": 4098,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\747376a9cd926a5da07c5cdccc917f3415877132721e9f4132e1acaedb1c8448.v001.txt",
+    "text": "( \nRev. Dr. Peter W. Cantwell \nM.A., Ph.D., M.A.P.S., M.A.S.H~ M.V.A.F.T. \nPsychologist \nMost Rev. Frank Little. \nSt. Patrick's Cathedral, \nAlbert St, \nE. Melbourne Vic 3002 \nDear Frank, \nJ1 La Verna \n39 Sackville St \nKewVic3101 \nAustralia \nPh: (03) 817 6101 \nGreetings for the Easter Season. I hope the blessings of new life and resurrection are \nyours in abundance. \nI write in reference to Father David Daniel. We have had two sessions, mainly in \nreference to the public implications of the incidents which have occurred, and the effect on \nwhat ministry he can do. I have discussed the contents of this letter with him and I have \nsent him a copy. \nREDACTED The complaint \nis that when • • • • was twelve (some eight to ten years ago) he was drunk and \nfondled her breasts. liJ9•ft1jlf spoke to Father Erni Smith and he wrote to Gerry \nCudmore who brought the matter to your attention. David Daniel denies that this incident \noccurred. He has not spoken with REDACTED \n• 1 • 1 So this issue remains unresolved. \nHe is convinced that lffj•f@lwon't take any legal action, if for no other reason than the \npublic shame that would accrue to them. He feels they have 'had their pound of flesh'. \nThe other two incidents occurred at the parish of Healesville, one four years ago and the \nother last Christmas. Each occasion involved a different adult male (around early \ntwenties), where there was drinking and touching. When I questioned David as to what \nhaP.oened he said cannot really remember. The most recent incident came to the attention \nof David feels that lti!•f@l!•lwill \ncertainly take public action if he hears that David has returned to active ministry. David's \ncomment was that 'the Archbishop, Hilton Deacon, the catholic church of Melbourne, and \nI myself will receive very bad press.' In my view the possible public implications of these \nissues are serious. As 1iJ@•f4i)il@•lwill be around for the foreseeable future, any return to \npublic ministry by David is overshadowed by the likelihood of public action. \nAnother unrelated issue is David's health. The doctor has declared David unfit for active \nministry for now and has recently extended the time frame to June. The doctor knows \nCTJH.221.06052.0045_E_R\n/ \n-J~ \nnothing of the other issues. This medical reason has also given David a communicable \nreason for not being active in ministry. \nMy conclusions from this data are as follows: \nREDACTED 1. David feels that, though!tJ@•f4i)ilissue is potentially dangerous, most \nunlikely to follow through with any action. They would be as embarrassed by any public \noutcry as he would be. \nREDACTED 2. There are factual legal complaints \nwhich could well be taken up if David returns to ministry. It would seem that ltl@•f+t \nl;J@•ftt4goal is to keep David out of active ministry. David Summed up his situation in \nHilton Deacon's words: 'It looks like you are finished in ministry.' \n3. For the above reasons David feels that to undertake active ministry in the near future \nwould be 'absolutely crazy', for medical but especially for iegal reasons. He therefore \nwishes to retire from active ministry. If the right circumstances prevail in the future he \nwould see himself doing parish supplies, but even this work would pose a threat at this \ntime. \nHaving helped David come to some clarity about his ministry, I asked him if he wished to \ncontinue to talk about some of the personal aspects of the problems. He replied that at \nthis moment he is in a state of shock, he is learning to cope with a change of lifestyle \nwhich will involve little if any ministry, and that he does not wish to continue therapy now. \nHe said he will contact me when he does. I told him I would make myself available as \nsoon as I could after his contact, and strongly emphasised the need for a profound desire \nto change if therapy is to be effective. \nI hope these reflections are helpful for your pastoral planning, and I also hope that the \nplanned holiday in September is still on track! \nSincerely Yours in Christ, \n11it:: w c~~{Q \nPeter W. Cantwell, O.F.M., Ph.D. \nCTJH.221.06052.0046_E_R",
+    "text_excerpt": "( \nRev. Dr. Peter W. Cantwell \nM.A., Ph.D., M.A.P.S., M.A.S.H~ M.V.A.F.T. \nPsychologist \nMost Rev. Frank Little. \nSt. Patrick's Cathedral, \nAlbert St, \nE. Melbourne Vic 3002 \nDear Frank, \nJ1 La Verna \n39 Sackville St \nKewVic3101 \nAustralia \nPh: (03) 817 6101 \nGreetings for the Easter Season. I hope the blessings of new life and resurrection are \nyours in abundance. \nI write in reference to Father David Daniel. We have had two sessions, mainly in \nreference to the public implications of the incidents which have occurred, and the effect on \nwhat ministry he can do. I have discussed the contents of this letter with him and I have \nsent him a copy. \nREDACTED The complaint \nis that when • • • • was twelve (some eight to ten years ago) he was drunk and \nfondled her breasts. liJ9•ft1jlf spoke to Father Erni Smith and he wrote to Gerry \nCudmore who brought the matter to your attention. David Daniel denies that this incident \noccurred. He has not spoken with REDACTED \n• 1 • 1 So this issue remains unresolved. \nHe is convinced that lffj•f@lwon't take any legal action, if for no other reason than the \npublic shame that would accrue to them. He feels they have 'had their pound of flesh'. \nThe other two incidents occurred at the parish of Healesville, one four years ago and the \nother last Christmas. Each occasion involved a different adult male (around early \ntwenties), where there was drinking and touching. When I questioned David as to what \nhaP.oened he said cannot really remember. The most recent incident came to the attention \nof David feels that lti!•f@l!•lwill \ncertainly take public action if he hears that David has returned to active ministry. David's \ncomment was that 'the Archbishop, Hilton Deacon, the catholic church of Melbourne, and \nI myself will receive very bad press.' In my view the possible public implications of these \nissues are serious. As 1iJ@•f4i)il@•lwill be around for the foreseeable future, any return to \npublic ministry by David is overshadowed by the likelihood of public action. \nAnother unrelated issue is David's health. The doctor has declared David unfit for active \nministry for now and has recently extended the time frame to June. The doctor knows \nCTJH.221.06052.0045_E_R\n/ \n-J~ \nnothing of the other issues. This medical reason has also given David a communicable \nreason for not being active in ministry. \nMy conclusions from this data are as follows: \nREDACTED 1. David feels that, though!tJ@•f4i)ilissue is potentially dangerous, most \nunlikely to follow through with any action. They would be as embarrassed by any public \noutcry as he would be. \nREDACTED 2. There are factual legal complaints \nwhich could well be taken up if David returns to ministry. It would seem that ltl@•f+t \nl;J@•ftt4goal is to keep David out of active ministry. David Summed up his situation in \nHilton Deacon's words: 'It looks like you are finished in ministry.' \n3. For the above reasons David feels that to undertake active ministry in the near future \nwould be 'absolutely crazy', for medical but especially for iegal reasons. He therefore \nwishes to retire from active ministry. If the right circumstances prevail in the future he \nwould see himself doing parish supplies, but even this work would pose a threat at this \ntime. \nHaving helped David come to some clarity about his ministry, I asked him if he wished to \ncontinue to talk about some of the personal aspects of the problems. He replied that at \nthis moment he is in a state of shock, he is learning to cope with a change of lifestyle \nwhich will involve little if any ministry, and that he does not wish to continue therapy now. \nHe said he will contact me when he does. I told him I would make myself available as \nsoon as I could after his contact, and strongly emphasised the need for a profound desire \nto change if therapy is to be effective. \nI hope these reflections are helpful for your pastoral planning, and I also hope that the \nplanned holiday in September is still on track! \nSincerely Yours in Christ, \n11it:: w c~~{Q \nPeter W. Cantwell, O.F.M., Ph.D. \nCTJH.221.06052.0046_E_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06052.0045_E",
+        "CTJH.221.06052.0046_E"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06052.0045_E",
+        "CTJH.221.06052.0046_E",
+        "CTJH.221.06052.0045_E_R",
+        "CTJH.221.06052.0046_E_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reference",
+        "reflections"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "( Rev. Dr. Peter W. Cantwell"
+    ]
+  },
+  "analysis_fingerprint": "1d6954c66df2fb8bca0f07917477a46fbcdd7b7e7d0c86fd7d6cd13cb0e35479",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\747376a9cd926a5da07c5cdccc917f3415877132721e9f4132e1acaedb1c8448.v001.json"
+}

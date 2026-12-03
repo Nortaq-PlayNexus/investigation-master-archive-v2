@@ -1,0 +1,30 @@
+{
+  "checkpoint_id": "checkpoint_004",
+  "created_utc": "2026-12-03T00:00:00Z",
+  "parent_checkpoint": "checkpoint_003",
+  "phase": "P0 Phase 2 - Verified transcription received for EFTA00129247",
+  "completed": [
+    "User-provided human transcription saved as 04_TRANSCRIPTS/checkpoint_004/TRANSCRIPTION_VERIFIED_EFTA00129247_C004.md",
+    "Reconciled claim register to v2 (28 claims) with exact page refs and wording from EFTA00129247",
+    "Identified additional claims C025-C028 (envelope/provenance, Tim Malloy/WPTV, Assange+cop murders, redacted threat to two girls)",
+    "Marked C015/C016/C020 as visible in verified transcription (previously not clearly visible in OCR)"
+  ],
+  "not_completed": [
+    "Human visual confirmation of EFTA00129253_1 page-by-page against EFTA00129247 (substantive-duplicate still candidate)",
+    "DOJ endpoint queries/downloads (403 in this environment)",
+    "Independent corroboration of any claim",
+    "Identity resolution for named/unnamed persons"
+  ],
+  "metrics": {
+    "pages_manually_transcribed_efta00129247": 6,
+    "pages_manually_transcribed_efta00129253_1": 0,
+    "claims_registered_v2": 28,
+    "claims_verified_independent": 0
+  },
+  "next_actions": [
+    "Human compare EFTA00129253_1 page images to verified EFTA00129247 transcription; confirm substantive identity or record differences",
+    "Run DOJ query ledger from allowed session and ingest raw JSON/PDFs",
+    "Begin identity-safe corroboration for C004/C005-C007/C009/C015-C019/C026 using lawful public sources",
+    "Update master claim-to-proof doc and relationship graph with verified citations"
+  ]
+}

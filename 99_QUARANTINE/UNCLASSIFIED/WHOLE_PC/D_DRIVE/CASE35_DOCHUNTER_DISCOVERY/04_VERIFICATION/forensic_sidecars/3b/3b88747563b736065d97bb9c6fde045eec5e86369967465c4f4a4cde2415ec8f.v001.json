@@ -1,0 +1,329 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796162765.376029,
+  "sha256": "3b88747563b736065d97bb9c6fde045eec5e86369967465c4f4a4cde2415ec8f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0793.001.0001_R.pdf",
+    "name": "STAT.0793.001.0001_R.pdf",
+    "size": 579169,
+    "mtime": 1795425386.8427012,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0793.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0793.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T22:06:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0793.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0254",
+      "VIC.0026.0002.0194",
+      "VIC.0026.0001.0142",
+      "VIC.0026.0001.0146",
+      "VIC.0026.0001.0136",
+      "VIC.0026.0001.0073",
+      "VIC.0026.0001 .0066",
+      "STAT.0793.001.0001_R",
+      "STAT.0793.001.0002_R",
+      "CTJH.221.060002.0219",
+      "STAT.0793.001.0003_R",
+      "VIC.0026.0001",
+      "STAT.0793.001.0004_R",
+      "STAT.0793.001.0005_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 579169,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "33a6480d6541da69f402ef94c3783d00",
+        "truncated": false
+      },
+      {
+        "hex": "8fcc3d7243e4614dad2d60227c5b76b2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151201103734+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151201103956+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "STAT.0793.001.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "10:40 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "STAT.0793.001.0001.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T23:37:34",
+      "xmp_modify_date": "2015-11-30T23:39:56",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-30T23:39:56",
+      "xmpmm_document_id": "uuid:0aa62312-0ae3-4076-abfe-0cb8956ed8c8",
+      "xmpmm_instance_id": "uuid:7c75ae1e-5fcd-4b93-a536-fc00c0a37af5",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1723,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1642,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1164,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1304,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 617,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "029f7b26bb22845927813c0e9217e7c6c60f82004d9ef6c75c30547ca5aba701",
+    "text_chars": 6454,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3b\\3b88747563b736065d97bb9c6fde045eec5e86369967465c4f4a4cde2415ec8f.v001.txt",
+    "text": "ROYAl COMMISSION INTO \nINSTITUTIONAL RESPONSES TO \nCHILD SEXUAL ABUSE \nSTATEMENT BY PETER O'CALLAGHAN \nCASE STUDY 35 \nI, Peter O'Callaghan, an Independent Commissioner for the Catholic Archdiocese of \nMelbourne state to the Royal Commission that: \n1. By letter of 25 November 2015 the Solicitor Assisting the Royal Commission \nMr Tony Giugni has provided to my Solicitors the following request: \n\"The Royal Commission requests that Mr O'Callaghan provide a statement \naddressing the following matters: \n1. Jn relation to Fr Ronald Pickering the basis for the following statements in \nthe letter from Mr O'Cal/aghan to Monsignor Prowse dated 22 November \n2001 \n(a) The position with respect to the abovenamed priest is that apparently \nafter he became aware that a complaint had been made by a victim to \nthe police he fled the country; \n(b) I noted that I was satisfied that no one in authority had known of his \nactivities, or indeed of his intention to depart. \nWe ask that you please provide copies of any documents which record the \nmatters are referred to above (unless previously provided to the Royal \nCommission, in which case, please provide the relevant document /Os). \" \n2. I take that request to be for the documents I would have referred to in \norder to have reached the view conveyed to Monsignor Prowse. \n3. I have no independent memory of having written the letter of 22 November \n2001 to Monsignor Prowse as he then was. Consequently I must engage \nin a process of reconstruction based largely upon my practice in dealing \nwith complaints of sexual abuse. I refer in that letter to the documents of \nthe Archdiocese having been returned to the Archdiocese, thus in writing \n14842899/2 \nSTAT.0793.001.0001_R\n2 \nto Monsignor Prowse I was apparently relying upon my memory of what \nthose documents contained. \n4. The first complaint that in my capacity as Independent Commissioner I had \nreceived in respect of Ronald Pickering was from ._IBT_u ____ _,J This was \nin January 1997. \n5. It was my practice then, as it is now, that if a complaint is made to me in \nrespect of a priest with whom I have not previously dealt, I obtain from the \nArchdiocese the files in respect of that priest. My recollection is that I \nwould have received the Brown and the Red files from the Archdiocese \nand thoroughly perused them. This enabled me to have a picture of the \nbackground of the priest and inter a/ia I would have considered whether \nthere was any proof that the Archdiocese had any knowledge of Pickering \nengaging in sexual abuse or like conduct before the date of the subject \ncomplaint and generally. Following this I would have returned those files \nto the Archdiocese, as I refer to in the letter to Monsignor Prowse. \n6. Yesterday I obtained from my solicitors the Archdiocesan files in respect of \nPickering, and which I had previously obtained following ._lsT_u ____ _, \ncomplaint made to me in 1997. I believe it was from the examination of \nthose files that I drew the conclusion 'that no one in authority had known of \nhis activities or indeed of his intention to depart\" which I relayed to \nMonsignor Prowse. \n7. The documents which I would have perused and I believe would have \nfounded that belief included the following: \n(i) Letter of Archbishop Little to Pickering dated 4 July 1978 \n(VIC.0026.0002.0254) \n14842899/2 \nSTAT.0793.001.0002_R\n14842899/2 \n3 \n(ii) Letter of Archbishop Little to Mr Darvall dated 29 March 1982 \n(VIC.0026.0002.0194) \n(iii) Letter of Pickering to Archbishop Little dated 18 March 1993 \n(CCl.0247.00002.0122) \n(iv) Letter of Archbishop to Pickering dated 26 March 1993 \n(CT JH.221.06003.222) \n(v) Letter of Pickering to Archbishop Little dated 2 April 1993 \n(CT JH.221.06002.0222) \n(vi) Letter of Monsignor Cudmore to the Parishioners St James Parish \nGardenvale dated 27May1993 (CTJH.221.060002.0219) \n(vii) Letter of Archbishop Little to Pickering dated 31 May 1993 \n(CT JH.221.060003.0085) \n(viii) Letter Monsignor Cudmore to Pickering dated 19 July 1993 \n(CT JH.221.06003.0075) \n(ix) Letter of Maurice Blackburn & Co to Brother Paul Noonan dated 14 \nDecember 1993 (CCl.0247.00002.0383) \n(x) Maurice Blackburn & Co to Archbishop Little dated 23 December \n1993 (CT JH.221.06002.0135) \n(xi) Letter of CCI to Rev BJ Fleming dated 17 January 1994 \n(VIC.0026.0001.0142) \n(xii) Letter of Mr Darvall to Maurice Blackburn & Co dated 11 January \n1994 (VIC.0026.0001.0146) \n(xiii) Letter of Rev BJ Fleming to Mr DaNall dated 30 December 1993 \n(VIC.0026.0001.0136) \nSTAT.0793.001.0003_R\n4 \n(xiv) Letter of Bishop Jukes to Archbishop Little dated 27 October 1993 \n(CCI. 024 7. 00002. 0367) \n(xv) Letter of Archbishop Little to Pickering dated 4 January 1994 \n(CT JH.221 .06002.0129) \n(xvi) Letter of Archbishop Little to Bishop Jukes dated 4 January 1994 \n(CT JH.221.06002.0131) \n(xvii) Letter of Dunhill Madden Butler to Rev BJ Fleming dated 25 March \n1994 (CT JH.221 .06002.0117) \n(xviii) Letter of Rev BJ Fleming to Mr Darvall dated 6 April 1994 \n(CCl.0247.00002.0247) \n(xix) Memorandum of Rev BJ Fleming to Mr Darvall dated 14 April 1994 \n(CT JH.221.060002.0334) \n(xx) Letter of Mr Darvall to Rev BJ Fleming dated 21 April 1994 \n(CCl.247.00002.0334) \n(xxi) Letter Rev BJ Fleming to Dunhill Madden Butler dated 22 April 1994 \n(CCl.024.00002.0325_R) \n(xxii) Memorandum Archbishop Little to Rev BJ Fleming dated 15 April \n1994 (CCl.0247.00002.0325) \n(xxiii) Letter of \nREDACTED \nto Monsignor Prowse dated 23 October \n2001 (VIC.0026.0001.0073) \n(xxiv) Letter of Monsignor Prowse to REDACTED I ated 26 October \n2001 (VIC.0026.0001 .0066) \n8. With respect to paragraph (a) a perusal of the files provides no direct \nevidence that this was the case. The letters referred to in paragraphs \n?(iii) to (viii) above show that in March 1993 Pickering had resigned as \n14842899/3 \nSTAT.0793.001.0004_R\n14842899/2 \n5 \nParish Priest at Gardenvale and was to retire to a property he owned in \nHobart at the end of June 1993. He was to remain at Gardenvale as \nAdministrator of the Gardenvale Parish until that time. He then fled to \nEngland unexpectedly and without notice in May 1993. I believe it is likely \nI drew the inference that Pickering had fled the country because he had \nbecome aware that a complaint had been made by a victim to the Police. I \nnow believe that inference is likely to have been incorrect, as it appears no \ncomplaint was made to the Police at that time. \n27 November 2015 \nSTAT.0793.001.0005_R",
+    "text_excerpt": "ROYAl COMMISSION INTO \nINSTITUTIONAL RESPONSES TO \nCHILD SEXUAL ABUSE \nSTATEMENT BY PETER O'CALLAGHAN \nCASE STUDY 35 \nI, Peter O'Callaghan, an Independent Commissioner for the Catholic Archdiocese of \nMelbourne state to the Royal Commission that: \n1. By letter of 25 November 2015 the Solicitor Assisting the Royal Commission \nMr Tony Giugni has provided to my Solicitors the following request: \n\"The Royal Commission requests that Mr O'Callaghan provide a statement \naddressing the following matters: \n1. Jn relation to Fr Ronald Pickering the basis for the following statements in \nthe letter from Mr O'Cal/aghan to Monsignor Prowse dated 22 November \n2001 \n(a) The position with respect to the abovenamed priest is that apparently \nafter he became aware that a complaint had been made by a victim to \nthe police he fled the country; \n(b) I noted that I was satisfied that no one in authority had known of his \nactivities, or indeed of his intention to depart. \nWe ask that you please provide copies of any documents which record the \nmatters are referred to above (unless previously provided to the Royal \nCommission, in which case, please provide the relevant document /Os). \" \n2. I take that request to be for the documents I would have referred to in \norder to have reached the view conveyed to Monsignor Prowse. \n3. I have no independent memory of having written the letter of 22 November \n2001 to Monsignor Prowse as he then was. Consequently I must engage \nin a process of reconstruction based largely upon my practice in dealing \nwith complaints of sexual abuse. I refer in that letter to the documents of \nthe Archdiocese having been returned to the Archdiocese, thus in writing \n14842899/2 \nSTAT.0793.001.0001_R\n2 \nto Monsignor Prowse I was apparently relying upon my memory of what \nthose documents contained. \n4. The first complaint that in my capacity as Independent Commissioner I had \nreceived in respect of Ronald Pickering was from ._IBT_u ____ _,J This was \nin January 1997. \n5. It was my practice then, as it is now, that if a complaint is made to me in \nrespect of a priest with whom I have not previously dealt, I obtain from the \nArchdiocese the files in respect of that priest. My recollection is that I \nwould have received the Brown and the Red files from the Archdiocese \nand thoroughly perused them. This enabled me to have a picture of the \nbackground of the priest and inter a/ia I would have considered whether \nthere was any proof that the Archdiocese had any knowledge of Pickering \nengaging in sexual abuse or like conduct before the date of the subject \ncomplaint and generally. Following this I would have returned those files \nto the Archdiocese, as I refer to in the letter to Monsignor Prowse. \n6. Yesterday I obtained from my solicitors the Archdiocesan files in respect of \nPickering, and which I had previously obtained following ._lsT_u ____ _, \ncomplaint made to me in 1997. I believe it was from the examination of \nthose files that I drew the conclusion 'that no one in authority had known of \nhis activities or indeed of his intention to depart\" which I relayed to \nMonsignor Prowse. \n7. The documents which I would have perused and I believe would have \nfounded that belief included the following: \n(i) Letter of Archbishop Little to Pickering dated 4 July 1978 \n(VIC.0026.0002.0254) \n14842899/2 \nSTAT.0793.001.0002_R\n14842899/2 \n3 \n(ii) Letter of Archbishop Little to Mr Darvall dated 29 March 1982 \n(VIC.0026.0002.0194) \n(iii) Letter of Pickering to Archbishop Little dated 18 March 1993 \n(CCl.0247.00002.0122) \n(iv) Letter of Archbishop to Pickering dated 26 March 1993 \n(CT JH.221.06003.222) \n(v) Letter of Pickering to Archbishop Little dated 2 April 1993 \n(CT JH.221.06002.0222) \n(vi) Letter of Monsignor Cudmore to the Parishioners St James Parish \nGardenvale dated 27May1993 (CTJH.221.060002.0219) \n(vii) Letter of Archbishop Little to Pickering dated 31 May 1993 \n(CT JH.221.060003.0085) \n(viii) Letter Monsignor Cudmore to Pickering dated 19 July 1993 \n(CT JH.221.06003.0075) \n(ix) Letter of Maurice Blackburn & Co to Brother Paul Noonan dated 14 \nDecember 1993 (CCl.0247.00002.0383) \n(x) Maurice Blackburn & Co to Archbishop Little dated 23 December \n1993 (CT JH.221.06002.0135) \n(xi) Letter of CCI to Rev BJ Fleming dated 17 January 1994 \n(VIC.0026.0001.0142) \n(xii) Letter of Mr Darvall to Maurice Blackburn & Co dated 11 January \n1994 (VIC.0026.0001.0146) \n(xiii) Letter of Rev BJ Fleming to Mr DaNall dated 30 December 1993 \n(VIC.0026.0001.0136) \nSTAT.0793.001.0003_R\n4 \n(xiv) Letter of Bishop Jukes to Archbishop Little dated 27 October 1993 \n(CCI. 024 7. 00002. 0367) \n(xv) Letter of Archbishop Little to Pickering dated 4 January 1994 \n(CT JH.221 .06002.0129) \n(xvi) Letter of Archbishop Little to Bishop Jukes dated 4 January 1994 \n(CT JH.221.06002.0131) \n(xvii) Letter of Dunhill Madden Butler to Rev BJ Fleming dated 25 March \n1994 (CT JH.221 .06002.0117) \n(xviii) Letter of Rev BJ Fleming to Mr Darvall dated 6 April 1994 \n(CCl.0247.00002.0247) \n(xix) Memorandum of Rev BJ Fleming to Mr Darvall dated 14 April 1994 \n(CT JH.221.060002.0334) \n(xx) Letter of Mr Darvall to Rev BJ Fleming dated 21 April 1994 \n(CCl.247.00002.0334) \n(xxi) Letter Rev BJ Fleming to Dunhill Madden Butler dated 22 April 1994 \n(CCl.024.00002.0325_R) \n(xxii) Memorandum Archbishop Little to Rev BJ Fleming dated 15 April \n1994 (CCl.0247.00002.0325) \n(xxiii) Letter of \nREDACTED \nto Monsignor Prowse dated 23 October \n2001 (VIC.0026.0001.0073) \n(xxiv) Letter of Monsignor Prowse to REDACTED I ated 26 October \n2001 (VIC.0026.0001 .0066) \n8. With respect to paragraph (a) a perusal of the files provides no direct \nevidence that this was the case. The letters referred to in paragraphs \n?(iii) to (viii) above show that in March 1993 Pickering had resigned as \n14842899/3 \nSTAT.0793.001.0004_R\n14842899/2 \n5 \nParish Priest at Gardenvale and was to retire to a property he owned in \nHobart at the end of June 1993. He was to remain at Gardenvale as \nAdministrator of the Gardenvale Parish until that time. He then fled to \nEngland unexpectedly and without notice in May 1993. I believe it is likely \nI drew the inference that Pickering had fled the country because he had \nbecome aware that a complaint had been made by a victim to the Police. I \nnow believe that inference is likely to have been incorrect, as it appears no \ncomplaint was made to the Police at that time. \n27 November 2015 \nSTAT.0793.001.0005_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0254",
+        "VIC.0026.0002.0194",
+        "VIC.0026.0001.0142",
+        "VIC.0026.0001.0146",
+        "VIC.0026.0001.0136",
+        "VIC.0026.0001.0073",
+        "VIC.0026.0001 .0066"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0254",
+        "VIC.0026.0002.0194",
+        "VIC.0026.0001.0142",
+        "VIC.0026.0001.0146",
+        "VIC.0026.0001.0136",
+        "VIC.0026.0001.0073",
+        "VIC.0026.0001 .0066",
+        "STAT.0793.001.0001_R",
+        "STAT.0793.001.0002_R",
+        "CTJH.221.060002.0219",
+        "STAT.0793.001.0003_R",
+        "VIC.0026.0001",
+        "STAT.0793.001.0004_R",
+        "STAT.0793.001.0005_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "25 November 2015",
+        "22 November 2001",
+        "4 July 1978",
+        "29 March 1982",
+        "18 March 1993",
+        "26 March 1993",
+        "2 April 1993",
+        "31 May 1993",
+        "19 July 1993",
+        "14 December 1993",
+        "23 December 1993",
+        "17 January 1994",
+        "11 January 1994",
+        "30 December 1993",
+        "27 October 1993",
+        "4 January 1994",
+        "25 March 1994",
+        "6 April 1994",
+        "14 April 1994",
+        "21 April 1994",
+        "22 April 1994",
+        "15 April 1994",
+        "23 October 2001",
+        "26 October 2001",
+        "27 November 2015"
+      ],
+      "bates_or_control": [
+        "documents",
+        "referred",
+        "document"
+      ],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "14842899/2"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "STAT.0793.001.0001.riv",
+      "{'x-default': 'STAT.0793.001.0001.riv'}",
+      "ROYAl COMMISSION INTO INSTITUTIONAL RESPONSES TO"
+    ]
+  },
+  "analysis_fingerprint": "cb6ce040735245e434d9fd6f6472e7f5baa81d65854c4c7d03381d18e77b65c4",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3b\\3b88747563b736065d97bb9c6fde045eec5e86369967465c4f4a4cde2415ec8f.v001.json"
+}

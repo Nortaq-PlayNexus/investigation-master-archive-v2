@@ -1,0 +1,149 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145402.130817,
+  "sha256": "8484d514d7bfbbc35cd650733a145e1c47bdd0596666495e378632075147b95c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0178_R.pdf",
+    "name": "COM.0172.0001.0178_R.pdf",
+    "size": 204541,
+    "mtime": 1795421790.5730107,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0178_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0178_R.pdf",
+      "retrieved_at": "2026-12-01T17:16:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0178_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0178_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 204541,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      ",ÁÔÀ¸X\u0011L².˚ÙõJ±I",
+      "iı)Ö\u0012K˛Głi}BÄ\bèã"
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151113105621+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151113105621+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "13/11/2015",
+      "/iCourts.Stamper.Time": "10:57 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T23:56:21",
+      "xmp_modify_date": "2015-11-12T23:56:21",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-12T23:56:21",
+      "xmpmm_document_id": "uuid:47b7ff20-66ac-445d-bfe6-27d47f4a8223",
+      "xmpmm_instance_id": "uuid:fc58b874-a84f-445d-91cf-90d259187f58",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 429,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "629f1fd331c093d0911e88a71b3e3c61cb4ffa2f7704db908844df701ed442fb",
+    "text_chars": 429,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\84\\8484d514d7bfbbc35cd650733a145e1c47bdd0596666495e378632075147b95c.v001.txt",
+    "text": "1</10/86 \nWe the undersj .:med Parisl]ton(~rs e .. nd. Pe.xents· with c11i ldren e.tt8ndinP- the \n: ~ oJ. ;r Fa.::1ily Sch0.ol Doveton, :res-9ectfully asi<: for the immediate :rer:: ovcil \nof Pe.ther Searson who holds the ::)Qsition of Pa.rish 'Priest. 01.i.r r8?.sons \nI.or doinF.-: so are va:ried but nave resulted in a con plete l e.ck of confidence \ni n this 2nRn.s perf.orme.nce a.s a Pe.ri sh Prie sto \nCOM.0172.0001.0178_R",
+    "text_excerpt": "1</10/86 \nWe the undersj .:med Parisl]ton(~rs e .. nd. Pe.xents· with c11i ldren e.tt8ndinP- the \n: ~ oJ. ;r Fa.::1ily Sch0.ol Doveton, :res-9ectfully asi<: for the immediate :rer:: ovcil \nof Pe.ther Searson who holds the ::)Qsition of Pa.rish 'Priest. 01.i.r r8?.sons \nI.or doinF.-: so are va:ried but nave resulted in a con plete l e.ck of confidence \ni n this 2nRn.s perf.orme.nce a.s a Pe.ri sh Prie sto \nCOM.0172.0001.0178_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0178_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "1</10/86 We the undersj .:med Parisl]ton(~rs e .. nd. Pe.xents· with c11i ldren e.tt8ndinP- the"
+    ]
+  },
+  "analysis_fingerprint": "ba25fe1a60d0867c70fd50384fbacdf3da693a136778bd7acf0ff8cf6caa9249",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\84\\8484d514d7bfbbc35cd650733a145e1c47bdd0596666495e378632075147b95c.v001.json"
+}

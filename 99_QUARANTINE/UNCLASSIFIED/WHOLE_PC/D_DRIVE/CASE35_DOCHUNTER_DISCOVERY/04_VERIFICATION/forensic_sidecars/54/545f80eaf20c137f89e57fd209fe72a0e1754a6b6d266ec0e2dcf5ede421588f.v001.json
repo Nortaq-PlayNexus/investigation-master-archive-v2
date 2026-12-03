@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148908.3434725,
+  "sha256": "545f80eaf20c137f89e57fd209fe72a0e1754a6b6d266ec0e2dcf5ede421588f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0257.pdf",
+    "name": "CTJH.221.06044.0257.pdf",
+    "size": 28235,
+    "mtime": 1795422605.9118304,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0257.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0257.pdf",
+      "retrieved_at": "2026-12-01T18:15:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0257.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0257",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0257.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0257.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 28235,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "a2393ee42e34b44ca3927f2c432de8b2",
+        "truncated": false
+      },
+      {
+        "hex": "df65d57673fd2246a16a2df932c038ad",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155450+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155450+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:50",
+      "xmp_modify_date": "2015-11-10T04:54:50",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:50",
+      "xmpmm_document_id": "uuid:902534cf-821a-44c7-8b69-9d16bba585f2",
+      "xmpmm_instance_id": "uuid:2fc8007f-0557-40ce-8a5c-f0606d77bbaf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 216,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 413.76,
+            "top": 592.8,
+            "width": 413.76,
+            "height": 592.8
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 413.76,
+            "top": 592.8,
+            "width": 413.76,
+            "height": 592.8
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fcb18e0bd84e425b9fbc897a84e983d438187a4b6dbbf7fa4f0f15a2f0951a15",
+    "text_chars": 216,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\54\\545f80eaf20c137f89e57fd209fe72a0e1754a6b6d266ec0e2dcf5ede421588f.v001.txt",
+    "text": "CTJH.221.06044.0257\nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vic. 3002 \nCorrespondence to: \nP.O. Box 146, East Melbourne, 3002 \nTelephone: (03) 667 0377 \nFascim 1le: (03) 667 0317 ",
+    "text_excerpt": "CTJH.221.06044.0257\nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vic. 3002 \nCorrespondence to: \nP.O. Box 146, East Melbourne, 3002 \nTelephone: (03) 667 0377 \nFascim 1le: (03) 667 0317 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0257"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0257"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A2393EE42E34B44CA3927F2C432DE8B2><DF65D57673FD2246A16A2DF932C038AD>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06044.0257 VICAR GENERAL"
+    ]
+  },
+  "analysis_fingerprint": "1afea72d0f3eae53c29d63beffaa1c77f53a8fa63817cf4e20c7630cddb513fe",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\54\\545f80eaf20c137f89e57fd209fe72a0e1754a6b6d266ec0e2dcf5ede421588f.v001.json"
+}

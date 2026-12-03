@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142722.9987574,
+  "sha256": "edcd6294acc5d1bea44794d59473c5d9c38dec96bd9d1b842ce3befe3e960ca8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0071.pdf",
+    "name": "CCI.0247.00002.0071.pdf",
+    "size": 29696,
+    "mtime": 1795421422.106015,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0071.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0071.pdf",
+      "retrieved_at": "2026-12-01T16:32:02Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0071.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0071",
+      "CCI.0247.00002.0071"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 29696,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "b28bc58bbca9781ae895169ea89ceac7",
+        "truncated": false
+      },
+      "ïAï×-D˘@Œ\u000b†2\n\b÷m"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201306-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172033+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:06",
+      "xmp_modify_date": "2015-06-30T07:20:33",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:20:33",
+      "xmpmm_document_id": "uuid:7bc025b8-b307-49b8-8030-5a3f1348022d",
+      "xmpmm_instance_id": "uuid:daec6c28-6b70-4374-a138-705e0c07d2f8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 890,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "bf7f59075e943c5bb6b2eb5e93b4b50d42194904147ac4d2a18e13ac96477401",
+    "text_chars": 890,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ed\\edcd6294acc5d1bea44794d59473c5d9c38dec96bd9d1b842ce3befe3e960ca8.v001.txt",
+    "text": "PRIESTS RETIREMENT \nfOU~TIO~· ___ _. .•. ..__ _ ____, \n..... ., .•. .. ., .. ., \nCaring for those who cared. \nCCI.024 7.00002.0071 \nVIC.0026.0002.0071 \n2nd August, 1995. \nMost Rev T F Little D D \nP 0 Box 146 \nEAST MELBOURNE VIC 3002 \nDear Archbishop Little, \n) \n-\nReference Ronald Pickering. \nSome priests have been surprised to see the former pastor of \nGardenvale listed as a beneficary of the Foundation. We did make board \nand lodging payments for his upkeep in the last financial year. \nThere seems to be a belief that our client may not be an eligible \npriest as defined in section 2.1.7.(b) of the Charter:-\n~is not subject to any ecclesiastical sanction\". \nAny guidance you may be able to offer will be appreciated. \n) .ours sincerely r \n(Rev.) Gerard F. Beasley, \nSECRETA.RY. \nP.O. Box Z39, Footscray, Victoria 3011. Telephone9589 4 Z 77, Fa/}is 7 797 Z. \nARCHDIOCESE OF MELBOURNE ",
+    "text_excerpt": "PRIESTS RETIREMENT \nfOU~TIO~· ___ _. .•. ..__ _ ____, \n..... ., .•. .. ., .. ., \nCaring for those who cared. \nCCI.024 7.00002.0071 \nVIC.0026.0002.0071 \n2nd August, 1995. \nMost Rev T F Little D D \nP 0 Box 146 \nEAST MELBOURNE VIC 3002 \nDear Archbishop Little, \n) \n-\nReference Ronald Pickering. \nSome priests have been surprised to see the former pastor of \nGardenvale listed as a beneficary of the Foundation. We did make board \nand lodging payments for his upkeep in the last financial year. \nThere seems to be a belief that our client may not be an eligible \npriest as defined in section 2.1.7.(b) of the Charter:-\n~is not subject to any ecclesiastical sanction\". \nAny guidance you may be able to offer will be appreciated. \n) .ours sincerely r \n(Rev.) Gerard F. Beasley, \nSECRETA.RY. \nP.O. Box Z39, Footscray, Victoria 3011. Telephone9589 4 Z 77, Fa/}is 7 797 Z. \nARCHDIOCESE OF MELBOURNE "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0071"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0071"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "Reference Ronald"
+      ],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<B28BC58BBCA9781AE895169EA89CEAC7><EF41EFD72D441840960B81320A08F76D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "PRIESTS RETIREMENT fOU~TIO~· ___ _. .•. ..__ _ ____"
+    ]
+  },
+  "analysis_fingerprint": "b0b3fe79c87c6c6bfae1655f5884539348d12f0ff467884d14e0d0686366dc3a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ed\\edcd6294acc5d1bea44794d59473c5d9c38dec96bd9d1b842ce3befe3e960ca8.v001.json"
+}

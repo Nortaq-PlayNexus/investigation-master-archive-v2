@@ -1,0 +1,143 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143531.7748275,
+  "sha256": "6186eea3c22aacbf73f9456e79678ac975e91c2b27118e7910496586d40d0782",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0049.pdf",
+    "name": "COM.0007.0002.0049.pdf",
+    "size": 20138,
+    "mtime": 1795421530.4636986,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0049.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0049.pdf",
+      "retrieved_at": "2026-12-01T16:45:31Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0049.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0007.0002.0049"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 20138,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "0+\u000fô©ÍTOµ¡z9µ\u0013⁄:",
+      "ÝÑ\\yŸ\u000b.FŁ\u0006âêˇè«p"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:c342c811-f914-4a0d-8780-28eec3cefc6e",
+      "xmpmm_instance_id": "uuid:abb44f90-7524-493f-850c-74f6a42a57eb",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 129,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ccbc533b7b4399cc4b637a0668910f9c8679f6d6d27abba232bebbf6c3fe666b",
+    "text_chars": 129,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\61\\6186eea3c22aacbf73f9456e79678ac975e91c2b27118e7910496586d40d0782.v001.txt",
+    "text": "COM.0007.0002.0049\n0 L , . L!, '~ of (::ristior's School L1r GG/ I iclf.J I \n1 :f Henry Street, Eltham, 3095 \nPHONE: 439 7824 \n0 ",
+    "text_excerpt": "COM.0007.0002.0049\n0 L , . L!, '~ of (::ristior's School L1r GG/ I iclf.J I \n1 :f Henry Street, Eltham, 3095 \nPHONE: 439 7824 \n0 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0007.0002.0049"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<302B0FF4A9CD544FB5A17A39B513873A><DDD15C79980B2E469506E2EA19E8AB70>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COM.0007.0002.0049 0 L , . L!, '~ of (::ristior's School L1r GG/ I iclf.J I"
+    ]
+  },
+  "analysis_fingerprint": "45c4631c3ff12632ff9cecea9cb3a5534d066a6bf6edbfbcb4cf94009dd0d280",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\61\\6186eea3c22aacbf73f9456e79678ac975e91c2b27118e7910496586d40d0782.v001.json"
+}

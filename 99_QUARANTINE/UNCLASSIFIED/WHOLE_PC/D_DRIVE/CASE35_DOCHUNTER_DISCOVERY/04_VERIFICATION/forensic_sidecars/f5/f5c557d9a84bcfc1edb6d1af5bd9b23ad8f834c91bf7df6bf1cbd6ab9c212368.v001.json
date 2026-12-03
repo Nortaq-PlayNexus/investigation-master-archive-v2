@@ -1,0 +1,206 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154298.3107371,
+  "sha256": "f5c557d9a84bcfc1edb6d1af5bd9b23ad8f834c91bf7df6bf1cbd6ab9c212368",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0094.pdf",
+    "name": "CTJH.221.06060.0094.pdf",
+    "size": 340780,
+    "mtime": 1795423599.1600635,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0094.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0094.pdf",
+      "retrieved_at": "2026-12-01T19:44:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0094.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0094",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0094.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0094.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 340780,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "30e2c2abfb00b509fc951095b410de2f",
+        "truncated": false
+      },
+      "GË÷\u0011˛ù£F¼\u0015Í^’¼UÂ"
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151127164543+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151127164559+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.06060.0094.riv"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.06060.0094.riv"
+      },
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-27T05:45:43",
+      "xmp_modify_date": "2015-11-27T05:45:59",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-27T05:45:59",
+      "xmpmm_document_id": "uuid:06e41746-69e9-4a90-869e-560e3feaf1bc",
+      "xmpmm_instance_id": "uuid:a479643a-3419-4ece-8dc3-7ce2d1228c49",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1280,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1274,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 795,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "bca41e8d96fc078ac5e4619299dd65e1cbbe358307009688e05b667ca8dd7bc3",
+    "text_chars": 3351,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f5\\f5c557d9a84bcfc1edb6d1af5bd9b23ad8f834c91bf7df6bf1cbd6ab9c212368.v001.txt",
+    "text": "CT JH.221.06060.0094 \nEDA.0020.0002.0070 \nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE ARCHBISHOP'S BOARDROOM ON WEDNESDAY, 8TH APRIL, 1992 AT 2.00 \nPRESENT: Most Rev . T.F. Little, 0.0., K.B.E. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. (late) \nRev. Monsignor J. Murray, P.P. \nRev. Monsignor G. Cudmore, P.P. \nRev. Monsignor H. Deakin, V.G. \nRev. P. Dalton, P.P. \nRev. M. Ashe \nRev. J. Mullally, P.P. \nRev. J . McMahon, P.P. \nRev. B. Cosgriff \nMINUTES OF PREVIOUS MEETING READ AND CONFIRMED. \nAGENDA FOR THIS MEETING REFINED. \nl. CLAYTON \nV.G. reported on condition of Fr. O'Ca11aghan. \n2. FAWKNER \nV.G . reported that Fr. P. Jackson, O.P. was taking up supply \nwork from Friday through till Tuesday. \n3. WOODEND \nBishop O'Connell and Fr. Cosgriff reported on Fr. Ahern's \ncondition. \n4. ROSEBUD, etc. \nV.G. instructed to obtain and publish profile. Also profiles \nfor North Richmond, Glenhuntly, East Kew and St. Albans South \nall to go in next V.G.'s Letter. \n5. NORLANE \nPastoral care arranged for Norlane by the Geelong Dean during \nthe study leave of Fr. L. Pearson, P.P. \n6. WEST GEELONG \nRev. K. Gary unable to handle more onerous duties. Remaining \nat Ashby during study leave of Rev. J. Brady. \n(2) \n7. REV. M. MILES moving to Clayton on 29.4.92. \n8. WEST ST. KILDA \nBishop of Wagga Wagga keen for Rev. V. Kiss to return to his \nDiocese. \n9. REV. JOSEPH BUI DUC TIEN \nCT JH.221.06060.0095 \nEDA.0020.0002.0071 \nRequests two days per week at Marriage Tribunal and the rest in \nparish pastoral work after his return from the Phillippines \nshortly. \n10. GLENHUNTLY \nLetter sent from Archbishop to Rev. K. Ryan to consider his \ngoing to St . Catherine's. \n11. ARMADALE \nLetter sent from Archbishop to Rev. V. Curran appointing him \nAdministrator until the end of the year. \n12. REV. B. ROBINSON \nSeeks permission to go to Boston in September - but to leave \nparish at the end of June. Letter sent by Archbishop requests \nhe seek advice from staff at Clayton. \n13. REV. K. BURKE \nHis position and condition discussed. Bishop Connors to obtain \nresignation letter and then V.G. to advertise vacant parish of \nSt. Albans South. \n14. ELTHAM \nCondition of Fr. W. Baker discussed. Unsatisfactory in some \nareas - sit on it. \n15. CARMELITES' PAPER RE FUTURE OF PORT MELBOURNE/SOUTH MELBOURNE \nLengthy discussion. Bishop Connors/Fr. J. McMahon to discuss \nthe matter further with the Carmelites and Fr. Bob Maguire. \n16. CLUSTERING OF PARISHES \nMuch discussion - proceed with plan. \n( 3) \n17. REV. J. LANIGAN \nCT JH.221.06060.0096 \nEDA.0020.0002.0072 \nLeavi ng Melbourne April 29th, 1992 - appoint him P.E. Appoint \nFr. P. Kenny on the 29th as Dean of Moonee Ponds. \n18. NORTH RINGWOOD \nLetter to Archbishop submitted - no review - leave all as is. \nl 9 • REV. F. LARSEN \nReport on Fr. Larsen's health - Bishop O'Connell will fo llow up. \n20. REV. FELIX KORAYOM - V.G. will proceed. \n21. AVAILABILITY OF ITALIAN PRIEST IN THE SOUTH OF THE DIOCESE \ndiscussed - general view was that there were enough of them and \nalso Maltese priests could administer easily to Italian needs. \n22. FR. FRANK O'LOUGHLIN \nThe matter of his stipend and payment were discussed. V.G. to \nfollow up with Archbishop. \nNEXT MEETING: WEDNESDAY, 6TH MAY, 1992. \n. . . . . . . . . ...................... . ",
+    "text_excerpt": "CT JH.221.06060.0094 \nEDA.0020.0002.0070 \nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE ARCHBISHOP'S BOARDROOM ON WEDNESDAY, 8TH APRIL, 1992 AT 2.00 \nPRESENT: Most Rev . T.F. Little, 0.0., K.B.E. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. (late) \nRev. Monsignor J. Murray, P.P. \nRev. Monsignor G. Cudmore, P.P. \nRev. Monsignor H. Deakin, V.G. \nRev. P. Dalton, P.P. \nRev. M. Ashe \nRev. J. Mullally, P.P. \nRev. J . McMahon, P.P. \nRev. B. Cosgriff \nMINUTES OF PREVIOUS MEETING READ AND CONFIRMED. \nAGENDA FOR THIS MEETING REFINED. \nl. CLAYTON \nV.G. reported on condition of Fr. O'Ca11aghan. \n2. FAWKNER \nV.G . reported that Fr. P. Jackson, O.P. was taking up supply \nwork from Friday through till Tuesday. \n3. WOODEND \nBishop O'Connell and Fr. Cosgriff reported on Fr. Ahern's \ncondition. \n4. ROSEBUD, etc. \nV.G. instructed to obtain and publish profile. Also profiles \nfor North Richmond, Glenhuntly, East Kew and St. Albans South \nall to go in next V.G.'s Letter. \n5. NORLANE \nPastoral care arranged for Norlane by the Geelong Dean during \nthe study leave of Fr. L. Pearson, P.P. \n6. WEST GEELONG \nRev. K. Gary unable to handle more onerous duties. Remaining \nat Ashby during study leave of Rev. J. Brady. \n(2) \n7. REV. M. MILES moving to Clayton on 29.4.92. \n8. WEST ST. KILDA \nBishop of Wagga Wagga keen for Rev. V. Kiss to return to his \nDiocese. \n9. REV. JOSEPH BUI DUC TIEN \nCT JH.221.06060.0095 \nEDA.0020.0002.0071 \nRequests two days per week at Marriage Tribunal and the rest in \nparish pastoral work after his return from the Phillippines \nshortly. \n10. GLENHUNTLY \nLetter sent from Archbishop to Rev. K. Ryan to consider his \ngoing to St . Catherine's. \n11. ARMADALE \nLetter sent from Archbishop to Rev. V. Curran appointing him \nAdministrator until the end of the year. \n12. REV. B. ROBINSON \nSeeks permission to go to Boston in September - but to leave \nparish at the end of June. Letter sent by Archbishop requests \nhe seek advice from staff at Clayton. \n13. REV. K. BURKE \nHis position and condition discussed. Bishop Connors to obtain \nresignation letter and then V.G. to advertise vacant parish of \nSt. Albans South. \n14. ELTHAM \nCondition of Fr. W. Baker discussed. Unsatisfactory in some \nareas - sit on it. \n15. CARMELITES' PAPER RE FUTURE OF PORT MELBOURNE/SOUTH MELBOURNE \nLengthy discussion. Bishop Connors/Fr. J. McMahon to discuss \nthe matter further with the Carmelites and Fr. Bob Maguire. \n16. CLUSTERING OF PARISHES \nMuch discussion - proceed with plan. \n( 3) \n17. REV. J. LANIGAN \nCT JH.221.06060.0096 \nEDA.0020.0002.0072 \nLeavi ng Melbourne April 29th, 1992 - appoint him P.E. Appoint \nFr. P. Kenny on the 29th as Dean of Moonee Ponds. \n18. NORTH RINGWOOD \nLetter to Archbishop submitted - no review - leave all as is. \nl 9 • REV. F. LARSEN \nReport on Fr. Larsen's health - Bishop O'Connell will fo llow up. \n20. REV. FELIX KORAYOM - V.G. will proceed. \n21. AVAILABILITY OF ITALIAN PRIEST IN THE SOUTH OF THE DIOCESE \ndiscussed - general view was that there were enough of them and \nalso Maltese priests could administer easily to Italian needs. \n22. FR. FRANK O'LOUGHLIN \nThe matter of his stipend and payment were discussed. V.G. to \nfollow up with Archbishop. \nNEXT MEETING: WEDNESDAY, 6TH MAY, 1992. \n. . . . . . . . . ...................... . "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "REFINED"
+      ],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<30E2C2ABFB00B509FC951095B410DE2F><47CBF7111DF9A346BC15CD5E90BC55C2>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06060.0094.riv",
+      "{'x-default': 'CTJH.221.06060.0094.riv'}",
+      "CT JH.221.06060.0094 EDA.0020.0002.0070"
+    ]
+  },
+  "analysis_fingerprint": "b759a02d2c612015aca3e79f77116e19f415e4438068609824e34ce4978c3f35",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f5\\f5c557d9a84bcfc1edb6d1af5bd9b23ad8f834c91bf7df6bf1cbd6ab9c212368.v001.json"
+}

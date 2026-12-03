@@ -1,0 +1,188 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149052.2820408,
+  "sha256": "2bd7c60e4ff448cccf806b282d1ecf9fdf934f6d9667b47e722ce6514567c95f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0307_R.pdf",
+    "name": "CTJH.221.06044.0307_R.pdf",
+    "size": 363481,
+    "mtime": 1795422622.5892134,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0307_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0307_R.pdf",
+      "retrieved_at": "2026-12-01T18:17:31Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0307_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0307_R",
+      "CTJH.221.06044.0308_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0307_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0307_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 363481,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "fb3b7b166488a948b9501c92f59bf6cc",
+        "truncated": false
+      },
+      "\u000bO=dJ\u0014µLªÉÍ#Zþ6\u000f"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110160647+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110160647+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:06 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:06:47",
+      "xmp_modify_date": "2015-11-10T05:06:47",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T05:06:47",
+      "xmpmm_document_id": "uuid:08a8356b-7f18-4867-912b-74bd919bab45",
+      "xmpmm_instance_id": "uuid:0530e006-f3e3-4ab4-8cac-c7b518f3bbff",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2781,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.0,
+            "top": 852.0,
+            "width": 616.0,
+            "height": 865.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.0,
+            "top": 852.0,
+            "width": 616.0,
+            "height": 865.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2003,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 854.0,
+            "width": 615.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 854.0,
+            "width": 615.0,
+            "height": 867.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "299fd46b77ba52985458753e956fc549d116461ea5761e98adf781be0ee86560",
+    "text_chars": 4785,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2b\\2bd7c60e4ff448cccf806b282d1ecf9fdf934f6d9667b47e722ce6514567c95f.v001.txt",
+    "text": "J \nI \n/ \n' /' \nRecord o;.1 interview with IBTC \nMons.H. Deakin, with Fr B.Fleming, \nPatric~~s Cathedral Presbytery, at \n\\. \nIBTE \nI< nee li1'f@' by \nSaturday 5/12/92, at St \n11.30 a.m. \niBfClbegan by saying her Sister is having trouble coming to \n~ms with this whole problem and so couldn't face coming \nhere today. As a result the 3rd party also did not come. \nI was a victim of a priest's sexual assault. It has all come \nout in my recent interviews with a therapist. I think it was \n1953, at St Mary of the Angels, Geelong, when I was about 11. \nMy Dad was much involved in the parish, with teaching \nconverts and lots of other work, in the days of Dean O'Brien. \nFr Fasciale was a curate, and often at our home. I cannot \nrecall whether my Mum was there (she and Dad separated). Fr \nF. used to kiss me, touch my breasts, prass himself against \nme and say this is our little secret. Cf ~ ~ii..v~ \nI can have compassion for him, but the fact remains that he \ndid this. I don't know how far he went with my younger sister \n(she may have been penetrated); she is in therapy. When \nhearing confessions he would have herlf sitting on his knees -\nnever so with me, I would not let him. My sister told our \nGran about this and she told Dad who went to Fr (now known as \nMonsignor) O'Regan and as a result Fr F was moved to another \nparish. \nJust recently my sister was talking to a woman she had met \nand was discussing childhood assaults, only to find that this \nwoman also had suffered such and, could you believe it, she \nhad been molested in 1959 at St Brigids in North Fitzroy by \nthe same Fr F.! Imagine, still doing the same as he had done \nin Geelong 6 years before. \nThe lady's name is jBTA I< I don't know whether that is \nher married or maide~-n~n_a_m_e~)-.~~-\nI rang Monsignor Murray at Geelong recently and was told, in \nanswer to my query, that Fr F. had been a curate at St Mary's \nat the time I mentioned. \nWith me Fr F. did this about once a week, over a period of \ntime; I can't be more explicit because I can't remember now, \nyou suppress nasty details like this. But the truth is, he \ntook advantage of us. Lots of decisions we've made in our \nlives come from what he did, yes, we were affected by these \nexperiences. Therapy can't cure this. He should not be a \npriest now, with the opportunity to do this to innocent \nchildren. We need to hear from the others whom he molested. \nI am married \nREDACTED \nmonths ago. \nmarriage (Fr \n(for the 2nd time) to an Anglican and we live \n- went there after he had a stroke about 18 \nI got an annulment last year from my first \nHannon the priest involved in my annulment). \nat \nMy Sister was seeking an annulment, too, but the priest doing \nthe interview (not Fr Hannon) made a comment she didn't like: \nCTJH.221.06044.0307_R\n\\ \nwhen she spoke about what Fr F. had done to her, he just \nsaid: don't you know Fr F. is Italian and Italians are \naffectionate and like to show it? She was upset by this and \ndid not go on with the annulment. \nFor my own therapy I'd like to face Fr F. and tell him what \nhe did to me. \nI'll talk to my Sister and she'll talk to~TA ~ \n[Mons. Deakin said he would like to see t em, so could they \nring him to arrange a time?]. \nI went to a therapist last year and these things came out \nthen. My hubbie who is an emotional man is helping me to \ncope, even though he himself is a sick man. \n[Mons. Deakin asked her to recapitulate so that he could be \nsure what were the past events]. He never did anything to \nme in the confessional, because I would not go:J, to him but to \nanother priest. He always did t~ese things just inside the \nr--··· - -~ -·- ·- ·~ _,, ... _ ... ~ \ndoor of our house;__:_,:~.,;..:_:..,._ __ _;;.:\" .:.::__ _ _ =-~.:_? never in the open nor \nwhen other people were around. \nMy Sister's therapist is named \nher every week. \nREDACTED ; she goes to \nI trust you enough, Monsignor, to do what is right. Fr F. \ncaused all of us a lot of trauma. \n[Mons. Deakin said he would wait on the next phone call, and \nhoped it would be soon, as he doesn~t like things like this \njust hanging]. \nThe interview ended at just on midday. \nThe above is a quite literal transcript of a most gushing \nspeech by IBTC I· She hardly paused for breath; the \nwhole story was as disjointed as it reads. She spoke with \nobvious hurt, but left me - rightly or wrongly - with the \nuneasy feeling that many of the words, and much of her \noutlook, came from her therapist or from her Sister's \ntherapist. She clearly feels deeply about her Sister. \nDespite protestations of not looking for blood, repeatedly \nshe insisted that Fr F. should not be allowed to practice now \nas a priest - and this because of things known to her which \noccurre4 nearly 40 years ago or 34 years ago. \nREDACTED \nCTJH.221.06044.0308_R",
+    "text_excerpt": "J \nI \n/ \n' /' \nRecord o;.1 interview with IBTC \nMons.H. Deakin, with Fr B.Fleming, \nPatric~~s Cathedral Presbytery, at \n\\. \nIBTE \nI< nee li1'f@' by \nSaturday 5/12/92, at St \n11.30 a.m. \niBfClbegan by saying her Sister is having trouble coming to \n~ms with this whole problem and so couldn't face coming \nhere today. As a result the 3rd party also did not come. \nI was a victim of a priest's sexual assault. It has all come \nout in my recent interviews with a therapist. I think it was \n1953, at St Mary of the Angels, Geelong, when I was about 11. \nMy Dad was much involved in the parish, with teaching \nconverts and lots of other work, in the days of Dean O'Brien. \nFr Fasciale was a curate, and often at our home. I cannot \nrecall whether my Mum was there (she and Dad separated). Fr \nF. used to kiss me, touch my breasts, prass himself against \nme and say this is our little secret. Cf ~ ~ii..v~ \nI can have compassion for him, but the fact remains that he \ndid this. I don't know how far he went with my younger sister \n(she may have been penetrated); she is in therapy. When \nhearing confessions he would have herlf sitting on his knees -\nnever so with me, I would not let him. My sister told our \nGran about this and she told Dad who went to Fr (now known as \nMonsignor) O'Regan and as a result Fr F was moved to another \nparish. \nJust recently my sister was talking to a woman she had met \nand was discussing childhood assaults, only to find that this \nwoman also had suffered such and, could you believe it, she \nhad been molested in 1959 at St Brigids in North Fitzroy by \nthe same Fr F.! Imagine, still doing the same as he had done \nin Geelong 6 years before. \nThe lady's name is jBTA I< I don't know whether that is \nher married or maide~-n~n_a_m_e~)-.~~-\nI rang Monsignor Murray at Geelong recently and was told, in \nanswer to my query, that Fr F. had been a curate at St Mary's \nat the time I mentioned. \nWith me Fr F. did this about once a week, over a period of \ntime; I can't be more explicit because I can't remember now, \nyou suppress nasty details like this. But the truth is, he \ntook advantage of us. Lots of decisions we've made in our \nlives come from what he did, yes, we were affected by these \nexperiences. Therapy can't cure this. He should not be a \npriest now, with the opportunity to do this to innocent \nchildren. We need to hear from the others whom he molested. \nI am married \nREDACTED \nmonths ago. \nmarriage (Fr \n(for the 2nd time) to an Anglican and we live \n- went there after he had a stroke about 18 \nI got an annulment last year from my first \nHannon the priest involved in my annulment). \nat \nMy Sister was seeking an annulment, too, but the priest doing \nthe interview (not Fr Hannon) made a comment she didn't like: \nCTJH.221.06044.0307_R\n\\ \nwhen she spoke about what Fr F. had done to her, he just \nsaid: don't you know Fr F. is Italian and Italians are \naffectionate and like to show it? She was upset by this and \ndid not go on with the annulment. \nFor my own therapy I'd like to face Fr F. and tell him what \nhe did to me. \nI'll talk to my Sister and she'll talk to~TA ~ \n[Mons. Deakin said he would like to see t em, so could they \nring him to arrange a time?]. \nI went to a therapist last year and these things came out \nthen. My hubbie who is an emotional man is helping me to \ncope, even though he himself is a sick man. \n[Mons. Deakin asked her to recapitulate so that he could be \nsure what were the past events]. He never did anything to \nme in the confessional, because I would not go:J, to him but to \nanother priest. He always did t~ese things just inside the \nr--··· - -~ -·- ·- ·~ _,, ... _ ... ~ \ndoor of our house;__:_,:~.,;..:_:..,._ __ _;;.:\" .:.::__ _ _ =-~.:_? never in the open nor \nwhen other people were around. \nMy Sister's therapist is named \nher every week. \nREDACTED ; she goes to \nI trust you enough, Monsignor, to do what is right. Fr F. \ncaused all of us a lot of trauma. \n[Mons. Deakin said he would wait on the next phone call, and \nhoped it would be soon, as he doesn~t like things like this \njust hanging]. \nThe interview ended at just on midday. \nThe above is a quite literal transcript of a most gushing \nspeech by IBTC I· She hardly paused for breath; the \nwhole story was as disjointed as it reads. She spoke with \nobvious hurt, but left me - rightly or wrongly - with the \nuneasy feeling that many of the words, and much of her \noutlook, came from her therapist or from her Sister's \ntherapist. She clearly feels deeply about her Sister. \nDespite protestations of not looking for blood, repeatedly \nshe insisted that Fr F. should not be allowed to practice now \nas a priest - and this because of things known to her which \noccurre4 nearly 40 years ago or 34 years ago. \nREDACTED \nCTJH.221.06044.0308_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0307_R",
+        "CTJH.221.06044.0308_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0307_R",
+        "CTJH.221.06044.0308_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "5/12/92"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "classified",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "classified",
+      "redacted"
+    ],
+    "title_candidates": [
+      "J I"
+    ]
+  },
+  "analysis_fingerprint": "8200fd5256eb739160e9b40796bad168a1e5dbc2607b637337a5b3bcac3cfc52",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2b\\2bd7c60e4ff448cccf806b282d1ecf9fdf934f6d9667b47e722ce6514567c95f.v001.json"
+}

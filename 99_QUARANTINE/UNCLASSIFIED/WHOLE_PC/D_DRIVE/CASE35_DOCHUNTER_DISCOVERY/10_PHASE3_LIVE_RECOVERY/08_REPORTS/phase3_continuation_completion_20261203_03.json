@@ -1,0 +1,168 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "batch_id": "case35-phase3-continuation-20261203-03",
+  "audited_at": "2026-12-02T13:39:24+00:00",
+  "status": "complete",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "checkpoint": {
+    "next_index": 74,
+    "queue_total": 74,
+    "finished_at": "2026-12-02T13:32:27+00:00",
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\06_DISCOVERY_QUEUES\\queue_state.json"
+  },
+  "authorization_boundary": {
+    "phase1_resume_authorized": false,
+    "phase2_mass_acquisition_authorized": false,
+    "phase3_user_instruction_recovery": true,
+    "pilot_executed": false,
+    "no_access_control_bypass": true
+  },
+  "batch_summary": {
+    "queued_candidates": 5,
+    "outcomes_audited": 5,
+    "preflight_phase3_classifications": {
+      "DIRECT": 2,
+      "INDIRECT": 3
+    },
+    "v7_accepted": 5,
+    "transport_captures": 4,
+    "usable_documentary_metadata": 1,
+    "challenge_shell_captures": 3,
+    "route_or_provider_failures": 1,
+    "duplicates": 0,
+    "held": 0,
+    "http_statuses": {
+      "200": 1,
+      "400": 1,
+      "202": 3
+    },
+    "content_assessments": {
+      "USABLE_STRUCTURED_METADATA": 1,
+      "ROUTE_REQUIRES_POST_OR_GET_UNSUPPORTED": 1,
+      "WAF_CHALLENGE_SHELL_NO_CATALOGUE_METADATA": 3
+    }
+  },
+  "content_assessments": [
+    {
+      "candidate_id": "P3-A32-06e4f728bb99",
+      "action_id": "P3-A32",
+      "identifier": "VIC 1995 1 VR 129 JSON metadata",
+      "source_url": "https://victorianreports.com.au/judgment/get/1995-1-VR-129",
+      "http_status": 200,
+      "transport_status": "AUTHENTICATED_OFFICIAL",
+      "document_id": "P3-DOC-8a0015d09fc2dfda",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-8a0015d09fc2dfda.json",
+      "sha256": "8a0015d09fc2dfda0a494be19d20a3910f1c670093c2ce4b541e5a9bafc4e44d",
+      "bytes": 1569,
+      "content_status": "USABLE_STRUCTURED_METADATA",
+      "waf_markers": false,
+      "verification_status": "AUTHENTICATED_OFFICIAL",
+      "extracted_metadata": {
+        "citation": "[1995] 1 VR 129",
+        "docTitle": "Re ANNE HAMILTON-BYRNE and Others",
+        "decisionDate": "16/08/1994",
+        "doi": "10.25291/VR/1995-1-VR-129",
+        "dspaceHandle": "1707/24102",
+        "startPage": 129,
+        "endPage": 149,
+        "hasContent": true,
+        "canViewFull": false,
+        "canDownload": false
+      },
+      "note": "JSON contains legal-record metadata (citation, title, decision date, DOI, handle, pages and hasContent flag); no judgment text was returned."
+    },
+    {
+      "candidate_id": "P3-A33-74ce7c7c1844",
+      "action_id": "P3-A33",
+      "identifier": "VIC 1995 1 VR 129 litigation history",
+      "source_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+      "http_status": 400,
+      "transport_status": "SEARCH_PROVIDER_ERROR",
+      "document_id": "",
+      "local_path": "",
+      "sha256": "",
+      "bytes": 0,
+      "content_status": "ROUTE_REQUIRES_POST_OR_GET_UNSUPPORTED",
+      "waf_markers": false,
+      "verification_status": "SEARCH_PROVIDER_ERROR",
+      "extracted_metadata": {},
+      "note": "GET returned HTTP 400 with no body. The acquired parent page defines litigationHistoryAjax with method POST and constructs this path; no POST or access-control workaround was attempted."
+    },
+    {
+      "candidate_id": "P3-A34-7ff2296ff65e",
+      "action_id": "P3-A34",
+      "identifier": "VPRS 24/71/827A",
+      "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2024%2071%20827A",
+      "http_status": 202,
+      "transport_status": "AUTHENTICATED_OFFICIAL",
+      "document_id": "P3-DOC-f110c818cd53313a",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-f110c818cd53313a.html",
+      "sha256": "f110c818cd53313aade4190b000e853bedca5bc3fa31f9daaa6e1b5e82187c9e",
+      "bytes": 2424,
+      "content_status": "WAF_CHALLENGE_SHELL_NO_CATALOGUE_METADATA",
+      "waf_markers": true,
+      "verification_status": "AUTHENTICATED_OFFICIAL",
+      "extracted_metadata": {},
+      "note": "Preserved response is an AWS WAF verification shell; it contains no catalogue result, item metadata, or record contents."
+    },
+    {
+      "candidate_id": "P3-A35-5afa43ede1ed",
+      "action_id": "P3-A35",
+      "identifier": "F12/0316",
+      "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316",
+      "http_status": 202,
+      "transport_status": "AUTHENTICATED_OFFICIAL",
+      "document_id": "P3-DOC-ccce92a7d159b191",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-ccce92a7d159b191.html",
+      "sha256": "ccce92a7d159b19196396bb43ffdf358e64dfc38fa1c4e4223f77cadd5730c5c",
+      "bytes": 2424,
+      "content_status": "WAF_CHALLENGE_SHELL_NO_CATALOGUE_METADATA",
+      "waf_markers": true,
+      "verification_status": "AUTHENTICATED_OFFICIAL",
+      "extracted_metadata": {},
+      "note": "Preserved response is an AWS WAF verification shell; it contains no catalogue result, item metadata, or record contents."
+    },
+    {
+      "candidate_id": "P3-A36-cf947fb8f785",
+      "action_id": "P3-A36",
+      "identifier": "FOI-00071607",
+      "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=FOI-00071607",
+      "http_status": 202,
+      "transport_status": "AUTHENTICATED_OFFICIAL",
+      "document_id": "P3-DOC-e007cf77e437f8b7",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-e007cf77e437f8b7.html",
+      "sha256": "e007cf77e437f8b7ed64c6d996c6374b34404ac426e2045ff738d051a0b67a6b",
+      "bytes": 2424,
+      "content_status": "WAF_CHALLENGE_SHELL_NO_CATALOGUE_METADATA",
+      "waf_markers": true,
+      "verification_status": "AUTHENTICATED_OFFICIAL",
+      "extracted_metadata": {},
+      "note": "Preserved response is an AWS WAF verification shell; it contains no catalogue result, item metadata, or record contents."
+    }
+  ],
+  "integrity": {
+    "phase3_manifest_entries": 37,
+    "phase3_manifest_mismatches": 0,
+    "phase3_manifest_mismatch_details": [],
+    "phase2_manifest_entries": 16,
+    "phase2_manifest_mismatches": 0,
+    "phase2_manifest_mismatch_details": [],
+    "protected_baseline_entries": 19,
+    "protected_baseline_mismatches": 0,
+    "protected_baseline_mismatch_details": []
+  },
+  "limitations": [
+    "The Victorian Reports JSON is structured legal-record metadata only; it does not establish access to the judgment text.",
+    "The litigation-history route was tested by GET only in this batch. The captured parent page shows the site issues that request as POST; no POST was attempted in this batch.",
+    "The three PROV responses are preserved AWS WAF challenge shells. HTTP 202 and official host provenance do not establish that catalogue metadata was returned.",
+    "VPRS 24 item 71 827A, F12/0316, and FOI-00071607 remain unresolved metadata leads; no physical or restricted records were requested.",
+    "Phase 1 remains paused and Phase 2 outputs, databases, manifests, and protected inputs were not modified."
+  ],
+  "paths": {
+    "workspace": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY",
+    "batch_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\06_DISCOVERY_QUEUES\\continuation_batch_20261203_03.json",
+    "checkpoint": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\06_DISCOVERY_QUEUES\\queue_state.json",
+    "phase3_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\07_PROVENANCE\\sha256_manifest.csv",
+    "phase2_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\04_INTEGRITY\\phase2_provenance_hash_manifest_20261202.csv"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153520.4827666,
+  "sha256": "398221095029cc9c93aca55618b7e19ec598a76a1e3c79fb21ac086e34336636",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0940.pdf",
+    "name": "CTJH.221.06059.0940.pdf",
+    "size": 151246,
+    "mtime": 1795423555.7305713,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0940.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0940.pdf",
+      "retrieved_at": "2026-12-01T19:32:00Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0940.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0940",
+      "CTJH.221.06059.0941",
+      "CTJH.221.06059.0942",
+      "CTJH.221.06059.0943",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0940.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0940.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 151246,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0011ï\u0014ÀÔÐæC»Te˚0nŸ–",
+      "¾þ%Ov>çBƒœ££)—ê©"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109190417+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109190417+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:04:17",
+      "xmp_modify_date": "2015-11-09T08:04:17",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:04:17",
+      "xmpmm_document_id": "uuid:384a55d5-824c-4d72-9a02-64f69bea622a",
+      "xmpmm_instance_id": "uuid:b5f5749c-528d-4d85-ac49-c1ce7915eb3c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1040,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1581,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1129,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1262,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 842.88,
+            "width": 592.32,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 842.88,
+            "width": 592.32,
+            "height": 842.88
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b825e13a36327451c7e49de8d18baf8ca51931e55bd4cc9650faf618033f8c7a",
+    "text_chars": 5015,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\39\\398221095029cc9c93aca55618b7e19ec598a76a1e3c79fb21ac086e34336636.v001.txt",
+    "text": "CTJH.221.06059.0940\nMINUTES OF CURIA MEETING \nIIBLD ON THURSDAY, 18TH APRIL, 1991 \nCorrections: Bishop Pell referred to the Minutes of 4th \nApril, 1991, \nSECTION A \nSECTION B, No.7 should read: \nBishop Pell said that Father Kevin \nO'Donnell is prepared to stay alone in the \nparish, provided adequate supplies can be \narranged. \nSECTION B, No.9 \nThe name of Mr. John Ralph should be added. \n1. PROPERTY UPDATE - As per status report. \n2. PARISH MATTERS: \nCroydon The Archbishop has responded to \nconcerns raised by Mr. Kirely, \nCroydon Parish, on possible \nirregularities in the tendering \nprocess. \nWest Melbourne - DBAS to review the likely needs \nof the Church over the next ten \nyears. \nBeaumaris The Parish proposes to build 5 - 6 \nself-funding housing units on \nparish land. \n3. CATHEDRAL RESTORATION AND ENHANCEMENT \nFather Fleming reported that the following had been \ninvited to participate in the various committees. \nSteering Committee: Bishop O'Connell, \nFathers Brady and Martin. \nWorks Committee: Fathers Mullally and Heriot. \nCTJH.221.06059.0941\n•• \nVision Committee: \n2 \nFathers Baron, Hodgens, \nBishop Grant, \nMrs. Marjorie Lynch \nDr. Bernard Clarke \nFather Peter Steele \nProfessor Margaret Manion \nMr. Ivan Hutchinson. \nThe Vision Committee will meet on Friday, 19th \nApril. Further correspondence has been received \nfrom Dr. Ursula De Jong, an architectural historian \ncriticising various aspects of the proposal. \n4. PONTIFICAL MISSION SOCIETIES \nMr. Exell noted that the Pontifical Mission \nSocieties can, according to their own Constitution, \ndeposit monies raised in the Diocese with the SPF. \nThere was considerable discussion on procedures for \nhandling the PMS finances; diocesan and national \nresponsibilities; pontifical and diocesan \nrelationship; and present accommodation - rental \nvs ownership. It was agreed to properly and \nadequately safeguard PMS' finances came under the \nresponsibility of the Archbishop. \nMr. Exell to draft some notes for the Archbishop's \nadvice. \n5. HUNGARIAN COMMUNITY \nDue to a dispute between Father Kiss and Mrs. Metz, \nMr. Exell, at present, holds the Community's books. \nThey will be held until Father Murphy's return. \n6. TAX FILE NUMBER \nMr. Exell made a number of suggestions to the \nBishops concerning the exemption of Ministry \nAccounts from Tax File legislation. \n7 . CHADSTONE \nMr. Exell reported that one of the significant \nissues still to be surmounted is what happened in \n1968 and how was it that the land was given to \nChrist College? Were the Principals unaware of \nthe Trust, did they think they were acting within \nit, or were mistakes made? \nCTJH.221.06059.0942\nQ u. \nJ \nMCQUADE ESTATE \nMr. Exell advises that the RCTC should seek to \nwind up the Estate. \n9. KAIROS \ntaken \nConcerning the previous employees of the Advocate, \nMr. Exell reported that Manny .candappa has been \non two days a week, and one Advocate employee is \nstill unemployed. \n10. CATHOLIC FAMILY WELFARE BUREAU \nThe Archbishop sought advice from Curia as to \nlikely candidates to Chair the CFWB Board. The \nnames of various members of the Board were \ndiscussed, and Mr. Peter Johnstone's name was \nforwarded. \nPre-Marriage Education - The Archbishop referred to \nthe November 1990 Report indicating positive and \ngood results are being achieved in this area. \n11. ABORIGINAL TERTIARY SCHOLARSHIPS \nMr. Exell will advise the Archbishop further \nconcerning what funds might be available to \nestablish such Scholarships. \n12. M.O.M. \nM.O.M's Auditor has produced a qualified audit. \nMr. Exell to advise the Archbishop on various \nalternatives. \n13. PAYMENT FOR HOSPITAL CHAPLAINS \nFather Mogg has advised Mr. Exell that he wants \nthe Funds for Hospital Chaplaincy to be disbursed \nthrough his own office. \nCTJH.221.06059.0943\n14. MICHAEL GLENNON \nBishop Connors passed on to Curia legal advice \nthat no comment at all should be made to any media \nconcerning the Glennon case. \nSECTION B \n1. ST. VINCENT'S BIOETHICS CENTRE \nA letter from Nick Tonti-Filippini concerning \nBioethics within the Archdiocese was tabled and \ndiscussed. The Archbishop will meet with Mr. \nTonti-Filippini, Friday, 19th April, 1991. \n2. DEAN OF ST. PATRICK'S CATHEDRAL \nA paper prepared by Father Barry Gwillim was \ntabled and discussed. Suggestions for Dean \nincluded Fathers Hart, McCarthy, Gwillim and a \nnumber of others. \n3 . CROATIAN CENTRES \nThe Bishop of Sarajevo has proposed that Father \nZlatunic be appointed as Parish Priest to Clifton \nHill. A number of the Croatian Community there \nhave already expressed opposition. \n4. POLISH CHAPLAINCY \nThe Archbishop has re-appointed Father Slowik as \nCo-Ordinator of Polish Chaplains for another three \nyears. \n5. FATHER J. VAN SUYLEN \nA request from Father John Van Suylen has been \nreceived for board allowance. It was agreed it \nshould be given to him and an appropriate reply \nwill be formulated. \n6. C.R.O.P.P. \nArchbishop sought Curia's reaction to CROPP's \nlatest letter to Deanery Co-Ordinators concerning \nthe future of parishes. ",
+    "text_excerpt": "CTJH.221.06059.0940\nMINUTES OF CURIA MEETING \nIIBLD ON THURSDAY, 18TH APRIL, 1991 \nCorrections: Bishop Pell referred to the Minutes of 4th \nApril, 1991, \nSECTION A \nSECTION B, No.7 should read: \nBishop Pell said that Father Kevin \nO'Donnell is prepared to stay alone in the \nparish, provided adequate supplies can be \narranged. \nSECTION B, No.9 \nThe name of Mr. John Ralph should be added. \n1. PROPERTY UPDATE - As per status report. \n2. PARISH MATTERS: \nCroydon The Archbishop has responded to \nconcerns raised by Mr. Kirely, \nCroydon Parish, on possible \nirregularities in the tendering \nprocess. \nWest Melbourne - DBAS to review the likely needs \nof the Church over the next ten \nyears. \nBeaumaris The Parish proposes to build 5 - 6 \nself-funding housing units on \nparish land. \n3. CATHEDRAL RESTORATION AND ENHANCEMENT \nFather Fleming reported that the following had been \ninvited to participate in the various committees. \nSteering Committee: Bishop O'Connell, \nFathers Brady and Martin. \nWorks Committee: Fathers Mullally and Heriot. \nCTJH.221.06059.0941\n•• \nVision Committee: \n2 \nFathers Baron, Hodgens, \nBishop Grant, \nMrs. Marjorie Lynch \nDr. Bernard Clarke \nFather Peter Steele \nProfessor Margaret Manion \nMr. Ivan Hutchinson. \nThe Vision Committee will meet on Friday, 19th \nApril. Further correspondence has been received \nfrom Dr. Ursula De Jong, an architectural historian \ncriticising various aspects of the proposal. \n4. PONTIFICAL MISSION SOCIETIES \nMr. Exell noted that the Pontifical Mission \nSocieties can, according to their own Constitution, \ndeposit monies raised in the Diocese with the SPF. \nThere was considerable discussion on procedures for \nhandling the PMS finances; diocesan and national \nresponsibilities; pontifical and diocesan \nrelationship; and present accommodation - rental \nvs ownership. It was agreed to properly and \nadequately safeguard PMS' finances came under the \nresponsibility of the Archbishop. \nMr. Exell to draft some notes for the Archbishop's \nadvice. \n5. HUNGARIAN COMMUNITY \nDue to a dispute between Father Kiss and Mrs. Metz, \nMr. Exell, at present, holds the Community's books. \nThey will be held until Father Murphy's return. \n6. TAX FILE NUMBER \nMr. Exell made a number of suggestions to the \nBishops concerning the exemption of Ministry \nAccounts from Tax File legislation. \n7 . CHADSTONE \nMr. Exell reported that one of the significant \nissues still to be surmounted is what happened in \n1968 and how was it that the land was given to \nChrist College? Were the Principals unaware of \nthe Trust, did they think they were acting within \nit, or were mistakes made? \nCTJH.221.06059.0942\nQ u. \nJ \nMCQUADE ESTATE \nMr. Exell advises that the RCTC should seek to \nwind up the Estate. \n9. KAIROS \ntaken \nConcerning the previous employees of the Advocate, \nMr. Exell reported that Manny .candappa has been \non two days a week, and one Advocate employee is \nstill unemployed. \n10. CATHOLIC FAMILY WELFARE BUREAU \nThe Archbishop sought advice from Curia as to \nlikely candidates to Chair the CFWB Board. The \nnames of various members of the Board were \ndiscussed, and Mr. Peter Johnstone's name was \nforwarded. \nPre-Marriage Education - The Archbishop referred to \nthe November 1990 Report indicating positive and \ngood results are being achieved in this area. \n11. ABORIGINAL TERTIARY SCHOLARSHIPS \nMr. Exell will advise the Archbishop further \nconcerning what funds might be available to \nestablish such Scholarships. \n12. M.O.M. \nM.O.M's Auditor has produced a qualified audit. \nMr. Exell to advise the Archbishop on various \nalternatives. \n13. PAYMENT FOR HOSPITAL CHAPLAINS \nFather Mogg has advised Mr. Exell that he wants \nthe Funds for Hospital Chaplaincy to be disbursed \nthrough his own office. \nCTJH.221.06059.0943\n14. MICHAEL GLENNON \nBishop Connors passed on to Curia legal advice \nthat no comment at all should be made to any media \nconcerning the Glennon case. \nSECTION B \n1. ST. VINCENT'S BIOETHICS CENTRE \nA letter from Nick Tonti-Filippini concerning \nBioethics within the Archdiocese was tabled and \ndiscussed. The Archbishop will meet with Mr. \nTonti-Filippini, Friday, 19th April, 1991. \n2. DEAN OF ST. PATRICK'S CATHEDRAL \nA paper prepared by Father Barry Gwillim was \ntabled and discussed. Suggestions for Dean \nincluded Fathers Hart, McCarthy, Gwillim and a \nnumber of others. \n3 . CROATIAN CENTRES \nThe Bishop of Sarajevo has proposed that Father \nZlatunic be appointed as Parish Priest to Clifton \nHill. A number of the Croatian Community there \nhave already expressed opposition. \n4. POLISH CHAPLAINCY \nThe Archbishop has re-appointed Father Slowik as \nCo-Ordinator of Polish Chaplains for another three \nyears. \n5. FATHER J. VAN SUYLEN \nA request from Father John Van Suylen has been \nreceived for board allowance. It was agreed it \nshould be given to him and an appropriate reply \nwill be formulated. \n6. C.R.O.P.P. \nArchbishop sought Curia's reaction to CROPP's \nlatest letter to Deanery Co-Ordinators concerning \nthe future of parishes. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0940",
+        "CTJH.221.06059.0941",
+        "CTJH.221.06059.0942",
+        "CTJH.221.06059.0943"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0940",
+        "CTJH.221.06059.0941",
+        "CTJH.221.06059.0942",
+        "CTJH.221.06059.0943"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred",
+        "FILE NUMBER",
+        "File legislation"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "years"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<11EF14C0D4D0E643BB54651E306E9885><BEFE254F763EE742869CA3A32984EAA9>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0940 MINUTES OF CURIA MEETING"
+    ]
+  },
+  "analysis_fingerprint": "47c24ab421fafe80631d3dcf1d66053b90796c59d611fba6530c245abf6b61b1",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\39\\398221095029cc9c93aca55618b7e19ec598a76a1e3c79fb21ac086e34336636.v001.json"
+}

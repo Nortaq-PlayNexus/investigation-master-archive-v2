@@ -1,0 +1,293 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153473.658572,
+  "sha256": "0f3a6b032351c3c4d2cdcfcb8b6a3c06bb4e66dcbdb94f36b206a2d23b005634",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0919.pdf",
+    "name": "CTJH.221.06059.0919.pdf",
+    "size": 277921,
+    "mtime": 1795423554.453916,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0919.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0919.pdf",
+      "retrieved_at": "2026-12-01T19:31:13Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0919.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0919",
+      "CTJH.221.06059.0920",
+      "CTJH.221.06059.0921",
+      "CTJH.221.06059.0922",
+      "CTJH.221.06059.0923",
+      "CTJH.221.06059.0924",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0919.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0919.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 277921,
+    "encrypted": false,
+    "page_count": 6,
+    "pages_examined": 6,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "b00613b7bba1144aab1d655e1a341625",
+        "truncated": false
+      },
+      {
+        "hex": "5192d765806939458452434b49f0079f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150717013321+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151002122934+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0919",
+      "/csft_bates_NumEnd": "0924",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-16T15:33:21",
+      "xmp_modify_date": "2015-10-02T02:29:34",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-10-02T02:29:34",
+      "xmpmm_document_id": "uuid:c843f222-3e64-4c35-89d3-e07bd43d8335",
+      "xmpmm_instance_id": "uuid:81ab3205-fc32-48db-98f4-3cd73b011c5e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 6,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1156,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1674,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1227,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1628,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1687,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1224,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "758a0b3e397594a6f05ac9c9688719f6d336138b546f6ccb210b5f56eb0d3fbc",
+    "text_chars": 8601,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0f\\0f3a6b032351c3c4d2cdcfcb8b6a3c06bb4e66dcbdb94f36b206a2d23b005634.v001.txt",
+    "text": "CTJH.221.06059.0919\nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 20TH FEBRUARY, 1992 \nSECTION A \n1. PROPERTY UPDATE - As per status report. \n2. PARISH MATTERS: \nKilmore - Mr. Exell has advised the Archbishop by \nmemo of the advice given to Father \nRankin (6.2.92). \nMooroolbark - Eymard Hill Primary School. \nDelicate negotiations still continuing \nto convince the Shire to buy the \nproperty. \nYarraville - The Greek community has recently \nexpressed interest in leasing the \nschool for around $60,000 a year \nwith a view to purchase after two \nyears. \nWest Heidelberg - Mr. Exell has met with Father \nHicks and briefed him on the property \nissues and money held in Trust. \nNorth Sunshine - Despite commitments of funding \nfrom Government, the Charitable Fund \nand the Catholic Housing Guild for \nthe proposed Hostel, local parishes \nseem reluctant to express their \ncontribution financially. \n3. TROY ESTATE \nMr. Exell advised Curia of an amount of $30,000 \nleft to the Roman Catholic Trusts' Corporation \nfor the programme called \"Street Kids\" as \nadministered by Brother Alex McDonald or Father \nBob Maguire. Mr. Exell to advise the Archbishop \nfurther. \nCTJH.221.06059.0920\n2 \n4. CATHEDRAL APPEAL \nMr. Exell advised that considerable work was being \ndone in the preparation of tenders and the \nformulation of contracts for work to take place on \nthe Cathedral. \n5. SOUTH MELBOURNE \nTalks have been held with the Sacred Heart Mission \nSt. Kilda West, for the former Brothers' residence \nto be converted to provide care for long-term \npsychiatric patients. The Government would fund \nthe operation. Mr. Exell highlighted positive \npoints (charitable works, perception of the \nChurch's involvement) and the negative points \n(proposal not detailed enough, long-term commitment \nof Sacred Heart Mission arguable, half use only of \nthe property). \nThe Australian Catholic University has also \nexpressed interest in the whole site at terms and \nconditions yet to be discussed. \nIt was agreed that the ACU should have first \npriority, and a time limit of 4 - 6 weeks be \nallowed for an expression of interest from \nthe ACU. \n6. CATHOLIC PASTORAL FORMATION CENTRE -\nLocation: \nMr. Exell advised that Father Nicholson has \nagreed to move the operations of CPFC to 34 -\n36 Brunswick Street. Father Nicholson wants \nto spend money to make the premises suitable. \nThe Archbishop questioned the annual budget \nof the CPFC and the extent to which the Diocese \nis subsidising individual participants. \nForward Planning Centre: \nFather Nicholson has asked the Archbishop for \nan indication of the Diocese's future priorities \nregarding the provision of pastoral care and the \nadministration of parishes. The Archbishop has \nstressed that a priest will always be responsible \nfor the pastoral administration and the pastoral \ncare of the parish. \nCTJH.221.06059.0921\n3 \n7. CROPP REPORT \nThe Archbishop indicated he had written to Father \nDalton in terms of the draft provided by Mr. \nExell and Father Fleming. \n8. SOUTHERN CROSS HOMES AND SPRINGVALE NORTH PARISH \nMr. Exell advised that a preliminary paper has \nbeen prepared which may provide a way to possible \nagreement. \n9. CFWB \nMr. Exell has received the final Incorporation \ndocumentation. \nThe Archbishop recently met with Mr. Bushell who \nexpressed considerable concern that Dr. Marie Joyce \n(Premarriage Education) seems to be conducting a \ncampaign to win a seat on the Board. \n10. PREGNANCY ACTION CENTRE INC. APPEAL \nMr. Exell referred to the Appeal being presently \nconducted, and indicated that Mr. Bushell had \nexpressed concerns that, although the workers at \nthe Centre were highly motivated and dedicated, \nthere were too few professional people. \nThe Archbishop said he would prefer that the \nDiocese not contribute directly to the Appeal. \n11. MORAN HOUSE - St. Catherine's \nIt is anticipated St. Catherine's will be available \nby the end of May. The Sisters of Charity have \nexpressed a desire to take a six month lease on \nMoran House, with a possibility of a subsequent, \nmore permanent arrangement. \nCTJH.221.06059.0922\n4 \nFather John O'Reilly. \nAt the suggestion of the Archbishop (Curia 6.2.92) \nFather John O'Reilly attended the meeting. He \ndistributed a copy of the manual provided to the \nParish Co-ordinators of the Cathedral Appeal. It \nwas suggested that the Archbishop, Auxiliary \nBishops, Vicar General and Dean of the Cathedral \nconcelebrate a Mass at the Cathedral for the \n230 Co-ordinators and their families who would \nremain for a cup of tea in the Diocesan Centre \nafterwards. It was agreed that the Mass be held \non Wednesday, 25th March next at 8.00 p.m. The \nArchbishop thanked Father O'Reilly for the \nsuggestion and for the work he has done to date \nfor the Appeal. \nSECTION B \n1. FATHER M. AHERN \nMonsignor Deakin will go to Woodend on Friday \n21st February, 1992, to see Father Ahern. He \nintends inviting Michael Hilbert, School \nPrincipal to accompany him. The Archbishop \nproposed that Father Ahern be invited to provide \na certificate from a doctor indicating he was \nfit for work. \n2. FATHER P. SEARSON & SOCIETY OF ST. VINCENT de PAUL \nThe Archbishop is to receive a delegation from \nState Council of the Society of St. Vincent \nregarding the situation at Doveton where it appears \nFather Searson has acted in a way contrary to the \nspirit and Rules of the Society. \n3. ALTONA PARISH \nFather Clem Cafarella has indicated he wishes to \nattend St Peter Centre Course, Canberra for the \nsecond time. The Archbishop said he was uneasy \nthat Father Brendan Reed, a priest in his first \nappointment, would be left alone to provide \npastoral care for the parish. Archbishop Little \nto phone Father Reed. \nCTJH.221.06059.0923\n5 \n4. ADULT FAITH EDUCATION MINISTRY IN WESTERN SUBURBS \n5. \nThe Archbishop referred to a recent meeting with \nthe team and the question of future funding was \ndiscussed. It was agreed that Bishop Connors will \nmeet with the team and that the principle of \npayment for the service be reiterated as the \nmost preferred option. \nBishop Pell expressed a number of reservations \nconcerning the team's orthodoxy and adherence to \nCatholic doctrine. \nDIOCESAN YOUTH COMMISSION Policy Statement \nThe Archbishop has met again with Father Ruys and \nfurther modifications will be made to the Policy \nStatement. Reports of the regional meeting about \nto be held will be discussed at the next Curia \nmeeting. \n6. VISIT OF THE DALAI LAMA \nThe Archbishop has received a letter from Mr. Hal \nYoung requesting the Archbishop hold a multi-faith \nservice in the Cathedral for the Dalai Lama. \nThe Archbishop will raise the matter at the next \nHeads of Churches Meeting. \n7. VENERATION OF THE CROSS AND HEALTH \nThe Archbishop has received a letter from a Mr. \nRichard McArthur, Geelong, indicating his belief \nthat the traditional way of venerating the Cross \nwith a kiss represented possibility for the \ntransmission of the Hepatitis and HIV viruses. \nFurther professional medical advice will be sought. \n8. DIOCESAN ASSEMBLY - PRIESTS' ASSEMBLY \nFollowing the most recent meeting of the Senate of \nPriests is has been proposed that the Priests' \nAssembly be held in the Archdiocese. The Senate \nsuggested Fathers Cosgriff, Wood and Dalton make \na proposal to the Senate. Discussion followed on \nwhat such an Assembly hoped to achieve, and the \nrisks of the Assembly being \"hijacked.\" \nCTJH.221.06059.0924\n6 \n9. EMBRYO EXPERIMENTATION \nThe Archbishop brought to Curia's attention a \nreport in the Age (20.2.92, page 3) indicating the \nlikelihood of approval being given for more \nliberal guidelines for experimentation on ova. \n10. CLERGY APPOINTMENTS \nThe Archbishop sought clarification regarding the \nappointment of Father M. Miles to Clayton. It was \nagreed that, provided Bishop O'Connell had not \nmentioned it to him, the appointment would be held \nover until the next PAB meeting. The Vicar General \nagreed to speak with Bishop O'Connell. \n11. CLUSTERING OF PARISHES - Black Rock \nBishop Pell has sent a full report to the \nArchbishop following his contact with the \nBlack Rock community and Father White. \nBishop Pell proposed that before any similar \ndecision is made regarding other parishes in the \nfuture the proposal should be made known to the \nparishioners before hand. \n12. DEANERY CO-ORDINATOR - Glen Waverley \nMonsignor Cudmore advised that following \ndiscussions with Father Foynes the following names \nwould be suitable replacements for Father Foynes \nas Deanery Co-ordinator: Father P. Maye, Father J. \nFlynn, SAC, Father K. Sweeney. \nNext meeting. Thursday, 5th March, 1992, at 2.00 p.m. ",
+    "text_excerpt": "CTJH.221.06059.0919\nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 20TH FEBRUARY, 1992 \nSECTION A \n1. PROPERTY UPDATE - As per status report. \n2. PARISH MATTERS: \nKilmore - Mr. Exell has advised the Archbishop by \nmemo of the advice given to Father \nRankin (6.2.92). \nMooroolbark - Eymard Hill Primary School. \nDelicate negotiations still continuing \nto convince the Shire to buy the \nproperty. \nYarraville - The Greek community has recently \nexpressed interest in leasing the \nschool for around $60,000 a year \nwith a view to purchase after two \nyears. \nWest Heidelberg - Mr. Exell has met with Father \nHicks and briefed him on the property \nissues and money held in Trust. \nNorth Sunshine - Despite commitments of funding \nfrom Government, the Charitable Fund \nand the Catholic Housing Guild for \nthe proposed Hostel, local parishes \nseem reluctant to express their \ncontribution financially. \n3. TROY ESTATE \nMr. Exell advised Curia of an amount of $30,000 \nleft to the Roman Catholic Trusts' Corporation \nfor the programme called \"Street Kids\" as \nadministered by Brother Alex McDonald or Father \nBob Maguire. Mr. Exell to advise the Archbishop \nfurther. \nCTJH.221.06059.0920\n2 \n4. CATHEDRAL APPEAL \nMr. Exell advised that considerable work was being \ndone in the preparation of tenders and the \nformulation of contracts for work to take place on \nthe Cathedral. \n5. SOUTH MELBOURNE \nTalks have been held with the Sacred Heart Mission \nSt. Kilda West, for the former Brothers' residence \nto be converted to provide care for long-term \npsychiatric patients. The Government would fund \nthe operation. Mr. Exell highlighted positive \npoints (charitable works, perception of the \nChurch's involvement) and the negative points \n(proposal not detailed enough, long-term commitment \nof Sacred Heart Mission arguable, half use only of \nthe property). \nThe Australian Catholic University has also \nexpressed interest in the whole site at terms and \nconditions yet to be discussed. \nIt was agreed that the ACU should have first \npriority, and a time limit of 4 - 6 weeks be \nallowed for an expression of interest from \nthe ACU. \n6. CATHOLIC PASTORAL FORMATION CENTRE -\nLocation: \nMr. Exell advised that Father Nicholson has \nagreed to move the operations of CPFC to 34 -\n36 Brunswick Street. Father Nicholson wants \nto spend money to make the premises suitable. \nThe Archbishop questioned the annual budget \nof the CPFC and the extent to which the Diocese \nis subsidising individual participants. \nForward Planning Centre: \nFather Nicholson has asked the Archbishop for \nan indication of the Diocese's future priorities \nregarding the provision of pastoral care and the \nadministration of parishes. The Archbishop has \nstressed that a priest will always be responsible \nfor the pastoral administration and the pastoral \ncare of the parish. \nCTJH.221.06059.0921\n3 \n7. CROPP REPORT \nThe Archbishop indicated he had written to Father \nDalton in terms of the draft provided by Mr. \nExell and Father Fleming. \n8. SOUTHERN CROSS HOMES AND SPRINGVALE NORTH PARISH \nMr. Exell advised that a preliminary paper has \nbeen prepared which may provide a way to possible \nagreement. \n9. CFWB \nMr. Exell has received the final Incorporation \ndocumentation. \nThe Archbishop recently met with Mr. Bushell who \nexpressed considerable concern that Dr. Marie Joyce \n(Premarriage Education) seems to be conducting a \ncampaign to win a seat on the Board. \n10. PREGNANCY ACTION CENTRE INC. APPEAL \nMr. Exell referred to the Appeal being presently \nconducted, and indicated that Mr. Bushell had \nexpressed concerns that, although the workers at \nthe Centre were highly motivated and dedicated, \nthere were too few professional people. \nThe Archbishop said he would prefer that the \nDiocese not contribute directly to the Appeal. \n11. MORAN HOUSE - St. Catherine's \nIt is anticipated St. Catherine's will be available \nby the end of May. The Sisters of Charity have \nexpressed a desire to take a six month lease on \nMoran House, with a possibility of a subsequent, \nmore permanent arrangement. \nCTJH.221.06059.0922\n4 \nFather John O'Reilly. \nAt the suggestion of the Archbishop (Curia 6.2.92) \nFather John O'Reilly attended the meeting. He \ndistributed a copy of the manual provided to the \nParish Co-ordinators of the Cathedral Appeal. It \nwas suggested that the Archbishop, Auxiliary \nBishops, Vicar General and Dean of the Cathedral \nconcelebrate a Mass at the Cathedral for the \n230 Co-ordinators and their families who would \nremain for a cup of tea in the Diocesan Centre \nafterwards. It was agreed that the Mass be held \non Wednesday, 25th March next at 8.00 p.m. The \nArchbishop thanked Father O'Reilly for the \nsuggestion and for the work he has done to date \nfor the Appeal. \nSECTION B \n1. FATHER M. AHERN \nMonsignor Deakin will go to Woodend on Friday \n21st February, 1992, to see Father Ahern. He \nintends inviting Michael Hilbert, School \nPrincipal to accompany him. The Archbishop \nproposed that Father Ahern be invited to provide \na certificate from a doctor indicating he was \nfit for work. \n2. FATHER P. SEARSON & SOCIETY OF ST. VINCENT de PAUL \nThe Archbishop is to receive a delegation from \nState Council of the Society of St. Vincent \nregarding the situation at Doveton where it appears \nFather Searson has acted in a way contrary to the \nspirit and Rules of the Society. \n3. ALTONA PARISH \nFather Clem Cafarella has indicated he wishes to \nattend St Peter Centre Course, Canberra for the \nsecond time. The Archbishop said he was uneasy \nthat Father Brendan Reed, a priest in his first \nappointment, would be left alone to provide \npastoral care for the parish. Archbishop Little \nto phone Father Reed. \nCTJH.221.06059.0923\n5 \n4. ADULT FAITH EDUCATION MINISTRY IN WESTERN SUBURBS \n5. \nThe Archbishop referred to a recent meeting with \nthe team and the question of future funding was \ndiscussed. It was agreed that Bishop Connors will \nmeet with the team and that the principle of \npayment for the service be reiterated as the \nmost preferred option. \nBishop Pell expressed a number of reservations \nconcerning the team's orthodoxy and adherence to \nCatholic doctrine. \nDIOCESAN YOUTH COMMISSION Policy Statement \nThe Archbishop has met again with Father Ruys and \nfurther modifications will be made to the Policy \nStatement. Reports of the regional meeting about \nto be held will be discussed at the next Curia \nmeeting. \n6. VISIT OF THE DALAI LAMA \nThe Archbishop has received a letter from Mr. Hal \nYoung requesting the Archbishop hold a multi-faith \nservice in the Cathedral for the Dalai Lama. \nThe Archbishop will raise the matter at the next \nHeads of Churches Meeting. \n7. VENERATION OF THE CROSS AND HEALTH \nThe Archbishop has received a letter from a Mr. \nRichard McArthur, Geelong, indicating his belief \nthat the traditional way of venerating the Cross \nwith a kiss represented possibility for the \ntransmission of the Hepatitis and HIV viruses. \nFurther professional medical advice will be sought. \n8. DIOCESAN ASSEMBLY - PRIESTS' ASSEMBLY \nFollowing the most recent meeting of the Senate of \nPriests is has been proposed that the Priests' \nAssembly be held in the Archdiocese. The Senate \nsuggested Fathers Cosgriff, Wood and Dalton make \na proposal to the Senate. Discussion followed on \nwhat such an Assembly hoped to achieve, and the \nrisks of the Assembly being \"hijacked.\" \nCTJH.221.06059.0924\n6 \n9. EMBRYO EXPERIMENTATION \nThe Archbishop brought to Curia's attention a \nreport in the Age (20.2.92, page 3) indicating the \nlikelihood of approval being given for more \nliberal guidelines for experimentation on ova. \n10. CLERGY APPOINTMENTS \nThe Archbishop sought clarification regarding the \nappointment of Father M. Miles to Clayton. It was \nagreed that, provided Bishop O'Connell had not \nmentioned it to him, the appointment would be held \nover until the next PAB meeting. The Vicar General \nagreed to speak with Bishop O'Connell. \n11. CLUSTERING OF PARISHES - Black Rock \nBishop Pell has sent a full report to the \nArchbishop following his contact with the \nBlack Rock community and Father White. \nBishop Pell proposed that before any similar \ndecision is made regarding other parishes in the \nfuture the proposal should be made known to the \nparishioners before hand. \n12. DEANERY CO-ORDINATOR - Glen Waverley \nMonsignor Cudmore advised that following \ndiscussions with Father Foynes the following names \nwould be suitable replacements for Father Foynes \nas Deanery Co-ordinator: Father P. Maye, Father J. \nFlynn, SAC, Father K. Sweeney. \nNext meeting. Thursday, 5th March, 1992, at 2.00 p.m. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0919",
+        "CTJH.221.06059.0920",
+        "CTJH.221.06059.0921",
+        "CTJH.221.06059.0922",
+        "CTJH.221.06059.0923",
+        "CTJH.221.06059.0924"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0919",
+        "CTJH.221.06059.0920",
+        "CTJH.221.06059.0921",
+        "CTJH.221.06059.0922",
+        "CTJH.221.06059.0923",
+        "CTJH.221.06059.0924"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "documentation",
+        "referred",
+        "doctrine"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<B00613B7BBA1144AAB1D655E1A341625><5192D765806939458452434B49F0079F>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0919 MINUTES OF CURIA MEETING"
+    ]
+  },
+  "analysis_fingerprint": "678f20633777c264bbcb506a37a846d1c94f34705207da54add7a1a3b76ad7b5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0f\\0f3a6b032351c3c4d2cdcfcb8b6a3c06bb4e66dcbdb94f36b206a2d23b005634.v001.json"
+}

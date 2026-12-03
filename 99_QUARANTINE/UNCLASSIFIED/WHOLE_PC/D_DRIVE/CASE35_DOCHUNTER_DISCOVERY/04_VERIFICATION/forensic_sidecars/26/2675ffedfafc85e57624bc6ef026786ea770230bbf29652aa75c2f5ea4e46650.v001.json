@@ -1,0 +1,215 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157655.3472607,
+  "sha256": "2675ffedfafc85e57624bc6ef026786ea770230bbf29652aa75c2f5ea4e46650",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0080_R.pdf",
+    "name": "CTJH.222.01006.0080_R.pdf",
+    "size": 9710466,
+    "mtime": 1795424248.5234957,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0080_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0080_R.pdf",
+      "retrieved_at": "2026-12-01T20:40:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0080_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01006.0080_R",
+      "CTJH.222.01006.0081_R",
+      "CTJH.222.01006.0082_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0080_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0080_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 9710466,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "5ef2b6a069855444a21116dfb8456874",
+        "truncated": false
+      },
+      "šË˝7ðÙœG•„±ÂWWr˚"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151124183015+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124183015+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "6:31 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T07:30:15",
+      "xmp_modify_date": "2015-11-24T07:30:15",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T07:30:15",
+      "xmpmm_document_id": "uuid:bf356dfb-acb8-4d79-80be-5ddd2d7d338f",
+      "xmpmm_instance_id": "uuid:7d149949-b83a-4476-b924-d51eafcbbdae",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3174,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.16,
+            "width": 621.2,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.16,
+            "width": 621.2,
+            "height": 868.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3673,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.16,
+            "width": 621.2,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.16,
+            "width": 621.2,
+            "height": 868.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 222,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.4,
+            "width": 621.2,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.4,
+            "width": 621.2,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2f75bcca18db0a971dd273637adbf318ed935fa39f74918a93a436f3b3bf9f90",
+    "text_chars": 7071,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\26\\2675ffedfafc85e57624bc6ef026786ea770230bbf29652aa75c2f5ea4e46650.v001.txt",
+    "text": "Message Page 1 of 3 \ncwoodj Maria \nFrom: Kirkwood , Maria \nSent: Friday, 2 March 2007 8:20 PM \nTo: 'pjocallaghan@vicbar.com.au' \nSubject: Healesville \nDear Peter, \nI attended 2 meetings in Healesville in recent times. The first was on February 13, in \nthe presbytery, attended by the parish Priest Fr Stephen, the principal of the school, \nBrett Collison, the parish secretary Paula (whose surname I have never known!) and \n2 women from the Care Group, Marie Campitelli and Marie Jephcott. The purpose of \nthat meeting was to try to assist the PP and some key parish personnel in dealing \nwith what they described as a campaign of rumour and innuendo againstlBT J I \nISiJmand her family to the point of exclusion of the family from any on going parish \nsupport. Rumours were apparently rife, some of them seemingly being spread via Fr \nPaul Pavlou's supporters. \nIt was agreed at that meeting that Fr Stephen would invite those parishioners, \nknown to have been spreading the rumours, to a meeting at the parish centre on \nWednesday evening, February 21 , at which matters relating to the manner in which \nthe Archdiocese deals with complaints about priests, as per the Archdiocesan \nprotocol, would be discussed. The aim of this was to ensure parishioners had \naccurate information about the way in which the issues relating to Fr Paul were \nbeing treated. The meeting was by invitation I only asl it was clearly known who the \nparishioners were who were speaking about BT J and IBTK I and their role in Fr \nPaul's departure. \nJust prior to the meeting commencing, Paula, the secretary, took me aside to tell me \nthat Fr Paul had contacted her, told her of the allegations he was facing (in detail), \nadmitted to them and asked her to write him a reference that he could use to show \nthat he was under extreme stress at the time that these things occurred. Paula was \nshocked and distressed. She said she believed that other parishioners had also \nbeen approached this way and that most of them would be at the meeting. \nThe meeting was attended by approximately 15 people as well as those who had \nattended at the presbytery the previous week. Just as the meeting commenced, I \nwas informed that Fr Paul's sister was outside and wanted to attend the meeting . I \nasked Fr Stephen if she was a parishioner and if he had invited her to attend. He \nsaid she wasn't and he hadn't so I said to tell her that she was not able to attend but \nthat I would be able to see her at the end of the meeting if she wanted to wait. I \nbelieve she then rang Fr Paul and eventually left. \nDuring the meeting, which lasted for about an hour and a half, I explained to the \ngroup the Archdiocesan protocol, outlining the role of the Independent \nCommissioner Carelink and the Compensation Panel. I was asked a range of \nquestions about this, including how much victims were likely to get. My response to \nthis was that it depended on a number of variables, including the actual nature of the \nclaim and that there had been a range of different amounts paid out over the past 10 \nyears. I also said that the maximum amount anyone could receive was $55,000 and \n9/0312007 \nCTJH.222.01006.0080_R\nMessag Page 2 of3 \nthat confidentiality was maintained throughout the process, including how much any \none person received. The matter of money was not discussed in relation to lBT J I \nIm A couple of people expressed the opinion that if there was money to be had \nsne would try to get it. No other comment was made by me, or anyone else in \nrelation to compensation. \nI was asked a number of questions about how long the process took, whether or not \nparishioners were ever told of the outcome of investigations by the Independent \nCommissioner and if there was a separate process for criminal behaviour as \nopposed to inappropriate behaviour. I was also asked if the police were involved in \nany investigation of Fr Paul , to which I answered that the issues were considered to \nbe matters of inappropriate behaviour rather than criminal behaviour at this stage. I \nwas asked to explain the difference, which I did as simply as possible and spoke, in \nthe main, about boundary violation issues and the need for anyone in pastoral \nministry to be aware of the need to keep boundaries in place and not become \npersonally involved with those to whom they minister. I commented on the fact that \npriests are always provided with on going pastoral support when allegations are \nmade and that as far as possible, and in fairness to all concerned, investigations are \nundertaken quickly. I made the point that in Fr Paul's case he went on sick leave \nprior to the actual complaint being made and this affected the manner in which it \nwas being handled. \nAt this point, one of the parishioners, who had been approached by Fr Paul, told the \ngroup what Fr Paul had admitted to in terms of the allegations. The person was \nclearly as shocked and distressed as Paula had been. The parishioner said that Fr \nPaul had sworn him to secrecy and said that if it ever got out he (Fr Paul) would be \nin terrible trouble. Paula then told the group that she had also been approached by \nFr Paul with the same list of allegations and request for a personal reference. This \ntook some time to deal with as most of those gathered were shocked at what had \nbeen said and obviously had to rethink their position. There was no suggestion that \neither Paula or the other parishioner was making this up. I was then asked if there \nwas any way I could ensure that Fr Paul did not contact anyone else in the parish. I \nundertook to speak to the Vicar General about this, which I have done. \nAs you are probably aware Peter, I went to see the Vicar General on the morning \nfollowing the meeting. I felt certain that Fr Paul would receive a version of the \nmeeting and wanted to ensure that Monsignor Tomlinson received an accurate \npicture of what had occurred. I have spoken to him again today as Fr Paul has \nwritten to him about the meeting, among other things. I believe he was going to send \nyou a copy of his reply to Fr Paul. \nI appreciate the opportunity to comment on the statements attributed to me and I \napologize for taking such a long way around doing it. I did not make those \nstatements, or anything vaguely resembling them. I was, as always, scrupulously \ncareful about what I said. In particular, at this meeting, I was even more so, knowing \nas I did from the commencement of the meeting, that there was at least one person \nin the room who had informed Fr Paul that the meeting was to take place and would \nbe certain to report back. \nI am happy to discuss this further with you if required. I am very concerned for the \nwellbeing of a number of the parishioners of Healesville given Fr Paul's apparent \nlack of any sense of appropriate boundaries. \n9/03/2007 \nCTJH.222.01006.0081_R\nMessage \nRegards, \nMaria \nMaria Kirkwood \nAssistant Director \nReligious Education and Pastoral Care \nJames Goold House \n228 Victoria Parade \nEast Melbourne 3002 \n(03) 9267 0221 \n9/03/2007 \nPage 3 of3 \nCTJH.222.01006.0082_R",
+    "text_excerpt": "Message Page 1 of 3 \ncwoodj Maria \nFrom: Kirkwood , Maria \nSent: Friday, 2 March 2007 8:20 PM \nTo: 'pjocallaghan@vicbar.com.au' \nSubject: Healesville \nDear Peter, \nI attended 2 meetings in Healesville in recent times. The first was on February 13, in \nthe presbytery, attended by the parish Priest Fr Stephen, the principal of the school, \nBrett Collison, the parish secretary Paula (whose surname I have never known!) and \n2 women from the Care Group, Marie Campitelli and Marie Jephcott. The purpose of \nthat meeting was to try to assist the PP and some key parish personnel in dealing \nwith what they described as a campaign of rumour and innuendo againstlBT J I \nISiJmand her family to the point of exclusion of the family from any on going parish \nsupport. Rumours were apparently rife, some of them seemingly being spread via Fr \nPaul Pavlou's supporters. \nIt was agreed at that meeting that Fr Stephen would invite those parishioners, \nknown to have been spreading the rumours, to a meeting at the parish centre on \nWednesday evening, February 21 , at which matters relating to the manner in which \nthe Archdiocese deals with complaints about priests, as per the Archdiocesan \nprotocol, would be discussed. The aim of this was to ensure parishioners had \naccurate information about the way in which the issues relating to Fr Paul were \nbeing treated. The meeting was by invitation I only asl it was clearly known who the \nparishioners were who were speaking about BT J and IBTK I and their role in Fr \nPaul's departure. \nJust prior to the meeting commencing, Paula, the secretary, took me aside to tell me \nthat Fr Paul had contacted her, told her of the allegations he was facing (in detail), \nadmitted to them and asked her to write him a reference that he could use to show \nthat he was under extreme stress at the time that these things occurred. Paula was \nshocked and distressed. She said she believed that other parishioners had also \nbeen approached this way and that most of them would be at the meeting. \nThe meeting was attended by approximately 15 people as well as those who had \nattended at the presbytery the previous week. Just as the meeting commenced, I \nwas informed that Fr Paul's sister was outside and wanted to attend the meeting . I \nasked Fr Stephen if she was a parishioner and if he had invited her to attend. He \nsaid she wasn't and he hadn't so I said to tell her that she was not able to attend but \nthat I would be able to see her at the end of the meeting if she wanted to wait. I \nbelieve she then rang Fr Paul and eventually left. \nDuring the meeting, which lasted for about an hour and a half, I explained to the \ngroup the Archdiocesan protocol, outlining the role of the Independent \nCommissioner Carelink and the Compensation Panel. I was asked a range of \nquestions about this, including how much victims were likely to get. My response to \nthis was that it depended on a number of variables, including the actual nature of the \nclaim and that there had been a range of different amounts paid out over the past 10 \nyears. I also said that the maximum amount anyone could receive was $55,000 and \n9/0312007 \nCTJH.222.01006.0080_R\nMessag Page 2 of3 \nthat confidentiality was maintained throughout the process, including how much any \none person received. The matter of money was not discussed in relation to lBT J I \nIm A couple of people expressed the opinion that if there was money to be had \nsne would try to get it. No other comment was made by me, or anyone else in \nrelation to compensation. \nI was asked a number of questions about how long the process took, whether or not \nparishioners were ever told of the outcome of investigations by the Independent \nCommissioner and if there was a separate process for criminal behaviour as \nopposed to inappropriate behaviour. I was also asked if the police were involved in \nany investigation of Fr Paul , to which I answered that the issues were considered to \nbe matters of inappropriate behaviour rather than criminal behaviour at this stage. I \nwas asked to explain the difference, which I did as simply as possible and spoke, in \nthe main, about boundary violation issues and the need for anyone in pastoral \nministry to be aware of the need to keep boundaries in place and not become \npersonally involved with those to whom they minister. I commented on the fact that \npriests are always provided with on going pastoral support when allegations are \nmade and that as far as possible, and in fairness to all concerned, investigations are \nundertaken quickly. I made the point that in Fr Paul's case he went on sick leave \nprior to the actual complaint being made and this affected the manner in which it \nwas being handled. \nAt this point, one of the parishioners, who had been approached by Fr Paul, told the \ngroup what Fr Paul had admitted to in terms of the allegations. The person was \nclearly as shocked and distressed as Paula had been. The parishioner said that Fr \nPaul had sworn him to secrecy and said that if it ever got out he (Fr Paul) would be \nin terrible trouble. Paula then told the group that she had also been approached by \nFr Paul with the same list of allegations and request for a personal reference. This \ntook some time to deal with as most of those gathered were shocked at what had \nbeen said and obviously had to rethink their position. There was no suggestion that \neither Paula or the other parishioner was making this up. I was then asked if there \nwas any way I could ensure that Fr Paul did not contact anyone else in the parish. I \nundertook to speak to the Vicar General about this, which I have done. \nAs you are probably aware Peter, I went to see the Vicar General on the morning \nfollowing the meeting. I felt certain that Fr Paul would receive a version of the \nmeeting and wanted to ensure that Monsignor Tomlinson received an accurate \npicture of what had occurred. I have spoken to him again today as Fr Paul has \nwritten to him about the meeting, among other things. I believe he was going to send \nyou a copy of his reply to Fr Paul. \nI appreciate the opportunity to comment on the statements attributed to me and I \napologize for taking such a long way around doing it. I did not make those \nstatements, or anything vaguely resembling them. I was, as always, scrupulously \ncareful about what I said. In particular, at this meeting, I was even more so, knowing \nas I did from the commencement of the meeting, that there was at least one person \nin the room who had informed Fr Paul that the meeting was to take place and would \nbe certain to report back. \nI am happy to discuss this further with you if required. I am very concerned for the \nwellbeing of a number of the parishioners of Healesville given Fr Paul's apparent \nlack of any sense of appropriate boundaries. \n9/03/2007 \nCTJH.222.01006.0081_R\nMessage \nRegards, \nMaria \nMaria Kirkwood \nAssistant Director \nReligious Education and Pastoral Care \nJames Goold House \n228 Victoria Parade \nEast Melbourne 3002 \n(03) 9267 0221 \n9/03/2007 \nPage 3 of3 \nCTJH.222.01006.0082_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01006.0080_R",
+        "CTJH.222.01006.0081_R",
+        "CTJH.222.01006.0082_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01006.0080_R",
+        "CTJH.222.01006.0081_R",
+        "CTJH.222.01006.0082_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "2 March 2007",
+        "9/03/2007"
+      ],
+      "bates_or_control": [
+        "reference that",
+        "reference. This"
+      ],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "9/03/2007"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Message Page 1 of 3 cwoodj Maria"
+    ]
+  },
+  "analysis_fingerprint": "da409e38a9620b2937d1e32705628d6a369ed1b936117845019d84d92d16caed",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\26\\2675ffedfafc85e57624bc6ef026786ea770230bbf29652aa75c2f5ea4e46650.v001.json"
+}

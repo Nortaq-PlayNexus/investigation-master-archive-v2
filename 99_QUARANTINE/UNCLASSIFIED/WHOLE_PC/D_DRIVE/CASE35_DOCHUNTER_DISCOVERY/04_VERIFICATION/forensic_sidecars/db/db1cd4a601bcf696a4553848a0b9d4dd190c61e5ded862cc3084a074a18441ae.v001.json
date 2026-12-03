@@ -1,0 +1,243 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155008.9977717,
+  "sha256": "db1cd4a601bcf696a4553848a0b9d4dd190c61e5ded862cc3084a074a18441ae",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06064.0102_R.pdf",
+    "name": "CTJH.221.06064.0102_R.pdf",
+    "size": 1360809,
+    "mtime": 1795423702.876186,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06064.0102_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06064.0102_R.pdf",
+      "retrieved_at": "2026-12-01T19:56:48Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06064.0102_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06064.0102_R",
+      "CTJH.221.06064.0103_R",
+      "CTJH.221.06064.0104_R",
+      "CTJH.221.06064.0105_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06064.0102_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06064.0102_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1360809,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "^Ð'²\u0005HëC¨&â\u0003ÊÅ\fE",
+      ";\u000fÃ\u000b¸±¤G‹Ré‰Ww›°"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151124164514+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151124164514+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "4:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T05:45:14",
+      "xmp_modify_date": "2015-11-24T05:45:14",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T05:45:14",
+      "xmpmm_document_id": "uuid:089ce7a2-bf46-47f7-abce-8453b0d517f6",
+      "xmpmm_instance_id": "uuid:f99e083b-b943-477e-a358-93aa84ebece2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 286,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1183,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1904,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 626.92,
+            "top": 868.36,
+            "width": 639.92,
+            "height": 881.36
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 626.92,
+            "top": 868.36,
+            "width": 639.92,
+            "height": 881.36
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 508,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6511178bdb23bf24a4f803b154b8d6557f41264943657e8363271ac300b9761e",
+    "text_chars": 3884,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\db\\db1cd4a601bcf696a4553848a0b9d4dd190c61e5ded862cc3084a074a18441ae.v001.txt",
+    "text": ".. \n( \n( \n<..) \nTHE MOST REVEREND \nDR GEORGE PELL, DD \nDEED OF RELEASE \nCORRS CHAMBERS WESTGARTH \nBourke Place \n600 Bourke Street \nMELBOURNE VIC 3000 \nAUSTRALIA \nTelephone (03) 9672 3000 \nFacsimile (03) 9602 5544 \nDX 336 1\\tlELBOURNE \nRef: Richard Leder \nM/238978 \nCTJH.221.06064.0102_R\n( \n( \nl u \nI \nTHIS DEED OF RELEASE is made on 1998. \n'\nBTU \nBETWEEN . \nREDACTED Ashburton, Vic, 3147 \n(the \"Applicant\") \nAND THE MOST REVEREND DR GEORGE PELL, DD \nof 228 Victoria Parade, East Melbourne, Vic, 3002 \n(\"Archbishop Peil\") \nRECITALS \nA Archbishop Pell is the Archbishop for the time being of the Catholic Archdiocese of \nMelbourne. \nB In October 1996, Archbishop Pell: \n(a) appointed Peter O'Callaghan QC (the \"Commissioner\") as an Independent \nCommissioner to enquire into allegations of sexuaJ abuse by priests, religious and \nJay people who are or were under the control of the Archbishop of Melbourne; \n(b) established Carelink, a counselling and professionaJ support service for the victims \nof sexual abuse by priests, religious and lay people who are or were under the \ncontrol of the Archbishop of Melbourne; and \n(c) established a Compensation Panel (the \"Panel\") to provide recommendations, \nbinding on Archbishop Pell, to make ex gratia compensation payments to persons \nwho the Commissioner had found to be victims of sexual abuse. \nC The Commissioner has found that the Applicant was the victim of sexual abuse (the \n\"Abuse\"); \nM/145819 \nCTJH.221.06064.0103_R\n( \n( \n(J \n- 2 -\nD The Applicant has made an application to the Panel for ex gratia compensation in respect of \nthe Abuse. \nE The Panel has recommended to Archbishop Pell that he make an ex gratia payment to the \nApplicant in respect of the Abuse. Archbishop Pell has accepted that recommendation and \nhas made an offer to the Applicant, which the Applicant proposes to accept. \nIT IS AGREED \n2 \nArchbishop Pell will cause a payment to be made to the Applicant in the sum of $30,000.00 \n(the \"Payment\"). \nSubject to paragraph 6, the Payment is accepted m full and final settlement of the \nApplicant's claims in respect of the Abuse. \n3 For the avoidance of doubt, the Applicant and Archbishop Pell agree to bear their own legal \nand other costs of and incidental to the application to the Panel. \n4 In consideration of the matters aforesaid, and subject to paragraph 6, the Applicant hereby \nreleases and forever discharges Archbishop Pell, any person who has in the past been the \nArchbishop of the Catholic Archdiocese of Melbourne and any person who may in the \nfuture be the Archbishop of the Catholic Archdiocese of Melbourne from all actions, claims, \ndemands, causes of action and costs howsoever arising or of whatsoever nature arising out \nof, connected with or in relation to the Abuse. \n5 In consideration of the matters aforesaid, the Applicant agrees and warrants that subject to \nparagraph 6 he will bring no action and make no claim for damages or compensation \nhowsoever arising or of whatsoever nature arising out of or connected with the Abuse. \n6 This deed does not affect any entitlement that the Applicant may have to the services of or \nto services supplied through Carelink, nor does it oblige Archbishop Pell or any person who \nmay in the future be the Archbishop of the Catholic Archdiocese of Melbourne to cause any \nsuch services to be supplied. \nMl146619 \nCTJH.221.06064.0104_R\nI \nI· \nI \nI \nI \nI \nI \nI < \nI \nI \nI \nI \nI (_ \n•' \nI l\"-,.,i \nI \nI \nI \nI \nI \nI \nI \n7 \n- 3 -\nThis deed may be pleaded by Archbishop Pell and by any person who is or becomes the \nArchbishop of the Catholic Archdiocese of Melbourne in bar to any action, claim or demand \nnow or hereafter commenced or made by any person arising out of or connected with the \nabuse. \nTHIS DOCUMENT IS EXECUTED AS A DEED \nSIGNED SEALED AND DELIVERED ) \nby ) .. . \n) \nWitness \nName of Witness (print) \nM/146619 \nCTJH.221.06064.0105_R",
+    "text_excerpt": ".. \n( \n( \n<..) \nTHE MOST REVEREND \nDR GEORGE PELL, DD \nDEED OF RELEASE \nCORRS CHAMBERS WESTGARTH \nBourke Place \n600 Bourke Street \nMELBOURNE VIC 3000 \nAUSTRALIA \nTelephone (03) 9672 3000 \nFacsimile (03) 9602 5544 \nDX 336 1\\tlELBOURNE \nRef: Richard Leder \nM/238978 \nCTJH.221.06064.0102_R\n( \n( \nl u \nI \nTHIS DEED OF RELEASE is made on 1998. \n'\nBTU \nBETWEEN . \nREDACTED Ashburton, Vic, 3147 \n(the \"Applicant\") \nAND THE MOST REVEREND DR GEORGE PELL, DD \nof 228 Victoria Parade, East Melbourne, Vic, 3002 \n(\"Archbishop Peil\") \nRECITALS \nA Archbishop Pell is the Archbishop for the time being of the Catholic Archdiocese of \nMelbourne. \nB In October 1996, Archbishop Pell: \n(a) appointed Peter O'Callaghan QC (the \"Commissioner\") as an Independent \nCommissioner to enquire into allegations of sexuaJ abuse by priests, religious and \nJay people who are or were under the control of the Archbishop of Melbourne; \n(b) established Carelink, a counselling and professionaJ support service for the victims \nof sexual abuse by priests, religious and lay people who are or were under the \ncontrol of the Archbishop of Melbourne; and \n(c) established a Compensation Panel (the \"Panel\") to provide recommendations, \nbinding on Archbishop Pell, to make ex gratia compensation payments to persons \nwho the Commissioner had found to be victims of sexual abuse. \nC The Commissioner has found that the Applicant was the victim of sexual abuse (the \n\"Abuse\"); \nM/145819 \nCTJH.221.06064.0103_R\n( \n( \n(J \n- 2 -\nD The Applicant has made an application to the Panel for ex gratia compensation in respect of \nthe Abuse. \nE The Panel has recommended to Archbishop Pell that he make an ex gratia payment to the \nApplicant in respect of the Abuse. Archbishop Pell has accepted that recommendation and \nhas made an offer to the Applicant, which the Applicant proposes to accept. \nIT IS AGREED \n2 \nArchbishop Pell will cause a payment to be made to the Applicant in the sum of $30,000.00 \n(the \"Payment\"). \nSubject to paragraph 6, the Payment is accepted m full and final settlement of the \nApplicant's claims in respect of the Abuse. \n3 For the avoidance of doubt, the Applicant and Archbishop Pell agree to bear their own legal \nand other costs of and incidental to the application to the Panel. \n4 In consideration of the matters aforesaid, and subject to paragraph 6, the Applicant hereby \nreleases and forever discharges Archbishop Pell, any person who has in the past been the \nArchbishop of the Catholic Archdiocese of Melbourne and any person who may in the \nfuture be the Archbishop of the Catholic Archdiocese of Melbourne from all actions, claims, \ndemands, causes of action and costs howsoever arising or of whatsoever nature arising out \nof, connected with or in relation to the Abuse. \n5 In consideration of the matters aforesaid, the Applicant agrees and warrants that subject to \nparagraph 6 he will bring no action and make no claim for damages or compensation \nhowsoever arising or of whatsoever nature arising out of or connected with the Abuse. \n6 This deed does not affect any entitlement that the Applicant may have to the services of or \nto services supplied through Carelink, nor does it oblige Archbishop Pell or any person who \nmay in the future be the Archbishop of the Catholic Archdiocese of Melbourne to cause any \nsuch services to be supplied. \nMl146619 \nCTJH.221.06064.0104_R\nI \nI· \nI \nI \nI \nI \nI \nI < \nI \nI \nI \nI \nI (_ \n•' \nI l\"-,.,i \nI \nI \nI \nI \nI \nI \nI \n7 \n- 3 -\nThis deed may be pleaded by Archbishop Pell and by any person who is or becomes the \nArchbishop of the Catholic Archdiocese of Melbourne in bar to any action, claim or demand \nnow or hereafter commenced or made by any person arising out of or connected with the \nabuse. \nTHIS DOCUMENT IS EXECUTED AS A DEED \nSIGNED SEALED AND DELIVERED ) \nby ) .. . \n) \nWitness \nName of Witness (print) \nM/146619 \nCTJH.221.06064.0105_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06064.0102_R",
+        "CTJH.221.06064.0103_R",
+        "CTJH.221.06064.0104_R",
+        "CTJH.221.06064.0105_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06064.0102_R",
+        "CTJH.221.06064.0103_R",
+        "CTJH.221.06064.0104_R",
+        "CTJH.221.06064.0105_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "Ref: Richard",
+        "DOCUMENT"
+      ],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Archbishop of Melbourne",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "("
+    ]
+  },
+  "analysis_fingerprint": "666840cb3b00c0cf1be14f59be3a23a86fd2a041c4a6c83315e2398096762f40",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\db\\db1cd4a601bcf696a4553848a0b9d4dd190c61e5ded862cc3084a074a18441ae.v001.json"
+}

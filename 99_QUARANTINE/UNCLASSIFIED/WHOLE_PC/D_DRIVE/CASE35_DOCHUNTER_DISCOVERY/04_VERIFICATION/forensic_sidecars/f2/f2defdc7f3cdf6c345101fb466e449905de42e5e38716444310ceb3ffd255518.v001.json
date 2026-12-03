@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155391.6118858,
+  "sha256": "f2defdc7f3cdf6c345101fb466e449905de42e5e38716444310ceb3ffd255518",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0016.pdf",
+    "name": "CTJH.221.10005.0016.pdf",
+    "size": 534208,
+    "mtime": 1795423750.9482784,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0016.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0016.pdf",
+      "retrieved_at": "2026-12-01T20:03:11Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0016.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10005.0016",
+      "CTJH.221.10005.0017",
+      "CTJH.221.10005.0018",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0016.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0016.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 534208,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "'h2hk.ëD¨z\r_êa\"–",
+      "ýyz}dð3Bœ#ﬂ6˛zeú"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155452+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155452+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:52",
+      "xmp_modify_date": "2015-11-10T04:54:52",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:52",
+      "xmpmm_document_id": "uuid:374f3ae2-84d2-4de6-8182-d5c80e71e6cd",
+      "xmpmm_instance_id": "uuid:025662a0-daef-425c-8c4a-ddae65fbaffe",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1075,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1372,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 745,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d17f372156debded66eb9caaa52f5ec971c1010f7f70beb7996017d3bbbb04b8",
+    "text_chars": 3194,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f2\\f2defdc7f3cdf6c345101fb466e449905de42e5e38716444310ceb3ffd255518.v001.txt",
+    "text": "CTJH.221.10005.0016\nn \n( \n( \n-\nMinutes of Meeting of Diocesan Consultors \nheld at St. Patrick's Cathedral Presbytery \non Tuesday, December 31, 1968 \nPRESENT: His Grace Archbishop Knox \nHis Lordship Bishop Moran \nRt. Rev. Mgr. L. M. Clarke \nRt. Rev. Mgr. T. Power \nRt. Rev. Mgr. v. Willis \nRt. Rev. Mgr. A. J. Martin \nRt. Rev. Mg:r • E. L. Fennessy \nRt. Rev. Mgr. J. Murray \nApology: His Lordship Bishop Cullinane. \nTribute was paid to the late Rt. Rev• Mgr. F. McGuire, \n(Diocesan Consultor), whose death occurred since the \nlast meeting. \nThe minutes of the previous meeting were read and con­\nfirmed. \nCorrespondence was read and received. \nThe following appointments were confirmed: \nAssistant Priest \nRev. J. Petrauskas in the Parisb of Altona North \n(effective from November 23, 1968) \nlch-,,... .;/~,µ,._.._..:f.o ,&, Clj.K~ \nPriests to serve in the Missions of Berfjtl-irsi~e4;e, Venezuela, \nand Bereina, Papua: \na. ~ - Rev. v. Arthur, P.P. (Leader) \nv~er{'.£.<-, • Rev. A. Grenville \nRev. M. Shadbolt \nBereina - Rev. J. Turner (Leader) \nRev. c. Blake \nRev. M. Adams. \nCTJH.221.10005.0017\nf The following appointments were made: \nDIOCESAN CONSULTORS \nRt. Rev. Mgr. D. 0 1 Callaghan, P.P. \nRev. J. A. Kelly, P.P • . \nRev. E. Perkins, Dip.Soo.Stud. \nPASTOR EMERITUS \nFerntree G.llly Rev. T. F. Flynn \nPARISH PRIESTS \nKyneton Rev. M. O'Sullivan \n(and Dean of \nAscot Vale \nWerribee \nEltham \nKyneton Deanery) \nFern tree Qi l ly \nCoburg East \nFrankston East \n· {new Parish) \nWarburton \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev, \nJ. \nD. \nP. \nJ . \nN. \nw. \nR. \nO'Shea \nCameron \nCreed \nHayes \nStafford \nWalsh \nPickering \nADMilHSTRATORS \nMalvern East \nBrighton \nParl<.vi lle \nAlbion (new Parish) \nRev, F, Doolan \nRev. T. O'Keeffe \nRev. L. Pascoe \nRev, J. Abela \nASSISTANT PRIESTS \nSt, Patrick's Cathedral \nSouth Melbourne \nAscot Vale \nBacchus Marsh \nBalwyn North \nBentleigh \nBlackburn \nBox Hill \nBroad.meadows \nBrunswick East \nBrunswick west \nBurwood \nCamberwell South \nChelsea \nCo burg \nCoburg East \nDandenong North \nDeepdene \nGee long \nGeelong East \nGee long North \nGlen Iris \nRev. D. Hart \nRev. R. Nink \nRev, N. Fasciale \nRev. F. McLaughlin \nRev. P. Gurry \nRev. J. Van Suylen \nB. Brophy Rev. \nRev. \nR'ev, \nRev. \nRev. \nRev, \nRev. \nRev. \nRev. \nRev. \nRev. \nRev, D. \nRev. M. \nRev. N. \nRev. M. \nRev. H. \nN. Oliver \nA. Eames \nK. Kinna \nM. Grabau \nB. 0 1 Dea \nG. Handley \nT. Ogge \nM. Morgan \nL. Dimech \nP. Carrucan \nWhite \nRichardson \nMc Kie \nNolan \nDeakin \nCTJH.221.10005.0018\n. 3. \nASSISTANT PRIESTS (Contd .) \nHampton East \nKew \nKyneton \nMaidstone \nManifold \nMansfield \nMount Waverley \nMurrumbeena \nReservoir East \nRingwood \nSt. Kilda East \nSt. Kilda West \nSandringham \nThornbury East \nwerribee \nResident Chaplain, \nRepatriation General Hospital, \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nF. G.lerin \nK. Nicholson \nv. Corbett \nJ. Dargan \nM. Casey \nJ. Mccrory \nP. Searson \nJ. Quillinan \nP. Dalton \nv. Noone \nP. Connors \nB. Broderick \nE. Smith \nG. Baron \nP. Wintle \nHeidelberg Rev. P. Tosh \nTo reside at St. Columba•s \nPresbytery, Elwood \nTo reside at St. Raphael's \nPresbytery, West Preston -\nCONFIRMED: \n~ I 3 /1969. -\nRev. F. Murphy \nRev. J. Murphy. ",
+    "text_excerpt": "CTJH.221.10005.0016\nn \n( \n( \n-\nMinutes of Meeting of Diocesan Consultors \nheld at St. Patrick's Cathedral Presbytery \non Tuesday, December 31, 1968 \nPRESENT: His Grace Archbishop Knox \nHis Lordship Bishop Moran \nRt. Rev. Mgr. L. M. Clarke \nRt. Rev. Mgr. T. Power \nRt. Rev. Mgr. v. Willis \nRt. Rev. Mgr. A. J. Martin \nRt. Rev. Mg:r • E. L. Fennessy \nRt. Rev. Mgr. J. Murray \nApology: His Lordship Bishop Cullinane. \nTribute was paid to the late Rt. Rev• Mgr. F. McGuire, \n(Diocesan Consultor), whose death occurred since the \nlast meeting. \nThe minutes of the previous meeting were read and con­\nfirmed. \nCorrespondence was read and received. \nThe following appointments were confirmed: \nAssistant Priest \nRev. J. Petrauskas in the Parisb of Altona North \n(effective from November 23, 1968) \nlch-,,... .;/~,µ,._.._..:f.o ,&, Clj.K~ \nPriests to serve in the Missions of Berfjtl-irsi~e4;e, Venezuela, \nand Bereina, Papua: \na. ~ - Rev. v. Arthur, P.P. (Leader) \nv~er{'.£.<-, • Rev. A. Grenville \nRev. M. Shadbolt \nBereina - Rev. J. Turner (Leader) \nRev. c. Blake \nRev. M. Adams. \nCTJH.221.10005.0017\nf The following appointments were made: \nDIOCESAN CONSULTORS \nRt. Rev. Mgr. D. 0 1 Callaghan, P.P. \nRev. J. A. Kelly, P.P • . \nRev. E. Perkins, Dip.Soo.Stud. \nPASTOR EMERITUS \nFerntree G.llly Rev. T. F. Flynn \nPARISH PRIESTS \nKyneton Rev. M. O'Sullivan \n(and Dean of \nAscot Vale \nWerribee \nEltham \nKyneton Deanery) \nFern tree Qi l ly \nCoburg East \nFrankston East \n· {new Parish) \nWarburton \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev, \nJ. \nD. \nP. \nJ . \nN. \nw. \nR. \nO'Shea \nCameron \nCreed \nHayes \nStafford \nWalsh \nPickering \nADMilHSTRATORS \nMalvern East \nBrighton \nParl<.vi lle \nAlbion (new Parish) \nRev, F, Doolan \nRev. T. O'Keeffe \nRev. L. Pascoe \nRev, J. Abela \nASSISTANT PRIESTS \nSt, Patrick's Cathedral \nSouth Melbourne \nAscot Vale \nBacchus Marsh \nBalwyn North \nBentleigh \nBlackburn \nBox Hill \nBroad.meadows \nBrunswick East \nBrunswick west \nBurwood \nCamberwell South \nChelsea \nCo burg \nCoburg East \nDandenong North \nDeepdene \nGee long \nGeelong East \nGee long North \nGlen Iris \nRev. D. Hart \nRev. R. Nink \nRev, N. Fasciale \nRev. F. McLaughlin \nRev. P. Gurry \nRev. J. Van Suylen \nB. Brophy Rev. \nRev. \nR'ev, \nRev. \nRev. \nRev, \nRev. \nRev. \nRev. \nRev. \nRev. \nRev, D. \nRev. M. \nRev. N. \nRev. M. \nRev. H. \nN. Oliver \nA. Eames \nK. Kinna \nM. Grabau \nB. 0 1 Dea \nG. Handley \nT. Ogge \nM. Morgan \nL. Dimech \nP. Carrucan \nWhite \nRichardson \nMc Kie \nNolan \nDeakin \nCTJH.221.10005.0018\n. 3. \nASSISTANT PRIESTS (Contd .) \nHampton East \nKew \nKyneton \nMaidstone \nManifold \nMansfield \nMount Waverley \nMurrumbeena \nReservoir East \nRingwood \nSt. Kilda East \nSt. Kilda West \nSandringham \nThornbury East \nwerribee \nResident Chaplain, \nRepatriation General Hospital, \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nF. G.lerin \nK. Nicholson \nv. Corbett \nJ. Dargan \nM. Casey \nJ. Mccrory \nP. Searson \nJ. Quillinan \nP. Dalton \nv. Noone \nP. Connors \nB. Broderick \nE. Smith \nG. Baron \nP. Wintle \nHeidelberg Rev. P. Tosh \nTo reside at St. Columba•s \nPresbytery, Elwood \nTo reside at St. Raphael's \nPresbytery, West Preston -\nCONFIRMED: \n~ I 3 /1969. -\nRev. F. Murphy \nRev. J. Murphy. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10005.0016",
+        "CTJH.221.10005.0017",
+        "CTJH.221.10005.0018"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10005.0016",
+        "CTJH.221.10005.0017",
+        "CTJH.221.10005.0018"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "December 31, 1968",
+        "November 23, 1968"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Rev",
+        "Ascot Vale",
+        "Coburg East",
+        "Rev. M"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<276832686B2EEB44A87A0D5FEA612285><FD797A7D64F033429C2394361D7A65FA>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10005.0016 n"
+    ]
+  },
+  "analysis_fingerprint": "a061667992e133d4d93a6fcf93e1b25e4eb2e8586d01c0fdd3c640a53f81510d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f2\\f2defdc7f3cdf6c345101fb466e449905de42e5e38716444310ceb3ffd255518.v001.json"
+}

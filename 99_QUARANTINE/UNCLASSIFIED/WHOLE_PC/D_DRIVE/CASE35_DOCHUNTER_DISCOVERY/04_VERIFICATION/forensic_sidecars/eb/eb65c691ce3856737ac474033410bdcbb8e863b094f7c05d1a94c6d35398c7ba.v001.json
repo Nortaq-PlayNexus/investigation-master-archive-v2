@@ -1,0 +1,181 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151862.207276,
+  "sha256": "eb65c691ce3856737ac474033410bdcbb8e863b094f7c05d1a94c6d35398c7ba",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0115.pdf",
+    "name": "CTJH.221.06053.0115.pdf",
+    "size": 91686,
+    "mtime": 1795423429.862256,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0115.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0115.pdf",
+      "retrieved_at": "2026-12-01T19:04:22Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0115.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06053.0115",
+      "CTJH.221.06053.0116",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0115.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0115.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 91686,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¢¨7˚ø3Àœén1w*¥-Ú",
+      "š\u0001ﬁ”Ú\u0014ÎEƒ\\ﬁ–BP4Ô"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230258+11'00'",
+      "/ModDate": "D:20150807100312+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0115",
+      "/csft_bates_NumEnd": "0116"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:02:58",
+      "xmp_modify_date": "2015-08-07T00:03:12",
+      "xmp_metadata_date": "2015-08-07T00:03:12",
+      "xmpmm_document_id": "uuid:f3e8bbd2-eb40-4c2a-afc8-b1cc861047a4",
+      "xmpmm_instance_id": "uuid:84354fda-ff61-485f-b904-400987a58fd4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2320,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.8,
+            "top": 840.0,
+            "width": 592.8,
+            "height": 840.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.8,
+            "top": 840.0,
+            "width": 592.8,
+            "height": 840.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1273,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.48,
+            "width": 591.84,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.48,
+            "width": 591.84,
+            "height": 840.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4600237aa3b6fd580daeb54998e84ea841a4ca50e512dfed421e6e3e8be3213d",
+    "text_chars": 3594,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\eb\\eb65c691ce3856737ac474033410bdcbb8e863b094f7c05d1a94c6d35398c7ba.v001.txt",
+    "text": "ENCOMPASS AUSTRALASIA \nEncompass Melbourne \nLocated at 16 Gertrude Street Fitzroy Vic 3065 \nPostal Address: P.O. Box 276 Fitzroy Vic 3065 \nPh: +61 3 9486 0222 Fax: +61 3 9486 0200 \nBishop Denis Hart \nArchdiocese ofMelboume \nPO Box 146 \nEAST MELBOURNE Vic 3002 \nFebruary 24, 1999 \nDear Bishop, \nFather Des Gannon has now completed the 6 month intensive program. This letter reports \non his progress and his current psychological state. \nFather Gannon has made good progress in a number of ways. He has been able to persist \nwith it despite finding it alien to his accustomed or preferred ways of dealing with his \nissues. He has been able to. participate.in thoughtful and thought..,provoking exchanges \nwhich have shown his capacity to think about his actions and relationships with other \npeople. He has also expressed an adamant resolve not to get \"into trouble\" again. . . . \nNevertheless a number of vulnerabilities still exist for Father Gannon. \nFather Gannon's age suggests that he is likely to be less flexible in his capacity to learn \nfrom the program at the rate of progress anticipated for a younger person. Although his \ngains may therefore be a little more modest, his capacity to stick with the task assists him \ngreatly. \nFather Gannon has had difficulty coming to terms with the complexity of his psychic \nstructure. He is able to identify his felt achievements through his years as a priest but stiil \nstruggles to offset these with his sexual behaviours and their consequences for the victims \nand for himself. His capacity to integrate the divergent and negative aspects of his life is \npresently low. \nFurther difficulties are: Father Gannon experiences psychological work as difficult and \naggravating and has defended against it by exhibiting some hostility or avoiding it by a \nself-centred preoccupation; he finds it difficult to comprehend the perspective of another \nperson when there may be some criticism of him however constructive; the lack of a \nproductive role in life is potentially distressing for him since he has been a man whose \nself-esteem has often been based upon his achievement; his sense of ~lienation from the \nChurch makes him vulnerable to dissociate himself from it and therefore potenti~lly \nEncompass Sydney Ph: +61 2 9716 5602 \nA.C.N. 079 854 747 \nCTJH.221.06053.0115\n\nsuffer the effects of the loss of what has been a pillar of his life; he is still unable or \nunwilling to reflect upon the experience of his victims; his own reluctance to reflect on \nhis actions make him too uncritical of associates who might offend and implicate him by \nassociation. \nThe recommendations are that Father Gannon continue his individual psychotherapy \ntwice weekly and attend one session of group psychotherapy a week, to be reviewed in 6 \nmonths. Any meaningful involvement with the Church is likely to enhance Father \nGannon's self-esteem, maintain his sense of Church identification and therefore likely to \nhelp him avoid depression. It is also recommended that the supervision/liaison with \nFather Jim Staunton be changed to another suitable person who would be able to have a \ngreater level of involvement with Father Gannon and perhaps oversee a limited role for \nhim within the Church. \nEncompass will begin the group psychotherapy in which it is recommended that Father \nGannon participate on Tuesday 9th March at 9.30am. During this first session a regular \ntime slot will be decided upon. Could you please confirm your approval for Father \nGannon's continuing care? Thank you. \nYours sincerely, \nBen Nisenbaum \nPsychologist \nCTJH.221.06053.0116\n",
+    "text_excerpt": "ENCOMPASS AUSTRALASIA \nEncompass Melbourne \nLocated at 16 Gertrude Street Fitzroy Vic 3065 \nPostal Address: P.O. Box 276 Fitzroy Vic 3065 \nPh: +61 3 9486 0222 Fax: +61 3 9486 0200 \nBishop Denis Hart \nArchdiocese ofMelboume \nPO Box 146 \nEAST MELBOURNE Vic 3002 \nFebruary 24, 1999 \nDear Bishop, \nFather Des Gannon has now completed the 6 month intensive program. This letter reports \non his progress and his current psychological state. \nFather Gannon has made good progress in a number of ways. He has been able to persist \nwith it despite finding it alien to his accustomed or preferred ways of dealing with his \nissues. He has been able to. participate.in thoughtful and thought..,provoking exchanges \nwhich have shown his capacity to think about his actions and relationships with other \npeople. He has also expressed an adamant resolve not to get \"into trouble\" again. . . . \nNevertheless a number of vulnerabilities still exist for Father Gannon. \nFather Gannon's age suggests that he is likely to be less flexible in his capacity to learn \nfrom the program at the rate of progress anticipated for a younger person. Although his \ngains may therefore be a little more modest, his capacity to stick with the task assists him \ngreatly. \nFather Gannon has had difficulty coming to terms with the complexity of his psychic \nstructure. He is able to identify his felt achievements through his years as a priest but stiil \nstruggles to offset these with his sexual behaviours and their consequences for the victims \nand for himself. His capacity to integrate the divergent and negative aspects of his life is \npresently low. \nFurther difficulties are: Father Gannon experiences psychological work as difficult and \naggravating and has defended against it by exhibiting some hostility or avoiding it by a \nself-centred preoccupation; he finds it difficult to comprehend the perspective of another \nperson when there may be some criticism of him however constructive; the lack of a \nproductive role in life is potentially distressing for him since he has been a man whose \nself-esteem has often been based upon his achievement; his sense of ~lienation from the \nChurch makes him vulnerable to dissociate himself from it and therefore potenti~lly \nEncompass Sydney Ph: +61 2 9716 5602 \nA.C.N. 079 854 747 \nCTJH.221.06053.0115\n\nsuffer the effects of the loss of what has been a pillar of his life; he is still unable or \nunwilling to reflect upon the experience of his victims; his own reluctance to reflect on \nhis actions make him too uncritical of associates who might offend and implicate him by \nassociation. \nThe recommendations are that Father Gannon continue his individual psychotherapy \ntwice weekly and attend one session of group psychotherapy a week, to be reviewed in 6 \nmonths. Any meaningful involvement with the Church is likely to enhance Father \nGannon's self-esteem, maintain his sense of Church identification and therefore likely to \nhelp him avoid depression. It is also recommended that the supervision/liaison with \nFather Jim Staunton be changed to another suitable person who would be able to have a \ngreater level of involvement with Father Gannon and perhaps oversee a limited role for \nhim within the Church. \nEncompass will begin the group psychotherapy in which it is recommended that Father \nGannon participate on Tuesday 9th March at 9.30am. During this first session a regular \ntime slot will be decided upon. Could you please confirm your approval for Father \nGannon's continuing care? Thank you. \nYours sincerely, \nBen Nisenbaum \nPsychologist \nCTJH.221.06053.0116\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06053.0115",
+        "CTJH.221.06053.0116"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06053.0115",
+        "CTJH.221.06053.0116"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "February 24, 1999"
+      ],
+      "bates_or_control": [
+        "reflect"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A2A8371EF833C09CE96E31772AA52DDA><9D01938EDA14CE45865C9385425034D4>",
+        "/ID [<A2A8371EF833C09CE96E31772AA52DDA> <9D01938EDA14CE45865C9385425034D4>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "ENCOMPASS AUSTRALASIA Encompass Melbourne"
+    ]
+  },
+  "analysis_fingerprint": "6e60187a93627a18337dc332eca7a32517c2e9ea43e64ed5f90fb9ff61c2e315",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\eb\\eb65c691ce3856737ac474033410bdcbb8e863b094f7c05d1a94c6d35398c7ba.v001.json"
+}

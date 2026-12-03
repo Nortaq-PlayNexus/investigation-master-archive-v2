@@ -1,0 +1,178 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147031.1252022,
+  "sha256": "dcc41a8542ba817970b6e3230e81e0e5dbaecef893da1004665cf668cf7ccfa1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0334.pdf",
+    "name": "CTJH.221.06003.0334.pdf",
+    "size": 29449,
+    "mtime": 1795422194.1763053,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0334.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0334.pdf",
+      "retrieved_at": "2026-12-01T17:43:51Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0334.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0334",
+      "VIC.0026.0002.0334CTJH.221.06003.0334",
+      "CTJH.221.06003.0334",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0334.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0334.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 29449,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "f868787e0fea044fb40073e5aa836f88",
+        "truncated": false
+      },
+      {
+        "hex": "f868787e0fea044fb40073e5aa836f88",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121122094522+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150720211209+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0334",
+      "/csft_bates_NumEnd": "0334"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-21T22:45:22",
+      "xmp_modify_date": "2015-07-20T11:12:09",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-20T11:12:09",
+      "xmpmm_document_id": "uuid:1ac2f83a-f067-4c6e-965e-a905e675a447",
+      "xmpmm_instance_id": "uuid:fea85114-6407-4e36-947a-bda30de134d2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1567,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 572.64,
+            "top": 623.04,
+            "width": 572.64,
+            "height": 623.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 572.64,
+            "top": 623.04,
+            "width": 572.64,
+            "height": 623.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1a992fe0ddc5faae2fe8e49a047c24a44d02e8283a7b8f6411409a25cebcbddb",
+    "text_chars": 1567,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\dc\\dcc41a8542ba817970b6e3230e81e0e5dbaecef893da1004665cf668cf7ccfa1.v001.txt",
+    "text": "COPY\nChurch of Our Lady Immaculate,\nLimehouse,\nThe Presbytery,\n636 Commercial Road,\nLondon, E.14.\n22nd March, 1953.\nHis Grace Archbishop Mannix,\nMelbourne.\nYour Grace,\nI have pleasure in recommending to you Mr. Ronald\nPickering for your Diocese.I have known him on some five years\nduring which time he has been a constant helper to me in my work\nhere.He is a young man whom I appreciate very much for his\nscholarship, interest in church music, and in church subjects\ngenerally..\nHe also has a good knowledge of bookkeeping, holding\nas he does a responsible job with a Banking Firm.\nHe bears anexcellent character and is highly\nrespected by the parishioners here.\nI trust Your Grace is keeping well.\nYours most sincerely,\n(Sgd.)D. JOSEPH IRWIN, P.P.\nCOPY -\nHis Grace Archbishop Mannix, \nMelbourne. \nYour Grace, \nChurch of Our Lady Immaculate, \nLimehouse, \nThe Presbytery, \n636 Commercial Rca d, \nLondon, E.14. \n22nd March, 1953. \nI have pleasure in recommending to you Mr. Ronald \nPickering for your Diocese. I have known him on some five years \nduring which time he has been a constant helper to me in my work \nhere. He is a young man whom I appreciate very much for his \nscholarshlp, interest in church music, and in church subjects \ngenerally •. \nHe also has a good knowledge of bookkeeping, holding \nas he does a responsible job with a Banking Firm. \n,He bears anexcellent character and is highly \nrespected by the parishioners here. \nI trust Your Grace is keeping well. \nYours mosb sincerely, \n(Sgd. ) c. JOSEPH IRWIN, P.P. \nVIC.0026.0002.0334CTJH.221.06003.0334\n",
+    "text_excerpt": "COPY\nChurch of Our Lady Immaculate,\nLimehouse,\nThe Presbytery,\n636 Commercial Road,\nLondon, E.14.\n22nd March, 1953.\nHis Grace Archbishop Mannix,\nMelbourne.\nYour Grace,\nI have pleasure in recommending to you Mr. Ronald\nPickering for your Diocese.I have known him on some five years\nduring which time he has been a constant helper to me in my work\nhere.He is a young man whom I appreciate very much for his\nscholarship, interest in church music, and in church subjects\ngenerally..\nHe also has a good knowledge of bookkeeping, holding\nas he does a responsible job with a Banking Firm.\nHe bears anexcellent character and is highly\nrespected by the parishioners here.\nI trust Your Grace is keeping well.\nYours most sincerely,\n(Sgd.)D. JOSEPH IRWIN, P.P.\nCOPY -\nHis Grace Archbishop Mannix, \nMelbourne. \nYour Grace, \nChurch of Our Lady Immaculate, \nLimehouse, \nThe Presbytery, \n636 Commercial Rca d, \nLondon, E.14. \n22nd March, 1953. \nI have pleasure in recommending to you Mr. Ronald \nPickering for your Diocese. I have known him on some five years \nduring which time he has been a constant helper to me in my work \nhere. He is a young man whom I appreciate very much for his \nscholarshlp, interest in church music, and in church subjects \ngenerally •. \nHe also has a good knowledge of bookkeeping, holding \nas he does a responsible job with a Banking Firm. \n,He bears anexcellent character and is highly \nrespected by the parishioners here. \nI trust Your Grace is keeping well. \nYours mosb sincerely, \n(Sgd. ) c. JOSEPH IRWIN, P.P. \nVIC.0026.0002.0334CTJH.221.06003.0334\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0334"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0334",
+        "VIC.0026.0002.0334CTJH.221.06003.0334"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Church of Our Lady Immaculate",
+        "Limehouse",
+        "The Presbytery",
+        "London, E.14",
+        "22nd March, 1953",
+        "His Grace Archbishop Mannix",
+        "Melbourne",
+        "Your Grace",
+        "I have pleasure in recommending to you Mr. Ronald",
+        "during which time he has been a constant helper to me in my work",
+        "He also has a good knowledge of bookkeeping, holding",
+        "as he does a responsible job with a Banking Firm",
+        "respected by the parishioners here",
+        "I trust Your Grace is keeping well"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<F868787E0FEA044FB40073E5AA836F88><F868787E0FEA044FB40073E5AA836F88>",
+        "/ID [<F868787E0FEA044FB40073E5AA836F88> <F868787E0FEA044FB40073E5AA836F88>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COPY Church of Our Lady Immaculate"
+    ]
+  },
+  "analysis_fingerprint": "414b429142b5230ab64744636e335240e946ec6f0905b09819faaff27292c856",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\dc\\dcc41a8542ba817970b6e3230e81e0e5dbaecef893da1004665cf668cf7ccfa1.v001.json"
+}

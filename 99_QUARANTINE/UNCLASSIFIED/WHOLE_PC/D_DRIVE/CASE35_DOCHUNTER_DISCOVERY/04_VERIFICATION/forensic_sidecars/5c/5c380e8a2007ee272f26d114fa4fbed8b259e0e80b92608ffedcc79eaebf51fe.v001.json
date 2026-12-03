@@ -1,0 +1,268 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153083.924746,
+  "sha256": "5c380e8a2007ee272f26d114fa4fbed8b259e0e80b92608ffedcc79eaebf51fe",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0466.pdf",
+    "name": "CTJH.221.06059.0466.pdf",
+    "size": 214181,
+    "mtime": 1795423531.948342,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0466.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0466.pdf",
+      "retrieved_at": "2026-12-01T19:24:43Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0466.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0466",
+      "CTJH.221.06059.0467",
+      "CTJH.221.06059.0468",
+      "CTJH.221.06059.0469",
+      "CTJH.221.06059.0470",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0466.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0466.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 214181,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "e6c93342d5c24e42872dbbfabce1e9ad",
+        "truncated": false
+      },
+      {
+        "hex": "9e17766ed85b9f4f8499803f41042c4f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716052731+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151002122242+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0466",
+      "/csft_bates_NumEnd": "0470",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T19:27:31",
+      "xmp_modify_date": "2015-10-02T02:22:42",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-10-02T02:22:42",
+      "xmpmm_document_id": "uuid:79f8cacb-6750-486c-835b-763a4da20ce4",
+      "xmpmm_instance_id": "uuid:95762e9d-219e-451c-af35-0cb1ab9f80d9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1532,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1687,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1417,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1339,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 904,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "30409acdff699b481108aba578a08a4108b4107b643a6cbdd305cd00daa2e203",
+    "text_chars": 6883,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5c\\5c380e8a2007ee272f26d114fa4fbed8b259e0e80b92608ffedcc79eaebf51fe.v001.txt",
+    "text": "CTJH.221.06059.0466\nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 1ST OCTOBER, 1992 \nSECTION A \n3. VILLA MARIA SOCIETY \nMr. Exell will prepare a note recommending \napproval for the Villa Maria Society's proposal \nregarding the purchase and sale of pockets of \nland in the south east corridor at Wantirna. \nThe Archbishop thought some of the land might lie \noutside the Archdiocese of Melbourne which may \nhave a number of ramifications. Mr. Exell to \nfollow up. \n4. CATHOLIC HOMES FOR THE ELDERLY \nMr. Exell conveyed Mr. Ray Shepherdson's growing \nconcern over the last 12 months for Catholic \nHomes for the Elderly. Mr. Exell believes that \nthe growth of the organisation and its future in \nthe Archdiocese will depend on possible \nintervention in the near future. It is proposed \nthat the Archbishop respond to Pat Gill's letter \nproposing a professional review of the \norganisation which will make a number of \nrecommendations and suggest possible \nrestructuring. The Archdiocese will consider \noffering financial assistance to enable such \na review to happen. \n5. CATHOLIC BOOKSHOP \nAgreement has been reached on terms and \nconditions between the Archdiocese and the \nBlessed Sacrament Fathers. The proposal will \ngo to the DFC next week. It will be suggested \nthat the arrangement be reviewed regularly and \nthat the Archbishop will appoint the Board of \nManagement. \nLibrary: Mr. Exell will notify the Friends of \nthe Library in writing of the Archdiocese's \ndecision to move the Library to the CPFC \nBrunswick Street premises. \nCTJH.221.06059.0467\n? \nu. DFC EXECUTIVE MEETING WITH FATHER DOYLE -12.11.92 \nThe DFC Executive will meet with Father Doyle \nin November. A working party will look at the \nCEO finances before then. \n7. CORPUS CHRISTI COMMUNITY- GREENVALE \nMr. Exell said that the financial statement was \nOK but the long term possibilities were cause for \nconcern. Also, procedures for capital \nexpenditure and regular maintenance need to be \nput into place. \n8. CATHEDRAL RESTORATION \nThe financial position is under control and the \ncontracts for the internal works are to be let \nsoon. \nThe Archbishop has received a card from Mr. \nFalkinger from Munich suggesting that as the \nwindows are expected to be completed by Easter \n1993, the Cardinal be invited to come to \nMelbourne to \"open\" them. The Vicar General will \nmake discreet inquiries among the local German \nspeaking community. \n9. MINISTER STAPLES AND AGED/DISABLED PERSONS' ACT \nThe Minister's letter makes no concessions, \nalthough it does give a new interpretation of \nthe Act. What is of concern is the attitude of \nthe bureaucrats towards the future directions and \nconditions on government grants. Mr. Exell and \nMr. Barry O'Callaghan will prepare a response for \nthe Archbishop. The Archbishop suggested Mr. \nShaw should be invited to prepare an opinion. \n10. MR N. TONTI-FILIPPINI \nThe conditions of payment to Mr. Tonti-Filippini \nhave been agreed to, although no written \nAgreement has been made. \n11. DIOCESAN HISTORICAL MUSEUM \nThe Archbishop has received an offer from the \nAssociation of Catholic Archivists to provide \nassistance in whatever way might be best \ndetermined. Their offer will be referred to \nto Father Ian Waters. \nCTJH.221.06059.0468\n3 \n12. CATHOLIC FAMILY WELFARE BUREAU -\nREVIEW OF OPERATIONS \nThe CFWB's annual fund raising has elicited \na very poor response. A review of the \nBureau's operations is in progress and \nsubstantial changes will need to be made. \nAlready 14 people have been put off. Process \nwill be closely monitored by the DFC. The \nArchbishop expressed unease about the \ninclusion of Wills and Estates in the \nBureau's projected budgets, and also the \npractices adopted regarding FBT packages. \n13. CHADSTONE LAND AND ACU \nThe accounting procedures adopted for the \nsupposed \"gifted\" properties is still a \nlong way from resolution. Mr. Exell continues \nto seek legal advice. \n14. CROPP FUNDING 1993 \nIt is expected that both CROPP and CPFC will be \nprepared to compromise regarding their projected \nbudgets for 1993. It was agreed that the new \ntasks given to both organisations should not \ninvolve such substantial increases in funding. \n15. ESTATE OF ANNE M. STEED \n16. NATIONAL LITURGICAL MUSIC CONVENTION - Subsidies \nfor priests. \nFather Brian Cosgriff has proposed that the \nnormal one-third/one-third/one-third division \nof costs be applied for priests attending the \nConvention, and some thought be given to \nproviding subsidies or scholarships to pastoral \nassociates, parish musicians, school staffs, \netc. \n1. PROPERTY UPDATE \nSales - East Ringwood. \nThe second property has been sold for \n$90,000. \nCTJH.221.06059.0469\n4 \n· Wat-cle Park. \nBox Hill Council has agreed to accept \nthe independent valuation. \n2. PARISH MATTERS \nCroydon/East Ringwood. \nThe application made to the Council has resulted \nin a permit being granted (4 in favour 3 \nagainst). \nBenedictine Community. \nThe proposed small committee under the \nChairmanship of Bishop O'Connell will go ahead \nto recommend to the Archbishop a resolution of \nthe Sister's request to be a Diocesan \nCongregation. \nEpping. \nThe School has been slower than anticipated in \nproviding the Sisters with short term alternative \naccommodation after they vacate the convent. \nWoodend. \nA new application for a permit to develop the \nschool will be prepared. \nWheelers Hill. \nMonsignor Cudmore reported on his attendance at \na parish meeting on 23rd September. There is a \nvocal body in the parish which believes a new \nchurch is not possible given the numbers of \nfamilies and the close proximity to Mulgrave \nparish. \nSECTION B \n1 . A CERTAIN PP \nThe Archbishop referred to some material which \nhad been provided to Bishop O'Connell by the \nCatholic Education Office. \n2. FATHER LEO COSHAN \nThe Archbishop has received correspondence from \nthe SVD Generlate which opens the way for Father \nCoshan to be incardinated into the Archdiocese. \nIt will be referred to Bishop Connors on his \nreturn. \nCTJH.221.06059.0470\n5 \n3. MILITARY ORDINARIATE STATUTES \nNew Statutes have been prepared and approved \nsubsequent to the decision by Bishop Mayne to \nordain permanent married deacons for the \nMilitary Ordinariate. \n4. SCALABRINIANS AND FILIPPINO CHAPLAINCY \nThe Scalabrinians are offering a Filippino \nchaplain and a religious brother. Monsignor \nDeakin will prepare the Agreement between \nthe Scalabrinians and the Archdiocese. Apparently \nthere will be no need for us to support the \nbrother. \n5. EPISCOPAL ENGAGEMENTS \nM. Cooper, 19/12/1992. Deferred until Bishop \nCanner's return. \nP. Campbell, 21/2/1993. Deferred until Bishop \nPell returns. \nAdult Confirmations at St. Patrick's Cathedral \non Tuesday, 8th December. Father Smith to \ncontact Bishop Perkins. \n6. The definite dates for curia meetings in 1993 will \nbe available at the next meeting. \nNext Curia meeting, Thursday, 15th October, 1992. ",
+    "text_excerpt": "CTJH.221.06059.0466\nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 1ST OCTOBER, 1992 \nSECTION A \n3. VILLA MARIA SOCIETY \nMr. Exell will prepare a note recommending \napproval for the Villa Maria Society's proposal \nregarding the purchase and sale of pockets of \nland in the south east corridor at Wantirna. \nThe Archbishop thought some of the land might lie \noutside the Archdiocese of Melbourne which may \nhave a number of ramifications. Mr. Exell to \nfollow up. \n4. CATHOLIC HOMES FOR THE ELDERLY \nMr. Exell conveyed Mr. Ray Shepherdson's growing \nconcern over the last 12 months for Catholic \nHomes for the Elderly. Mr. Exell believes that \nthe growth of the organisation and its future in \nthe Archdiocese will depend on possible \nintervention in the near future. It is proposed \nthat the Archbishop respond to Pat Gill's letter \nproposing a professional review of the \norganisation which will make a number of \nrecommendations and suggest possible \nrestructuring. The Archdiocese will consider \noffering financial assistance to enable such \na review to happen. \n5. CATHOLIC BOOKSHOP \nAgreement has been reached on terms and \nconditions between the Archdiocese and the \nBlessed Sacrament Fathers. The proposal will \ngo to the DFC next week. It will be suggested \nthat the arrangement be reviewed regularly and \nthat the Archbishop will appoint the Board of \nManagement. \nLibrary: Mr. Exell will notify the Friends of \nthe Library in writing of the Archdiocese's \ndecision to move the Library to the CPFC \nBrunswick Street premises. \nCTJH.221.06059.0467\n? \nu. DFC EXECUTIVE MEETING WITH FATHER DOYLE -12.11.92 \nThe DFC Executive will meet with Father Doyle \nin November. A working party will look at the \nCEO finances before then. \n7. CORPUS CHRISTI COMMUNITY- GREENVALE \nMr. Exell said that the financial statement was \nOK but the long term possibilities were cause for \nconcern. Also, procedures for capital \nexpenditure and regular maintenance need to be \nput into place. \n8. CATHEDRAL RESTORATION \nThe financial position is under control and the \ncontracts for the internal works are to be let \nsoon. \nThe Archbishop has received a card from Mr. \nFalkinger from Munich suggesting that as the \nwindows are expected to be completed by Easter \n1993, the Cardinal be invited to come to \nMelbourne to \"open\" them. The Vicar General will \nmake discreet inquiries among the local German \nspeaking community. \n9. MINISTER STAPLES AND AGED/DISABLED PERSONS' ACT \nThe Minister's letter makes no concessions, \nalthough it does give a new interpretation of \nthe Act. What is of concern is the attitude of \nthe bureaucrats towards the future directions and \nconditions on government grants. Mr. Exell and \nMr. Barry O'Callaghan will prepare a response for \nthe Archbishop. The Archbishop suggested Mr. \nShaw should be invited to prepare an opinion. \n10. MR N. TONTI-FILIPPINI \nThe conditions of payment to Mr. Tonti-Filippini \nhave been agreed to, although no written \nAgreement has been made. \n11. DIOCESAN HISTORICAL MUSEUM \nThe Archbishop has received an offer from the \nAssociation of Catholic Archivists to provide \nassistance in whatever way might be best \ndetermined. Their offer will be referred to \nto Father Ian Waters. \nCTJH.221.06059.0468\n3 \n12. CATHOLIC FAMILY WELFARE BUREAU -\nREVIEW OF OPERATIONS \nThe CFWB's annual fund raising has elicited \na very poor response. A review of the \nBureau's operations is in progress and \nsubstantial changes will need to be made. \nAlready 14 people have been put off. Process \nwill be closely monitored by the DFC. The \nArchbishop expressed unease about the \ninclusion of Wills and Estates in the \nBureau's projected budgets, and also the \npractices adopted regarding FBT packages. \n13. CHADSTONE LAND AND ACU \nThe accounting procedures adopted for the \nsupposed \"gifted\" properties is still a \nlong way from resolution. Mr. Exell continues \nto seek legal advice. \n14. CROPP FUNDING 1993 \nIt is expected that both CROPP and CPFC will be \nprepared to compromise regarding their projected \nbudgets for 1993. It was agreed that the new \ntasks given to both organisations should not \ninvolve such substantial increases in funding. \n15. ESTATE OF ANNE M. STEED \n16. NATIONAL LITURGICAL MUSIC CONVENTION - Subsidies \nfor priests. \nFather Brian Cosgriff has proposed that the \nnormal one-third/one-third/one-third division \nof costs be applied for priests attending the \nConvention, and some thought be given to \nproviding subsidies or scholarships to pastoral \nassociates, parish musicians, school staffs, \netc. \n1. PROPERTY UPDATE \nSales - East Ringwood. \nThe second property has been sold for \n$90,000. \nCTJH.221.06059.0469\n4 \n· Wat-cle Park. \nBox Hill Council has agreed to accept \nthe independent valuation. \n2. PARISH MATTERS \nCroydon/East Ringwood. \nThe application made to the Council has resulted \nin a permit being granted (4 in favour 3 \nagainst). \nBenedictine Community. \nThe proposed small committee under the \nChairmanship of Bishop O'Connell will go ahead \nto recommend to the Archbishop a resolution of \nthe Sister's request to be a Diocesan \nCongregation. \nEpping. \nThe School has been slower than anticipated in \nproviding the Sisters with short term alternative \naccommodation after they vacate the convent. \nWoodend. \nA new application for a permit to develop the \nschool will be prepared. \nWheelers Hill. \nMonsignor Cudmore reported on his attendance at \na parish meeting on 23rd September. There is a \nvocal body in the parish which believes a new \nchurch is not possible given the numbers of \nfamilies and the close proximity to Mulgrave \nparish. \nSECTION B \n1 . A CERTAIN PP \nThe Archbishop referred to some material which \nhad been provided to Bishop O'Connell by the \nCatholic Education Office. \n2. FATHER LEO COSHAN \nThe Archbishop has received correspondence from \nthe SVD Generlate which opens the way for Father \nCoshan to be incardinated into the Archdiocese. \nIt will be referred to Bishop Connors on his \nreturn. \nCTJH.221.06059.0470\n5 \n3. MILITARY ORDINARIATE STATUTES \nNew Statutes have been prepared and approved \nsubsequent to the decision by Bishop Mayne to \nordain permanent married deacons for the \nMilitary Ordinariate. \n4. SCALABRINIANS AND FILIPPINO CHAPLAINCY \nThe Scalabrinians are offering a Filippino \nchaplain and a religious brother. Monsignor \nDeakin will prepare the Agreement between \nthe Scalabrinians and the Archdiocese. Apparently \nthere will be no need for us to support the \nbrother. \n5. EPISCOPAL ENGAGEMENTS \nM. Cooper, 19/12/1992. Deferred until Bishop \nCanner's return. \nP. Campbell, 21/2/1993. Deferred until Bishop \nPell returns. \nAdult Confirmations at St. Patrick's Cathedral \non Tuesday, 8th December. Father Smith to \ncontact Bishop Perkins. \n6. The definite dates for curia meetings in 1993 will \nbe available at the next meeting. \nNext Curia meeting, Thursday, 15th October, 1992. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0466",
+        "CTJH.221.06059.0467",
+        "CTJH.221.06059.0468",
+        "CTJH.221.06059.0469",
+        "CTJH.221.06059.0470"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0466",
+        "CTJH.221.06059.0467",
+        "CTJH.221.06059.0468",
+        "CTJH.221.06059.0469",
+        "CTJH.221.06059.0470"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "19/12/1992",
+        "21/2/1993"
+      ],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<E6C93342D5C24E42872DBBFABCE1E9AD><9E17766ED85B9F4F8499803F41042C4F>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0466 MINUTES OF CURIA MEETING"
+    ]
+  },
+  "analysis_fingerprint": "517ba9b94b8c4c68b4dfd679a550d1e8e346cc4cb46e9d00af03d6302f0622aa",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5c\\5c380e8a2007ee272f26d114fa4fbed8b259e0e80b92608ffedcc79eaebf51fe.v001.json"
+}

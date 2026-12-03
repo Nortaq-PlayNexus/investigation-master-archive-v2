@@ -1,0 +1,194 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796175517.0678644,
+  "sha256": "7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\royal_commission\\7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6__2026-00213.pdf",
+    "name": "7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6__2026-00213.pdf",
+    "size": 212753,
+    "mtime": 1796175516.4485607,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370a25e2e3cfd30a32"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-09/pdf/2026-00213.pdf",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\royal_commission\\7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6__2026-00213.pdf",
+      "retrieved_at": "2026-12-02T01:38:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "https://www.federalreserve.gov/foia/",
+      "https://www.reginfo.gov/",
+      "https://www.govinfo.gov/content/pkg/FR-2026-01-09/pdf/2026-00213.pdf"
+    ],
+    "archival_identifiers": [
+      "7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6__2026-00213"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 212753,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 3,
+    "trailer_id": [
+      "†”ÓC1\"`Wqz–ŒöﬂèÓä®ﬂWS&\u000föCáªøDłä*ÍnmÝ\u00171JÐÃ?æ>9C1öÊ¾5Ç/2Ú¶'ÝßòaÚ!Í",
+      "Íﬁ¼º°Š˘\u000eÊ% ILý2?"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20260109093603Z",
+      "/Creator": "govinfo, U. S. Government Publishing Office",
+      "/ModDate": "D:20260109043700-05'00'",
+      "/Producer": "iText® Core 9.2.0 (production version) ©2000-2025 Apryse Group NV, Government Publishing Office"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iText® Core 9.2.0 (production version) ©2000-2025 Apryse Group NV, Government Publishing Office",
+      "xmp_create_date": "2026-01-09T09:36:03",
+      "xmp_modify_date": "2026-01-09T09:37:00",
+      "xmp_creator_tool": "govinfo, U. S. Government Publishing Office",
+      "xmp_metadata_date": "2026-01-09T09:37:00",
+      "xmpmm_document_id": "uuid:624a7fe2-26c9-2870-7280-0790211d5685",
+      "xmpmm_instance_id": "uuid:611e64fa-1881-2aa2-588d-0790211d5685",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 0,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 6740,
+          "has_text": true,
+          "image_count": 0,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 5752,
+          "has_text": true,
+          "image_count": 0,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "5233d555114c3611440c91e8194c86cefca7b75dbf1b70120171d4f64d89e53a",
+    "text_chars": 12493,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6.v001.txt",
+    "text": "999 Federal Register / Vol. 91, No. 6 / Friday, January 9, 2026 / Notices \nFreedom of Information Office at \nhttps://www.federalreserve.gov/foia/ \nrequest.htm. Interested persons may \nexpress their views in writing on \nwhether the proposed transaction \ncomplies with the standards \nenumerated in the HOLA (12 U.S.C. \n1467a(e)). \nComments received are subject to \npublic disclosure. In general, comments \nreceived will be made available without \nchange and will not be modified to \nremove personal or business \ninformation including confidential, \ncontact, or other identifying \ninformation. Comments should not \ninclude any information such as \nconfidential information that would not \nbe appropriate for public disclosure. \nComments regarding each of these \napplications must be received at the \nReserve Bank indicated or the offices of \nthe Board of Governors, Benjamin W. \nMcDonough, Deputy Secretary of the \nBoard, 20th Street and Constitution \nAvenue NW, Washington, DC 20551– \n0001, not later than February 9, 2026. \nA. Federal Reserve Bank of Chicago \n(Colette A. Fried, Assistant Vice \nPresident) 230 South LaSalle Street, \nChicago, Illinois 60690–1414. \nComments can also be sent \nelectronically to \nComments.applications@chi.frb.org: \n1. The Stephen M. Calk 2025 Trust, \nHouston, Texas; to become a savings \nand loan holding company by acquiring \nNational Bancorp Holdings, Inc., and \nthereby indirectly acquiring The Federal \nSavings Bank, both of Chicago, Illinois. \nBoard of Governors of the Federal Reserve \nSystem. \nMichele Taylor Fennell, \nAssociate Secretary of the Board. \n[FR Doc. 2026–00280 Filed 1–8–26; 8:45 am] \nBILLING CODE P \nGOVERNMENT ACCOUNTABILITY \nOFFICE \nRequest for Medicare Payment \nAdvisory Commission (MedPAC) \nNominations \nAGENCY: Government Accountability \nOffice. \nACTION: Request for letters of \nnomination and resumes. \nSUMMARY: The Balanced Budget Act of \n1997 established the Medicare Payment \nAdvisory Commission (MedPAC) and \ngave the Comptroller General of the \nUnited States responsibility for \nappointing its members. The \nGovernment Accountability Office \n(GAO) is now accepting nominations for \nMedPAC appointments that will be \neffective in May 2026. Nominations \nshould be sent to the email address \nlisted below. Acknowledgement of \nreceipt will be provided within a week \nof submission. \nDATES: Letters of nomination and \nresumes should be submitted no later \nthan February 6, 2026, to ensure \nadequate opportunity for review and \nconsideration of nominees prior to \nappointment. \nADDRESSES: Submit letters of \nnomination and resumes to \nMedPACappointments@gao.gov. \nFOR FURTHER INFORMATION CONTACT: Greg \nGiusto at giustog@gao.gov or (202) 512– \n7114 if you do not receive an \nacknowledgement or need additional \ninformation. For general information, \ncontact GAO’s Office of Public Affairs, \nat PublicAffairs@gao.gov. \nAuthority: 42 U.S.C. 1395b–6. \nOrice Williams Brown, \nActing Comptroller General of the United \nStates. \n[FR Doc. 2026–00282 Filed 1–8–26; 8:45 am] \nBILLING CODE 1610–02–P \nDEPARTMENT OF HEALTH AND \nHUMAN SERVICES \nAdministration for Children and \nFamilies \nSubmission for Office of Management \nand Budget Review; Evaluation of the \nTrafficking Victim Assistance Program \n(TVAP) and Aspire: Child Trafficking \nVictim Assistance Program (New \nCollection) \nAGENCY: Office of Planning, Research, \nand Evaluation, Administration for \nChildren and Families, U.S. Department \nof Health and Human Services. \nACTION: Request for public comments. \nSUMMARY: The Administration for \nChildren and Families (ACF) Office of \nPlanning, Research, and Evaluation \n(OPRE) is proposing a new data \ncollection activity for the Evaluation of \nthe Trafficking Victim Assistance \nProgram (TVAP) and Aspire: Child \nTrafficking Victim Assistance Program \n(Aspire). The evaluation will examine \nthe key characteristics and \nimplementation of the programs, \nincluding the challenges, strengths, and \nsuccesses. \nDATES: Comments due February 9, 2026. \nADDRESSES: The public may view and \ncomment on this information collection \nrequest at: https://www.reginfo.gov/ \npublic/do/PRAViewICR?ref_\nnbr=202601-0970-002. You can also \nobtain copies of the proposed collection \nof information by emailing \nopreinfocollection@acf.hhs.gov. Identify \nall emailed requests by the title of the \ninformation collection. \nSUPPLEMENTARY INFORMATION: \nDescription: TVAP and Aspire are \nfunded by the Office on Trafficking in \nPersons to provide time-limited \ncomprehensive case management \nservices to individuals who have \nexperienced severe forms of human \ntrafficking, including adults (TVAP) and \nchildren (Aspire). The programs also \naim to (1) Develop and maintain a \nnationwide network of providers to \nconduct human trafficking outreach and \nprovide direct services and community \nreferrals, and (2) Establish local regional \npresence within each of the 10 ACF \ngeographic regions to coordinate project \nactivities and direct services. The \npurpose of the proposed information \ncollection activity is to document and \nexamine the goals of TVAP and Aspire \nfollowing redesign in 2022, how the \nprograms are structured and \nadministered, how partnerships are \ndeveloped and maintained, how clients \nreach the programs, how comprehensive \ncase management services are provided, \nand factors that affect program \nimplementation. \nThe proposed information collection \nactivities include: \n1. Semi-structured virtual interviews \nfocused in three of the ACF geographic \nregions with: \na. Subrecipient service providers who \nprovide case management services to \nTVAP and/or Aspire clients. Interviews \nwill include questions about client \nreferral and enrollment, case \nmanagement service provision, support \nreceived from TVAP/Aspire leadership, \ninteractions with community partners \nand/or government systems, and \nperceptions of the programs. \nb. Other service providers who serve \npeople referred from TVAP and/or \nAspire but are not formal subrecipient \npartners. Interviews will include \nquestions about providers’ relationship \nto the programs, referral pathways \nthrough TVAP/Aspire, assistance \nprovided to these clients, interactions \nwith various groups related to TVAP/ \nAspire, and perceptions of the \nprograms. \nc. Local government system (e.g., law \nenforcement, child welfare) personnel \nwho interact with TVAP/Aspire \nprogram staff, subrecipients, and/or \nclients. Interviews will include \nquestions about their interactions with \nand perceptions of TVAP/Aspire. \nd. Clients, i.e., people who have been \nenrolled in and received assistance \nVerDate Sep<11>2014 16:23 Jan 08, 2026 Jkt 268001 PO 00000 Frm 00047 Fmt 4703 Sfmt 4703 E:\\FR\\FM\\09JAN1.SGM 09JAN1khammond on DSK9W7S144PROD with NOTICES\n1000 Federal Register / Vol. 91, No. 6 / Friday, January 9, 2026 / Notices \nthrough TVAP and/or Aspire beginning \nin Fiscal Year (FY) 2023. Respondents \nmust be at least 18 years old at the time \nof the interview. Interviews will include \nquestions about how they learned about \nthe programs, services they received, \nwhat was helpful, and what could be \nimproved. \n2. A web-based survey of all providers \nthat have participated as a TVAP and/ \nor Aspire subrecipient beginning in FY \n2023. The survey will include questions \nabout organizational characteristics, \nclient enrollment and services \nprovision, and perceptions of program \nimplementation, including challenges, \nstrengths, and successes. \nRespondents: TVAP and Aspire \nsubrecipient service providers, other \nservice providers (non-subrecipients) \nwho receive TVAP and/or Aspire \nreferrals, local government system \npersonnel (e.g., law enforcement, child \nwelfare professionals), and TVAP and/ \nor Aspire clients (individuals who have \nbeen enrolled into the programs). \nANNUAL BURDEN ESTIMATES \nInstrument \nTotal \nnumber of \nrespondents \nTotal \nnumber of \nresponses per \nrespondent \nAverage \nburden \nhours per \nresponse \nTotal \nburden \nhours \nAnnual \nburden \n(in hours) \nSubrecipient Interview Guide ................................................................... 30 1 1.5 45 23 \nOther Service Provider Interview Guide .................................................. 20 1 1 20 10 \nLocal Government Systems Interview Guide .......................................... 10 1 1 10 5 \nClient Interview Guide .............................................................................. 30 1 1 30 15 \nSubrecipient Survey ................................................................................. 100 1 0.58 58 29 \nEstimated Total Annual Burden Hours ............................................. ...................... ........................ . ................... .............. 82 \nAuthority: Public Law 106–386 \nsection 107 [22 U.S.C. 7105]. \nMary C. Jones, \nACF/OPRE Certifying Officer. \n[FR Doc. 2026–00213 Filed 1–8–26; 8:45 am] \nBILLING CODE 4184–50–P \nDEPARTMENT OF HOMELAND \nSECURITY \nFiscal Year 2025 Senior Executive \nService Performance Review Boards \nAGENCY: Department of Homeland \nSecurity. \nACTION: Notice. \nSUMMARY: This notice updates the \nSeptember 11, 2025 notice announcing \nthe appointment of members of the \nFiscal Year (FY) 2025 Senior Executive \nService (SES) Performance Review \nBoards (PRBs) for the Department of \nHomeland Security (DHS). \nFOR FURTHER INFORMATION CONTACT: \nChristian Fajardo, Human Resources \nSpecialist, Office of the Chief Human \nCapital Officer, christian.fajardo@\nhq.dhs.gov, 771–200–0392. \nSUPPLEMENTARY INFORMATION: This \nnotice updates the notice published on \nSeptember 11, 2025 at 90 FR 44080, to \nremove two names and add six names \nto the FY 2025 SES PRBs for the \nDepartment of Homeland Security \n(DHS). The purpose of the PRBs is to \nmake recommendations to the \nappointing authority (i.e., Agency Head) \non the performance of senior executives \n(career, noncareer, and limited \nappointees), including \nrecommendations on performance \nratings, performance-based pay \nadjustments, and performance awards. \nThe PRBs will also make \nrecommendations on the performance of \nTransportation Security Executive \nService, Senior-Level, and Scientific \nand Professional employees. To make its \nrecommendations, the PRBs will review \nperformance appraisals, initial summary \nratings, any response by the employee, \nand any higher-level official’s \nrecommendation. \nIn accordance with 5 U.S.C. 4314(c) \nand 5 CFR 430.311, each agency must \nestablish one or more PRBs to make \nrecommendations to the appointing \nauthority (i.e., Agency Head) on the \nperformance of its senior executives. \nEach PRB must consist of three or more \nmembers. More than one-half of the \nmembership of a PRB must be SES \ncareer appointees when reviewing \nappraisals and recommending \nperformance-based pay adjustments or \nperformance awards for career \nappointees. Composition of the PRB will \nbe determined from among the \nindividuals listed below: \nList of Names (Alphabetical Order) \nAlfonso-Royals, Angelica \nCourtney, Paul \nEdwards, Roland \nEvans, Karen \nGountanis, John \nGuy, Joseph \nHemenway, Troup \nHoryn, Iwona \nHuffman, Benjamine \nMazzara, Joseph \nMcCleary, Stephen \nMcCord, Antoine \nMcGill, Greyson \nMehringer, Holly \nMunoz, Steven \nNelson, Jason \nNoem, Kristi \nParamore, Faron \nPercival, James \nRubino, Jaclyn \nSartini, Ronald \nStackhouse, Paul \nWatkins, Tracey \nDated: January 6, 2026. \nGregory Ruocco, \nDirector, Executive Resources, Office of the \nChief Human Capital Officer. \n[FR Doc. 2026–00244 Filed 1–8–26; 8:45 am] \nBILLING CODE 9112–FC–P \nDEPARTMENT OF HOUSING AND \nURBAN DEVELOPMENT \n[Docket No. FR–6549–N–02] \nNotice of Federal Advisory Committee \nMeeting; Manufactured Housing \nConsensus Committee (MHCC) \nAGENCY: Office of the Assistant \nSecretary for Housing—Federal Housing \nCommissioner, Department of Housing \nand Urban Development (HUD). \nACTION: Notice. \nSUMMARY: This notice sets forth the \nschedule and proposed agenda for two \nmeetings of the Manufactured Housing \nConsensus Committee (MHCC) to be \nheld on January 27, 2026, and January \n28, 2026, from 11:00 a.m. to 5:00 p.m., \nEastern Daylight Time (EDT) each day \nvia teleconference and webinar. The \nmeetings are open to the public. The \nagenda provides an opportunity for \ninterested parties to comment on the \nbusiness before the MHCC. \nDATES: The MHCC meetings will be held \non January 27, 2026, and January 28, \nVerDate Sep<11>2014 16:23 Jan 08, 2026 Jkt 268001 PO 00000 Frm 00048 Fmt 4703 Sfmt 4703 E:\\FR\\FM\\09JAN1.SGM 09JAN1khammond on DSK9W7S144PROD with NOTICES",
+    "text_excerpt": "999 Federal Register / Vol. 91, No. 6 / Friday, January 9, 2026 / Notices \nFreedom of Information Office at \nhttps://www.federalreserve.gov/foia/ \nrequest.htm. Interested persons may \nexpress their views in writing on \nwhether the proposed transaction \ncomplies with the standards \nenumerated in the HOLA (12 U.S.C. \n1467a(e)). \nComments received are subject to \npublic disclosure. In general, comments \nreceived will be made available without \nchange and will not be modified to \nremove personal or business \ninformation including confidential, \ncontact, or other identifying \ninformation. Comments should not \ninclude any information such as \nconfidential information that would not \nbe appropriate for public disclosure. \nComments regarding each of these \napplications must be received at the \nReserve Bank indicated or the offices of \nthe Board of Governors, Benjamin W. \nMcDonough, Deputy Secretary of the \nBoard, 20th Street and Constitution \nAvenue NW, Washington, DC 20551– \n0001, not later than February 9, 2026. \nA. Federal Reserve Bank of Chicago \n(Colette A. Fried, Assistant Vice \nPresident) 230 South LaSalle Street, \nChicago, Illinois 60690–1414. \nComments can also be sent \nelectronically to \nComments.applications@chi.frb.org: \n1. The Stephen M. Calk 2025 Trust, \nHouston, Texas; to become a savings \nand loan holding company by acquiring \nNational Bancorp Holdings, Inc., and \nthereby indirectly acquiring The Federal \nSavings Bank, both of Chicago, Illinois. \nBoard of Governors of the Federal Reserve \nSystem. \nMichele Taylor Fennell, \nAssociate Secretary of the Board. \n[FR Doc. 2026–00280 Filed 1–8–26; 8:45 am] \nBILLING CODE P \nGOVERNMENT ACCOUNTABILITY \nOFFICE \nRequest for Medicare Payment \nAdvisory Commission (MedPAC) \nNominations \nAGENCY: Government Accountability \nOffice. \nACTION: Request for letters of \nnomination and resumes. \nSUMMARY: The Balanced Budget Act of \n1997 established the Medicare Payment \nAdvisory Commission (MedPAC) and \ngave the Comptroller General of the \nUnited States responsibility for \nappointing its members. The \nGovernment Accountability Office \n(GAO) is now accepting nominations for \nMedPAC appointments that will be \neffective in May 2026. Nominations \nshould be sent to the email address \nlisted below. Acknowledgement of \nreceipt will be provided within a week \nof submission. \nDATES: Letters of nomination and \nresumes should be submitted no later \nthan February 6, 2026, to ensure \nadequate opportunity for review and \nconsideration of nominees prior to \nappointment. \nADDRESSES: Submit letters of \nnomination and resumes to \nMedPACappointments@gao.gov. \nFOR FURTHER INFORMATION CONTACT: Greg \nGiusto at giustog@gao.gov or (202) 512– \n7114 if you do not receive an \nacknowledgement or need additional \ninformation. For general information, \ncontact GAO’s Office of Public Affairs, \nat PublicAffairs@gao.gov. \nAuthority: 42 U.S.C. 1395b–6. \nOrice Williams Brown, \nActing Comptroller General of the United \nStates. \n[FR Doc. 2026–00282 Filed 1–8–26; 8:45 am] \nBILLING CODE 1610–02–P \nDEPARTMENT OF HEALTH AND \nHUMAN SERVICES \nAdministration for Children and \nFamilies \nSubmission for Office of Management \nand Budget Review; Evaluation of the \nTrafficking Victim Assistance Program \n(TVAP) and Aspire: Child Trafficking \nVictim Assistance Program (New \nCollection) \nAGENCY: Office of Planning, Research, \nand Evaluation, Administration for \nChildren and Families, U.S. Department \nof Health and Human Services. \nACTION: Request for public comments. \nSUMMARY: The Administration for \nChildren and Families (ACF) Office of \nPlanning, Research, and Evaluation \n(OPRE) is proposing a new data \ncollection activity for the Evaluation of \nthe Trafficking Victim Assistance \nProgram (TVAP) and Aspire: Child \nTrafficking Victim Assistance Program \n(Aspire). The evaluation will examine \nthe key characteristics and \nimplementation of the programs, \nincluding the challenges, strengths, and \nsuccesses. \nDATES: Comments due February 9, 2026. \nADDRESSES: The public may view and \ncomment on this information collection \nrequest at: https://www.reginfo.gov/ \npublic/do/PRAViewICR?ref_\nnbr=202601-0970-002. You can also \nobtain copies of the proposed collection \nof information by emailing \nopreinfocollection@acf.hhs.gov. Identify \nall emailed requests by the title of the \ninformation collection. \nSUPPLEMENTARY INFORMATION: \nDescription: TVAP and Aspire are \nfunded by the Office on Trafficking in \nPersons to provide time-limited \ncomprehensive case management \nservices to individuals who have \nexperienced severe forms of human \ntrafficking, including adults (TVAP) and \nchildren (Aspire). The programs also \naim to (1) Develop and maintain a \nnationwide network of providers to \nconduct human trafficking outreach and \nprovide direct services and community \nreferrals, and (2) Establish local regional \npresence within each of the 10 ACF \ngeographic regions to coordinate project \nactivities and direct services. The \npurpose of the proposed information \ncollection activity is to document and \nexamine the goals of TVAP and Aspire \nfollowing redesign in 2022, how the \nprograms are structured and \nadministered, how partnerships are \ndeveloped and maintained, how clients \nreach the programs, how comprehensive \ncase management services are provided, \nand factors that affect program \nimplementation. \nThe proposed information collection \nactivities include: \n1. Semi-structured virtual interviews \nfocused in three of the ACF geographic \nregions with: \na. Subrecipient service providers who \nprovide case management services to \nTVAP and/or Aspire clients. Interviews \nwill include questions about client \nreferral and enrollment, case \nmanagement service provision, support \nreceived from TVAP/Aspire leadership, \ninteractions with community partners \nand/or government systems, and \nperceptions of the programs. \nb. Other service providers who serve \npeople referred from TVAP and/or \nAspire but are not formal subrecipient \npartners. Interviews will include \nquestions about providers’ relationship \nto the programs, referral pathways \nthrough TVAP/Aspire, assistance \nprovided to these clients, interactions \nwith various groups related to TVAP/ \nAspire, and perceptions of the \nprograms. \nc. Local government system (e.g., law \nenforcement, child welfare) personnel \nwho interact with TVAP/Aspire \nprogram staff, subrecipients, and/or \nclients. Interviews will include \nquestions about their interactions with \nand perceptions of TVAP/Aspire. \nd. Clients, i.e., people who have been \nenrolled in and received assistance \nVerDate Sep<11>2014 16:23 Jan 08, 2026 Jkt 268001 PO 00000 Frm 00047 Fmt 4703 Sfmt 4703 E:\\FR\\FM\\09JAN1.SGM 09JAN1khammond on DSK9W7S144PROD with NOTICES\n1000 Federal Register / Vol. 91, No. 6 / Friday, January 9, 2026 / Notices \nthrough TVAP and/or Aspire beginning \nin Fiscal Year (FY) 2023. Respondents \nmust be at least 18 years old at the time \nof the interview. Interviews will include \nquestions about how they learned about \nthe programs, services they received, \nwhat was helpful, and what could be \nimproved. \n2. A web-based survey of all providers \nthat have participated as a TVAP and/ \nor Aspire subrecipient beginning in FY \n2023. The survey will include questions \nabout organizational characteristics, \nclient enrollment and services \nprovision, and perceptions of program \nimplementation, including challenges, \nstrengths, and successes. \nRespondents: TVAP and Aspire \nsubrecipient service providers, other \nservice providers (non-subrecipients) \nwho receive TVAP and/or Aspire \nreferrals, local government system \npersonnel (e.g., law enforcement, child \nwelfare professionals), and TVAP and/ \nor Aspire clients (individuals who have \nbeen enrolled into the programs). \nANNUAL BURDEN ESTIMATES \nInstrument \nTotal \nnumber of \nrespondents \nTotal \nnumber of \nresponses per \nrespondent \nAverage \nburden \nhours per \nresponse \nTotal \nburden \nhours \nAnnual \nburden \n(in hours) \nSubrecipient Interview Guide ................................................................... 30 1 1.5 45 23 \nOther Service Provider Interview Guide .................................................. 20 1 1 20 10 \nLocal Government Systems Interview Guide .......................................... 10 1 1 10 5 \nClient Interview Guide .............................................................................. 30 1 1 30 15 \nSubrecipient Survey ................................................................................. 100 1 0.58 58 29 \nEstimated Total Annual Burden Hours ............................................. ...................... ........................ . ................... .............. 82 \nAuthority: Public Law 106–386 \nsection 107 [22 U.S.C. 7105]. \nMary C. Jones, \nACF/OPRE Certifying Officer. \n[FR Doc. 2026–00213 Filed 1–8–26; 8:45 am] \nBILLING CODE 4184–50–P \nDEPARTMENT OF HOMELAND \nSECURITY \nFiscal Year 2025 Senior Executive \nService Performance Review Boards \nAGENCY: Department of Homeland \nSecurity. \nACTION: Notice. \nSUMMARY: This notice updates the \nSeptember 11, 2025 notice announcing \nthe appointment of members of the \nFiscal Year (FY) 2025 Senior Executive \nService (SES) Performance Review \nBoards (PRBs) for the Department of \nHomeland Security (DHS). \nFOR FURTHER INFORMATION CONTACT: \nChristian Fajardo, Human Resources \nSpecialist, Office of the Chief Human \nCapital Officer, christian.fajardo@\nhq.dhs.gov, 771–200–0392. \nSUPPLEMENTARY INFORMATION: This \nnotice updates the notice published on \nSeptember 11, 2025 at 90 FR 44080, to \nremove two names and add six names \nto the FY 2025 SES PRBs for the \nDepartment of Homeland Security \n(DHS). The purpose of the PRBs is to \nmake recommendations to the \nappointing authority (i.e., Agency Head) \non the performance of senior executives \n(career, noncareer, and limited \nappointees), including \nrecommendations on performance \nratings, performance-based pay \nadjustments, and performance awards. \nThe PRBs will also make \nrecommendations on the performance of \nTransportation Security Executive \nService, Senior-Level, and Scientific \nand Professional employees. To make its \nrecommendations, the PRBs will review \nperformance appraisals, initial summary \nratings, any response by the employee, \nand any higher-level official’s \nrecommendation. \nIn accordance with 5 U.S.C. 4314(c) \nand 5 CFR 430.311, each agency must \nestablish one or more PRBs to make \nrecommendations to the appointing \nauthority (i.e., Agency Head) on the \nperformance of its senior executives. \nEach PRB must consist of three or more \nmembers. More than one-half of the \nmembership of a PRB must be SES \ncareer appointees when reviewing \nappraisals and recommending \nperformance-based pay adjustments or \nperformance awards for career \nappointees. Composition of the PRB will \nbe determined from among the \nindividuals listed below: \nList of Names (Alphabetical Order) \nAlfonso-Royals, Angelica \nCourtney, Paul \nEdwards, Roland \nEvans, Karen \nGountanis, John \nGuy, Joseph \nHemenway, Troup \nHoryn, Iwona \nHuffman, Benjamine \nMazzara, Joseph \nMcCleary, Stephen \nMcCord, Antoine \nMcGill, Greyson \nMehringer, Holly \nMunoz, Steven \nNelson, Jason \nNoem, Kristi \nParamore, Faron \nPercival, James \nRubino, Jaclyn \nSartini, Ronald \nStackhouse, Paul \nWatkins, Tracey \nDated: January 6, 2026. \nGregory Ruocco, \nDirector, Executive Resources, Office of the \nChief Human Capital Officer. \n[FR Doc. 2026–00244 Filed 1–8–26; 8:45 am] \nBILLING CODE 9112–FC–P \nDEPARTMENT OF HOUSING AND \nURBAN DEVELOPMENT \n[Docket No. FR–6549–N–02] \nNotice of Federal Advisory Committee \nMeeting; Manufactured Housing \nConsensus Committee (MHCC) \nAGENCY: Office of the Assistant \nSecretary for Housing—Federal Housing \nCommissioner, Department of Housing \nand Urban Development (HUD). \nACTION: Notice. \nSUMMARY: This notice sets forth the \nschedule and proposed agenda for two \nmeetings of the Manufactured Housing \nConsensus Committee (MHCC) to be \nheld on January 27, 2026, and January \n28, 2026, from 11:00 a.m. to 5:00 p.m., \nEastern Daylight Time (EDT) each day \nvia teleconference and webinar. The \nmeetings are open to the public. The \nagenda provides an opportunity for \ninterested parties to comment on the \nbusiness before the MHCC. \nDATES: The MHCC meetings will be held \non January 27, 2026, and January 28, \nVerDate Sep<11>2014 16:23 Jan 08, 2026 Jkt 268001 PO 00000 Frm 00048 Fmt 4703 Sfmt 4703 E:\\FR\\FM\\09JAN1.SGM 09JAN1khammond on DSK9W7S144PROD with NOTICES"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [
+        "https://www.federalreserve.gov/foia/",
+        "https://www.reginfo.gov/"
+      ],
+      "dates": [
+        "January 9, 2026",
+        "February 9, 2026",
+        "February 6, 2026",
+        "September 11, 2025",
+        "January 6, 2026",
+        "January 27, 2026",
+        "January 28, 2026"
+      ],
+      "bates_or_control": [
+        "Doc. 2026",
+        "referrals",
+        "document",
+        "referral",
+        "referred"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "Total",
+        "burden",
+        "Trafficking Victim Assistance Program",
+        "number of",
+        "ACTION: Notice"
+      ],
+      "pdf_trailer_ids": [
+        "/ID [<818ed34331226057717a8596f694e8d3e4ae945753260ff643e1aaf8449be42acd6e6ddd17314ad0c33fe63e394331f6cabe35c72f32dab627dddff261da21cd><818ed34331226057717a8596f694e8d3e4ae945753260ff643e1aaf8449be42acd6e6ddd17314ad0c33fe63e394331f6cabe35c72f32dab627dddff261da21cd>",
+        "/ID[<818ED34331226057717A8596F694E8D3E4AE945753260FF643E1AAF8449BE42ACD6E6DDD17314AD0C33FE63E394331F6CABE35C72F32DAB627DDDFF261DA21CD><CD93BCBAB097180ECA2520494CFD323F>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "999 Federal Register / Vol. 91, No. 6 / Friday, January 9, 2026 / Notices Freedom of Information Office at"
+    ]
+  },
+  "analysis_fingerprint": "08cb7db7e9756fa9ffe2a43e7d42e191e536627bb0d609729ac647276a579de2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\7466a4419d021478de107ddd94826e998b97bfba4690275126c683f54741f7c6.v001.json"
+}

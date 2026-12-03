@@ -1,0 +1,163 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146840.3024926,
+  "sha256": "4cf330effe389eb5b42bda8cb851beac0cc636b2449039a20b508065ece9bd8b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0046.pdf",
+    "name": "CTJH.221.06003.0046.pdf",
+    "size": 21825,
+    "mtime": 1795422169.5286014,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0046.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0046.pdf",
+      "retrieved_at": "2026-12-01T17:40:40Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0046.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0046",
+      "VIC.0026.0002.0046CTJH.221.06003.0046",
+      "CTJH.221.06003.0046",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0046.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0046.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 21825,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¶Ä–ÄÔ\u0004äD«»|ÊjoÜÜ",
+      "¶Ä–ÄÔ\u0004äD«»|ÊjoÜÜ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121122094423+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150720211143+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0046",
+      "/csft_bates_NumEnd": "0046"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-21T22:44:23",
+      "xmp_modify_date": "2015-07-20T11:11:43",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-20T11:11:43",
+      "xmpmm_document_id": "uuid:b5495fa6-a662-4238-b0d3-096b73bdb448",
+      "xmpmm_instance_id": "uuid:667b5b2b-efc0-4756-8512-d31e9362fcb1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 621,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.28,
+            "top": 841.89,
+            "width": 595.28,
+            "height": 841.89
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.28,
+            "top": 841.89,
+            "width": 595.28,
+            "height": 841.89
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "16b28281f664e3959c2094729eceb04c57b6292a3119ac44289b891ad265b4cd",
+    "text_chars": 621,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4cf330effe389eb5b42bda8cb851beac0cc636b2449039a20b508065ece9bd8b.v001.txt",
+    "text": "RAY:\n1\nWould youbk2 dly arrange\nappointment for Ron Pickering to call\non me.\nThe main issue is a personal matte:\nwhich I would prefer to discuss at his\npresbytery;however, I called there\nto discover noone at home.I do not\nforesee the possibility of repeating\nthe call.Thank you.F.L.23,2,86\n, . \n3~ \nWould youbk. dl~~ \nRAY: \nappointment for Ron Pickering to call \non me. \nThe main issue is a personal matte: \nwhich I would prefer to discuss at his \npresbytery; however3 I called there \nto discover noone at home. I do not \nforesee the possibility of repeating \nthe call. Thank y()u. \nVIC.0026.0002.0046CTJH.221.06003.0046\n",
+    "text_excerpt": "RAY:\n1\nWould youbk2 dly arrange\nappointment for Ron Pickering to call\non me.\nThe main issue is a personal matte:\nwhich I would prefer to discuss at his\npresbytery;however, I called there\nto discover noone at home.I do not\nforesee the possibility of repeating\nthe call.Thank you.F.L.23,2,86\n, . \n3~ \nWould youbk. dl~~ \nRAY: \nappointment for Ron Pickering to call \non me. \nThe main issue is a personal matte: \nwhich I would prefer to discuss at his \npresbytery; however3 I called there \nto discover noone at home. I do not \nforesee the possibility of repeating \nthe call. Thank y()u. \nVIC.0026.0002.0046CTJH.221.06003.0046\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0046"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0046",
+        "VIC.0026.0002.0046CTJH.221.06003.0046"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "RAY:",
+        "appointment for Ron Pickering to call",
+        "on me",
+        "The main issue is a personal matte:",
+        "which I would prefer to discuss at his",
+        "foresee the possibility of repeating"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<B6C485C4D404E444ABBB7CCA6A6FDCDC><B6C485C4D404E444ABBB7CCA6A6FDCDC>",
+        "/ID [<B6C485C4D404E444ABBB7CCA6A6FDCDC> <B6C485C4D404E444ABBB7CCA6A6FDCDC>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "RAY: 1"
+    ]
+  },
+  "analysis_fingerprint": "ba75e9bc7e60748e72b0a716514dbc863fa58f113a30497c20055afefddbe44e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4cf330effe389eb5b42bda8cb851beac0cc636b2449039a20b508065ece9bd8b.v001.json"
+}

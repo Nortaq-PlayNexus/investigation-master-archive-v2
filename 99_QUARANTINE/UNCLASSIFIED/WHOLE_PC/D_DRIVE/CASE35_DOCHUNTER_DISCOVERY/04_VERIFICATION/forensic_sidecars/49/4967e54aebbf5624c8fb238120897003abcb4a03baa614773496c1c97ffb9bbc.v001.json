@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147632.8640568,
+  "sha256": "4967e54aebbf5624c8fb238120897003abcb4a03baa614773496c1c97ffb9bbc",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06030.0139.pdf",
+    "name": "CTJH.221.06030.0139.pdf",
+    "size": 44803,
+    "mtime": 1795422266.256514,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06030.0139.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06030.0139.pdf",
+      "retrieved_at": "2026-12-01T17:53:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06030.0139.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06030.0139",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06030.0139.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06030.0139.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 44803,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "6d746a673db146499d318dd9fbba669f",
+        "truncated": false
+      },
+      "Ri’’−,.@Œ\u0015))˙Ñµ\\"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109190416+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109190416+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:04:16",
+      "xmp_modify_date": "2015-11-09T08:04:16",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:04:16",
+      "xmpmm_document_id": "uuid:7a9169f0-fda0-41cb-843d-3c4bfcc293cd",
+      "xmpmm_instance_id": "uuid:cc083b5a-05fb-455c-bc60-b4ae56d0da95",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 947,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.24,
+            "top": 841.68,
+            "width": 600.24,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.24,
+            "top": 841.68,
+            "width": 600.24,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "02fe18171db76badf57d72df5fd4323011a7509efd4b845e8c2c22631b5e4452",
+    "text_chars": 947,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\49\\4967e54aebbf5624c8fb238120897003abcb4a03baa614773496c1c97ffb9bbc.v001.txt",
+    "text": "CTJH.221.06030.0139\nReverend J K O'Donnell PP \nSacred Heart Parish \n24 Johnson Street \nOAK.LEIGH VIC 3166 \nDear Father O'Donnell, \n18th February, 1992. \nFurther to my letter of 7th February, 1992, \nin which I advised that the appointment of Father Salvano \nto the Tribunal for three days a week would be considered \nat the Personnel Advisory Board, I now write to advise \nthat following consultation I am appointing Father \nSalvano to the Tribunal for two days a week until the end \nof July, 1992. \nI am very grateful to Father John Hannon \nfor his readiness to surrender the assistance which \nFather Salvano would have offered by an extra day a week, \ngiven that he has lost the services of two priests who \nhave regularly given him a day a week. \nTrusting that all goes well following the \nrecent health hazards which you have known, and with \ncordial greetings and best wishes, I remain, \nSincerely yours in Christ, \nARCHBISHOP OF MELBOURNE \n\\ ",
+    "text_excerpt": "CTJH.221.06030.0139\nReverend J K O'Donnell PP \nSacred Heart Parish \n24 Johnson Street \nOAK.LEIGH VIC 3166 \nDear Father O'Donnell, \n18th February, 1992. \nFurther to my letter of 7th February, 1992, \nin which I advised that the appointment of Father Salvano \nto the Tribunal for three days a week would be considered \nat the Personnel Advisory Board, I now write to advise \nthat following consultation I am appointing Father \nSalvano to the Tribunal for two days a week until the end \nof July, 1992. \nI am very grateful to Father John Hannon \nfor his readiness to surrender the assistance which \nFather Salvano would have offered by an extra day a week, \ngiven that he has lost the services of two priests who \nhave regularly given him a day a week. \nTrusting that all goes well following the \nrecent health hazards which you have known, and with \ncordial greetings and best wishes, I remain, \nSincerely yours in Christ, \nARCHBISHOP OF MELBOURNE \n\\ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06030.0139"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06030.0139"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6D746A673DB146499D318DD9FBBA669F><526990908A2C2E40961529291BD1B55C>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06030.0139 Reverend J K O'Donnell PP"
+    ]
+  },
+  "analysis_fingerprint": "2fad1dffdcd70edf2748091e8022d03ec1ebd359eea7dacf02d7d79bc0160b64",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\49\\4967e54aebbf5624c8fb238120897003abcb4a03baa614773496c1c97ffb9bbc.v001.json"
+}

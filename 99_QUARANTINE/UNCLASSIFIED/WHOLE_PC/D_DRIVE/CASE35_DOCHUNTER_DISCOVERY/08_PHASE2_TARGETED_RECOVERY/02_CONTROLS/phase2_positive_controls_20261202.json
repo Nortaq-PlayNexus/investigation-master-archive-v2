@@ -1,0 +1,67 @@
+{
+  "boundary": "Synthetic/metadata-only controls are explicitly not counted as independent institutional positives.",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "controls": [
+    {
+      "control_id": "P2-POS-001",
+      "control_kind": "independently_examined_target_positive",
+      "doc_url": "https://zenodo.org/records/24093651",
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "pdf",
+      "independence_status": "retained HTML independently examined in Phase 1",
+      "result_url": "https://doi.org/10.5281/zenodo.24093650",
+      "snippet": "The Family, also known as the Great White Brotherhood, was an Australian new religious movement founded in 1963 by Anne Hamilton-Byrne; children, legal scrutiny and psychedelic clearing sessions.",
+      "source": "openalex",
+      "source_basis": "P1-V7-CONTROLS",
+      "title": "The Family (founded by Anne Hamilton-Byrne)"
+    },
+    {
+      "control_id": "P2-POS-002",
+      "control_kind": "independently_examined_legal_positive",
+      "doc_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "record",
+      "independence_status": "retained official publisher metadata/truncated HTML independently examined",
+      "result_url": "https://doi.org/10.25291/vr/1995-1-vr-129",
+      "snippet": "Victorian Reports legal judgment record, 1995, 1 VR 129; court judgment and legal report identifier.",
+      "source": "crossref",
+      "source_basis": "P1-V7-CONTROLS; LE-VR-METADATA",
+      "title": "Re ANNE HAMILTON-BYRNE and Others"
+    },
+    {
+      "control_id": "P2-POS-003",
+      "control_kind": "synthetic_gate_path_institution_pair",
+      "doc_url": "https://prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+      "expected_gate": "INVESTIGATIVE_LEAD",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "pdf",
+      "independence_status": "synthetic classifier-path control; not an independent Family positive",
+      "result_url": "https://prov.vic.gov.au/archive/VPRS18069",
+      "snippet": "Official archival catalogue and court/property records; children placement and institutional identity comparison.",
+      "source": "PROV",
+      "source_basis": "NH-SG-ARCHIVE; NH-ARCHIVE-DOSSIER",
+      "title": "Newhaven Private Hospital and St Paul's Training School, Phillip Island"
+    },
+    {
+      "control_id": "P2-POS-004",
+      "control_kind": "metadata_only_lsd_institution_lead",
+      "doc_url": "https://doi.org/10.1080/14443058.2026.2655773",
+      "expected_gate": "INVESTIGATIVE_LEAD",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "page",
+      "independence_status": "metadata-only contextual lead; not an independent Family positive",
+      "result_url": "https://researchoutput.csu.edu.au/en/publications/b8511b06-2877-4730-8fee-8beceeba0e0f",
+      "snippet": "Historical research article and psychiatric hospital record concerning LSD, Newhaven and documentary research.",
+      "source": "OpenAlex/CSU repository",
+      "source_basis": "WEB-OPENALEX-2026; WEB-CSU-2026",
+      "title": "Howard Whitaker and LSD-assisted therapy at Newhaven"
+    }
+  ],
+  "generated_at": "2026-12-02T12:00:00Z",
+  "independent_institutional_positive_count": 0,
+  "independent_target_positive_count": 2,
+  "schema": "govdoc.case35.phase2.positive_controls",
+  "schema_version": 1
+}

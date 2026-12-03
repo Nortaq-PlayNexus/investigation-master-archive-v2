@@ -1,0 +1,37 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A01-45cae9d119c7",
+  "action_id": "P3-A01",
+  "identifier": "VPRS 17369/P0001/6676",
+  "title": "VPRS 17369/P0001/6676 — Newhaven private hospitals investigations and activities",
+  "repository": "Public Record Office Victoria",
+  "originating_url": "https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A9FAEF07-F9F1-11E9-AE98-D99E355575AB",
+  "final_url": "https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A9FAEF07-F9F1-11E9-AE98-D99E355575AB",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "response_bytes": 2424,
+  "response_sha256": "a7492eac1d8a72dde0dc8fe1a5fc80ddcf6cde016757f388b967c5ba12b1f3ed",
+  "source_kind": "official_catalogue_api",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:25+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 78.0,
+    "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+    "anchors": [
+      "Newhaven",
+      "VPRS 17369/P0001/6676",
+      "exact Case Study 35 archival identifier"
+    ],
+    "hosts": [
+      "prov.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": true,
+    "visible_text": "VPRS 17369/P0001/6676 — Newhaven private hospitals investigations and activities Official PROV catalogue record VPRS 17369/P0001/6676; physical archival record; no digital copy stated. Public Record Office Victoria Public Record Office Victoria https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A9FAEF07-F9F1-11E9-AE98-D99E355575AB https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A9FAEF07-F9F1-11E9-AE98-D99E355575AB html"
+  }
+}

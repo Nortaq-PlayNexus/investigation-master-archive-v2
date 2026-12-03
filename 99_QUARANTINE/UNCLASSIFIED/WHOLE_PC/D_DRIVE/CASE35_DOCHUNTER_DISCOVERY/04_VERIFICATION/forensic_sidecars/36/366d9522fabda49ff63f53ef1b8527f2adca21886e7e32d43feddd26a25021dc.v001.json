@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147249.2554429,
+  "sha256": "366d9522fabda49ff63f53ef1b8527f2adca21886e7e32d43feddd26a25021dc",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0073.pdf",
+    "name": "CTJH.221.06008.0073.pdf",
+    "size": 38996,
+    "mtime": 1795422217.9505887,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0073.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0073.pdf",
+      "retrieved_at": "2026-12-01T17:47:29Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0073.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06008.0073",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0073.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0073.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 38996,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "3c33591a1d55ad4cbef1893f19ff712b",
+        "truncated": false
+      },
+      "[kc§Ô˚\u0015D«ŁÜH\u0010X:>"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:a387d073-f7d6-4bd6-9c0f-5f8273c41182",
+      "xmpmm_instance_id": "uuid:fb640b5a-f8e7-4026-8bea-8913ea4050e2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 976,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 586.56,
+            "top": 847.44,
+            "width": 586.56,
+            "height": 847.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 586.56,
+            "top": 847.44,
+            "width": 586.56,
+            "height": 847.44
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "792059613921dd8ac7cd90cbd50c7ef8b53fb2f804c401a83b925197fcf82fae",
+    "text_chars": 976,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\36\\366d9522fabda49ff63f53ef1b8527f2adca21886e7e32d43feddd26a25021dc.v001.txt",
+    "text": "CTJH.221.06008.0073\n• \nFILE NOTE - W BAKER \nToday I was advised confidentially that the police had been questioning W.B., \nand are most likely to proceed with charges as soon as corroborative evidence has \nbeen received from witnesses. This concerns an incident in Brighton in 1965. \nThis morning, a letter was received in this office from W.B. dated 22 August \n1996, advising that he will be on leave and out of the diocese until 26 September and \nthat arrangements have been made for the celebration of weekend Masses and for the \ncare of the sick. \nI made enquiring with the local convent to discovered that W B announced on \n22 August that he was flying to England on 23 August to stay with a priest of this \ndiocese who is on loan to an English diocese. Yesterday a priest from St Ignatius', \nRichmond supplied the Masses, and the Sister understands that next Sunday they \nwill be supplied by Father Frank Richards, lhe fono-~:rtest . \n~-~;, \n26 August 1996 I. B. WATERS ",
+    "text_excerpt": "CTJH.221.06008.0073\n• \nFILE NOTE - W BAKER \nToday I was advised confidentially that the police had been questioning W.B., \nand are most likely to proceed with charges as soon as corroborative evidence has \nbeen received from witnesses. This concerns an incident in Brighton in 1965. \nThis morning, a letter was received in this office from W.B. dated 22 August \n1996, advising that he will be on leave and out of the diocese until 26 September and \nthat arrangements have been made for the celebration of weekend Masses and for the \ncare of the sick. \nI made enquiring with the local convent to discovered that W B announced on \n22 August that he was flying to England on 23 August to stay with a priest of this \ndiocese who is on loan to an English diocese. Yesterday a priest from St Ignatius', \nRichmond supplied the Masses, and the Sister understands that next Sunday they \nwill be supplied by Father Frank Richards, lhe fono-~:rtest . \n~-~;, \n26 August 1996 I. B. WATERS "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06008.0073"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06008.0073"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "22 August 1996",
+        "26 August 1996"
+      ],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<3C33591A1D55AD4CBEF1893F19FF712B><5B6B63A7D41E1544AB95DC4810583A3E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06008.0073 •"
+    ]
+  },
+  "analysis_fingerprint": "f392f890336b6d4dea14a5cc037472b6119587bd06922829c76641b79afaad31",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\36\\366d9522fabda49ff63f53ef1b8527f2adca21886e7e32d43feddd26a25021dc.v001.json"
+}

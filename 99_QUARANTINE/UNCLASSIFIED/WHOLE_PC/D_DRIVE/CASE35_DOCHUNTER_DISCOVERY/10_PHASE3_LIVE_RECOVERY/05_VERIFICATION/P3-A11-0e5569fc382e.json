@@ -1,0 +1,44 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A11-0e5569fc382e",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 78.0,
+    "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+    "anchors": [
+      "St Paul's / Phillip Island",
+      "VPRS 18069/P0002",
+      "VPRS18069",
+      "exact Case Study 35 archival identifier"
+    ],
+    "hosts": [
+      "prov.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": true,
+    "visible_text": "VPRS 18069/P0002 — Voluntary Children's Homes Files, St Paul's / Seaside Gardens / Mission route Official PROV series route for restricted physical child-welfare records; exact VH items remain to be resolved. Public Record Office Victoria Public Record Office Victoria https://prov.vic.gov.au/archive/VPRS18069 https://prov.vic.gov.au/archive/VPRS18069 html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://prov.vic.gov.au/archive/VPRS18069",
+  "final_url": "https://prov.vic.gov.au/archive/VPRS18069",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "960fb00d2ccb455ade48c0586ab33bd80258adba6711623bbd0855010e1b8930",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-960fb00d2ccb455a",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-960fb00d2ccb455a.html",
+  "sha256": "960fb00d2ccb455ade48c0586ab33bd80258adba6711623bbd0855010e1b8930",
+  "bytes": 2424,
+  "page_count": null,
+  "extraction_path": "",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

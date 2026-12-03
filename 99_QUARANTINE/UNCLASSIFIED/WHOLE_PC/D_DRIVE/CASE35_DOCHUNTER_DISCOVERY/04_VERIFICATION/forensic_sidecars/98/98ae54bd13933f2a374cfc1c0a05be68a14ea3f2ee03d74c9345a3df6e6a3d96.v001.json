@@ -1,0 +1,207 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155813.4300928,
+  "sha256": "98ae54bd13933f2a374cfc1c0a05be68a14ea3f2ee03d74c9345a3df6e6a3d96",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0214.pdf",
+    "name": "CTJH.221.10008.0214.pdf",
+    "size": 117841,
+    "mtime": 1795423783.1038198,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0214.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0214.pdf",
+      "retrieved_at": "2026-12-01T20:10:13Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0214.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0214",
+      "CTJH.221.10008.0215",
+      "CTJH.221.10008.0216",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0214.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0214.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 117841,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¡<7Ëøqﬂb¨î2ı⁄‡\tô",
+      {
+        "hex": "b7e66598d000024891958fc985f736f9",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114103+11'00'",
+      "/ModDate": "D:20151119092027+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:41:03",
+      "xmp_modify_date": "2015-11-18T22:20:27",
+      "xmp_metadata_date": "2015-11-18T22:20:27",
+      "xmpmm_document_id": "uuid:9dfca993-ff47-4e68-be9c-4549eb28bfdc",
+      "xmpmm_instance_id": "uuid:ee0bf9ee-029d-4f17-a994-8a14ea9d0c67",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2143,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2729,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1912,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b35fc334a9431462b9520f18bc371db4039019d2b33ad3fded147215dbe4fd84",
+    "text_chars": 6786,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\98\\98ae54bd13933f2a374cfc1c0a05be68a14ea3f2ee03d74c9345a3df6e6a3d96.v001.txt",
+    "text": "CTJH.221.10008.0214\nMINUTES \nMeeting of the Curia to be held 81h floor. James Goold House \n228 Victoria Parade, East Melbourne on Wednesday, \n2\"a June. 2004 at 12.30pm \n1. Opening Prayer \n2. Present: Archbishop Hart, Bishops O'Connell, Deakin, Prowse, \nColeridge, Mgr Tomlinson. \n3. Apologies : Nil \n4. Minutes of Previous Meeting -19th May, 2004 \nMoved M Coleridge Seconded C Prowse Carried \n5. Matters Arising from the Minutes \n5.1 Father Greg Bennet - Assistance of Social Worker. The \nArchbishop has discussed the matter with Father Bennet who \n( undertook to raise the matter at the Committee Meeting of the \nPriests' Retirement Foundation with a view of the Foundation \nemploying such a person. \n5.2 Capital Projects - Regional Bishops to receive the Agenda for \nthe DPBFC Committee meetings, indicating projects seeking \napproval. The Vicar General will remind parish priests in the \nV G's Letter of the need for them to consult their Regional Bishop \nwhen they are planning any Capital Projects or the purchase or \nsale of any property. \n6. Priests: \n6.1 Father B Robinson- moving to Park Street, West Brunswick. \n6.2 Father J O'Connor - Various options were discussed as \npossible replacements for Father O'Connor, but as none seemed \nsuitable it was suggested that the Columbans, Franciscans or \nCarmelites might be approached. \n6.3 Father Paul Gurry - Bundoora. A complaint has been received \nof sexual harassment, which has been referred to the \nIndependent Commissioner. He is to invite the complainant to \nsee him. If the earlier complaints are verified, he will recommend \nFather Gurry take Administrative Leave until the matter is \nresolved. Father Gurry should be appraised of the situation \nimmediately upon his return from overseas. \n6.4 Father Kevin Eaton - West Preston - The Principal and one of \nthe teachers have complained to the Vicar General about Father \nEaton's behaviour in the Parish. Father Eaton will turn seventy­\nfive in October, 2004 and has spoken to the Vicar General about \nretiring at that time. He is interested in helping out in a parish, \nperhaps living in the second presbytery of twinned parishes. \nCTJH.221.10008.0215\n( \n7. Vacant Parishes - Armadale/Toorak and Croydon - The Archbishop \nhas appointed Father Brendan Hayes as Parish Priest of Armadale and \nToorak Parishes from the 301h June, 2004. The PAB has appointed a \nsub-committee to meet with the parish priests of Lilydale, Mt Evelyn, \nHealesville, Croydon and Mooroolbark to discuss strategies that might \nbe considered to cover Healesville, if no priest is available to take the \nparish of Healesville when Father Hayes moves. Bishop Deakin \nexpressed a wish to be included in the meeting. The PAB had \nrecommended to the Archbishop that Father Paul Taylor be invited to \nbe Parish Priest of Croydon Parish. He is presently overseas in Ireland. \nThe Archbishop is endeavouring to contact him, however, should he not \naccept the invitation, the Curia recommended that Father Peter \nMatheson be approached. It was considered that Father Gerard \nJohnson would be best left in Kyneton a little longer to assist in the \nhealing process there. \n8. Contemplate - Launch Out - Forthcoming Report of the Committee \nfor Mission, which will make recommendations - future planning. The \nArchbishop and Bishop Prowse reported on a very successful \ncelebration and exhibition at the Cathedral on Pentecost Sunday. \nConsiderable discussion followed in which the possibility of establishing \nan Office for Evangelisation was considered and the underpinning and \nscope of such an office was discussed. This, the draft report of the \nCommittee for Mission and its recommendations were made the agenda \nfor the Curia meeting on the 121h June, 2004 at the Archbishop's House. \n9. Korean Community \nBishop Deakin read a letter he had written to the Korean Community in \nsupport of their using the church at West Ivanhoe. There is no \nimmediate prospect of the two groups being reunited. \n10. Permanent Diaconate - Dean P Kenny will update his report made to \nthe Consultors then the discussion will be introduced to the Senate. \n11. Candidates for Further Study \nFather Linh Tran has been suggested for study in Canon Law as the \nVietnamese are prominent as clients at the Marriage Tribunal. His \nacademic ability would need to be considered and whether or not he \nhas a B. Theol. \n12. Chaplaincy at Universities- Paul Mees Proposal. \nBishop Coleridge has had a conversation with Mr Mees who has written \na memo as a follow-up of the conversation. Copies have been \ndistributed to the Curia for further consideration. A new Catholic society \ncould make a significant contribution on campus. \n13. General Business \n13.1 Father Elio Capra SOB will finish with the Archdiocesan RCIA in \nJuly, 2005. \n13.2 L'Osservatore Romano is undertaking a promotion exercise to lift \ntheir circulation. \nCTJH.221.10008.0216\n( \n14. \n( \n13.3 The prov1s1on of a Catholic chaplain for the Commonwealth \nGames in 2006 was raised and the suggestion of Father Anthony \nKerin was made. \n13.4 The Archbishop had received a letter from Father Greg Pritchard \nwith suggestions of various groups who might be invited to the \ndiocese to conduct parish missions. It has been acknowledged. \n13.5 The Catholic Charismatic Movement has expressed concern at \nvarious priests visiting parishes from overseas and taking up \ncollections. The concern centres around vetting such visitors and \nthe purposes to which the raised funds are put. Bishop Coleridge \nwill ask the Charismatic Movement to contact the Vicar General. \n13.6 Clergy Gathering. The Archbishop and the bishops will be \ninvolved with the gathering. \n13.7 Sacrament of Confirmation. The Archbishop inquired if all was \nwell in this area. \n13.8 A document of Faith Community Nursing was tabled and copies \ngiven to each of the Curia. The Archbishop wondered who pays? \n13.9 South Sudanese Community. Bishop Coleridge had attended a \nmeeting where there were representatives from the C E 0, \nMcKillop Centre, St Vincent de Paul and Cabrini Health to discuss \ncare of these people, especially in the western suburbs and the \nDandenong area. \n13.10 Diocesan Newspaper. It was suggested that this could be part of \na diocesan initiative in media and could be an important tool in \nthe diocesan thrust of evangelisation. \nMatters brought forward by the Business Manager (1.45pm) \nThe Business Manager spoke to his agenda and sought direction on the \ntwo options for the redevelopment of the kitchen/dinning room area of \nthe Corpus Christi College. After discussion the Curia supported the \nArchbishop on the option costing $1.4m. \nMEETING AT THE ARCHBISHOP'S HOUSE, \nSATURDAY, 12TH JUNE, 2004 \nAT 10:30AM AND LUNCH AT 1:00PM \nNext Meeting: WEDNESDAY 161h June, 2004 at 12:30pm ",
+    "text_excerpt": "CTJH.221.10008.0214\nMINUTES \nMeeting of the Curia to be held 81h floor. James Goold House \n228 Victoria Parade, East Melbourne on Wednesday, \n2\"a June. 2004 at 12.30pm \n1. Opening Prayer \n2. Present: Archbishop Hart, Bishops O'Connell, Deakin, Prowse, \nColeridge, Mgr Tomlinson. \n3. Apologies : Nil \n4. Minutes of Previous Meeting -19th May, 2004 \nMoved M Coleridge Seconded C Prowse Carried \n5. Matters Arising from the Minutes \n5.1 Father Greg Bennet - Assistance of Social Worker. The \nArchbishop has discussed the matter with Father Bennet who \n( undertook to raise the matter at the Committee Meeting of the \nPriests' Retirement Foundation with a view of the Foundation \nemploying such a person. \n5.2 Capital Projects - Regional Bishops to receive the Agenda for \nthe DPBFC Committee meetings, indicating projects seeking \napproval. The Vicar General will remind parish priests in the \nV G's Letter of the need for them to consult their Regional Bishop \nwhen they are planning any Capital Projects or the purchase or \nsale of any property. \n6. Priests: \n6.1 Father B Robinson- moving to Park Street, West Brunswick. \n6.2 Father J O'Connor - Various options were discussed as \npossible replacements for Father O'Connor, but as none seemed \nsuitable it was suggested that the Columbans, Franciscans or \nCarmelites might be approached. \n6.3 Father Paul Gurry - Bundoora. A complaint has been received \nof sexual harassment, which has been referred to the \nIndependent Commissioner. He is to invite the complainant to \nsee him. If the earlier complaints are verified, he will recommend \nFather Gurry take Administrative Leave until the matter is \nresolved. Father Gurry should be appraised of the situation \nimmediately upon his return from overseas. \n6.4 Father Kevin Eaton - West Preston - The Principal and one of \nthe teachers have complained to the Vicar General about Father \nEaton's behaviour in the Parish. Father Eaton will turn seventy­\nfive in October, 2004 and has spoken to the Vicar General about \nretiring at that time. He is interested in helping out in a parish, \nperhaps living in the second presbytery of twinned parishes. \nCTJH.221.10008.0215\n( \n7. Vacant Parishes - Armadale/Toorak and Croydon - The Archbishop \nhas appointed Father Brendan Hayes as Parish Priest of Armadale and \nToorak Parishes from the 301h June, 2004. The PAB has appointed a \nsub-committee to meet with the parish priests of Lilydale, Mt Evelyn, \nHealesville, Croydon and Mooroolbark to discuss strategies that might \nbe considered to cover Healesville, if no priest is available to take the \nparish of Healesville when Father Hayes moves. Bishop Deakin \nexpressed a wish to be included in the meeting. The PAB had \nrecommended to the Archbishop that Father Paul Taylor be invited to \nbe Parish Priest of Croydon Parish. He is presently overseas in Ireland. \nThe Archbishop is endeavouring to contact him, however, should he not \naccept the invitation, the Curia recommended that Father Peter \nMatheson be approached. It was considered that Father Gerard \nJohnson would be best left in Kyneton a little longer to assist in the \nhealing process there. \n8. Contemplate - Launch Out - Forthcoming Report of the Committee \nfor Mission, which will make recommendations - future planning. The \nArchbishop and Bishop Prowse reported on a very successful \ncelebration and exhibition at the Cathedral on Pentecost Sunday. \nConsiderable discussion followed in which the possibility of establishing \nan Office for Evangelisation was considered and the underpinning and \nscope of such an office was discussed. This, the draft report of the \nCommittee for Mission and its recommendations were made the agenda \nfor the Curia meeting on the 121h June, 2004 at the Archbishop's House. \n9. Korean Community \nBishop Deakin read a letter he had written to the Korean Community in \nsupport of their using the church at West Ivanhoe. There is no \nimmediate prospect of the two groups being reunited. \n10. Permanent Diaconate - Dean P Kenny will update his report made to \nthe Consultors then the discussion will be introduced to the Senate. \n11. Candidates for Further Study \nFather Linh Tran has been suggested for study in Canon Law as the \nVietnamese are prominent as clients at the Marriage Tribunal. His \nacademic ability would need to be considered and whether or not he \nhas a B. Theol. \n12. Chaplaincy at Universities- Paul Mees Proposal. \nBishop Coleridge has had a conversation with Mr Mees who has written \na memo as a follow-up of the conversation. Copies have been \ndistributed to the Curia for further consideration. A new Catholic society \ncould make a significant contribution on campus. \n13. General Business \n13.1 Father Elio Capra SOB will finish with the Archdiocesan RCIA in \nJuly, 2005. \n13.2 L'Osservatore Romano is undertaking a promotion exercise to lift \ntheir circulation. \nCTJH.221.10008.0216\n( \n14. \n( \n13.3 The prov1s1on of a Catholic chaplain for the Commonwealth \nGames in 2006 was raised and the suggestion of Father Anthony \nKerin was made. \n13.4 The Archbishop had received a letter from Father Greg Pritchard \nwith suggestions of various groups who might be invited to the \ndiocese to conduct parish missions. It has been acknowledged. \n13.5 The Catholic Charismatic Movement has expressed concern at \nvarious priests visiting parishes from overseas and taking up \ncollections. The concern centres around vetting such visitors and \nthe purposes to which the raised funds are put. Bishop Coleridge \nwill ask the Charismatic Movement to contact the Vicar General. \n13.6 Clergy Gathering. The Archbishop and the bishops will be \ninvolved with the gathering. \n13.7 Sacrament of Confirmation. The Archbishop inquired if all was \nwell in this area. \n13.8 A document of Faith Community Nursing was tabled and copies \ngiven to each of the Curia. The Archbishop wondered who pays? \n13.9 South Sudanese Community. Bishop Coleridge had attended a \nmeeting where there were representatives from the C E 0, \nMcKillop Centre, St Vincent de Paul and Cabrini Health to discuss \ncare of these people, especially in the western suburbs and the \nDandenong area. \n13.10 Diocesan Newspaper. It was suggested that this could be part of \na diocesan initiative in media and could be an important tool in \nthe diocesan thrust of evangelisation. \nMatters brought forward by the Business Manager (1.45pm) \nThe Business Manager spoke to his agenda and sought direction on the \ntwo options for the redevelopment of the kitchen/dinning room area of \nthe Corpus Christi College. After discussion the Curia supported the \nArchbishop on the option costing $1.4m. \nMEETING AT THE ARCHBISHOP'S HOUSE, \nSATURDAY, 12TH JUNE, 2004 \nAT 10:30AM AND LUNCH AT 1:00PM \nNext Meeting: WEDNESDAY 161h June, 2004 at 12:30pm "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0214",
+        "CTJH.221.10008.0215",
+        "CTJH.221.10008.0216"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0214",
+        "CTJH.221.10008.0215",
+        "CTJH.221.10008.0216"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred",
+        "document"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A13C37CBF8719462A8EE329A878209F4><B7E66598D000024891958FC985F736F9>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0214 MINUTES"
+    ]
+  },
+  "analysis_fingerprint": "f0d7698fd00efe01727c3e81b165b48143bcb9afb651081330e2ae5baa452bfa",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\98\\98ae54bd13933f2a374cfc1c0a05be68a14ea3f2ee03d74c9345a3df6e6a3d96.v001.json"
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147080.8047454,
+  "sha256": "1ced48cd14d76a6011a07e5c7c386e60a39ff2a5fd3dc5cae379bac1a2f26a53",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0016_R.pdf",
+    "name": "CTJH.221.06005.0016_R.pdf",
+    "size": 138531,
+    "mtime": 1795422198.1163468,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0016_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0016_R.pdf",
+      "retrieved_at": "2026-12-01T17:44:40Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0016_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06005.0016_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0016_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0016_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 138531,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "²e˘šQNËH™%QÏQJŒł",
+      "Ö¸ZÎ«Œ˘N‘FA\u0004ÜœåU"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123134546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123134546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:45:46",
+      "xmp_modify_date": "2015-11-23T02:45:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:45:46",
+      "xmpmm_document_id": "uuid:6eb7ed19-b150-4540-84b4-735d101e8a74",
+      "xmpmm_instance_id": "uuid:b8057548-1ccd-4565-ba83-cc5939edc492",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1327,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 859.0,
+            "width": 618.0,
+            "height": 872.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 859.0,
+            "width": 618.0,
+            "height": 872.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d92c8b9e6ed09993fcc4349d198e2ca6e21061874b674279c256f84ab85e7309",
+    "text_chars": 1327,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1c\\1ced48cd14d76a6011a07e5c7c386e60a39ff2a5fd3dc5cae379bac1a2f26a53.v001.txt",
+    "text": "Commission Into Sexual Abuse \nPeter O'Callaghan Q.C. \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \n21 May 1997 \nTel: 9221 6190 \nFax 9221 6191 \nPRIVATE AND CONFIDENTIAL \nReverend Father W.N. Baker \nSt. James Parish \n177 Somerset Street \nNorth Richmond 3121 \nDear Father Baker, \nI am an Independent Commissioner appointed by Archbishop Pell to enquire into \nallegations of sexual abuse by priests, religious and clergy within the Archdiocese of \nMelbourne. I enclose herewith a copy of the Terms and Conditions of my \nappointment, and also a copy of my appointment as a delegate of the Archbishop \npursuant to Canon 1717. \nI have also received information as to other allegations of sexual abuse. \nIn the circumstances I have decided that I should recommend to Archbishop Pell that \nyou be given administrative leave pending further investigations into the above, and \npossibly the holding of hearings in respect· of these complaints. \nIn so recommending, and if the recommendation is implemented, it is stressed that \nthis does not signify in any way whatsoever that I have made any decision as to the \nvalidity or otherwise of the complaints. \nI have provided a copy of this letter to Archbishop Pell. I will be communicating with \nyou further in the near future. \nYours sincerely, \nCTJH.221.06005.0016_R",
+    "text_excerpt": "Commission Into Sexual Abuse \nPeter O'Callaghan Q.C. \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \n21 May 1997 \nTel: 9221 6190 \nFax 9221 6191 \nPRIVATE AND CONFIDENTIAL \nReverend Father W.N. Baker \nSt. James Parish \n177 Somerset Street \nNorth Richmond 3121 \nDear Father Baker, \nI am an Independent Commissioner appointed by Archbishop Pell to enquire into \nallegations of sexual abuse by priests, religious and clergy within the Archdiocese of \nMelbourne. I enclose herewith a copy of the Terms and Conditions of my \nappointment, and also a copy of my appointment as a delegate of the Archbishop \npursuant to Canon 1717. \nI have also received information as to other allegations of sexual abuse. \nIn the circumstances I have decided that I should recommend to Archbishop Pell that \nyou be given administrative leave pending further investigations into the above, and \npossibly the holding of hearings in respect· of these complaints. \nIn so recommending, and if the recommendation is implemented, it is stressed that \nthis does not signify in any way whatsoever that I have made any decision as to the \nvalidity or otherwise of the complaints. \nI have provided a copy of this letter to Archbishop Pell. I will be communicating with \nyou further in the near future. \nYours sincerely, \nCTJH.221.06005.0016_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06005.0016_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06005.0016_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "21 May 1997"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "Commission Into Sexual Abuse Peter O'Callaghan Q.C"
+    ]
+  },
+  "analysis_fingerprint": "459146cfbdf8bc48b2f56c4c753a79ff6ff096249e756c2f4acfc630b828a247",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1c\\1ced48cd14d76a6011a07e5c7c386e60a39ff2a5fd3dc5cae379bac1a2f26a53.v001.json"
+}

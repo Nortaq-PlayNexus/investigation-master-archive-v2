@@ -1,0 +1,152 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156213.1524782,
+  "sha256": "38868e0c0b0e30c3a467187f4cafe26850331a647d0bb72b5483608adb8f6868",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0090.pdf",
+    "name": "CTJH.221.14002.0090.pdf",
+    "size": 144265,
+    "mtime": 1795423809.6768038,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0090.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0090.pdf",
+      "retrieved_at": "2026-12-01T20:16:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0090.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0090",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0090.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0090.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 144265,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ﬁzÈł«˜¾I¹\r€×]Z¼”",
+      "\u0002ˇ\u0006OžIÊOﬁ÷Üˆó&`\u0007"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120161038+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120161038+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T05:10:38",
+      "xmp_modify_date": "2015-11-20T05:10:38",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T05:10:38",
+      "xmpmm_document_id": "uuid:c0466719-1fdc-4bf6-8b93-55e3a16b328a",
+      "xmpmm_instance_id": "uuid:adb28a1c-bf1e-47e0-8468-9c4ba5f177d9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1030,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.92,
+            "top": 847.2,
+            "width": 601.92,
+            "height": 847.2
+          },
+          "crop_box": {
+            "left": 2.88,
+            "bottom": 2.39999,
+            "right": 598.56,
+            "top": 844.8,
+            "width": 595.68,
+            "height": 842.40001
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "70ee93cf9fd796da36f986d1b4179aa78d0f931fac35925f3ff5cd5ea2e436de",
+    "text_chars": 1030,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\38\\38868e0c0b0e30c3a467187f4cafe26850331a647d0bb72b5483608adb8f6868.v001.txt",
+    "text": "Fr Barry Robinson \nSt Mary's Presbytery \n116 Cecil Street \nWILLIAMSTOWN \nDear Father Barry, \nCT JH.221 .14002.0090 \nSt . Patrick's Cathedral \nMelbourne Vic 3002 \n13 May 2004 \nBy this letter I request that you voluntarily stand aside from any public \nexercise of your priestly ministry until the completion of the criminal \ninvestigation at present being undertaken in Boston, USA. \nThis request in no way implies culpability on your part, or restricts your \nright of defence in any action, in either the civil or canonical sphere. It \nseeks to allow the investigation to be carried out without undue harm or \nattention to your just reputation. · \nI request that you reside at a mutually agreed location, and agree not to \nenter the parish of Williamstown during this time. I request that you do not \nspeak with the mass media concerning this. \n· I make all these requests for your own welfare, the good of the Church, \nand the calm conduct of the investigation. \nYours sincerely in Christ, \nMo~R~1~D \nArchbishop of Melbourne \n13~ ",
+    "text_excerpt": "Fr Barry Robinson \nSt Mary's Presbytery \n116 Cecil Street \nWILLIAMSTOWN \nDear Father Barry, \nCT JH.221 .14002.0090 \nSt . Patrick's Cathedral \nMelbourne Vic 3002 \n13 May 2004 \nBy this letter I request that you voluntarily stand aside from any public \nexercise of your priestly ministry until the completion of the criminal \ninvestigation at present being undertaken in Boston, USA. \nThis request in no way implies culpability on your part, or restricts your \nright of defence in any action, in either the civil or canonical sphere. It \nseeks to allow the investigation to be carried out without undue harm or \nattention to your just reputation. · \nI request that you reside at a mutually agreed location, and agree not to \nenter the parish of Williamstown during this time. I request that you do not \nspeak with the mass media concerning this. \n· I make all these requests for your own welfare, the good of the Church, \nand the calm conduct of the investigation. \nYours sincerely in Christ, \nMo~R~1~D \nArchbishop of Melbourne \n13~ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "13 May 2004"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<937AC89BAB1FBE49B90DA0D75D5ABC8E><0219064F9E49CA4F93F7DC1AF3266007>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Fr Barry Robinson St Mary's Presbytery"
+    ]
+  },
+  "analysis_fingerprint": "368f3133cc43bb128368e6356fc55372f28e4b803db8f12c031341644b622ca2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\38\\38868e0c0b0e30c3a467187f4cafe26850331a647d0bb72b5483608adb8f6868.v001.json"
+}

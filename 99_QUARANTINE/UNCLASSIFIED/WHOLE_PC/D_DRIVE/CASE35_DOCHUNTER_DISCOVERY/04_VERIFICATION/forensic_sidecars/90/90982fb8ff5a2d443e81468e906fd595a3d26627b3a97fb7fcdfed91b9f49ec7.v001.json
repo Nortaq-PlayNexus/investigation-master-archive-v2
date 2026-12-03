@@ -1,0 +1,265 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147563.281026,
+  "sha256": "90982fb8ff5a2d443e81468e906fd595a3d26627b3a97fb7fcdfed91b9f49ec7",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06023.0011_R.pdf",
+    "name": "CTJH.221.06023.0011_R.pdf",
+    "size": 857634,
+    "mtime": 1795422262.3436983,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06023.0011_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06023.0011_R.pdf",
+      "retrieved_at": "2026-12-01T17:52:42Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06023.0011_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06023.0011_R",
+      "CTJH.221.06023.0012_R",
+      "CTJH.221.06023.0013_R",
+      "CTJH.221.06023.0014_R",
+      "CTJH.221.06023.0015_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06023.0011_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06023.0011_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 857634,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "12adc366d3d74f44bdbca676fc6b7492",
+        "truncated": false
+      },
+      {
+        "hex": "b0d0fd82cc3c6844896bf16a98d67816",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109191546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109191546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "9/11/2015",
+      "/iCourts.Stamper.Time": "7:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:15:46",
+      "xmp_modify_date": "2015-11-09T08:15:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:15:46",
+      "xmpmm_document_id": "uuid:fa809efa-1521-4eea-a2cf-4c049b816a83",
+      "xmpmm_instance_id": "uuid:4cfaac16-e45b-4b81-92f2-3e28c671602f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3085,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.0,
+            "top": 854.0,
+            "width": 617.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.0,
+            "top": 854.0,
+            "width": 617.0,
+            "height": 867.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2849,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 854.0,
+            "width": 618.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 854.0,
+            "width": 618.0,
+            "height": 867.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2960,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 855.0,
+            "width": 618.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 855.0,
+            "width": 618.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1338,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 854.0,
+            "width": 614.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 854.0,
+            "width": 614.0,
+            "height": 867.0
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 328,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.4,
+            "top": 854.44,
+            "width": 616.4,
+            "height": 867.44
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.4,
+            "top": 854.44,
+            "width": 616.4,
+            "height": 867.44
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a10d1f035814c32d63e5bdab79ba4423867c9ebf3eb50262086bd4188649dcb1",
+    "text_chars": 10564,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\90\\90982fb8ff5a2d443e81468e906fd595a3d26627b3a97fb7fcdfed91b9f49ec7.v001.txt",
+    "text": "' r·· \n~lsr_r ----- ..-.>al tes:-\nthe REDACTED I am 51 years of age and I was born on 1943. \nI was living with my parents on a farm \nin Dandenong in 1956 when I first met Father O\"DONNELL in . September \nwhen he was appointed parish priest at Dandenong. I was 13 years of age at \nthat time and attending St. Marys in Dandenong. The presbytery at St. Marys \nwas in a run down condition, at this time and in need of urgent repairs. Father \nO\"DONNELL would attend at our school and get boys from the senior grades, \nyears 7 & 8 to help with the repairs to the presbytery. This occurred during the \nschool day, and after our exams had been completed, this occurred on a regular \nbasis, at least 3 or 4 times a week. There would be about 15 or so boys and we \nwould clean up the rubbish, and cleaned a lot of the rooms ready for painting, \nand then painted these rooms. All these jobs were done under the control of \nFather O'DONNELL. \nDuring these jobs, Father O'DONNELL \nwould split the boys into groups, with some working inside the building and \nothers working outside the building. On one of these times O'DONNELL had \nme working inside one the rooms cleaning down the walls. I was working in \nthere on my own, when O'DONNELL came into the room and as I was wearing \nshort pants at that time, he just put his hand up my pants leg and started to \nplay with my penis, inside my underpants. He continued to do this for several \nminutes. I was terrified and did not understand what was happening. I could \nnot understand why he was doing this to me. I don't remember what happened, \nbut something occurred which made O'DONNELL stop playing with my penis \nand he left the room. I still did not understand what was happening but did \nnot tell anybody what happened, as I was too scared to mention it to anyone. \nBy N ovem.ber, that same year, I was \npainting rooms every night after school. On a lot of occasions there were men \nworking there also, including my father, if he had the time. When my father \nworked there I would go home with him. If I was working there with \nO'DONNELL, and nobody else, he would run me home after we had finished. \nOn these occasions, before leaving we would have a drink in his office and then \nhe would make some sort of excuse as to why we would have to go into his \nbedroom which was next to the office. Once inside his bedroom he would take \nmy pants off, including my underpants, and then we would finish up on his \nbed. He would get me to lie on my right side, facing the wall and he would lie \nbehind me, facing the same direction as me. I could feel him moving around \nand I knew that he was removing his trousers. I would then feel him rubbing \nhis erect penis hard against my backside. He would do this for several minutes \nuntil he ejaculated, usually against my backside. He would tell me that he \n\"loved me a lot\" and then he would run me home to the farm. I never told \nanyone about these incidents because I believed that no-one would believe me, \nespecially my parents who were devout catholics. ~ \n~B~T~T~~~~~~~~~~~~~~ \nCTJH.221.06023.0011_R\nIt was especially difficult for me during \nthe Christmas school holidays, of that year. I was an altar boy at this time and \nmost of my school holidays were spent at the presbytery . If not every day, it \nwas certainly every second day that O'DONNELL would either take me to his \nbedroom and molest me as I have just described, or he would put bis band up \nmy pants leg and pOay with my penis. It was always 'flesh on flesh', by that I \nmean that it was never over the outside of my clothing, always with his bands \ntouching my flesh. \nIn February, 1957, I had turned 14 and \nO'DONNELL started up a cub and scout group, meeting at the Dandenong \nShowgrounds hall on a Friday night. Because we lived out of town, I had no \nway of getting to and from scouts, so I would stay at the presbytery after \nschool, with O'DONNELL. I would go to scouts from there and then run me \nhome afterwards. Whilst I was at the presbytery I would have to take a \nshower before changing for scouts. On each occasion that I took a shower \nO'DONNELL would walk into the shower and play with my penis. He would be \ndressed on these occasions. He would do this for several minutes and then \nleave. He would say things to me but I cannot remember what sort of things \nhe said. Because I was scared of having to take a shower, knowing he would \ncome in and molest me, I began to make up excuses as to why I couldn't have a \nshower. Things like I forgot to bring my uniform with me;. or wait and have a \nquick shower when he was busy with people that had appointments with him. \nAs this molesting continued at every \navailable opportunity to O'DONNELL, I began missing scout meetings. \nOn the 26th of July, 1957 it was \nO'DONNELL's anniversary of his ordination into the priesthood, and he took \nme to the Dandenong Drive-Inn to celebrate bis ordination. We were in the \nfront seat of his car, a Ford Falcon, which he had borrowed. He was in the \ndrivers seat and I was in the front passenger seat, which was a bench seat. \nDuring the pictures he placed his hand down the front of my trousers and \nplayed with my penis. Whilst he was doing this his pants were undone at the \nfront and he had his erect penis exposed and he was masturbating himself. \nHe continued doing this until he ejaculated. I still did not understand what \nwas going on, or why he was doing this to me. \nOn the 22nd of October of that year, it \nwas O'DONNELL's birthday and he took a group of us, about 5 boys I think, to \nthe same Drive-Inn. Whilst we were there he did the same thing to me, that is \nhe played with my penis whilst he masturbated himself. He did this while the \nother boys were in the back seat watching the picture. I don't know if any of \nthe other boys were aware of what he was doing at that time. I was shocked \nthat he did this while they were in the car. BTT \nCTJH.221.06023.0012_R\n.. \nDuring this same year, 1957, I was \ndriving O'DONNELL's car around, with him beside me. He had a V.W. at that \ntime. When I was driving him around, he would play with my penis and at the \nsame time masturbate him.self. This happened almost every time he let me \ndrive his car. \nOn the 6th of June, 1958 I was 15 years \nold and I remember that the parish priest at Berwick Father WEDGE was \nkilled in a plane crash, which left the town of Berwick without a priest, and the \npresbytery was empty after that time. On that day O'DONNELL had been \ndirected to go to Berwick and stay the night in case somebody tried to break \ninto the presbytery. He was also required to conduct Mass the following day, \nwhich was Sunday. O'DONNELL attended at our farm, picked me up and we \ndrove to Berwick, and stayed the night there. We ended up sleeping in the \nsame bed together, and once again he had me lay on my side and he lay behind \nme and rubbed his penis against my backside until he ejaculated. This \nhappened prior to me going to sleep and again after I awoke the following \nmorning. He then left me and went and said Mass. It was around this time \nthat I started to experience being aroused by what O'DONNELL was doing to \nme and on these occasions I started to get an erection when he played with my \npenis. Even at this time, I had not been told the facts of life by anyone, so I did \nnot understand what was happening to me. Even though he used to play with \nmy erect penis for several minutes at a time, he never brought me to \nejaculation, or any satisfaction of any type. \nIn December, 1958 I remember it was the \nday that they erected a cross at the new church at St. Marys in Dandenong. I \ndon't remember how it came about, but I ended up in his bedroom and again he \nmolested me as I have just described. \nAround about this time, as I was \napproaching 16 years of age, I was to move into Senior Scouts and the then \nscout master Gerard DRUMMOND came to me and asked me what I was going \nto do about scouts. He had been on my back about not attending scouts and \nwanted to know why I was staying away. I made arrangements to meet him at \nhis house at a later time, and when I did attend at his house, I told him what \nO'DONNELL had been doing to me over the years. \nWe decided between us, that it was \nuseless to go to anyone about this other than the church authorities. I told \nDRUMMOND that I wanted this stopped, as I could not put up with it any \nlonger. I was aware that DRUMMOND had made an appointment to see the \nVicar General, who was Monsignor MORAN. I was aware that DRUMMOND \nkept that appointment, but I do not know what the outcome of it was. \nA couple of days after DRUMMOND's \nmeeting with MORAN, I was playing football in the church grounds and saw a \nman whom I believed to be a Bishop, walk up the path into the presbytery. I. \nbelieved he was a bishop because he was dressed in ~~ck robes with red piping \nBTT \nCTJH.221.06023.0013_R\nand a red sash and a red hat. I didn't know what was going on, and became \nvery frightened. I thought I knew why he was there, so I left immediately and \nwent home. \nAbout 1 or 2 days after this, \nO'DONNELL came and spoke to me, \"I'm not crook on you for reporting me. It \nis a weakness I have, only with you and its because you've done so much for me \nand I love you so much.\" He then said, \"Do you think there is anyone else that \nI am doing this to?\" He then mentioned several names which I am· not prepared \nto list, at this time. I said to him, \"No.\" because I had no reason to suspect \nthat he was doing this to any other boys. I thought that I was the only one. \nHe said, \"Not to worry, everything is fixed and it wont happen again.\" \nO'DONNELL did not touch me again \nafter this time. \nAfter this time, I tried to avoid \nO'DONNELL on a one to one basis, and only mixed with him in groups. Over \na period of time, my confidence grew and my respect for his position and that I \nbelieved he had overcome his weakness, that our friendship began to get \nstronger again. It was only after I learned that I was not the only boy that he \nhad molested over those years, and after· that re orted these mat rs to the \np~~. BTI \nStatement taken and signature witnesse \nby me at the Hastings Police Station on \n24/05/94. \nCTJH.221.06023.0014_R\n, . \nI hereby acknowledge that this statement \nis true and conect and I make it in the belief a person 2 a false \nstatement in the circumstances, ~ liable to the pe ~~L:. . ~. \nAcknowledgement taken and signature witnessed \nby me at the Hastings Police Station on 24/05/94 \n~0 \nK. ?~KENZIE \nS~. DET. 15278 \nCTJH.221.06023.0015_R",
+    "text_excerpt": "' r·· \n~lsr_r ----- ..-.>al tes:-\nthe REDACTED I am 51 years of age and I was born on 1943. \nI was living with my parents on a farm \nin Dandenong in 1956 when I first met Father O\"DONNELL in . September \nwhen he was appointed parish priest at Dandenong. I was 13 years of age at \nthat time and attending St. Marys in Dandenong. The presbytery at St. Marys \nwas in a run down condition, at this time and in need of urgent repairs. Father \nO\"DONNELL would attend at our school and get boys from the senior grades, \nyears 7 & 8 to help with the repairs to the presbytery. This occurred during the \nschool day, and after our exams had been completed, this occurred on a regular \nbasis, at least 3 or 4 times a week. There would be about 15 or so boys and we \nwould clean up the rubbish, and cleaned a lot of the rooms ready for painting, \nand then painted these rooms. All these jobs were done under the control of \nFather O'DONNELL. \nDuring these jobs, Father O'DONNELL \nwould split the boys into groups, with some working inside the building and \nothers working outside the building. On one of these times O'DONNELL had \nme working inside one the rooms cleaning down the walls. I was working in \nthere on my own, when O'DONNELL came into the room and as I was wearing \nshort pants at that time, he just put his hand up my pants leg and started to \nplay with my penis, inside my underpants. He continued to do this for several \nminutes. I was terrified and did not understand what was happening. I could \nnot understand why he was doing this to me. I don't remember what happened, \nbut something occurred which made O'DONNELL stop playing with my penis \nand he left the room. I still did not understand what was happening but did \nnot tell anybody what happened, as I was too scared to mention it to anyone. \nBy N ovem.ber, that same year, I was \npainting rooms every night after school. On a lot of occasions there were men \nworking there also, including my father, if he had the time. When my father \nworked there I would go home with him. If I was working there with \nO'DONNELL, and nobody else, he would run me home after we had finished. \nOn these occasions, before leaving we would have a drink in his office and then \nhe would make some sort of excuse as to why we would have to go into his \nbedroom which was next to the office. Once inside his bedroom he would take \nmy pants off, including my underpants, and then we would finish up on his \nbed. He would get me to lie on my right side, facing the wall and he would lie \nbehind me, facing the same direction as me. I could feel him moving around \nand I knew that he was removing his trousers. I would then feel him rubbing \nhis erect penis hard against my backside. He would do this for several minutes \nuntil he ejaculated, usually against my backside. He would tell me that he \n\"loved me a lot\" and then he would run me home to the farm. I never told \nanyone about these incidents because I believed that no-one would believe me, \nespecially my parents who were devout catholics. ~ \n~B~T~T~~~~~~~~~~~~~~ \nCTJH.221.06023.0011_R\nIt was especially difficult for me during \nthe Christmas school holidays, of that year. I was an altar boy at this time and \nmost of my school holidays were spent at the presbytery . If not every day, it \nwas certainly every second day that O'DONNELL would either take me to his \nbedroom and molest me as I have just described, or he would put bis band up \nmy pants leg and pOay with my penis. It was always 'flesh on flesh', by that I \nmean that it was never over the outside of my clothing, always with his bands \ntouching my flesh. \nIn February, 1957, I had turned 14 and \nO'DONNELL started up a cub and scout group, meeting at the Dandenong \nShowgrounds hall on a Friday night. Because we lived out of town, I had no \nway of getting to and from scouts, so I would stay at the presbytery after \nschool, with O'DONNELL. I would go to scouts from there and then run me \nhome afterwards. Whilst I was at the presbytery I would have to take a \nshower before changing for scouts. On each occasion that I took a shower \nO'DONNELL would walk into the shower and play with my penis. He would be \ndressed on these occasions. He would do this for several minutes and then \nleave. He would say things to me but I cannot remember what sort of things \nhe said. Because I was scared of having to take a shower, knowing he would \ncome in and molest me, I began to make up excuses as to why I couldn't have a \nshower. Things like I forgot to bring my uniform with me;. or wait and have a \nquick shower when he was busy with people that had appointments with him. \nAs this molesting continued at every \navailable opportunity to O'DONNELL, I began missing scout meetings. \nOn the 26th of July, 1957 it was \nO'DONNELL's anniversary of his ordination into the priesthood, and he took \nme to the Dandenong Drive-Inn to celebrate bis ordination. We were in the \nfront seat of his car, a Ford Falcon, which he had borrowed. He was in the \ndrivers seat and I was in the front passenger seat, which was a bench seat. \nDuring the pictures he placed his hand down the front of my trousers and \nplayed with my penis. Whilst he was doing this his pants were undone at the \nfront and he had his erect penis exposed and he was masturbating himself. \nHe continued doing this until he ejaculated. I still did not understand what \nwas going on, or why he was doing this to me. \nOn the 22nd of October of that year, it \nwas O'DONNELL's birthday and he took a group of us, about 5 boys I think, to \nthe same Drive-Inn. Whilst we were there he did the same thing to me, that is \nhe played with my penis whilst he masturbated himself. He did this while the \nother boys were in the back seat watching the picture. I don't know if any of \nthe other boys were aware of what he was doing at that time. I was shocked \nthat he did this while they were in the car. BTT \nCTJH.221.06023.0012_R\n.. \nDuring this same year, 1957, I was \ndriving O'DONNELL's car around, with him beside me. He had a V.W. at that \ntime. When I was driving him around, he would play with my penis and at the \nsame time masturbate him.self. This happened almost every time he let me \ndrive his car. \nOn the 6th of June, 1958 I was 15 years \nold and I remember that the parish priest at Berwick Father WEDGE was \nkilled in a plane crash, which left the town of Berwick without a priest, and the \npresbytery was empty after that time. On that day O'DONNELL had been \ndirected to go to Berwick and stay the night in case somebody tried to break \ninto the presbytery. He was also required to conduct Mass the following day, \nwhich was Sunday. O'DONNELL attended at our farm, picked me up and we \ndrove to Berwick, and stayed the night there. We ended up sleeping in the \nsame bed together, and once again he had me lay on my side and he lay behind \nme and rubbed his penis against my backside until he ejaculated. This \nhappened prior to me going to sleep and again after I awoke the following \nmorning. He then left me and went and said Mass. It was around this time \nthat I started to experience being aroused by what O'DONNELL was doing to \nme and on these occasions I started to get an erection when he played with my \npenis. Even at this time, I had not been told the facts of life by anyone, so I did \nnot understand what was happening to me. Even though he used to play with \nmy erect penis for several minutes at a time, he never brought me to \nejaculation, or any satisfaction of any type. \nIn December, 1958 I remember it was the \nday that they erected a cross at the new church at St. Marys in Dandenong. I \ndon't remember how it came about, but I ended up in his bedroom and again he \nmolested me as I have just described. \nAround about this time, as I was \napproaching 16 years of age, I was to move into Senior Scouts and the then \nscout master Gerard DRUMMOND came to me and asked me what I was going \nto do about scouts. He had been on my back about not attending scouts and \nwanted to know why I was staying away. I made arrangements to meet him at \nhis house at a later time, and when I did attend at his house, I told him what \nO'DONNELL had been doing to me over the years. \nWe decided between us, that it was \nuseless to go to anyone about this other than the church authorities. I told \nDRUMMOND that I wanted this stopped, as I could not put up with it any \nlonger. I was aware that DRUMMOND had made an appointment to see the \nVicar General, who was Monsignor MORAN. I was aware that DRUMMOND \nkept that appointment, but I do not know what the outcome of it was. \nA couple of days after DRUMMOND's \nmeeting with MORAN, I was playing football in the church grounds and saw a \nman whom I believed to be a Bishop, walk up the path into the presbytery. I. \nbelieved he was a bishop because he was dressed in ~~ck robes with red piping \nBTT \nCTJH.221.06023.0013_R\nand a red sash and a red hat. I didn't know what was going on, and became \nvery frightened. I thought I knew why he was there, so I left immediately and \nwent home. \nAbout 1 or 2 days after this, \nO'DONNELL came and spoke to me, \"I'm not crook on you for reporting me. It \nis a weakness I have, only with you and its because you've done so much for me \nand I love you so much.\" He then said, \"Do you think there is anyone else that \nI am doing this to?\" He then mentioned several names which I am· not prepared \nto list, at this time. I said to him, \"No.\" because I had no reason to suspect \nthat he was doing this to any other boys. I thought that I was the only one. \nHe said, \"Not to worry, everything is fixed and it wont happen again.\" \nO'DONNELL did not touch me again \nafter this time. \nAfter this time, I tried to avoid \nO'DONNELL on a one to one basis, and only mixed with him in groups. Over \na period of time, my confidence grew and my respect for his position and that I \nbelieved he had overcome his weakness, that our friendship began to get \nstronger again. It was only after I learned that I was not the only boy that he \nhad molested over those years, and after· that re orted these mat rs to the \np~~. BTI \nStatement taken and signature witnesse \nby me at the Hastings Police Station on \n24/05/94. \nCTJH.221.06023.0014_R\n, . \nI hereby acknowledge that this statement \nis true and conect and I make it in the belief a person 2 a false \nstatement in the circumstances, ~ liable to the pe ~~L:. . ~. \nAcknowledgement taken and signature witnessed \nby me at the Hastings Police Station on 24/05/94 \n~0 \nK. ?~KENZIE \nS~. DET. 15278 \nCTJH.221.06023.0015_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06023.0011_R",
+        "CTJH.221.06023.0012_R",
+        "CTJH.221.06023.0013_R",
+        "CTJH.221.06023.0014_R",
+        "CTJH.221.06023.0015_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06023.0011_R",
+        "CTJH.221.06023.0012_R",
+        "CTJH.221.06023.0013_R",
+        "CTJH.221.06023.0014_R",
+        "CTJH.221.06023.0015_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "24/05/94"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "' r·· ~lsr_r ----- ..-.>al tes:-"
+    ]
+  },
+  "analysis_fingerprint": "0bff7f02d0d9bb589f80d6aefab1c66c6f68b46ae6bcacc53f5f50a0287ea838",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\90\\90982fb8ff5a2d443e81468e906fd595a3d26627b3a97fb7fcdfed91b9f49ec7.v001.json"
+}

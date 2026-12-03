@@ -1,0 +1,223 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145613.0030837,
+  "sha256": "695ea30af433e62ec4d8eba3128f22f9b8545d8ffcb9f2a27443dd587aac4d6d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.1004.0001.0002_R.pdf",
+    "name": "COM.1004.0001.0002_R.pdf",
+    "size": 25566608,
+    "mtime": 1795421966.443066,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.1004.0001.0002_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.1004.0001.0002_R.pdf",
+      "retrieved_at": "2026-12-01T17:20:12Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.1004.0001.0002_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.1004.0001.0002_R",
+      "COM.1004.0001.0003_R",
+      "COM.1004.0001.0004_R",
+      "COM.1004.0001.0005_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 25566608,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "'™Šˇ+—áNŽ|íÑ|ÎúS",
+      {
+        "hex": "15bb692ae31aad4cac5dd8e02ff1cab2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151124094541+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151124094541+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "9:46 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T22:45:41",
+      "xmp_modify_date": "2015-11-23T22:45:41",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T22:45:41",
+      "xmpmm_document_id": "uuid:f61d9156-bcd9-4820-9a16-b8e1ea23c677",
+      "xmpmm_instance_id": "uuid:a36fd289-1ef9-49dc-8733-1e3be700a62d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 26,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 387,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 541,
+          "has_text": true,
+          "image_count": 8,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 495,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.16,
+            "width": 621.2,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 855.16,
+            "width": 621.2,
+            "height": 868.16
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 819,
+          "has_text": true,
+          "image_count": 10,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "00699c1070b218031a2ef1e1908185f772a23641166d7914271a05b3999af119",
+    "text_chars": 2245,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\69\\695ea30af433e62ec4d8eba3128f22f9b8545d8ffcb9f2a27443dd587aac4d6d.v001.txt",
+    "text": ".. ·· -·· .... \ng+he-i ? 1 ' ·1c; t l_ ., ·; , Jp+h~ . . \n·. ·: ;:;i:~i~~ i~ .• • . 1_c::JL.:.>:'. - ~·:: so'-f-- · ·----- - . \n. ,:~ \n.. ··_. · :. fr~~{~~[;_·; ~: . ·: _·~ -- \\·. · ~ ~ ~- : - .·~-~-1-&:;jf · · y~Jj~ ----~~~=-· : ·: ~-- -· =~ - -- ·- --~:-. ... \n. : . .\": ·.···\\'. \";:····.'.::· - - ~~t· :·:.:::_ ._. ..... \n<· te .. b~ .-:: ... : .. ~~~ --- : . .. \nCOM.1004.0001.0002_R\n. s ·11- or'\\ hi .. s knee. 1 \n~ ~o 6cord \ntWiH ~-- ~~g.,._ .... ,., •. ·.·•·· .. • • C ~;!:~1t\\¥~¢J. 'i:s ~ f- c~ess ~:::J ~e -i~<: .. :: igt~•::f·.••• :1~''°\" .. ~iic ~ jf;. --i= t'Y\\.L) ·~~ ~h \n~.·.·~·~\"\"Y .. :c:~ .. -•-· -· .•. I~ ocl=Ss '0 u~e\"= i \n· · .. · .. .. me 1 ~ er \n. . . I~~ ·\"' ': '~~ f f'r 1 CG+ ' s = \n. ,.,,., : . \n[~~-~~~~f ~ . -+~= p,.,,~~ I · ~ \n·:: ''· .. ~0. . ·H·e. ~+ -+o \n.· '~~ ,:1+-h COVV'\\Fr t- b_,,t.f- . 1· \n.· •. . · ~~~-~~~~~~ \n·· .. • ... {Jr~~ s;~.oJ~ ...... r\\.=+h·u \n·.·. · . . ... \nCOM.1004.0001.0003_R\n \nr-eC<::)n C :1 I~ crh'ov\\ \n. ' \nI.<: · ~ crl I _ . · +~-t~ \n. / \n! - ~C: -~.~~ -·:.3~ ; ~ ~- -Y~- ,-~e o. kc;~ I~ _s q \n- - -~~;-~:-- ; >;. J- al~ ·i _e_Jf- d1- ~e/l ) \n. ~:--~· -- -- .. ... l--(c¥ --f~Gh,·pcs . \n;_ Q _J~-~, .. .. ~n ~ -t~ ~ch \n~'6 'Jlbs-2' \no,-' - I C'1 .. e_/' \n·cr:=d I \n~~-~~-,.~~ ' 4e_ \n(\\~- · ~t:j \ncrs \n- -~\"~ ' --- ...... b,,,.,.,, ._··········.·.··_.· . I ~c__. @~ +I . ~.d \nt~~ J31:fi ::y _ d~;~~D~~h ~ \nme_ . . . \n· .. , . . · \n- ,:t.. ~ . . . \nCOM.1004.0001.0004_R\n(' -·. 1'{9·f~r .. · ~· lC\\ ~ ;,Jo dci=·Yi \n. .. :- ~X~y;·~·.,, .. ,,,.,.·~ ~ ·fiV'<D<c> it'-f~ I. , ~ \n1 \n. . . .. : .t16.c.Jp_. ·.·; .. Wt. 3 weelL~-; 1ei+c:0=\n1 \n1 \n· . ICM! 10 +h l -tock. 60 \n· .. , .. • t , .• . . •· .• •· l71 · · I r\\,G> -C) . e b:::J eued l'Y\\E:'_ \n~-9. d~;: ~~,~~~1~~~ } ~(~· ~7 \n.• : rad:::::.I ~: ~e 1 ... I eo-.tl~n I- rvio<....-e \na I'\\, '--1 (Y\\,o r e \n-}o CC;J\\ l \n:;;_, ~_ ld serd \n::;·~-,~>'. ... :-1-h e. ~-\n-~~·(_· .. · .. \n• .. ... 1,1~tb·cal l=l-=n \n· .. ' ~ . ·· .. ·--- - ~~ ..... ·. ····· :. :,,,.~:~~~'11(f:~ Ttt .. ~· ~ o ) S-.A ·,+ c= 3 6 \n..... , . ......,. --;-~W~t:.,.\\s~t-~).j~~~·\":t. .. ···. ,,_.CYO, I ins 5-tr ee+-\n~-\"\"': : f~ 3DC() . \n.. c~ Gi___.,jnc1 l · ~~ ~', t J \n·· e ·of -+~ ~r '°0=1- or \n;;p ·o -fo ~ . .li . '---1 \n. --rFor\"l-k s . . ~JS \nCOM.1004.0001.0005_R",
+    "text_excerpt": ".. ·· -·· .... \ng+he-i ? 1 ' ·1c; t l_ ., ·; , Jp+h~ . . \n·. ·: ;:;i:~i~~ i~ .• • . 1_c::JL.:.>:'. - ~·:: so'-f-- · ·----- - . \n. ,:~ \n.. ··_. · :. fr~~{~~[;_·; ~: . ·: _·~ -- \\·. · ~ ~ ~- : - .·~-~-1-&:;jf · · y~Jj~ ----~~~=-· : ·: ~-- -· =~ - -- ·- --~:-. ... \n. : . .\": ·.···\\'. \";:····.'.::· - - ~~t· :·:.:::_ ._. ..... \n<· te .. b~ .-:: ... : .. ~~~ --- : . .. \nCOM.1004.0001.0002_R\n. s ·11- or'\\ hi .. s knee. 1 \n~ ~o 6cord \ntWiH ~-- ~~g.,._ .... ,., •. ·.·•·· .. • • C ~;!:~1t\\¥~¢J. 'i:s ~ f- c~ess ~:::J ~e -i~<: .. :: igt~•::f·.••• :1~''°\" .. ~iic ~ jf;. --i= t'Y\\.L) ·~~ ~h \n~.·.·~·~\"\"Y .. :c:~ .. -•-· -· .•. I~ ocl=Ss '0 u~e\"= i \n· · .. · .. .. me 1 ~ er \n. . . I~~ ·\"' ': '~~ f f'r 1 CG+ ' s = \n. ,.,,., : . \n[~~-~~~~f ~ . -+~= p,.,,~~ I · ~ \n·:: ''· .. ~0. . ·H·e. ~+ -+o \n.· '~~ ,:1+-h COVV'\\Fr t- b_,,t.f- . 1· \n.· •. . · ~~~-~~~~~~ \n·· .. • ... {Jr~~ s;~.oJ~ ...... r\\.=+h·u \n·.·. · . . ... \nCOM.1004.0001.0003_R\n \nr-eC<::)n C :1 I~ crh'ov\\ \n. ' \nI.<: · ~ crl I _ . · +~-t~ \n. / \n! - ~C: -~.~~ -·:.3~ ; ~ ~- -Y~- ,-~e o. kc;~ I~ _s q \n- - -~~;-~:-- ; >;. J- al~ ·i _e_Jf- d1- ~e/l ) \n. ~:--~· -- -- .. ... l--(c¥ --f~Gh,·pcs . \n;_ Q _J~-~, .. .. ~n ~ -t~ ~ch \n~'6 'Jlbs-2' \no,-' - I C'1 .. e_/' \n·cr:=d I \n~~-~~-,.~~ ' 4e_ \n(\\~- · ~t:j \ncrs \n- -~\"~ ' --- ...... b,,,.,.,, ._··········.·.··_.· . I ~c__. @~ +I . ~.d \nt~~ J31:fi ::y _ d~;~~D~~h ~ \nme_ . . . \n· .. , . . · \n- ,:t.. ~ . . . \nCOM.1004.0001.0004_R\n(' -·. 1'{9·f~r .. · ~· lC\\ ~ ;,Jo dci=·Yi \n. .. :- ~X~y;·~·.,, .. ,,,.,.·~ ~ ·fiV'<D<c> it'-f~ I. , ~ \n1 \n. . . .. : .t16.c.Jp_. ·.·; .. Wt. 3 weelL~-; 1ei+c:0=\n1 \n1 \n· . ICM! 10 +h l -tock. 60 \n· .. , .. • t , .• . . •· .• •· l71 · · I r\\,G> -C) . e b:::J eued l'Y\\E:'_ \n~-9. d~;: ~~,~~~1~~~ } ~(~· ~7 \n.• : rad:::::.I ~: ~e 1 ... I eo-.tl~n I- rvio<....-e \na I'\\, '--1 (Y\\,o r e \n-}o CC;J\\ l \n:;;_, ~_ ld serd \n::;·~-,~>'. ... :-1-h e. ~-\n-~~·(_· .. · .. \n• .. ... 1,1~tb·cal l=l-=n \n· .. ' ~ . ·· .. ·--- - ~~ ..... ·. ····· :. :,,,.~:~~~'11(f:~ Ttt .. ~· ~ o ) S-.A ·,+ c= 3 6 \n..... , . ......,. --;-~W~t:.,.\\s~t-~).j~~~·\":t. .. ···. ,,_.CYO, I ins 5-tr ee+-\n~-\"\"': : f~ 3DC() . \n.. c~ Gi___.,jnc1 l · ~~ ~', t J \n·· e ·of -+~ ~r '°0=1- or \n;;p ·o -fo ~ . .li . '---1 \n. --rFor\"l-k s . . ~JS \nCOM.1004.0001.0005_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.1004.0001.0002_R",
+        "COM.1004.0001.0003_R",
+        "COM.1004.0001.0004_R",
+        "COM.1004.0001.0005_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "·· -·· .... g+he-i ? 1 ' ·1c; t l_ ., ·; , Jp+h~"
+    ]
+  },
+  "analysis_fingerprint": "82bddc32e2c5d2d420b00cd2b76a441db14f58fd80bb36041fce96913100c849",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\69\\695ea30af433e62ec4d8eba3128f22f9b8545d8ffcb9f2a27443dd587aac4d6d.v001.json"
+}

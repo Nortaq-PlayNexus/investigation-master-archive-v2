@@ -1,0 +1,227 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158199.3057578,
+  "sha256": "2ac0eeccb854ac4b14e6ec37caa7428cd3a5d1a748dce037078291d6a544dfed",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0088_R.pdf",
+    "name": "CTJH.222.01011.0088_R.pdf",
+    "size": 638489,
+    "mtime": 1795424404.0100515,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0088_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0088_R.pdf",
+      "retrieved_at": "2026-12-01T20:49:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0088_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01011.0088_R",
+      "CTJH.222.01011.0089_R",
+      "CTJH.222.01011.0090_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0088_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0088_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 638489,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0014âC§ä§öN½¾ÆŒX¾\u0007ˆ",
+      "=¿\u0005”ìãÁE•×697¾ˆ."
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184356+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151119125847+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:56",
+      "xmp_modify_date": "2015-11-19T01:58:47",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-19T01:58:47",
+      "xmpmm_document_id": "uuid:b2329931-7bde-418b-993d-ef90c365277d",
+      "xmpmm_instance_id": "uuid:c7e1cb81-693d-4190-8246-0bcb44c936fc",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 5495,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3151,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2021,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "56bfeb4d79c98e492a109636c00623c3818f70869017859841a0d05f832178bf",
+    "text_chars": 10669,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2a\\2ac0eeccb854ac4b14e6ec37caa7428cd3a5d1a748dce037078291d6a544dfed.v001.txt",
+    "text": "BARRISTER S & SOLICITORS \n'-ltUOlR'f. ,.,.,... ~ \"lllLLC nt H ll flillJ1 ... IJO\\U \nKL..,,ETHW A~~.; 0 .\\\\10'' , •• ,1:rt: 1:08[UA t:.\\l ! \nAAL.l'UC.A\\Ll-.0 1-,A'-<'.!oJ SlltlfO\"' \\ tlOl \\[lJ \\.lAC ... l\\\\()'l \nOU\\UI 11011'.TT J(ll( '\\j I \\1 f.'lof_\"l FUZA8[TH0 '''UrO•l:O \nf£TU L IAJI n.cn RO&Ui f J H[WAAI ll'•!(JlltT' \\ K'FA\\U.'E \nK'OTT C.CHLSlll_\\H._ ntlotll~ ln 'Sl. U -''Ulf:WO ~)('Ot. \noo~n..-.A.n \"\"'L NAU..Ot PETDG \\!{>'Ii; \nPETll D S CO HS llC'UU()A lllFJT ...,IW\\\\I POCllU \nIA 'OL D \\ \\IS '\"'Ctl -. mn U \\ \\101 ,£,\\K\"J. \nKU.\"V C It Ol,,M A~ SUi UTIA 'i I !it ht\"CVf/.O \nIUC\"H.A~O It E.JL• L co-.n u ... ,T A' Olttw J St UIVA'i \n1r.uu: c.nuon JOM..:o \"'-\"''- \\O(H l UW rt..Hl' \nDA \\ IDA EllRf)'ol(\" \\!KKUU \\l lMV. 0~ 111 \nJtf'P.EVt f.\\UE SL, IOltA\\S(j(tHU \nWtUJA\\l LFAZJtl ll'O\\ C(.lf\"Fl!UllY S \\ O~U' \nElt1ABETHM FU~ V ~IC'HQU\\C UOOVl CH llW (> S ALL'CA'-OU \nfll!llll'C. likfE.'liA\\t i.:osss '\"\"'DlV i!.OllE...llTl'Al<Hl\\' \nDA \\ 10 o 1 .. c;us ll\\tl\"A\\lr8l1L tl.\\IUt.\\' F llLAl /I \nRUSStu D 1'EL'i' tl!GE.'[I' l\"Ulat A~IO ... \\' J llUkl\\I\\~ \n14.\" IJ U \\HS U,.'Cl\\O l\\I Clltl5ll.,._. PAUl.\\' 11 l!lA' C'll \nOO\"iAUJJ \\1\\CC\"AU.L\\.1 IL\"ltU 0 COX l.LJ(;H K 8.lO'A'N \nIUC\"H.U. Of \" l{Ql.E£.-.l ~1 \\ U P' O~llOOLJl> GtOfTI E V L CQlif.°\"i \nP£TU: VEGO.S \\UCHEllt \\t D 'l TO'( 'IO.•RES I Oll.\"'A\\;l \nRICllAIOD \"tllfWI' .,'ifHO' V 4 DH'l r..U.H4\\tE.A (OQf'FI \nJA\\tUP'4ltlAY ll·Sn'f f ' Htr D\\\\LDJ O\"f-\n\\IKlHUH Q8Rl\"A'i G\\.E.' lS A '1 ASUI OA\\IOA K l'fll;~ ~' \n!\\Oft l l ~ .'' J OiUVA.\"1 J'ETD A CtolGE lOH'' R. fltlD \\ Y \nUUF OlJO( . \\'l l fll'~ 102.A\"E l C\"\"-l ' IF\"tl l'AT\"J IO. f GEmCE \nIA\"CS PA)('.ul: L <iU)ffflT•C.JIEE-\"' IXIETIT \\ I GOLIUY \nO\\\\'IOJ, f'Ol U l)-.1 A'H'D \\ C- i<>H'-S AL.1...\\1 H ~WDll' \nUl.'<££.11 ,\\!UfTT Cl\"'(\\ l,.L\\! '\"i \nUA'.iUL l t.,\\.l tLfO.~ PA\\IDL W.-.1 50\" \n' I l otlSC5 llDUtO'l 111 1..'CEA ' £.U>ll\\\\I \n()\\\\IDJ lflU. \nn~un A. HOLna u ) t COMLLTAST5 \n\"'''\"'Oo.lOHO'>lllA1'.0 K>tt\"i\"tC\"llilU.Of \n,\\ AOl'IA\"IKJ\"'IE OlM.S H KOl'.451 \n\\ti(llAU.JI: HLCHU \ntJOlQ.Aj s JO\\l.S IIIU\\' L \nCfl ~.IG K[LLY IO\"''LOS MHl.:J'i \nD\\\\lbf. 1.:E ... ,tDY Jlll,$Stll l IQ'lltlE \n(', 1.,Ul5 !-'A0 fA ~ '°' t.. OVA\" ' DALES 10 , ( J;I ... \nJO'iW lllt(.1 \\ DLU\" \nAlJIN L ll\\nUlH ' SUG:() ,(Af'U.tl \nl>i 'IES\\I U~!O\"! \\IA~l< ~C'Olli: E.Cf \nD.\\\\IOE \\4CEL.llO'E R1no,1H:tr Cl..AkKE \nPA\\ILLA A MADUlGUO 811. L.:CEC CO'ALU' \nMl.LK \"!\\ZOt.'OlU 0£.'ISllJMUV \nJIOBERTC' ~!l '\"'\"TU .... ~ouw,. GllU.,.,., •JOO \nl'\\IE'.S H \\ lt1 \\!SE\\: QA U\\' I 11\\\\lllTO'I \nXIH ' C \\!l'LAU. \\\" IU .. l OlOl 1¥Jr£ \n\"l£' oo~ o oro:o.:-.Oll PAllA K.\\S\\tEJli \nJA~UO ltflllUPS 11;ou r u:o.oser..tr. \nU\"'DSAV \"I l'il\\\\US PAllV.' LE£ \nl\"IAICJP\"ft.DIG 8RU.-.P\" \\ K\"OFFDTY \n\\1(),tlCA!CH_\\\\IC>T \"'\"°\"y '~~ \\llOC \n\\1!(litl..U l> SIM>l.U O,._\\IOfOUlt.\"l \nILU.\\.\\:fl S\\tUL. :\">lilt JIC\"\">IUUS \n\\HU.'. L UA,OLO,: 11.UOlO-...· SH \"-'D \nRLSUl.LA f•S\"l\"\"£'A'A.J.T SVZA,,E. C\"\" SH~ID \\._'i \nA~ DlEW I ~Tl..IHf..'lO.,. \nD.A'ldO O THOl.C U \nrETIJllfllO'W \n~ILLl\\ '- ID 11..aa.tlSO.\" \nALA\"'f...ntO;ut \nA\"'lH<rloVW WATI \n~0.0UE \"-Tfll'I \\ l..L \nCO-.UILU.,-U \n:io.t:AU A'tl•OSE \n!<.'Tit(), V:-; Allt1'5(r.I/ \nED\\lo l'I L LL[ \nG(llOC:O \\ \\j \nU.0~1)1') A IAOGOrr \nCA l.I E~0.\\18 CH\\ILT0.'1 \nC\\:0.8t.Rll' \nitOl!IEUP'n,:-.i:s \nC0' 5ULTAVf \nTtlt.'Cl J UIGGS \nMO~lKO \\ tl \nGLL\\~ LA ILUU ' \nLO,OO\"l \n\\t!(\"H.U.1..0 V.MAu..£'1' \n40 MARKET STREET \nM ELBOURNE VICTORIA \nTELEPHONE (OJ) 617 4617 \nFACSIMILE (03) 617 4666 \nTELEX 33007 ELHOC \nDX l04 MELBOURNE \nPOSTAL ADDRESS \nGPO BOX 769G \nMELBOURNE VI C 3001 \nAUSTRALIA \nOUR REFERENCE YO UR REFERENCE \nFJS 10058 \n3 May 1993 \nSTRICTLY CONFIDENTIAL \nRev Fr T M Doyle \nDirector \nCatholic Education Office of Victoria \n383 Albert Street \nEAST MELBOURNE VIC ·3002 \nDear Father \nIncidents at Holy Family Doveton \nI refer to our recent telephone discussions regarding this matter. \nI have been asked to advise on whether the matters disclosed in a \nCatholic Education Office file provided to me disclose any criminal \noffences on the part of Fr Searson. I have now reviewed the file and \nadvise as follows : \n1. \n2 . \nSYDNEY \n(02) 110 4444 \nIn a file note of incidents on 2 April 1993 it is recorded \nthat Father Searson held a knife to the chest of a young girl \nin church on that morning saying to her \"if you move this will \ngo through you\". On the basis of this information it seems \nthat, unless there is an innocent explanation for the conduct \n(which seems unlikely), Father Searson has committed an \nassault in relation to the young girl at least by way of a \ncommon law assault if not one of the more serious offences \nunder the Crimes Act relating to assault with a weapon. \nYou have asked me in relation to this alleged offence to \ncomment on a claim by the police that they are unable to \ncharge Father Searson without the girl's parent's permission. \nI have reviewed the relevant legislation in this area and can \nfind no reason why the police could not charge Father Searson \nwithout reference to the child's parents, or for that matter \nagainst the wishes of the child or her parents. It may be, \nhowever, that there is something in Police Standing Orders \nrequiring parental consent before the police can interview a \nBRISBANE \nCD118JHW. \nCANO ERR A \nC06l NS Hl1 \nGOLD COAST \nCOUl 708 4.U \nllONO KONO \n+852 846 9100 \n353. 312001 \nLONDON \n+4..a 71 83 I 7871 \nAOE LAID E ,\\ SSOC IA TED OFF ICE: BAKER O\"LOUGllLIN C0 8i 2JJ HSS OVERSEAS ASSOCIATED OFF ICES : \nPERTll ASSOCIATED OFFICE: ~llNTER ELLISON NORTllMORE llALE i09l J2S 9RJJ AUCKLAND WELLINGTON 8EUING SINGAPORE \nCTJH.222.01011.0088_R\nFr Mark Reynolds - 2 - 3 May 1993 \nminor so that they are e ffectively precluded from obtaini ng \nthe necessary evidence upon which to base a prosecution. \nUnfortunately I do not have ready access to the Police \nStanding Orders to be able to comment further. \n3. A file note of 18 June 1982 states that Father Searson had \nobtained letterhead from St Anne's school and purchased a \nmotor vehicle for himself so as to utilise the school's sales \ntax exemption. The file note goes on to record that the sales \ntax office has advised the school principal that it does not \npropose to take the matter any further. Because the sales tax \noffice does not propose to pursue the matter I have not \nresearched the relevant legislation but it seems to me likely \nthat the false claiming of sales tax exemptions in the manner \nthat has been alleged against Father Searson would be an \noffence under relevant legislation. If you require further \ninformation in relation to this matter please let me know. \n4. In a letter to Father Doyle of 15 March 1988 from Alan Dooley \nit is alleged that Father Searson \"clipped'' a Year 6 student \nnamed across the face requiring his mother to \napply an ice pack to his cheek and requiring an absence of two \ndays from school. If this allegation is true it almost \ncertainly constitutes an assault by Father Searson. \n5. In a file note of 13 December 1989 there is reference to an \nincident involving a Mrs ldij•f.rDJil and Father Searson at the \nPresbytery in which Mrs ldij•f.rDI alleges that she was verbally \nabused by Father Searson for not paying school fees and pushed \nin the chest. On the basis of this very limited description \nof events Father Searson may have committed a common law \nassault by pushing Mrs l~j•f+t;il in the chest. \n6. In an appendix to a letter from the staff at Holy Family \nSchool Doveton to Father Doyle of 23 June 1989 there is \nreference to Father Searson showing children a dead body in a \ncoffin and displaying cruelty to animals. I find it hard to \nsee how an offence could be made out by exposing the children \nto the dead body unless it was in some extraordinary \ncircumstance. The offence of cruelty to an animal, concerns, \nI assume, the conduct alleged in the letter to Father Doyle \nfrom Alan Dooley of 15 March 1988 in which it is alleged that \nFather Searson picked up an injured cat and swung it by the \ntail throwing it over the school fence, causing it fatal \ninjuries. It may well be that this conduct constitutes an \noffence under the Prevention of Cruelty to Animals Act, \nalthough there is a suggestion that the animal was already \ndead when Father Searson picked it up. \n7. There is one further matter which I think is of concern which \nemerges largely by inference from the file and a number of \nreferences contained in it. That is the suggestion that \nFather Searson has been engaged in conduct of an improper \nsexual nature with children. I must emphasise here that there \nare no direct allegations in the material apart from an \nundated and handwritten letter from Joan Powers to Father \nDoyle in which it is alleged that a child complained that \nCTJH.222.01011.0089_R\nFr Mark Reynolds - 3 - 3 May 1993 \nduring confession Father Searson had required the child to sit \non his knee. This conduct in itself does not constitute any \noffence although the manner in which it is related suggests \nthat there is more to the story than that . \n8. There is further reference to Father Searson making advances \nof a sexual nature to children in a letter from the principal \nMr Sleeman to Father Doyle of 12 November 1985. There is \nreference to an unspecified complaint by a Grade 6 student \nnamed Julie in a letter to Father Doyle from Alan Dooley of 26 \nJuly 1987 in which the child had sought the assistance of a \npsychologist. There is reference in the appendix to the \nletter from the Staff of Holy Family School to Father Doyle of \n23 June 1989 to the \"unnecessary use of children's toilets\" \nand the \"harrassment of children\". There is also a reference \nin a note from Graham Downes to Norm Lalor of 25 September \n1989 to the fact that \"Simon caught Father in the toilets on \none occasion\". In a file note of 13 March 1991 there is \nreference to a police investigation in relation to \"sexual \noffences of a minor nature\" which seems to have been \ninconclusive. \n9. None of these comments in themselves disclose any evidence \nwhich would justify a charge against Father Searson in \nrelation to sexual offences. However, the fact that over the \nyears a number of suggestions have been made from a number of \ndifferent people that there is something untoward about Father \nSearson's behaviour with children is, in my view, sufficient \nto warrant some investigation of his conduct in view of his \nposition of responsibility to the children in his Parish. It \nmay be that Father Searson is entirely innocent of any \nwrongdoing and any investigation should proceed on this \nassumption. \nI enclose your original file as requested. \nIf I can be of further assistance in relation to this matter, please \ndo not hesitate to contact me. \nRichard West \nMINTER ELLISON MORRIS FLETCHER \nCTJH.222.01011.0090_R",
+    "text_excerpt": "BARRISTER S & SOLICITORS \n'-ltUOlR'f. ,.,.,... ~ \"lllLLC nt H ll flillJ1 ... IJO\\U \nKL..,,ETHW A~~.; 0 .\\\\10'' , •• ,1:rt: 1:08[UA t:.\\l ! \nAAL.l'UC.A\\Ll-.0 1-,A'-<'.!oJ SlltlfO\"' \\ tlOl \\[lJ \\.lAC ... l\\\\()'l \nOU\\UI 11011'.TT J(ll( '\\j I \\1 f.'lof_\"l FUZA8[TH0 '''UrO•l:O \nf£TU L IAJI n.cn RO&Ui f J H[WAAI ll'•!(JlltT' \\ K'FA\\U.'E \nK'OTT C.CHLSlll_\\H._ ntlotll~ ln 'Sl. U -''Ulf:WO ~)('Ot. \noo~n..-.A.n \"\"'L NAU..Ot PETDG \\!{>'Ii; \nPETll D S CO HS llC'UU()A lllFJT ...,IW\\\\I POCllU \nIA 'OL D \\ \\IS '\"'Ctl -. mn U \\ \\101 ,£,\\K\"J. \nKU.\"V C It Ol,,M A~ SUi UTIA 'i I !it ht\"CVf/.O \nIUC\"H.A~O It E.JL• L co-.n u ... ,T A' Olttw J St UIVA'i \n1r.uu: c.nuon JOM..:o \"'-\"''- \\O(H l UW rt..Hl' \nDA \\ IDA EllRf)'ol(\" \\!KKUU \\l lMV. 0~ 111 \nJtf'P.EVt f.\\UE SL, IOltA\\S(j(tHU \nWtUJA\\l LFAZJtl ll'O\\ C(.lf\"Fl!UllY S \\ O~U' \nElt1ABETHM FU~ V ~IC'HQU\\C UOOVl CH llW (> S ALL'CA'-OU \nfll!llll'C. likfE.'liA\\t i.:osss '\"\"'DlV i!.OllE...llTl'Al<Hl\\' \nDA \\ 10 o 1 .. c;us ll\\tl\"A\\lr8l1L tl.\\IUt.\\' F llLAl /I \nRUSStu D 1'EL'i' tl!GE.'[I' l\"Ulat A~IO ... \\' J llUkl\\I\\~ \n14.\" IJ U \\HS U,.'Cl\\O l\\I Clltl5ll.,._. PAUl.\\' 11 l!lA' C'll \nOO\"iAUJJ \\1\\CC\"AU.L\\.1 IL\"ltU 0 COX l.LJ(;H K 8.lO'A'N \nIUC\"H.U. Of \" l{Ql.E£.-.l ~1 \\ U P' O~llOOLJl> GtOfTI E V L CQlif.°\"i \nP£TU: VEGO.S \\UCHEllt \\t D 'l TO'( 'IO.•RES I Oll.\"'A\\;l \nRICllAIOD \"tllfWI' .,'ifHO' V 4 DH'l r..U.H4\\tE.A (OQf'FI \nJA\\tUP'4ltlAY ll·Sn'f f ' Htr D\\\\LDJ O\"f-\n\\IKlHUH Q8Rl\"A'i G\\.E.' lS A '1 ASUI OA\\IOA K l'fll;~ ~' \n!\\Oft l l ~ .'' J OiUVA.\"1 J'ETD A CtolGE lOH'' R. fltlD \\ Y \nUUF OlJO( . \\'l l fll'~ 102.A\"E l C\"\"-l ' IF\"tl l'AT\"J IO. f GEmCE \nIA\"CS PA)('.ul: L <iU)ffflT•C.JIEE-\"' IXIETIT \\ I GOLIUY \nO\\\\'IOJ, f'Ol U l)-.1 A'H'D \\ C- i<>H'-S AL.1...\\1 H ~WDll' \nUl.'<££.11 ,\\!UfTT Cl\"'(\\ l,.L\\! '\"i \nUA'.iUL l t.,\\.l tLfO.~ PA\\IDL W.-.1 50\" \n' I l otlSC5 llDUtO'l 111 1..'CEA ' £.U>ll\\\\I \n()\\\\IDJ lflU. \nn~un A. HOLna u ) t COMLLTAST5 \n\"'''\"'Oo.lOHO'>lllA1'.0 K>tt\"i\"tC\"llilU.Of \n,\\ AOl'IA\"IKJ\"'IE OlM.S H KOl'.451 \n\\ti(llAU.JI: HLCHU \ntJOlQ.Aj s JO\\l.S IIIU\\' L \nCfl ~.IG K[LLY IO\"''LOS MHl.:J'i \nD\\\\lbf. 1.:E ... ,tDY Jlll,$Stll l IQ'lltlE \n(', 1.,Ul5 !-'A0 fA ~ '°' t.. OVA\" ' DALES 10 , ( J;I ... \nJO'iW lllt(.1 \\ DLU\" \nAlJIN L ll\\nUlH ' SUG:() ,(Af'U.tl \nl>i 'IES\\I U~!O\"! \\IA~l< ~C'Olli: E.Cf \nD.\\\\IOE \\4CEL.llO'E R1no,1H:tr Cl..AkKE \nPA\\ILLA A MADUlGUO 811. L.:CEC CO'ALU' \nMl.LK \"!\\ZOt.'OlU 0£.'ISllJMUV \nJIOBERTC' ~!l '\"'\"TU .... ~ouw,. GllU.,.,., •JOO \nl'\\IE'.S H \\ lt1 \\!SE\\: QA U\\' I 11\\\\lllTO'I \nXIH ' C \\!l'LAU. \\\" IU .. l OlOl 1¥Jr£ \n\"l£' oo~ o oro:o.:-.Oll PAllA K.\\S\\tEJli \nJA~UO ltflllUPS 11;ou r u:o.oser..tr. \nU\"'DSAV \"I l'il\\\\US PAllV.' LE£ \nl\"IAICJP\"ft.DIG 8RU.-.P\" \\ K\"OFFDTY \n\\1(),tlCA!CH_\\\\IC>T \"'\"°\"y '~~ \\llOC \n\\1!(litl..U l> SIM>l.U O,._\\IOfOUlt.\"l \nILU.\\.\\:fl S\\tUL. :\">lilt JIC\"\">IUUS \n\\HU.'. L UA,OLO,: 11.UOlO-...· SH \"-'D \nRLSUl.LA f•S\"l\"\"£'A'A.J.T SVZA,,E. C\"\" SH~ID \\._'i \nA~ DlEW I ~Tl..IHf..'lO.,. \nD.A'ldO O THOl.C U \nrETIJllfllO'W \n~ILLl\\ '- ID 11..aa.tlSO.\" \nALA\"'f...ntO;ut \nA\"'lH<rloVW WATI \n~0.0UE \"-Tfll'I \\ l..L \nCO-.UILU.,-U \n:io.t:AU A'tl•OSE \n!<.'Tit(), V:-; Allt1'5(r.I/ \nED\\lo l'I L LL[ \nG(llOC:O \\ \\j \nU.0~1)1') A IAOGOrr \nCA l.I E~0.\\18 CH\\ILT0.'1 \nC\\:0.8t.Rll' \nitOl!IEUP'n,:-.i:s \nC0' 5ULTAVf \nTtlt.'Cl J UIGGS \nMO~lKO \\ tl \nGLL\\~ LA ILUU ' \nLO,OO\"l \n\\t!(\"H.U.1..0 V.MAu..£'1' \n40 MARKET STREET \nM ELBOURNE VICTORIA \nTELEPHONE (OJ) 617 4617 \nFACSIMILE (03) 617 4666 \nTELEX 33007 ELHOC \nDX l04 MELBOURNE \nPOSTAL ADDRESS \nGPO BOX 769G \nMELBOURNE VI C 3001 \nAUSTRALIA \nOUR REFERENCE YO UR REFERENCE \nFJS 10058 \n3 May 1993 \nSTRICTLY CONFIDENTIAL \nRev Fr T M Doyle \nDirector \nCatholic Education Office of Victoria \n383 Albert Street \nEAST MELBOURNE VIC ·3002 \nDear Father \nIncidents at Holy Family Doveton \nI refer to our recent telephone discussions regarding this matter. \nI have been asked to advise on whether the matters disclosed in a \nCatholic Education Office file provided to me disclose any criminal \noffences on the part of Fr Searson. I have now reviewed the file and \nadvise as follows : \n1. \n2 . \nSYDNEY \n(02) 110 4444 \nIn a file note of incidents on 2 April 1993 it is recorded \nthat Father Searson held a knife to the chest of a young girl \nin church on that morning saying to her \"if you move this will \ngo through you\". On the basis of this information it seems \nthat, unless there is an innocent explanation for the conduct \n(which seems unlikely), Father Searson has committed an \nassault in relation to the young girl at least by way of a \ncommon law assault if not one of the more serious offences \nunder the Crimes Act relating to assault with a weapon. \nYou have asked me in relation to this alleged offence to \ncomment on a claim by the police that they are unable to \ncharge Father Searson without the girl's parent's permission. \nI have reviewed the relevant legislation in this area and can \nfind no reason why the police could not charge Father Searson \nwithout reference to the child's parents, or for that matter \nagainst the wishes of the child or her parents. It may be, \nhowever, that there is something in Police Standing Orders \nrequiring parental consent before the police can interview a \nBRISBANE \nCD118JHW. \nCANO ERR A \nC06l NS Hl1 \nGOLD COAST \nCOUl 708 4.U \nllONO KONO \n+852 846 9100 \n353. 312001 \nLONDON \n+4..a 71 83 I 7871 \nAOE LAID E ,\\ SSOC IA TED OFF ICE: BAKER O\"LOUGllLIN C0 8i 2JJ HSS OVERSEAS ASSOCIATED OFF ICES : \nPERTll ASSOCIATED OFFICE: ~llNTER ELLISON NORTllMORE llALE i09l J2S 9RJJ AUCKLAND WELLINGTON 8EUING SINGAPORE \nCTJH.222.01011.0088_R\nFr Mark Reynolds - 2 - 3 May 1993 \nminor so that they are e ffectively precluded from obtaini ng \nthe necessary evidence upon which to base a prosecution. \nUnfortunately I do not have ready access to the Police \nStanding Orders to be able to comment further. \n3. A file note of 18 June 1982 states that Father Searson had \nobtained letterhead from St Anne's school and purchased a \nmotor vehicle for himself so as to utilise the school's sales \ntax exemption. The file note goes on to record that the sales \ntax office has advised the school principal that it does not \npropose to take the matter any further. Because the sales tax \noffice does not propose to pursue the matter I have not \nresearched the relevant legislation but it seems to me likely \nthat the false claiming of sales tax exemptions in the manner \nthat has been alleged against Father Searson would be an \noffence under relevant legislation. If you require further \ninformation in relation to this matter please let me know. \n4. In a letter to Father Doyle of 15 March 1988 from Alan Dooley \nit is alleged that Father Searson \"clipped'' a Year 6 student \nnamed across the face requiring his mother to \napply an ice pack to his cheek and requiring an absence of two \ndays from school. If this allegation is true it almost \ncertainly constitutes an assault by Father Searson. \n5. In a file note of 13 December 1989 there is reference to an \nincident involving a Mrs ldij•f.rDJil and Father Searson at the \nPresbytery in which Mrs ldij•f.rDI alleges that she was verbally \nabused by Father Searson for not paying school fees and pushed \nin the chest. On the basis of this very limited description \nof events Father Searson may have committed a common law \nassault by pushing Mrs l~j•f+t;il in the chest. \n6. In an appendix to a letter from the staff at Holy Family \nSchool Doveton to Father Doyle of 23 June 1989 there is \nreference to Father Searson showing children a dead body in a \ncoffin and displaying cruelty to animals. I find it hard to \nsee how an offence could be made out by exposing the children \nto the dead body unless it was in some extraordinary \ncircumstance. The offence of cruelty to an animal, concerns, \nI assume, the conduct alleged in the letter to Father Doyle \nfrom Alan Dooley of 15 March 1988 in which it is alleged that \nFather Searson picked up an injured cat and swung it by the \ntail throwing it over the school fence, causing it fatal \ninjuries. It may well be that this conduct constitutes an \noffence under the Prevention of Cruelty to Animals Act, \nalthough there is a suggestion that the animal was already \ndead when Father Searson picked it up. \n7. There is one further matter which I think is of concern which \nemerges largely by inference from the file and a number of \nreferences contained in it. That is the suggestion that \nFather Searson has been engaged in conduct of an improper \nsexual nature with children. I must emphasise here that there \nare no direct allegations in the material apart from an \nundated and handwritten letter from Joan Powers to Father \nDoyle in which it is alleged that a child complained that \nCTJH.222.01011.0089_R\nFr Mark Reynolds - 3 - 3 May 1993 \nduring confession Father Searson had required the child to sit \non his knee. This conduct in itself does not constitute any \noffence although the manner in which it is related suggests \nthat there is more to the story than that . \n8. There is further reference to Father Searson making advances \nof a sexual nature to children in a letter from the principal \nMr Sleeman to Father Doyle of 12 November 1985. There is \nreference to an unspecified complaint by a Grade 6 student \nnamed Julie in a letter to Father Doyle from Alan Dooley of 26 \nJuly 1987 in which the child had sought the assistance of a \npsychologist. There is reference in the appendix to the \nletter from the Staff of Holy Family School to Father Doyle of \n23 June 1989 to the \"unnecessary use of children's toilets\" \nand the \"harrassment of children\". There is also a reference \nin a note from Graham Downes to Norm Lalor of 25 September \n1989 to the fact that \"Simon caught Father in the toilets on \none occasion\". In a file note of 13 March 1991 there is \nreference to a police investigation in relation to \"sexual \noffences of a minor nature\" which seems to have been \ninconclusive. \n9. None of these comments in themselves disclose any evidence \nwhich would justify a charge against Father Searson in \nrelation to sexual offences. However, the fact that over the \nyears a number of suggestions have been made from a number of \ndifferent people that there is something untoward about Father \nSearson's behaviour with children is, in my view, sufficient \nto warrant some investigation of his conduct in view of his \nposition of responsibility to the children in his Parish. It \nmay be that Father Searson is entirely innocent of any \nwrongdoing and any investigation should proceed on this \nassumption. \nI enclose your original file as requested. \nIf I can be of further assistance in relation to this matter, please \ndo not hesitate to contact me. \nRichard West \nMINTER ELLISON MORRIS FLETCHER \nCTJH.222.01011.0090_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01011.0088_R",
+        "CTJH.222.01011.0089_R",
+        "CTJH.222.01011.0090_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01011.0088_R",
+        "CTJH.222.01011.0089_R",
+        "CTJH.222.01011.0090_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "3 May 1993",
+        "2 April 1993",
+        "18 June 1982",
+        "15 March 1988",
+        "13 December 1989",
+        "23 June 1989",
+        "12 November 1985",
+        "26 July 1987",
+        "25 September 1989",
+        "13 March 1991"
+      ],
+      "bates_or_control": [
+        "REFERENCE",
+        "file provided",
+        "file note",
+        "record that",
+        "references"
+      ],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<14E243A7E4A7F64EBDBEC69658BE071A><3DBF058EECE3C14580D7363937BE1A2E>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "BARRISTER S & SOLICITORS '-ltUOlR'f. ,.,.,... ~ \"lllLLC nt H ll flillJ1 ... IJO\\U"
+    ]
+  },
+  "analysis_fingerprint": "2483382c69b74c14dde348e7c65e797661503da3d1dbc7fc1d93faa802cd8ff0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2a\\2ac0eeccb854ac4b14e6ec37caa7428cd3a5d1a748dce037078291d6a544dfed.v001.json"
+}

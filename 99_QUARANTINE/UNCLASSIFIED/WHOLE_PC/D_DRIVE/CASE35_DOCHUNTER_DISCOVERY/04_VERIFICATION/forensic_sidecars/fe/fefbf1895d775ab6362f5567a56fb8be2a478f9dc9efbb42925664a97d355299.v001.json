@@ -1,0 +1,424 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160892.8058262,
+  "sha256": "fefbf1895d775ab6362f5567a56fb8be2a478f9dc9efbb42925664a97d355299",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0760.001.0001_R.pdf",
+    "name": "STAT.0760.001.0001_R.pdf",
+    "size": 2121515,
+    "mtime": 1795424943.0334435,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0760.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0760.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:34:50Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0760.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0133",
+      "STAT.0760.001.0001_R",
+      "STAT.0760.001.0002_R",
+      "STAT.0760.001.0003_R",
+      "STAT.0760.001.0004_R",
+      "STAT.0760.001.0005_R",
+      "STAT.0760.001.0006_R",
+      "STAT.0760.001.0007_R",
+      "STAT.0760.001.0008_R",
+      "COM.0078.0001.0246",
+      "STAT.0760.001.0009_R",
+      "STAT.0760.001.0010_R",
+      "STAT.0760.001.0011_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2121515,
+    "encrypted": false,
+    "page_count": 11,
+    "pages_examined": 11,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "5–ðì˝°§C¢©#€dA˘\u0006",
+      "“\u0007Hc¶|’Gƒ‚\u0002\u0004~ Yr"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151116141906+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151119124250+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "16/11/2015",
+      "/iCourts.Stamper.Time": "2:19 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T03:19:06",
+      "xmp_modify_date": "2015-11-19T01:42:50",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-19T01:42:50",
+      "xmpmm_document_id": "uuid:e63d1b11-7512-4154-8bf4-3d08b74724ee",
+      "xmpmm_instance_id": "uuid:9941308b-d589-4810-a6bd-2cf72eb793a4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 14,
+      "text_pages": 11,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1464,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 869.0,
+            "width": 667.0,
+            "height": 895.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 869.0,
+            "width": 667.0,
+            "height": 895.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1858,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1868,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 871.0,
+            "width": 667.0,
+            "height": 897.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 871.0,
+            "width": 667.0,
+            "height": 897.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1931,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 660.76,
+            "top": 889.48,
+            "width": 673.76,
+            "height": 902.48
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 660.76,
+            "top": 889.48,
+            "width": 673.76,
+            "height": 902.48
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1836,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 657.4,
+            "top": 886.84,
+            "width": 670.4,
+            "height": 899.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 657.4,
+            "top": 886.84,
+            "width": 670.4,
+            "height": 899.84
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1679,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2060,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 659.08,
+            "top": 889.96,
+            "width": 672.08,
+            "height": 902.96
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 659.08,
+            "top": 889.96,
+            "width": 672.08,
+            "height": 902.96
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1868,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 873.0,
+            "width": 667.0,
+            "height": 899.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 873.0,
+            "width": 667.0,
+            "height": 899.0
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 1994,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 2077,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 872.0,
+            "width": 667.0,
+            "height": 898.0
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 1240,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 871.0,
+            "width": 667.0,
+            "height": 897.0
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 641.0,
+            "top": 871.0,
+            "width": 667.0,
+            "height": 897.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "173917713289ac100f93a47dae3a657a03382c12b07c6b3479a4e10c745ac231",
+    "text_chars": 19885,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\fefbf1895d775ab6362f5567a56fb8be2a478f9dc9efbb42925664a97d355299.v001.txt",
+    "text": "Name \nAddress \nOccupation \nDate \nStatement \nDorothea Stack \nKnown to the Royal Commission \nTeacher \n12 November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is Dorothea Catrina Stack. I am 53 years old. Stack is my married name. \nPrior to getting married my name was Dorothea Lute. \n3. After I finished high school I attended Christ College in Oakleigh, now known as the \nAustralian Catholic University, or ACU. I went there from 1982 to 1984 and completed a \nDiploma of Teaching. \n4. At the completion of my training, I took a job at Our Lady of the Sacred Heart, in an \nAboriginal Community in Wadeye, Port Keats, about 250 kilometres south-west of \nDarwin. I worked there for a year. \n5. At the beginning of 1986 I returned to Melbourne and took a teaching position at Holy \nFamily School (Holy Family} in Doveton. Doveton was a low socio-economic suburb in \nthe south-east of Melbourne. In 1986 I taught a composite class of Grades 1&2. \n6. I stayed at Holy Family until 1989. During 1987, 1988 and 1989 I taught Grade 5, Grade 6 \nand Grade 6 respectively. \nSignature: .. =1).: .... ~~~··· ············· Witness: ..................... . \nPRECOSS v3 \nSTAT.0760.001.0001_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 2 of 11 \n7. Prior to getting the job at Holy Family, I had an interview with the principal of the \nschool, Graeme Sleeman (Mr Sleeman}, followed by an interview with the parish priest, \nFather Peter Searson (Fr Searson). I had not met either of them before. \nFr Searson \n8. Holy Family Primary School was located next to the Holy Family Catholic Church (Holy \nFamily Church) in Doveton. Fr Searson lived in the presbytery, which was located on the \nparish grounds. I saw Fr Searson at the school frequently. \n9. When I first met Fr Searson I thought he was a bit odd. I cannot explain precisely why I \nfelt this way but I would just get a gut feeling that something was not right. At the time I \nstarted at Holy Family, I was single and living at home. This meant I was able to work \nback and would regularly stay back at school in my classroom until about 5:30pm. On \nthese occasions if I ever saw Fr Searson heading towards the classroom where I was \nworking, I would dart out of the room and go home. I did this to avoid having to talk to \nFr Searson because he made me feel uncomfortable. \n10. I recall one conversation I had with Fr Searson not long after I started. He came into my \nclassroom after school when I was alone and he began to talk about why people got \nAIDS. The conversation felt very unnatural. \n11. During my first year as a teacher at Holy Family, Mr Sleeman resigned. Mr Sleeman \nannounced his resignation in front of all the staff. Although I cannot recall what he said \nabout why he said he was leaving, my understanding was that Mr Sleeman resigned \nbecause of Fr Searson. When Mr Sleeman left, a lady named Lalie McGrath became the \nprincipal. \nSignature:»..: .. s;:..J.~.~ .................... . \nSTAT.0760.001.0002_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 3 of 11 \n12. During 1986, I was teaching the younger kids in Grades 1&2, so I didn't have much to do \nwith Fr Searson. The Grades 1&2 students are too young to be called to confession or to \nserve at Mass. From 1987 to 1989, when I taught Grades 5&6, I had more to do with Fr \nSearson. This is because Fr Searson had some involvement with the older children \npreparing to receive their Confirmation. He also called the older children to attend \nconfession on a regular basis. \n13. I had a number of conversations with Mr Sleeman about Fr Searson in 1986. Mr Sleeman \ntold me that there had been an incident with a student and Fr Searson in the \nconfessional. ft had happened before I started at Holy Family. I don't remember if Mr \nSleeman used the words 'interfered with', but my understanding was that the allegation \nrelated to an incident that was sexual in nature. I never knew the details of that incident \nor if it was true. \n14. Because of what Mr Sleeman had said about an incident in the confessional, I was wary \nwith Fr Searson around the children. I had a view of the presbytery from my classroom \nand I used to wa tch Fr Searson coming and going. In 1987 -1989 some of my Grade 5&6 \nboys were altar servers. ff they were out of class for these duties and I noticed they had \nbeen gone for a long time, I would go over to the church to check up on them. I used to \nget another teacher to watch my class while I did this. When I went over, the boys \nwould be in the sacristy changing out of their robes, or packing the sacred vessels away, \nor just sitting and talking to Fr Searson. I never saw Fr Searson doing anything sexually \ninappropriate on these occasions. \nSignature: '::D., ... M.9.. .. ~ ... ................ . \nSTAT.0760.001.0003_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nAllan Dooley \nPage 4of11 \n15. Allan Dooley (Allan) was the regional zone consultant at the Catholic Education Office \n(CEO). I reported concerns that I had about Fr Searson's behaviour to Allan . I got on very \nwell with Allan and he became a bit of a mentor to me. I became an unofficial point of \ncontact with Allan at the CEO. I rang Allan regularly to report minor incidents of bizarre \nbehaviour by Fr Searson. While I remember some particular incidents, I do not \nremember all of the incidents that I reported to Allan. \nThe cat \n16. One incident I do remember involved a cat. I think this happened in 1987 but I cannot be \nsure of the year. I was on yard duty before school. There was a cat in the school grounds \nwhich was clearly in distress. It was writhing in pain . Kids were starting to gather around \nthe cat and I was unsure what to do. I saw Fr Searson walking towards me. I said to him, \n'Oh, Father, could you do something with this cat please'. Being a priest, I expected \nFr Searson to be compassionate and to pick the cat up and take it away somewhere to \nhave it looked at. However, Fr Searson picked up the cat by the tail, swung it around like \nyou would with a lasso above his head in front of all the children, and hurled it over the \nschool fence. The cat actually hit the bike of one of my students, REDACTED who was \nriding by. It almost knocked him off his bike. I was horrified that he would do something \nthat was so cruel. I had serious concerns about his mental stability and I did not think he \nwas an appropriate person to be around children. I was worried about what he might do \nnext. I was worried about the safety of the children. I spoke to Allan about this incident \nSignature: ~: .... ~g.,-~ ................... . Witness:· ···~··· ·· ··· · ···· ···· ······ · \nSTAT.0760.001.0004_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 5of11 \nmore than once. I think Allan said he would pass on the information to whomever he \nreported to. I am not aware of any action being taken against Fr Searson as a result. \nThe coffin \n17. There was another incident involving Fr Searson that really alarmed me. I think it took \nplace in 1987. I was having a meal in the staffroom and some of my male Grade 5&6 \nstudents came into the staffroom to see me. Students are generally not allowed in the \nstaffroom so this was unusual. One of the boys was a boy called ldi•4WI He came over \nand knelt beside me. His eyes were wide open and he looked to be in shock. He told me \nthat he and the other boys had been serving as altar boys at the church with Fr Searson \nfor a funeral that day. He told me that while in the church, Fr Searson had called them \nover to the coffin. Fr Searson said, 'have you ever seen a dead body?' Fr Searson then \nopened the coffin in front of the boys and showed them the body. \n18. I was mostly alarmed because I thought that seeing a dead body could be traumatising \nfor a child. It was also modelling gross disrespect for the dead person. I thought it was a \nbizarre thing for a priest to do. There were other teachers present in the staffroom at \nthe time, but I do not recall who they were. I phoned Allan about this straight away \nbecause I was very concerned. \n19. I do not know if it was in relation to the coffin incident but I do recall at some stage that \nAllan said he was going to speak with someone from the Archdiocese. I never found out \nwhether he did or what was said. \nS. ~ s:t-~cJL 1gnature: .. . ~ .. ......... ... .. ....... ...... ......... ......... ... . Witness :· ·~··· ····· · · · · ············ \nSTAT.0760.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nThe boys' toilets \nPage 6 of 11 \n20. A further incident occurred when I saw Fr Searson enter the boys' toilets. I do not \nremember which year this happened. I thought it was a very strange thing to do because \nthe staff toilets were right next door and he had his own toilet nearby in the presbytery. \nI would only have gone into the girls' toilets, in the presence of more than one student, \nif I could hear a commotion or if I thought someone was in distress. That would have \nbeen a matter for a teacher, not a parish priest. I cannot think of a reason for a priest to \ngo into the boys' toilets. \n21. I was concerned that Fr Searson might have been doing something inappropriate and \npossibly sexually inappropriate. I quickly went and got a male teacher, I think it was Jeff \nLocke but I'm not sure. The male teacher went into the toilets. The teacher told me that \nwhen he went in he saw Fr Searson at the urinal with his pants pulled right down. I don't \nrecall if the teacher said there were boys in there at the time. I probably reported this to \nAllan but I cannot be sure about that. \nThe gun \n22. I had been told by Mr Sleeman that Fr Searson would sometimes wear army greens after \nschool and patrol the grounds carrying a gun. I did not see him with t he gun myself, but I \ndid see him on occasions in what seemed to be a khaki uniform. Sometimes I would see \nan empty shell around the church or on the school grounds. \ns· .f\" ~ 1gnature .. ~ .. : ............................................... . Witness: ···*························· \nSTAT.0760.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 7 of 11 \n23. One day, I believe around 1988, I was in the classroom and I overheard some boys \ntalking. One of them said to the other, 'Father held a gun to me'. I pulled the boy aside \nand asked, 'What did you say?' \n24. The boy's name was [i.1~9 . He told me that he had been in the canteen after school \nhours. He said he had been there for a function or event that was on at the parish. He \ntold me that, on this occasion, Fr Searson entered the canteen claiming that he had \nm•tlDI ~ caught U@.f • red-handed stealing from the canteen. 1111m11 said that Fr Searson \ndrew his gun and pointed it at [iji'~fttJ. As he told me the story, [Y:M had an \nexpression of fear on his face. \n25. I phoned Allan about this particular matter immediately. I told him what [ijj:?r11 had \ntold me. I told Allan that I thought Fr Searson should be removed. I cannot recall the \nexact words Allan used during this conversation but I remember the substance of what \nhe told me was that it was not up to me to say whether Fr Searson should be removed. \nHe told me that it was a matter for the church. He further indicated that I was not privy \nto any action that the church was taking, or would take, against Fr Searson in relation to \nany complaints that were made. While I could understand Allan's point, I was frustrated \nwith his response because I felt the children were not safe. \n26. After I spoke to Allan, I went and had a conversation about the matter with two other \nteachers, Sue Cahill and Anne Hope. At the end of the conversation I said, 'I'm going to \nthe police', and they said, 'Oh, we will come with you .' The three of us went to \nDandenong police station and reported what had happened. \n27. That night, the police raided Fr Searson's house. I was told by one of the police officers \nshortly afterwards that Fr Searson had demanded that the police tell him w o had made \nSignature: ~. , ..... ~A.ck.: .. ............... . \nSTAT.0760.001.0007_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 8 of 11 \nthe complaint. The police did not tell him. One of the police officers told me they did not \nlocate the gun, but that Fr Searson had surrendered the gun to another police station \ntwo weeks earlier. \n28. On the night of the raid, I rang Lalie McGrath. I told her about Fr Searson and the gun \nand that I had gone to the police. I wanted to keep these actions confidential because I \nwas concerned about losing my job. Unfortunately, she informed Allan . The next day, \nAllan approached me. Allan said words to the effect of, 'Never a dull moment. Dorothy, \nif Father ever finds out it was you who went to the police, you will lose your job. There is \nnothing I could do about it.' Allan looked grim and his tone was very firm. I got a very \nstrong impression that I had done the wrong thing by going to the police. \n29. I was already fearful of losing my job if Fr Searson found out it was me who complained \nto police. When Allan said that I became very upset that he was not prepared to support \nme. I also felt that he had put me in a position where I was forced to take action by \ngoing to the police in the first instance because the action he was taking was \ninadequate. I was only about 25 at the time. I did not feel equipped to deal with the \nsituation. After that exchange I felt I could no longer trust or rely on Allan so I stopped \nproviding him with information. \nMeeting with Bishop George Pell \n30. Around the middle of 1989, a teacher drafted a letter and I signed it. At the time I was \nfrustrated that my reports to Allan had not resulted in adequate action being taken by \nhim or anyone else. The letter may have been drafted by another teacher at the school \nsignature:\"]) ~ ... ~~ .................... . \nSTAT.0760.001.0008_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 9 of 11 \n(and my now husband) Simon Stack. However, I do not have a clear recollection of who \ndrafted the letter. \n31. I have been shown a copy of a letter, which is marked as COM.0078.0001.0246. It is \ndated 23 June 1989 and is addressed to Father Doyle. There are a number of signatures \nat the bottom of the letter, including my own, as Dorothy Lute. l think this letter is the \nletter l remember but I cannot now independently recall much about what the letter \nsaid. The letter shown to me refers to a Gerry Palmer of the VCPSA (our teachers' \nunion), but l do not recall any dealings with him specifically. l think we did correspond \nwith a union representative. \n32. The letter refers to a list of incidents and grievances. I have been shown a document \nmarked as CTJH.221.06039.0133. I remember that we did list our concerns. I do not now \nindependently recall this document, but it does list 'cruelty to an animal' and the coffin \nand toilet incidents that I observed or which were reported to me. \n33. Sometime shortly after the letter was drafted, a meeting with Bishop George Pell was \narranged. I do not remember the circumstances of how the meeting was arranged. \nBishop Pell was the regional Bishop for Doveton at the time. A number of the teachers \nwho signed the letter attended the meeting. I attended the meeting. I am not sure who \nelse was there. I do not have a clear recollection of where the meeting was held but I \nthink it may have been at the presbytery at Mentone, where Bishop Pell was staying at \nthe time. \n34. I cannot recall who spoke at the meeting or specifically what was said. I cannot recall \nwhich incidents were discussed, but I presume the matters contained on the list of \nincidents and grievances were discussed. I do not recall if I told Bishop ell about the \nSignature: .. ~,, .... ~.?.'::~ .~ ........ ......... . \nSTAT.0760.001.0009_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 10of 11 \ngun incident. I may not have because I may have been afraid to admit it was me who \nwent to the police. It is likely that I told Bishop Pell about the other incidents that I had \nseen or that had been reported to me, being the coffin incident, the cat incident and Fr \nSearson entering the boys' toilets. It is possible that I mentioned my concern was a \nsexual one in relation to the toilet incident but my personal concerns were primarily \nabout Fr Searson's mental stability and the safety of the children. \n35. I do not think that I or any other staff member asked that Fr Searson be removed. I \nrecall a conversation between myself and the other staff prior to the meeting in which \nwe agreed not to do that. I was concerned about our jobs, because Fr Searson was our \nemployer. I was concerned that we could be fired if we asked for Fr Searson to be \nremoved. I thought that the incidents were serious and that he would be removed, \nregardless of whether I or anyone else requested that. Initially I did not recall anyone \nasking that Fr Searson be given a second chance. Having thought about it, I have a very \nvague recollection that possibly something along these lines was mentioned, but I have \nno recollection of what was said, or by whom. \n36. Bishop Pell did not ask us any questions. I do not recall him saying much at all. I do not \nrecall him saying what he would do. \n37. A few days after this meeting, I saw Bishop Pell talking to Fr Searson outside the \npresbytery. Bishop Pell and Fr Searson were walking around the quadrangle, clea rly in \nview of myself and other teachers. My impression was that Fr Searson did moderate his \nbehaviour for a short time after his meeting with Bishop Pell. \n38. Later, I think near the end of 1989, some of the teachers including me met with \nBishop Pell again. I do not recall who else was there. I believe the second meetin g also \nSignature::Ll ..... ~ ..................... . \nSTAT.0760.001.0010_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 11of11 \ntook place at the Mentone presbytery. I do not recall now how this second meeting \ncame about. I attended the meeting because I was frustrated that Fr Searson had not \nbeen removed from Doveton. I do not recall that any new complaints were raised at the \nmeeting. I do not recall what was said or by whom. l do not recall if I, or anyone else, \ntold Bishop Pell about the gun. I do not recall whether Bishop Pell said what he would \ndo but I do recall him saying words to the effect of 'these matters have all been \ndiscussed before'. I do not recall Bishop Pell asking us to write down al l of our concerns \nin a document and sign it. \n39. I am not aware of any action being taken against Fr Searson following the second \nmeeting with Bishop Pell. \n40. I left Holy Family at the end of 1989. I haven't had much contact with the school or the \nparish since then . \nSigned: .... J.> ..... . g:~· ~···· · ·· ··· ··············· \nDate: ...... J~.\\ .\\t\\ .. 1.~ ..................................... . \nWitness: -~············ ··· \nDate: ............ .1.2/..{.1./(.5 ......... ·························· \nSTAT.0760.001.0011_R",
+    "text_excerpt": "Name \nAddress \nOccupation \nDate \nStatement \nDorothea Stack \nKnown to the Royal Commission \nTeacher \n12 November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is Dorothea Catrina Stack. I am 53 years old. Stack is my married name. \nPrior to getting married my name was Dorothea Lute. \n3. After I finished high school I attended Christ College in Oakleigh, now known as the \nAustralian Catholic University, or ACU. I went there from 1982 to 1984 and completed a \nDiploma of Teaching. \n4. At the completion of my training, I took a job at Our Lady of the Sacred Heart, in an \nAboriginal Community in Wadeye, Port Keats, about 250 kilometres south-west of \nDarwin. I worked there for a year. \n5. At the beginning of 1986 I returned to Melbourne and took a teaching position at Holy \nFamily School (Holy Family} in Doveton. Doveton was a low socio-economic suburb in \nthe south-east of Melbourne. In 1986 I taught a composite class of Grades 1&2. \n6. I stayed at Holy Family until 1989. During 1987, 1988 and 1989 I taught Grade 5, Grade 6 \nand Grade 6 respectively. \nSignature: .. =1).: .... ~~~··· ············· Witness: ..................... . \nPRECOSS v3 \nSTAT.0760.001.0001_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 2 of 11 \n7. Prior to getting the job at Holy Family, I had an interview with the principal of the \nschool, Graeme Sleeman (Mr Sleeman}, followed by an interview with the parish priest, \nFather Peter Searson (Fr Searson). I had not met either of them before. \nFr Searson \n8. Holy Family Primary School was located next to the Holy Family Catholic Church (Holy \nFamily Church) in Doveton. Fr Searson lived in the presbytery, which was located on the \nparish grounds. I saw Fr Searson at the school frequently. \n9. When I first met Fr Searson I thought he was a bit odd. I cannot explain precisely why I \nfelt this way but I would just get a gut feeling that something was not right. At the time I \nstarted at Holy Family, I was single and living at home. This meant I was able to work \nback and would regularly stay back at school in my classroom until about 5:30pm. On \nthese occasions if I ever saw Fr Searson heading towards the classroom where I was \nworking, I would dart out of the room and go home. I did this to avoid having to talk to \nFr Searson because he made me feel uncomfortable. \n10. I recall one conversation I had with Fr Searson not long after I started. He came into my \nclassroom after school when I was alone and he began to talk about why people got \nAIDS. The conversation felt very unnatural. \n11. During my first year as a teacher at Holy Family, Mr Sleeman resigned. Mr Sleeman \nannounced his resignation in front of all the staff. Although I cannot recall what he said \nabout why he said he was leaving, my understanding was that Mr Sleeman resigned \nbecause of Fr Searson. When Mr Sleeman left, a lady named Lalie McGrath became the \nprincipal. \nSignature:»..: .. s;:..J.~.~ .................... . \nSTAT.0760.001.0002_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 3 of 11 \n12. During 1986, I was teaching the younger kids in Grades 1&2, so I didn't have much to do \nwith Fr Searson. The Grades 1&2 students are too young to be called to confession or to \nserve at Mass. From 1987 to 1989, when I taught Grades 5&6, I had more to do with Fr \nSearson. This is because Fr Searson had some involvement with the older children \npreparing to receive their Confirmation. He also called the older children to attend \nconfession on a regular basis. \n13. I had a number of conversations with Mr Sleeman about Fr Searson in 1986. Mr Sleeman \ntold me that there had been an incident with a student and Fr Searson in the \nconfessional. ft had happened before I started at Holy Family. I don't remember if Mr \nSleeman used the words 'interfered with', but my understanding was that the allegation \nrelated to an incident that was sexual in nature. I never knew the details of that incident \nor if it was true. \n14. Because of what Mr Sleeman had said about an incident in the confessional, I was wary \nwith Fr Searson around the children. I had a view of the presbytery from my classroom \nand I used to wa tch Fr Searson coming and going. In 1987 -1989 some of my Grade 5&6 \nboys were altar servers. ff they were out of class for these duties and I noticed they had \nbeen gone for a long time, I would go over to the church to check up on them. I used to \nget another teacher to watch my class while I did this. When I went over, the boys \nwould be in the sacristy changing out of their robes, or packing the sacred vessels away, \nor just sitting and talking to Fr Searson. I never saw Fr Searson doing anything sexually \ninappropriate on these occasions. \nSignature: '::D., ... M.9.. .. ~ ... ................ . \nSTAT.0760.001.0003_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nAllan Dooley \nPage 4of11 \n15. Allan Dooley (Allan) was the regional zone consultant at the Catholic Education Office \n(CEO). I reported concerns that I had about Fr Searson's behaviour to Allan . I got on very \nwell with Allan and he became a bit of a mentor to me. I became an unofficial point of \ncontact with Allan at the CEO. I rang Allan regularly to report minor incidents of bizarre \nbehaviour by Fr Searson. While I remember some particular incidents, I do not \nremember all of the incidents that I reported to Allan. \nThe cat \n16. One incident I do remember involved a cat. I think this happened in 1987 but I cannot be \nsure of the year. I was on yard duty before school. There was a cat in the school grounds \nwhich was clearly in distress. It was writhing in pain . Kids were starting to gather around \nthe cat and I was unsure what to do. I saw Fr Searson walking towards me. I said to him, \n'Oh, Father, could you do something with this cat please'. Being a priest, I expected \nFr Searson to be compassionate and to pick the cat up and take it away somewhere to \nhave it looked at. However, Fr Searson picked up the cat by the tail, swung it around like \nyou would with a lasso above his head in front of all the children, and hurled it over the \nschool fence. The cat actually hit the bike of one of my students, REDACTED who was \nriding by. It almost knocked him off his bike. I was horrified that he would do something \nthat was so cruel. I had serious concerns about his mental stability and I did not think he \nwas an appropriate person to be around children. I was worried about what he might do \nnext. I was worried about the safety of the children. I spoke to Allan about this incident \nSignature: ~: .... ~g.,-~ ................... . Witness:· ···~··· ·· ··· · ···· ···· ······ · \nSTAT.0760.001.0004_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 5of11 \nmore than once. I think Allan said he would pass on the information to whomever he \nreported to. I am not aware of any action being taken against Fr Searson as a result. \nThe coffin \n17. There was another incident involving Fr Searson that really alarmed me. I think it took \nplace in 1987. I was having a meal in the staffroom and some of my male Grade 5&6 \nstudents came into the staffroom to see me. Students are generally not allowed in the \nstaffroom so this was unusual. One of the boys was a boy called ldi•4WI He came over \nand knelt beside me. His eyes were wide open and he looked to be in shock. He told me \nthat he and the other boys had been serving as altar boys at the church with Fr Searson \nfor a funeral that day. He told me that while in the church, Fr Searson had called them \nover to the coffin. Fr Searson said, 'have you ever seen a dead body?' Fr Searson then \nopened the coffin in front of the boys and showed them the body. \n18. I was mostly alarmed because I thought that seeing a dead body could be traumatising \nfor a child. It was also modelling gross disrespect for the dead person. I thought it was a \nbizarre thing for a priest to do. There were other teachers present in the staffroom at \nthe time, but I do not recall who they were. I phoned Allan about this straight away \nbecause I was very concerned. \n19. I do not know if it was in relation to the coffin incident but I do recall at some stage that \nAllan said he was going to speak with someone from the Archdiocese. I never found out \nwhether he did or what was said. \nS. ~ s:t-~cJL 1gnature: .. . ~ .. ......... ... .. ....... ...... ......... ......... ... . Witness :· ·~··· ····· · · · · ············ \nSTAT.0760.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nThe boys' toilets \nPage 6 of 11 \n20. A further incident occurred when I saw Fr Searson enter the boys' toilets. I do not \nremember which year this happened. I thought it was a very strange thing to do because \nthe staff toilets were right next door and he had his own toilet nearby in the presbytery. \nI would only have gone into the girls' toilets, in the presence of more than one student, \nif I could hear a commotion or if I thought someone was in distress. That would have \nbeen a matter for a teacher, not a parish priest. I cannot think of a reason for a priest to \ngo into the boys' toilets. \n21. I was concerned that Fr Searson might have been doing something inappropriate and \npossibly sexually inappropriate. I quickly went and got a male teacher, I think it was Jeff \nLocke but I'm not sure. The male teacher went into the toilets. The teacher told me that \nwhen he went in he saw Fr Searson at the urinal with his pants pulled right down. I don't \nrecall if the teacher said there were boys in there at the time. I probably reported this to \nAllan but I cannot be sure about that. \nThe gun \n22. I had been told by Mr Sleeman that Fr Searson would sometimes wear army greens after \nschool and patrol the grounds carrying a gun. I did not see him with t he gun myself, but I \ndid see him on occasions in what seemed to be a khaki uniform. Sometimes I would see \nan empty shell around the church or on the school grounds. \ns· .f\" ~ 1gnature .. ~ .. : ............................................... . Witness: ···*························· \nSTAT.0760.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 7 of 11 \n23. One day, I believe around 1988, I was in the classroom and I overheard some boys \ntalking. One of them said to the other, 'Father held a gun to me'. I pulled the boy aside \nand asked, 'What did you say?' \n24. The boy's name was [i.1~9 . He told me that he had been in the canteen after school \nhours. He said he had been there for a function or event that was on at the parish. He \ntold me that, on this occasion, Fr Searson entered the canteen claiming that he had \nm•tlDI ~ caught U@.f • red-handed stealing from the canteen. 1111m11 said that Fr Searson \ndrew his gun and pointed it at [iji'~fttJ. As he told me the story, [Y:M had an \nexpression of fear on his face. \n25. I phoned Allan about this particular matter immediately. I told him what [ijj:?r11 had \ntold me. I told Allan that I thought Fr Searson should be removed. I cannot recall the \nexact words Allan used during this conversation but I remember the substance of what \nhe told me was that it was not up to me to say whether Fr Searson should be removed. \nHe told me that it was a matter for the church. He further indicated that I was not privy \nto any action that the church was taking, or would take, against Fr Searson in relation to \nany complaints that were made. While I could understand Allan's point, I was frustrated \nwith his response because I felt the children were not safe. \n26. After I spoke to Allan, I went and had a conversation about the matter with two other \nteachers, Sue Cahill and Anne Hope. At the end of the conversation I said, 'I'm going to \nthe police', and they said, 'Oh, we will come with you .' The three of us went to \nDandenong police station and reported what had happened. \n27. That night, the police raided Fr Searson's house. I was told by one of the police officers \nshortly afterwards that Fr Searson had demanded that the police tell him w o had made \nSignature: ~. , ..... ~A.ck.: .. ............... . \nSTAT.0760.001.0007_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 8 of 11 \nthe complaint. The police did not tell him. One of the police officers told me they did not \nlocate the gun, but that Fr Searson had surrendered the gun to another police station \ntwo weeks earlier. \n28. On the night of the raid, I rang Lalie McGrath. I told her about Fr Searson and the gun \nand that I had gone to the police. I wanted to keep these actions confidential because I \nwas concerned about losing my job. Unfortunately, she informed Allan . The next day, \nAllan approached me. Allan said words to the effect of, 'Never a dull moment. Dorothy, \nif Father ever finds out it was you who went to the police, you will lose your job. There is \nnothing I could do about it.' Allan looked grim and his tone was very firm. I got a very \nstrong impression that I had done the wrong thing by going to the police. \n29. I was already fearful of losing my job if Fr Searson found out it was me who complained \nto police. When Allan said that I became very upset that he was not prepared to support \nme. I also felt that he had put me in a position where I was forced to take action by \ngoing to the police in the first instance because the action he was taking was \ninadequate. I was only about 25 at the time. I did not feel equipped to deal with the \nsituation. After that exchange I felt I could no longer trust or rely on Allan so I stopped \nproviding him with information. \nMeeting with Bishop George Pell \n30. Around the middle of 1989, a teacher drafted a letter and I signed it. At the time I was \nfrustrated that my reports to Allan had not resulted in adequate action being taken by \nhim or anyone else. The letter may have been drafted by another teacher at the school \nsignature:\"]) ~ ... ~~ .................... . \nSTAT.0760.001.0008_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 9 of 11 \n(and my now husband) Simon Stack. However, I do not have a clear recollection of who \ndrafted the letter. \n31. I have been shown a copy of a letter, which is marked as COM.0078.0001.0246. It is \ndated 23 June 1989 and is addressed to Father Doyle. There are a number of signatures \nat the bottom of the letter, including my own, as Dorothy Lute. l think this letter is the \nletter l remember but I cannot now independently recall much about what the letter \nsaid. The letter shown to me refers to a Gerry Palmer of the VCPSA (our teachers' \nunion), but l do not recall any dealings with him specifically. l think we did correspond \nwith a union representative. \n32. The letter refers to a list of incidents and grievances. I have been shown a document \nmarked as CTJH.221.06039.0133. I remember that we did list our concerns. I do not now \nindependently recall this document, but it does list 'cruelty to an animal' and the coffin \nand toilet incidents that I observed or which were reported to me. \n33. Sometime shortly after the letter was drafted, a meeting with Bishop George Pell was \narranged. I do not remember the circumstances of how the meeting was arranged. \nBishop Pell was the regional Bishop for Doveton at the time. A number of the teachers \nwho signed the letter attended the meeting. I attended the meeting. I am not sure who \nelse was there. I do not have a clear recollection of where the meeting was held but I \nthink it may have been at the presbytery at Mentone, where Bishop Pell was staying at \nthe time. \n34. I cannot recall who spoke at the meeting or specifically what was said. I cannot recall \nwhich incidents were discussed, but I presume the matters contained on the list of \nincidents and grievances were discussed. I do not recall if I told Bishop ell about the \nSignature: .. ~,, .... ~.?.'::~ .~ ........ ......... . \nSTAT.0760.001.0009_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 10of 11 \ngun incident. I may not have because I may have been afraid to admit it was me who \nwent to the police. It is likely that I told Bishop Pell about the other incidents that I had \nseen or that had been reported to me, being the coffin incident, the cat incident and Fr \nSearson entering the boys' toilets. It is possible that I mentioned my concern was a \nsexual one in relation to the toilet incident but my personal concerns were primarily \nabout Fr Searson's mental stability and the safety of the children. \n35. I do not think that I or any other staff member asked that Fr Searson be removed. I \nrecall a conversation between myself and the other staff prior to the meeting in which \nwe agreed not to do that. I was concerned about our jobs, because Fr Searson was our \nemployer. I was concerned that we could be fired if we asked for Fr Searson to be \nremoved. I thought that the incidents were serious and that he would be removed, \nregardless of whether I or anyone else requested that. Initially I did not recall anyone \nasking that Fr Searson be given a second chance. Having thought about it, I have a very \nvague recollection that possibly something along these lines was mentioned, but I have \nno recollection of what was said, or by whom. \n36. Bishop Pell did not ask us any questions. I do not recall him saying much at all. I do not \nrecall him saying what he would do. \n37. A few days after this meeting, I saw Bishop Pell talking to Fr Searson outside the \npresbytery. Bishop Pell and Fr Searson were walking around the quadrangle, clea rly in \nview of myself and other teachers. My impression was that Fr Searson did moderate his \nbehaviour for a short time after his meeting with Bishop Pell. \n38. Later, I think near the end of 1989, some of the teachers including me met with \nBishop Pell again. I do not recall who else was there. I believe the second meetin g also \nSignature::Ll ..... ~ ..................... . \nSTAT.0760.001.0010_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dorothea Stack continued \nPage 11of11 \ntook place at the Mentone presbytery. I do not recall now how this second meeting \ncame about. I attended the meeting because I was frustrated that Fr Searson had not \nbeen removed from Doveton. I do not recall that any new complaints were raised at the \nmeeting. I do not recall what was said or by whom. l do not recall if I, or anyone else, \ntold Bishop Pell about the gun. I do not recall whether Bishop Pell said what he would \ndo but I do recall him saying words to the effect of 'these matters have all been \ndiscussed before'. I do not recall Bishop Pell asking us to write down al l of our concerns \nin a document and sign it. \n39. I am not aware of any action being taken against Fr Searson following the second \nmeeting with Bishop Pell. \n40. I left Holy Family at the end of 1989. I haven't had much contact with the school or the \nparish since then . \nSigned: .... J.> ..... . g:~· ~···· · ·· ··· ··············· \nDate: ...... J~.\\ .\\t\\ .. 1.~ ..................................... . \nWitness: -~············ ··· \nDate: ............ .1.2/..{.1./(.5 ......... ·························· \nSTAT.0760.001.0011_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0133"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0133",
+        "STAT.0760.001.0001_R",
+        "STAT.0760.001.0002_R",
+        "STAT.0760.001.0003_R",
+        "STAT.0760.001.0004_R",
+        "STAT.0760.001.0005_R",
+        "STAT.0760.001.0006_R",
+        "STAT.0760.001.0007_R",
+        "STAT.0760.001.0008_R",
+        "COM.0078.0001.0246",
+        "STAT.0760.001.0009_R",
+        "STAT.0760.001.0010_R",
+        "STAT.0760.001.0011_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12 November 2015",
+        "23 June 1989"
+      ],
+      "bates_or_control": [
+        "document marked",
+        "document"
+      ],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Statement in the matter of CS35: Catholic Archdiocese of Melbourne",
+        "Statement of Dorothea Stack continued"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<3585F0EC1CB0A743A2A923A064411806><8D074863B67C9047869102047E205972>"
+      ],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "Name Address"
+    ]
+  },
+  "analysis_fingerprint": "ce6739779386abb3e6da386607d211d219e6361194a6cf69aa0239c1706823cf",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\fefbf1895d775ab6362f5567a56fb8be2a478f9dc9efbb42925664a97d355299.v001.json"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152070.2499878,
+  "sha256": "aa651a288503cafff62997bea44f112a655ea1a376bc600e4ad89e7d6f4c0fb4",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0098_E_R.pdf",
+    "name": "CTJH.221.06054.0098_E_R.pdf",
+    "size": 86503,
+    "mtime": 1795423468.096809,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0098_E_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0098_E_R.pdf",
+      "retrieved_at": "2026-12-01T19:07:50Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0098_E_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06054.0098_E",
+      "CTJH.221.06054.0098_E_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0098_E_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0098_E_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 86503,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Ó^‰Éß×¤D„\u000eF!˝Ì€‘",
+      "ÒO„í\u0004ú\u0001I‡¹5ázòÚ¹"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151124152729+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124152818+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "4:21 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T04:27:29",
+      "xmp_modify_date": "2015-11-24T04:28:18",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:28:18",
+      "xmpmm_document_id": "uuid:99a32403-6deb-4bc6-ae3a-7f70e984609f",
+      "xmpmm_instance_id": "uuid:4151030b-505c-429f-84cf-a8a366fe1a6f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1766,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 624.08,
+            "top": 873.2,
+            "width": 650.08,
+            "height": 899.2
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 624.08,
+            "top": 873.2,
+            "width": 650.08,
+            "height": 899.2
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1d44f0414dee3866e2258b8417657132fa72b1edef7d102ee43ebefd5b8ca356",
+    "text_chars": 1766,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\aa\\aa651a288503cafff62997bea44f112a655ea1a376bc600e4ad89e7d6f4c0fb4.v001.txt",
+    "text": "• \n• \nRev Fr Paul Pavlou \n4 Independence Rise \nKl LSYTH 3137 \nDear Father Paul, \n8th February, 2007 \nI am in receipt of your letter of 31st January 2007 concerning your \nsituation. Naturally, I feel very much for you and for the difficulties, which you \nare experiencing. \nI note that you have approached Centrelink with an application for \nSickness Benefit and that you expect to only receive a small payment. Thank \nyou for the letter from Dr Michael Banning which now clarifies your medical \nsituation. Monsignor Tomlinson will arrange for your living allowance to be \npaid from the time you left Healesville. He will also arrange for a board and \nlodging amount to be forwarded to your sister. Mr Tom Carr will contact you \nfor your details to facilitate these payments. I confirm that you will not be \nreturning to Healesville, as Dr Banning recommends. \nWhile we can always do better it is simply not true that people from the \nArchdiocese have not been in touch with you during your illness. The efforts \nmade by Fr Martin Ashe, Ms Maria Kirkwood and Monsignor Tomlinson have \nbeen considerable. There has been a certain frustration for them in that you \nhave not always been contactable on your mobile 'phone and there is no \nfacility for leaving messages. The Archdiocese did expend a considerable \nsum on the move of your personal effects from Healesville presbytery. \nAt present I am unable to allow you to undertake any ministry until \nhave considered any recommendation that the Independent Commissioner \nmay make. I understand that matters are being progressed. It is only when I \nreceive the recommendation from Mr O'Callaghan that I will be in a position to \ndiscuss further appointments with you. \n...2 \nCTJH.221.06054.0098_E\nCTJH.221.06054.0098_E_R",
+    "text_excerpt": "• \n• \nRev Fr Paul Pavlou \n4 Independence Rise \nKl LSYTH 3137 \nDear Father Paul, \n8th February, 2007 \nI am in receipt of your letter of 31st January 2007 concerning your \nsituation. Naturally, I feel very much for you and for the difficulties, which you \nare experiencing. \nI note that you have approached Centrelink with an application for \nSickness Benefit and that you expect to only receive a small payment. Thank \nyou for the letter from Dr Michael Banning which now clarifies your medical \nsituation. Monsignor Tomlinson will arrange for your living allowance to be \npaid from the time you left Healesville. He will also arrange for a board and \nlodging amount to be forwarded to your sister. Mr Tom Carr will contact you \nfor your details to facilitate these payments. I confirm that you will not be \nreturning to Healesville, as Dr Banning recommends. \nWhile we can always do better it is simply not true that people from the \nArchdiocese have not been in touch with you during your illness. The efforts \nmade by Fr Martin Ashe, Ms Maria Kirkwood and Monsignor Tomlinson have \nbeen considerable. There has been a certain frustration for them in that you \nhave not always been contactable on your mobile 'phone and there is no \nfacility for leaving messages. The Archdiocese did expend a considerable \nsum on the move of your personal effects from Healesville presbytery. \nAt present I am unable to allow you to undertake any ministry until \nhave considered any recommendation that the Independent Commissioner \nmay make. I understand that matters are being progressed. It is only when I \nreceive the recommendation from Mr O'Callaghan that I will be in a position to \ndiscuss further appointments with you. \n...2 \nCTJH.221.06054.0098_E\nCTJH.221.06054.0098_E_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06054.0098_E"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06054.0098_E",
+        "CTJH.221.06054.0098_E_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• •"
+    ]
+  },
+  "analysis_fingerprint": "63cae73908cd34f71776f0326ad69f93035b8faf2efaff0b2fd4349aa64fa028",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\aa\\aa651a288503cafff62997bea44f112a655ea1a376bc600e4ad89e7d6f4c0fb4.v001.json"
+}

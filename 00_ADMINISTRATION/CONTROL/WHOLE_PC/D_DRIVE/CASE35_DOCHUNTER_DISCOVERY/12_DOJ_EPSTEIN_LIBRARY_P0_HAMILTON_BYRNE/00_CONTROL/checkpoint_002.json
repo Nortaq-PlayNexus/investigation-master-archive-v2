@@ -1,0 +1,34 @@
+{
+  "checkpoint_id": "checkpoint_002",
+  "created_utc": "2026-12-03T00:00:00Z",
+  "parent_checkpoint": "checkpoint_001",
+  "phase": "P0 Phase 2 - Primary document authentication and complete transcription (programmatic pass)",
+  "completed": [
+    "Rendered all 12 pages (2 PDFs x 6 pages) at 200/300 DPI",
+    "Computed per-page rendered PNG SHA-256 and pixel-diff comparison",
+    "Saved 12 page images under 04_TRANSCRIPTS/checkpoint_002/page_images/",
+    "Saved forensic_comparison.json and FORENSIC_COMPARISON_REPORT.md",
+    "Ran improved tesseract OCR (psm6, grayscale/autocontrast/sharpen) and saved versioned OCR JSON",
+    "Created versioned transcription draft scaffold (not manual-complete)"
+  ],
+  "not_completed": [
+    "True human manual transcription of all 12 pages - NOT COMPLETE",
+    "Page-level visual confirmation of substantive identity",
+    "Redaction-position mapping by human review",
+    "Exact claim-to-page reconciliation against clean transcription"
+  ],
+  "findings": {
+    "byte_identical": false,
+    "image_identical_rendered": false,
+    "substantive_identical": "candidate_unconfirmed",
+    "pages_compared": 12,
+    "pages_manually_transcribed": 0,
+    "uncertain_passages": "all handwritten passages pending human transcription"
+  },
+  "next_actions": [
+    "Human visual inspection of all 12 page images; confirm footer-only vs material diffs",
+    "Manual transcription with [UNCLEAR]/[REDACTED] and page image refs",
+    "Reconcile C001-C024 against verified transcription; split/merge/add claims as needed",
+    "Update claim register with exact page references"
+  ]
+}

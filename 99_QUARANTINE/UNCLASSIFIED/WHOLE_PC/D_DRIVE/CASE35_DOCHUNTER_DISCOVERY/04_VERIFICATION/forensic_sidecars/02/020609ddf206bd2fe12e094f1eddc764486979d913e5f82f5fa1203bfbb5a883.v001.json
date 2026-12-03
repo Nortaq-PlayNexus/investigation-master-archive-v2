@@ -1,0 +1,212 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150278.2562504,
+  "sha256": "020609ddf206bd2fe12e094f1eddc764486979d913e5f82f5fa1203bfbb5a883",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06047.0110_R.pdf",
+    "name": "CTJH.221.06047.0110_R.pdf",
+    "size": 1074149,
+    "mtime": 1795422983.3611815,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06047.0110_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06047.0110_R.pdf",
+      "retrieved_at": "2026-12-01T18:37:57Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06047.0110_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06047.0110_R",
+      "CTJH.221.06047.0111",
+      "CTJH.221.06047.0111_R",
+      "CTJH.221 .06047.0112",
+      "CTJH.221.06047.0112_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06047.0110_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06047.0110_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1074149,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "^æä$}›ÿHµ\u0017/zÒŒŠ¬",
+      {
+        "hex": "65c018b7df367544aa91245130dcf29f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151124152028+11'00'",
+      "/ModDate": "D:20151124153642+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "4:21 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T04:20:28",
+      "xmp_modify_date": "2015-11-24T04:36:42",
+      "xmp_metadata_date": "2015-11-24T04:36:42",
+      "xmpmm_document_id": "uuid:a5a793fe-707e-429d-9976-cb324fc009f9",
+      "xmpmm_instance_id": "uuid:af975261-b308-48b9-b0a4-571438bb2751",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 954,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.12,
+            "top": 852.04,
+            "width": 617.12,
+            "height": 865.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.12,
+            "top": 852.04,
+            "width": 617.12,
+            "height": 865.04
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1835,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.36,
+            "top": 859.48,
+            "width": 629.36,
+            "height": 872.48
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.36,
+            "top": 859.48,
+            "width": 629.36,
+            "height": 872.48
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1291,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 615.4,
+            "top": 861.4,
+            "width": 628.4,
+            "height": 874.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 615.4,
+            "top": 861.4,
+            "width": 628.4,
+            "height": 874.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ca8d66d7df730d387597b19bc0064d55a63ab4ecf6a6169611da852dae339a2d",
+    "text_chars": 4082,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\02\\020609ddf206bd2fe12e094f1eddc764486979d913e5f82f5fa1203bfbb5a883.v001.txt",
+    "text": "• \n• \nCT JH.221.06047.0110 \nNOTES \nPhone Numbers: \nThe abovenamed rang me on 24th October 2006 following her having rung \nMarilyn and I think also Catherine McGovern. \nShe sounded concerned and she told me that her concern was in relation to \nFr Paul Pavlou . \nAll the above is simply background to her real concern which is the \nrelationship between the priest and her son. When she rang me last night she \nfirst said that whilst he was present in the house the priest asked jBTK j to \nmassage his legs which 1BTK I did and he then asked IBTK Ito put his hands \ndown his front pocket which jBTK jrefused to do. The priest then asked the \nComplainant to do so which she refused. On another occasion he was \nplaying footsies under a pillow. He was sitting on a couch and leaning \ntowards IBTK land then went to the position of footsie and jBTK j was pulling \naway and saying \"ah don't do that\". The priest had been poking him in the \nCTJH.221.06047.0110_R\n• \n• \nCTJH.221.06047.0111 \n2 \nside. [BTK [said \"ah don't\" and the priest said \"isn't that nice, say it again\". \nHe made \\BTK \\say it six times. \nOn another incident when the Complainant was up the top she was watching \nthe priest pat \\BTK \\s head and about to rub his shoulders when he saw her \nand immediately moved away. A somewhat similar incident took place when \nshe was at the top of the stairs at the Presbytery. \nThe priest continually sms'sEJ and the relationship got so much and \n[BTK [was so emotionally disturbed that the mother removed him from the \nschool and has sent him to his grandparents for some r and r. She has kept \nhis mobile and every day at least the priest sms's or emails \\BTK ~ A sample \nof the messages are: 'glad you remember me', 'please promise we stick \ntogether', 'we see each other each day', 'you are the best of friends', 'come \nand see me and we will set up the computer', 'I miss you guys' ~ BTK I and \n- his brother), 'please keep in contact', 'Boronia is officially available but \nif I go to Boronia I will miss you', 'I'll be out of here by January', 'I still want you \nto be part of my life, I hope you want that too'. On another occasion Mrs \n[BT J [said that the priest said 'he might give up the priesthood and move in \nwith the family because he had said to the family, well if I go to Boronia you \nshould come too'. But when the kids said 'no to that' he said 'I will move in \nhere'. \nThe mother is completely puzzled by this very disturbing and questionable \nconduct of a priest and the question is what should be done. The other \npeculiar aspect of this matter is that from the pulpit on Sunday the priest said \nthat he had diagnosed himself as suffering from post traumatic stress and \nburst into tears. When he was consoled by parishioners outside the church, \nCTJH.221.06047.0111_R\n• \n• \nCTJH.221 .06047.0112 \n3 \nhe then finally saw Mrs r=Jand moved quickly to her saying 'where is \nEJ I must see IBTK \\'· She explained that jBTK \\was away for a while. I \nthought that a letter could be written along the following lines: \nDear Father \nI am the Independent Commissioner appointed by the Archdiocese of \nMelbourne to enquire into a/legations of sexual abuse by priests, religious and \nlay persons within the Archdiocese of Melbourne. I have been approached by \nMrs \\BT J f who on behalf of her son \\BTK \\complains that you have \nbeen involved to a great degree with ~and she is concerned at this \nrelationship. She has given some instances of that but because of my being \nhospitalised I have not been able to take a detailed statement from her. It \nmay be that I will have Mr Jeff Gleeson, Counsel assisting the Commission do \nso in the near future. \nI want to make it clear that I am making no criticism or decision in relation to \nthe conduct but in the light of the circumstances stated, I consider that it is in \neveryone's interests for you to abstain from any contact whatsoever with \n~nd Mrs EJand their family. If this does not occur the Archbishop \nwill probably have to be advised so that appropriate steps can be taken.\" \n251h October 2006 \nCTJH.221.06047.0112_R",
+    "text_excerpt": "• \n• \nCT JH.221.06047.0110 \nNOTES \nPhone Numbers: \nThe abovenamed rang me on 24th October 2006 following her having rung \nMarilyn and I think also Catherine McGovern. \nShe sounded concerned and she told me that her concern was in relation to \nFr Paul Pavlou . \nAll the above is simply background to her real concern which is the \nrelationship between the priest and her son. When she rang me last night she \nfirst said that whilst he was present in the house the priest asked jBTK j to \nmassage his legs which 1BTK I did and he then asked IBTK Ito put his hands \ndown his front pocket which jBTK jrefused to do. The priest then asked the \nComplainant to do so which she refused. On another occasion he was \nplaying footsies under a pillow. He was sitting on a couch and leaning \ntowards IBTK land then went to the position of footsie and jBTK j was pulling \naway and saying \"ah don't do that\". The priest had been poking him in the \nCTJH.221.06047.0110_R\n• \n• \nCTJH.221.06047.0111 \n2 \nside. [BTK [said \"ah don't\" and the priest said \"isn't that nice, say it again\". \nHe made \\BTK \\say it six times. \nOn another incident when the Complainant was up the top she was watching \nthe priest pat \\BTK \\s head and about to rub his shoulders when he saw her \nand immediately moved away. A somewhat similar incident took place when \nshe was at the top of the stairs at the Presbytery. \nThe priest continually sms'sEJ and the relationship got so much and \n[BTK [was so emotionally disturbed that the mother removed him from the \nschool and has sent him to his grandparents for some r and r. She has kept \nhis mobile and every day at least the priest sms's or emails \\BTK ~ A sample \nof the messages are: 'glad you remember me', 'please promise we stick \ntogether', 'we see each other each day', 'you are the best of friends', 'come \nand see me and we will set up the computer', 'I miss you guys' ~ BTK I and \n- his brother), 'please keep in contact', 'Boronia is officially available but \nif I go to Boronia I will miss you', 'I'll be out of here by January', 'I still want you \nto be part of my life, I hope you want that too'. On another occasion Mrs \n[BT J [said that the priest said 'he might give up the priesthood and move in \nwith the family because he had said to the family, well if I go to Boronia you \nshould come too'. But when the kids said 'no to that' he said 'I will move in \nhere'. \nThe mother is completely puzzled by this very disturbing and questionable \nconduct of a priest and the question is what should be done. The other \npeculiar aspect of this matter is that from the pulpit on Sunday the priest said \nthat he had diagnosed himself as suffering from post traumatic stress and \nburst into tears. When he was consoled by parishioners outside the church, \nCTJH.221.06047.0111_R\n• \n• \nCTJH.221 .06047.0112 \n3 \nhe then finally saw Mrs r=Jand moved quickly to her saying 'where is \nEJ I must see IBTK \\'· She explained that jBTK \\was away for a while. I \nthought that a letter could be written along the following lines: \nDear Father \nI am the Independent Commissioner appointed by the Archdiocese of \nMelbourne to enquire into a/legations of sexual abuse by priests, religious and \nlay persons within the Archdiocese of Melbourne. I have been approached by \nMrs \\BT J f who on behalf of her son \\BTK \\complains that you have \nbeen involved to a great degree with ~and she is concerned at this \nrelationship. She has given some instances of that but because of my being \nhospitalised I have not been able to take a detailed statement from her. It \nmay be that I will have Mr Jeff Gleeson, Counsel assisting the Commission do \nso in the near future. \nI want to make it clear that I am making no criticism or decision in relation to \nthe conduct but in the light of the circumstances stated, I consider that it is in \neveryone's interests for you to abstain from any contact whatsoever with \n~nd Mrs EJand their family. If this does not occur the Archbishop \nwill probably have to be advised so that appropriate steps can be taken.\" \n251h October 2006 \nCTJH.221.06047.0112_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06047.0110_R",
+        "CTJH.221.06047.0111",
+        "CTJH.221.06047.0111_R",
+        "CTJH.221 .06047.0112",
+        "CTJH.221.06047.0112_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06047.0110_R",
+        "CTJH.221.06047.0111",
+        "CTJH.221.06047.0111_R",
+        "CTJH.221 .06047.0112",
+        "CTJH.221.06047.0112_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• •"
+    ]
+  },
+  "analysis_fingerprint": "b4232904efc891a47cb9ad353092c3c7d132b4c704d98bb8774e6a8c20814b21",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\02\\020609ddf206bd2fe12e094f1eddc764486979d913e5f82f5fa1203bfbb5a883.v001.json"
+}

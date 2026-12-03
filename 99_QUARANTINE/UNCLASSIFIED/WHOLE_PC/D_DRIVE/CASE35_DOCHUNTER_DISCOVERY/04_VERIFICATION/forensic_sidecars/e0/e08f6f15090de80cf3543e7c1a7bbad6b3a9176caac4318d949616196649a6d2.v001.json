@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143536.130215,
+  "sha256": "e08f6f15090de80cf3543e7c1a7bbad6b3a9176caac4318d949616196649a6d2",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0010.0008.0069_R.pdf",
+    "name": "COM.0010.0008.0069_R.pdf",
+    "size": 911905,
+    "mtime": 1795421536.8485882,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0010.0008.0069_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0010.0008.0069_R.pdf",
+      "retrieved_at": "2026-12-01T16:45:35Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0010.0008.0069_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0010.0008.0069_R",
+      "COM.0010.0008.0070_R",
+      "COM.0010.0008.0071_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 911905,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "¯-\b\r°\u000bÛA‡ﬂ5£Gî+Ý",
+      {
+        "hex": "4ac54cc2c72f8949877f9c172b821b2d",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123134546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123134546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:45:46",
+      "xmp_modify_date": "2015-11-23T02:45:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:45:46",
+      "xmpmm_document_id": "uuid:8bc2a973-4b19-4bc1-867d-56bdbe87b156",
+      "xmpmm_instance_id": "uuid:3361c6de-feda-49a5-80aa-a82de38ab169",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2159,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2416,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1660,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "634d8f2bbf6f8144c61b596e7783d8161a9f2f503ae48e72fae97e1a0111e6fe",
+    "text_chars": 6237,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e0\\e08f6f15090de80cf3543e7c1a7bbad6b3a9176caac4318d949616196649a6d2.v001.txt",
+    "text": "( \nDear Gerry, \new aven 3925. \nPh.~ \n251~ \nrang your office yesterday and you were at lunch. That gave me more time to reflect on your request for further information \non the Bill Baker affair. Because I am more comfortable with the written \nword rather than conversation I have decided to write my account of the story. If you want to take the matter further, that is your prerogative. My \nphilosophy has always been that there are enough stresses and pressures \nin the present without complicating matters by dwelling on the past. This exercise has proved to be stressful, depressing and highly embarrassing. \nIf it wasn't for our relationship I would certainly be tempted to join the \nthrong who intend to sue the Archdiocese for their negligence in allowing \nsuch a person to become and practise as a priest. Despite the Church's \npreoccupation with sexual morality which continues even today and has tended to generate significant guilt amongst many of my generation, at the same time it was apparently lax in applying the same strict codes to its ministers. Ironically I am not as angry at Bill Baker whom I pity \nrather than despise. If I met him I doubt that I would want to punch his \nlights out; in fact I hope I never see or hear from him for the rest of my I ife. \nThe story begins with a physically and emotionally immature boy of Junior Secondary age. Unlike his modern counterparts he is sexually \nignorant and naive. He has no idea about paedophilia or homosexuality and his parents, like many in their generation, had provided him with very \nlittle sex education. The same boy believes that he has a vocation to the priesthood and is modelling his life on the example of St. Dominic Savio. \nFor him sanctity \nis a very emotional dynamic and the priest is not simply \na man but a special incarnation of God on earth. He rushed at the \nopportunity to become an altar boy and rode his bike 5 or 6 kms to serve the early morning Mass, sometimes more than once a week. Serving Mass \nwas spiritually and emotionally uplifting and it is clear to him in hindsight how vulnerable he was to the advances of an errant young Priest. \nCOM.0010.0008.0069_R\nc \n( \nIt began with spiritual guidance and an affection which the boy \nappreciated. His own father was a hard working battler who found it hard \nto express affection and his mother was highly strung and volatile as well \nas preoccupied with three children under five years. To be paid attention \nby a man of God and singled out for special 'talks' was flattering. The \npriest would sometimes hold his hand and then hug and cuddle him. He did \nnot resist and did not feel anything was wrong. He knew that other boys \nat his school would often snigger about the priest's behaviour but he \nnever really understood why. Maybe it was because they were jealous of \nthe attention he was being paid by the priest. And yet he remembers \nfeeling uneasy when the hugging seemed to last forever and he still \nremembers the priest's warm breath and aftershave. \nHe was then invited by the priest to the priest's family home \nin Maryborough for the Maryborough Gift weekend. From a distance of \nthirty years he cannot recall the names of the other altar boys who were \ninvited although he remembers that the senior altar boy, , was \nthere. He has a vivid memory of particular events on that weekend: \nsurprising the priest's father who was sitting on the family toilet; the \npriest's father who was a doctor snipping skin lesions from the priest's \nface and wandering around the park on Maryborough Gift day. But the \nincident that stays with him and mortifies him to· this day occurred later \nthat night. The priest was explaining the sleeping arrangements and \nindicated to the boy that he would be sleeping in the same room. When \nthey retired the priest invited the boy to get into the priest's bed where a \nlong hugging session followed. The boy later returned to his own bed. The \nnext day in his car the priest told the boy that he was worried about what \nhad happened the previous night and that the boy should not feel guilty \nabout anything. The priest told the boy that he had noticed that the boy \nhad an erection, or words to that effect, and what was the boy's feelings \nabout the episode. The boy was embarrassed and somehow for the first \ntime felt dirty. From that moment a sixth sense told the boy to avoid as \nfar as possible future contact with the priest. In fact it was a telling \nfactor in the boy not becoming a diocesan priest and he gravitated \ninexorably towards the Salesian camp. \nCOM.0010.0008.0070_R\nIt was later when the boy understood more about life that he \ngrew to hate the fact that he had been used as the priest's toy. He had \nmade a fool of himself and his reputation amongst his peers was \ncontaminated by his association with the 'poofter' priest. \nIn the greater order of things Bill Baker's actions are not that \ncriminal or serious. But he betrayed the trust that I gave him as my \nconfessor and confidante. He created a tear in my life's tapestry which I \nhave had to mend and subsequently suppress. I am so grateful that it has \nnot affected my relationship with my family and the students I have \ntaught over the years. \nI have never told the story to anyone else and it has been very \npainful to recall it. I can only start to imagine the damage caused to other \nvictims in society who might have been raped or seriously assaulted. My \nregret is that I never had the words or the structures available to me at \nthe time to report Baker's activities but it stuns me that he was able to \n( continue his activities with impunity. I mentioned to you in Sydney an \n(_ \ninteresting recent discussion with who provided a more \ncomplete picture of the Baker malaise than I ever knew. Although I did not \ntell him of my experience I did ask him in a subsequent letter to repeat to \nyou what he had told me. I hope he has done that. If not I would be \ngrateful if you would ring him I hope that my experience \nhas not been ~hared by others who h ve found themselves under Bill \nBaker's care. The moral of the story is that both Baker and the Church \nhave a lot of soul searching to do! \nYours sincerely, \nREDACTED \n[ ] \n9~ \n/ \n'ii \nCOM.0010.0008.0071_R",
+    "text_excerpt": "( \nDear Gerry, \new aven 3925. \nPh.~ \n251~ \nrang your office yesterday and you were at lunch. That gave me more time to reflect on your request for further information \non the Bill Baker affair. Because I am more comfortable with the written \nword rather than conversation I have decided to write my account of the story. If you want to take the matter further, that is your prerogative. My \nphilosophy has always been that there are enough stresses and pressures \nin the present without complicating matters by dwelling on the past. This exercise has proved to be stressful, depressing and highly embarrassing. \nIf it wasn't for our relationship I would certainly be tempted to join the \nthrong who intend to sue the Archdiocese for their negligence in allowing \nsuch a person to become and practise as a priest. Despite the Church's \npreoccupation with sexual morality which continues even today and has tended to generate significant guilt amongst many of my generation, at the same time it was apparently lax in applying the same strict codes to its ministers. Ironically I am not as angry at Bill Baker whom I pity \nrather than despise. If I met him I doubt that I would want to punch his \nlights out; in fact I hope I never see or hear from him for the rest of my I ife. \nThe story begins with a physically and emotionally immature boy of Junior Secondary age. Unlike his modern counterparts he is sexually \nignorant and naive. He has no idea about paedophilia or homosexuality and his parents, like many in their generation, had provided him with very \nlittle sex education. The same boy believes that he has a vocation to the priesthood and is modelling his life on the example of St. Dominic Savio. \nFor him sanctity \nis a very emotional dynamic and the priest is not simply \na man but a special incarnation of God on earth. He rushed at the \nopportunity to become an altar boy and rode his bike 5 or 6 kms to serve the early morning Mass, sometimes more than once a week. Serving Mass \nwas spiritually and emotionally uplifting and it is clear to him in hindsight how vulnerable he was to the advances of an errant young Priest. \nCOM.0010.0008.0069_R\nc \n( \nIt began with spiritual guidance and an affection which the boy \nappreciated. His own father was a hard working battler who found it hard \nto express affection and his mother was highly strung and volatile as well \nas preoccupied with three children under five years. To be paid attention \nby a man of God and singled out for special 'talks' was flattering. The \npriest would sometimes hold his hand and then hug and cuddle him. He did \nnot resist and did not feel anything was wrong. He knew that other boys \nat his school would often snigger about the priest's behaviour but he \nnever really understood why. Maybe it was because they were jealous of \nthe attention he was being paid by the priest. And yet he remembers \nfeeling uneasy when the hugging seemed to last forever and he still \nremembers the priest's warm breath and aftershave. \nHe was then invited by the priest to the priest's family home \nin Maryborough for the Maryborough Gift weekend. From a distance of \nthirty years he cannot recall the names of the other altar boys who were \ninvited although he remembers that the senior altar boy, , was \nthere. He has a vivid memory of particular events on that weekend: \nsurprising the priest's father who was sitting on the family toilet; the \npriest's father who was a doctor snipping skin lesions from the priest's \nface and wandering around the park on Maryborough Gift day. But the \nincident that stays with him and mortifies him to· this day occurred later \nthat night. The priest was explaining the sleeping arrangements and \nindicated to the boy that he would be sleeping in the same room. When \nthey retired the priest invited the boy to get into the priest's bed where a \nlong hugging session followed. The boy later returned to his own bed. The \nnext day in his car the priest told the boy that he was worried about what \nhad happened the previous night and that the boy should not feel guilty \nabout anything. The priest told the boy that he had noticed that the boy \nhad an erection, or words to that effect, and what was the boy's feelings \nabout the episode. The boy was embarrassed and somehow for the first \ntime felt dirty. From that moment a sixth sense told the boy to avoid as \nfar as possible future contact with the priest. In fact it was a telling \nfactor in the boy not becoming a diocesan priest and he gravitated \ninexorably towards the Salesian camp. \nCOM.0010.0008.0070_R\nIt was later when the boy understood more about life that he \ngrew to hate the fact that he had been used as the priest's toy. He had \nmade a fool of himself and his reputation amongst his peers was \ncontaminated by his association with the 'poofter' priest. \nIn the greater order of things Bill Baker's actions are not that \ncriminal or serious. But he betrayed the trust that I gave him as my \nconfessor and confidante. He created a tear in my life's tapestry which I \nhave had to mend and subsequently suppress. I am so grateful that it has \nnot affected my relationship with my family and the students I have \ntaught over the years. \nI have never told the story to anyone else and it has been very \npainful to recall it. I can only start to imagine the damage caused to other \nvictims in society who might have been raped or seriously assaulted. My \nregret is that I never had the words or the structures available to me at \nthe time to report Baker's activities but it stuns me that he was able to \n( continue his activities with impunity. I mentioned to you in Sydney an \n(_ \ninteresting recent discussion with who provided a more \ncomplete picture of the Baker malaise than I ever knew. Although I did not \ntell him of my experience I did ask him in a subsequent letter to repeat to \nyou what he had told me. I hope he has done that. If not I would be \ngrateful if you would ring him I hope that my experience \nhas not been ~hared by others who h ve found themselves under Bill \nBaker's care. The moral of the story is that both Baker and the Church \nhave a lot of soul searching to do! \nYours sincerely, \nREDACTED \n[ ] \n9~ \n/ \n'ii \nCOM.0010.0008.0071_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0010.0008.0069_R",
+        "COM.0010.0008.0070_R",
+        "COM.0010.0008.0071_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reflect"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "( Dear Gerry"
+    ]
+  },
+  "analysis_fingerprint": "8778c65c546884facefab4dc9d2e7035cc1759f72f3b604ac7a270c7226f4a9d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e0\\e08f6f15090de80cf3543e7c1a7bbad6b3a9176caac4318d949616196649a6d2.v001.json"
+}

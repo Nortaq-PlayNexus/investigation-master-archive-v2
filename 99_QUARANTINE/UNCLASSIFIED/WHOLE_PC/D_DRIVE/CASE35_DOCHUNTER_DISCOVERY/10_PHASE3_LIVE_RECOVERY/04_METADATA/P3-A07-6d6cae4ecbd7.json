@@ -1,0 +1,35 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A07-6d6cae4ecbd7",
+  "action_id": "P3-A07",
+  "identifier": "CORONERS STOREY",
+  "title": "Coroners Court of Victoria findings search — Kevin Joseph Storey / Story / Newhaven",
+  "repository": "Coroners Court of Victoria",
+  "originating_url": "https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Joseph+Storey",
+  "final_url": "https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Joseph+Storey",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "response_bytes": 13805,
+  "response_sha256": "5b5155fffc33f5ce44402dfb7d2c8de3760ad004a5f38a71f932021faceded35",
+  "source_kind": "official_search_route",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:35+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "www.coronerscourt.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Coroners Court of Victoria findings search — Kevin Joseph Storey / Story / Newhaven Official findings search route; a search page is not evidence that a matching finding exists. Coroners Court of Victoria Coroners Court of Victoria https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Joseph+Storey https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Joseph+Storey html"
+  }
+}

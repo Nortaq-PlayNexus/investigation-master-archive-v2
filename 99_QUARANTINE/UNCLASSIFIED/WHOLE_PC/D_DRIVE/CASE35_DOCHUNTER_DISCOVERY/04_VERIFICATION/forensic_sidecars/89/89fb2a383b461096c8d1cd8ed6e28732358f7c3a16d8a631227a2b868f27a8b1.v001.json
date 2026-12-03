@@ -1,0 +1,180 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156516.0470626,
+  "sha256": "89fb2a383b461096c8d1cd8ed6e28732358f7c3a16d8a631227a2b868f27a8b1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0293.pdf",
+    "name": "CTJH.221.14002.0293.pdf",
+    "size": 444133,
+    "mtime": 1795423857.8843653,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0293.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0293.pdf",
+      "retrieved_at": "2026-12-01T20:21:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0293.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0293",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0293.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0293.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 444133,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "łD\u0011\u0010>uZJ¯€7v\u0010ñ†½",
+      "ûßE}üø’J¯S˘\u000et©ûH"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120123759+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120123759+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T01:37:59",
+      "xmp_modify_date": "2015-11-20T01:37:59",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T01:37:59",
+      "xmpmm_document_id": "uuid:b8c366b5-60ac-4bde-89a5-324bb3b4572a",
+      "xmpmm_instance_id": "uuid:87097865-26d9-44ab-b92a-57a44f54a5bc",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2105,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2171,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e90d1795f85afc39975121f848e049a3e1dad0d679a81a1c917d01c06c1404d5",
+    "text_chars": 4277,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89fb2a383b461096c8d1cd8ed6e28732358f7c3a16d8a631227a2b868f27a8b1.v001.txt",
+    "text": "Office of the Archbishop \nMr A. W.LeP. Darvall, \nPartner, \nCorrs Chambers Westgarth, \nG.P . O. Box 9925, \nMELBOURNE . Vic. 3001 . \nDear Mr Darvall, \nCONFIDENTIAL \nFATHER BARRY ROBINSON \nCT JH.221.14002.0293 \nSt. Patrick's Cathedral, \nMelbourne. Vic., 3002 \nTelephone: 667 0377 \n19 May, 1995 \nArchbishop Little seeks your advice on a recommendation \nthat the above named priest of this Archdiocese should be \npermitted to return to some form of active ministry. \nNecessary background information can be summarised as \nfollows. \nFr Robinson, presently aged 54 and ordained as a priest \nin May, 1970,began studies in Boston in August, 1992, for a \nMaster's degree in Counselling. On his own admission he became \nsexually involved with a 16 year old boy in early 1994; he so \nadvised the Church authorities in Boston (and, by phone on 10th \nMarch, our own Archbishop who ordered Monsignor Cudmore to \nwithdraw his faculties as a priest the following day) . \nNo charges were ever laid against him by the boy, his family \nor the District Attorney's office (which learnt of the matter \nthrough mandatory reporting by a Church-appointed psychologist in \nBoston) . · \nFr Robinson came home by 8th April, guilt-ridden and \nquite depressed, especially about the withdrawal of his \nfaculties to practise as a priest. Within several weeks he \nattempted suicide and was admitted to St John of God Hospital in \nBrighton. A Dr Grainger Smith who attended him there stated that \nFr Robinson was recovered sufficiently to resume ministry. \nBy October, 1994, it was put to the Archbishop that Fr \nRobinson should be evaluated at Southdown, a rehabilitation \ncentre in Canada; if this centre suggested treatment he declared \nhimself ready to undertake it. On the centre's recommendation \nhe began a 6 month course on 31 October. From the beginning, \nsome advisers to the Archbishop objected to any encouragement \nbeing given to Fr Robinson that he might return to ministry. \nHowever, a favourable recommendation has been made on 30th April, \n1995, by Southdown for his return to a clearly-defined form of \npriestly ministry. \nOffice of the Archbishop \nCT JH.221.14002.0294 \nSt. Patrick's Cathedral. \nMelbourne. Vic .. 3002 \nTelephone: 667 0377 \nMr A.W . LeP. Darvall, 19th May, 1995, ct'd Page 2 \nThe Archbishop sought advice on this recommendation \nfrom his Personnel Advisory Board and, in consequence of some \nstrong opposition from certain members and their call for a legal \nopinion, now seeks your advice. This combined counsel will \nenable him to reach a conscientious, prudent decision. \nThe only other piece of information I would add is that \nwe now know that, during Fr Robinson's period of service in Chile \nfrom 1979 to 1985, he went on his own undertaking to Syon House \nin Sussex in 1983 after suffering a breakdown. We have had no \naccess to any report from Syon House but it seems to us now, \nalthough we never knew it at the t i me, that this breakdown was in \nsome way connected to homosexual activity by him in Chile. \nEnclosed you will find the Southdown report of 30th \nApril, 1995; the \"Departure Covenant\" signed by Fr Robinson on \nthe previous 26th April; his commitment to an aftercare workshop \nin October of this year; a confidential letter of 18th May, 1995, \nfrom Fr Brian Cosgriff, the Archbishop's delegate for Ministry to \nPriests, who supports a return to ministry, not with access to \nyouth but as chaplain, for example, to a hostel or community of \nnuns. \nIn conversation with the Archbishop on 16th May Fr \nRobiOnson proposed that considerati on be given to an appointment \nas chaplain to the Peter Maccallum Hospital, with accommodation \nin a presbytery for priestly company (presently the chaplain to \nthe Peter Maccallum resides in the Cathedral presbytery). Father \nRobinson believes that hospital chaplaincy work caters to his \npastoral aspirations and capabilities and is consonant with how \nhe sees himself at present. \nIn this way he could have light duties as a priest \nuntil his return to Southdown in October, 1995, and not be placed \nin circumstances which could perhaps lead to a relapse or another \nbreakdown because of idleness or exclusion from ministry. \nWith kind regards, \nEnc. \nYours sincerely, \n~ \nReverend B.J.Fleming \nPERSONAL ASSISTANT ",
+    "text_excerpt": "Office of the Archbishop \nMr A. W.LeP. Darvall, \nPartner, \nCorrs Chambers Westgarth, \nG.P . O. Box 9925, \nMELBOURNE . Vic. 3001 . \nDear Mr Darvall, \nCONFIDENTIAL \nFATHER BARRY ROBINSON \nCT JH.221.14002.0293 \nSt. Patrick's Cathedral, \nMelbourne. Vic., 3002 \nTelephone: 667 0377 \n19 May, 1995 \nArchbishop Little seeks your advice on a recommendation \nthat the above named priest of this Archdiocese should be \npermitted to return to some form of active ministry. \nNecessary background information can be summarised as \nfollows. \nFr Robinson, presently aged 54 and ordained as a priest \nin May, 1970,began studies in Boston in August, 1992, for a \nMaster's degree in Counselling. On his own admission he became \nsexually involved with a 16 year old boy in early 1994; he so \nadvised the Church authorities in Boston (and, by phone on 10th \nMarch, our own Archbishop who ordered Monsignor Cudmore to \nwithdraw his faculties as a priest the following day) . \nNo charges were ever laid against him by the boy, his family \nor the District Attorney's office (which learnt of the matter \nthrough mandatory reporting by a Church-appointed psychologist in \nBoston) . · \nFr Robinson came home by 8th April, guilt-ridden and \nquite depressed, especially about the withdrawal of his \nfaculties to practise as a priest. Within several weeks he \nattempted suicide and was admitted to St John of God Hospital in \nBrighton. A Dr Grainger Smith who attended him there stated that \nFr Robinson was recovered sufficiently to resume ministry. \nBy October, 1994, it was put to the Archbishop that Fr \nRobinson should be evaluated at Southdown, a rehabilitation \ncentre in Canada; if this centre suggested treatment he declared \nhimself ready to undertake it. On the centre's recommendation \nhe began a 6 month course on 31 October. From the beginning, \nsome advisers to the Archbishop objected to any encouragement \nbeing given to Fr Robinson that he might return to ministry. \nHowever, a favourable recommendation has been made on 30th April, \n1995, by Southdown for his return to a clearly-defined form of \npriestly ministry. \nOffice of the Archbishop \nCT JH.221.14002.0294 \nSt. Patrick's Cathedral. \nMelbourne. Vic .. 3002 \nTelephone: 667 0377 \nMr A.W . LeP. Darvall, 19th May, 1995, ct'd Page 2 \nThe Archbishop sought advice on this recommendation \nfrom his Personnel Advisory Board and, in consequence of some \nstrong opposition from certain members and their call for a legal \nopinion, now seeks your advice. This combined counsel will \nenable him to reach a conscientious, prudent decision. \nThe only other piece of information I would add is that \nwe now know that, during Fr Robinson's period of service in Chile \nfrom 1979 to 1985, he went on his own undertaking to Syon House \nin Sussex in 1983 after suffering a breakdown. We have had no \naccess to any report from Syon House but it seems to us now, \nalthough we never knew it at the t i me, that this breakdown was in \nsome way connected to homosexual activity by him in Chile. \nEnclosed you will find the Southdown report of 30th \nApril, 1995; the \"Departure Covenant\" signed by Fr Robinson on \nthe previous 26th April; his commitment to an aftercare workshop \nin October of this year; a confidential letter of 18th May, 1995, \nfrom Fr Brian Cosgriff, the Archbishop's delegate for Ministry to \nPriests, who supports a return to ministry, not with access to \nyouth but as chaplain, for example, to a hostel or community of \nnuns. \nIn conversation with the Archbishop on 16th May Fr \nRobiOnson proposed that considerati on be given to an appointment \nas chaplain to the Peter Maccallum Hospital, with accommodation \nin a presbytery for priestly company (presently the chaplain to \nthe Peter Maccallum resides in the Cathedral presbytery). Father \nRobinson believes that hospital chaplaincy work caters to his \npastoral aspirations and capabilities and is consonant with how \nhe sees himself at present. \nIn this way he could have light duties as a priest \nuntil his return to Southdown in October, 1995, and not be placed \nin circumstances which could perhaps lead to a relapse or another \nbreakdown because of idleness or exclusion from ministry. \nWith kind regards, \nEnc. \nYours sincerely, \n~ \nReverend B.J.Fleming \nPERSONAL ASSISTANT "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Office of the Archbishop",
+        "Telephone: 667 0377"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<9B4411103E755A4AAFA0377610F181BD><FBDF457DFCF8904AAF53180E74A9FB48>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "Office of the Archbishop Mr A. W.LeP. Darvall"
+    ]
+  },
+  "analysis_fingerprint": "cdc15d7c418c0f3ad989c053d266e34c4b1423a96b644652d923b484b7f3cff3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89fb2a383b461096c8d1cd8ed6e28732358f7c3a16d8a631227a2b868f27a8b1.v001.json"
+}

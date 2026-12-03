@@ -1,0 +1,168 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796173950.4061723,
+  "sha256": "95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec__srnl-tech-briefs_tamper_indicating_bolt.pdf",
+    "name": "95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec__srnl-tech-briefs_tamper_indicating_bolt.pdf",
+    "size": 875966,
+    "mtime": 1796173949.7675638,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.srnl.gov/wp-content/uploads/2023/11/srnl-tech-briefs_tamper_indicating_bolt.pdf",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec__srnl-tech-briefs_tamper_indicating_bolt.pdf",
+      "retrieved_at": "2026-12-02T01:12:30Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "https://www.srnl.gov/wp-content/uploads/2023/11/srnl-tech-briefs_tamper_indicating_bolt.pdf"
+    ],
+    "archival_identifiers": [
+      "95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec__srnl-tech-briefs_tamper_indicating_bolt"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 875966,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "× Gõ„\u0001©D©úgØ\u0011x\u0006-",
+      "±ÉH¥äû¸K§SSE¬Ö˘´"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20221108132329-05'00'",
+      "/Creator": "Adobe InDesign 17.4 (Windows)",
+      "/ModDate": "D:20231113174316-05'00'",
+      "/Producer": "Adobe PDF Library 16.0.7",
+      "/Trapped": "/False"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe PDF Library 16.0.7",
+      "xmp_create_date": "2022-11-08T18:23:29",
+      "xmp_modify_date": "2023-11-13T22:43:16",
+      "xmp_creator_tool": "Adobe InDesign 17.4 (Windows)",
+      "xmp_metadata_date": "2023-11-13T22:43:16",
+      "xmpmm_document_id": "xmp.id:46b6bd0b-305a-0d4d-8841-ab0dda50f2f4",
+      "xmpmm_instance_id": "uuid:636bcb2a-292d-40a6-9f9b-f7212bd7bdd1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1946,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2910,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "40f63a6b50ab65003d3f393ced5eda425ec8e48612f6ea039ac0892924a95ac0",
+    "text_chars": 4857,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\95\\95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec.v001.txt",
+    "text": "U.S. DEPARTMENT OF ENERGY • SAVANNAH RIVER SITE • AIKEN • SC\nSavannah River National Laboratory\nsrnl.doe.gov\nAt a glance Tamper Indicating Bolt\nResearchers at the Savannah River National Laboratory (SRNL) have developed a unique system to \ndetect whether tampering has occurred in a container or compartment during storage or transport.\nBackground\nIn storage and/or \ntransport of certain \nitems, the ability to \ndetect tampering \nwith a container \nor compartment \nfor such items \ncan be necessary \nand valuable. In \nthe transport of \nhazardous substances, \nnuclear materials, \nincluding fuels and/\nor radioactive waste \nthere are particularly \nstringent requirements \nto ensure integrity as well as safe transport and storage of materials. A retailer shipping \ninventory may need to know whether tampering with the container has occurred during transport \nto determine if shipment is original and complete.  The following invention provides a system \nfor tamper identification. This invention does not try to prevent access to the contents of the \ncontainer, it merely indicates that someone has attempted to gain entry to the contents.\nHow it works\nTypically a container is closed with bolts and then sealed.  The seal is a separate item that must \nbe removed to allow the container to be opened.  The process of removing the seal causes \nan irreversible change.  If someone tries to secretly gain access to the contents, even if they \nreclose the container, the seal would indicate that it was tampered with.  Seals have a unique \nMinimal equipment\nRemoves need for additional seal\nUses unique grain structure  \nof metal\nGovernment and commercial \napplications\nU. S. Patent 9,754,469 B2\nCommon grain structure\nBefore\nAfter\nNote that there is deformation to the \ngrain structure even though there is \nlittle visible deformation of the bolt\nDeformed grain \nstructure\nContact Information\nPartnering Opportunities\nE-mail:  partnerships@srnl.doe.gov\nSavannah River National Laboratory\n11.08.2022   13CC00025\nPAGE 2 OF 2\nTechnology transfer\nThe Savannah River National \nLaboratory (SRNL) is the U.S. \nDepartment of Energy’s (DOE) applied \nresearch and development laboratory \nat the Savannah River Site (SRS). \nWith its wide spectrum and \nexpertise in areas such as \nhomeland security, hydrogen \ntechnology, materials, sensors, \nand environmental science, SRNL’s \ncutting edge technology delivers \nhigh dividends to its customers. \nThe management and operating \ncontractor for SRNL is Battelle \nSavannah River Alliance, LLC. BSRA \nis responsible for transferring its \ntechnologies to the private sector \nso that these technologies may have \nthe collateral benefit of enhancing \nU.S. economic competitiveness. \nSRNL-L7100-2014-00044\nserial number on them so that they could not easily \nbe replaced to hide access.  This invention eliminates \nthe separate seal by using a unique microstructure of \none or more closure bolts.  A bolt is already used to \nclose the container.\nAll metal items are unique at the microscopic level.  \nThey are made up of individual grains arranged \nin a unique pattern, much like a snowball is made \nup of individual snowflakes.  Thanks to modern \nmegapixel cameras, this unique grain structure can \nbe photographed.  At a later time when the container \nis being inspected for tampering, another photograph \nis taken.  These are compared, any changes in the \ngrain structure indicates tampering.  Even if the bolt is \nremoved and reinstalled, the deformation of the grain \nstructure will be unique.\nPossible Uses\nApplications for this technology are as diverse as \nsecuring of nuclear materials for non-proliferation \nto securing of cargo being shipped cross country \nor overseas.  To secure cargo, the bolt could be \ninserted into the hasp on the container doors.  \nWhen the recipient receives their cargo, they can \nphotograph the bolt and compare it to an image \ntaken at the point of origin.  If the bolt shows \nsigns of tampering, the cargo could be rejected or \nsubject to closer inspection.  A patent has been \nfiled with the U. S. Patent and Trademark Office.\nPartnering opportunities\nSRNL invites interested companies with proven capabilities in this area of expertise to develop \ncommercial applications for this process or product under a cooperative research and \ndevelopment agreement or licensing agreement. Interested companies will be requested to \nsubmit a business plan setting forth company qualifications, strategies, activities, and milestones \nfor commercializing this invention. Qualifications should include past experience at bringing similar \nproducts to market, reasonable schedule for product launch, sufficient manufacturing capacity, \nestablished distribution networks, and evidence of sufficient financial resources for product \ndevelopment and launch.\nOriginal bolt (top), bolt after tampering \n(bottom)",
+    "text_excerpt": "U.S. DEPARTMENT OF ENERGY • SAVANNAH RIVER SITE • AIKEN • SC\nSavannah River National Laboratory\nsrnl.doe.gov\nAt a glance Tamper Indicating Bolt\nResearchers at the Savannah River National Laboratory (SRNL) have developed a unique system to \ndetect whether tampering has occurred in a container or compartment during storage or transport.\nBackground\nIn storage and/or \ntransport of certain \nitems, the ability to \ndetect tampering \nwith a container \nor compartment \nfor such items \ncan be necessary \nand valuable. In \nthe transport of \nhazardous substances, \nnuclear materials, \nincluding fuels and/\nor radioactive waste \nthere are particularly \nstringent requirements \nto ensure integrity as well as safe transport and storage of materials. A retailer shipping \ninventory may need to know whether tampering with the container has occurred during transport \nto determine if shipment is original and complete.  The following invention provides a system \nfor tamper identification. This invention does not try to prevent access to the contents of the \ncontainer, it merely indicates that someone has attempted to gain entry to the contents.\nHow it works\nTypically a container is closed with bolts and then sealed.  The seal is a separate item that must \nbe removed to allow the container to be opened.  The process of removing the seal causes \nan irreversible change.  If someone tries to secretly gain access to the contents, even if they \nreclose the container, the seal would indicate that it was tampered with.  Seals have a unique \nMinimal equipment\nRemoves need for additional seal\nUses unique grain structure  \nof metal\nGovernment and commercial \napplications\nU. S. Patent 9,754,469 B2\nCommon grain structure\nBefore\nAfter\nNote that there is deformation to the \ngrain structure even though there is \nlittle visible deformation of the bolt\nDeformed grain \nstructure\nContact Information\nPartnering Opportunities\nE-mail:  partnerships@srnl.doe.gov\nSavannah River National Laboratory\n11.08.2022   13CC00025\nPAGE 2 OF 2\nTechnology transfer\nThe Savannah River National \nLaboratory (SRNL) is the U.S. \nDepartment of Energy’s (DOE) applied \nresearch and development laboratory \nat the Savannah River Site (SRS). \nWith its wide spectrum and \nexpertise in areas such as \nhomeland security, hydrogen \ntechnology, materials, sensors, \nand environmental science, SRNL’s \ncutting edge technology delivers \nhigh dividends to its customers. \nThe management and operating \ncontractor for SRNL is Battelle \nSavannah River Alliance, LLC. BSRA \nis responsible for transferring its \ntechnologies to the private sector \nso that these technologies may have \nthe collateral benefit of enhancing \nU.S. economic competitiveness. \nSRNL-L7100-2014-00044\nserial number on them so that they could not easily \nbe replaced to hide access.  This invention eliminates \nthe separate seal by using a unique microstructure of \none or more closure bolts.  A bolt is already used to \nclose the container.\nAll metal items are unique at the microscopic level.  \nThey are made up of individual grains arranged \nin a unique pattern, much like a snowball is made \nup of individual snowflakes.  Thanks to modern \nmegapixel cameras, this unique grain structure can \nbe photographed.  At a later time when the container \nis being inspected for tampering, another photograph \nis taken.  These are compared, any changes in the \ngrain structure indicates tampering.  Even if the bolt is \nremoved and reinstalled, the deformation of the grain \nstructure will be unique.\nPossible Uses\nApplications for this technology are as diverse as \nsecuring of nuclear materials for non-proliferation \nto securing of cargo being shipped cross country \nor overseas.  To secure cargo, the bolt could be \ninserted into the hasp on the container doors.  \nWhen the recipient receives their cargo, they can \nphotograph the bolt and compare it to an image \ntaken at the point of origin.  If the bolt shows \nsigns of tampering, the cargo could be rejected or \nsubject to closer inspection.  A patent has been \nfiled with the U. S. Patent and Trademark Office.\nPartnering opportunities\nSRNL invites interested companies with proven capabilities in this area of expertise to develop \ncommercial applications for this process or product under a cooperative research and \ndevelopment agreement or licensing agreement. Interested companies will be requested to \nsubmit a business plan setting forth company qualifications, strategies, activities, and milestones \nfor commercializing this invention. Qualifications should include past experience at bringing similar \nproducts to market, reasonable schedule for product launch, sufficient manufacturing capacity, \nestablished distribution networks, and evidence of sufficient financial resources for product \ndevelopment and launch.\nOriginal bolt (top), bolt after tampering \n(bottom)"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "Savannah River National Laboratory"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<D72047F58C01A944A9FA67D81178062D><81ED57174D632C4FBFDCD7EA3561A68D>",
+        "/ID[<D72047F58C01A944A9FA67D81178062D><B1C948A5E4FBB84BA7535345ACD618B4>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "U.S. DEPARTMENT OF ENERGY • SAVANNAH RIVER SITE • AIKEN • SC Savannah River National Laboratory"
+    ]
+  },
+  "analysis_fingerprint": "1dc655f3ca42ddd881da491d9e015f4ac2efc709eb853854acf83c8f3ec20329",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\95\\95b0703595be908b7233687926ad4494caea2301493f2ac7776375c5b84f22ec.v001.json"
+}

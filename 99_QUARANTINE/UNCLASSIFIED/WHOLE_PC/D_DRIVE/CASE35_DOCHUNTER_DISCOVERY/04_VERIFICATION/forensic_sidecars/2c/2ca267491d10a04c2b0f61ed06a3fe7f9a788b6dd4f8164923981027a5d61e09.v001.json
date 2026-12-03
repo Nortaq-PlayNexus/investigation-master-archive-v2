@@ -1,0 +1,161 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146756.8438218,
+  "sha256": "2ca267491d10a04c2b0f61ed06a3fe7f9a788b6dd4f8164923981027a5d61e09",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0219_0.pdf",
+    "name": "CTJH.221.06002.0219_0.pdf",
+    "size": 50547,
+    "mtime": 1795422161.1064343,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0219_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0219_0.pdf",
+      "retrieved_at": "2026-12-01T17:39:16Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0219_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06002.0219",
+      "CTJH.221.06002.0219_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0219_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0219_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 50547,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "9c4df66dfac0b347879ae42bbdf100d5",
+        "truncated": false
+      },
+      "B{V$ð'vJ¡±‚¥Àø¬;"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20130313122623+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721075607+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0219",
+      "/csft_bates_NumEnd": "0219"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2013-03-13T02:26:23",
+      "xmp_modify_date": "2015-07-20T21:56:07",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-20T21:56:07",
+      "xmpmm_document_id": "uuid:a01de492-0d4b-4419-af18-7859ead1b787",
+      "xmpmm_instance_id": "uuid:8eee351a-c738-4d0f-a943-b75f15eed234",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 955,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 270,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 833.76,
+            "top": 588.96,
+            "width": 833.76,
+            "height": 588.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 833.76,
+            "top": 588.96,
+            "width": 833.76,
+            "height": 588.96
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b871ee70d37ad08a8eeb6e2eb5f4cb1b949266208ab9d8432430d42dcb5fab24",
+    "text_chars": 955,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2c\\2ca267491d10a04c2b0f61ed06a3fe7f9a788b6dd4f8164923981027a5d61e09.v001.txt",
+    "text": "-. \nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vie. 3002 \nCorrespondence to: \nF \nP.O. Box 146, East Melbourne, 3002 \nTo the Parishioners , \nSt. James' Parish, \nGARDENVALE \nFrom the Vicar General \nReverend Monsignor G.A. Cudmore \nTelephone: (03) 667 0377 \nFacsimile: (03) 667 0317 \n27 May, 1993 \nI wish to advise you that following his retirement from St. James Parish \ndue to his ill-health, Father Ronald Pickering has returned to England. \nI have spoken to him and he is sorry he had to leave without the \nopportunity for farewell. \nHe is most grateful for the love and friendship he received while a priest \nin the Archdiocese of Melbourne, and especially at St. James, Gardenvale. \nI thank you for the support you gave him. His successor, Fr. James \nB riglia looks forward to serving the Garden vale community. \nI remain, \nYours sincerely, \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \n008/JM/P/1 \nCTJH.221.06002.0219\n",
+    "text_excerpt": "-. \nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vie. 3002 \nCorrespondence to: \nF \nP.O. Box 146, East Melbourne, 3002 \nTo the Parishioners , \nSt. James' Parish, \nGARDENVALE \nFrom the Vicar General \nReverend Monsignor G.A. Cudmore \nTelephone: (03) 667 0377 \nFacsimile: (03) 667 0317 \n27 May, 1993 \nI wish to advise you that following his retirement from St. James Parish \ndue to his ill-health, Father Ronald Pickering has returned to England. \nI have spoken to him and he is sorry he had to leave without the \nopportunity for farewell. \nHe is most grateful for the love and friendship he received while a priest \nin the Archdiocese of Melbourne, and especially at St. James, Gardenvale. \nI thank you for the support you gave him. His successor, Fr. James \nB riglia looks forward to serving the Garden vale community. \nI remain, \nYours sincerely, \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \n008/JM/P/1 \nCTJH.221.06002.0219\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06002.0219"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06002.0219"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "VICAR GENERAL"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<9C4DF66DFAC0B347879AE42BBDF100D5><427B5624F027764AA1B191A5C0F8AC3B>",
+        "/ID [<9C4DF66DFAC0B347879AE42BBDF100D5> <427B5624F027764AA1B191A5C0F8AC3B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "-. VICAR GENERAL"
+    ]
+  },
+  "analysis_fingerprint": "99d8b93396991d401ffd051ebc96acf717b8583cea5a5d596f346911ccf0adb8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2c\\2ca267491d10a04c2b0f61ed06a3fe7f9a788b6dd4f8164923981027a5d61e09.v001.json"
+}

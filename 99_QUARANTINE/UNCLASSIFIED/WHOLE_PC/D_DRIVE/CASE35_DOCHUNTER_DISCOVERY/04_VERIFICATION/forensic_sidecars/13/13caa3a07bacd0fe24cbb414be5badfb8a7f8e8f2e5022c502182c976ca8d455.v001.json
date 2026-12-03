@@ -1,0 +1,242 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144594.58307,
+  "sha256": "13caa3a07bacd0fe24cbb414be5badfb8a7f8e8f2e5022c502182c976ca8d455",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0079.0001.0057_R.pdf",
+    "name": "COM.0079.0001.0057_R.pdf",
+    "size": 732526,
+    "mtime": 1795421689.111828,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0079.0001.0057_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0079.0001.0057_R.pdf",
+      "retrieved_at": "2026-12-01T17:03:14Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0079.0001.0057_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0079.0001.0057_R",
+      "COM.0079.0001.0058_R",
+      "COM.0079.0001.0059_R",
+      "COM.0079.0001.0060_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 732526,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "dbeecdaa7400443f8930ad33260c5087",
+        "truncated": false
+      },
+      "dºÃ¸vé7@©¨ØÖÀel#"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151202124301+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151202124404+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0079.0001.0057.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "2/12/2015",
+      "/iCourts.Stamper.Time": "12:44 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0079.0001.0057.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-02T01:43:01",
+      "xmp_modify_date": "2015-12-02T01:44:04",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-02T01:44:04",
+      "xmpmm_document_id": "uuid:a93afc7f-b0b6-4ccf-96c6-d58d4878167c",
+      "xmpmm_instance_id": "uuid:d65dec9e-fba4-48e5-9019-e2617fa837b0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 933,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1176,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1088,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 356,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8955532b6aa99cfd6fd57bda225591247d2badc8e9ca388091850978e2acbe3c",
+    "text_chars": 3556,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\13\\13caa3a07bacd0fe24cbb414be5badfb8a7f8e8f2e5022c502182c976ca8d455.v001.txt",
+    "text": "AGREEMENT \nTHIS AGREEMENT made the day of May 1997 \nBETWEEN: \nPeter John Searson, C/- T. J. Mulvany & Co., Solicitors, 51 Queen Street, \nMelbourne, Catholic priest (\"the Priest\") of the first part. \nPeter John O'Callaghan, 367 Collins Street, Melbourne, Independent \nCommissioner (\"the Commissioner\") of the second part. \nJulie Anne Stewart, Cl- Borchard & Moore, Solicitors, 44 Douglas Street, \nNoble Park of the third part; and \nI\nBTV L \n~. ______ ...... ~f Cl- of an address known to the Commissioner of the \nfourth part. \nWhereas: \nA The Commissioner has been appointed by Archbishop Pell, the \nCatholic Archbishop of Melbourne to act as an Independent \nCommissioner to enquire into and advise upon allegations of sexual \nabuse by priests, religious and lay persons within the Archdiocese of \nMelbourne as provided by terms and conditions of his appointment set \nout in the document being Schedule 1 hereto. \nCOM.0079.0001.0057_R\n2 \nB. The Priest has been the subject of complaints of indecent assault by \nthe abovenamed female complainants (\"the Complainants\") and \nneither of these Complainants desire or intend to report such \ncomplaints to the police notwithstanding that they have been advised \nthat they have the right to do so. \nC. It is the practice of the Commissioner to interview complainants of \nsexual abuse, and the subject of such complaints, and in cases where \nthe complaint is disputed to conduct a hearing to determine the validity \nor otherwise of the complaint. \nD. The Priest and the Complainants have agreed to participate in the \nhearing before the Commissioner and upon the terms and conditions \ncontained herein. \nNOW THIS AGREEMENT WITNESSETH as follows: \n1. The parties agree that the hearing before the Commissioner to take \nplace on the fourth day of June 1997 and (if necessary) days thereafter \nwill be conducted in camera and that the only persons present or \nentitled to be present will be, \n(i) the Priest and his legal or other representative; \n(ii) the Complainants and their legal or other representatives; \n(iii) the Commissioner; \nmediation agr \nCOM.0079.0001.0058_R\n3 \n(iv) Counsel assisting the Commissioner; \n(v) such members of the staff of the Commissioner whose presence \nis necessary for the conduct of the hearing. \n(vi) Witnesses called before the Commission during the period of \ntheir giving evidence. \n2. Save to the extent that it is necessary to adequately report to and \nadvise Archbishop Pell in relation to the subject matter of the \nproceeding, the Commissioner will not disclose to any person \ninformation obtained during the hearing without the prior written \nconsent of the parties, unless he is compelled by law to do so. \n3. The Priest and the Complainants will not disclose to any person other \nthan that party's professional advisers for the purpose of the hearing \ninformation obtained during the hearing unless compelled to do so by \nlaw. \n4. The parties agree that each of the persons who are present or entitled \nto be present at the hearing shall prior to the commencement of the \nhearing sign an undertaking of confidentiality in the form of the \ndocument contained in Schedule 2 hereto. \nmediation agr \nCOM.0079.0001.0059_R\nSigned by the said \nPeter John Searson \nin the presence of: \n) \n) \n) \nSigned by the said ) \nPeter J ohn O'Callaghan ) \nin the presence of: } \n................................. \nSigned by the said \nJulie Anne Stewart \nin the presence of: \nSigned by the said \nr: ~ In me presence O ~ \n................................. \nmediation agr \n5 \nCOM.0079.0001.0060_R",
+    "text_excerpt": "AGREEMENT \nTHIS AGREEMENT made the day of May 1997 \nBETWEEN: \nPeter John Searson, C/- T. J. Mulvany & Co., Solicitors, 51 Queen Street, \nMelbourne, Catholic priest (\"the Priest\") of the first part. \nPeter John O'Callaghan, 367 Collins Street, Melbourne, Independent \nCommissioner (\"the Commissioner\") of the second part. \nJulie Anne Stewart, Cl- Borchard & Moore, Solicitors, 44 Douglas Street, \nNoble Park of the third part; and \nI\nBTV L \n~. ______ ...... ~f Cl- of an address known to the Commissioner of the \nfourth part. \nWhereas: \nA The Commissioner has been appointed by Archbishop Pell, the \nCatholic Archbishop of Melbourne to act as an Independent \nCommissioner to enquire into and advise upon allegations of sexual \nabuse by priests, religious and lay persons within the Archdiocese of \nMelbourne as provided by terms and conditions of his appointment set \nout in the document being Schedule 1 hereto. \nCOM.0079.0001.0057_R\n2 \nB. The Priest has been the subject of complaints of indecent assault by \nthe abovenamed female complainants (\"the Complainants\") and \nneither of these Complainants desire or intend to report such \ncomplaints to the police notwithstanding that they have been advised \nthat they have the right to do so. \nC. It is the practice of the Commissioner to interview complainants of \nsexual abuse, and the subject of such complaints, and in cases where \nthe complaint is disputed to conduct a hearing to determine the validity \nor otherwise of the complaint. \nD. The Priest and the Complainants have agreed to participate in the \nhearing before the Commissioner and upon the terms and conditions \ncontained herein. \nNOW THIS AGREEMENT WITNESSETH as follows: \n1. The parties agree that the hearing before the Commissioner to take \nplace on the fourth day of June 1997 and (if necessary) days thereafter \nwill be conducted in camera and that the only persons present or \nentitled to be present will be, \n(i) the Priest and his legal or other representative; \n(ii) the Complainants and their legal or other representatives; \n(iii) the Commissioner; \nmediation agr \nCOM.0079.0001.0058_R\n3 \n(iv) Counsel assisting the Commissioner; \n(v) such members of the staff of the Commissioner whose presence \nis necessary for the conduct of the hearing. \n(vi) Witnesses called before the Commission during the period of \ntheir giving evidence. \n2. Save to the extent that it is necessary to adequately report to and \nadvise Archbishop Pell in relation to the subject matter of the \nproceeding, the Commissioner will not disclose to any person \ninformation obtained during the hearing without the prior written \nconsent of the parties, unless he is compelled by law to do so. \n3. The Priest and the Complainants will not disclose to any person other \nthan that party's professional advisers for the purpose of the hearing \ninformation obtained during the hearing unless compelled to do so by \nlaw. \n4. The parties agree that each of the persons who are present or entitled \nto be present at the hearing shall prior to the commencement of the \nhearing sign an undertaking of confidentiality in the form of the \ndocument contained in Schedule 2 hereto. \nmediation agr \nCOM.0079.0001.0059_R\nSigned by the said \nPeter John Searson \nin the presence of: \n) \n) \n) \nSigned by the said ) \nPeter J ohn O'Callaghan ) \nin the presence of: } \n................................. \nSigned by the said \nJulie Anne Stewart \nin the presence of: \nSigned by the said \nr: ~ In me presence O ~ \n................................. \nmediation agr \n5 \nCOM.0079.0001.0060_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0079.0001.0057_R",
+        "COM.0079.0001.0058_R",
+        "COM.0079.0001.0059_R",
+        "COM.0079.0001.0060_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "document being",
+        "document contained"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "mediation agr",
+        "Signed by the said",
+        "in the presence of:"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COM.0079.0001.0057.riv",
+      "{'x-default': 'COM.0079.0001.0057.riv'}",
+      "AGREEMENT THIS AGREEMENT made the day of May 1997"
+    ]
+  },
+  "analysis_fingerprint": "93042ba9d0cb98f4c94a6af1b845aabd6838fbbb30dbeb737f728d74e3403493",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\13\\13caa3a07bacd0fe24cbb414be5badfb8a7f8e8f2e5022c502182c976ca8d455.v001.json"
+}

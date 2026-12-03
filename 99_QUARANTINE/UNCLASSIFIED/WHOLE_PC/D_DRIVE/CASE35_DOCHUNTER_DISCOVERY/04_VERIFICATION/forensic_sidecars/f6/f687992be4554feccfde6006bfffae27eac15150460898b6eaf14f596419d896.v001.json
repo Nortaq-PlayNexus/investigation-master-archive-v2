@@ -1,0 +1,159 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152080.231432,
+  "sha256": "f687992be4554feccfde6006bfffae27eac15150460898b6eaf14f596419d896",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0101.pdf",
+    "name": "CTJH.221.06054.0101.pdf",
+    "size": 27985,
+    "mtime": 1795423468.7232525,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0101.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0101.pdf",
+      "retrieved_at": "2026-12-01T19:08:00Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0101.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06054.0101",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0101.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0101.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 27985,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "7ca8581fdb00e94ca776be32e60eb1b6",
+        "truncated": false
+      },
+      "\täìÏÙw«C‘Íï‚tl7\u000b"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095524+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124154314+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0101",
+      "/csft_bates_NumEnd": "0101",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2012-11-22T22:55:24",
+      "xmp_modify_date": "2015-11-24T04:43:14",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:43:14",
+      "xmpmm_document_id": "uuid:c1487334-f5aa-44cb-900e-553dd5512c0b",
+      "xmpmm_instance_id": "uuid:8d9eb04e-98bb-46f1-99b7-e8dd2ab36350",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 711,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.72,
+            "top": 847.44,
+            "width": 600.72,
+            "height": 847.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.72,
+            "top": 847.44,
+            "width": 600.72,
+            "height": 847.44
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6b92f93d16c8ea76741f366f6059adfc22e55d7c442830e5aec7c1df01b36cfa",
+    "text_chars": 711,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f6\\f687992be4554feccfde6006bfffae27eac15150460898b6eaf14f596419d896.v001.txt",
+    "text": "CTJH.221.06054.0101\nRev Fr Paul Pavlou \n4 Independence Rise \nKILSYTH SOUTH 3137 \n9 November 2006 \n• Dear Father Paul, \n• \nFurther to our meeting yesterday and your indications about your \nfuture, I write to advise you that your appointment as Administrator of the \nParish of Healesville will conclude on 29 November 2006. \nI am in the process of appointing another priest to administer the parish \nfrom that date. \nI thank you for all that you have done in Healesville. The people there \nhave spoken very kindly of you and of your goodness and I assure you of their \nand my prayers for your future welfare. \nWith warm personal regards and every good wishes, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE ",
+    "text_excerpt": "CTJH.221.06054.0101\nRev Fr Paul Pavlou \n4 Independence Rise \nKILSYTH SOUTH 3137 \n9 November 2006 \n• Dear Father Paul, \n• \nFurther to our meeting yesterday and your indications about your \nfuture, I write to advise you that your appointment as Administrator of the \nParish of Healesville will conclude on 29 November 2006. \nI am in the process of appointing another priest to administer the parish \nfrom that date. \nI thank you for all that you have done in Healesville. The people there \nhave spoken very kindly of you and of your goodness and I assure you of their \nand my prayers for your future welfare. \nWith warm personal regards and every good wishes, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06054.0101"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06054.0101"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "9 November 2006",
+        "29 November 2006"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<7CA8581FDB00E94CA776BE32E60EB1B6><09E4ECCFD977AB438FCDEF91746C370B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06054.0101 Rev Fr Paul Pavlou"
+    ]
+  },
+  "analysis_fingerprint": "63afbc6305b18b103f223826627b5a420413776ef8d12f21f290030742bfd940",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f6\\f687992be4554feccfde6006bfffae27eac15150460898b6eaf14f596419d896.v001.json"
+}

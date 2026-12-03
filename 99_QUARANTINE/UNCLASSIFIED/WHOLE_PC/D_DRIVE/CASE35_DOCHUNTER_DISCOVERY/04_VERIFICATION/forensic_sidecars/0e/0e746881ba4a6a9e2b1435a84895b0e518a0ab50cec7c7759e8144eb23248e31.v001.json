@@ -1,0 +1,213 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155044.0991607,
+  "sha256": "0e746881ba4a6a9e2b1435a84895b0e518a0ab50cec7c7759e8144eb23248e31",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06077.0001.pdf",
+    "name": "CTJH.221.06077.0001.pdf",
+    "size": 105443,
+    "mtime": 1795423708.7000618,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06077.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06077.0001.pdf",
+      "retrieved_at": "2026-12-01T19:57:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06077.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06077.0001",
+      "CTJH.221.06077.0002",
+      "CTJH.221.06077.0003",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06077.0001.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06077.0001.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 105443,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ï¢¶½ìÛT\u0007XéMÂCXî\u0006",
+      "ò‰\"5Ê\rÄK»q+Î?éI\u0005"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150717232924+10'00'",
+      "/ModDate": "D:20151124145112+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0001",
+      "/csft_bates_NumEnd": "0003",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-17T13:29:24",
+      "xmp_modify_date": "2015-11-24T03:51:12",
+      "xmp_metadata_date": "2015-11-24T03:51:12",
+      "xmpmm_document_id": "uuid:34893be6-58b8-4d4e-94bd-9d5f56b2f10f",
+      "xmpmm_instance_id": "uuid:9bfb111a-9fe5-4eca-b591-f37e6cb9c396",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 373,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1707,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1499,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "94637c4d8a52cc0bb0c7664761b7fc0951d42829ffcb1269a2f0dc51b6292f43",
+    "text_chars": 3581,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0e\\0e746881ba4a6a9e2b1435a84895b0e518a0ab50cec7c7759e8144eb23248e31.v001.txt",
+    "text": "CTJH.221.06077.0001\nPaul Chris PAVLOU \nBorn: 12/04/1959 \nOrdained: 09/10/2004 \nAddress: Whereabouts unknown \nLeft Priesthood: 25/10/2006 \nAdministrative leave: 12/11/2008 \nNotification to Rome: 28/05/2010 \nLaicised: 17/12/2010 \nConviction(s) YES \nGaoled: NO \nSex Offenders Registry: YES \nLast Parish: Healsville \nCAM Financial commitment: NIL \nComments: May be using alias \nCTJH.221.06077.0002\nPaul Chris PAVLOU \n• Born in Australia 12th April 1959 \n• Greek Cypriot origin. \n• Third of 6 children. \n• Attended primary school East Burwood/ High school Richmond and \nSyndal \n• Studied Engineering Melbourne's Monash University for one year. \n• Completed Diploma of teaching (Primary} at Frankston State College \n1981. \n• Majored in physical education and social science. \n• Began teaching state primary schools at Hallam and Mount Waverly \n• Other members are Greek Orthodox but Paul became a catholic and \ntook up active roles in Catholic affairs. \n• Brother Pavlou lived in Salesian establishments at Oakleigh, Lysterfield \nand Ferntree Gully. \n• Taught at St.Joseph's College Ferntree \nGully (Salesian Order) \n• In his forties accepted by Melbourne Archdiocese as a mature age \nentrant to priesthood and trained Melbourne seminary. \n• Ordained 2004, worked as assistant priest Croydon (Sacred Heart} \n• Late 2005 took up duties at Healesville (St.Brigid's) \n• Listed there as administrator or acting priest in charge \n• October 2006 complaint arose from concerned mother of 14 yo boy. \n• Mother referred to Melbourne Archdiocese Internal Investigation team. \n• Complainant interviewed. \n• During internal investigation he leaves Healesville after being there for \n12 months. \n• Was listed as being on sick leave c/o archdiocesan office. \n• Mother of complainant then reports matter to police. \n• 2007, Police interview Pavlou and check computer. \n• Police retrieve deleted child porn. \n• Lilydale CIB issue summons listed for mention 2008 and again 2009 \n• 29th June 2009 at Contested hearing pleaded guilty. \n• Prosecution amalgamate two counts of indecent acts into one charge. \nCTJH.221.06077.0003\n• Charges performing indecent act with a child under 15 and knowingly \npossessing child pornography \n• Court informed of child porn on computer retrieved by police. \n• Defence barrister, Brian Bourke \n• Magistrate took into account guilty plea and lack of prospect of any \nfuture employment he was trained in. \n• Sentenced to 18 months gaol on the indecent act charge but prison was \nwholly suspended. He was sentenced to a community based order on \nthe child pornography charge. \n• Ordered to be on the sex Offenders Registry for 15 years. \n• Contact at Lilydale CIU was Leading Senior Const Mark Molloy \n• In 2010 was convicted and fined $400 for failing to alert police when \nchanged address. \n• Court also heard that he failed to notify police when he left his \naccounting job with Basilica Funerals in 2011. \n• Judge warns him that it would be truly exceptional circumstances to \navoid gaol should he appear in court again. \n• He was supported by his sister in court. \n• Court \nwas told that he was engaged to be married in October. \n• Between 2010-2012 was attached to a Cricket Association under lSs. \n• This was in breach of his obligations as a convicted sex offender \n• He was sentenced to three months in gaol for umpiring a junior game \nand giving false information to police. \n• Her appealed against the decision and at the County Court changed his \nplea to guilty to four charges whilst 12 others were withdrawn \n• 3 month gaol term wholly suspended for two years. ",
+    "text_excerpt": "CTJH.221.06077.0001\nPaul Chris PAVLOU \nBorn: 12/04/1959 \nOrdained: 09/10/2004 \nAddress: Whereabouts unknown \nLeft Priesthood: 25/10/2006 \nAdministrative leave: 12/11/2008 \nNotification to Rome: 28/05/2010 \nLaicised: 17/12/2010 \nConviction(s) YES \nGaoled: NO \nSex Offenders Registry: YES \nLast Parish: Healsville \nCAM Financial commitment: NIL \nComments: May be using alias \nCTJH.221.06077.0002\nPaul Chris PAVLOU \n• Born in Australia 12th April 1959 \n• Greek Cypriot origin. \n• Third of 6 children. \n• Attended primary school East Burwood/ High school Richmond and \nSyndal \n• Studied Engineering Melbourne's Monash University for one year. \n• Completed Diploma of teaching (Primary} at Frankston State College \n1981. \n• Majored in physical education and social science. \n• Began teaching state primary schools at Hallam and Mount Waverly \n• Other members are Greek Orthodox but Paul became a catholic and \ntook up active roles in Catholic affairs. \n• Brother Pavlou lived in Salesian establishments at Oakleigh, Lysterfield \nand Ferntree Gully. \n• Taught at St.Joseph's College Ferntree \nGully (Salesian Order) \n• In his forties accepted by Melbourne Archdiocese as a mature age \nentrant to priesthood and trained Melbourne seminary. \n• Ordained 2004, worked as assistant priest Croydon (Sacred Heart} \n• Late 2005 took up duties at Healesville (St.Brigid's) \n• Listed there as administrator or acting priest in charge \n• October 2006 complaint arose from concerned mother of 14 yo boy. \n• Mother referred to Melbourne Archdiocese Internal Investigation team. \n• Complainant interviewed. \n• During internal investigation he leaves Healesville after being there for \n12 months. \n• Was listed as being on sick leave c/o archdiocesan office. \n• Mother of complainant then reports matter to police. \n• 2007, Police interview Pavlou and check computer. \n• Police retrieve deleted child porn. \n• Lilydale CIB issue summons listed for mention 2008 and again 2009 \n• 29th June 2009 at Contested hearing pleaded guilty. \n• Prosecution amalgamate two counts of indecent acts into one charge. \nCTJH.221.06077.0003\n• Charges performing indecent act with a child under 15 and knowingly \npossessing child pornography \n• Court informed of child porn on computer retrieved by police. \n• Defence barrister, Brian Bourke \n• Magistrate took into account guilty plea and lack of prospect of any \nfuture employment he was trained in. \n• Sentenced to 18 months gaol on the indecent act charge but prison was \nwholly suspended. He was sentenced to a community based order on \nthe child pornography charge. \n• Ordered to be on the sex Offenders Registry for 15 years. \n• Contact at Lilydale CIU was Leading Senior Const Mark Molloy \n• In 2010 was convicted and fined $400 for failing to alert police when \nchanged address. \n• Court also heard that he failed to notify police when he left his \naccounting job with Basilica Funerals in 2011. \n• Judge warns him that it would be truly exceptional circumstances to \navoid gaol should he appear in court again. \n• He was supported by his sister in court. \n• Court \nwas told that he was engaged to be married in October. \n• Between 2010-2012 was attached to a Cricket Association under lSs. \n• This was in breach of his obligations as a convicted sex offender \n• He was sentenced to three months in gaol for umpiring a junior game \nand giving false information to police. \n• Her appealed against the decision and at the County Court changed his \nplea to guilty to four charges whilst 12 others were withdrawn \n• 3 month gaol term wholly suspended for two years. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06077.0001",
+        "CTJH.221.06077.0002",
+        "CTJH.221.06077.0003"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06077.0001",
+        "CTJH.221.06077.0002",
+        "CTJH.221.06077.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12/04/1959",
+        "09/10/2004",
+        "25/10/2006",
+        "12/11/2008",
+        "28/05/2010",
+        "17/12/2010"
+      ],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Paul Chris PAVLOU"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<EFA2B6BDECDB540758E94DC24358EE06><F28B2235CA0DC44BBB712BCE3FE94905>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06077.0001 Paul Chris PAVLOU"
+    ]
+  },
+  "analysis_fingerprint": "ff4b4f90baf18eb5d5803077780e5330843a88744e87c68fd219298362a4665a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0e\\0e746881ba4a6a9e2b1435a84895b0e518a0ab50cec7c7759e8144eb23248e31.v001.json"
+}

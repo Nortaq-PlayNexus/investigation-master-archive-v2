@@ -1,0 +1,149 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143110.7048638,
+  "sha256": "c4328fdf1c454e6e0188501b73d8ab39c4eb3131eb7ff9aff8b98c0aecb4c5c0",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0408.pdf",
+    "name": "CCI.0247.00002.0408.pdf",
+    "size": 33620,
+    "mtime": 1795421466.7252302,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0408.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0408.pdf",
+      "retrieved_at": "2026-12-01T16:38:30Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0408.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0175",
+      "CCI.0247.00002.0408"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 33620,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "࿮ￄ摷ၯ饳㜳",
+      "2\rO™\fŽuKµG!YµZ\\i"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201320-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630173211+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:20",
+      "xmp_modify_date": "2015-06-30T07:32:11",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:32:11",
+      "xmpmm_document_id": "uuid:fadcf384-a912-4ca9-9b94-661fc838009c",
+      "xmpmm_instance_id": "uuid:20f4929b-088b-43a8-ae33-98153b2c3f6f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1117,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 614.16,
+            "top": 867.6,
+            "width": 614.16,
+            "height": 867.6
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 613.2,
+            "top": 867.12,
+            "width": 612.479999,
+            "height": 866.399999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c2614a070effc28b78b0d97b40e8283118328097a6a6555563a7beba50c48386",
+    "text_chars": 1117,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c4\\c4328fdf1c454e6e0188501b73d8ab39c4eb3131eb7ff9aff8b98c0aecb4c5c0.v001.txt",
+    "text": ") \nCCI.024 7.00002.0408 \nVIC.0026.0001.0175 \nOn 1st March, 1986, I rang Gardenvale to arrange the \nXff!!!Hff:s:kerii appointment requested by R. Pickering in his letter \nof 27th FEbruary,. \nI was informed that he had just been visited by the \ndoctor who had sedated. \nHe advised me that it was unnecessary for us to meet. \nWe spoke of supplies; he had done nothing. He \nindicated that he was prepared to do something. There seemed \nto be little conviction; I told him that Peter Canners had \nmade arrangements. \nHis tune was quite different from that of his letter \nof 27th February. Once again, he followed a pattern which has \nregularly surfaced ~n my dealings with me: he puts all his \nhurtful and malicious and incorrect accusations or allegations \nin his letters and then apologises for what he has written viva \nvoce. \nHE raised the accusation m~de in the letter of 27th Feb. \nre Corr and Corr. He identifiied the correspondence when Michael \nPope was to be charged, spoke how Michael had hurt hims so.much, \nand indicated that 1 was really reaiving the spin-off of that hurt. \nEtc. etc. etc. \n1st March, 1986. ",
+    "text_excerpt": ") \nCCI.024 7.00002.0408 \nVIC.0026.0001.0175 \nOn 1st March, 1986, I rang Gardenvale to arrange the \nXff!!!Hff:s:kerii appointment requested by R. Pickering in his letter \nof 27th FEbruary,. \nI was informed that he had just been visited by the \ndoctor who had sedated. \nHe advised me that it was unnecessary for us to meet. \nWe spoke of supplies; he had done nothing. He \nindicated that he was prepared to do something. There seemed \nto be little conviction; I told him that Peter Canners had \nmade arrangements. \nHis tune was quite different from that of his letter \nof 27th February. Once again, he followed a pattern which has \nregularly surfaced ~n my dealings with me: he puts all his \nhurtful and malicious and incorrect accusations or allegations \nin his letters and then apologises for what he has written viva \nvoce. \nHE raised the accusation m~de in the letter of 27th Feb. \nre Corr and Corr. He identifiied the correspondence when Michael \nPope was to be charged, spoke how Michael had hurt hims so.much, \nand indicated that 1 was really reaiving the spin-off of that hurt. \nEtc. etc. etc. \n1st March, 1986. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0175"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0175"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<8400EE0FC4FF22E377646F1073993337><320D4F920C99754BB5472159B55A5C69>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") CCI.024 7.00002.0408"
+    ]
+  },
+  "analysis_fingerprint": "0f4e408e466122271e51419d14b8c72053cb8d6671e59b8c3765a8813a434c1a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c4\\c4328fdf1c454e6e0188501b73d8ab39c4eb3131eb7ff9aff8b98c0aecb4c5c0.v001.json"
+}

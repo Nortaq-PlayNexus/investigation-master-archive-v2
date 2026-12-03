@@ -1,0 +1,195 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148011.0228844,
+  "sha256": "94ec725daadfbc483213a292d49ef95a82106d685d6b5fb5432884d3795b09a8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0133.pdf",
+    "name": "CTJH.221.06039.0133.pdf",
+    "size": 97136,
+    "mtime": 1795422312.173039,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0133.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0133.pdf",
+      "retrieved_at": "2026-12-01T18:00:10Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0133.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0133",
+      "CTJH.221.06039.0134",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0133.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0133.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 97136,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "5848fc08280233429fe360c1b0d4c200",
+        "truncated": false
+      },
+      ";⁄vA\tˇu@⁄\u0014èB>ÄVs"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095707+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721102136+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0133",
+      "/csft_bates_NumEnd": "0134"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-22T22:57:07",
+      "xmp_modify_date": "2015-07-21T00:21:36",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-21T00:21:36",
+      "xmpmm_document_id": "uuid:c6804fb7-fde9-4dc7-aa69-d72fb240d0c2",
+      "xmpmm_instance_id": "uuid:06e9028f-6bff-44f3-b390-04e04819f603",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1557,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 27,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "63542dfb5105e235601eab0b7e7309d22669486815026d37ed7880de2d23b323",
+    "text_chars": 1585,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\94\\94ec725daadfbc483213a292d49ef95a82106d685d6b5fb5432884d3795b09a8.v001.txt",
+    "text": "Incidents and grievances.\nHealth & Safety\nLights removed from sockets in classrooms\nWindows secured closed.\nGas heaters not working /serviced.\nShade trees cut down.\nLack of cleaning throughout' school.\nHarrassment of Staff and Parents.\nHarrasment of individuals around the school premises.\nAccusing individual staff of disloyalty without cause.\nConfronting of staff on trivial matters before children.\nExcessive demandsofstaffpersonaltimeforreligious\nobservance.\nConstant belittling of staff on handing over pay cheques.\nChildren.\nSmall group of children shown dead body in coffin.\nCruelty to an animal in front of young children.\nCompulsion on children to attend reconciliation on demand.\nUnneccessary use of children's toilets.\nHarrassment of children.\nIncidents and grievances. \nHealth & Safety \nLights removed from sockets in classrooms \nWindows secured closed. \nGas heaters not working/serviced. \nShade trees cut down. \nLack of cleaning throughout 'school. \nHarrassment of Staff and Parents. \nHarrasment of individuals around the school premises. \nAccusing individual staff of disloyalty without cause. \nConfronting of staff on trivial matters before children. \nExcessive demands of staff personal time for religious \nobservance. \nConstant belittling of staff on handing over pay cheques. \nChildren. \nSmall group of ctildren shown dead body in coffin. \nCruelty to an animal in front of young ·children. \nCompulsion on cr.~ldren to attend reconciliation on demand. \nUnneccessary use of children's toilets. \nHarrassment of children. \nCTJH.221.06039.0133\n\nJ44\n• \nCTJH.221.06039.0134\n",
+    "text_excerpt": "Incidents and grievances.\nHealth & Safety\nLights removed from sockets in classrooms\nWindows secured closed.\nGas heaters not working /serviced.\nShade trees cut down.\nLack of cleaning throughout' school.\nHarrassment of Staff and Parents.\nHarrasment of individuals around the school premises.\nAccusing individual staff of disloyalty without cause.\nConfronting of staff on trivial matters before children.\nExcessive demandsofstaffpersonaltimeforreligious\nobservance.\nConstant belittling of staff on handing over pay cheques.\nChildren.\nSmall group of children shown dead body in coffin.\nCruelty to an animal in front of young children.\nCompulsion on children to attend reconciliation on demand.\nUnneccessary use of children's toilets.\nHarrassment of children.\nIncidents and grievances. \nHealth & Safety \nLights removed from sockets in classrooms \nWindows secured closed. \nGas heaters not working/serviced. \nShade trees cut down. \nLack of cleaning throughout 'school. \nHarrassment of Staff and Parents. \nHarrasment of individuals around the school premises. \nAccusing individual staff of disloyalty without cause. \nConfronting of staff on trivial matters before children. \nExcessive demands of staff personal time for religious \nobservance. \nConstant belittling of staff on handing over pay cheques. \nChildren. \nSmall group of ctildren shown dead body in coffin. \nCruelty to an animal in front of young ·children. \nCompulsion on cr.~ldren to attend reconciliation on demand. \nUnneccessary use of children's toilets. \nHarrassment of children. \nCTJH.221.06039.0133\n\nJ44\n• \nCTJH.221.06039.0134\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0133",
+        "CTJH.221.06039.0134"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0133",
+        "CTJH.221.06039.0134"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "Incidents and grievances",
+        "Health & Safety",
+        "Lights removed from sockets in classrooms",
+        "Windows secured closed",
+        "Shade trees cut down",
+        "Harrassment of Staff and Parents",
+        "Harrasment of individuals around the school premises",
+        "Accusing individual staff of disloyalty without cause",
+        "Confronting of staff on trivial matters before children",
+        "observance",
+        "Constant belittling of staff on handing over pay cheques",
+        "Children",
+        "Unneccessary use of children's toilets",
+        "Harrassment of children"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<5848FC08280233429FE360C1B0D4C200><3B877641091975408714E8423EC45673>",
+        "/ID [<5848FC08280233429FE360C1B0D4C200> <3B877641091975408714E8423EC45673>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Incidents and grievances. Health & Safety"
+    ]
+  },
+  "analysis_fingerprint": "68ba0ccf5239c69560f05f2ea5675d06bd274ae7967d9b32ac63e2138ae8a86b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\94\\94ec725daadfbc483213a292d49ef95a82106d685d6b5fb5432884d3795b09a8.v001.json"
+}

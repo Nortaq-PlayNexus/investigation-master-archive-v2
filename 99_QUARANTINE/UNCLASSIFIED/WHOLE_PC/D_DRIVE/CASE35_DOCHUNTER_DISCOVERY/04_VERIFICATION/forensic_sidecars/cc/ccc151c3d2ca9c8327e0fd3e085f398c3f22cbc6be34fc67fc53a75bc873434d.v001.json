@@ -1,0 +1,159 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142884.1108646,
+  "sha256": "ccc151c3d2ca9c8327e0fd3e085f398c3f22cbc6be34fc67fc53a75bc873434d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0259.pdf",
+    "name": "CCI.0247.00002.0259.pdf",
+    "size": 40750,
+    "mtime": 1795421449.9193263,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0259.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0259.pdf",
+      "retrieved_at": "2026-12-01T16:34:43Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0259.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0026",
+      "CCI.0247.00002.0259"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 40750,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "54be5c7783bb1892ee26019f00a86b08",
+        "truncated": false
+      },
+      "\\xjèÊëłA³Ë?ÖÎÔ¢Œ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201314-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172745+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:14",
+      "xmp_modify_date": "2015-06-30T07:27:45",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:27:45",
+      "xmpmm_document_id": "uuid:f83b7b99-5122-4aa3-b62a-e910cf8064d5",
+      "xmpmm_instance_id": "uuid:29b128d1-ddda-445d-9af3-9a933ca9f198",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1457,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 617.52,
+            "top": 870.0,
+            "width": 617.52,
+            "height": 870.0
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.92,
+            "right": 614.88,
+            "top": 868.32,
+            "width": 612.48001,
+            "height": 866.4000000000001
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "7c0fdc6225e1af8712da92f94eae812f88e74a2643b273ce078422fd2d4203db",
+    "text_chars": 1457,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\ccc151c3d2ca9c8327e0fd3e085f398c3f22cbc6be34fc67fc53a75bc873434d.v001.txt",
+    "text": "CCI.024 7.00002.0259 \nVIC.0026.0001.0026 \nCONFIDENTIAL FILE NOTE REGARDING FR RON PICKERING \nOn Thursday, 30th May I was informed by the Business Manager of the \nArchdiocese of Melbourne, Mr Ted Exell, that stipend money had been sent \nfrom the Priests' Retirement Foundation of the Archdiocese of Melbourne to a \nformer parishioner of Father Ron Pickering in Gardenvale. The indication was \nthat the money would then be forwarded by this intermediary to England and \neventually be passed on to Father Ron Pickering. \nThis is the first time I have been directly informed of this matter. I \nindicated to Mr Ted Exell that he was to inform the Priests' Foundation that \nsuch a practice was to cease immediately. Indeed I indicated to him that the \nintermediary in Gardenvale was to be informed that this was the case and that \nthis person would inform Father Ron Pickering that any further stipend from \nthe Archdiocese of Melbourne would be indefinitely suspended. I indicated to \nMr Ted Exell that the intermediary was to be informed that the Archdiocese of \nMelbourne was wanting to know where Father Ron Pickering was. We want \nto know his address so we can write to him and insist that he returns to \nMelbourne and \"face the music\" regarding allegations of sexual abuse l~his \nministry here in Melbourne. Mr Exell informed me later on that he has passed \nthat information on to the Foundation. \nsth June 2002 \nMonsignor Christopher Prowse \nVICAR GENERAL ",
+    "text_excerpt": "CCI.024 7.00002.0259 \nVIC.0026.0001.0026 \nCONFIDENTIAL FILE NOTE REGARDING FR RON PICKERING \nOn Thursday, 30th May I was informed by the Business Manager of the \nArchdiocese of Melbourne, Mr Ted Exell, that stipend money had been sent \nfrom the Priests' Retirement Foundation of the Archdiocese of Melbourne to a \nformer parishioner of Father Ron Pickering in Gardenvale. The indication was \nthat the money would then be forwarded by this intermediary to England and \neventually be passed on to Father Ron Pickering. \nThis is the first time I have been directly informed of this matter. I \nindicated to Mr Ted Exell that he was to inform the Priests' Foundation that \nsuch a practice was to cease immediately. Indeed I indicated to him that the \nintermediary in Gardenvale was to be informed that this was the case and that \nthis person would inform Father Ron Pickering that any further stipend from \nthe Archdiocese of Melbourne would be indefinitely suspended. I indicated to \nMr Ted Exell that the intermediary was to be informed that the Archdiocese of \nMelbourne was wanting to know where Father Ron Pickering was. We want \nto know his address so we can write to him and insist that he returns to \nMelbourne and \"face the music\" regarding allegations of sexual abuse l~his \nministry here in Melbourne. Mr Exell informed me later on that he has passed \nthat information on to the Foundation. \nsth June 2002 \nMonsignor Christopher Prowse \nVICAR GENERAL "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0026"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0026"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<54BE5C7783BB1892EE26019F00A86B08><5C786AE8CAEB9B41B3CB3FD6CED4A296>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "CCI.024 7.00002.0259 VIC.0026.0001.0026"
+    ]
+  },
+  "analysis_fingerprint": "35b005663fe66b757a8a7c47ed18e78ac53ae8d6292fd8b2f8951cea5eac1c6a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\ccc151c3d2ca9c8327e0fd3e085f398c3f22cbc6be34fc67fc53a75bc873434d.v001.json"
+}

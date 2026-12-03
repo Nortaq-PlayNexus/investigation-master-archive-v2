@@ -1,0 +1,267 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154237.1663377,
+  "sha256": "c58cc8b38c8d95720c3031d5193891f39df4c408385d89d9f642b6ed327c991a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0083_0.pdf",
+    "name": "CTJH.221.06060.0083_0.pdf",
+    "size": 255865,
+    "mtime": 1795423595.2766085,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0083_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0083_0.pdf",
+      "retrieved_at": "2026-12-01T19:43:56Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0083_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0083_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0083_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0083_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 255865,
+    "encrypted": false,
+    "page_count": 6,
+    "pages_examined": 6,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "'×}ÙÝsM¸˚¿ùT‹•MÆ",
+      "˝‰ÆØÐª]M¦d¸\n\u0007,õY"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004407+10'00'",
+      "/ModDate": "D:20151002123459+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_NumBegin": "0083",
+      "/csft_bates_NumEnd": "0088",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T14:44:07",
+      "xmp_modify_date": "2015-10-02T02:34:59",
+      "xmp_metadata_date": "2015-10-02T02:34:59",
+      "xmpmm_document_id": "uuid:f946c6be-0817-4309-8292-55ac68d93f77",
+      "xmpmm_instance_id": "uuid:a0906f0b-7375-49a1-851b-b2916dcffc8d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 6,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1492,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1524,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2084,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2066,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1710,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 462,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ac8dcf4aa5680c377bdaa20b86bb41da94d0f57c85bea9ea2b0b227ea7e6ccef",
+    "text_chars": 9343,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c5\\c58cc8b38c8d95720c3031d5193891f39df4c408385d89d9f642b6ed327c991a.v001.txt",
+    "text": "MINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON WEDNESDAY, 2ND JUNE, 1993 AT 2.00 P.M. \nPRESENT: Most Rev. T.F. Little, D.O. \nMost Rev. J. O'Connell, D.O. \nMost Rev. P. Connors, D.O. \nMost Rev. G. Pell, D.O. \nMost Rev. H. Deakin, D.O. \nRev. Monsignor J. Murray, P.P. \nRev. Monsignor G. Cudmore, V.G. \nRev. J. McMahon, P.P. \nRev. P. Dalton, P.P. \nRev. J. Mullally, P.P. \nRev. B. Cosgriff \nRev. M. Ashe \nMinutes of the meeting held 5th May were passed. \n1. IVANHOE \nIt was moved Bishop Connors, seconded Mons. J. Murray that Fr. \nM. Cooney be appointed Parish Priest of Ivanhoe, with effect \n1 July, 1993. \n2. BULLEEN \nIt was moved Fr. J. Mullally, seconded Fr. B. Cosgriff that Fr. \nB. Donohue be apPointed Parish Priest of Bulleen, with effect \n18 June, 1993. \n3. MACLEOD \nIt was moved Fr. B. Cosgriff, seconded Monsignor J. Murray that \nFr. P. Robinson be apPointed Parish Priest of MacLeod with \nimmediate effect. \n4. FR. G. SPILLANE \nThe P.A.B. recommended that study leave be granted to Fr. \nSpillane from 24th August, 1993 to the 31st August, 1994. \nBishop Deakin is to approach Fr. P. Waters regarding his \nappointment as Administrator of the parish of Bell Park. \n5. WOODEND \nBishop O'Connell reported on present developments in the parish. \nHe also reported that Fr. Ahern was in good health. \n6. FR. L. COSHAN \nConsideration is to be given to the appointment of Fr. Coshan as \nan Assistant Priest. \nEDA.0020.0002.0025CTJH.221.06060.0083\n\n(2 ) \n7. FR. T. GOMES \nA letter has been prepared outlining the requirements to be \nobserved by a priest for entry into Australia and ministry in \nthe Archdiocese of Melbourne and will be sent to Fr. Gomes. \n8. FR. J. CADDY \nThe Archbishop reported that Fr. J. Caddy had been selected for \nstudy overseas in social science at the Gregorian University. \nBecause of the requirement to commence study in Italian, it will \nbe necessary for him to leave in early July, 1993. \n9. FR. A. CALLINAN \nThe Archbishop reported on Fr. Callinan's medical condition. \nFr. B. Cosgriff to make fUrther contact. \n10. FR. G. FITZGERALD \nFurther complaints have been received from parishioners and the \nparents of children at the school concerning some decisions \ntaken by Fr. Fitzgerald. The Vicar General is to have \ndiscussions with F. Fitzgerald. \n11 . FR. N. McKIE \nFurther action taken by a family in the Kensington parish has \ncaused concern to Fr. McKie. Bishop Connors is to monitor the \nsituation. It was noted that Fr. McKie's 25th anniversary \nwould be celebrated at Kensington on the 13th June, 1993. \n12. FR. JOHN GIRDAUSKAS, S.M. \nThe board was informed that Fr. John Girdauskas, S.M. had been \npresented by the Marist Provincial Council for appointment as \nParish Priest of West Sunshine vice Fr. Paul Cooney, for a \nperiod of 3 years, beginning 1994. \n13 . FR. P. WI LSON \nThe board recommended that Fr. P. Wilson be appointed Assistant \nPriest to Gardenvale with effect 18th June, 1993. \nEDA.0020.0002.0026CTJH.221.06060.0084\n\n(3) \n14. FR. MARCELLINUS UWANDU \nThe Vicar General reported that following reception of a letter \nfrom the Bishop of Okigwe, Nigeria, and the provision for his \naccommodation at the parish of Wattle Park, a visa for entry \ninto Australia had been granted to Fr. Marcellinus Uwandu, who \nhas been accepted by Y.T.U. as a candidate for the Graduate \nDiploma in Religious Education. \n15. FR. F. LARSEN \nBishop O'Connell reported that Fr. Larsen was improving in \nhealth and that accommodation had been offered to him by Fr. Sam \nDimattina at Ascot Vale. \n16. PASTORAL LEADERSHIP TASK GROUP. \nBishop O'Connell reported that all the preliminary meetings had \nbeen completed and a report of the consultations was being \nprepared. \n17. 6-YEAR APPOINTMENTS \nThe Archbishop advised the board that he had written to all \npriests completing their 6-year appointments, including a \nquestionnaire for them to prepare, and asking them to arrange an \nappointment for consultation concerning a future appointment. \n18. ROYAL MELBOURNE HOSPITAL \nThe Archbishop reported that he had written to Fr. M. \nSierakowski concerning the position of Chaplaincy Co-ordinator. \nThe meeting was informed that Fr. Sierakowski had not been \nappointed to the position. \n19. CHAPLAINCY TO DEAF AND HEARING IMPAIRED \nThe board discussed the matters raised by Fr. Greg Bourke \nconcerning the appointment of a chaplain to the Catholic Deaf \nCommunity, following the expected completion of his time as \nchaplain at the end of 1993. The Archbishop raised the \nquestion of the need to consider whether the Diocese could \nsupport a full-time chaplain to this position, and the \nanticipated commitment to provide chaplaincy cover to the Alfred \nHospital at the end of 1994. It was decided to approach \nFr. Julian Langridge and discuss these implications. \n20. DIOCESAN LITURGICAL COMMISSION \nThe Vicar General presented to the board a submission from Fr. \nJ. Doolan concerning the need for training of suitable clergy to \nprovide leadership in liturgical development in the Archdiocese. \nEDA.0020.0002.0027CTJH.221.06060.0085\n\n(4) \n21. HEALTH AND COMMUNITY SERVICES, VICTORIA \nThe Archbishop informed the board that Fr. M. Mulcahy had \nindicated his willingness to remain in this position. \n22. AUSTRALIAN CATHOLIC RELIEF \nThe Archbishop announced that following consultation with the \nEpiscopal Vicar for Development & Peace, Fr. Sean O'Connell had \nbeen appointed Director of A.C.R. \n23. HOSPITAL CHAPLAINCY - ST. VINCENT'S HOSPITAL \nFollowing representation from Fr. G. Fitzpatrick, the board \nagreed to his submission to live in accommodation provided at \nthe hospital ad experimentum for a trial period of 6 months. A \nletter was also received from Sr. Anne Conway, R.S.C., Head of \nPastoral Care Services at St. Vincent's Hospital, asking if it \nwould be possible to involve retired priests in the work of \nsupply for chaplains on a part-time basis at St. Vincent's and \nother major city hospitals. The Vicar General is to enquire \nfurther. \n24. FR. R.D. PICKERING \nThe board was informed of a letter published by Fr. Pickering in \nthe Gardenvale parish newsletter, containing criticism and \ncomment about the Archbishop that was not acceptable. The \nboard agreed with a suggestion made by Bishop Pell that the \nVicar General should write to Fr. Pickering seeking an apology. \n25. CARMELITE PRIESTS \nBishop Connors reported on discussions held with the Carmelite \nFathers and the Parish Priests of West St. Kilda and South \nMelbourne, concerning future developments in the bayside area. \nIt was reported that discussions concerning school \nrationalization in the area were continuing. \n26. FR. M. ASHE \nThe board was informed that Fr. M. Ashe had been selected for \nstudy at Loyola University, Chicago for a Masters in Pastoral \nStudies for a period of l~ years. His expected time of \ndeparture is Monday, 23rd August, 1993. The matter of \nVocations Co-ordinator would be the responsibility of Fr. A. \nFeeney for that period. Fr. Ashe also raised the question of \nthe appointment of a younger priest in lieu of himself to \nmembership of the P.A.B. \nEDA.0020.0002.0028CTJH.221.06060.0086\n\n(5 ) \n27. FR. A.GRENVILLE \nThe board recommended the application of Fr. Grenville for work \nin a parish in New York for a period of 3 months. Fr. G. Goss, \nCSsR is to supply. \n28. FR. C. RODRIGUES \nThe board recommended the appointment of Fr. C. Rodrigues to the \nparish of Mt. Waverley. The Vicar General is to consult with \nFr. K. Sweeney, concerning timings and accommodation. \n29. WANT! RNA \nThe board recommended the appointment of Fr. M. Miles as \nAdministrator of Wantirna parish, with effect 1 July 1993. \n30. FERNTREE GULLY \nFollowing the departure of Fr. J. Petrulis for studies in \nspirituality, the Vicar General reported that Fr. Eugene \nFernandes, CSsR of the Redemptorist community, Box Hill had \nenquired as to the possibility of regular pastoral work during \nthe week, as well as weekends in any parish of the Archdiocese. \nThe board recommended that an approach be made to Fr. Fernandes \nconcerning assistance in the parish of Ferntree Gully, during \nthe absence of Fr. Petrulis. \n31. MAl DSTONE \nFollowing the appointment of Fr. J. Caddy to overseas study, the \nexpected arrival of Fr. Wojtek Chuchala from Konin, Poland would \nprovide suitable replacement in the parish of Maidstone. \n32. CASTLEMAINE \nBishop O'Connell reported that following the thanksgiving \nrenewal and associated activity in the parish, it is suggested \nthat fUrther discussion is required concerning the possible \nchange of the parish to the Diocese of Sandhurst. \n33. FR. W. DANIEL, S.J. \nThe Vicar General reported that Fr. Daniel had advised that \nbecause of a full load of lecturing and indifferent health, he \nwas not available for the time being to manage a Sunday supply. \nEDA.0020.0002.0029CTJH.221.06060.0087\n\n(6) \n34. FR. A. YOGARAJAH \nFr. B. Cosgriff reported that Fr. Yogarajah was still awaiting \nadvice from the Sri Lankan government regarding his residency in \nAustralia. He was very happy at Thornbury. It was noted that \nFr. C. Prowse was expected to depart for overseas study in \nOctober, 1993. \nLl~~' \nThe next meeting of the P.A.B. will be held on Wednesday, 7 July, 1993 \nat 2.00 p.m. \n~~~ ····r··r···················· . \nEDA.0020.0002.0030CTJH.221.06060.0088\n",
+    "text_excerpt": "MINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON WEDNESDAY, 2ND JUNE, 1993 AT 2.00 P.M. \nPRESENT: Most Rev. T.F. Little, D.O. \nMost Rev. J. O'Connell, D.O. \nMost Rev. P. Connors, D.O. \nMost Rev. G. Pell, D.O. \nMost Rev. H. Deakin, D.O. \nRev. Monsignor J. Murray, P.P. \nRev. Monsignor G. Cudmore, V.G. \nRev. J. McMahon, P.P. \nRev. P. Dalton, P.P. \nRev. J. Mullally, P.P. \nRev. B. Cosgriff \nRev. M. Ashe \nMinutes of the meeting held 5th May were passed. \n1. IVANHOE \nIt was moved Bishop Connors, seconded Mons. J. Murray that Fr. \nM. Cooney be appointed Parish Priest of Ivanhoe, with effect \n1 July, 1993. \n2. BULLEEN \nIt was moved Fr. J. Mullally, seconded Fr. B. Cosgriff that Fr. \nB. Donohue be apPointed Parish Priest of Bulleen, with effect \n18 June, 1993. \n3. MACLEOD \nIt was moved Fr. B. Cosgriff, seconded Monsignor J. Murray that \nFr. P. Robinson be apPointed Parish Priest of MacLeod with \nimmediate effect. \n4. FR. G. SPILLANE \nThe P.A.B. recommended that study leave be granted to Fr. \nSpillane from 24th August, 1993 to the 31st August, 1994. \nBishop Deakin is to approach Fr. P. Waters regarding his \nappointment as Administrator of the parish of Bell Park. \n5. WOODEND \nBishop O'Connell reported on present developments in the parish. \nHe also reported that Fr. Ahern was in good health. \n6. FR. L. COSHAN \nConsideration is to be given to the appointment of Fr. Coshan as \nan Assistant Priest. \nEDA.0020.0002.0025CTJH.221.06060.0083\n\n(2 ) \n7. FR. T. GOMES \nA letter has been prepared outlining the requirements to be \nobserved by a priest for entry into Australia and ministry in \nthe Archdiocese of Melbourne and will be sent to Fr. Gomes. \n8. FR. J. CADDY \nThe Archbishop reported that Fr. J. Caddy had been selected for \nstudy overseas in social science at the Gregorian University. \nBecause of the requirement to commence study in Italian, it will \nbe necessary for him to leave in early July, 1993. \n9. FR. A. CALLINAN \nThe Archbishop reported on Fr. Callinan's medical condition. \nFr. B. Cosgriff to make fUrther contact. \n10. FR. G. FITZGERALD \nFurther complaints have been received from parishioners and the \nparents of children at the school concerning some decisions \ntaken by Fr. Fitzgerald. The Vicar General is to have \ndiscussions with F. Fitzgerald. \n11 . FR. N. McKIE \nFurther action taken by a family in the Kensington parish has \ncaused concern to Fr. McKie. Bishop Connors is to monitor the \nsituation. It was noted that Fr. McKie's 25th anniversary \nwould be celebrated at Kensington on the 13th June, 1993. \n12. FR. JOHN GIRDAUSKAS, S.M. \nThe board was informed that Fr. John Girdauskas, S.M. had been \npresented by the Marist Provincial Council for appointment as \nParish Priest of West Sunshine vice Fr. Paul Cooney, for a \nperiod of 3 years, beginning 1994. \n13 . FR. P. WI LSON \nThe board recommended that Fr. P. Wilson be appointed Assistant \nPriest to Gardenvale with effect 18th June, 1993. \nEDA.0020.0002.0026CTJH.221.06060.0084\n\n(3) \n14. FR. MARCELLINUS UWANDU \nThe Vicar General reported that following reception of a letter \nfrom the Bishop of Okigwe, Nigeria, and the provision for his \naccommodation at the parish of Wattle Park, a visa for entry \ninto Australia had been granted to Fr. Marcellinus Uwandu, who \nhas been accepted by Y.T.U. as a candidate for the Graduate \nDiploma in Religious Education. \n15. FR. F. LARSEN \nBishop O'Connell reported that Fr. Larsen was improving in \nhealth and that accommodation had been offered to him by Fr. Sam \nDimattina at Ascot Vale. \n16. PASTORAL LEADERSHIP TASK GROUP. \nBishop O'Connell reported that all the preliminary meetings had \nbeen completed and a report of the consultations was being \nprepared. \n17. 6-YEAR APPOINTMENTS \nThe Archbishop advised the board that he had written to all \npriests completing their 6-year appointments, including a \nquestionnaire for them to prepare, and asking them to arrange an \nappointment for consultation concerning a future appointment. \n18. ROYAL MELBOURNE HOSPITAL \nThe Archbishop reported that he had written to Fr. M. \nSierakowski concerning the position of Chaplaincy Co-ordinator. \nThe meeting was informed that Fr. Sierakowski had not been \nappointed to the position. \n19. CHAPLAINCY TO DEAF AND HEARING IMPAIRED \nThe board discussed the matters raised by Fr. Greg Bourke \nconcerning the appointment of a chaplain to the Catholic Deaf \nCommunity, following the expected completion of his time as \nchaplain at the end of 1993. The Archbishop raised the \nquestion of the need to consider whether the Diocese could \nsupport a full-time chaplain to this position, and the \nanticipated commitment to provide chaplaincy cover to the Alfred \nHospital at the end of 1994. It was decided to approach \nFr. Julian Langridge and discuss these implications. \n20. DIOCESAN LITURGICAL COMMISSION \nThe Vicar General presented to the board a submission from Fr. \nJ. Doolan concerning the need for training of suitable clergy to \nprovide leadership in liturgical development in the Archdiocese. \nEDA.0020.0002.0027CTJH.221.06060.0085\n\n(4) \n21. HEALTH AND COMMUNITY SERVICES, VICTORIA \nThe Archbishop informed the board that Fr. M. Mulcahy had \nindicated his willingness to remain in this position. \n22. AUSTRALIAN CATHOLIC RELIEF \nThe Archbishop announced that following consultation with the \nEpiscopal Vicar for Development & Peace, Fr. Sean O'Connell had \nbeen appointed Director of A.C.R. \n23. HOSPITAL CHAPLAINCY - ST. VINCENT'S HOSPITAL \nFollowing representation from Fr. G. Fitzpatrick, the board \nagreed to his submission to live in accommodation provided at \nthe hospital ad experimentum for a trial period of 6 months. A \nletter was also received from Sr. Anne Conway, R.S.C., Head of \nPastoral Care Services at St. Vincent's Hospital, asking if it \nwould be possible to involve retired priests in the work of \nsupply for chaplains on a part-time basis at St. Vincent's and \nother major city hospitals. The Vicar General is to enquire \nfurther. \n24. FR. R.D. PICKERING \nThe board was informed of a letter published by Fr. Pickering in \nthe Gardenvale parish newsletter, containing criticism and \ncomment about the Archbishop that was not acceptable. The \nboard agreed with a suggestion made by Bishop Pell that the \nVicar General should write to Fr. Pickering seeking an apology. \n25. CARMELITE PRIESTS \nBishop Connors reported on discussions held with the Carmelite \nFathers and the Parish Priests of West St. Kilda and South \nMelbourne, concerning future developments in the bayside area. \nIt was reported that discussions concerning school \nrationalization in the area were continuing. \n26. FR. M. ASHE \nThe board was informed that Fr. M. Ashe had been selected for \nstudy at Loyola University, Chicago for a Masters in Pastoral \nStudies for a period of l~ years. His expected time of \ndeparture is Monday, 23rd August, 1993. The matter of \nVocations Co-ordinator would be the responsibility of Fr. A. \nFeeney for that period. Fr. Ashe also raised the question of \nthe appointment of a younger priest in lieu of himself to \nmembership of the P.A.B. \nEDA.0020.0002.0028CTJH.221.06060.0086\n\n(5 ) \n27. FR. A.GRENVILLE \nThe board recommended the application of Fr. Grenville for work \nin a parish in New York for a period of 3 months. Fr. G. Goss, \nCSsR is to supply. \n28. FR. C. RODRIGUES \nThe board recommended the appointment of Fr. C. Rodrigues to the \nparish of Mt. Waverley. The Vicar General is to consult with \nFr. K. Sweeney, concerning timings and accommodation. \n29. WANT! RNA \nThe board recommended the appointment of Fr. M. Miles as \nAdministrator of Wantirna parish, with effect 1 July 1993. \n30. FERNTREE GULLY \nFollowing the departure of Fr. J. Petrulis for studies in \nspirituality, the Vicar General reported that Fr. Eugene \nFernandes, CSsR of the Redemptorist community, Box Hill had \nenquired as to the possibility of regular pastoral work during \nthe week, as well as weekends in any parish of the Archdiocese. \nThe board recommended that an approach be made to Fr. Fernandes \nconcerning assistance in the parish of Ferntree Gully, during \nthe absence of Fr. Petrulis. \n31. MAl DSTONE \nFollowing the appointment of Fr. J. Caddy to overseas study, the \nexpected arrival of Fr. Wojtek Chuchala from Konin, Poland would \nprovide suitable replacement in the parish of Maidstone. \n32. CASTLEMAINE \nBishop O'Connell reported that following the thanksgiving \nrenewal and associated activity in the parish, it is suggested \nthat fUrther discussion is required concerning the possible \nchange of the parish to the Diocese of Sandhurst. \n33. FR. W. DANIEL, S.J. \nThe Vicar General reported that Fr. Daniel had advised that \nbecause of a full load of lecturing and indifferent health, he \nwas not available for the time being to manage a Sunday supply. \nEDA.0020.0002.0029CTJH.221.06060.0087\n\n(6) \n34. FR. A. YOGARAJAH \nFr. B. Cosgriff reported that Fr. Yogarajah was still awaiting \nadvice from the Sri Lankan government regarding his residency in \nAustralia. He was very happy at Thornbury. It was noted that \nFr. C. Prowse was expected to depart for overseas study in \nOctober, 1993. \nLl~~' \nThe next meeting of the P.A.B. will be held on Wednesday, 7 July, 1993 \nat 2.00 p.m. \n~~~ ····r··r···················· . \nEDA.0020.0002.0030CTJH.221.06060.0088\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "1 July 1993"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<27D77DD9DD734DB81EBFF95488804DC6><1C8BC6D8D0AA5D4DA664B80A072CF559>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "MINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD HELD IN THE BOARDROOM ON WEDNESDAY, 2ND JUNE, 1993 AT 2.00 P.M"
+    ]
+  },
+  "analysis_fingerprint": "21f518fdb446515996e8242ada5e3f0ae6ae24c4bc457207a26de61d33c92d9a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c5\\c58cc8b38c8d95720c3031d5193891f39df4c408385d89d9f642b6ed327c991a.v001.json"
+}

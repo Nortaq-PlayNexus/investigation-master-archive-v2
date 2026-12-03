@@ -1,0 +1,152 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143126.088326,
+  "sha256": "eceec1c64f5f1ef3a3bca9fc368742457c444bda59ef056ba1bb72aa1daa4812",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0516.pdf",
+    "name": "CCI.0247.00002.0516.pdf",
+    "size": 43729,
+    "mtime": 1795421473.2603703,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0516.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0516.pdf",
+      "retrieved_at": "2026-12-01T16:38:45Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0516.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0261",
+      "CCI.0247.00002.0516"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 43729,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¼\n\u000fŁ™HL\u0015úÁE\u0010˜ð(À",
+      {
+        "hex": "4d0fa038734b0145ab9c3badb18a98ec",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201324-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630173642+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:24",
+      "xmp_modify_date": "2015-06-30T07:36:42",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:36:42",
+      "xmpmm_document_id": "uuid:c9cde450-f002-4de1-a1f2-4443eb142957",
+      "xmpmm_instance_id": "uuid:5218b30e-bc46-4182-b36f-403438596d92",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1697,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 622.56,
+            "top": 873.6,
+            "width": 622.56,
+            "height": 873.6
+          },
+          "crop_box": {
+            "left": 5.03999,
+            "bottom": 3.60001,
+            "right": 617.52,
+            "top": 870.0,
+            "width": 612.48001,
+            "height": 866.39999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "dc48daea54e45ac14bbebf78503dd0717293dc43e25b6feceb4f1f428a62e625",
+    "text_chars": 1697,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ec\\eceec1c64f5f1ef3a3bca9fc368742457c444bda59ef056ba1bb72aa1daa4812.v001.txt",
+    "text": ") \ne \nCCI.0247 .00002.0516 \nVIC.0026.0002.0261 \n12th January, .1978. \nReverend Father ~. Pickerinq, .. E.P.., ............. . \nCatholic Presbytery, .. , .. _ . . h \n258 Clayton Road, ···~ .. _ ......... . \nCLAYTON I VI c. 316 8 • . ... \" ...... ··--·- .... .-. ~ . '·' ,.~ • ·~ ' \nReverend and dear Father P.ickerinq, .,.. . . ... ... . • .... \nBy virtue of this letter, ... I .appoint _you \nas Pastor of the Parish of .. St •. J.ames_,_. GARDENYA.LE., .. \nand I commit to you the full .c.are ... of .souls .in .. that .. . \nParish with all the faculties,, .. duties,_. ri.ghts .. and ... _ \nprivileges, according to tne .Code, ... to .our .. DiQce.san . \nStatutes and to the approved .customs.... . ..... ~.. .. . _ .... \nTo fulfil the requirements o{ .Canon .Law., .... . \nkindly make the enclosed P.rofe.ssion .of .F.aith. in .. the .. . \npresence of another priest ..... P.lease,. .. contact .. the. Vicar \nGeneral for the necessary .. de le.gation .. for .,the, witness.. ... \nKindly forward to the Vicar .. General .. tl').e complete.d .. fo.rm. \ndated and signed by yourself .and. the .. witness... .· ..... . \nYou will please proceed to .. your. n~w .Parish . \nat midday on Saturday, 21st .January., .. ,l97.8 .•.. -·. . __ . \nI know that the people o.f .. YOJlX' .. ne.w .. Parish .. \nwill welcome you and will.\"receive .. from .y.ou_ th.e pastoral \ncare they so richly deserve .•.. _. . .. ~ ,., .. . .·. \nMay God bless. abundantly .. ,your\" prayers. and \ngenerous service on behalf .o£ ... y..our .pe,ople •..... \nWishing you every blessing, .I .. remain, \nYours sincerely in Christ, .. \nARCHBISHOP OF MELBOURNE. \nEnclosure: Form. -··· \"\"\"···-~-.·~ .. .> _ ....... -· ............ -- • ",
+    "text_excerpt": ") \ne \nCCI.0247 .00002.0516 \nVIC.0026.0002.0261 \n12th January, .1978. \nReverend Father ~. Pickerinq, .. E.P.., ............. . \nCatholic Presbytery, .. , .. _ . . h \n258 Clayton Road, ···~ .. _ ......... . \nCLAYTON I VI c. 316 8 • . ... \" ...... ··--·- .... .-. ~ . '·' ,.~ • ·~ ' \nReverend and dear Father P.ickerinq, .,.. . . ... ... . • .... \nBy virtue of this letter, ... I .appoint _you \nas Pastor of the Parish of .. St •. J.ames_,_. GARDENYA.LE., .. \nand I commit to you the full .c.are ... of .souls .in .. that .. . \nParish with all the faculties,, .. duties,_. ri.ghts .. and ... _ \nprivileges, according to tne .Code, ... to .our .. DiQce.san . \nStatutes and to the approved .customs.... . ..... ~.. .. . _ .... \nTo fulfil the requirements o{ .Canon .Law., .... . \nkindly make the enclosed P.rofe.ssion .of .F.aith. in .. the .. . \npresence of another priest ..... P.lease,. .. contact .. the. Vicar \nGeneral for the necessary .. de le.gation .. for .,the, witness.. ... \nKindly forward to the Vicar .. General .. tl').e complete.d .. fo.rm. \ndated and signed by yourself .and. the .. witness... .· ..... . \nYou will please proceed to .. your. n~w .Parish . \nat midday on Saturday, 21st .January., .. ,l97.8 .•.. -·. . __ . \nI know that the people o.f .. YOJlX' .. ne.w .. Parish .. \nwill welcome you and will.\"receive .. from .y.ou_ th.e pastoral \ncare they so richly deserve .•.. _. . .. ~ ,., .. . .·. \nMay God bless. abundantly .. ,your\" prayers. and \ngenerous service on behalf .o£ ... y..our .pe,ople •..... \nWishing you every blessing, .I .. remain, \nYours sincerely in Christ, .. \nARCHBISHOP OF MELBOURNE. \nEnclosure: Form. -··· \"\"\"···-~-.·~ .. .> _ ....... -· ............ -- • "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0261"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0261"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<BC0A0F9592484C15FAC145101FF028C0><4D0FA038734B0145AB9C3BADB18A98EC>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") e"
+    ]
+  },
+  "analysis_fingerprint": "20cefc7d80a8b317f73691f6ec054a93408f88a18f2bb834c912f874d41e2fe7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ec\\eceec1c64f5f1ef3a3bca9fc368742457c444bda59ef056ba1bb72aa1daa4812.v001.json"
+}

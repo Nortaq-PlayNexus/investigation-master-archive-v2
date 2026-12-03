@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144724.3926084,
+  "sha256": "e2510e68d8d7d8b01c76c139039e412633022c7f479f6494f8463d7dc73ea6e7",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0127.0005.0098.pdf",
+    "name": "COM.0127.0005.0098.pdf",
+    "size": 6532,
+    "mtime": 1795421710.9735675,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0127.0005.0098.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0127.0005.0098.pdf",
+      "retrieved_at": "2026-12-01T17:05:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0127.0005.0098.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0127.0005.0098"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 6532,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120820164229+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Fri Aug 17 20:46:46 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 118,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c354fdbc8daa494a3e1b854c8115f2883006df87db7f80215cf4d5a11114b053",
+    "text_chars": 118,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e2\\e2510e68d8d7d8b01c76c139039e412633022c7f479f6494f8463d7dc73ea6e7.v001.txt",
+    "text": ",2........\njex,ex:-,,e-gtzCaze- frt-=-4, 66.\n1'224,Att-t4.42,\nt-<;f0-64--4e ea-it y/44;Ok7ktiaft,e,\nCOM.0127.0005.0098",
+    "text_excerpt": ",2........\njex,ex:-,,e-gtzCaze- frt-=-4, 66.\n1'224,Att-t4.42,\nt-<;f0-64--4e ea-it y/44;Ok7ktiaft,e,\nCOM.0127.0005.0098"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0127.0005.0098"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "2........ jex,ex:-,,e-gtzCaze- frt-=-4, 66"
+    ]
+  },
+  "analysis_fingerprint": "f23a81f0624834784e4344cbeb7c997da2013792b37beb0fad203707f60feda7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e2\\e2510e68d8d7d8b01c76c139039e412633022c7f479f6494f8463d7dc73ea6e7.v001.json"
+}

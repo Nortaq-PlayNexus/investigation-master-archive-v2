@@ -1,0 +1,135 @@
+{
+  "schema": "case35.phase4.integrity_revalidation_followup",
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-02T15:33:20.8209976Z",
+  "supersedes_for_current_capture_count": "06_REPORTS/phase4_integrity_revalidation_20261203.json",
+  "method": {
+    "hash_algorithm": "SHA-256",
+    "json_decode": "UTF-8 with BOM accepted where present",
+    "scope": "Re-read Phase 3 immutable manifest, Phase 2 artifact manifest, protected-input hashes, every Phase 4 capture path in the eight-entry ledger, and Phase 4 JSON structure.",
+    "no_mutation_during_check": true
+  },
+  "phase3": {
+    "manifest": "00_CONTROL/phase3_immutable_evidence_manifest.csv",
+    "entries": 187,
+    "mismatches": 0,
+    "checkpoint": {
+      "next_index": 75,
+      "queue_total": 75,
+      "queue_state_status": "complete",
+      "pass": true
+    }
+  },
+  "phase2_artifact_manifest": {
+    "manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\04_INTEGRITY\\phase2_provenance_hash_manifest_20261202.csv",
+    "entries": 16,
+    "mismatches": 0,
+    "manifest_file_matches_recorded": true,
+    "observed_manifest_sha256": "33493ec96c068e656178042b2b4bc099871ab6e5fa0cedc507a953b080f93acd"
+  },
+  "protected_inputs": {
+    "entries": 13,
+    "mismatches": 0
+  },
+  "phase4_capture_integrity": {
+    "ledger": "04_ACQUISITION_LEDGER/phase4_capture_ledger_20261203.json",
+    "entries": 8,
+    "mismatches": 0,
+    "gate_failures": 0,
+    "checks": [
+      {
+        "document_id": "P4-DOC-vr-view",
+        "v7_gate_id": "P4-GATE-VR-002",
+        "bytes": 46426,
+        "sha256": "bdd00c187ab9521c4edd35b90eb8e641f1d85a768f8b37ce7b9cb3d383b4f812",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-crossref",
+        "v7_gate_id": "P4-GATE-CROSSREF-001",
+        "bytes": 1255,
+        "sha256": "eb6548da59d19953e9e0e18f8df3e6b8f4c048b229986a8f11895e4ea3e259b9",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-prov-vprs24-records",
+        "v7_gate_id": "P4-GATE-PROV-VPRS-24-71-827A",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-vr-article-full",
+        "v7_gate_id": "P4-GATE-VR-005",
+        "bytes": 18101,
+        "sha256": "55f42844aad232b2e6558226e4d3ec745ac3d2b1dcaee536e1defcb4d5817814",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-vr-view-post",
+        "v7_gate_id": "P4-GATE-VR-006",
+        "bytes": 3387,
+        "sha256": "679cbcf4eb4aea6399bd6e0561cfd25e0380a010232246d89c9671acaf38c771",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-vr-report-post",
+        "v7_gate_id": "P4-GATE-VR-007",
+        "bytes": 15030,
+        "sha256": "c0bd9635ae0b4a30f1d6cdb41482288ce7cbedee8d5cebc36a568feefd88e4bb",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-prov-vprs24-about",
+        "v7_gate_id": "P4-GATE-PROV-VPRS24-ABOUT",
+        "bytes": 2424,
+        "sha256": "6be47ac579a8c853958f9cf073468a2d8bbfb5eb6e5225a6014b554e87036bdb",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      },
+      {
+        "document_id": "P4-DOC-prov-vprs24-record-groupings",
+        "v7_gate_id": "P4-GATE-PROV-VPRS24-GROUPINGS",
+        "bytes": 2424,
+        "sha256": "845e7d04288a5901fe464625889bd59421f11d03d7e942d5a8df321f6629ff69",
+        "path_exists": true,
+        "hash_matches": true,
+        "gate_ok": true
+      }
+    ],
+    "pass": true
+  },
+  "workspace_structural_checks": {
+    "json_files_checked": 25,
+    "json_parse_errors": 0,
+    "capture_paths_missing": 0,
+    "planned_routes": 8,
+    "all_planned_routes_accepted": true,
+    "capture_gate_ids_unique": true
+  },
+  "policy_checks": {
+    "phase3_files_modified_by_phase4": false,
+    "phase2_artifacts_modified_by_phase4": false,
+    "protected_inputs_modified_by_phase4": false,
+    "access_control_bypass_used": false,
+    "mass_acquisition_used": false,
+    "physical_or_restricted_records_requested": false,
+    "phase2_outputs_written": false,
+    "commit_or_push_performed": false
+  },
+  "overall_pass": true,
+  "scope_note": "The two user-supplied PROV PDFs are separately recorded as non-target observations and are excluded from the target source register and disposition."
+}

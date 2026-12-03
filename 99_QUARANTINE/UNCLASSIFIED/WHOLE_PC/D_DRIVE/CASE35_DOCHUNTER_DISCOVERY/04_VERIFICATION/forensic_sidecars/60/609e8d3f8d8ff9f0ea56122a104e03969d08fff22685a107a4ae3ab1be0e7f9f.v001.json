@@ -1,0 +1,183 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146809.7004285,
+  "sha256": "609e8d3f8d8ff9f0ea56122a104e03969d08fff22685a107a4ae3ab1be0e7f9f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0006.pdf",
+    "name": "CTJH.221.06003.0006.pdf",
+    "size": 36147,
+    "mtime": 1795422165.7675378,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0006.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0006.pdf",
+      "retrieved_at": "2026-12-01T17:40:09Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0006.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0006",
+      "VIC.0026.0002.0006CTJH.221.06003.0006",
+      "CTJH.221.06003.0006",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0006.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0006.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 36147,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "c§–`\u0015áEH½Œ«»G\u0007Bh",
+      "c§–`\u0015áEH½Œ«»G\u0007Bh"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121122094417+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150720211139+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0006",
+      "/csft_bates_NumEnd": "0006"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-21T22:44:17",
+      "xmp_modify_date": "2015-07-20T11:11:39",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-20T11:11:39",
+      "xmpmm_document_id": "uuid:c33e664c-a4c3-4593-b621-fbe5803be44d",
+      "xmpmm_instance_id": "uuid:6b5c9bb6-699f-4367-b39a-d1164401d4c1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2147,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 574.08,
+            "top": 735.36,
+            "width": 574.08,
+            "height": 735.36
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 574.08,
+            "top": 735.36,
+            "width": 574.08,
+            "height": 735.36
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8e60f778dd0d7bb6cce24c522b223fec075cea6858a6d4b296953ca87c550bc7",
+    "text_chars": 2147,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\60\\609e8d3f8d8ff9f0ea56122a104e03969d08fff22685a107a4ae3ab1be0e7f9f.v001.txt",
+    "text": "TELEPHONE: 662 1977\nVICAR GENERAL\nCATHOLIC DIOCESAN CENTRE\n383 ALBERT STREET\nEAST MELBOURNE 3002\nCORRESPONDENCE TO:\nBOX 146 P.O. EAST MELBOURNE 3002\n30th August, 1979.\nHis Grace,\nMost Reverend T.F. Little, D.D., K.B.E.,\nArchbishop of Melbourne,\nMELBOURNE.\nYour Grace,\nFather Pickering rang to tell me\nthat Father David Daniel had been to see him\nbecause he is concerned about his financial\nsituation.\nFather Pickering has graciously offered.,\nto finance Father Daniel at the rate of $80 per\nweek until such time as he receives anothere.s.ppointment.\nFather Pickering also wishes to assure\nyou that he will do everything possible to catch up\non his payments to the Diocesan Extension Fund.He\nhas discussed the matter with Bishop Kelly and is\narranging the implementation of a sacrificial offering\nprocedure in the. parish.He regrets having caused\nyou any anxiety on this matter although he still has\ncertain reservations with the Extension Fund.\nWith cordial greetings and best wishes,\nYours sincerely in Christ,\nfat\nVICAR GENERAL\nTELEPHONE: 662 1977 \nHis Grace, \nf;C-'CZ~f; I~ \nVICAR GENERAL \nCATHOLIC DIOCESAN CENTRE \n383 ALBERT STREET \nEAST MELBOURNE 3002 \nCORRESPONDENCE TO: \nBOX 146 P.O. EAST MELBOURNE 3002 \n30th August, 1979. \nMost Reverend T.F. Little, D.D., K.B.E., \nArchbishop of Melbourne, \nMELBOURNE. \nYour Grace, \nFather Pickering rang to tell me \nthat Father David Daniel had been to see him \nbecause he is concerned about his financial \nsituation. \nFather Pickering has graciously offered~ \nto finance Father Daniel at the rate of $80 per \nweek until such time as he receives an9the~::app:ointment. \nFather Pickering also wishes to assure \nyou that he will do everything possible to catch up \non his payments to the Diocesan Extension Fund. He \nhas discussed the matter with Bishop Kelly and is . \narranging the implementation of a sacrificial offering \nprocedure in the parish. He regrets having caused \nyou any anxiety on this matter although he still has \ncertain reservations with the Extension Fund. \nwith cordial greetings and best wishes, \nYours sincerely in Christ, \n&l~ \nVICAR GENERAL \nVIC.0026.0002.0006CTJH.221.06003.0006\n",
+    "text_excerpt": "TELEPHONE: 662 1977\nVICAR GENERAL\nCATHOLIC DIOCESAN CENTRE\n383 ALBERT STREET\nEAST MELBOURNE 3002\nCORRESPONDENCE TO:\nBOX 146 P.O. EAST MELBOURNE 3002\n30th August, 1979.\nHis Grace,\nMost Reverend T.F. Little, D.D., K.B.E.,\nArchbishop of Melbourne,\nMELBOURNE.\nYour Grace,\nFather Pickering rang to tell me\nthat Father David Daniel had been to see him\nbecause he is concerned about his financial\nsituation.\nFather Pickering has graciously offered.,\nto finance Father Daniel at the rate of $80 per\nweek until such time as he receives anothere.s.ppointment.\nFather Pickering also wishes to assure\nyou that he will do everything possible to catch up\non his payments to the Diocesan Extension Fund.He\nhas discussed the matter with Bishop Kelly and is\narranging the implementation of a sacrificial offering\nprocedure in the. parish.He regrets having caused\nyou any anxiety on this matter although he still has\ncertain reservations with the Extension Fund.\nWith cordial greetings and best wishes,\nYours sincerely in Christ,\nfat\nVICAR GENERAL\nTELEPHONE: 662 1977 \nHis Grace, \nf;C-'CZ~f; I~ \nVICAR GENERAL \nCATHOLIC DIOCESAN CENTRE \n383 ALBERT STREET \nEAST MELBOURNE 3002 \nCORRESPONDENCE TO: \nBOX 146 P.O. EAST MELBOURNE 3002 \n30th August, 1979. \nMost Reverend T.F. Little, D.D., K.B.E., \nArchbishop of Melbourne, \nMELBOURNE. \nYour Grace, \nFather Pickering rang to tell me \nthat Father David Daniel had been to see him \nbecause he is concerned about his financial \nsituation. \nFather Pickering has graciously offered~ \nto finance Father Daniel at the rate of $80 per \nweek until such time as he receives an9the~::app:ointment. \nFather Pickering also wishes to assure \nyou that he will do everything possible to catch up \non his payments to the Diocesan Extension Fund. He \nhas discussed the matter with Bishop Kelly and is . \narranging the implementation of a sacrificial offering \nprocedure in the parish. He regrets having caused \nyou any anxiety on this matter although he still has \ncertain reservations with the Extension Fund. \nwith cordial greetings and best wishes, \nYours sincerely in Christ, \n&l~ \nVICAR GENERAL \nVIC.0026.0002.0006CTJH.221.06003.0006\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0006"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0006",
+        "VIC.0026.0002.0006CTJH.221.06003.0006"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "VICAR GENERAL",
+        "TELEPHONE: 662 1977",
+        "CATHOLIC DIOCESAN CENTRE",
+        "383 ALBERT STREET",
+        "EAST MELBOURNE 3002",
+        "CORRESPONDENCE TO:",
+        "BOX 146 P.O. EAST MELBOURNE 3002",
+        "30th August, 1979",
+        "His Grace",
+        "Most Reverend T.F. Little, D.D., K.B.E",
+        "Archbishop of Melbourne",
+        "MELBOURNE",
+        "Your Grace",
+        "Father Pickering rang to tell me",
+        "that Father David Daniel had been to see him",
+        "because he is concerned about his financial",
+        "situation",
+        "to finance Father Daniel at the rate of $80 per",
+        "Father Pickering also wishes to assure",
+        "you that he will do everything possible to catch up",
+        "arranging the implementation of a sacrificial offering",
+        "you any anxiety on this matter although he still has",
+        "certain reservations with the Extension Fund",
+        "Yours sincerely in Christ"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<63A7856015E14548BD96ABBB47074268><63A7856015E14548BD96ABBB47074268>",
+        "/ID [<63A7856015E14548BD96ABBB47074268> <63A7856015E14548BD96ABBB47074268>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "TELEPHONE: 662 1977 VICAR GENERAL"
+    ]
+  },
+  "analysis_fingerprint": "3c598a4d7a6eb921fd03609290a1c3f26ec01919e53d7994ab434011c15bf53a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\60\\609e8d3f8d8ff9f0ea56122a104e03969d08fff22685a107a4ae3ab1be0e7f9f.v001.json"
+}

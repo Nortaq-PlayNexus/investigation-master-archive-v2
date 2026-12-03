@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A37-c965366ab008",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne"
+    ],
+    "hosts": [
+      "victorianreports.com.au"
+    ],
+    "trusted_domain": false,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Re ANNE HAMILTON-BYRNE and Others ? Victorian Reports litigation-history POST endpoint Exact public litigation-history endpoint and empty-body POST method defined by the acquired Victorian Reports judgment page; no access-control bypass or challenge-token handling. Victorian Reports Victorian Reports https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129 https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129 html 1995"
+  },
+  "phase3_classification": "DIRECT",
+  "source_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+  "final_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+  "request_method": "POST",
+  "http_status": 200,
+  "content_type": "application/json",
+  "response_sha256": "5c6eff0c3c0c543e0b78dbd1fbeaa3870fdd1df26f1c6b1a29b9c06aa2cd2073",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "json",
+  "document_id": "P3-DOC-5c6eff0c3c0c543e",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-5c6eff0c3c0c543e.json",
+  "sha256": "5c6eff0c3c0c543e0b78dbd1fbeaa3870fdd1df26f1c6b1a29b9c06aa2cd2073",
+  "bytes": 106,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-5c6eff0c3c0c543e.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

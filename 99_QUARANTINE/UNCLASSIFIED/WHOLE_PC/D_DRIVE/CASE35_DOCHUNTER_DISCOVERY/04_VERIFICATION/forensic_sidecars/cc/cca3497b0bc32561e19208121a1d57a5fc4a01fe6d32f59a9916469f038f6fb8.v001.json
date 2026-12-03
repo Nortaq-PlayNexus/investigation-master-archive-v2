@@ -1,0 +1,184 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146690.226533,
+  "sha256": "cca3497b0bc32561e19208121a1d57a5fc4a01fe6d32f59a9916469f038f6fb8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0129_R_0.pdf",
+    "name": "CTJH.221.06002.0129_R_0.pdf",
+    "size": 197513,
+    "mtime": 1795422148.3751864,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0129_R_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0129_R_0.pdf",
+      "retrieved_at": "2026-12-01T17:38:10Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0129_R_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06002.0129_R",
+      "CTJH.221.06002.0130_R",
+      "CTJH.221.06002.0129_R_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0129_R_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0129_R_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 197513,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      " à:ü›Ú=G¡˘•\u0012ê7]r",
+      {
+        "hex": "0884e5b48bdba449b8ada3c2c5b87058",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151112123336+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151112123336+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/11/2015",
+      "/iCourts.Stamper.Time": "12:34 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T01:33:36",
+      "xmp_modify_date": "2015-11-12T01:33:36",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-12T01:33:36",
+      "xmpmm_document_id": "uuid:bad5bfb3-3270-4b91-bcff-dcdcbb6aa50a",
+      "xmpmm_instance_id": "uuid:d02f5d88-5c67-4161-bc95-76d25cae0d99",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1739,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 857.0,
+            "width": 615.0,
+            "height": 870.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 857.0,
+            "width": 615.0,
+            "height": 870.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 326,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 599.56,
+            "top": 859.24,
+            "width": 612.56,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 599.56,
+            "top": 859.24,
+            "width": 612.56,
+            "height": 872.24
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c4098a552b05612cfa750c85411739481ff6726f5065e4abb80d06f3a264dda9",
+    "text_chars": 2066,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cca3497b0bc32561e19208121a1d57a5fc4a01fe6d32f59a9916469f038f6fb8.v001.txt",
+    "text": "Reverend R.D. Pickering \nC - Mrs Muriel Arnott \nDear Father Pickering, \n.;f, :~:~~ r~ \nMelbourne Vic 3002 \n4th January 1994 \nI have received from several sources allegations of serious \nsexual misconduct by you. Such misconduct is criminal behaviour \nin the State of Victoria. \nRegretfully, I have decided that for the good of the Church \nit is best that you do not function as a priest . at any time \nwithin the Archdiocese of Melbourne, unless and until such \nallegations are satisfactorily dismissed. \nSpecifically, your faculty to preach within the Archdiocese \nof Melbourne is removed (can. 764), as is your faculty to hear \nconfessions (can. 97 4 § 1). Moreover, should you hold an habitual \nfaculty from any other local ordinary to hear confessions, you \nmay not exercise that faculty within the Archdiocese of Melbourne \n(can. 967 §2). Within this Archdiocese, you may celebrate Mass \nonly privately in circumstances which could not lead anyone to \nconclude that you have the faculties of the Archdiocese of \nMelbourne; . and you may not administer the other sacraments, give \nspiritual direction, or teach or lecture in any of the sacred \nsciences. Your delegation to assist at marriages within the \nArchdiocese of Melbourne is withdrawn (can. 1111), and I have \ndirected that the Registrar of Marriages be notified that you \nare no longer presented by the Archbishop of Melbourne as a \ncelebrant of marriages. \nConsequently, you are to advise any clergy of this \nArchdiocese who may request supply assistance that you are not \navailable for any priestly ministry. \nI trust that you will accept this decision, and so avoid the \npublicity • associated with an enquiry to impose the censure of \n••• '?,/ •• \n1 \nCTJH.221.06002.0129_R\n•• 2 \n• \nRev. R.D. Pickering 4th January 1994 \nsuspension. Should you ignore any of my requirements, I shall \nhave no alternative than to commence the process to impose the \ncensure of suspension. \nWith cordial greetings and every good wish, I remain \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nCTJH.221.06002.0130_R",
+    "text_excerpt": "Reverend R.D. Pickering \nC - Mrs Muriel Arnott \nDear Father Pickering, \n.;f, :~:~~ r~ \nMelbourne Vic 3002 \n4th January 1994 \nI have received from several sources allegations of serious \nsexual misconduct by you. Such misconduct is criminal behaviour \nin the State of Victoria. \nRegretfully, I have decided that for the good of the Church \nit is best that you do not function as a priest . at any time \nwithin the Archdiocese of Melbourne, unless and until such \nallegations are satisfactorily dismissed. \nSpecifically, your faculty to preach within the Archdiocese \nof Melbourne is removed (can. 764), as is your faculty to hear \nconfessions (can. 97 4 § 1). Moreover, should you hold an habitual \nfaculty from any other local ordinary to hear confessions, you \nmay not exercise that faculty within the Archdiocese of Melbourne \n(can. 967 §2). Within this Archdiocese, you may celebrate Mass \nonly privately in circumstances which could not lead anyone to \nconclude that you have the faculties of the Archdiocese of \nMelbourne; . and you may not administer the other sacraments, give \nspiritual direction, or teach or lecture in any of the sacred \nsciences. Your delegation to assist at marriages within the \nArchdiocese of Melbourne is withdrawn (can. 1111), and I have \ndirected that the Registrar of Marriages be notified that you \nare no longer presented by the Archbishop of Melbourne as a \ncelebrant of marriages. \nConsequently, you are to advise any clergy of this \nArchdiocese who may request supply assistance that you are not \navailable for any priestly ministry. \nI trust that you will accept this decision, and so avoid the \npublicity • associated with an enquiry to impose the censure of \n••• '?,/ •• \n1 \nCTJH.221.06002.0129_R\n•• 2 \n• \nRev. R.D. Pickering 4th January 1994 \nsuspension. Should you ignore any of my requirements, I shall \nhave no alternative than to commence the process to impose the \ncensure of suspension. \nWith cordial greetings and every good wish, I remain \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nCTJH.221.06002.0130_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06002.0129_R",
+        "CTJH.221.06002.0130_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06002.0129_R",
+        "CTJH.221.06002.0130_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Reverend R.D. Pickering C - Mrs Muriel Arnott"
+    ]
+  },
+  "analysis_fingerprint": "e3747af7302c96f63661c02cfb2cc1db8a0751203b799780845b6bfada795ab0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cca3497b0bc32561e19208121a1d57a5fc4a01fe6d32f59a9916469f038f6fb8.v001.json"
+}

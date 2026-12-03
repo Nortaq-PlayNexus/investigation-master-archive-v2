@@ -1,0 +1,277 @@
+{
+  "created_utc": "2026-12-03T00:00:00Z",
+  "method": "PyMuPDF-rendered 200 DPI PNGs already preserved in this phase; raw RGB diagnostics. Thresholds are diagnostic only, not authenticity scores.",
+  "primary_latest": {
+    "filename": "EFTA00129247_latest_download_unredacted_candidate.pdf",
+    "relative_path": "01_PRIMARY_SOURCES/EFTA00129247_latest_download_unredacted_candidate.pdf",
+    "bytes": 1482587,
+    "sha256": "10e2350929a9ce5a9541da48b75dc3259419dd0fc42f94e38da412b9d16c5707",
+    "page_count": 6,
+    "page_rects_pt": [
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ]
+    ],
+    "rotations": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "metadata": {
+      "format": "PDF 1.5",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "comparison_duplicate": {
+    "filename": "EFTA00129253_1.pdf",
+    "relative_path": "01_PRIMARY_SOURCES/EFTA00129253_1.pdf",
+    "bytes": 1319089,
+    "sha256": "37051c2e9c7cf22ec32e33f7fac21437a4d2dfd99facd7b5a8715b8f03b58cb6",
+    "page_count": 6,
+    "page_rects_pt": [
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        810.0
+      ]
+    ],
+    "rotations": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "metadata": {
+      "format": "PDF 1.5",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "page_comparison": [
+    {
+      "page": 1,
+      "a_footer": "EFTA00129247",
+      "b_footer": "EFTA00129253",
+      "a_png": "38e84e559cf4a2f0529747b601b3aafd6134f866ad2ae93a276a625db292701b",
+      "b_png": "390724776ca156ad5db2be3549cd0ad4123225d919a9ca33c818e05471d10b79",
+      "same_render_hash": false,
+      "image_px": [
+        1700,
+        2250
+      ],
+      "mean_abs_pixel_diff": 11.685449600219727,
+      "changed_pixels_threshold_10": 208585,
+      "diff_bbox_threshold_10": [
+        113,
+        290,
+        1679,
+        2231,
+        208585
+      ],
+      "ecc_affine": 0.799558212877951,
+      "correlation_nonwhite_excluding_footer_and_large_differences": 0.999783466619252
+    },
+    {
+      "page": 2,
+      "a_footer": "EFTA00129248",
+      "b_footer": "EFTA00129254",
+      "a_png": "13187f876d0aa9b19b9362636edbdf39484dd7bacc209241da9e3ab7e62139f7",
+      "b_png": "408639169263b52a4e469137cf4d14cecd63cbc66a6b00a7fdeae626d930f62a",
+      "same_render_hash": false,
+      "image_px": [
+        1700,
+        2250
+      ],
+      "mean_abs_pixel_diff": 0.025655947625637054,
+      "changed_pixels_threshold_10": 590,
+      "diff_bbox_threshold_10": [
+        1644,
+        2206,
+        1679,
+        2231,
+        590
+      ],
+      "ecc_affine": 0.9993668622730844,
+      "correlation_nonwhite_excluding_footer_and_large_differences": 0.9999999999999998
+    },
+    {
+      "page": 3,
+      "a_footer": "EFTA00129249",
+      "b_footer": "EFTA00129255",
+      "a_png": "7fd5876a4a382e75e0faad7e9f9257c860ace568a52d428924cfcc98a92f13b2",
+      "b_png": "b95c29296d30554e34c897c64fe787e9df63aee4c96c585668e6bc6907ae0699",
+      "same_render_hash": false,
+      "image_px": [
+        1700,
+        2250
+      ],
+      "mean_abs_pixel_diff": 0.020418301224708557,
+      "changed_pixels_threshold_10": 510,
+      "diff_bbox_threshold_10": [
+        1644,
+        2206,
+        1679,
+        2231,
+        510
+      ],
+      "ecc_affine": 0.9995607184226086,
+      "correlation_nonwhite_excluding_footer_and_large_differences": 1.0
+    },
+    {
+      "page": 4,
+      "a_footer": "EFTA00129250",
+      "b_footer": "EFTA00129256",
+      "a_png": "fd3f1ae4fc85fac1612a8ebd5f49fecd269a556707c31da53a4bfe3c37d40f53",
+      "b_png": "92c76fd80de88f5270756eb11bffbf98d4e83b0d9e88d13b1f14d14c71869283",
+      "same_render_hash": false,
+      "image_px": [
+        1700,
+        2250
+      ],
+      "mean_abs_pixel_diff": 1.8068841695785522,
+      "changed_pixels_threshold_10": 30775,
+      "diff_bbox_threshold_10": [
+        1025,
+        1971,
+        1679,
+        2231,
+        30775
+      ],
+      "ecc_affine": 0.9359864092872671,
+      "correlation_nonwhite_excluding_footer_and_large_differences": 0.9998831727131944
+    },
+    {
+      "page": 5,
+      "a_footer": "EFTA00129251",
+      "b_footer": "EFTA00129257",
+      "a_png": "e884b87e36f15adbbeaf3eb1d5a4ef57d79bc6eebcf94fd220ad9c671f3c38cd",
+      "b_png": "310a7365958d9421b6805fb45578ecba7a345ebc1abe5ae4ca7821771e4ef748",
+      "same_render_hash": false,
+      "image_px": [
+        1700,
+        2250
+      ],
+      "mean_abs_pixel_diff": 1.2460622787475586,
+      "changed_pixels_threshold_10": 20720,
+      "diff_bbox_threshold_10": [
+        433,
+        173,
+        1679,
+        2230,
+        20720
+      ],
+      "ecc_affine": 0.95227926070717,
+      "correlation_nonwhite_excluding_footer_and_large_differences": 0.9999155348133184
+    },
+    {
+      "page": 6,
+      "a_footer": "EFTA00129252",
+      "b_footer": "EFTA00129258",
+      "a_png": "4866acad9c4ca418699fddc9513aa7987e808668277d174de654e6951f921db9",
+      "b_png": "aa4ab18833d8aa24eb069ace8e109abfaa2c945503fd0c2a4f8a2317959b8bed",
+      "same_render_hash": false,
+      "image_px": [
+        1700,
+        2250
+      ],
+      "mean_abs_pixel_diff": 9.965434074401855,
+      "changed_pixels_threshold_10": 170261,
+      "diff_bbox_threshold_10": [
+        567,
+        1394,
+        1679,
+        2231,
+        170261
+      ],
+      "ecc_affine": 0.45724366344855827,
+      "correlation_nonwhite_excluding_footer_and_large_differences": 0.9994154545008663
+    }
+  ],
+  "manual_determination": "SUBSTANTIVE DUPLICATE CONFIRMED PAGE-LEVEL; both files represent one submission; no independent corroboration."
+}

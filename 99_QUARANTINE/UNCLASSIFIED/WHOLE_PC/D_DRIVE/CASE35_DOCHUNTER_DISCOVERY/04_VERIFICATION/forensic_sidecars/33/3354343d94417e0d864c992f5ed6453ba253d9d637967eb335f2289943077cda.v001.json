@@ -1,0 +1,239 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796164607.5839884,
+  "sha256": "3354343d94417e0d864c992f5ed6453ba253d9d637967eb335f2289943077cda",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3037.004.0017_R.pdf",
+    "name": "VPOL.3037.004.0017_R.pdf",
+    "size": 323283,
+    "mtime": 1795426034.5584154,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0017_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3037.004.0017_R.pdf",
+      "retrieved_at": "2026-12-01T22:36:47Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0017_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VPOL.3037.004.0017_R",
+      "VPOL.3037.004.0018_R",
+      "VPOL.3037.004.0019_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0017_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3037.004.0017_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 323283,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Ñß¯Ełr\u0003OŠ7 úoÄÙO",
+      "4ŸMh¹ÚHG´ÁšÁúÀ\u0007‹"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184358+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184358+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:58",
+      "xmp_modify_date": "2015-11-11T07:43:58",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:58",
+      "xmpmm_document_id": "uuid:7f5831d7-8c7a-47d3-b366-d261284610fd",
+      "xmpmm_instance_id": "uuid:cac698d4-ca4f-45f4-bb5e-bf0ce2d93bff",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1271,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 165,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1368,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2f1138473b2f3716f1a5817529934ee6003aa76eb62256f480578c6d882abc21",
+    "text_chars": 2806,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\33\\3354343d94417e0d864c992f5ed6453ba253d9d637967eb335f2289943077cda.v001.txt",
+    "text": "File No: \nCOMMENTS: \n111) \n\\• 1'>. \n!,I,-\n! '·'! \n\\, \" .~. \n1·v \n-~ ! \n-/\\·\" \nTick 11pproprl11te box \nAssistant Commissioner \nOPERATIONS \n_i_/_/~19 :''J \nTel: 320 3620 Fax: 329 1900 \n/) \nRefer Folio: \n> \n'!~ 'i -, ;\"\" ,) -\"''·,;- ~~' ''. t,/,-) \\ \n/'o) •,\" \"-,.,' \n> \n\\ .. ,'\\ \n,,· ·' \"·' •' ,, _ ___...-\n-;~ ,, . c' \n'\\. 1~j 1' \\ ,,.:1 \"\\ / : :· \n~,/ ;I,-- '\\,.. -\n,'4 .,~ /..,, ~.'(.!{ I\"\"/ 1;,;,.\"\" \n,·, \n\"'_'.', ,,:::- ;1.,.-\nl \n·' •1\\ \n- .. '\" \n\" \nx/ \n7(-~:-~ .. :~/. ... :··---·---·--··----·-·-----··---··-·---· \n/ '~Assistant Commissioner (Operations) \nAllention l~r lnformationO Comments D Advice D Returnby __ , __ 119_· _ \nD D · Note and return D D Approved Note and retain 10 me please Circulate Other (see o· Comments) \nAssistant Commissioner \nOPERATIONS \nNllimlll \nlL!..!...l.!19 / \nTel: 320 3620 Fax: 329 1900 \nTo: \nFile No: \n1, \n' I I , \n//\\ \nCOMMENTS: \n! ·~ \n---~,-~ ---;- .. ,--\" \nRefer Folio: \n~ !/, _.,., ~-\n,// \n/ l.J \n\"\"'/ / ' '\"/'·';·····················------····--·························· \n/ 1 - 'Assistant Commissioner (Operations) \nTick 11pproprl11t~9x _ \nAttenlion GJ/ lnlormationO Comme~ts D Advice D Return by __ / __ /19 __ \nD D \nNoteandreturnD . D Approved Nole and retain to me please Cm;ulate Other(see D Comments) \nVPOL.3037.004.0017_R\nMEMO. \nVICTORIA POLICE b/12-/90 \nFrom ASSIST ANT COMMISSIONER (Crime} \nro ......................... ;$/Q. .......... ~!.~ ...... Q~~S \nREDACTED \nVPOL.3037.004.0018_R\nCopies \nto: \nTruth-Police-HSV.7. \nPrevious \ncopies \nto:Police;HSV.7. \nWell \nnothing \nhas \neventuated \nfrom \nthe \nprevious \nletter \nabout \nthe \nPriest \nSearson \nfrom \nDovetan \nwho \nis \nmolesting \nthe \nchildren \nin \nthe \nconfessional \namong \nother \nthinqs. \nWould \nseem \nthat \nyou \nwould \nsooner \nsweep \nit \nunder \nthe \ncarpet \nirrespective \nof \nwhat \nhappens \nto \nthe \nchildren \nnow \nor \nin \nthe \nfuture. \nWell \nperhaps \nit \nmay \nbe \nbetter \nto \nwait \nuntil \nsomething \nmore \ndrastic \nhappens. Wonder \nwhy \nyou \nhaven't \nmade \nsome \nform \nof \nenquirv \nlike \ntryinq \nto \nlocate \nthe \nPrincioal \n(Sleeman) \nwho \ntried,and \nhad \na \nbreak \ndo \nw n a s a \nre \ns u l t , b \ne \nl i \ne v e \nhe \ni s \ni \nn G i \npp \ns l a n d \ns o rn e \n111 \nh e r e \na \nn d s t i \n11 \non \nwork \ncare \nand \nattending\"shrinks\n11\n• \nThe \nPriest \nmust \nhave \nyou \nall \nbluffed \nor \nis \nit \nthat \nyou \ndon't \nwant \nto \nbring \nthe \nChurch \ndown. \nIt \nis \nthe \naction \nof \nan \nindividual, \nnot \nthe \nChurch. \nWill \nyou \nwait \nand \ndismiss \nthe \nclaim \nas \nfalse \nthis \ntime \nor \nput \nit \naside \nuntil \nsome \nparent \ngoes \nalong \nand \nshoots \nthe \nbastard. \nMake \nsome \nenquiries \nyou \nfools, \nask \na \nfew \nquestions \nof \nthe \nteachers \nwhy \nSleeman \nleft, \nask \nSleeman \nhimself, \nspeak \nto \nsome \nparents \nabout \nthe \nmatter. \nThere \nis \nmore \nthere \nthan \nwhat \nyou \nmav \nthink. \nVPOL.3037.004.0019_R",
+    "text_excerpt": "File No: \nCOMMENTS: \n111) \n\\• 1'>. \n!,I,-\n! '·'! \n\\, \" .~. \n1·v \n-~ ! \n-/\\·\" \nTick 11pproprl11te box \nAssistant Commissioner \nOPERATIONS \n_i_/_/~19 :''J \nTel: 320 3620 Fax: 329 1900 \n/) \nRefer Folio: \n> \n'!~ 'i -, ;\"\" ,) -\"''·,;- ~~' ''. t,/,-) \\ \n/'o) •,\" \"-,.,' \n> \n\\ .. ,'\\ \n,,· ·' \"·' •' ,, _ ___...-\n-;~ ,, . c' \n'\\. 1~j 1' \\ ,,.:1 \"\\ / : :· \n~,/ ;I,-- '\\,.. -\n,'4 .,~ /..,, ~.'(.!{ I\"\"/ 1;,;,.\"\" \n,·, \n\"'_'.', ,,:::- ;1.,.-\nl \n·' •1\\ \n- .. '\" \n\" \nx/ \n7(-~:-~ .. :~/. ... :··---·---·--··----·-·-----··---··-·---· \n/ '~Assistant Commissioner (Operations) \nAllention l~r lnformationO Comments D Advice D Returnby __ , __ 119_· _ \nD D · Note and return D D Approved Note and retain 10 me please Circulate Other (see o· Comments) \nAssistant Commissioner \nOPERATIONS \nNllimlll \nlL!..!...l.!19 / \nTel: 320 3620 Fax: 329 1900 \nTo: \nFile No: \n1, \n' I I , \n//\\ \nCOMMENTS: \n! ·~ \n---~,-~ ---;- .. ,--\" \nRefer Folio: \n~ !/, _.,., ~-\n,// \n/ l.J \n\"\"'/ / ' '\"/'·';·····················------····--·························· \n/ 1 - 'Assistant Commissioner (Operations) \nTick 11pproprl11t~9x _ \nAttenlion GJ/ lnlormationO Comme~ts D Advice D Return by __ / __ /19 __ \nD D \nNoteandreturnD . D Approved Nole and retain to me please Cm;ulate Other(see D Comments) \nVPOL.3037.004.0017_R\nMEMO. \nVICTORIA POLICE b/12-/90 \nFrom ASSIST ANT COMMISSIONER (Crime} \nro ......................... ;$/Q. .......... ~!.~ ...... Q~~S \nREDACTED \nVPOL.3037.004.0018_R\nCopies \nto: \nTruth-Police-HSV.7. \nPrevious \ncopies \nto:Police;HSV.7. \nWell \nnothing \nhas \neventuated \nfrom \nthe \nprevious \nletter \nabout \nthe \nPriest \nSearson \nfrom \nDovetan \nwho \nis \nmolesting \nthe \nchildren \nin \nthe \nconfessional \namong \nother \nthinqs. \nWould \nseem \nthat \nyou \nwould \nsooner \nsweep \nit \nunder \nthe \ncarpet \nirrespective \nof \nwhat \nhappens \nto \nthe \nchildren \nnow \nor \nin \nthe \nfuture. \nWell \nperhaps \nit \nmay \nbe \nbetter \nto \nwait \nuntil \nsomething \nmore \ndrastic \nhappens. Wonder \nwhy \nyou \nhaven't \nmade \nsome \nform \nof \nenquirv \nlike \ntryinq \nto \nlocate \nthe \nPrincioal \n(Sleeman) \nwho \ntried,and \nhad \na \nbreak \ndo \nw n a s a \nre \ns u l t , b \ne \nl i \ne v e \nhe \ni s \ni \nn G i \npp \ns l a n d \ns o rn e \n111 \nh e r e \na \nn d s t i \n11 \non \nwork \ncare \nand \nattending\"shrinks\n11\n• \nThe \nPriest \nmust \nhave \nyou \nall \nbluffed \nor \nis \nit \nthat \nyou \ndon't \nwant \nto \nbring \nthe \nChurch \ndown. \nIt \nis \nthe \naction \nof \nan \nindividual, \nnot \nthe \nChurch. \nWill \nyou \nwait \nand \ndismiss \nthe \nclaim \nas \nfalse \nthis \ntime \nor \nput \nit \naside \nuntil \nsome \nparent \ngoes \nalong \nand \nshoots \nthe \nbastard. \nMake \nsome \nenquiries \nyou \nfools, \nask \na \nfew \nquestions \nof \nthe \nteachers \nwhy \nSleeman \nleft, \nask \nSleeman \nhimself, \nspeak \nto \nsome \nparents \nabout \nthe \nmatter. \nThere \nis \nmore \nthere \nthan \nwhat \nyou \nmav \nthink. \nVPOL.3037.004.0019_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [
+        "VPOL.3037.004.0017_R",
+        "VPOL.3037.004.0018_R",
+        "VPOL.3037.004.0019_R"
+      ],
+      "archival_identifiers": [
+        "VPOL.3037.004.0017_R",
+        "VPOL.3037.004.0018_R",
+        "VPOL.3037.004.0019_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Victoria Police",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "the",
+        "you",
+        "to",
+        "is",
+        "it",
+        "of",
+        "some",
+        "or",
+        "and",
+        "File No:",
+        "COMMENTS:",
+        "Assistant Commissioner",
+        "OPERATIONS",
+        "Tel: 320 3620 Fax: 329 1900",
+        "Refer Folio:",
+        "Well",
+        "from",
+        "about",
+        "Priest",
+        "who",
+        "children",
+        "in",
+        "that",
+        "what",
+        "wait",
+        "until",
+        "more",
+        "why",
+        "11",
+        "ask"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "File No: COMMENTS:"
+    ]
+  },
+  "analysis_fingerprint": "ef6c04122dcd86ee512612b26563381a00407c099680a8ad94b3312c23949ca5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\33\\3354343d94417e0d864c992f5ed6453ba253d9d637967eb335f2289943077cda.v001.json"
+}

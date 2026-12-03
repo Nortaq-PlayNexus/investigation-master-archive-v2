@@ -1,0 +1,348 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161947.42697,
+  "sha256": "86286df78e8d2c5497a02cb0c48166a8a098249dae61721c0425d8706f38474a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0779.001.0001_R.pdf",
+    "name": "STAT.0779.001.0001_R.pdf",
+    "size": 1891419,
+    "mtime": 1795425163.140694,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0779.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0779.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:52:26Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0779.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "STAT.0779.001.0001_R",
+      "STAT.0779.001.0002_R",
+      "STAT.0779.001.0003_R",
+      "STAT.0779.001.0004_R",
+      "STAT.0779.001.0005_R",
+      "STAT.0779.001.0006_R",
+      "STAT.0779.001.0007_R",
+      "STAT.0779.001.0008_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 1891419,
+    "encrypted": false,
+    "page_count": 8,
+    "pages_examined": 8,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u000fx\u0013'#î¨\u0017ýê\";–˝6i",
+      "¾l²26FÞC¶Æt†¥−ùˆ"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151127085019+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151127085843+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "STAT.0779.001.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "27/11/2015",
+      "/iCourts.Stamper.Time": "8:52 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "STAT.0779.001.0001.riv"
+      },
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-26T21:50:19",
+      "xmp_modify_date": "2015-11-26T21:58:43",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-26T21:58:43",
+      "xmpmm_document_id": "uuid:de2601b2-40e4-4d10-acef-b626115fbddd",
+      "xmpmm_instance_id": "uuid:24866de6-031f-4bd2-a4b5-3ca0f26038fa",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 16,
+      "text_pages": 8,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1423,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.16,
+            "top": 855.4,
+            "width": 622.16,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.16,
+            "top": 855.4,
+            "width": 622.16,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2062,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2231,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2113,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2069,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 2140,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1903,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1423,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2273a963f3a3934ee4aeb1f6a9fe987a80b4e645cd9ec9ba2ef2632171edbd6b",
+    "text_chars": 15371,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\86\\86286df78e8d2c5497a02cb0c48166a8a098249dae61721c0425d8706f38474a.v001.txt",
+    "text": "\\lame \n!\\ddress \nJccupation \n)ate \nStatement \niBTO \nKnown to the Royal Commission \nREDACTED \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \nL. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n!. My full name is ~I B_T0 _____ __..I· I am 51 years old. \nl. I was born in Mortlake, Victoria and I am the oldest of four children. I have two younger \nbrothers and a younger sister. As a child my family moved around, first to Melbourne, \nthen to Adelaide, because of my father's employment. Growing up, mum was quite sick \nwith a variety of different ailments, and while she was not debilitated, looking back I think \nit did affect the amount of time she was able to give to her children. \nL My mum was a Catholic growing up, and my dad converted to Catholicism when they got \nmarried. My family attended church regularly, usually every Sunday. My parents were \ndevoted Catholics and I was raised to believe that the Parish Priest was nexl to God, and \ntherefore was to be respected. \n'· In about 1974, when I was ten years old, my parents moved back to Victoria from \nAdelaide. My parents, brothers and sisters were living with r;ny Aunty and Uncle in Airport \nREDACTED \nignatu I Witness: .. \nSTAT.0779.001.0001_R\nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \n>tatement oflBTO J continued Page 2 of 8 \nWest, in Melbourne, but there was not enough room for me, so lived with my \ngrandparents in Mortlake for about six months. \n>. My parents bought a house in Gladstone Park, in Melbourne, and I moved back with my \nfamily into that house in 1974. I attended St Christopher's Catholic Primary School in \nAirport West. I was in Grade 6. \n7. I started high school in 1975. At first, I missed out on the Catholic High School, Therry \nCollege, mainly because mum was sick and unable to complete my enrolment in time. As \na resu lt, I went to Gladstone Park High School for Years 7 and 8. \n3. My family attended the Good Shepherd Catholic Church in Gladstone Park ('Gladstone \nPark Parish'). The Parish Priest at the time was Father Bill Baker (Father Baker). I also \nremember that Father Phil O'Donnell (Father O'Donnell) came to the Gladstone Park \nParish as the Assistant Priest, although I don't recall when he arrived at the parish. \n>. I recall on the same grounds as the church was a school, a hall, and a presbytery. I think \nFather Baker and Father O'Donnell both lived in the presbytery. My family lived about 400 \nmetres from the church so it was only a short walk away. \nLO. I remember when I first met Father Baker. I found him to be very engaging. He took the \ntime to listen to me and gave me attention that I felt I was not getting at home. I had only \nrecently moved to Gladstone Park and didn't really know many people. I felt special \naround him and found Father Baker and the church a bit of a refuge. I also recall that I \nthought Father O'Donnell to be a wonderful man who was genuinely interested in and \ncared for me. I still respect Father O'Donnell and consider him a friend . \n. 1. When I started high school, I also started serving at weekend masses as an altar boy. I \nwould have been either 11 or 12 years old. I don't remember there being any special \nREDACTED REDACTED \nignatur Witness: ......... . \nSTAT.0779.001.0002_R\n3 \nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \n>tatement of BTO __ jcontinued Page 3 of 8 \ntraining or induction, I just recall thinking that I would enjoy the prestige and responsibility \nthat came with the role. I was particularly excited about ringing the bell as an altar boy. \n,2. Over time, but still when I was 12 years old, Father Baker began asking me to help with \nother duties around the church such as counting the offering money after mass. I rea lly \nenjoyed the additional responsibility. I was also able to serve as an altar boy at special \noccasions such as baptisms and weddings, where I got paid for the duties. I began to spend \nmore and more time at the church, and with Father Baker. \nt3. As the Parish Priest, Father Baker was regularly invited to our house for dinner, often once \na week, or sometimes more often. He became almost a member of the family and \nattended family occasions as well. \nA. About 1976, when I was still 12 years old, Father Baker invited me to go to his parents' \nhouse in Maryborough for the first time. I don't remember how this came about, and I \ndon't recall if it was on a weekend or school holidays. I can still remember the house and \nthe backyard. Ills parents were at home - I remember his father being a short, rotund \nman who was a retired doctor. I also remember thinking from the way they spoke and \nacted that Father Baker's parents were very proud of him, and almost idolised him . \n. 5. I went with Father Baker to his parents' house in Maryborough on many occasions over \nabout a two year period, both on weekends and during school holidays. I don't remember \nhow often. I think it would have been at least ten to 20 times. Probably on either the first \nor second visit to Maryborough, Father Baker sexually abused me. I recall the first time \nFather Baker abused me. His parents had gone to bed and Father Baker and I were up \nplaying cards. When we finished and were going to bed, we went to Father Baker's room. \nI recall there were two single beds in the room and I went to one bed and Father Baker \nBa er then called me over to his bed. I don't know why I went \nl~EDACTED \nignature Witness: ...... \n- ------\nSTAT.0779.001.0003_R\n>tatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \nitatement otfO ] continued Page 4 of 8 \nover and didn't say 'no'. I got into Father Baker's bed and he was kissing me on the tips, \nand touching me all over, including my genitals. I don't remember what happened after \nthat, and I don't want to remember. I feel like it was my fault and remembering the details \nwill just make me feel guiltier than I already do . \n. 6. After t he first time, Father Baker sexually abused me on most occasions I went with him \nto Maryborough. We always drove to Maryborough in a car, and Father Baker would often \nmake me sit on his lap while he drove and he would fondle my genitals . \n. 7. There were some occasions whPn I was lucky enough to go to bed early before Father \nBaker. If I pretended to be asleep when he came into the room, he left me alone . \n. 8. I recall that I also went with Father Baker for a visit to Torquay, where I think we stayed \nin a vacant house that belonged to the family of another priest. On another occasion, I \nwent with Father Baker for a trip to Mildura where we stayed in a motel. I was sexually \nabused by Father Baker on both of these trips . \n. 9. When I went on trips with Father Baker, I was the only boy that went. I remember thinking \nthat I was special because he had picked me over the other altar boys. I do not know if he \ntook other boys on similar trips. \n~ O. I continued to serve as an altar boy, and continued to attend the presbytery and church \non other occasions and help Father Baker with various chores. When I was at the church \nor presbytery, Father Baker would kiss me or hold my hand but nothing more. \n:1. Either late 1977 or early 1978, when I was 13or 14 years old, Father Baker wanted to take \nme away somewhere for a weekend. I couldn't put up with the abuse anymore and I went \nto mum and said to her, 'I am not going'. Mum asked me why, but all I could tell her was \nthat I didn't want to go. Mum continued to press me and eventually I said, 'I don't want \nhim tot , : REDACTED \nREDACTED \nignature:. Witness: .. \nSTAT.0779.001.0004_R\nStatement In the matter of Case Study 35: Catholi c Archdiocese of Melbourne \nStatement of BTO continued Page 5 of 8 \n22. I did not want to tell my dad because he was a man's man, a tough man, and I was too \nashamed and embarrassed to tell him. However, after I disclosed to mum, she of course \ntold dad. Dad was good about it and he didn't react negatively or blame me at all. \n23. I can no longer remember t he details of what happened next. I remember Father \nO'Donnell became involved, and I disclosed some of the abuse to him. I cannot remember \nwhat I told him, but I remember being very distressed and being in tears. I also remember \nthat Bryan Cosgriff, a family friend, and another person whose name I can't remember, \nwere also Involved somehow. \n24. I remember my mum, dad, Mr Cosgriff, and the other person told me that the abuse would \nnot happen anymore. I don't recall exactly when this was, but I specifically remember that \nmum, dad and Mr Cosgriff all asked me questions at different t imes. I am not sure if \nanyone spoke with Father Baker about the abuse. I don't know if dad did anything, but I \nimagine if he confronted Father Baker, he would have belted him. \n25. I was also either told at the time, or I overheard a conversation, that someone, or more \nthrin one person, met with Arch bishop Little. To me at t he time, Archbishop Little seemed \nalmost equal to God. Archbishop Little conducted the ceremony when I was confirmed so \nI felt a connection to him. I remember that shortly after I heard about the approach to \nArchbishop Little, Father Baker was moved out of Gladstone Park Parish. I was never \nabused gain and I also stopped serving as an altar boy. \n26. The abuse was nol spoken about again in my family. I don't remember there ever being \ntalk of reporting the abuse to police. \nl7. In 1977 and 1978, I completed Years 9 and 10 atTherry College. I then went to Assumption \nCollege Boarding School in Kilmore. I struggled to concentrate at school. I just wanted to \nREDACTED REDACTED \n;;gnat ~ Witness: ..... \nSTAT.0779.001.0005_R\nStatement In t he matter of Case Study 35: Catholic Archdiocese of Melbourne \nStatement ofiBTO ~ontinued • Page 6 of 8 \nbe one of the boys, to play football, be normal, and feel like I fit in. The abuse definitely \naffected my education and continues to affect me today. \n28. I try not to listen to the news if it concerns child sexual abuse. I do not want to relive the \nabuse t hat I suffered. About 1997, I disclosed the abuse to my wife. We were talking about \nhaving children and I felt I needed to tell her about the abuse that I suffered and that it \nhad made me hesitant about having children. Before this I never discussed it with anyone. \n29. About 1998 or 1999, I was contacted by Victoria Police. I can't remember now if they \ntelephoned me or came to my housP, but I was completely shocked. I don't know how \nthey got my name, but they asked me if I had been abused by Father Baker. They said \nother victims had come forward and there was a criminal investigation of Father Baker. I \nwas asked by the police if I would be prepared to be part of the prosecution. I discussed \nit with my wife and we thought it might be a good opportunity to heal. \n30. In 1998 or 1999, shortly after the police contacted me, some police officers visited my \nhouse in Perth. I provided a statement to police and was prepared to give evidence. \nInitially, Father Baker pleaded not guilty, but on the day of the trial, he changed his plea \nto guilty. I was relieved I did not have to stand up and tell of my abuse, but I also now \nregret not having the opportunily to be heard. I do not know what sentence Father Baker \nreceived but I believe he was sent to prison. \nn. I found the process to be very distressing and not at all healing. I had to go through the \nprocess of giving statements and preparing for court which re-traumatised me, ultimately \nfor no purpose. If Father Baker was going to plead guilty he should have done so early on \nto save me and the other victims the trauma of reliving the abuse. \n32. The police did tell me that the Catholic Church were attempting to make things better for \n)ignatu Witness: .. \nSTAT.0779.001.0006_R\n\nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \nitatement ofBTO __,continued Page 7 of 8 \nprocess, I had to go to sessions with psychologists and psychiatrists. I recall that a report \nwas prepared in relation to my current state of health, and assessing that I had, in fact, \nbeen the victim of sexual abuse. \n13. I met with Peter O'Callaghan (Mr O'Callaghan) and a hearing was arranged. I don't recall \nwhen t he hearing took place, but it was in a hearing room somewhere In East Melbou rne. \nJames Cosgriff, the son of Brian Cosgriff, was my legal representative. I recall \nMr O'Callaghan was at the hearing, and some other people but I don't know who they \nwere. Sometime after the hearing I was offered $35,000 in compensation. I discussed the \noffer with my lawyer. He gave me some options but inferred that if I didn't take the offer \nthe church would fight hard against any legal action I took. I decided to accept the \ncompensation. I was also required to sign a Deed of Release. \n4. The money certainly helped my wife and I at the time, but it just made me feel dirty, like \nI was a prostitute and being bought off. It felt like hush money. \n5. I was also offered counselling, but it was arranged through Carelink, part of the Catholic \nChurch, and I was required to use only services that Carelink authorised. I used the \nservices for a period of time, but they didn't really help. When I did find someone that \ncould help, Carelink told me I couldn't use them because it was outside their parameters. \n6. I was visiled for a while by Ms Sharkey from Carelink who provided some counselling. I \nthought it was meant Lo be ongoing, but it stopped after a period. I would also send \nreceipts for medication which would be reimbursed by Carelink, but the last time I did \nthat they didn't reimburse me - they just didn't respond. \n7. \nignature:. \nSTAT.0779.001.0007_R\nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \n;tatement of IBTO fontinu_ed • Page 8 of 8 \n18. I suffer very much from a lack of self-confidence. I am always questioning my ability to \nperform, whether it be at work or in my home life. For many years I did not want to have \nchildren because I worried about my ability to be a good parent. Now that I have teenage \nchildren, I am finding it very difficult to give them the freedom to become young adults. I \nworry about them and I am over-protective towards them. \n19. I still struggle to accept that I was preyed upon as a child and that it wasn't my fault. I \ncan't understand why I didn't say something earlier. I continue to have massive self-doubt \nand I find it very difficult to trust people unless earned over a long period of time . \n. Q. I constantly struggle with the effects of my abuse. I am not currently receiving counselling, \nbut use medication when I need to. My wife is very supportive and tells me when I need \nto take my medication . \n. 1. While I still have great difficulty in talking about my abuse, I have decided to tell my story. \nIf I can stop one other child from being abused, then it is worth it. \nigned: \niate: !Cf/11 I 201 :5 .................... / .. : ........................................ . \nREDACTED \nVitness: \n...... ..! .. c:J.:~ . ..!.!..~ .... ~.!~ ......................... . \nSTAT.0779.001.0008_R\n",
+    "text_excerpt": "\\lame \n!\\ddress \nJccupation \n)ate \nStatement \niBTO \nKnown to the Royal Commission \nREDACTED \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \nL. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n!. My full name is ~I B_T0 _____ __..I· I am 51 years old. \nl. I was born in Mortlake, Victoria and I am the oldest of four children. I have two younger \nbrothers and a younger sister. As a child my family moved around, first to Melbourne, \nthen to Adelaide, because of my father's employment. Growing up, mum was quite sick \nwith a variety of different ailments, and while she was not debilitated, looking back I think \nit did affect the amount of time she was able to give to her children. \nL My mum was a Catholic growing up, and my dad converted to Catholicism when they got \nmarried. My family attended church regularly, usually every Sunday. My parents were \ndevoted Catholics and I was raised to believe that the Parish Priest was nexl to God, and \ntherefore was to be respected. \n'· In about 1974, when I was ten years old, my parents moved back to Victoria from \nAdelaide. My parents, brothers and sisters were living with r;ny Aunty and Uncle in Airport \nREDACTED \nignatu I Witness: .. \nSTAT.0779.001.0001_R\nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \n>tatement oflBTO J continued Page 2 of 8 \nWest, in Melbourne, but there was not enough room for me, so lived with my \ngrandparents in Mortlake for about six months. \n>. My parents bought a house in Gladstone Park, in Melbourne, and I moved back with my \nfamily into that house in 1974. I attended St Christopher's Catholic Primary School in \nAirport West. I was in Grade 6. \n7. I started high school in 1975. At first, I missed out on the Catholic High School, Therry \nCollege, mainly because mum was sick and unable to complete my enrolment in time. As \na resu lt, I went to Gladstone Park High School for Years 7 and 8. \n3. My family attended the Good Shepherd Catholic Church in Gladstone Park ('Gladstone \nPark Parish'). The Parish Priest at the time was Father Bill Baker (Father Baker). I also \nremember that Father Phil O'Donnell (Father O'Donnell) came to the Gladstone Park \nParish as the Assistant Priest, although I don't recall when he arrived at the parish. \n>. I recall on the same grounds as the church was a school, a hall, and a presbytery. I think \nFather Baker and Father O'Donnell both lived in the presbytery. My family lived about 400 \nmetres from the church so it was only a short walk away. \nLO. I remember when I first met Father Baker. I found him to be very engaging. He took the \ntime to listen to me and gave me attention that I felt I was not getting at home. I had only \nrecently moved to Gladstone Park and didn't really know many people. I felt special \naround him and found Father Baker and the church a bit of a refuge. I also recall that I \nthought Father O'Donnell to be a wonderful man who was genuinely interested in and \ncared for me. I still respect Father O'Donnell and consider him a friend . \n. 1. When I started high school, I also started serving at weekend masses as an altar boy. I \nwould have been either 11 or 12 years old. I don't remember there being any special \nREDACTED REDACTED \nignatur Witness: ......... . \nSTAT.0779.001.0002_R\n3 \nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \n>tatement of BTO __ jcontinued Page 3 of 8 \ntraining or induction, I just recall thinking that I would enjoy the prestige and responsibility \nthat came with the role. I was particularly excited about ringing the bell as an altar boy. \n,2. Over time, but still when I was 12 years old, Father Baker began asking me to help with \nother duties around the church such as counting the offering money after mass. I rea lly \nenjoyed the additional responsibility. I was also able to serve as an altar boy at special \noccasions such as baptisms and weddings, where I got paid for the duties. I began to spend \nmore and more time at the church, and with Father Baker. \nt3. As the Parish Priest, Father Baker was regularly invited to our house for dinner, often once \na week, or sometimes more often. He became almost a member of the family and \nattended family occasions as well. \nA. About 1976, when I was still 12 years old, Father Baker invited me to go to his parents' \nhouse in Maryborough for the first time. I don't remember how this came about, and I \ndon't recall if it was on a weekend or school holidays. I can still remember the house and \nthe backyard. Ills parents were at home - I remember his father being a short, rotund \nman who was a retired doctor. I also remember thinking from the way they spoke and \nacted that Father Baker's parents were very proud of him, and almost idolised him . \n. 5. I went with Father Baker to his parents' house in Maryborough on many occasions over \nabout a two year period, both on weekends and during school holidays. I don't remember \nhow often. I think it would have been at least ten to 20 times. Probably on either the first \nor second visit to Maryborough, Father Baker sexually abused me. I recall the first time \nFather Baker abused me. His parents had gone to bed and Father Baker and I were up \nplaying cards. When we finished and were going to bed, we went to Father Baker's room. \nI recall there were two single beds in the room and I went to one bed and Father Baker \nBa er then called me over to his bed. I don't know why I went \nl~EDACTED \nignature Witness: ...... \n- ------\nSTAT.0779.001.0003_R\n>tatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \nitatement otfO ] continued Page 4 of 8 \nover and didn't say 'no'. I got into Father Baker's bed and he was kissing me on the tips, \nand touching me all over, including my genitals. I don't remember what happened after \nthat, and I don't want to remember. I feel like it was my fault and remembering the details \nwill just make me feel guiltier than I already do . \n. 6. After t he first time, Father Baker sexually abused me on most occasions I went with him \nto Maryborough. We always drove to Maryborough in a car, and Father Baker would often \nmake me sit on his lap while he drove and he would fondle my genitals . \n. 7. There were some occasions whPn I was lucky enough to go to bed early before Father \nBaker. If I pretended to be asleep when he came into the room, he left me alone . \n. 8. I recall that I also went with Father Baker for a visit to Torquay, where I think we stayed \nin a vacant house that belonged to the family of another priest. On another occasion, I \nwent with Father Baker for a trip to Mildura where we stayed in a motel. I was sexually \nabused by Father Baker on both of these trips . \n. 9. When I went on trips with Father Baker, I was the only boy that went. I remember thinking \nthat I was special because he had picked me over the other altar boys. I do not know if he \ntook other boys on similar trips. \n~ O. I continued to serve as an altar boy, and continued to attend the presbytery and church \non other occasions and help Father Baker with various chores. When I was at the church \nor presbytery, Father Baker would kiss me or hold my hand but nothing more. \n:1. Either late 1977 or early 1978, when I was 13or 14 years old, Father Baker wanted to take \nme away somewhere for a weekend. I couldn't put up with the abuse anymore and I went \nto mum and said to her, 'I am not going'. Mum asked me why, but all I could tell her was \nthat I didn't want to go. Mum continued to press me and eventually I said, 'I don't want \nhim tot , : REDACTED \nREDACTED \nignature:. Witness: .. \nSTAT.0779.001.0004_R\nStatement In the matter of Case Study 35: Catholi c Archdiocese of Melbourne \nStatement of BTO continued Page 5 of 8 \n22. I did not want to tell my dad because he was a man's man, a tough man, and I was too \nashamed and embarrassed to tell him. However, after I disclosed to mum, she of course \ntold dad. Dad was good about it and he didn't react negatively or blame me at all. \n23. I can no longer remember t he details of what happened next. I remember Father \nO'Donnell became involved, and I disclosed some of the abuse to him. I cannot remember \nwhat I told him, but I remember being very distressed and being in tears. I also remember \nthat Bryan Cosgriff, a family friend, and another person whose name I can't remember, \nwere also Involved somehow. \n24. I remember my mum, dad, Mr Cosgriff, and the other person told me that the abuse would \nnot happen anymore. I don't recall exactly when this was, but I specifically remember that \nmum, dad and Mr Cosgriff all asked me questions at different t imes. I am not sure if \nanyone spoke with Father Baker about the abuse. I don't know if dad did anything, but I \nimagine if he confronted Father Baker, he would have belted him. \n25. I was also either told at the time, or I overheard a conversation, that someone, or more \nthrin one person, met with Arch bishop Little. To me at t he time, Archbishop Little seemed \nalmost equal to God. Archbishop Little conducted the ceremony when I was confirmed so \nI felt a connection to him. I remember that shortly after I heard about the approach to \nArchbishop Little, Father Baker was moved out of Gladstone Park Parish. I was never \nabused gain and I also stopped serving as an altar boy. \n26. The abuse was nol spoken about again in my family. I don't remember there ever being \ntalk of reporting the abuse to police. \nl7. In 1977 and 1978, I completed Years 9 and 10 atTherry College. I then went to Assumption \nCollege Boarding School in Kilmore. I struggled to concentrate at school. I just wanted to \nREDACTED REDACTED \n;;gnat ~ Witness: ..... \nSTAT.0779.001.0005_R\nStatement In t he matter of Case Study 35: Catholic Archdiocese of Melbourne \nStatement ofiBTO ~ontinued • Page 6 of 8 \nbe one of the boys, to play football, be normal, and feel like I fit in. The abuse definitely \naffected my education and continues to affect me today. \n28. I try not to listen to the news if it concerns child sexual abuse. I do not want to relive the \nabuse t hat I suffered. About 1997, I disclosed the abuse to my wife. We were talking about \nhaving children and I felt I needed to tell her about the abuse that I suffered and that it \nhad made me hesitant about having children. Before this I never discussed it with anyone. \n29. About 1998 or 1999, I was contacted by Victoria Police. I can't remember now if they \ntelephoned me or came to my housP, but I was completely shocked. I don't know how \nthey got my name, but they asked me if I had been abused by Father Baker. They said \nother victims had come forward and there was a criminal investigation of Father Baker. I \nwas asked by the police if I would be prepared to be part of the prosecution. I discussed \nit with my wife and we thought it might be a good opportunity to heal. \n30. In 1998 or 1999, shortly after the police contacted me, some police officers visited my \nhouse in Perth. I provided a statement to police and was prepared to give evidence. \nInitially, Father Baker pleaded not guilty, but on the day of the trial, he changed his plea \nto guilty. I was relieved I did not have to stand up and tell of my abuse, but I also now \nregret not having the opportunily to be heard. I do not know what sentence Father Baker \nreceived but I believe he was sent to prison. \nn. I found the process to be very distressing and not at all healing. I had to go through the \nprocess of giving statements and preparing for court which re-traumatised me, ultimately \nfor no purpose. If Father Baker was going to plead guilty he should have done so early on \nto save me and the other victims the trauma of reliving the abuse. \n32. The police did tell me that the Catholic Church were attempting to make things better for \n)ignatu Witness: .. \nSTAT.0779.001.0006_R\n\nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \nitatement ofBTO __,continued Page 7 of 8 \nprocess, I had to go to sessions with psychologists and psychiatrists. I recall that a report \nwas prepared in relation to my current state of health, and assessing that I had, in fact, \nbeen the victim of sexual abuse. \n13. I met with Peter O'Callaghan (Mr O'Callaghan) and a hearing was arranged. I don't recall \nwhen t he hearing took place, but it was in a hearing room somewhere In East Melbou rne. \nJames Cosgriff, the son of Brian Cosgriff, was my legal representative. I recall \nMr O'Callaghan was at the hearing, and some other people but I don't know who they \nwere. Sometime after the hearing I was offered $35,000 in compensation. I discussed the \noffer with my lawyer. He gave me some options but inferred that if I didn't take the offer \nthe church would fight hard against any legal action I took. I decided to accept the \ncompensation. I was also required to sign a Deed of Release. \n4. The money certainly helped my wife and I at the time, but it just made me feel dirty, like \nI was a prostitute and being bought off. It felt like hush money. \n5. I was also offered counselling, but it was arranged through Carelink, part of the Catholic \nChurch, and I was required to use only services that Carelink authorised. I used the \nservices for a period of time, but they didn't really help. When I did find someone that \ncould help, Carelink told me I couldn't use them because it was outside their parameters. \n6. I was visiled for a while by Ms Sharkey from Carelink who provided some counselling. I \nthought it was meant Lo be ongoing, but it stopped after a period. I would also send \nreceipts for medication which would be reimbursed by Carelink, but the last time I did \nthat they didn't reimburse me - they just didn't respond. \n7. \nignature:. \nSTAT.0779.001.0007_R\nitatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne \n;tatement of IBTO fontinu_ed • Page 8 of 8 \n18. I suffer very much from a lack of self-confidence. I am always questioning my ability to \nperform, whether it be at work or in my home life. For many years I did not want to have \nchildren because I worried about my ability to be a good parent. Now that I have teenage \nchildren, I am finding it very difficult to give them the freedom to become young adults. I \nworry about them and I am over-protective towards them. \n19. I still struggle to accept that I was preyed upon as a child and that it wasn't my fault. I \ncan't understand why I didn't say something earlier. I continue to have massive self-doubt \nand I find it very difficult to trust people unless earned over a long period of time . \n. Q. I constantly struggle with the effects of my abuse. I am not currently receiving counselling, \nbut use medication when I need to. My wife is very supportive and tells me when I need \nto take my medication . \n. 1. While I still have great difficulty in talking about my abuse, I have decided to tell my story. \nIf I can stop one other child from being abused, then it is worth it. \nigned: \niate: !Cf/11 I 201 :5 .................... / .. : ........................................ . \nREDACTED \nVitness: \n...... ..! .. c:J.:~ . ..!.!..~ .... ~.!~ ......................... . \nSTAT.0779.001.0008_R\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "STAT.0779.001.0001_R",
+        "STAT.0779.001.0002_R",
+        "STAT.0779.001.0003_R",
+        "STAT.0779.001.0004_R",
+        "STAT.0779.001.0005_R",
+        "STAT.0779.001.0006_R",
+        "STAT.0779.001.0007_R",
+        "STAT.0779.001.0008_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Victoria Police",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "REDACTED",
+        "itatement in the matter of Case Study 35: Catholic Archdiocese of Melbourne",
+        "REDACTED REDACTED"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<0F78132723EEA817FDEA223B851C3669><BE6CB2323646DE43B6C67481A58AF91A>"
+      ],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "STAT.0779.001.0001.riv",
+      "{'x-default': 'STAT.0779.001.0001.riv'}",
+      "\\lame !\\ddress"
+    ]
+  },
+  "analysis_fingerprint": "0a184a75f119fb63fcaa01e15293468c174d3aa29eaf6293b3776ab815645a93",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\86\\86286df78e8d2c5497a02cb0c48166a8a098249dae61721c0425d8706f38474a.v001.json"
+}

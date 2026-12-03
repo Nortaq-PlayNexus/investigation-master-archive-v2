@@ -1,0 +1,152 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145396.2724113,
+  "sha256": "b599c23be656969c0b285847d5fc0819127821cd62b7dc315574123a52b17291",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0176_R.pdf",
+    "name": "COM.0172.0001.0176_R.pdf",
+    "size": 334711,
+    "mtime": 1795421787.7869692,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0176_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0176_R.pdf",
+      "retrieved_at": "2026-12-01T17:16:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0176_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0176_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 334711,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "aae1aba33db0fe4f8dba9c9fca8ef272",
+        "truncated": false
+      },
+      "˘‹\u00015 \u0005ÏF¦sa−|žËy"
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151113105621+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151113105621+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "13/11/2015",
+      "/iCourts.Stamper.Time": "10:57 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T23:56:21",
+      "xmp_modify_date": "2015-11-12T23:56:21",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-12T23:56:21",
+      "xmpmm_document_id": "uuid:ad2008f1-9493-4c99-97a0-d10b113223ac",
+      "xmpmm_instance_id": "uuid:c3cbd17b-07a8-4d1c-bf87-79fc54ef92bf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 388,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "21c84c80545fdb17f492d046e5868e4195fad3556ed35ced9911411fb080521d",
+    "text_chars": 388,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b5\\b599c23be656969c0b285847d5fc0819127821cd62b7dc315574123a52b17291.v001.txt",
+    "text": "REDA \n12/1.0/86 \nWe . the u.ndersi,:ned Parishioners and Parents with children attending the \nHoly !/emily School Dove ton, respectfully ask £or the i mmediate removal \nof Father Searson who holds the position of_ Parish Priest. Our reasons \nfor doing so are varied but have resv.lted. in a complete lack of con.fidenc \nin this mans per.formance as a Parish P:ciest. \nCOM.0172.0001.0176_R",
+    "text_excerpt": "REDA \n12/1.0/86 \nWe . the u.ndersi,:ned Parishioners and Parents with children attending the \nHoly !/emily School Dove ton, respectfully ask £or the i mmediate removal \nof Father Searson who holds the position of_ Parish Priest. Our reasons \nfor doing so are varied but have resv.lted. in a complete lack of con.fidenc \nin this mans per.formance as a Parish P:ciest. \nCOM.0172.0001.0176_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0176_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "REDA 12/1.0/86"
+    ]
+  },
+  "analysis_fingerprint": "ded23a737105b3fe89c09f7629c5d2b35b6058f7e5cc60eff836d8cc11df83e7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b5\\b599c23be656969c0b285847d5fc0819127821cd62b7dc315574123a52b17291.v001.json"
+}

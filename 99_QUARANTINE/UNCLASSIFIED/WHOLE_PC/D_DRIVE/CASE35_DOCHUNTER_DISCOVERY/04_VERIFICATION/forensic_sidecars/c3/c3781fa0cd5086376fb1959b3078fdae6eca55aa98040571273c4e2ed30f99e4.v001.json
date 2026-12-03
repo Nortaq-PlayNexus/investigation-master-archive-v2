@@ -1,0 +1,209 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142981.5018985,
+  "sha256": "c3781fa0cd5086376fb1959b3078fdae6eca55aa98040571273c4e2ed30f99e4",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0325_R.pdf",
+    "name": "CCI.0247.00002.0325_R.pdf",
+    "size": 1044713,
+    "mtime": 1795421458.627139,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0325_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0325_R.pdf",
+      "retrieved_at": "2026-12-01T16:36:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0325_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0092",
+      "VIC.0026.0001 .0093",
+      "CCI.0247.00002.0325_R",
+      "VIC.0026.0001",
+      "CCI.0247.00002.0326_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1044713,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      " Le®qßBtÁ‚UﬁÓ`>Õ",
+      "tÒÄyßû²B’÷‡‰\\U*™"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151112154106+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151112154225+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CCI.0247.00002.0325.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/11/2015",
+      "/iCourts.Stamper.Time": "3:42 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CCI.0247.00002.0325.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T04:41:06",
+      "xmp_modify_date": "2015-11-12T04:42:25",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-12T04:42:25",
+      "xmpmm_document_id": "uuid:ab5c82f8-06f6-4885-8837-9f800336ff11",
+      "xmpmm_instance_id": "uuid:77495575-999a-453e-a926-8b56ffd8d942",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2394,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 719,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d904f85d8aa0b5992cfacc494f6aafaeeda5ba905e2d4d39ead105a4c8ba9236",
+    "text_chars": 3114,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c3\\c3781fa0cd5086376fb1959b3078fdae6eca55aa98040571273c4e2ed30f99e4.v001.txt",
+    "text": ".. \nOffice of the Archbishop \nAttention Mr Paul Gamble \nDunhill Madden Butler \nSolicitors & Notaries, \n575 Bourke Street, \nMELBOURNE. Vic. 3000. \nDear Mr Gamble, \nREVEREND R. PICKERING \nVIC.0026.0001.0092 \nSt. Patrtck's Cathectral. \nMelbourne. Vic .. 300 \nTelephone: 667 03 \n22 April, 199· \nI refer to your letter of 25th March, 1994. The \nEaster break and later more pressing problems have delayed my \nreply far longer than I would have desired. \nThe Archbishop has__rw~e..d....YQ.11~ kind advice that he will \nbe covered in this claim by[BTU j by the operation of the \nSpecial Issues Policy, and that you have moved to investigate \nthe claim against him. We have noted in particular that Fr \nPickering is being interviewed in England. \nYou have asked for a complete copy of Fr Pickering's \nfile to be forwarded to you so as to assist in preparing a \ndefence. The stance we have consistently taken is that claims \nlike that of IBTU ~ are against Fr Pickering and have no \nrelevance foh--ne-xichbishop unless there is clear evidence that \nthe Archbishop or the Archdiocese were ever implicated in the \nalleged offence. I do not see the relevance of any of the \ndocuments in our files on Fr Pickering which post date the end \nof the alleged relationship. \nOn instructions from His Grace I now forward to you \nthe entire file in our possession. You would understand that no \ncopy of documents and no information from the files is to be \ngiven to anyone without written consent from His Grace or the \nVicar General. \nIn fact, there are two files being sent to you. The \nsmaller RED file contains the most recent correspondence, and \nalso th·e papers which I have sorted out as being possibly \nsignificant. I draw your attention to the letter in that red \nfile of 12th February, 1988, in which Fr Pickering mentions an \naccusation of \"being surrounded by an aroma of homo-sexuality\". \nAmong the papers in the red file are documents \nbelonging to the period of Fr Pickering's ministry during the \nyears 1966-1975; they include the letter of 16th February, 1966, \nfrom th·e Vicar General (Mons. Leo Clarke} appointing Fr \nPickering as Chaplain to St Mary's (Boys} School, St Kilda. I \nhave noted that Maurice Blackburn's letter of 16/12/93 to \nBrother Noonan states that lBTU Jwas a student at CBC, St \nKilda, in 1966 and that the sexual assaults commenced in 1966 \n.•.. . • 21 \nCCI.0247.00002.0325_R\n• \nVIC.0026.0001 .0093 \nDunhill Madden Butler 22nd April, 1994 ctd, \nand continued unleWi 1925 Their letter of 23/12/93 \nLittle says that £TU !was sexually assaulted by \nwhilst their client was a parishioner of St Mary's \nKilda, between 1966 & 1975. \nSome dates which may be of interest:-\nborn 2nd July, 1929 \nordained priest 29th June, 1957 \nPage 2 \nto Archbishop \nPickering \nparish, St \nEssendon, assistant priest 9/5/58 to 28/1/66 \nEast St Kilda, assistant, 29/1/66 to 31/1/69 \nWarburton, P.P., 1/2/69 to 26/5/72 \nClayton, P.P., 27/5/72 to 20/1/78 \nGardenvale, P.P. 21/1/78 until 26/3/93 \nGardenvale, Administrator, 26/3/93 to \n31/5/93 \nYour~ly, \nReverend B.J.Fleming \nPERSONAL ASSISTANT \n) \n) \nCCI.0247.00002.0326_R",
+    "text_excerpt": ".. \nOffice of the Archbishop \nAttention Mr Paul Gamble \nDunhill Madden Butler \nSolicitors & Notaries, \n575 Bourke Street, \nMELBOURNE. Vic. 3000. \nDear Mr Gamble, \nREVEREND R. PICKERING \nVIC.0026.0001.0092 \nSt. Patrtck's Cathectral. \nMelbourne. Vic .. 300 \nTelephone: 667 03 \n22 April, 199· \nI refer to your letter of 25th March, 1994. The \nEaster break and later more pressing problems have delayed my \nreply far longer than I would have desired. \nThe Archbishop has__rw~e..d....YQ.11~ kind advice that he will \nbe covered in this claim by[BTU j by the operation of the \nSpecial Issues Policy, and that you have moved to investigate \nthe claim against him. We have noted in particular that Fr \nPickering is being interviewed in England. \nYou have asked for a complete copy of Fr Pickering's \nfile to be forwarded to you so as to assist in preparing a \ndefence. The stance we have consistently taken is that claims \nlike that of IBTU ~ are against Fr Pickering and have no \nrelevance foh--ne-xichbishop unless there is clear evidence that \nthe Archbishop or the Archdiocese were ever implicated in the \nalleged offence. I do not see the relevance of any of the \ndocuments in our files on Fr Pickering which post date the end \nof the alleged relationship. \nOn instructions from His Grace I now forward to you \nthe entire file in our possession. You would understand that no \ncopy of documents and no information from the files is to be \ngiven to anyone without written consent from His Grace or the \nVicar General. \nIn fact, there are two files being sent to you. The \nsmaller RED file contains the most recent correspondence, and \nalso th·e papers which I have sorted out as being possibly \nsignificant. I draw your attention to the letter in that red \nfile of 12th February, 1988, in which Fr Pickering mentions an \naccusation of \"being surrounded by an aroma of homo-sexuality\". \nAmong the papers in the red file are documents \nbelonging to the period of Fr Pickering's ministry during the \nyears 1966-1975; they include the letter of 16th February, 1966, \nfrom th·e Vicar General (Mons. Leo Clarke} appointing Fr \nPickering as Chaplain to St Mary's (Boys} School, St Kilda. I \nhave noted that Maurice Blackburn's letter of 16/12/93 to \nBrother Noonan states that lBTU Jwas a student at CBC, St \nKilda, in 1966 and that the sexual assaults commenced in 1966 \n.•.. . • 21 \nCCI.0247.00002.0325_R\n• \nVIC.0026.0001 .0093 \nDunhill Madden Butler 22nd April, 1994 ctd, \nand continued unleWi 1925 Their letter of 23/12/93 \nLittle says that £TU !was sexually assaulted by \nwhilst their client was a parishioner of St Mary's \nKilda, between 1966 & 1975. \nSome dates which may be of interest:-\nborn 2nd July, 1929 \nordained priest 29th June, 1957 \nPage 2 \nto Archbishop \nPickering \nparish, St \nEssendon, assistant priest 9/5/58 to 28/1/66 \nEast St Kilda, assistant, 29/1/66 to 31/1/69 \nWarburton, P.P., 1/2/69 to 26/5/72 \nClayton, P.P., 27/5/72 to 20/1/78 \nGardenvale, P.P. 21/1/78 until 26/3/93 \nGardenvale, Administrator, 26/3/93 to \n31/5/93 \nYour~ly, \nReverend B.J.Fleming \nPERSONAL ASSISTANT \n) \n) \nCCI.0247.00002.0326_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0092",
+        "VIC.0026.0001 .0093"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0092",
+        "VIC.0026.0001 .0093",
+        "CCI.0247.00002.0325_R",
+        "VIC.0026.0001",
+        "CCI.0247.00002.0326_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "16/12/93",
+        "23/12/93",
+        "9/5/58",
+        "28/1/66",
+        "29/1/66",
+        "31/1/69",
+        "1/2/69",
+        "26/5/72",
+        "27/5/72",
+        "20/1/78",
+        "21/1/78",
+        "26/3/93",
+        "31/5/93"
+      ],
+      "bates_or_control": [
+        "documents",
+        "file contains"
+      ],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CCI.0247.00002.0325.riv",
+      "{'x-default': 'CCI.0247.00002.0325.riv'}",
+      "Office of the Archbishop"
+    ]
+  },
+  "analysis_fingerprint": "5ce51b8a0b4bbc7826959b28f9e2d78b49adaeecf80e8b7f006e695cab4c3591",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c3\\c3781fa0cd5086376fb1959b3078fdae6eca55aa98040571273c4e2ed30f99e4.v001.json"
+}

@@ -1,0 +1,207 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158117.3697815,
+  "sha256": "e4ce497c92969a55943a96fbcfd4272cac155a031c572de0a8c422a0496a8c94",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0047_R.pdf",
+    "name": "CTJH.222.01011.0047_R.pdf",
+    "size": 1089183,
+    "mtime": 1795424388.7353,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0047_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0047_R.pdf",
+      "retrieved_at": "2026-12-01T20:48:37Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0047_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01011.0047_R",
+      "CTJH.222.01011.0048_R",
+      "CTJH.222.01011.0049_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0047_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0047_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1089183,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "45be499df4e5fb44aa001c1cefd3cc5c",
+        "truncated": false
+      },
+      "`}rzWÃ\u0012C°$Y–\u0004|B¹"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184356+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184356+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:56",
+      "xmp_modify_date": "2015-11-11T07:43:56",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:56",
+      "xmpmm_document_id": "uuid:b09f6afe-14fe-45ea-a8ef-8bbffe44f5af",
+      "xmpmm_instance_id": "uuid:386c79d5-d217-410f-9a3f-e0774bd44e32",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 882,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1496,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 734,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.44,
+            "top": 855.16,
+            "width": 621.44,
+            "height": 868.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0ce3c38f2fa008103b3d479b49b1b46bf8123c79dcceada0632296d5a35975dd",
+    "text_chars": 3114,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e4\\e4ce497c92969a55943a96fbcfd4272cac155a031c572de0a8c422a0496a8c94.v001.txt",
+    "text": "REPORT REGARDING HOLY FAMILY SCHOOL DOVETON \nSister Marie Therese Harold and myself met with Mr. Ray Adams the \nPrincipal of Holy Family School regarding a recent situation that \nhas grown out of their sex education program. \nThe program is organized through a cluster of Ministry Schools and \nthe Catholic School. The program is run by the local Community \nHealth Center. At'the last session the presenter, Meridth, was \nconcerned with some of the responses that were made by the Year Six \nboys and her knowledge of Father Searson from working in the area. \nThe responses, in her opinion, were too mature and out of character \nfor boys of their age. On Thursday Meridth apporached the Year Six \nteachers to discuss her alarm . \nWhile speaking with the teachers Meridth mentioned that there was a \ngirl of 16/17 years who was undergoing counselling for sexual \nCTJH.222.01011.0047_R\nmolestation . The girl claimed that she vtas mo i.e::;lcC: oy ,:.=;u1er \nSearson some eightee n months to two years ago while he was driving \nh~ home from school . The girl is being counselled at present with \nthe possibility that she may go to the police and report the \ninciden t. \nMeridth reported to the teachers that some of the boy ' s remarks to \nher were: \"Father Searson has more than a bible under his cassock. \" \n\"We don't like some of the things that Father Searson \nsays .\" \nOne boy, IH1'f@I who has been having trouble at school and who does \nnot relate well with his father has come forward for counselling \nwith a Rayrna Ward from the Comrnuni ty Health Center. lijj•fttii says \nthat all the Year Six boys talk about Father Searson along the lines \nof: \n\"I do not like Father.\" \n\"I do not trust Father.\" \n\"I do not like doing what Father asks.\" \nOne of the Year Six teachers has refused to take her class to the \nSchool Mass with Father Searson .. \nNone of the Year Six boys in the school want to continue serving \nMass with Father Searson. One particualr boy, l;ii•f@ld, refuses to \nbe in Father Searson's presence . Father apparently used to single \nhim out to stay behind after Mass when the other boys had been \ndismissed. \nFather Searson often calls boys out of class to go over to the \nPresbytery . The practice of single boys going to serve Mass for \nFather Searson has stopped. Boys now go in three's \nstay back with Father by himself. \nNo boy is to \nCTJH.222.01011.0048_R\n.... ' .. .·. \nThe Meridth from the Health Center is asking what the Chruch is \nr ·· ing to do with the situation. \nFather Searson regularly checks the boys toilets for graffiti and \nhas made a point of pointing this out t6. the principal. \nFather searson does not know of the conversation between this Office \nand the principal Mr. Ray Adams. It has been pointed out to Mr. \nAdams that he has acted in conformity with the guidelines as they \nhave been written for cases such as this and that he is protected by \nlaw. Any Pastoral Care that can be provided to the school will be \ngiven. \nAt present only the Health Center workers and the Year Six teachers \nknow of the situation regarding the girl and the boys. \nCTJH.222.01011.0049_R",
+    "text_excerpt": "REPORT REGARDING HOLY FAMILY SCHOOL DOVETON \nSister Marie Therese Harold and myself met with Mr. Ray Adams the \nPrincipal of Holy Family School regarding a recent situation that \nhas grown out of their sex education program. \nThe program is organized through a cluster of Ministry Schools and \nthe Catholic School. The program is run by the local Community \nHealth Center. At'the last session the presenter, Meridth, was \nconcerned with some of the responses that were made by the Year Six \nboys and her knowledge of Father Searson from working in the area. \nThe responses, in her opinion, were too mature and out of character \nfor boys of their age. On Thursday Meridth apporached the Year Six \nteachers to discuss her alarm . \nWhile speaking with the teachers Meridth mentioned that there was a \ngirl of 16/17 years who was undergoing counselling for sexual \nCTJH.222.01011.0047_R\nmolestation . The girl claimed that she vtas mo i.e::;lcC: oy ,:.=;u1er \nSearson some eightee n months to two years ago while he was driving \nh~ home from school . The girl is being counselled at present with \nthe possibility that she may go to the police and report the \ninciden t. \nMeridth reported to the teachers that some of the boy ' s remarks to \nher were: \"Father Searson has more than a bible under his cassock. \" \n\"We don't like some of the things that Father Searson \nsays .\" \nOne boy, IH1'f@I who has been having trouble at school and who does \nnot relate well with his father has come forward for counselling \nwith a Rayrna Ward from the Comrnuni ty Health Center. lijj•fttii says \nthat all the Year Six boys talk about Father Searson along the lines \nof: \n\"I do not like Father.\" \n\"I do not trust Father.\" \n\"I do not like doing what Father asks.\" \nOne of the Year Six teachers has refused to take her class to the \nSchool Mass with Father Searson .. \nNone of the Year Six boys in the school want to continue serving \nMass with Father Searson. One particualr boy, l;ii•f@ld, refuses to \nbe in Father Searson's presence . Father apparently used to single \nhim out to stay behind after Mass when the other boys had been \ndismissed. \nFather Searson often calls boys out of class to go over to the \nPresbytery . The practice of single boys going to serve Mass for \nFather Searson has stopped. Boys now go in three's \nstay back with Father by himself. \nNo boy is to \nCTJH.222.01011.0048_R\n.... ' .. .·. \nThe Meridth from the Health Center is asking what the Chruch is \nr ·· ing to do with the situation. \nFather Searson regularly checks the boys toilets for graffiti and \nhas made a point of pointing this out t6. the principal. \nFather searson does not know of the conversation between this Office \nand the principal Mr. Ray Adams. It has been pointed out to Mr. \nAdams that he has acted in conformity with the guidelines as they \nhave been written for cases such as this and that he is protected by \nlaw. Any Pastoral Care that can be provided to the school will be \ngiven. \nAt present only the Health Center workers and the Year Six teachers \nknow of the situation regarding the girl and the boys. \nCTJH.222.01011.0049_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01011.0047_R",
+        "CTJH.222.01011.0048_R",
+        "CTJH.222.01011.0049_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01011.0047_R",
+        "CTJH.222.01011.0048_R",
+        "CTJH.222.01011.0049_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refused",
+        "refuses"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "REPORT REGARDING HOLY FAMILY SCHOOL DOVETON Sister Marie Therese Harold and myself met with Mr. Ray Adams the"
+    ]
+  },
+  "analysis_fingerprint": "cfb02531f69f56bfab28be4790c9dbb3b285dfd38578045cf8d155b7aa669987",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e4\\e4ce497c92969a55943a96fbcfd4272cac155a031c572de0a8c422a0496a8c94.v001.json"
+}

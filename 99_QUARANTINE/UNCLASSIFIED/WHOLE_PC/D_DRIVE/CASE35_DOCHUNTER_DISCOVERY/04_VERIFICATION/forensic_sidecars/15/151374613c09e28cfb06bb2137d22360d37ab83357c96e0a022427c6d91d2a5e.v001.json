@@ -1,0 +1,151 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147254.03359,
+  "sha256": "151374613c09e28cfb06bb2137d22360d37ab83357c96e0a022427c6d91d2a5e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0090.pdf",
+    "name": "CTJH.221.06008.0090.pdf",
+    "size": 26192,
+    "mtime": 1795422218.5788372,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0090.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0090.pdf",
+      "retrieved_at": "2026-12-01T17:47:34Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0090.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06008.0090",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0090.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0090.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 26192,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Rè\u0002ýmÊbB†$D¸§\táJ",
+      "_6\"†{b„D“ÜV=M·V^"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:41788206-6e31-45d4-91a9-9859f6e83ce0",
+      "xmpmm_instance_id": "uuid:7e15ce6d-a383-406b-a4be-bf4430c5903c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 226,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 845.52,
+            "width": 592.32,
+            "height": 845.52
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 845.52,
+            "width": 592.32,
+            "height": 845.52
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e3fb1027cb799dd51e07d32a1a6217bf7cc0418d58c2ff2c724d3789910ffa7d",
+    "text_chars": 226,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\15\\151374613c09e28cfb06bb2137d22360d37ab83357c96e0a022427c6d91d2a5e.v001.txt",
+    "text": "CTJH.221.06008.0090\nCATHOLIC EDUCATION OFFICE \nCORRESPONDENCE TO: \nCATHOLIC DIOCESAN CENTRE \n383 ALBERT STREET \nEAST MELBOURNE 3002 \nTelephone: 665 0333 \nBOX 146, P.O., EAST MELBOURNE 3002 \nFACSIMILE: 663 4417 \nOUR REFERENCE: ",
+    "text_excerpt": "CTJH.221.06008.0090\nCATHOLIC EDUCATION OFFICE \nCORRESPONDENCE TO: \nCATHOLIC DIOCESAN CENTRE \n383 ALBERT STREET \nEAST MELBOURNE 3002 \nTelephone: 665 0333 \nBOX 146, P.O., EAST MELBOURNE 3002 \nFACSIMILE: 663 4417 \nOUR REFERENCE: "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06008.0090"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06008.0090"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "REFERENCE"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<52E802FD6DCA6242812444B8A709E14A><5F3622817B628C448DDC563D4DB7565E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06008.0090 CATHOLIC EDUCATION OFFICE"
+    ]
+  },
+  "analysis_fingerprint": "6b85c5e1fc0ecdd53e8a31a7a44fb2f8752e4b6521e1ba7095df54066d7fd08e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\15\\151374613c09e28cfb06bb2137d22360d37ab83357c96e0a022427c6d91d2a5e.v001.json"
+}

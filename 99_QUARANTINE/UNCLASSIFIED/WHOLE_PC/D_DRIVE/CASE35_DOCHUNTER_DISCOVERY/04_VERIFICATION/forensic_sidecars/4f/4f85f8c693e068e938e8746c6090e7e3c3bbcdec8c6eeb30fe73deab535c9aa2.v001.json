@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796163003.68641,
+  "sha256": "4f85f8c693e068e938e8746c6090e7e3c3bbcdec8c6eeb30fe73deab535c9aa2",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0001.0136_R.pdf",
+    "name": "VIC.0026.0001.0136_R.pdf",
+    "size": 745401,
+    "mtime": 1795425428.732905,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0001.0136_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0001.0136_R.pdf",
+      "retrieved_at": "2026-12-01T22:10:03Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0001.0136_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0136_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0001.0136_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0001.0136_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 745401,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "à%,–7`ŒGﬂúâ´_Bß‘",
+      {
+        "hex": "01a6aeba8fa14645b6fe669600143ea7",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151201102409+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151201102409+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "10:24 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T23:24:09",
+      "xmp_modify_date": "2015-11-30T23:24:09",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T23:24:09",
+      "xmpmm_document_id": "uuid:f4ebf224-b678-4f5c-9e45-62ee635f1659",
+      "xmpmm_instance_id": "uuid:6531db95-f950-4113-b14c-3de07e83a415",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 823,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.2,
+            "top": 857.08,
+            "width": 615.2,
+            "height": 870.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.2,
+            "top": 857.08,
+            "width": 615.2,
+            "height": 870.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "688131092885ce6fafb19ea080e55372e5840c0d09aa4424825daa5def73fe9b",
+    "text_chars": 823,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4f\\4f85f8c693e068e938e8746c6090e7e3c3bbcdec8c6eeb30fe73deab535c9aa2.v001.txt",
+    "text": ",.. \nOffice of the Archbishop \nMr A.W.LeP. Darvall, \nPartner, \nCorrs Chambers Westgarth,, \nG.P.o. Box 9925, \nMELBOURNE. Vic. 3001. \nDear Mr Darvall, \nSt. Patrick's Cathedral, \nMelbourne. Vic., 3002 \nTelephone: 667 0377 \n30 December, 1993 \nREVEREND R. PICKE·RING -IBTU \n~------\nEnclosed please find a copy of a letter of 23rd \nDecember, 1993, from Maurice Blackburn & Co. which seeks from \nArchbishop Little compensation for their client, IBTU I \nwho alleges he was sexually assaulted by Reverend R.Pickering. \nThe Archbishop would appreciate your reply direct to \nMaurice Blackburn & Co. along lines similar to those you have \nsent recently, namely, that they should direct any such claim to \nReverend R. Pickering. \nWith kind regards, \nYours sincerely, \n~ .. \nReverend B.J.Fleming \nPERSONAL ASSISTANT \nVIC.0026.0001.0136_R",
+    "text_excerpt": ",.. \nOffice of the Archbishop \nMr A.W.LeP. Darvall, \nPartner, \nCorrs Chambers Westgarth,, \nG.P.o. Box 9925, \nMELBOURNE. Vic. 3001. \nDear Mr Darvall, \nSt. Patrick's Cathedral, \nMelbourne. Vic., 3002 \nTelephone: 667 0377 \n30 December, 1993 \nREVEREND R. PICKE·RING -IBTU \n~------\nEnclosed please find a copy of a letter of 23rd \nDecember, 1993, from Maurice Blackburn & Co. which seeks from \nArchbishop Little compensation for their client, IBTU I \nwho alleges he was sexually assaulted by Reverend R.Pickering. \nThe Archbishop would appreciate your reply direct to \nMaurice Blackburn & Co. along lines similar to those you have \nsent recently, namely, that they should direct any such claim to \nReverend R. Pickering. \nWith kind regards, \nYours sincerely, \n~ .. \nReverend B.J.Fleming \nPERSONAL ASSISTANT \nVIC.0026.0001.0136_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0136_R"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0136_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Office of the Archbishop"
+    ]
+  },
+  "analysis_fingerprint": "10aca82182e32aac34b18ba5b6be8d5765900d9554614125b9fd1cf7ebe5efd8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4f\\4f85f8c693e068e938e8746c6090e7e3c3bbcdec8c6eeb30fe73deab535c9aa2.v001.json"
+}

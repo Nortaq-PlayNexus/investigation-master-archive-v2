@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156297.5298543,
+  "sha256": "4c8dc3e35dba71809fd6bc55ffcc3023caca870528afdd32d4617261148e89fb",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0205.pdf",
+    "name": "CTJH.221.14002.0205.pdf",
+    "size": 159145,
+    "mtime": 1795423822.7437623,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0205.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0205.pdf",
+      "retrieved_at": "2026-12-01T20:18:17Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0205.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0205",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0205.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0205.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 159145,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "8‘ÂtˇÄøNœ˜\\»)0Łs",
+      {
+        "hex": "55ff968d587a06409fbb7572d0a14f5b",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120161038+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120161038+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T05:10:38",
+      "xmp_modify_date": "2015-11-20T05:10:38",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T05:10:38",
+      "xmpmm_document_id": "uuid:b9dc489a-44e8-4b00-8b92-1bc40c78da0a",
+      "xmpmm_instance_id": "uuid:52a1bbcd-c365-48e8-bf0a-f943cd862a82",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1622,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "01dba80f18fca828202a8969ce458f2571b28b70a9715ab321f86a465e91edb5",
+    "text_chars": 1622,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c8dc3e35dba71809fd6bc55ffcc3023caca870528afdd32d4617261148e89fb.v001.txt",
+    "text": "• \n• \n31st May, 2005 \nReverend Barry J Robinson \n9/789 Park Street \nWEST BRUNSWICK VIC 3055 \nDear Father Robinson, \nCT JH.221 .14002.0205 \nI have received written advice from the · Independent Commissioner into \nSexual Abuse that the Boston Attornrey, Mr Tim O'Neill has ascertained from the \nDistrict Attorney's Office \" .. . that it (investigation into Father Robinson) is not an \nactive investigation. It is inactive, heading towards closing ... \" \nOn the basis of Mr Tim O'Neill's advice: \n\"Now that is the best news that we can hope for. It is clear to me that the matter is \nfor all intents and purposes closed. No indictment will issue. They may not say this \nformally, but I believe Barry and RCA-Melbourne can act from now on on the firm \nassumption that Boston is a closed book so far as Barry is concerned.\" \nMr O'Callaghan now has advised me that 'The basis for my recommendation (that \nFather Robinson be on Administrative Leave) has been removed and it is hereby \nwithdrawn. n \nI acknowledge the promises that you have made and now restore to you \npriestly faculties for the Archdiocese of Melbourne. I note from your letter of the 21st \nMay, 2005, your wish to accept a role as assistant to the Pastoral Care of those who \nare infected and affected by HIV/Aids, your wish to continue teaching English to \n\"asylum seeker'' adult students and your preparedness to do supply work on a short­\nterm basis. I give my nihil obstat to these activities and my approval for you to \ncontinue living in your present accommodation. \nWith every best wish, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \n~l \nNOTARY ",
+    "text_excerpt": "• \n• \n31st May, 2005 \nReverend Barry J Robinson \n9/789 Park Street \nWEST BRUNSWICK VIC 3055 \nDear Father Robinson, \nCT JH.221 .14002.0205 \nI have received written advice from the · Independent Commissioner into \nSexual Abuse that the Boston Attornrey, Mr Tim O'Neill has ascertained from the \nDistrict Attorney's Office \" .. . that it (investigation into Father Robinson) is not an \nactive investigation. It is inactive, heading towards closing ... \" \nOn the basis of Mr Tim O'Neill's advice: \n\"Now that is the best news that we can hope for. It is clear to me that the matter is \nfor all intents and purposes closed. No indictment will issue. They may not say this \nformally, but I believe Barry and RCA-Melbourne can act from now on on the firm \nassumption that Boston is a closed book so far as Barry is concerned.\" \nMr O'Callaghan now has advised me that 'The basis for my recommendation (that \nFather Robinson be on Administrative Leave) has been removed and it is hereby \nwithdrawn. n \nI acknowledge the promises that you have made and now restore to you \npriestly faculties for the Archdiocese of Melbourne. I note from your letter of the 21st \nMay, 2005, your wish to accept a role as assistant to the Pastoral Care of those who \nare infected and affected by HIV/Aids, your wish to continue teaching English to \n\"asylum seeker'' adult students and your preparedness to do supply work on a short­\nterm basis. I give my nihil obstat to these activities and my approval for you to \ncontinue living in your present accommodation. \nWith every best wish, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \n~l \nNOTARY "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<388FC27419C4F84E9C1F5CBB29309573><55FF968D587A06409FBB7572D0A14F5B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• •"
+    ]
+  },
+  "analysis_fingerprint": "c22fe29668ab80b7ea394a6d20111f3d899bcff18dfd5fc9b86f775cd4aee6d6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c8dc3e35dba71809fd6bc55ffcc3023caca870528afdd32d4617261148e89fb.v001.json"
+}

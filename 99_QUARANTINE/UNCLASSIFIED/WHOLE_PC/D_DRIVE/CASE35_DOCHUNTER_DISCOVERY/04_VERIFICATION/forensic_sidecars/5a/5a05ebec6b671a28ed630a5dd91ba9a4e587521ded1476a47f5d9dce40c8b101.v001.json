@@ -1,0 +1,200 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145305.2655616,
+  "sha256": "5a05ebec6b671a28ed630a5dd91ba9a4e587521ded1476a47f5d9dce40c8b101",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0160_R.pdf",
+    "name": "COM.0172.0001.0160_R.pdf",
+    "size": 431013,
+    "mtime": 1795421778.1113038,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0160_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0160_R.pdf",
+      "retrieved_at": "2026-12-01T17:15:04Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0160_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0160_R",
+      "COM.0172.0001.0161_R",
+      "COM.0172.0001.0162_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 431013,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "½jú1\b•ƒBœElt#s‚\u000f",
+      {
+        "hex": "3b4b5830c2f5624bad0eac4178e10bba",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:f689c9ba-6a8a-4d8c-bf18-a59ab07c2d5c",
+      "xmpmm_instance_id": "uuid:d86b4772-b7b1-4bb3-b496-c7284e2a5019",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1738,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2382,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 192,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d040b13d0c7fec7406f0e9e3cd4117cfc60d3a8baeb17ef8085ea3f7181aa987",
+    "text_chars": 4314,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5a\\5a05ebec6b671a28ed630a5dd91ba9a4e587521ded1476a47f5d9dce40c8b101.v001.txt",
+    "text": "2Sth October, 2986. \nDear Mr. Vaughan, \nYou have gone to consi4erable trouble in your letter of the lSth October, 1986, to bring to my notice certain allegations relating to the parish priest of Doveton. \nI am aware that such correspondence is not easy to compose. It appears to me that you have sought to inform me of the views garner~d from interested parishioners. You have taken great care to provide me with \"chapter and verse\". \nIn my off ice as Archbishop I am well aware that any parish priest is exercising at local level responeibilities which are closely associated with the mission of the diocesan church. \nSince he exercises his off ice followinq my appointment and on receipt of faculties necessary for the exercise of many priestly functions, it must be pre$umed that I have confidence in that priest until the contrary is proved. \nIt happens that priests sometimes act in a way which causes distress to some ~ople. Sometimes it will be because people have misinterpreted his entirely innocent action; at other times it will be because his intended course of action has not effected the result that he anticipatedr sometimes in the best interests of people he may find it necessary to be cruel to be kind. There can be other reasons which follow understandable human patterns. \nAgain and again those of useengaged in commitments for the welfare of people find that \"one man's meat is another man's poison.\" \nThe first major pastoral lesson that I experienced in my first parish was to hear botl\\ sides of a question. \nAs Archbishop, I have also found that while some parishioners can have strong reactions against a particular priest, others can find him of immense benefit for their spiritual gGowth. \nCOM.0172.0001.0160_R\n- 2 -\nLong experience has brought home to the Church that the removal of a priest is rarely of benefit to the priest or the parishioners. Over the years, the internal law of the Church - the Code of Canon Law you quoted - has built in strong protection for the tall poppy who is in the vulnerable position. The further canons to 1740 and 1741 demonstrate the sensitivity with which the Church seeks to support the man in the hot seat. \nI thank you most sincerely for the respectful nature of your letter. That offers an added authority to the contents. \nFurthermore, you demonstrate a respect for the feelings of the parish priest and a wish to follow those procedures which have been seen as proper. \nIt It is also an acceptable principle that an understanding and healing process by both sides of a particular contention can lead to a reconciliation. That is a far more dignified and respectful result than the removal of the parish priest, a course of action which must necessarily follow certain established procedures. \nThe process of working through that reqiired ~ROCedure can also be a very painful one for all parties concerned. \nThe particular allegations made against the parish priest also take on a special colour as they are viewed within the context of the resignation of the principal of the parish school, an action which has promoted high emotional reactions from many quarters. \nI provide these observations so that you and those whom you represent can gain a greater understanding of the situation and possible cons~quencas of the action taken. \nFurthermore, understandably any effort to find a replacement for any parish priest who has felt strong ~- opposition to his ministry in that parish can be difficult. This is a factor which all of us must keep in mind. \nAt this stage I shall seek to clarify the issues, take appropriate counsel, and follow that course of action which I judge the situation to require. \nPlease note that I greatly respect the love for the parish of Doveton demonstrated in your letter and your wish to take the necessary steps which experience has established as most confirmatory of all parties. \nSince you have taken on the role of spokesman of the group who provided further written confirmation of their allegations and feelings on the matter, I have presumed that this letter will suffice as a reply to all. \nCOM.0172.0001.0161_R\n- 3 -\nWith cordial greetings and best wishes, \nI remain, \n0<- ' (i . \\-\\ . ) .uJt._~ \nf(L.. f. s~~ \n\\i<- . \"'\\. ·0 yh-\nYours sincerely in Christ, \nARCHBISHmP OF MELBOURNE \nCOM.0172.0001.0162_R",
+    "text_excerpt": "2Sth October, 2986. \nDear Mr. Vaughan, \nYou have gone to consi4erable trouble in your letter of the lSth October, 1986, to bring to my notice certain allegations relating to the parish priest of Doveton. \nI am aware that such correspondence is not easy to compose. It appears to me that you have sought to inform me of the views garner~d from interested parishioners. You have taken great care to provide me with \"chapter and verse\". \nIn my off ice as Archbishop I am well aware that any parish priest is exercising at local level responeibilities which are closely associated with the mission of the diocesan church. \nSince he exercises his off ice followinq my appointment and on receipt of faculties necessary for the exercise of many priestly functions, it must be pre$umed that I have confidence in that priest until the contrary is proved. \nIt happens that priests sometimes act in a way which causes distress to some ~ople. Sometimes it will be because people have misinterpreted his entirely innocent action; at other times it will be because his intended course of action has not effected the result that he anticipatedr sometimes in the best interests of people he may find it necessary to be cruel to be kind. There can be other reasons which follow understandable human patterns. \nAgain and again those of useengaged in commitments for the welfare of people find that \"one man's meat is another man's poison.\" \nThe first major pastoral lesson that I experienced in my first parish was to hear botl\\ sides of a question. \nAs Archbishop, I have also found that while some parishioners can have strong reactions against a particular priest, others can find him of immense benefit for their spiritual gGowth. \nCOM.0172.0001.0160_R\n- 2 -\nLong experience has brought home to the Church that the removal of a priest is rarely of benefit to the priest or the parishioners. Over the years, the internal law of the Church - the Code of Canon Law you quoted - has built in strong protection for the tall poppy who is in the vulnerable position. The further canons to 1740 and 1741 demonstrate the sensitivity with which the Church seeks to support the man in the hot seat. \nI thank you most sincerely for the respectful nature of your letter. That offers an added authority to the contents. \nFurthermore, you demonstrate a respect for the feelings of the parish priest and a wish to follow those procedures which have been seen as proper. \nIt It is also an acceptable principle that an understanding and healing process by both sides of a particular contention can lead to a reconciliation. That is a far more dignified and respectful result than the removal of the parish priest, a course of action which must necessarily follow certain established procedures. \nThe process of working through that reqiired ~ROCedure can also be a very painful one for all parties concerned. \nThe particular allegations made against the parish priest also take on a special colour as they are viewed within the context of the resignation of the principal of the parish school, an action which has promoted high emotional reactions from many quarters. \nI provide these observations so that you and those whom you represent can gain a greater understanding of the situation and possible cons~quencas of the action taken. \nFurthermore, understandably any effort to find a replacement for any parish priest who has felt strong ~- opposition to his ministry in that parish can be difficult. This is a factor which all of us must keep in mind. \nAt this stage I shall seek to clarify the issues, take appropriate counsel, and follow that course of action which I judge the situation to require. \nPlease note that I greatly respect the love for the parish of Doveton demonstrated in your letter and your wish to take the necessary steps which experience has established as most confirmatory of all parties. \nSince you have taken on the role of spokesman of the group who provided further written confirmation of their allegations and feelings on the matter, I have presumed that this letter will suffice as a reply to all. \nCOM.0172.0001.0161_R\n- 3 -\nWith cordial greetings and best wishes, \nI remain, \n0<- ' (i . \\-\\ . ) .uJt._~ \nf(L.. f. s~~ \n\\i<- . \"'\\. ·0 yh-\nYours sincerely in Christ, \nARCHBISHmP OF MELBOURNE \nCOM.0172.0001.0162_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0160_R",
+        "COM.0172.0001.0161_R",
+        "COM.0172.0001.0162_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "2Sth October, 2986. Dear Mr. Vaughan"
+    ]
+  },
+  "analysis_fingerprint": "5d73097e47421781f2d483651f3871ecc6a763f675ad7a62cdcfcc267f7b41ff",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5a\\5a05ebec6b671a28ed630a5dd91ba9a4e587521ded1476a47f5d9dce40c8b101.v001.json"
+}

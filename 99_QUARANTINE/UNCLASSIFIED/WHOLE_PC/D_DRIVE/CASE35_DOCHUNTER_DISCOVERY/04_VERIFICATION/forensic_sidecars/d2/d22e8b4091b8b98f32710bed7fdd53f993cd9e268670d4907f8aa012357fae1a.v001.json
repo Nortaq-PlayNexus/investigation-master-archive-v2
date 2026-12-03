@@ -1,0 +1,200 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151937.7827775,
+  "sha256": "d22e8b4091b8b98f32710bed7fdd53f993cd9e268670d4907f8aa012357fae1a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0005_R.pdf",
+    "name": "CTJH.221.06054.0005_R.pdf",
+    "size": 506682,
+    "mtime": 1795423446.6834447,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0005_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0005_R.pdf",
+      "retrieved_at": "2026-12-01T19:05:37Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0005_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06054.0005_R",
+      "CTJH.221.06054.0006_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0005_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0005_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 506682,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "16e1f09ab7b7891d7c1c03d4b2cb7495",
+        "truncated": false
+      },
+      {
+        "hex": "3ce616b335b11d429d3c92e2e574798d",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151125081949+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151125082134+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.06054.0005.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "25/11/2015",
+      "/iCourts.Stamper.Time": "8:24 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.06054.0005.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T21:19:49",
+      "xmp_modify_date": "2015-11-24T21:21:34",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T21:21:34",
+      "xmpmm_document_id": "uuid:030a48e0-d4ff-44ce-ad0f-59bb862e8f12",
+      "xmpmm_instance_id": "uuid:b04ff764-15cc-4841-be76-c008b3a28bfc",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1315,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 212,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e61771d164fafa6a123c0b3cd2bb0f69a05683a49e4b28716df14309cf5ef912",
+    "text_chars": 1528,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d2\\d22e8b4091b8b98f32710bed7fdd53f993cd9e268670d4907f8aa012357fae1a.v001.txt",
+    "text": "• \n• \nCATHOLIC ARCHDIOCESE OF MELBOURNE \nMemorandum \nTo: Mr John Sheehan \nCopy to: \nFrom: Francis Moore \nDate: 22 March 2011 \nSubject: Paul Pavlou \nDear John \nPaul Pavlou has received notice to vacate his current premises at \nby the weekend of 23-24 April. \nREDACTED Paul Pavlou has found a two bedroom unit at \nthe Boronia unit on the weekend of 23-24 April. \nBUSIN ESS MANAGER \nJames Goold House \n228 Vlcioria Parade \nEast Melbourne Vic. 3002 \nPO Box 146, East Melbourne 8002 \nTelephone: (03) 9926 5636 \nFocsimile: (03) 9639 2860 \nEmail: Francis.Moore@cam.org.au \nREDACTED Montrose, \nand will move into \nThe rental for the new unit is to be $290 per week or $1,257 per cal~ndar month, with a bond of \n$1,257 (see Residential Tenancy Agreement attached). \nThe new landlord is Niki Loonstra. Her NAB bank details are: d account number is \nREDACTED \nREDAC TED \nCould you please ensure that the existing arrangements under which we cover the rental payments \nfor the property at Victoria, 3765, ceases with effect from 23-24 \nApril. \nAs Paul Pavlou has now been laicized, the Vicar General has agreed to pay the rental for his new \nresidence at ~' Boronia, until the end of June 2011. It may be preferable \nfor this amo~, with Pavlou responsible from 1 July for the ongoing rental \ncommitments. \nCTJH.221.06054.0005_R\n• \n• \nCould you please contact Paul Pavlou to advise him of the arrangements which will apply once he \nmoves into his new residence. \nYours sincerely \nFrancis Moore \nBusiness Manager \nEncl. \nCTJH.221.06054.0006_R",
+    "text_excerpt": "• \n• \nCATHOLIC ARCHDIOCESE OF MELBOURNE \nMemorandum \nTo: Mr John Sheehan \nCopy to: \nFrom: Francis Moore \nDate: 22 March 2011 \nSubject: Paul Pavlou \nDear John \nPaul Pavlou has received notice to vacate his current premises at \nby the weekend of 23-24 April. \nREDACTED Paul Pavlou has found a two bedroom unit at \nthe Boronia unit on the weekend of 23-24 April. \nBUSIN ESS MANAGER \nJames Goold House \n228 Vlcioria Parade \nEast Melbourne Vic. 3002 \nPO Box 146, East Melbourne 8002 \nTelephone: (03) 9926 5636 \nFocsimile: (03) 9639 2860 \nEmail: Francis.Moore@cam.org.au \nREDACTED Montrose, \nand will move into \nThe rental for the new unit is to be $290 per week or $1,257 per cal~ndar month, with a bond of \n$1,257 (see Residential Tenancy Agreement attached). \nThe new landlord is Niki Loonstra. Her NAB bank details are: d account number is \nREDACTED \nREDAC TED \nCould you please ensure that the existing arrangements under which we cover the rental payments \nfor the property at Victoria, 3765, ceases with effect from 23-24 \nApril. \nAs Paul Pavlou has now been laicized, the Vicar General has agreed to pay the rental for his new \nresidence at ~' Boronia, until the end of June 2011. It may be preferable \nfor this amo~, with Pavlou responsible from 1 July for the ongoing rental \ncommitments. \nCTJH.221.06054.0005_R\n• \n• \nCould you please contact Paul Pavlou to advise him of the arrangements which will apply once he \nmoves into his new residence. \nYours sincerely \nFrancis Moore \nBusiness Manager \nEncl. \nCTJH.221.06054.0006_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06054.0005_R",
+        "CTJH.221.06054.0006_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06054.0005_R",
+        "CTJH.221.06054.0006_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "22 March 2011"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "CTJH.221.06054.0005.riv",
+      "{'x-default': 'CTJH.221.06054.0005.riv'}",
+      "• •"
+    ]
+  },
+  "analysis_fingerprint": "d1581ec84a74c657b87b7ca46ec6d892ec76402c0a34b352adb77dc15b20fbed",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d2\\d22e8b4091b8b98f32710bed7fdd53f993cd9e268670d4907f8aa012357fae1a.v001.json"
+}

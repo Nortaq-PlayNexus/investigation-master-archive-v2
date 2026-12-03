@@ -1,0 +1,144 @@
+{
+  "assertions": {
+    "final_state_blocked": true,
+    "live_discovery_database_unchanged": true,
+    "live_relevance_database_unchanged": true,
+    "no_deletion": true,
+    "no_document_fetch": true,
+    "no_mass_acquisition": true,
+    "phase2_artifacts_only": true,
+    "pilot_not_executed": true,
+    "protected_canonical_register_unchanged": true,
+    "protected_manifest_unchanged": true
+  },
+  "authorization_state": {
+    "deletion_authorized": false,
+    "mass_acquisition_authorized": false,
+    "pilot_executed": false,
+    "resume_authorized": false
+  },
+  "blockers": [
+    "No independently verified Family-linked institutional positive control for the unresolved CCI/CTJH/VPOL/VPRS/police-exhibit/Royal Commission-exhibit gap.",
+    "F12/0316, FOI-00071607, Newhaven inquest/regulatory records and key police/child-welfare files remain unresolved or unacquired.",
+    "The two inaccessible academic records have metadata alternatives but remain FULL_TEXT_UNAVAILABLE for this phase.",
+    "The 75 missing sidecars remain unavailable/quarantined and were not reconstructed or reacquired."
+  ],
+  "generated_at": "2026-12-02T12:00:00Z",
+  "mocked_validation": {
+    "all_pass": true,
+    "document_fetches": 0,
+    "independent_institutional_positive_controls": 0,
+    "independent_target_positive_controls": 2,
+    "live_database_modified": false,
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\02_CONTROLS\\phase2_mocked_v7_validation_20261202.json",
+    "real_http_calls": false
+  },
+  "phase2_outputs": {
+    "all_outputs_inside_phase2_root": true,
+    "artifact_count_excluding_manifest_and_this_report": 16,
+    "document_acquisition_artifacts": 0,
+    "hash_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\04_INTEGRITY\\phase2_provenance_hash_manifest_20261202.csv",
+    "hash_manifest_sha256": "33493ec96c068e656178042b2b4bc099871ab6e5fa0cedc507a953b080f93acd",
+    "no_pdf_or_office_document_created": true
+  },
+  "protected_inputs": {
+    "canonical_matches_recorded": true,
+    "canonical_observed_sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56",
+    "canonical_recorded_sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56",
+    "discovery_db_sha256_after": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+    "discovery_db_sha256_before": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+    "discovery_db_unchanged": true,
+    "manifest_matches_recorded": true,
+    "manifest_observed_sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0",
+    "manifest_recorded_sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0",
+    "observations": [
+      {
+        "bytes": 198643,
+        "exists": true,
+        "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv",
+        "sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0"
+      },
+      {
+        "bytes": 2321416,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\11_MASTER_REGISTERS_AND_DATABASES\\MASTER_SOURCE_REGISTER.csv",
+        "sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56"
+      },
+      {
+        "bytes": 1708,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\checkpoint.json",
+        "sha256": "7b4c05db8b775e7cf3788f61de530e0a758d13bc312a1b5edc50247501ed3700"
+      },
+      {
+        "bytes": 284471296,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\discovery.sqlite3",
+        "sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7"
+      },
+      {
+        "bytes": 2060718080,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\relevance.sqlite3",
+        "sha256": "af2ee37a22fababc10740b2518c8a933702b181f298c6c143be48972364c6e94"
+      },
+      {
+        "bytes": 166828,
+        "exists": true,
+        "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\discovery.py",
+        "sha256": "da3fd0cb41c48e858a52e3b56fcc9d06abc40b62eac8bae581aaf2d40bc5c622"
+      },
+      {
+        "bytes": 80366,
+        "exists": true,
+        "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\relevance.py",
+        "sha256": "055c3c9867aacdc5e86f523a1b3c74d9aac698736b27190dd3e18452e7f6f041"
+      },
+      {
+        "bytes": 9079,
+        "exists": true,
+        "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\tests\\test_relevance.py",
+        "sha256": "45cb047d23c264fa87bd2b8e7ce66f164128f30c75e052bd10559cf9311fe359"
+      },
+      {
+        "bytes": 10945,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\consolidated_readiness_20261202.json",
+        "sha256": "c716e0d5ccf6a7f3b7ea4167350e0d74326471a83f7de1ef573b99a89434f397"
+      },
+      {
+        "bytes": 46334,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\v7_control_register_20261202.json",
+        "sha256": "05cc1ac2a24ad893c79d956b099e16b7ad77509b83abb4a77ad6d03623e08c1c"
+      },
+      {
+        "bytes": 21911,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\expanded_relevance_gate_interception_test_20261202.json",
+        "sha256": "793de7459dffdca3d070354c3e6fe3426e49fff18ef3be450f1febebd5cbbd85"
+      },
+      {
+        "bytes": 1727051,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\final_non_destructive_gate_validation_20261202.json",
+        "sha256": "46c967549cd8d9f8dfa7b43d0a4ec816c03c5054a3440b58524b0b7e640b6d2f"
+      },
+      {
+        "bytes": 126365,
+        "exists": true,
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\sidecar_quarantine_disposition_20261202.json",
+        "sha256": "8d1cec0e98833a4fe35d48e8a3e58f59b534fca560c65a701a9cad998b2bfb64"
+      }
+    ],
+    "relevance_db_sha256_after": "af2ee37a22fababc10740b2518c8a933702b181f298c6c143be48972364c6e94",
+    "relevance_db_sha256_before": "af2ee37a22fababc10740b2518c8a933702b181f298c6c143be48972364c6e94",
+    "relevance_db_unchanged": true,
+    "sidecar_missing_expected": 75,
+    "sidecar_report_loaded": true
+  },
+  "readiness_status": "BLOCKED",
+  "schema": "govdoc.case35.phase2.integrity_report",
+  "schema_version": 1,
+  "workspace": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY"
+}

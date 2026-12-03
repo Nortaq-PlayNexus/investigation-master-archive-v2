@@ -1,0 +1,219 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152287.1804776,
+  "sha256": "7c90eb7ca00977f7cf56a7c7900ba6cee9cc2547e7d6d897dca756366aad1278",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0159.pdf",
+    "name": "CTJH.221.06059.0159.pdf",
+    "size": 164118,
+    "mtime": 1795423480.7193065,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0159.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0159.pdf",
+      "retrieved_at": "2026-12-01T19:11:26Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0159.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0159",
+      "CTJH.221.06059.0160",
+      "CTJH.221.06059.0161",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0159.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0159.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 164118,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "517010451e83a343ad38d209743808b4",
+        "truncated": false
+      },
+      {
+        "hex": "ad3533ca4cd5b24485e1458e99ec84a4",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716092153+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151124145105+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0159",
+      "/csft_bates_NumEnd": "0161",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T23:21:53",
+      "xmp_modify_date": "2015-11-24T03:51:05",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-11-24T03:51:05",
+      "xmpmm_document_id": "uuid:b0e956cd-3e0f-4e1b-9d14-109a5133e40d",
+      "xmpmm_instance_id": "uuid:1d0ed216-22cc-446a-af9b-d79a2e5003b4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2379,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 845.28,
+            "width": 590.4,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 845.28,
+            "width": 590.4,
+            "height": 845.28
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2401,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 846.24,
+            "width": 590.88,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 846.24,
+            "width": 590.88,
+            "height": 846.24
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1031,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 846.24,
+            "width": 590.4,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 846.24,
+            "width": 590.4,
+            "height": 846.24
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9a8acb5e39f07a7e57e8fa76da1ba6f35d8a9ea1cca921336556eefd57ac1df2",
+    "text_chars": 5813,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7c\\7c90eb7ca00977f7cf56a7c7900ba6cee9cc2547e7d6d897dca756366aad1278.v001.txt",
+    "text": "CTJH.221.06059.0159\n. ~·· .: \nCURIA MEETING: 14/7/88 \nMr. Exell congratulated on his appointment. \n' ; /; \nSECTION A: \n1. PROPERTIES UPDATE: Documents tabled, with comments on: \nDoncaster East: a pity to sell at present and break block; \nbetter to hold land and borrow some money. \n(Note: D.E.M.F. money needed to buy property in first place. \nShould it be sold at great profit? Does this constitute \nbreac of principle re D.E.M.F.?} \nNorlane: property to be sold, to permit St. V. de P. hostel \nto be built and school re-located. \nKjlmore: a) Pyalong: division within community, re re-locating \nand re-building of school. \nb) Wallan: needs watching re possible future development. \nN.B.: problems re local solicitor holding titles to \nseveral blocks and not producing them. \n2. SOUTH MELBOURNE: \nbe more so Financial situation very precarious, will \nsuccessor. Already a cheque has been stopped \n- seems clear that P.P. has complete freedom re Ryan estate. \nfor his \n- almost certain that parish money goes into \nMr. Exell to urge P.P. not to sell \nfraught with danger. \nOpen family organization. \nany property; any sale \n- need to think of next P.P. ! \n3. GREENVALE: \n- some 1000 objections have been received to liquor licence. \n4. GARDENVALE & NATIONAL TRUST: \nMr. Exel! has spoken with Trust representatives, to explain \nChurch's view. \n5. CENTRAL CATHOLIC LIBRARY: \n- Mr. Exel I to meet 1'C. C. L. Friends'\" group. \n- Jesuits not keen to keep up C.C.L. \n- \"Friends\" should be led to see that bookshop finances library. \nvery ·possibly bookshop could continue, but library would have \nto go. \nreport soon to be completed and presented to archbishop. \n6. LOAN TO I.C.E.: \n- has been done before and could be done again. \nwho owns I.C.E. properties? Best for purchased property titles \nto be kept in name of R.C.T.C. \n7. C.E.O. AUDIT: \n- report by Mr. Exell read. \n- N.B. C.E.O. Melbourne and C.E.C.V. overlap. \n- need to scrutinize all programs carefully. \n- present situation causes concern. \n- matter of final authority discussed. \n- discussion of administration of government grants. \nneed to consider matter of separation of melbourne from rest \nof Victoria. \nMatter to be referred to D.F.C. for discussion. \n- Aspects of audit to be referred to Fr. Doyle for clarification. \nWhat budgetary procedure does C.E.O. follow? Why a $lm surplus \none year, a $lm loss the next? \nCTJH.221.06059.0160\n.. \nCURIA: 14/7/88 (2) \n8. CROYDON: \nsale of monastery has fallen through; but plans for re-zoning \nand sub-dividing is proceeding. \nif I.C.E. wishes it can bid ($4m plus) \nmind quickly. Probably can't decide in \nbut has to make up \nsuch a short time. \n9. CLAYTON: \nfeeling is that $150,000 to much to spend on basic repairs. \nprobably can be reduced to $50,000. Mr. Exell to enquire. \ncould C.C.C. site be retained, with master plan for total \nre-building in stages. Some buildings retainable: e.g. Chapel. \n10 VIC'fORIAN PARENTS' COUNCIL: \na non- party political, interdenominational \nwhich does have an office on diocesan property. \n11 GENAZZANO PARENTS: \norganization, \nseeking more accommodation for country girls, blaming Church \nauthorities for non-support. \n- seeking Mr. Exell's help re finding accommodation. \n12 DOVETON: \nP. P. sti 11 keen to build church, despite instruction to desist \nfor five years. \n13 BUILDERS: \n- builders are not and will not be recommended, though builders' \nnames have been provided. \nSECTION B: \n14 COMMISSION FOR JUSTICE, DEVELOPMENT AND PEACE: CHARTER \n- Draft no. 2 tabled \n- Curia members asked to read and make observations by 21/7/88. \n15 N. P. I. CLOSURE - H1PLICATIO~S FOR PASTORAL FORMATION,: \nClergy seminar (14/7/88) raised pastoral matters re pastoral \nplanning: \ne.g. young priests say· P. P. s block new ideas; P. P. s say they \ncan't introduce new ideas on their own. \n- Thus, N.P.I. closure does have serious pastoral implications. \n- Some suggestions have been made: \n- Fr. Nicholson, using RENEW. \nC.C.C. prepared to offer some formation for pastoral \nworkers. \n- Sister Sonia Wagner to spend 1989 researching situation. \n- Fr. Dalton has some ideas. \nArchbishop feels a conference needed, involving above people \nand others, e.g. Fr. Garland, Fr. Doyle. \nFr. Dalton has discussed this with Bishop Connors and asked \nhim to be chairperson. \n- need to avoid overly academic, professional membership. \n- P.P.s need to be on any committee. \n- need also to cater for migrant and religious presence. \n- N. B. if any system/program is to succeed it must have support \nof P.P.s \nwhat are the economics of a system using lay assistants? \nCan parishes afford them? \nis there too much emphasis on professional, salaried pastoral \nassistants? \nWould permanent diaconate system help? Need it ·clash with \nlay pastoral assistant system? \nCTJH.221.06059.0161\n.. \nCURIA: 14/7/88 (3) \n15 . ( cont ' d) \n- Need to be wary of power game in area of adult education. \n- Need for training at many levels \n- need to retain tradition of volunteer workers in parishes. \nN.B. Who should be trained? for what should they be trained? \n15. FR. NICHOLSON'S REPORT: \ntouches on what was discussed in previous item. \n- perhaps RENEW and R.C.I.A. could run together. \n- should R.C.I.A. be optional or mandatory? \n16. V.C.S.A.: Priest Representatives: \nFr. Hally suggested Frs. Brian Bainbridge, D. Minogue, T. \nT. Keane. \n17. COMr'lITTEE ON CHILD SEXUAL ABUSE: \nDr. E. Seal, Mr. B. O'Callaghan and V.G. met (Fr. D. Torpey \nnot available) \n- Mr. O'Callaghan to look at N.S.W. model. \n- Dr. Seal will discuss a pattern of sex abuses. \n18. GERRY MULVALE: \n- Fr. Curtain enquired re G. Mulvale's status re R.I. \n19. \"l\"lARIAN CATHOLIC COUNSELLING SERVICE: \nno right to use \"Catholic,'' no matter how laudable their \naims may be. \nNE'1,T MEETING OF CURIA \nTHURSDAY, 11th. AUGUST \nAT 2.00 p.m. ",
+    "text_excerpt": "CTJH.221.06059.0159\n. ~·· .: \nCURIA MEETING: 14/7/88 \nMr. Exell congratulated on his appointment. \n' ; /; \nSECTION A: \n1. PROPERTIES UPDATE: Documents tabled, with comments on: \nDoncaster East: a pity to sell at present and break block; \nbetter to hold land and borrow some money. \n(Note: D.E.M.F. money needed to buy property in first place. \nShould it be sold at great profit? Does this constitute \nbreac of principle re D.E.M.F.?} \nNorlane: property to be sold, to permit St. V. de P. hostel \nto be built and school re-located. \nKjlmore: a) Pyalong: division within community, re re-locating \nand re-building of school. \nb) Wallan: needs watching re possible future development. \nN.B.: problems re local solicitor holding titles to \nseveral blocks and not producing them. \n2. SOUTH MELBOURNE: \nbe more so Financial situation very precarious, will \nsuccessor. Already a cheque has been stopped \n- seems clear that P.P. has complete freedom re Ryan estate. \nfor his \n- almost certain that parish money goes into \nMr. Exell to urge P.P. not to sell \nfraught with danger. \nOpen family organization. \nany property; any sale \n- need to think of next P.P. ! \n3. GREENVALE: \n- some 1000 objections have been received to liquor licence. \n4. GARDENVALE & NATIONAL TRUST: \nMr. Exel! has spoken with Trust representatives, to explain \nChurch's view. \n5. CENTRAL CATHOLIC LIBRARY: \n- Mr. Exel I to meet 1'C. C. L. Friends'\" group. \n- Jesuits not keen to keep up C.C.L. \n- \"Friends\" should be led to see that bookshop finances library. \nvery ·possibly bookshop could continue, but library would have \nto go. \nreport soon to be completed and presented to archbishop. \n6. LOAN TO I.C.E.: \n- has been done before and could be done again. \nwho owns I.C.E. properties? Best for purchased property titles \nto be kept in name of R.C.T.C. \n7. C.E.O. AUDIT: \n- report by Mr. Exell read. \n- N.B. C.E.O. Melbourne and C.E.C.V. overlap. \n- need to scrutinize all programs carefully. \n- present situation causes concern. \n- matter of final authority discussed. \n- discussion of administration of government grants. \nneed to consider matter of separation of melbourne from rest \nof Victoria. \nMatter to be referred to D.F.C. for discussion. \n- Aspects of audit to be referred to Fr. Doyle for clarification. \nWhat budgetary procedure does C.E.O. follow? Why a $lm surplus \none year, a $lm loss the next? \nCTJH.221.06059.0160\n.. \nCURIA: 14/7/88 (2) \n8. CROYDON: \nsale of monastery has fallen through; but plans for re-zoning \nand sub-dividing is proceeding. \nif I.C.E. wishes it can bid ($4m plus) \nmind quickly. Probably can't decide in \nbut has to make up \nsuch a short time. \n9. CLAYTON: \nfeeling is that $150,000 to much to spend on basic repairs. \nprobably can be reduced to $50,000. Mr. Exell to enquire. \ncould C.C.C. site be retained, with master plan for total \nre-building in stages. Some buildings retainable: e.g. Chapel. \n10 VIC'fORIAN PARENTS' COUNCIL: \na non- party political, interdenominational \nwhich does have an office on diocesan property. \n11 GENAZZANO PARENTS: \norganization, \nseeking more accommodation for country girls, blaming Church \nauthorities for non-support. \n- seeking Mr. Exell's help re finding accommodation. \n12 DOVETON: \nP. P. sti 11 keen to build church, despite instruction to desist \nfor five years. \n13 BUILDERS: \n- builders are not and will not be recommended, though builders' \nnames have been provided. \nSECTION B: \n14 COMMISSION FOR JUSTICE, DEVELOPMENT AND PEACE: CHARTER \n- Draft no. 2 tabled \n- Curia members asked to read and make observations by 21/7/88. \n15 N. P. I. CLOSURE - H1PLICATIO~S FOR PASTORAL FORMATION,: \nClergy seminar (14/7/88) raised pastoral matters re pastoral \nplanning: \ne.g. young priests say· P. P. s block new ideas; P. P. s say they \ncan't introduce new ideas on their own. \n- Thus, N.P.I. closure does have serious pastoral implications. \n- Some suggestions have been made: \n- Fr. Nicholson, using RENEW. \nC.C.C. prepared to offer some formation for pastoral \nworkers. \n- Sister Sonia Wagner to spend 1989 researching situation. \n- Fr. Dalton has some ideas. \nArchbishop feels a conference needed, involving above people \nand others, e.g. Fr. Garland, Fr. Doyle. \nFr. Dalton has discussed this with Bishop Connors and asked \nhim to be chairperson. \n- need to avoid overly academic, professional membership. \n- P.P.s need to be on any committee. \n- need also to cater for migrant and religious presence. \n- N. B. if any system/program is to succeed it must have support \nof P.P.s \nwhat are the economics of a system using lay assistants? \nCan parishes afford them? \nis there too much emphasis on professional, salaried pastoral \nassistants? \nWould permanent diaconate system help? Need it ·clash with \nlay pastoral assistant system? \nCTJH.221.06059.0161\n.. \nCURIA: 14/7/88 (3) \n15 . ( cont ' d) \n- Need to be wary of power game in area of adult education. \n- Need for training at many levels \n- need to retain tradition of volunteer workers in parishes. \nN.B. Who should be trained? for what should they be trained? \n15. FR. NICHOLSON'S REPORT: \ntouches on what was discussed in previous item. \n- perhaps RENEW and R.C.I.A. could run together. \n- should R.C.I.A. be optional or mandatory? \n16. V.C.S.A.: Priest Representatives: \nFr. Hally suggested Frs. Brian Bainbridge, D. Minogue, T. \nT. Keane. \n17. COMr'lITTEE ON CHILD SEXUAL ABUSE: \nDr. E. Seal, Mr. B. O'Callaghan and V.G. met (Fr. D. Torpey \nnot available) \n- Mr. O'Callaghan to look at N.S.W. model. \n- Dr. Seal will discuss a pattern of sex abuses. \n18. GERRY MULVALE: \n- Fr. Curtain enquired re G. Mulvale's status re R.I. \n19. \"l\"lARIAN CATHOLIC COUNSELLING SERVICE: \nno right to use \"Catholic,'' no matter how laudable their \naims may be. \nNE'1,T MEETING OF CURIA \nTHURSDAY, 11th. AUGUST \nAT 2.00 p.m. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0159",
+        "CTJH.221.06059.0160",
+        "CTJH.221.06059.0161"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0159",
+        "CTJH.221.06059.0160",
+        "CTJH.221.06059.0161"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "14/7/88",
+        "21/7/88"
+      ],
+      "bates_or_control": [
+        "Documents",
+        "referred"
+      ],
+      "agency_names": [
+        "Curia",
+        "Gardenvale",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<517010451E83A343AD38D209743808B4><AD3533CA4CD5B24485E1458E99EC84A4>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0159 . ~·· .:"
+    ]
+  },
+  "analysis_fingerprint": "d36455521f900e68e4a62284df36ba59ddca1253c9496cc3433be7274aa4af5b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7c\\7c90eb7ca00977f7cf56a7c7900ba6cee9cc2547e7d6d897dca756366aad1278.v001.json"
+}

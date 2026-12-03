@@ -1,0 +1,2192 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145650.627241,
+  "sha256": "89b04214f6bcef4f1a0e0e99a37effaf5ec85f63b84fd4ee24f54b5c67da2704",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.1004.0005.0002_R.pdf",
+    "name": "COM.1004.0005.0002_R.pdf",
+    "size": 30947472,
+    "mtime": 1795422067.2253222,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.1004.0005.0002_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.1004.0005.0002_R.pdf",
+      "retrieved_at": "2026-12-01T17:20:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.1004.0005.0002_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.1004.0005.0002_R",
+      "COM.1004.0005.0003_R",
+      "COM.1004.0005.0004_R",
+      "COM.1004.0005.0005_R",
+      "COM.1004.0005.0006_R",
+      "COM.1004.0005.0007_R",
+      "COM.1004.0005.0008_R",
+      "COM.1004.0005.0009_R",
+      "COM.1004.0005.0010_R",
+      "COM.1004.0005.0011_R",
+      "COM.1004.0005.0012_R",
+      "COM.1004.0005.0013_R",
+      "COM.1004.0005.0014_R",
+      "COM.1004.0005.0015_R",
+      "COM.1004.0005.0016_R",
+      "COM.1004.0005.0017_R",
+      "COM.1004.0005.0018_R",
+      "COM.1004.0005.0019_R",
+      "COM.1004.0005.0020_R",
+      "COM.1004.0005.0021_R",
+      "COM.1004.0005.0022_R",
+      "COM.1004.0005.0023_R",
+      "COM.1004.0005.0024_R",
+      "COM.1004.0005.0025_R",
+      "COM.1004.0005.0026_R",
+      "COM.1004.0005.0027_R",
+      "COM.1004.0005.0028_R",
+      "COM.1004.0005.0029_R",
+      "COM.1004.0005.0030_R",
+      "COM.1004.0005.0031_R",
+      "COM.1004.0005.0032_R",
+      "COM.1004.0005.0033_R",
+      "COM.1004.0005.0034_R",
+      "COM.1004.0005.0035_R",
+      "COM.1004.0005.0036_R",
+      "COM.1004.0005.0037_R",
+      "COM.1004.0005.0038_R",
+      "COM.1004.0005.0039_R",
+      "COM.1004.0005.0040_R",
+      "COM.1004.0005.0041_R",
+      "COM.1004.0005.0042_R",
+      "COM.1004.0005.0043_R",
+      "COM.1004.0005.0044_R",
+      "COM.1004.0005.0045_R",
+      "COM.1004.0005.0046_R",
+      "COM.1004.0005.0047_R",
+      "COM.1004.0005.0048_R",
+      "COM.1004.0005.0049_R",
+      "COM.1004.0005.0050_R",
+      "COM.1004.0005.0051_R",
+      "COM.1004.0005.0052_R",
+      "COM.1004.0005.0053_R",
+      "COM.1004.0005.0054_R",
+      "COM.1004.0005.0055_R",
+      "COM.1004.0005.0056_R",
+      "COM.1004.0005.0057_R",
+      "COM.1004.0005.0058_R",
+      "COM.1004.0005.0059_R",
+      "COM.1004.0005.0060_R",
+      "COM.1004.0005.0061_R",
+      "COM.1004.0005.0062_R",
+      "COM.1004.0005.0063_R",
+      "COM.1004.0005.0064_R",
+      "COM.1004.0005.0065_R",
+      "COM.1004.0005.0066_R",
+      "COM.1004.0005.0067_R",
+      "COM.1004.0005.0068_R",
+      "COM.1004.0005.0069_R",
+      "COM.1004.0005.0070_R",
+      "COM.1004.0005.0071_R",
+      "COM.1004.0005.0072_R",
+      "COM.1004.0005.0073_R",
+      "COM.1004.0005.0074_R",
+      "COM.1004.0005.0075_R",
+      "COM.1004.0005.0076_R",
+      "COM.1004.0005.0077_R",
+      "COM.1004.0005.0078_R",
+      "COM.1004.0005.0079_R",
+      "COM.1004.0005.0080_R",
+      "COM.1004.0005.0081_R",
+      "COM.1004.0005.0082_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 30947472,
+    "encrypted": false,
+    "page_count": 81,
+    "pages_examined": 81,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "t\u0017:łr(6û•Üm¥¥[Ú¾",
+      {
+        "hex": "c3aad19268daac4e8cd63ac6f7ad2457",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151120174106+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120174609+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.1004.0005.0002.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "20/11/2015",
+      "/iCourts.Stamper.Time": "5:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.1004.0005.0002.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T06:41:06",
+      "xmp_modify_date": "2015-11-20T06:46:09",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T06:46:09",
+      "xmpmm_document_id": "uuid:9ab36d73-5f55-4d3d-9b12-2e7094268eb8",
+      "xmpmm_instance_id": "uuid:3e0b81d2-c90e-4d1a-8f5d-a9ae87af212e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 136,
+      "text_pages": 81,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 875,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 826,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 961,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 833,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 661,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 710,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1052,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 785,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 756,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 791,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 651,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 645,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 842,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 14,
+          "text_chars": 1016,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 15,
+          "text_chars": 774,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 16,
+          "text_chars": 1061,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 17,
+          "text_chars": 882,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 18,
+          "text_chars": 1064,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 19,
+          "text_chars": 1013,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 20,
+          "text_chars": 676,
+          "has_text": true,
+          "image_count": 7,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 21,
+          "text_chars": 584,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 22,
+          "text_chars": 965,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 23,
+          "text_chars": 642,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 24,
+          "text_chars": 1066,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 25,
+          "text_chars": 868,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 26,
+          "text_chars": 940,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 27,
+          "text_chars": 630,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 28,
+          "text_chars": 667,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 29,
+          "text_chars": 745,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 30,
+          "text_chars": 796,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 31,
+          "text_chars": 868,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.6,
+            "top": 856.36,
+            "width": 623.6,
+            "height": 869.36
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.6,
+            "top": 856.36,
+            "width": 623.6,
+            "height": 869.36
+          }
+        },
+        {
+          "page": 32,
+          "text_chars": 1055,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 33,
+          "text_chars": 605,
+          "has_text": true,
+          "image_count": 7,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 34,
+          "text_chars": 965,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 35,
+          "text_chars": 1090,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 36,
+          "text_chars": 1187,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 37,
+          "text_chars": 1341,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 38,
+          "text_chars": 822,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 39,
+          "text_chars": 1309,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 40,
+          "text_chars": 1186,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 41,
+          "text_chars": 1041,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 42,
+          "text_chars": 1155,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 43,
+          "text_chars": 872,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 44,
+          "text_chars": 838,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 45,
+          "text_chars": 975,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 46,
+          "text_chars": 1161,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 47,
+          "text_chars": 966,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 48,
+          "text_chars": 1239,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 49,
+          "text_chars": 1099,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 50,
+          "text_chars": 1135,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 51,
+          "text_chars": 832,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 52,
+          "text_chars": 1199,
+          "has_text": true,
+          "image_count": 6,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 53,
+          "text_chars": 1634,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 54,
+          "text_chars": 1128,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 55,
+          "text_chars": 1285,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 56,
+          "text_chars": 1097,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 57,
+          "text_chars": 916,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 58,
+          "text_chars": 1141,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 59,
+          "text_chars": 1017,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 60,
+          "text_chars": 1116,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 61,
+          "text_chars": 1086,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 62,
+          "text_chars": 1447,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 63,
+          "text_chars": 1291,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 64,
+          "text_chars": 1184,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 65,
+          "text_chars": 675,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 66,
+          "text_chars": 1044,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 67,
+          "text_chars": 1467,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 68,
+          "text_chars": 1188,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 69,
+          "text_chars": 677,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 70,
+          "text_chars": 837,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 71,
+          "text_chars": 779,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 72,
+          "text_chars": 955,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 73,
+          "text_chars": 830,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 74,
+          "text_chars": 710,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 75,
+          "text_chars": 1034,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 76,
+          "text_chars": 893,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 77,
+          "text_chars": 882,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 78,
+          "text_chars": 1213,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 79,
+          "text_chars": 865,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 80,
+          "text_chars": 512,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 81,
+          "text_chars": 165,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "89a4930b6b8798c07a0afb9a40fa789b8f3aea0c5c54fa77c160025db8f58c18",
+    "text_chars": 76865,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89b04214f6bcef4f1a0e0e99a37effaf5ec85f63b84fd4ee24f54b5c67da2704.v001.txt",
+    "text": "! ... \n, .... \n( . : \n\\ _ _, : \n(i\":· \n• \n..\\I\" \nBRA.ONE. \nName: MARIE BRASHER \nAddress: REDACTED Mt . Eliza \nTelephone: \nOccupation: \nDate of Birth: \nPOC= Peter o•callaghan \nMB= Marie Brasher \nB= Michael Brasher \nPOC: This is an interview I'm having with Maria, \nMB : Marie, M-a-r-i-e. \nPOC: Marie Brasher, and present is her husband, Michael \nBrasher and they live at \nB: REDACTED Mt. Eliza, you should now \nthat. \nPOC: Now the reason I ' ve come in is because, as you probably \nknow, I've been appointed an Independent Commissioner \nto enquire into allegations of sexual abuse by the \nclergy, and I ' m really in the role of just as if I \nwere a Royal Commissioner if the Archbishop is the \ngovernment of the Archdiosces and he's appointed me in \nmuch the same was as governments appoint persons to be \nRoyal Commissions to enquire into corruption or \nCOM.1004.0005.0002_R\n( \n...... ; .... \n\\ \n.... \nMB : \nPOC: \nMB: \n-2-\nwhatever, sometimes the appointer gets shock with the \nreports that th~y get, there's many a Royal Commission \nor a Commission which does11 1 t do what it's hoped to do \nbut however, my role is: one which is quite independent \nof th~ Archbishop but, it's. a job that I 've done in \nother fields on plenty of occasions. \nAs far as Father Searson is concerned, you were a \nteacher at Doveton when . \nhap.pening \nPOC: Yes, I can help you because \nMB: I havn't looked it up on purpose because I don't \nwan~ to start making things up I just want to \nremember it as it is. \nPOC: As a replacement teacher Mrs. Marie Brasher in \ngrade 5, she's only been at the school this term \nand that was dated the 11th of November 1985. So \nwhere did you come from, previously \nCOM.1004.0005.0003_R\n-3-\nMB: I would have been in Darwin before then for three \nyears. \nPOC: I see. \nMB: And I taught there at the cathedral School in Darwin \nand before that I had a certain amount, not much, \n( relief teaching only gone in to Avell College for \nsix months when they were desperate, because I had 5 \nlittle children, so. \nPOC: So that was, you had a bit of limited teaching \ntogether with your maternal duties and then three \nyears in Darwin. \nMB: 2 and a half years teaching, but I was there 3 \nyears. \nPoe: And then, it was after that you came back to \nMelbourne and how did you come to take the job at \nDoveton. \nMB: I used to, I started doing relief work in 1984, our \nchildren were all fairly upset about the move back \njust leaving friends etc. , not so much moving back to \nMelbourne, but leaving Darwin was the problem so I \ndecided I wouldn ' t put in for full time work for 1984 \nI'd just cope with keeping the kids rolling and happy \nCOM.1004.0005.0004_R\n( \nc::· .. ,, \n(. _; \n(f!:'.\" \n-4-\nand settling them into life again, in ~ another place \nand I just did relief work and I . was rung to go out to \nDoveton. \nPOC: I see. Relief work for the CEO. \nMB: Yes. \nPOC: And had you done much before Doveton, do you \nremember. \nMB: I used to go to Doveton and Glen Waverley, what's that \none out on, Highbury Road, .that one. \nB: They were more or less adhoc weren't .they. \nRing the night before and say we need someone. \nMB: Adhoc, it was relief teaching. \nPOC: But the position at Doveton w~s somewhat more permanent \nthan that was it. \nMB: If it's the year that things \nhappened, you see I ' ve deliberately not gone any \nfurther, it was 85 I thought, or 86 \nPOC: Well I think you can take this document as fairly \nacc~rate because it' s a memo from Sister Joan Power \nCOM.1004.0005.0005_R\n( \n! : \n\"·· / \nB: \nPOC: \nMB: \nPOC: \n·MB: \n-5-\nto Father Doyle and what it says is that Allan Dooley \nhas visited me this morning for assistance i n resolving \nthe problem I shall outline, and he then says, or she \n~ays, there is a repla6ement teacher Mrs. Marie Brasher \nin grade 5. She has onl y been in the school thi s term. \n. ~he rest of it would be right. \nIt was grade 4, I had a Shirley, ~~~~~~~l \n· -· ~e;:-j this is when things were happening, I \ndon't know, because I could have done other work, I had \n-a .grade 3 for awhile. \nw~~4 · ;,'ecreh'~~~..-~: · s.0Jn_e.l\\l~t~ \n.. ·!.I ~~~~li{~e}i~}. ~'~~~l~ \n~~~~~~-\nMB: That's right. \nCOM.1004.0005.0006_R\n( \n-6-\nPOC : And the, let me see I've got some notes from Shirley \nwhom I spoke to the other night, I ' ll be writing to \nher again. \nMB: Shirley Whitely she is. \nPOC: She's teaching at Wonthaggi. \nMB: I was nearly right, Kilkundar. \nPOC : It might be Kilkunder for all I know, in .fact you \nmight be right. I just wanted to see if she made a,· \nshe told me, doesn ' t matter, anyway, we'll come back \nto that. Anyway whatever was the class you ' d \napparently gone there \nMB: From about August, through to December. \nPOC: That would be right. \nMB: . couple \nof years before that he ' d buried my 18 month old \nnephew, my sister lived at Sunbury and he as the \nPP there, he was well \nPOC: \nCOM.1004.0005.0007_R\n' .. J \n. ••\"'}_ .. \n!TF~:\"';:·: \n· .. : ........... \nMB : \n- 7 -\nI didn't know that, he had \n. . . \na 'reputation with money and with li~ing and when my \nnephew died_, my sister ~anted the cur·rent Parish \ncurate who ' d been wqnderful to them \nPOC: Phil O'Donnell \nMB: \nPOC : \nMB : \nPOC: \nXes. Not The Father O'Donnell, much younger man, \n- very .nice ·one. She .wanted him to say the funeral, \nand Father Searson wouldn ' t let him, :he said he \n~anted to, what he wanted in her opinion, he didn't \neven .know them, clapped eyes on them, he had seen \nthem but didn ' t know who they were really. \nDid the requiem take place at the main church at \ns~nbury. \nLittle old \n· What would be the principle Church at Sunbury. \nMB: There was another one wasn ' t there. \nPOC: The point of that .was, that what he'd done was so \nfar as Father O' Donnell was concerned, was to have \na mass roster which precluded O'Donnell from saying \nMass in the principle church. He was only allowed to \nsay Mass in the outlying Churches. That would be \nCOM.1004.0005.0008_R\n-8-\nconsistent with that that he would have insisted on \nit for that purpose, but in any event, whatever the \nreason he said the Mass \n: MB: Yes, and that really added to her grief, but you \nknow, at the time I didn' t that wasn ' t \nPOC: Did he do anything bizarre during the Mass. \nMB: No. We were all terribly upset so I don't know. \nPOC: But you would have remembered if he'd done something \nextraordinary I suppose in the service itself. \nB: Yea, I suppose so. \nPOC: There are some occasions when he apparently has. \n\\., / \nMB: Yes I know, I know of one. Friends of ours, \nPOC: And was your sister a teacher. \nMB: No, she was just a home mother at that stage she had \nthree little ones \nPOC: That just shows you, \nMB: I ' ve got two sist ers teachers though. \nCOM.1004.0005.0009_R\n( ' \n- 9 -\nPOC: Ah, \nMB: And Pat came out, my sister· Pat also relief taught \nout at Doveton but she subsequently got a job at \nHoly Xavier Glen Waverley North, · I was trying to \nremember, the one on Highbury Road~ And stayed . . .. . \nthere because that was her kids ' parish and she \nstayed there. \nB: Just interfering a bit, but was Father Searson at \nMt . Waverley at one stage. \nMB: Yes. \nB: Did you meet him there. \nMB : No the only thing I had to do with him there was \nmy husband used to work over weekends arid I can \nremember with a new born baby struggling to- get into \nthe church, and I got there about a minute or two \nlate with the baby in a heavy carrying bas~et and \neverything else. \nPOC: That was at Glen Waverley. \nCOM.1004.0005.0010_R\n( \n-10-\nMB: Mt . Waverley. \nB~. So that must have been when \nMB : That was when he was ordained, just after he was \nordained.·; . \nB: Oh, a lot earlier. \nMB: When our .kids were really really tiny. \nB: Early ?O ' s. The only reason I raise that Peter \nMB: I ' ve got a prejudice, I didn ' t know what I was heading \nPOC: \n·in for I can tell you now. \nHe was assistant Priest at Carlton 62, then South \nMelbourne 66 to 68, then campberwell South 68 to 69, \nthen Mt~ ·Waverley in would have been in 1969 to 72 I \nthink and so, anyway, O. K. \nMB : That's the only time. \nPOC: Well, this memo I've got here says, she's only been \nin the school this term but has a sister, that' s you, \nhas a sister on the staff at Sunbury. \nMB: No, see I didn't have a sister on the staff. \nCOM.1004.0005.0011_R\n- 11-\nPOC : And has had other contact with places like Rupertswood. \nMB : Oh well, she wasn ' t on the staff but he did extra-\nordinary things at Rupertswood. \nPOC: Where she says Father Searson was asked not to return. \n/ ., \n( \nTell me what you can remember about that. Don't \nthink I ' ll be going back this far but, \nMB: \nPOC : At Rupertswood. \nMB : Something along those lines. \nB: Where did you get it from, Carmel. \nMB: Carmel, yes, because she was going to send. her \n' \nPOC: Was she the mother of the child who died. \nMB : Yes. And um, the Salesians there, and they were \nvery good to my sister the Salesians, they got a \nCOM.1004.0005.0012_R\n- 12-\n.. \nsyste~ of boys corning around to ·help her, her \nhusband had a breakdown after the baby died and , \num, \nPOC: . You ' re. no relation to Lloyd Brasher are you. \nB: No, has he got a lot of money. \n( \nPOC: No, he used to be :a fellow I knew in Horsham. \nHorsham is my home town. \nB:· Reall y. \nPOC : And; it was long long ago. \n~: I used to have a bit of a contact there to, with \nthere was a guy called Fitzpatrick who ran the \nBull and Mount Hotel. \n· POC : Oh yea, knew him very well . \nB': Nice guy. \nPOC: Yes indeed, . \nB: Very close friend of his nephew. \nPOC : Was that right, I was a mechanic before I was a \nCOM.1004.0005.0013_R\n- 13-\nlawyer and I knew, but then I acted for Fitzpatrick \nB: And the other, prior to my starting to go out with \nMarie I had a romantic interest with a lass by the \nname of Gafney and her father use to be head of, the \nprincipal of the high school there. I've got a lot \nof time for Horsham it' s a lovely place I reckon. \nPOC: Yes, it is, I don't get back there nearly as much \nas I ' d like to. Well, I've heard about, and I've \nalso heard some tales of misdeeds by the Salesians \ntoo . \n. B: Yes, that's true, Graham Sleeman that's why he left \nI think. \n\\ \n'-... ~-..... \nMB: ~! \nPOC: Well what happened that caused you concern, if \nanything at Doveton. \nMB : Um, I don't remember the precise order, as I said \nto Michael I talked to Graham about it, and he could \nhave gone through files and found out when exactly \nCOM.1004.0005.0014_R\n( \n\\ / \n-14-\nthings happened and al.I of that because we have kept \nup with Graham, and I t _hdught he ·took a very brave \nstand and got slaughtered for it, but, um, so. I .. \nhavn' t got, the order \nPOC: You ' re saying he never resigned, by anyway, in \nfact he ' s comin~ d6wn next Th~rsday but r was \nspeaking to him o~ the phone this morning, he doesn ' t \nsound terribly fit, tnat is, he's coming. '.d·own wi th \nhis wife, he seemed to me to. be still in :a pretty \nnervous \nB: He gets very wound up. \nMB: I said to my husband, you ' ve got no idea what damage \nthis has done to me. I think he might, I don't cry, \nI can tell you now, _ I know what sort of going over it \ngives me the heebies, but anyway . \nPOC: Take your time. · Believe me, . I have tones of people \ncrying here. \nMB: I hate crying. \nPOC: It's a very natural thing and particularly, when \nyou, when you, how about if I do it this way, that \nI read this stuff that I've got and you can correct \nit if obviously it isn' t. \nCOM.1004.0005.0015_R\n-15-\nMB : Ye!?· \nPOC: What· this memo said was, I just read you the trailer \nwhere Searson was asked not to return that would \nprobably be dead right. Father Searson is returning \nfrom holidays and this grade 5 teacher well may be \ngrade 4 teacher, understands that he will probably call \n::~::· .. ~~ for her children for confessions on this coming \n\"'··;::.: \nThursday. \nMB: I'v been thinking, I think that was the thing that \nwas the straw that broke the camel's back, ~ \nPOC: At that stage. \nMB: No, nothing. So I had no, the office were very \nprivate they did not pass on things unnecessarily, \nthey did not want his name blackened or anything \nlike that, they did all the right things but what \nhappened I think to start me getting the heebies, I \nCOM.1004.0005.0016_R\n-16-\nthink it happened first before all these· other \nthings. I get to school quite early at 8.00 ~r · \nsomething like \nPOC: Sure. \n( ' MB: \nit ·~ eith_er: just in one pony. tail or- just roaming fre_e , . ... :.·. . \nit Was.·.: really beautiful hair 1 SOmetimeS .in pl.ai tS I but .: ·:-.. · :. . . ' \nqttit;e.::,-i o_ften _j.ust .. falling free, and a lovely head of · .... • . ':. ··~· . .:\":.· · ~· · . _ .. : .:.·.· .... ·~ ·. ·: · . ' ' : \n<hairf('and :: um~ ·a'i1yway , · she!d always come in with me,· my ..... ... \" .; ' :·,···· ·' ' ........ _ ' . ' \ncI.~~)~'¥.'R~c:>:nt:::: h.ad : : a :totally glass _wall facing: out onto the .. i:. _ _ ., _.... . . .. .. .. .. .. .. .. . . . . \nc~ htra:i: .~-pi'ayground arid 'you ~l~o . saw the presbytery froni \nd~~E~:Uiria/W.e:· were busy· making_, badges for people who \nknew their Tables, this morning, I can still see us \nmaking them. Little red love hearts, . because things· \nl i ke that have stayed in my mind, but time and \nsequence have all gone because I got such a shock . . Urn, \nCOM.1004.0005.0017_R\n( \n... ~.~}., \n~, ... :,;, \n, ... -\n-17-\nPOC: How old was she then.· \n·: \nMB: .Nine . \nPOC: ,And was anyone else in the room with you at that \ntime. \nMB: No., because nobody else got there at eight. Kids \nwere arriving:, they didn 1 t. want to come in, that was \na punishment to come in on a fine day, you came in \nwhen it was cold and wet. She wanted to come in and \nhelp. There were probably kids on the lower playground \nanyway, I thought oh well, I ' m going over, there'll \nprobably be someone in the staff room, cup of coffee \n· and doing : a bit of photo copying and all that sort of \nthing so I said, if you don't want to stay here come \nwith me . So she came with me and we were in the \nstaff room and when we came out of the staff room he's \nthere waiting for us . . And_ he started making, he never \nmade small talk with me . :B--~·~ -:~ §~;m\"V~~l-· \nCOM.1004.0005.0018_R\n( \ne \n( . \ne \n-18-\nthat got me very uneasy, it's the only way to describe \nit in fact it rather upset, I don't think I even told \nyou that. \nB: Not then. \nMB: No, and then. \nPOC: You're reasonably confident that was the first \nalarming thing that you observed. \nMB: No, probably what happened was we'd been to confession \nand then we'd had one week, that was the grade 4, theri \nwe had a good old fashioned mission and again the \nkids went to confession and then the next week when \nconfession came up grade 4 came up, see I don't know, \nthere was just too much, all that happened at once and \nI don't know what order things happened in. I can't \nremember. And they insisted, I went to Graham and I \nsaid look, this is what's happened, this is the third \nweek in a row that my children have been to confession \nand or reconciliation as they call it, ~ .... J : .: .. : ~ ... . _: .. ·.! ..... : ~· ... : .~ .•. ...:. .. t : ~,: .. ~. : \nPOC: Tell me this, when you take them to we'll call it \nconfession, more familiar, you take them from the \nCOM.1004.0005.0019_R\n; ' \n( \n-19-\nscho_ol to the Church. \nMB: Mmm . \n· POC: Usually at' what time in. the morning. \nMB: · About ten. • \nPOC: .. Yes, · and he ' d be, you had a conf essi onal box there. \nMB: . Mmm. \nPOC: Not an old style confessional box, but just a room \nr· suppose. \nMB: A room in which he closed the door. \nPOC: • si?:oW, s~ meri.t '\"in--the':chd> syst em '__whe:r_l ·: you h ad t he \n· P~f~.s~I:fi:i~:~tlie · ~'iadie· ··wrt:h:: th_~ · · · · ·· · ., \nB: \n·.~:·:,..:,~\"!!' , ........ ~\" -·-· ·,.~ ... .. . -::·'!'' • . • • . . .• .,,. . ...... ,:···. •.• • \n:~-or.: :tt.h\"e , modern one ·where: they sJ.:t: ·p n . eacq side of . \n; \"r'\"t ,._ _.,_, ., ..... . , , ~ I • • ' • •• ' • I ' •-,. •.(1- ;, Jt ·., I \n-::;tne'~ - commun1on · rail ::or something.· ·· •. ~·-.. ; ; ..;;• .. ;..-:, . . . . . . '.. · . . . \nPOC: Yes, in any event, but that was the thing and he \nclosed the door. And how many kids would you \nusually have in your class. \nMB: 30 probably somewhere near 35 because we always \nCOM.1004.0005.0020_R\n( \ne \nc e \n-20-\nhad the maximum. \nPOC: And then, and how long would confession take. \nWould you go over in a bunch and come back in a \nbunch. \nMB: Usually you went over as a whole class and that was, \nbecause there was no one to leave with them, you \ncouldn't leave kids unguarded, sort of unsafe, little \ndid you know that, but you couldn't send them back \nto the classroom, you had to stay with them and I \nwasn't prepared to send kids into him, I thought, no. \nPOC: -~~1~-immret~~~-~~-Bij: . _,.· \nb~· ~= \nMB: . : ~· . \nPOC: \nMB: Mmm. \nMB: -~~\"\"Ef ~~~~;,<:flu~: ~~- tMi::~~~i?'n~ '..- ~s•W~-~if'Rtffg . \n~~ .. nh~~eaar~ ··.1 ·. :~.~.: ... ~~~...-. ?it \nCOM.1004.0005.0021_R\nr \ne \n\\ __ \ne \n-21-\nI thou-ght, mmmm, :even good manner would say, drop \nyour han:ds sort of. \nPOC : . And, so you went to Graha~ did you. \nMB: Yes. \nPOC : And you said well look, you're not· going to take \nthem to confession1 that'~ it. \nMB:· Yes . \nPOC: And, what happened after that. \nMB : Two people form the CEO came and saw me. Allan \nDooley who ' s suppose to be our .CEO rep. \nB: What do you mean our CEO . \nMB: He was supposed to be the -representative of the \nteachers to the CEO. \nPOC: A Priest. \nMB: Yes, a Priest. I don't know who it was. Allan \n.·: \nCOM.1004.0005.0022_R\n( \ne \n-22-\nDooley will remember he's now CEO with South \nAdelaide. \nPOC: Yes, I've spoken to him. \nI've got a file of his, I just had half an hour \nconference with him. But, well the Priest, wasn't \nHilton Deacon was it. \nMB: I don ' t know. I was so shocked by what happened. \nPOC: Well tell me what happened. \nMB: Well in my innocence I thought they would be able \nto protect the children. Someone sort of said to \nme later, what had happened and what disquiet I \nfelt and I felt I couldn't take them to reconciliation \nanymore. Now, as I said it's a long time ago, this \nis 1997 and its 1985. So I can't remember verbatim \nhave to send them to confession. I'm saying no, no \nI don't, I have a right to a free conscience, I said \nI'm sorry I ' m not sending them, you send your kids \nif you like, but not taking these kids to \nreconciliation. And they said, don't know how it came ' \nup, I know I did then say well if you won ' t do anything \nCOM.1004.0005.0023_R\n( -\ne \n-23-\nI'll have to tell someone else. I do~ ' t know who it \nwas, I didn ' t ever tell my brother who was a lawy.er '· \nbut I let them know I had a brother who was a lawyer. \nPOC : Who was he. \nMB: John Hibbett and he ' s. \nPOC: Hibbett and · McKin is it \nMB: No, Engall Lobb and something or other, Lakes Entrance \nand I never did tell him because I just felt I was -\nreally ashamed of my Church. \nB : Cah.' Lt:)'us~ -·butt· in, did 'they come · out. and see you at \ntne:~~ ·schoor~ : or:· .· · ... . . • :.·~.·~'· \"'.;. \nMB: Yes. \nB: Subsequently aid. you have to come· into the city to. \nsee them. \nMB : No, no. \nCOM.1004.0005.0024_R\n( \ne \nC .. ·' \ne \n-24-\nPOC : \nMB: He was held up at the office and said will you take \n..... f · \nthem over to t he Church. I said I ' ll take them · \nove·r\\~ to the church but I ' m not · sending them in so \nh.e . ··~~me · over then, yes. \n.. ~ \nPOC: And was that the, that's what getting towards the end \nof the year now, that would be the last confession for \n85. Did you stay at the school. \nMB: No, Graham offered me employment and I felt he wanted \nme to do the grade 4 again. I said no I couldn' t, \nthere would be ongoing hassles where I would have to \nsend them to reconciliation yet again and I said I'm \nnot, I'm not going to do it. Because I'd then heard \nother whispers from whom I don ' t know, about other \nthings happening in reconciliation. Father was \nsupposed to always have it out on the alter and when \nI went back when Graham left and they got in Lally \nMcGrath, all the old rules dropped. He immediately \nhad them back in the room, now this is hearsay, this \nis real hearsay, so can I say what ' s hearsay. \nPOC: Oh yes . \nCOM.1004.0005.0025_R\n-25-\nMB: Lally told me that one time when she went over~ he's \ngot the child sitting on his knee . in the cortfe.ssion \nbox. \nPOC: O.K. \nMB: And Lally's dead so you can't confirm that. \nPOC: And, but, the point though at the time you . left which \nwould have been the end of S5, the procedure was still \nor had been to take the children· to confession, they \nwould be taken into the confession ro'om or box and \nthe door was closed. \nMB : Mmm. \nPOC: You believe some time later there was a policy of \nconfessions being heard .on the alter, \nMB : Or the door left open. \nPOC: Well I think what happened was from what _.I can gather, \nthere was a situation, situation was resolved somewhat \nby and I havn't been able to discover how that came \nabout, there must have been some confrontation, and \nso he then heard confessions sitting. on the alter. \nCOM.1004.0005.0026_R\n-26-\nMB : Not for long though. \nPOC: . W~ll, that ' s why I was interested to hear you say .. \nthat, I think that's what I understand it has remained \nthe prac:tice. \n; \nMB: S.ince 1985. . \n( \ne \nPOC: That's the impression I got. \nMB: Don ' t think so, t h ink he had them in the room again. \n. . ,. \nL went back on a relief basis and then by the time. \nPoe: \"wlie\"h\": 'd.la ·you go back on a relief basis. \nMB: Wh:'en \\: Eli.ei~:· i-iew principal came because the school was ... _....... . . . \n;,'~: '.l:.7\" .... ,:.\"'\"·~·--·..,,::· ...- . ........... : · . • .- . .. . . • \" • -\nin. a_bsbl:ute disarray; . the·.: parents had gone to the \n·: pa:p'ed:·s>and :·tr:i,ed · E~F9 et' ·:ria of him~ .... · . .. ::...· ... : \";· · ·\" ,. • · . \nPOC : This is 86 you're talking about. \nMB: Yes, and it was a really, the place was in a big \nmess. \nPOC: Did you know Lally before she went \nMB: No, no. \n--------- --·-· ....... . \nCOM.1004.0005.0027_R\n( \ne \n·--\n/ \n// - 27-\nPOC: \nMB: Yea. \nPOC: You weren ' t relieving again after 85 and before . \nGraham resigned. \nMB : I came in on a relief basis I said, but i: I 11 never \ntake any .. \nB: Adhocs. \nMB : Adhocs, relief, not fill-in. \nPOC : Not saying, there's the teacner of grade 4. \nMB: No. \nPOC: And how frequently during .let' s just trace it. · \nthrough during 86 would you. have been at Dov~tort \nwould you think. \nMB: Oh, quite frequently because ·they were, well I . \ndon ' t know how to put it, do you want to turn it \noff for a second because this is real ly libelous. \nPOC : If you tell me anyway. \nCOM.1004.0005.0028_R\n- 28-\nMB: I ' m not supposed to know t h ough you see. \nPOC: YOU teil. me. \n.. MB : Well Father Searson used t o rob the office at the \nweekend. You know that \n( \nPoe·: I ' ve heard about that. \ne \nI've heard a lot of things. \nMB: Every week. He paid cash for that church and that' s \nwhy that school was so down, and the kids so poor. \nPOC: How do you know he robbed the office. \nMB: That's why I didn't want to tell you you see. \nB: Look, -this is all off the record, Peter is just \nMB: Yes, but I'm breaching a confidence with somebody \nwho said don ' t tell anyone, \nPOC: But you got that from someone else. \nYou didn ' t see him do it. \nMB: \nCOM.1004.0005.0029_R\n( \ne \n- 29-\nPOC : REDACTED \nMB: No. \nPOC : Do you know REDACTED \nMB: I taught his daughter in 1990 I think it was or .89 . \nPOC: Well I certainly won ' t ask you to breach a con+idence \nbut \nREDACTED MB: It was higher than it was someone who \nshould have known and did know what :went on. \nPOC: Yes. \nMB: Just Lally. See Lally ' s dead and she said this is \nsomething you really can ' t tell anyone and I \nthought. \nB: But that was in a different environment. \nPOC: And the thing is that whatever, there ' s a famous \nsaying an old years ago, that a person who is \ncommitting a crime cannot make another the repository \nof his confidences and continue to commit t he crime, \nthat is, you can ' t say, in my view if you have \nCOM.1004.0005.0030_R\nI \n\\ ,I \n- 30-\nknowledge of what may be a crime, then confidences \nunless yoQ1 re a confessor don't really apply. But \nthat's another issue I ' ll be looking at but what I 1 m \nmote interested in is \nMB ·: The sexual \nPOC. : Oh · yes, I 1 m interested in everything because my \nbrief is professional misconduct as well as sexual \nabbse _and physic~l assaults and so on. I ' m looking \nat the .whole gambit of his conduct and I ' ve got to be \nof course fair to him but I'll be confront ing him \nwith these things but I ' ll come to that later. -\n~: 0u~, .¥·. _. ma1i;i~Bi••~~, · ~w.-~it~~~fii~~J~! \nMB: Many times. \nPOC: And you might ·be in grade 5 or grad 3, or whatever. \nMB: I might have 'Qeen in whatever grade ~.!\\i~if~·. t~· \n·:···,-·_·· :·.,s: · \n······· .. . : .. . \nCOM.1004.0005.0031_R\n- 31-\nPOC: Did you have any particular observation of Father \nSearson in that year, the year 86, the year before \nGraham left. \nMB: You mean. misconduct -wise. \"\"· \nPOC: Yes. \nMB: I don't know whether that was the year he docked \nall the teachers of one week of their Christmas \nwages or not. He was a very extraordinary man is \nthe only way to put it. \nB: Well what was that story. \nMB: ~w'-;i:;;\"'l!1\"~'·- eJ· ~·~i$-':\"' , ~-@~if,ijlen$i~·€mas~eh·errU'e~,, !t: it'.h'etr.;moi:i:E!M:~'fl;,·;to.·.~ttJZCl ..,..~- l~h W\"fl<>~!l . ~~·a.i.-.~, . . ;.1~~•1(111190tt1-<' ~~~~r.*°p~ \nci~~m,, an ··:.- jJ}ii~W~~~ s·up · 0~lil-o~~-~~ \nPOC: Did you have much personal contact with him. \nMB: You're expected if you're on staff to stay fdr \nstaff meetings and he would be there for that. \nNo. \nPOC: Did you go to the staff meetings at which he was \npresent. \nCOM.1004.0005.0032_R\nl .. \ne \n- 32-\nMB: i When I was: required to, yes I did. Yes. \nPOC: And d.id. yo~ notice anyth~ng strange about that. \nMB.·: We l l the staff meetings were always strange. He used \nto,. ·we . were made to ther e was no volunteer about it \nat all, at one stage study, I ' ve forgotten what book \nbecause no.- one, immediately once the enforcement was \nthere we had to do this, everyone, your interests just \nwent out the window. \nPOC: What about going to Mass. \nMB: ~Y~is ; :.there· were'·enq\\iiries about that and how m~~y .. ,. ·i \n. ' bri.desi · in .. our · days were virgins, all so very wei rci\"\".'j \n·-, \nand·· .. ~ii~ y_ou ·hear about STD' s and I thought he meant · · \nS'l;'I) ; phone ~ ·numb~rs . I was very innocent. · . I j'us.·( · ii~~ : .... : . ... . • ' . . \nB: What's STD. \n:·:J :'.Be '.!nfd.dle: of a staff meeting. . . \nPOC: Was that, did that happen more than once a sort of \na reference to sexual connotations. \nMB: Probably. But this one just floored me because I \nthought it had nothing to do with what was being \nCOM.1004.0005.0033_R\n- 33-\ndiscussed around and then all of a sudden, oh yea, \nwhat is he on about. \nPOC: Well I ' ve spoken to a number of other teachers and \nthey said the unmarried ones were sort of queried \nas to their habits. \nMB: And before you got a job you had to prove. \nPOC: And the \nMB : I knew that, but that's hearsay again isn't it. \nPOC: It is but the, apparently last year, at a staff \nmeeting he continued the same interrogation of the \nyounger ones and said to the married ones, well it' s \nnow lent. \nMB : \nPOC: Had he told you that too. \nPOC: You obviously didn ' t tell your husband. \nCOM.1004.0005.0034_R\n- 34-\nMB : He ' ~ a very weird man, you just didn' t . know what \nh e was going to do next. : \nPOC: ~l~ight, so then~ then, so 87 'Lally came and you \nstill did adhoc relieving. \nMB : Mmrn.: \nPOC: And she was . ther~ · and you were visiting fairly \nfrequ'ently. \nMB : Oh yea, and then I took on, I took on a year I think \na year 2 for a term, and prep for a term and grade 1 \nfor a term and Lally said to me after I ' d , well most \nof each of those terms not quite \nB: This would have been 87 would it. \nMB : Or 88, and then 87 I was just relieving still and \nfilling i .n . . Lally was good in that she would just \nsay yes to his place and plod along and just try and \nget round a lot of the nastiness that way and 87 \nwasn't so· .bad. He was still coming out with weird \nthings at the staff meetings and all of that but, \nand his insistence, but that's not wrong, a lot of \nhis peculiarities are not illegal or immoral \nPOC: Just eccentric. \nCOM.1004.0005.0035_R\n-35-\nMB: Well he's very eccentric is the only way and he'd \nlie at the drop of a hat. \nPOC: can you give me an example. \nMB : Oh, even over the money that he took, oh, terrible \nr-· mistake, and we knew it wasn ' t a terrible mistake. \ne \nB: How did you know. \nMB: People had had to fight him for money before, and he ' d \nsort of occasionally, not all the time, occasionally \nyou ' d be made wait for your money, like I'll come \nPOC : \nover at play time, then I ' ll come over at lunch time, \nI ' ll come after school, I ' ll come tomorrow, Thursday \nand Friday being the play days and you ' d just sort of \nlearnt that he never went past the -door but he played \ngames, he played games everywhere. \nNow when did Lally start to get sick. \nMB: She was sick when she arrived. She found out she \nhad bowel cancer that had gone through the wall of \nthe torso so she knew, she ' d had radical treatment \nbefore she got there arid ' she was good, she came ' \ngood; · Until 1 . She died in abOUt 9 3 1 We Id j USt IDOVed \nto Brisbane and I ' d missed out on hearing about it \nCOM.1004.0005.0036_R\nPOC: \nMB: \nPOC: \nMB: \nPOC: \n-36-\nuntil she as actually buried. \nShe ' d been ret.ired for a ~ oupl.e of years .. . \n• And she was off and on at . Doveton because she took \na deal of sick leave. \nShe came to wo·rk whiie she was having the chemotherapy \nand . the radiation an·d ·she did a good job, she didn ' t \nshe .had some time off :but not massive times off. That \nwas that first year she was there, and everyone sort \no~ :pulled in behind her. · .':I'here' s a certain number on \n• . . , ' .~:. .::1.; \n<:s~aff / Wh'c) :i: d\n0\n0n I t Want tO name, that have SOrt Of \nag,~eed ·that . Father ·is. : sexually off. But you can' t do \nanything about that because a lot of them are like \nthat. \nWho are they. \nMB: I 'just said I didn't want to say. Because I said \ntd ~ this woman who w~s taking her class over to \nreconciliation, look whatever you're .doing make sure \nhe ' s got the door open or he hears them out on the \nalter. Oh, you know, you can't do that, and he ' d · \npull kids in off the playground and you'd be out there \nare lunch time or, I felt like God ' s police the whole \n... ···-· ---·----- .. . .. ··-·------··----··-·-·· ... -·····------ -------\nCOM.1004.0005.0037_R\n( \ne \n( _ \ne \n-37-\ntime I was there, it did enormous, it has done enormous \ndamage to me I can tell you, um, he would pull a kid or \ntwo in off the playground and just take them in the \npresbytery and say he'd have jobs for them. So I'd \ngo over and immediately knock on the door and say the \nkids, REDACTED or somebody in here, could I \nplease have him, I need him for this, that and the \nother right now. It was the only way I could think \nof to not let him have kids on there own in the \npresbytery with him. Now I don't know whether he kept \non going with that since 90, 91. \nPOC: You see the other O'Donnell up at Dandenong he was \nfrom the time he was ordained he had a string of \nsexual abuse but at Dandenong, this was his modus \noperandi, in fact I had a girl, a woman now, and \nwhen she was about 6, over four years, he would have \nher brought out of the class, surreptitiously, not \nprominently, because some senior girl would be sent \nto say Father wants you to help him clean, and he'd \nprogressively abused her from just the nicest touching \nto penile digital penetration on innumerable occasions \nand the that was, so that sort of observation you \nmade of kids being taken into the presbytery would \njustify action that you took. Anyway, on how many \noccasions would you have done that. \nMB: Quite a few. \nCOM.1004.0005.0038_R\n( \n-\n-38-\nPOC : What did he say. \nMB: Well once I said they were needed, I had to ~ake up \nsomething on ·the spot, I don't know what, see I learnt \nto lie a bit then too, I'm not µsually a liar',· but \n. . . \nI ' d make up something on the sp?t. \nPOC: But, \nMB: I ' ve got no idea, I just felt like God ' s police, I felt \nI had to have e·yes in the back of my head the whole \ntime I was there. \nPOC: \nMB: ~~~ -~ .,mt.'©tri:tt~~~lCl · .fe ·, · oltt <t. ,<it-'t:h'~S:ett.~ClStl~~~~i~til ,, ;mr~~·,~ 1 ~.,.:i.;,,:-;;-.. ~ J. ....... ._ .. ;;, .. ~--\"~'!:'~, . · ~ ~~~~~~~~1i~1.->W~'\"\"'!:\"'\"~~.., . ',v\".~~ .... ~.i1!~ \n-~~i~~T«i>i~T$.T.lf!r:t•\"i'fi~ - -~~~~1 . . . . t \nPOC: Did 'you .know why she did. \nMB : I presumed it was over this. \nPOC: Over what, over \nMB: Father, and what had been going on in \nCOM.1004.0005.0039_R\n( \n( .. \n(~) \n-39-\n· poc: Well what Julie tells me now, I saw her, she would \nbe asked to sit on his knee and he'd put a hand on \n· her thigh, he'd rub the thigh, sometimes she had \ntrousers or a track suit on, other times, \nMB : See I never heard this \nPOC: I ' m telling you for this reason, other times she would \nhave a ----------- school dress and she was \nprogressively discomforted by this and then on one \noccasion he ran his hand, across her virgina and she \nbolted from the confessional and other kids were \noutside and she was then taken by Shirley Barrett to \nGraham I think, and anyway, she .then went to St. Marys \nthe next year and then to St. Johns. \nMB: s·f :~·· ··Marys, ··· down in, out of the frying pan into t he fire \nPOC: .No, he ' d gone from there by then, but there was nothing \nhappened to her there, but she had been previously \nabused, and this is so often the vulnerable ones, the \nones that had happened before, by a relative, and \nanyway she had some big problems, she was interviewed \nat St. Johns and she about this event, and then they \nsaid well they couldn't do anything about it, the \npolice interviewed her and so on, um then she, this i s \nin I think 1991 she attempted suicide, she was a 15 \nyear old kid then, but I ' ve seen her and she had two \nCOM.1004.0005.0040_R\nr· \n1:~): _ \nMB : \n-40-\nyears from 18 to 20 with a particular psychologist and \nshe tells me, I'm all pel:'.fectly O.K. n·ow_, I'm. sorted \nout and she has a little kid, she's in a ~elationship \nwith another fellow, not the father, but and .she's a \nvery intelligent girl, ' b ut ther e you are that' s what \ndid happen to her. \nSo, what \nPOC: So your instinct· was justified, that' s why I •m· \ntelling you tnat in absolut_e confidence but I thought \nI should tell you to justify your position~ \nMB: Would you like to know why I really took my stand in \nthe end, I had the jim- jams like_ may be I was _wrong, \nno one would be let loose to do this sort bf t~ing \nand Allan Dooley said to. me and the Priest was \nthere, like they would discuss, I don't know how to \n~~ put it, but there was a cohesion between them. \nPOC: Wasn ' t Father Tom Doyle was it. \nMB: I can ' t tell you, I just went to pieces, .. not went \nto pieces, I went an taught the whole day shaking \nlike a leaf I can tell you. He said, what did he \nsay, um, I ' ll come back to it. I ' ve got to \nremember exactly what he said or the inference of \nwhat he said and when I remember I'll tell you. \nCOM.1004.0005.0041_R\n( \nt ,,_,_. .. .:' \n- 41-\n. POC : Th.is wouldn ' t have been, this is Dorothy Stack, \ndo you ~emember any of those kids. \nMB: Need my glasses on, oh yes. REDACTED \nOne thing that's driven the other thing \nout of my brain is I really felt a couple of years \nI'd gone from the ·actual situation that there must \nhave been something going on before I went into \nthat grade 4 and I had been given it and left \nB: Without ·being told you mean. \nMB: Yes, and left more or less abandoned or whatever, \nbecause it did damage to me and at the time I couldn't \nsee that something must have been happening before \nI go there, I didn ' t think of that, I .thought this \nwas like a bolt out of the blue. But now, what you ' re \nsaying is, these things have happened before I should \nhave done more to protect Julie if I had have known. \nPOC : When you say you were given the patsy job, do you \nMB: \nremember who was teaching them before. \n~n:i~~~,·~~~~~wm~~-~- ~s'1t~1l~~~~~k~i~? \n-~~\\ \nB: Hang on, you got support from Graham then. \nCOM.1004.0005.0042_R\n-42-\nMB: Oh, I got support, I didn ' t mean I didn't get \nsupport but, I felt they were looking for someone to \nstand up now I think about it. Is th.at right. Why \ndidn ' t they do something before. Why didn't someone \nPOC : It's not altogether clear that they didn't in some \n( sense but I know that' s a reasonable question to ask \nr:: but in a sense its irrelevant, the fact is they \ndidn ' t and all I ' m interested in looking at that \nprocess but what I'm primarily interested in is what \nin fact occurred. Not so much as to \n\\_ \n(f,' \nB: Not so much other people's actions as having ·a . look \nat Father himself. \nPOC : Exactly. Did you, where you familiar with the \nconflict that Graham was obviously going through about \nhis resignation and that. \nMB : Well, he didn' t shout it, he didn ' t tell the .staff, \nlike it wasn ' t, he didn ' t look for people on side, \nhe didn't say its them and us and the CEO or : \nanything like that he, I thought he did it well, he \nwas meeting no assistance in dealing with what was a \nserious problem and you' re saying the last thing you \ndo is resign, but he'd done everything he could. \nCOM.1004.0005.0043_R\nc·· \n'· : · ··.:~ \n- 43-\nPOC: ·That•i an old. sayitjg, never apologise, never resign. \nMB: \nThat ' s a politician's statements; but the, anyway, \nso you were famili~·r with his problems. The contact \nyoi:i ha·d with F<ither Searson in ~, 6 was apart from what \nyou'd heard about various things there ' s no particular \nthing you . rem~mber , about that. \nWell every day you ·went there you didn ' t quite, you \n·knew it wasn't go~rig to be normal if you met him, \n~s all I can say. \nPOC : Bizarre. \nMB:. This is hearsay, so I don ' t know how good its \ngoing to be \n~oc: f · ~~ seen ~ei ' ~nd I've seen another couple of ki~s ~ \nwho knew all about .the gun. \nMB: Didn ' t she always, I ' m pretty sure she was rung up \nby a police officer and asked not to put mischievous \nstories around. \nPOC: Well that's another story. You see I ' m in a different \nCOM.1004.0005.0044_R\n-44-\nposition to you, I ' m not going to tell you everything \nI know. \nMB: When I heard that, I thought he's got protection \neverywhere, we ' re hitting a brick wall. \nM: Not surprising though love. \n( :i\\ \n·-. .. ··· \nPOC: What I think happened, what I'm surmising happened, \nI think that after complaints were made that he \nwas ticked off and he handed his guns in to the \nDoveton police and the Dandenong police came out and \nsearched his house and of course found nothing and \nwere dealt with very fiercly by him and required \nto apologise and do all sorts of things so his an \nartful man but these things. \nMB : You were saying, anything unusual. Well you try \nand think of normal things, you weren't expecting \nPOC : Did you ever hear about the cat. \nMB: Yes . \nPOC: Tell Michael . \nB: Tell me on the way home. \nCOM.1004.0005.0045_R\n(~~-\n'· \n(.' \nE-:::2 \n-45-\nPOC: Well one day there's a cat half dead, in :the \n. : .. \nschool yard and the kids ·were bringing it to his \nattention. So he goes over and picks it :up and . . . \nswings it· around over his head and chucked. it over \nthe fence and nearly h.its a kid on a bike according \nto Dorothy. Don't. know whether actually saw it \nanyway he was ablated ~bout this by Dooley and he \nsaid oh the cat was dead, the kids said it wasn ' t, \nbut he said even if it- was dead it was a :remarkable \nthing to do, why did you do jt. He said :oh, it was \na health hazard, and he said it's on the nature strip \nso that's the Council ' s responsibility so. That's \none of the \nB: Very hard to pin down. \nPOC: That's a bizarre in_cident, it' s an incident which \nhe apparently admits occurred. Now, ·perhaps if \nI can come to it, cause I ' ll come back to a bit of \ndetail with this statement. v •1f.k ~~-·~.Jr-~11,i. \n-~~i.~n. \nPOC: · ~i \nMB: Yes. \nCOM.1004.0005.0046_R\n( . \n-46-\nPOC: And at that stage Lally was still the principal. \nMB: Mrnm • . · ' \nPOC: And how frequently would you have taught there in \nMB: I taught the whole year in prep, she conned me, she \nsaid will you come and teach, a grade. She said \nthe grade going next year is prep. And I said, alright \nI'll have prep because I didn ' t have to take them to \nreconciliation so I and I really felt, I felt, and \nI felt every time I heard a whisper that why weren' t \npeople sort of defending the kids, I really felt they \nwere being abandoned out there. That was something \nto do with Allan Dooley before I was going to say, I \nwas really quite threatened. \nPOC : I waht to come back and discuss that in a minute. \nCan I just get this sequence of- during 1990 when \nyou were teaching the preps apart from your hearsay \ninformation and observations at staff meetings did \nyou have any particular experience yourself that \nwas difficult. \nMB: Not that I remember. He just insisted that he must \nbe allowed to come into my room at any time and \ntake the kids for a ten minute religious session \nand he had that right. When I went to Graham about \nCOM.1004.0005.0047_R\n( \n- 47-\nthe reconciliation Graham said I ' m sorry, we've had ~ \nthis out with the Arch before and the Arch has. s·aid \nhe has the right to take any class he wa.nts any time \nhe likes out of that school. Is ·that still so. \nPOC : Well, as a matter of law, the Parish Priest is a \nvery significant and unique sort of individual and \ncardinal but and is a matter of civil law he is the \nemployer of the principal, the employer ·of the staff \nand as such he ' s responsible for the school, he can \nhire and fire if he wants, there's a modus operandi \nusually the principal and he co- operate. \nMB: He ' d get teachers in the gun. \nPOC: That ' s right. \nMB: And they left. \nPOC: strictly speaking he ' s got that sort of ·a r~ght but \nnow, the, so you had a year of 1990 with\" the preps \nand then \n. B: We moved, I got transferred to Canberra then. \nMB: And then we went to Brisbane. \nPOC : O.K. well, let me go back to this note that I ' ve got . \nCOM.1004.0005.0048_R\n( \ne \nMB: \n-48-\nFather Searson is returning from holidays and this \ngrade 5_, grade 4 teacher should be, understands that \nhe wii.1 pr_obably call. for her children for confession \non this coming Thu~sday. ~t1Z~~s~:hs~n~--.r41t~.f'~~ \n. -· ~ . • • ~-~- \" ..., ' e..· ~-~ Ml'l~·~~~~~l.-?&'fl\\r\\!1!'.'i\"' ' 1::$L ·-·~~erat-cM·e~ · ,l'i-ei111.~'-lt'i~~eJ~. e,,r.r.;i;ngf~·, ;.tfo\"ull'•'t?n'e~~eff'~~d~~ns .. \"'.~1 \":-.\"\"' ~ \nc-c:~~;~'~rl.teli . ' ~~Kil.fil.t~~\\r,~si~ :t~i lt~t *\"up ~· &!iEj!lt~~~1~· i \n• .,;..1-1>. ·~~. ':$iiiti ~ ~. ,.... ' • -· ,,., ••• , \nThat ' s what he told, not me, that wasn't me that he \nsaid that to, I've forgotten who he said that to, and \nthat was told to me. I was appalled. To think that \nhe was taping the kids' reconciliation. \nltli~J: r ~p~i;ep~s tfi:a,,.1;- tg~ .J£4 s;;~WJCI1q\"· !'' \nPOC: I think I can do that, because what happened was, \nthat was a complaint I think was made to Graham by \num, REDACTED \n-\n:;:; ': MB: .' \nPOC: illilllllllll yea. The, here we are, now what, so you \n.certainly didn't, weren't told that by him. \nMB: I'm pretty sure I, I can tell you now, I was totally \nshocked at the time with what was going on so I'm \nthinking, and when the kids came up to me. \nCOM.1004.0005.0049_R\n( \n-\n-49-\nPOC: Do you recognise that writing. \nMB: My eye sight's gone in the last couple of years. \nPOC: You'll find it will get worse. \nMB: Is it Shirley' s. \nPOC: Or Graham ' s. I thin it' s Graham ' s. \nMB: I didn ' t read it, \nPOC : What it says is conversation with Mrs. REDACTED \non the 12th of September 85, I am very worried about \nthe fact that when IBTV r ame home last night \nshe said that Father had a tape recorder going \nwhile he was . hearing confessions. . Question - Do ,, \nyc>u ~ mean he had ,a ·tape in the confessional. Yes. \nI questioned her and the little lights only went· \non when she or Father spoke. If there was silence \nnothing came on. Question - Could he have been, · \ncould it have been music or something else playing. \nNo, she knows about tape recorders and also I \nquestioned her very closely and I can see, and I said \nto her, could she be imagining it and she said no, \nand she was positive that Father had a tape working. \n' ' So then the mother says, this is the mother, what I is going to be done about this man etc. etc. So that•J \n\\ ~l \nCOM.1004.0005.0050_R\nl_~· \ne \nMB: · \n- 50-\n. ' \no~ the 12th of :September of 95 and on the 16th of \nSeptember of 9 5 a l._s_rx ______ __,I, a Mrs . .... ls_rx ____ __, \nIBTX !says, th ~ s is_ the way Graham or whoever it is, \nI think it :is Gr_aham, notes, all written by Graham, \nX don ' t know who that writing is. Can I speak to you \na minute: I've told REDACTED that she does not have \nto kneel between his legs when she goes \nreconciliation. Fa.ther asks the children to kneel \nbetween his legs when they go to reconciliation and \nshe doesn ' t want to go t() re.~onciliat_ion if that's \nwhat she has to do. As I have told her she doesn't \nhave to kneel anywhere she doesn't want to and if she \ninsists, she is to come straight out and see you or \nMargaret Goodacre. That is alright, etc. Margaret \nGoodacre was a teacher there. \nYes. \nPOC : Well, t _here yol.:l are, so um, that sort of situation \nwas prevailing at the time you took over but the \nand in 1985. \nMB: In Augus~ I think. \n· POC : In 1985 ~ls_rv _____ ~l r think was in grade, did you \nknow ~ls_rv _________ ~ \nMB : I did but I can' t, I can't remember her all that \nCOM.1004.0005.0051_R\nr · \n• \nl \n• \n-51-\nwell, is she in this lot. \nI\nBTX I POC: No she 1 s not. And what about ....... _______ __,~ \nDid you know a Mrs. ~l s _rx ______ ~ \nMB : I would have known her at the time but I can' t \nput a face to her now . \nPOC: Well, so that reference is when it starts to hot \nup I'll put on the tape. You think that was what \nFather said \nMB: I can remember Graham telling me . that I'm sure \nI wasn't, um, it wasn't said to me because nothing \nfrom the office came to me, that really appalled \nme . \nPOC : So then he goes on in this note . \nThere is one girl in the grade 5 class, they keep \non saying grade 5, \nMB: It might have been grade 5, but I ' m sure it was \ngrade 4 that I had, but never mind. \nPOC: We can check that from the records any way. \nMB: See I havn ' t, I thought I'm not going to \nCOM.1004.0005.0052_R\n-52-\nPOC: There is o~e girl in the grade 5 class whose \n· parents have already asked that their daughter not \nMB: \nPOC : \n·go to Father Searson for confession b.~cause she was \n:\".o : upset after Father made her kneel. ·between his \n. knee·s· ~ : . th.i~ . r~quest . has. been respected. Two other \n. .· ' \n. girls in the class do everything pos~dble to avoid \n; \nFather Sea~son as he always cuddles them as he pats \nothers. Beea · ·S· . ~ , :W-nf~:~~~·s ; ~~ea\"tit~,~~~h~t~~\"'liliv ,,.. - ... ,~ .... .\\o.- rsr:;;:;;;. . ~ ... .;.~~!.~~,,.,;a.-\"\"!!,; ~.¥ .. ~ ....... ~ . ~ •. \n. . \nt~~z~~~~--~~o·~- ~- ,~~\"\\\\).~,~- ~--~-. -~~l1 e~l:¥a1s~~ o· ~~•mWS1iiltiWt>;~ ·; \n_Some reactions after speaking with Graham Allan \nbelieves he is coming close to putting his job on \nthe line by telling Father Searson_ that he is not \n' allowed, not prepared .td allow the children to go \nto confession. Graham's wife Jenny says that he \n' ought to quit. He· is going tired of keeping the \npeace . Ail~Tl ha~ pointed out to ·both Graham and \n' the teacher that while their concerns are substantial \n\"they' ·' are not substantiated and therefore it \n·'· difficul~ : to take · action. . . · ~ -. \nCOM.1004.0005.0053_R\nr \n• \n-53-\nMB: But he admitted to me in long speak that I was right \nand then I knew I wasn't going to give in. :\". Because ¢. \nat that initial interview when they both went me, but \nAllan Dooley · in particular, he ;,as :, supp~~E; . t:~ .. , b.~ ·- our :·,~ \n'i . •.;;:;-.:: .... ··;.... . . .. .... . ·~··· .... . . . ... . .. ··· ~ . . .. . .' . ..,,. ~ ..... ';!~ ';!;:' : .. - :..~~!,\"· ~ .. ;~~..)\".:-: ;. ~~~, .. \"\"'.I': '·~-· -~\"':'4 \nrep· and he was the one doing the attacking, · he ··said·:::·::i \n.. \nI can ' t remember the exact words but the connotation \nwas look, granted you ' re right, he is doing it, he \ndidn ' t say he is doing it, but the words meant he is \ndoing it, but we want to handle it our way. And I \nsaid no, no, I've got a right to a free conscience \nI ' m not going to be like the nazis at Neurumburg and \nsay the boss made me do it, they didn't like that, but \nI knew then that they knew. And then he said have \nsome compassion for this man. I said what about the \nkids. So it was a cover up right from the word go. \nThey knew what they had. Allan Dooley knew what he \nhad. And that Priest, whoever he was. \nPOC: Now you ' re quite sure it was a Priest. \nMB: Yes, but I can't think who it was. \nThey then said we'll be back to see you and I was a \nmess. ·::r .. got home that night still shaking, and told <-' \nmy husband. what .had gone on and he said well if they~ \ncome again you call me. Now he worked at the airport \nat that stage which is a long way from Doveton. So \nnot much longer, probably later that week or the \nnext week, I think it was only a matter of days later, \nCOM.1004.0005.0054_R\nr \n.,..,.,.,.~--- ...... --\n- 54-\nthey both came again and wanted to see me first thing \nin the morning. I said no, I~ve got :duties. They \nsaid ~e ' ll see you at playtim~ . I said no~ : I'm busy, \nI'm busy, I sai~ I'll see you_· after school~ You can \nimagine how wel.l 1 taught that day. I raced and rang \nhim and said they're comiIJg straight after ;school. \n' They were there after school and when my husband walked \nin with me, their faces chang.ed. They were a totally \ndifferent pair o Weren It they:•, \nB: Yes , very quiet. \nMB: And I felt really, because I ' d been a woman alone, \nwhich .was highly illegal, they had a go at me but \nonce + had back up, that's why he's here today. \nPOC: Well, then Allan has talked through a number of \npossible responses that can be made when Mr. Searson, \nFather Searson arrives ·on the door step. \n2.4· .I have asked Allen to put his concerns in writing \nand this is Sister Joan Power. Did you know her. \nMB: No,. but was sh~ the nun. who used to run Holy Xavier \nGlen Waverley North before she went into the CEO. Was \nthat her. \nPOC : YOU think she was CEO . \nCOM.1004.0005.0055_R\n(~ \ne \n(. \ne \n-55-\nMB: There was a nun. \nPOC : I suppose it has to be an intra office memo because \nshe ' s writing an intra office memo from Joan Power \nto Father Doyle. ·But you didn't you didn't meet \nJoan Power. \nMB: No, not that I know of. I better qualify that. \nPOC: Some options. The options and consequences that \nare being mentioned at the moment are- 3.1 The \nteacher tells teacher she is not prepared to take \nthe children. This will happen at the classroom \ndoor and there will be a scene. Teacher is likely \nto be dismissed, children will be upset, big fuss. \nGraham tells the teacher, we understand your concern, \nwe'll send another teacher to the Church with you so \nthe full responsibility of what might happen will not \nfall on you. 3.3 - Another teacher is asked to take \nthe children to confession, Mrs. Brasher is relieved \nof the responsibility. Allan is prepared to talk to \nFather Searson about the problem. He has had \ncomplaints from parents. He feels he has a reasonable \nworking relationship with Father. That was a memo of \nthe 11th of November of 85 . And then it says, further \ninformation in brackets, from phone call to Allan. \n12.30 p.m. today. Mr. Brasher, Marie's husband has \nasked to be present when he and Marie are speaking \nCOM.1004.0005.0056_R\n(~ \ne \n- 56-\ntoday. The lady has. been ~ery worried and upset over \nthe weekend. It is a conscience matter' for her. Allan \nis going to meet them and simply hear her s~ory again. \nand assure her that the situation is be~ng given very· \nserious consideration. I ~ould be grateful for your \nadvice. I realise it is State Board and Liaison \nCommittee week but I .would :be happy to meet with you \nat any time and _ ~ave a meeting with you. Thursday is \nthe confession qay so I have prom{sed contact before \nthat. Now how does that sit with your memories . \nB: Yea, well that does sit pretty well because the, I \ndid most of the talking and there was very little \n~ ~ response from them, almost .as if they did just lister. \nPOC : What it said is, Mr. Brasher, Marie's husband has \nasked to be presei:t. Did you ask them.-\nB: No, through Marie, I didn't ask .them direct. \nMB: He just was · there. I said my husband wants to come. \nB: It's a long time ago, I do have a . recollection of \nringing the CEO office though. \nMB: And telling the CEO you were going to be there. \nRight. \nCOM.1004.0005.0057_R\n(_ \ne \n-57-\nB: I may have rung them. \nPO.C: It sounds like, well, this was, this was a further \ninformation from phone call to Allan to Allan \n12.30 p.m. today. Mr. Brasher, Marie's husband has \n· asked to be present. Well, you may have rung the \nCEO. \nB: Yes, I may well have done. Alternatively it may just \nhave been Marie saying to them, well my husband says \nhe wants to be there. \nPOC: In any event what you're quite clear of is that you \nwere seen by Allan Dooley and a Priest. \nMB: I don't know who. \nPOC: And, and in the first interview you had when you \nraised this complaint with Graham about the problems \n:·o~2\" ·.~~~ing -- t9.e. kid~ ... f(; \"C:anfession: you were really· . _.1 \nz;·:tol\"d ··to ·shut up. · . . \nMB: . . . Oh . yes, · and threatened. \nB: The impression I got from the way you reported it \nto me was that they initially at least, didn't \nreally believe it was true. \nCOM.1004.0005.0058_R\n( . \ne \n-58-\nMB: Allan Dooley did. \nB: His reaction, and the way he responded to you . \nMB: \nB: \nsuggested that he didn't believe it was true : \nbecause he was saying in e~fect, w_ell don•_t you \nknow what repercussions this could have· o~ you. \nThat was when you were there, when I was there by \nmyself, he admitted, l _ike what I said before, : it \nwasn't I know what you_' re saying : is true, but: he was \nsaying, well ·will you 'listen and do it· a·ur way \nbecause this that and the other and I said no, no, \nhe more or less I'm trying to think exactly what he \nsaid because it said to me, you're right, but ·you're \nnot going to handle it the way y6u· want to handle · \nit. You've got to do it our, in fact he more or less \nsaid, you're right but you've· got to handle ii our \nway which is you've got to take them to confession \nstill. I didn't want to do that. \nBut then we, was it at the second one that I was \npresent, r ·don't recatl the bit about sueyou -for every \n·· penny you 've got . \nMB: ' Ne)', that was when I was on my own. That's when I was . \n'i·a. ··mess : afterwards. \nB: And then not get a job. \nCOM.1004.0005.0059_R\n·' \n\\ j \n-59-\nMB: And not get a job. You would be unemployable. It was \nr ·eally \n[END OF TAPE] \nMB: You need one of your kids here. \nPOC : That's right. This is a continuation of the Brasher \ninterview - go on. \nB: And you felt that that not employable bit had been \nfired up when we got to Canberra, didn't you. \nMB : Yes, because I went to the CEO there and straight \noff, no jobs she said. This is before I ' d left \nDoveton because we'd gone up to look for a house \netc. etc. Um , and cut and dried, there were no \njobs available. Well I ' d never met that before. \nPOC : Really though you ' d had by then worked at Doveton. \nMB: Worked at Doveton, that was where I was only \nallowed to be employed, I felt, if I did the right \nthing. And I didn't work there for that reason \nthat never occurred to me at the time. I went really \nwell you feel responsible for the kids and when I \nfelt they knew what they had and wouldn ' t do anything. \nAny new teacher on staff will tell you that I would \nCOM.1004.0005.0060_R\n-60-\nsay, you ' ve just got to watch Father d,o\"n' t let him : \ntake the kids off the playground. \nPOC: Did you get employment in Canberra·. \nMB: Relief teaching where you went in on :a daily· ba?is \nand then in the last year, point 2, it was sort of '. \nB: Two days a week. \nMB: Um, I don ' t know how to put it, any way . th irig.s · \nchanged between the beginning of the ·time I got \nthere and the end of the three years,· jobs did become · \nscarce, but when i first got there there were. jobs \neverywhere. \nPOC: Did you get a reference from Doveton. \nMB: Yes, I got references from Graham and from Lally. \nWhen I left Canberra, I ~ad, .not a bad teacher; I \nknew I ' d done a good job there, it took me a year \nto get a reference, she kept on saying she ' d sent it \nand I felt, oh, no use, we ' d had troubles, my husband \nwas in the public service and there we:r·e people being \ntold to leave and you know all those sorts of things \nso I didn ' t know whether I'd have a job any way but \nI couldn ' t get my reference from Canberra either. \nI had them from Lally and Graham, but not from, \nCOM.1004.0005.0061_R\n(~ \n-\nC .. , \ne \n-61-\nMichael just feels, I hadn ' t thought about that but \nit just sort of, they must be just inefficient or \nsomething. They kept saying it' d gone in the computer \nor something \nB: It' s easy to put labels on things when, I ' m a great \nbeliever in the stuff ups area myself. Ahead of all \nthe conspiracy theories. \nPOC: Where~bouts did you teach in Canberra. \nMB: St. Michael Kaylene was where I had part time work. \nPOC: Where is that. \n. MB: Kaylene - northern suburbs, near Belconnen . \nPOC : I ' ve got a cousin up there - well what happened on \nthe 12th of November that Graham wrote to Father \nDoyle, the director, and he says I feel that time \nhas come to write to you concerned the situation \nhere at Family School Doveton. The reason I n ow \nwrite is because I have a staff member who has \ninformed me that she will not take a class to \nreconciliation with Father Searson again. Her \nreasons for this stand is for the safety of the \nchildren because she fears that Father Searson may \nmake advances of a sexual nature to the children. \nCOM.1004.0005.0062_R\n-62-\nI have asked myself the question of whether this is \nreason for concern on the part of teache~s and \n( . \nunfortunately I have to say yes due to past experiences \nat both ·teachers and parents reporting to me: After \nserious thought and consultation with Allan Dq~l~y our · \neducation consultant, r have decided to take ' the \nfollowing course of action for the present moment . \nOne, bring the matter to your notice and ask for your \nadvice on the situation. Two, for me to· accompany \nthe teacher to reconciliation at all times. I ask you \nto seriously consider this problem for the good · of : . . \nthe Catholic Church and the community her at Doveton. \nNow, the, as far as you were concerned, you never \nagain took the kids to confession. , \nMB: I took them, I'd go, perhaps that was where y'ou got \nthat idea that they were split. I think I waited for \nthem in the room to come back and that ' s where Graham, \nit was a once, further on that year, he stopped asking \nfor them every week and I think there was once· that \nthey were then roistered oh for recbncilia~ion and \nGraham was in the office, he must have taken them for \nme, and then as soon as he came I bolted. I · said to \nhim how can you send them in. Like I don ' t know how \nthey do it. I would liked to have said to Allen Dooley \ngive us your little girls and send them in. The way \nto go, I was really, really upset that they would put \nkids at risk. \nCOM.1004.0005.0063_R\nr-\"\"' \n( \ne \n( . ...... \ne \n-63-\nB: .. In fact ·that was the only option available to him \nbecal,lse he was\".n 't in a position to do anything direct \n~bout Father anyway and those three options that were \n. . \nmentioned in that summary letter of yours, two of them \nwere his and the other one was higher up. One was to \n· have the big fuss in front of the kids and the other \none was to do it his way. Didn't have much option. \nPOC: Did you in the late, late 86, did you see Graham \ncracking up. \nMB: Yes. He got extremely tired. You could see the \n.pressure was getting to him. I think he thought he \nhad support, th.is is perhaps misguided by me, from \n_Allan Dooley that he did not get. He thought he would \nbe able to resolve things in a way that meant that \nFather didn't get his hands on the kids and it just \ndidn't happen. \nPOC: · Well now I'm . going to have to make a decision between \nwhose right, as to whether you were in grade 4 or \ngrade 5, Lt this stage I find in favour of you, because \non the 26th of July 87, Allan Dooley wrote to Tom \nDoyle - I wish to draw to your attention a matter that \nhas recently arisen at St. Marys Primary School in \nDandenong. A grade 6 student, Julie, has recently \nbeen referred to the counselling services in Dandenong \nCOM.1004.0005.0064_R\n( J \n-64-\nfollowing a discussion with the principal Mrs. Faye '. \nChandly. Did you know Faye Chandly. \nMB : Um, \nPOC: Julie sought out Faye on the 15th of July and was \nvisibly shaking and upset. She discussed a number \nof matters and this I stress is very confidential \nas far as you ' re concerned. But the two of greatest \nconcern were to do with lllllllllllll in the family and \na matter to do with Father Searson. In regard to \nFather Searson she talked about an incident which \noccurred when she was in grade 4 at Holy Family in \nDoveton. The family transferred to St. Marys Primary \nSchool in September last year. Now, what, what I \ncan't quite follow is that what apparently happened \nwas that Julie was as I ' ve described to you before, \nshe described to me and on this day she burst out \nof the confessional bawling and was observed by \n._ls_rv _________ ___,f nd others a~d appa~e~t1y taken \nby Shirley Barrett so that would fit in,·· that had \noccurred \nMB: Before I got there. Mmm. \nPOC: Before you got there. So she by the time that you \nhad observed her with Father Searson rubbing his hands \nthrough her hair, she ' d suffered this assault so no \nCOM.1004.0005.0065_R\n-65-\nwonder : she was scared. \nMB: Mmm. \nP.OC: And she apparently told no one but I don't think she \nwent to confession again. \nMB: I can't, look, lot's of things are just blacked out \nI \nPOC: However there it is. Alright well now, the, I'm \nMB: \nsure there's much more I need to discuss with you at \nthis stage but, one thing that's likely to happen is \nthat 1 · w_ill have a hearing. at which Father Searson \nwill be present. · \nYes, I thought so, he makes me feel creepy. \nPOC: And, and I would request that you be present. \nMB: And. whe·n would that be. \nPOC: I think in a couple of weeks time. Why do you \n.ask. \nMB: In a room this size. \nPOC: Yes. \nCOM.1004.0005.0066_R\n-66-\nMB : Oh God, I don ' t want to be near him, but anyway . \nHe ' s allowed come too. \nB: We're goi'ng·· overseas about miCi\"'':May~·~· · · --. \nPOC : But see the thing is this, and I am going, I am in \na peculiar position of a Commissioner which \nCommissioners often are, you are in a sense \nprosecutor and Judge. But you're investigating as \nwell, but one of the principles of natural just~ce is \nthat if a person is the subject of accusations then \nyou ' re entitled to confront your accuser. \nMB: He makes me feel quite ill. \nPOC: Understandable that. And I've heard it from so many \nother people . Now don ' t get worried about this. \nMB: I'll have no nails. \nPOC: What I will do, I will dilute from this tape a \nstatement which will I hope embrace what we ' ve \ndiscussed today, I ' ll send that to you, you can \nqualify or add to it. etc. but then that will be \nyour statement and that' s what I would propose \ninitially to, when I support the charges that have \nbeen laid against him. I would make that available \nCOM.1004.0005.0067_R\nr \n.e \n( ... · \ne \n- 67-\nto his representative and you would be quest~oned \nabout it. :·,· But before yo~ know, as I say, it's \nnot appropria~e to just get-_ · this tape typed up and \n. say there, ·it.1s, becau se there' s a lot of stuff \" \nMB: - Well there's ~hings on there I didn't, all I know \n. i~ that bit was there, that's really all you can \nconfront him with, that's the only thing I truly saw. \nPOC: Well I think,: I . am not bound by the rules of evidence \nin the strict sense though by the same token I wouldn ' t \nwant to be making decisions in respect of a person ' s \n. office or status that couldn't be justified in a Court \nof law. £ut it's a standard of proof that' s not a \ncriminal standard of proof that I have to have its to \n· be satisfied ori the balance of probabilities. The \nother thlng is this, and I ' m giving this legal \nconsidera_tion, but it seems to me on any view that \nwhere .a · teacher or a principal or a Parish Priest is \nsurrounded by such an aura of rumour, innuendo and \nsuspicion, that even if i .t were relatively unjust to \nthat pers6n, ~he fact is you' d have to say the welfare \nof the children are paramount and you know, you ' d act \nlike that. Further, there is a principle of Cannon \nlaw which says, it' s a canpon, which says that if a \nParish Priest is one of the grounds for his removal, \nif he has, his good name has been lowered in the \nestimation of upright and responsible parishioners, \nCOM.1004.0005.0068_R\n! ; .. ·:=.': \n;; :· ... ;' ~ \n' .... ... \n-68-\nthat's not quite the right word, the loss of the \nprocedure, or one of the procedures for removal , \nthe loss of the Parish Priest's good name among \nupright and serious minded parishioners. \nMB: I ' m not a parishioner. \nPOC: That ' s alright. It' s not, it's not what you're \nparticular opinion is, but a whole group of people, \nthe other thing is that the bad administration of · \ntemporal goods but, so, what I'm saying to you _is \nthat it may become relevant for you to be able to \nsay what you're told and so on but most importantly \nyou have no doubt that it was Julie Stewart. \nMB: I knew it was Julie, see I didn't know any of this \nother stuff. \nPOC: No, of course not, but that in itself is a single \npiece of corroboration for Julie. That she was \nacting in this way some time after it had occurred\" \nAnd frankly if that is just one offence, even though \nit occurred eleven years ago, or twelve years ago, \nI wouldn ' t think that a person if he were a priribipal· \nof a school, would be permitted to continue eitheY in \nthe education department or the Catholic education \noffice. I wouldn ' t, worild you. \nCOM.1004.0005.0069_R\nr \nl. \n;· ;.~. \n«'\"· : \n'~:·-· \n-69-\nMB: No, oh no . . \nPOC: Alright, we'll go off th~. \nI just want to go through ;some names of people with \nyou. Did you know. a Sister Marie Therese Harold. \nMB: I know the .name, I can't remember if you know what \nI mean.. \nPOC: ·And, you, were you ever there when Ray Adams was \nthere . . \nMB: No. \nPOC: The, apparently'· Marie Therese mus·t be .in the CEO, \nor was in the CEO, did yoli kn9w a Nancy Holmes. \nMB: Not that I can recall. \nPOC: Dorothy Lute. \nMB: Yes. \nPOC: I know all about Dorothy because J. 'Ve. Sf-:er1 i'J cr and \nalso her husband. The, you were a signatd ~y t o \nMB: That complaint to Bishop Pell. \nCOM.1004.0005.0070_R\nc ; \n,· .. ···· \n· ..... _,. \n-70-\nPOC : Yes . \n.. MB: Yes, we all went personally, I felt they were very \nbrave because we people that had gone on our own \nwere threatened with, and really, we could get by \non my husband ' s wage but I was threatened with \nnever ever being able to earn a cent again and \nthey all knew that they were being, taking a big \nrisk those people and I really felt they got very \nlittle for their actions. See I ' d forgotten that \nI didn't sign this. That's me. \nPOC: Attached to that a document, incidents and grievances, \nhealth and safety lights removed from sockets in \nclassroom. \nMB: Yes. You could hardly see. \nPOC: Windows secured closed. \nMB : Yes. \nPOC: Gas heaters not work.ing or serviced. Sha.ck·: trees \ncut down. \nMB: Oh yes . \nPOC: Lack of cleaning throughout the school. \nCOM.1004.0005.0071_R\n, •\".\"\".·.: \n(_ j \n-71-\nMB: Yes, we had to do it ourselves. \nPOC: You would regard that as being a grieyance as being \nan accurate description of the grievance~ \nHarassment of staff and parents. First harassment . . \nof individuals around the school premises. \nMB: Yes. \nPOC: What's meant by that. \nMB: Oh well, we couldn't park. There were basketball lines \ndrawn on the playground. You weren't allowed, to let \nthe children play on the lines' and ridiculous things_. \nPOC: And what would he do in relation to that, would he \nMB: He'd come over a tick you off. \nPOC: Accusing individual staff of -disloyalty without \ncause. \nMB: Probably, anything at all, he just, you have met \nhim you said. I don't know whether he show that \nside. \nPOC : Well presented. \nCOM.1004.0005.0072_R\n\\ \n'\\ .. \n- 72 -\nMB: specific inciden~s, I can't remember, the thing \n· see it' s 12 year? ago. \nB: · About the lines is interesting. If they played hop \nMB: \n· scotch or something along one of these perimeter lines \nthey were in strife. \nwe1:1 you ' d go out for sport, PE, hand co-ordination \nand body in line· and all that, you had to walk along \nlines with one toe in front of the other, I had the \nclass d.oing that·, and oh, I thought this is ridiculous, \nlines on the ground. \nB: You'd have to repaint them if you walked on \nPOC: Confronting of staff of trivial matters before \nchildren. \nMR: . Yes, in front of the whole class. \nPOC: ·· Exciessive demands of staff personal time for· \n· religious observance. \nMB: We had to go to Mass. We had to go to Mass of a \nmorning before school. He insisted that we did. But \nLally was good, Lally just some how or other, she said \nas long as one person turns up with me, she went. She \nCOM.1004.0005.0073_R\n. -73-\nwas terrific. \nPOC: This was a 7.30 Mass was it. \nMB: I can't remember, 8 I think in the morning. 7.30 or \n8.00. \nPOC: Do you remember Lally's daughters. \nMB: Yes, Mouse, Mouse ' s real name is \nPOC: That ' s her eldest daughter is it. \nMB: No the youngest. \nPOC : I see, What Dorothy Lute was telling me is that \nLally kept a book of complaints which she didn't \nof course keep at the office, but and I'm trying to \n\\ :'\" see if that's still around but they said her husband \nis a bit dysfunctional, Lally ' s husband, and I was \njust wondering if you knew the older daughters names. \nMB: She married again, the eldest daughter. She didn't \n-live -at· home.· Mouse, the one that -l ·ived -at··home \nmight know. That ' s the youngest girl, Maria. \nPOC: Maria McGrath, she might still be Maria McGrath. \nCOM.1004.0005.0074_R\n( \ni\" . .,_ · ~ \n··.~ \n-74-\nMB: Yes. She might stil~ be, just starting to fly in \nth~ job wise, she must be about 2g, 29 same age as \nChris. \nPOC : Lally had a lot of kids did she. \nMB: Nine. \nPOC : Some of them were giving ~er plenty of activity. \nMB: Oh .yes, they would when they were young but she was \nlovely, placid, lovely Mother. \nPOC: Constant belit~ling of staff in handing over pay \ncheques. \nMB: Yes, . you ' re sure you're worth this amount of money \nand what he could do with. it. \nPOC : Children, small group of children shown dead body \nin' coffin. \nMB: ·r didn ' t know that one ~ \nPOC: Well you signed a document which \nMB: Had that on it. Yes well I didn't at the time. \nCOM.1004.0005.0075_R\n- 75-\nPOC: Cruelty to an animal in front of young children. \nThat was the cat. Well obviously not everyone of \nyou would have first hand knowledge. Compulsion \non children to attend reconciliation on demand . \nWell you knew about that one. \nMB: Mmm . \n. ( -\nPOC: Unnecessary use of childrens ' toilets. \nMB: Yes, I knew about that one. But I hadn ' t seen it. \nB: Yea you told me about the business when he was using \nthe boys' toilets. Other teachers went in. \nMB: Yes. I didn ' t go in the boys toilet, if you went \nin the boys' toilet, and you had to sometimes because \n(. ) \nthere was only one male on staff, you had to clap \nr \"'•· \n((:.., madly before hand and yell out that you were coming \nand all this sort of thing. \nPOC : And harassment of children. Now going through \nthose names. S.M. Karl . \nMB: Yes. Sue Karl, he made her life, he did his best \nto get rid of her and eventually succeeded and she \nwas a strong modern woman with able, this is why, \nI doubt whether you' re going to get him, he ' ll \nCOM.1004.0005.0076_R\n( \n-76-\nprobably make a fool of me ,· with his J.iawyer when \nI ' m here in this room, because I'm goin_g to ·be a bit \nshaky and they'll just pick it, I can see it coming, \nbut he will be, he took to this ·girl, ·he did n6t like \nher and he made sure that he made life .so unbearable, \nI can' t remember all the things he did . . But· she \nturned from this vibrant positive assertive young \nwoman into a crying heap. \nPOC: How old would she have been. \nMB: 22 I 23 . \nPOC : Do you know where she is now. \nMB: I've got her address somewh~re, I think. \nPOC: What I ' m going to do, which I ' ve done previously, \nI ' m going to send another circular to Ray Adams \nbecause he ' s probably the best bloke to \nMB: Sue left before Ray was there. \nPOC: I see, and do you know where she went . \nMB : I ' ve forgotten what school she went to. \nPOC: CEO would be able to find her. \nCOM.1004.0005.0077_R\n·.c> \n( \n-77-\nMB: -She, she's a mother with two little children. \n\".Now .she'd be ·back teaching part time perhaps. \nB: ·was she married then; was her married name Karl \n·do you think. ' \nMB: · I'm pretty sure that was her married name. \nB: :would Graham know where she is. \nMB: Graham might .know. But I'll look her up. \nPOC: Carmel Giddings. \nMB: . she's a bit way off the planet. \nPOC: She' s Carmel Rafferty now, and but she has got a \n·1ot of information which she had at the time which \nbut however, she was a bit different then was she \nCarmel. \nMB: She wasn't d~fferent, she had a job co- ordinating \na whole lot of programmes to begin with, once she \nhit the classroom and I think, like, there was \nenough problems out there, huge classes and very \npoor resources, if you could see the state of that \nschool, it's true that he went round taking out as \nCOM.1004.0005.0078_R\nr \n( \n-78-\nmany lights as he could so you're left with one \nlittle dim light to see by, and he made it, it saved \nhim money on the bill, I don't know what he did with \nhis money apart from pay out of the church, but I \nhear he's still doing things with the money. \nB: When you said she was off the planet, what did .you \nmean. \nMB: Um, she's off the planet now, she rang, she has rung \nme a number of times, when I've not been there and \nwe've been away and my daughter took the phone call \nand she said in the end, she said you're sounding \nrather harassed, or words to this effect, I don'~ \nknow what Dottie actually said to her, what's wrong, \nwhy are you after Mum, and she said, oh, it's about \nthis when we were out at Doveton and 4 Corners wanted \nto talk to her and Bernadette said I thought about \nit Mum, and thought what did you say, and I thought \nshe said well if I were you I wouldn't say anything \nto them they're just out to make a sensation. \nPOC: Very wise. Now Katherine Holt. \nMB: Yes, I think she had some good run-ins with Father \nhe didn't like her particularly, she was just young \nand modern and she could stand up for herself. And \nhe didn't like anyone that could. \nCOM.1004.0005.0079_R\n( ...... . :. \n~ .... \n- 79-\nPOC: We ]cnow about· ShirleX · Barrett:, who might get up \nhere at some stage I guess. Vicky Gear. \nMB : Vicky. arri.ved just as ·I, she came as a relief, like \ntaking a class ror a month etc. and; then got a grade \nI think the year Adams . took over or the year before \nand I knew, she was one of my niece ' s good friends \nbut I don ' t know anyt~ing about Father and what he ' s \ndone to her. \nPOC: ·M . . John~ton. \nMB: , Yes, she was the librarian and she moved to Brisbane \nso I kept up with her whert I was in Brisbane. \nB: What'~ the. ' M' for . \nMB: Margaret. \nPOC: Any particular -thing you recall about her. \nMB: She ' s another forthright woman, she, Father would \nget short change from her. \nPOC: Is it Paul Lugen. Signatures I can ' t work out. \nMB: He might have been that guy, the library assistant \nCOM.1004.0005.0080_R\n\\ .' \nC?.c· \n- 80-\nat that stage. Oh, Paul with the red hair. Paul, \nhang on, \n'B : Young guy. \nMB : Yea. \nPOC : Would that be him. \nMB: Deegan. \nPOC: Paul Deegan. Sounds right. There ' s a Nellie \nMB: Raffer. \nPOC : Who was she. \nMB: She was the ESL teacher. English as a second \nlanguage. \nPOC: Shirley Barrett and what ' s that A. Lopez. \nMB: I can see their faces, June Garrett is she there. \nPOC: Yes, there's a Garrett there somewhere. \nMB: This was, I ' m trying to think. No, sorry. \nCOM.1004.0005.0081_R\n-81-\nPOC: It' s alright, fine. \nB: You looking for names of all those kids. \nPOC: Not really. Dorothy did it the . other day. \n(END OF TAPE ] : \nCOM.1004.0005.0082_R",
+    "text_excerpt": "! ... \n, .... \n( . : \n\\ _ _, : \n(i\":· \n• \n..\\I\" \nBRA.ONE. \nName: MARIE BRASHER \nAddress: REDACTED Mt . Eliza \nTelephone: \nOccupation: \nDate of Birth: \nPOC= Peter o•callaghan \nMB= Marie Brasher \nB= Michael Brasher \nPOC: This is an interview I'm having with Maria, \nMB : Marie, M-a-r-i-e. \nPOC: Marie Brasher, and present is her husband, Michael \nBrasher and they live at \nB: REDACTED Mt. Eliza, you should now \nthat. \nPOC: Now the reason I ' ve come in is because, as you probably \nknow, I've been appointed an Independent Commissioner \nto enquire into allegations of sexual abuse by the \nclergy, and I ' m really in the role of just as if I \nwere a Royal Commissioner if the Archbishop is the \ngovernment of the Archdiosces and he's appointed me in \nmuch the same was as governments appoint persons to be \nRoyal Commissions to enquire into corruption or \nCOM.1004.0005.0002_R\n( \n...... ; .... \n\\ \n.... \nMB : \nPOC: \nMB: \n-2-\nwhatever, sometimes the appointer gets shock with the \nreports that th~y get, there's many a Royal Commission \nor a Commission which does11 1 t do what it's hoped to do \nbut however, my role is: one which is quite independent \nof th~ Archbishop but, it's. a job that I 've done in \nother fields on plenty of occasions. \nAs far as Father Searson is concerned, you were a \nteacher at Doveton when . \nhap.pening \nPOC: Yes, I can help you because \nMB: I havn't looked it up on purpose because I don't \nwan~ to start making things up I just want to \nremember it as it is. \nPOC: As a replacement teacher Mrs. Marie Brasher in \ngrade 5, she's only been at the school this term \nand that was dated the 11th of November 1985. So \nwhere did you come from, previously \nCOM.1004.0005.0003_R\n-3-\nMB: I would have been in Darwin before then for three \nyears. \nPOC: I see. \nMB: And I taught there at the cathedral School in Darwin \nand before that I had a certain amount, not much, \n( relief teaching only gone in to Avell College for \nsix months when they were desperate, because I had 5 \nlittle children, so. \nPOC: So that was, you had a bit of limited teaching \ntogether with your maternal duties and then three \nyears in Darwin. \nMB: 2 and a half years teaching, but I was there 3 \nyears. \nPoe: And then, it was after that you came back to \nMelbourne and how did you come to take the job at \nDoveton. \nMB: I used to, I started doing relief work in 1984, our \nchildren were all fairly upset about the move back \njust leaving friends etc. , not so much moving back to \nMelbourne, but leaving Darwin was the problem so I \ndecided I wouldn ' t put in for full time work for 1984 \nI'd just cope with keeping the kids rolling and happy \nCOM.1004.0005.0004_R\n( \nc::· .. ,, \n(. _; \n(f!:'.\" \n-4-\nand settling them into life again, in ~ another place \nand I just did relief work and I . was rung to go out to \nDoveton. \nPOC: I see. Relief work for the CEO. \nMB: Yes. \nPOC: And had you done much before Doveton, do you \nremember. \nMB: I used to go to Doveton and Glen Waverley, what's that \none out on, Highbury Road, .that one. \nB: They were more or less adhoc weren't .they. \nRing the night before and say we need someone. \nMB: Adhoc, it was relief teaching. \nPOC: But the position at Doveton w~s somewhat more permanent \nthan that was it. \nMB: If it's the year that things \nhappened, you see I ' ve deliberately not gone any \nfurther, it was 85 I thought, or 86 \nPOC: Well I think you can take this document as fairly \nacc~rate because it' s a memo from Sister Joan Power \nCOM.1004.0005.0005_R\n( \n! : \n\"·· / \nB: \nPOC: \nMB: \nPOC: \n·MB: \n-5-\nto Father Doyle and what it says is that Allan Dooley \nhas visited me this morning for assistance i n resolving \nthe problem I shall outline, and he then says, or she \n~ays, there is a repla6ement teacher Mrs. Marie Brasher \nin grade 5. She has onl y been in the school thi s term. \n. ~he rest of it would be right. \nIt was grade 4, I had a Shirley, ~~~~~~~l \n· -· ~e;:-j this is when things were happening, I \ndon't know, because I could have done other work, I had \n-a .grade 3 for awhile. \nw~~4 · ;,'ecreh'~~~..-~: · s.0Jn_e.l\\l~t~ \n.. ·!.I ~~~~li{~e}i~}. ~'~~~l~ \n~~~~~~-\nMB: That's right. \nCOM.1004.0005.0006_R\n( \n-6-\nPOC : And the, let me see I've got some notes from Shirley \nwhom I spoke to the other night, I ' ll be writing to \nher again. \nMB: Shirley Whitely she is. \nPOC: She's teaching at Wonthaggi. \nMB: I was nearly right, Kilkundar. \nPOC : It might be Kilkunder for all I know, in .fact you \nmight be right. I just wanted to see if she made a,· \nshe told me, doesn ' t matter, anyway, we'll come back \nto that. Anyway whatever was the class you ' d \napparently gone there \nMB: From about August, through to December. \nPOC: That would be right. \nMB: . couple \nof years before that he ' d buried my 18 month old \nnephew, my sister lived at Sunbury and he as the \nPP there, he was well \nPOC: \nCOM.1004.0005.0007_R\n' .. J \n. ••\"'}_ .. \n!TF~:\"';:·: \n· .. : ........... \nMB : \n- 7 -\nI didn't know that, he had \n. . . \na 'reputation with money and with li~ing and when my \nnephew died_, my sister ~anted the cur·rent Parish \ncurate who ' d been wqnderful to them \nPOC: Phil O'Donnell \nMB: \nPOC : \nMB : \nPOC: \nXes. Not The Father O'Donnell, much younger man, \n- very .nice ·one. She .wanted him to say the funeral, \nand Father Searson wouldn ' t let him, :he said he \n~anted to, what he wanted in her opinion, he didn't \neven .know them, clapped eyes on them, he had seen \nthem but didn ' t know who they were really. \nDid the requiem take place at the main church at \ns~nbury. \nLittle old \n· What would be the principle Church at Sunbury. \nMB: There was another one wasn ' t there. \nPOC: The point of that .was, that what he'd done was so \nfar as Father O' Donnell was concerned, was to have \na mass roster which precluded O'Donnell from saying \nMass in the principle church. He was only allowed to \nsay Mass in the outlying Churches. That would be \nCOM.1004.0005.0008_R\n-8-\nconsistent with that that he would have insisted on \nit for that purpose, but in any event, whatever the \nreason he said the Mass \n: MB: Yes, and that really added to her grief, but you \nknow, at the time I didn' t that wasn ' t \nPOC: Did he do anything bizarre during the Mass. \nMB: No. We were all terribly upset so I don't know. \nPOC: But you would have remembered if he'd done something \nextraordinary I suppose in the service itself. \nB: Yea, I suppose so. \nPOC: There are some occasions when he apparently has. \n\\., / \nMB: Yes I know, I know of one. Friends of ours, \nPOC: And was your sister a teacher. \nMB: No, she was just a home mother at that stage she had \nthree little ones \nPOC: That just shows you, \nMB: I ' ve got two sist ers teachers though. \nCOM.1004.0005.0009_R\n( ' \n- 9 -\nPOC: Ah, \nMB: And Pat came out, my sister· Pat also relief taught \nout at Doveton but she subsequently got a job at \nHoly Xavier Glen Waverley North, · I was trying to \nremember, the one on Highbury Road~ And stayed . . .. . \nthere because that was her kids ' parish and she \nstayed there. \nB: Just interfering a bit, but was Father Searson at \nMt . Waverley at one stage. \nMB: Yes. \nB: Did you meet him there. \nMB : No the only thing I had to do with him there was \nmy husband used to work over weekends arid I can \nremember with a new born baby struggling to- get into \nthe church, and I got there about a minute or two \nlate with the baby in a heavy carrying bas~et and \neverything else. \nPOC: That was at Glen Waverley. \nCOM.1004.0005.0010_R\n( \n-10-\nMB: Mt . Waverley. \nB~. So that must have been when \nMB : That was when he was ordained, just after he was \nordained.·; . \nB: Oh, a lot earlier. \nMB: When our .kids were really really tiny. \nB: Early ?O ' s. The only reason I raise that Peter \nMB: I ' ve got a prejudice, I didn ' t know what I was heading \nPOC: \n·in for I can tell you now. \nHe was assistant Priest at Carlton 62, then South \nMelbourne 66 to 68, then campberwell South 68 to 69, \nthen Mt~ ·Waverley in would have been in 1969 to 72 I \nthink and so, anyway, O. K. \nMB : That's the only time. \nPOC: Well, this memo I've got here says, she's only been \nin the school this term but has a sister, that' s you, \nhas a sister on the staff at Sunbury. \nMB: No, see I didn't have a sister on the staff. \nCOM.1004.0005.0011_R\n- 11-\nPOC : And has had other contact with places like Rupertswood. \nMB : Oh well, she wasn ' t on the staff but he did extra-\nordinary things at Rupertswood. \nPOC: Where she says Father Searson was asked not to return. \n/ ., \n( \nTell me what you can remember about that. Don't \nthink I ' ll be going back this far but, \nMB: \nPOC : At Rupertswood. \nMB : Something along those lines. \nB: Where did you get it from, Carmel. \nMB: Carmel, yes, because she was going to send. her \n' \nPOC: Was she the mother of the child who died. \nMB : Yes. And um, the Salesians there, and they were \nvery good to my sister the Salesians, they got a \nCOM.1004.0005.0012_R\n- 12-\n.. \nsyste~ of boys corning around to ·help her, her \nhusband had a breakdown after the baby died and , \num, \nPOC: . You ' re. no relation to Lloyd Brasher are you. \nB: No, has he got a lot of money. \n( \nPOC: No, he used to be :a fellow I knew in Horsham. \nHorsham is my home town. \nB:· Reall y. \nPOC : And; it was long long ago. \n~: I used to have a bit of a contact there to, with \nthere was a guy called Fitzpatrick who ran the \nBull and Mount Hotel. \n· POC : Oh yea, knew him very well . \nB': Nice guy. \nPOC: Yes indeed, . \nB: Very close friend of his nephew. \nPOC : Was that right, I was a mechanic before I was a \nCOM.1004.0005.0013_R\n- 13-\nlawyer and I knew, but then I acted for Fitzpatrick \nB: And the other, prior to my starting to go out with \nMarie I had a romantic interest with a lass by the \nname of Gafney and her father use to be head of, the \nprincipal of the high school there. I've got a lot \nof time for Horsham it' s a lovely place I reckon. \nPOC: Yes, it is, I don't get back there nearly as much \nas I ' d like to. Well, I've heard about, and I've \nalso heard some tales of misdeeds by the Salesians \ntoo . \n. B: Yes, that's true, Graham Sleeman that's why he left \nI think. \n\\ \n'-... ~-..... \nMB: ~! \nPOC: Well what happened that caused you concern, if \nanything at Doveton. \nMB : Um, I don't remember the precise order, as I said \nto Michael I talked to Graham about it, and he could \nhave gone through files and found out when exactly \nCOM.1004.0005.0014_R\n( \n\\ / \n-14-\nthings happened and al.I of that because we have kept \nup with Graham, and I t _hdught he ·took a very brave \nstand and got slaughtered for it, but, um, so. I .. \nhavn' t got, the order \nPOC: You ' re saying he never resigned, by anyway, in \nfact he ' s comin~ d6wn next Th~rsday but r was \nspeaking to him o~ the phone this morning, he doesn ' t \nsound terribly fit, tnat is, he's coming. '.d·own wi th \nhis wife, he seemed to me to. be still in :a pretty \nnervous \nB: He gets very wound up. \nMB: I said to my husband, you ' ve got no idea what damage \nthis has done to me. I think he might, I don't cry, \nI can tell you now, _ I know what sort of going over it \ngives me the heebies, but anyway . \nPOC: Take your time. · Believe me, . I have tones of people \ncrying here. \nMB: I hate crying. \nPOC: It's a very natural thing and particularly, when \nyou, when you, how about if I do it this way, that \nI read this stuff that I've got and you can correct \nit if obviously it isn' t. \nCOM.1004.0005.0015_R\n-15-\nMB : Ye!?· \nPOC: What· this memo said was, I just read you the trailer \nwhere Searson was asked not to return that would \nprobably be dead right. Father Searson is returning \nfrom holidays and this grade 5 teacher well may be \ngrade 4 teacher, understands that he will probably call \n::~::· .. ~~ for her children for confessions on this coming \n\"'··;::.: \nThursday. \nMB: I'v been thinking, I think that was the thing that \nwas the straw that broke the camel's back, ~ \nPOC: At that stage. \nMB: No, nothing. So I had no, the office were very \nprivate they did not pass on things unnecessarily, \nthey did not want his name blackened or anything \nlike that, they did all the right things but what \nhappened I think to start me getting the heebies, I \nCOM.1004.0005.0016_R\n-16-\nthink it happened first before all these· other \nthings. I get to school quite early at 8.00 ~r · \nsomething like \nPOC: Sure. \n( ' MB: \nit ·~ eith_er: just in one pony. tail or- just roaming fre_e , . ... :.·. . \nit Was.·.: really beautiful hair 1 SOmetimeS .in pl.ai tS I but .: ·:-.. · :. . . ' \nqttit;e.::,-i o_ften _j.ust .. falling free, and a lovely head of · .... • . ':. ··~· . .:\":.· · ~· · . _ .. : .:.·.· .... ·~ ·. ·: · . ' ' : \n<hairf('and :: um~ ·a'i1yway , · she!d always come in with me,· my ..... ... \" .; ' :·,···· ·' ' ........ _ ' . ' \ncI.~~)~'¥.'R~c:>:nt:::: h.ad : : a :totally glass _wall facing: out onto the .. i:. _ _ ., _.... . . .. .. .. .. .. .. .. . . . . \nc~ htra:i: .~-pi'ayground arid 'you ~l~o . saw the presbytery froni \nd~~E~:Uiria/W.e:· were busy· making_, badges for people who \nknew their Tables, this morning, I can still see us \nmaking them. Little red love hearts, . because things· \nl i ke that have stayed in my mind, but time and \nsequence have all gone because I got such a shock . . Urn, \nCOM.1004.0005.0017_R\n( \n... ~.~}., \n~, ... :,;, \n, ... -\n-17-\nPOC: How old was she then.· \n·: \nMB: .Nine . \nPOC: ,And was anyone else in the room with you at that \ntime. \nMB: No., because nobody else got there at eight. Kids \nwere arriving:, they didn 1 t. want to come in, that was \na punishment to come in on a fine day, you came in \nwhen it was cold and wet. She wanted to come in and \nhelp. There were probably kids on the lower playground \nanyway, I thought oh well, I ' m going over, there'll \nprobably be someone in the staff room, cup of coffee \n· and doing : a bit of photo copying and all that sort of \nthing so I said, if you don't want to stay here come \nwith me . So she came with me and we were in the \nstaff room and when we came out of the staff room he's \nthere waiting for us . . And_ he started making, he never \nmade small talk with me . :B--~·~ -:~ §~;m\"V~~l-· \nCOM.1004.0005.0018_R\n( \ne \n( . \ne \n-18-\nthat got me very uneasy, it's the only way to describe \nit in fact it rather upset, I don't think I even told \nyou that. \nB: Not then. \nMB: No, and then. \nPOC: You're reasonably confident that was the first \nalarming thing that you observed. \nMB: No, probably what happened was we'd been to confession \nand then we'd had one week, that was the grade 4, theri \nwe had a good old fashioned mission and again the \nkids went to confession and then the next week when \nconfession came up grade 4 came up, see I don't know, \nthere was just too much, all that happened at once and \nI don't know what order things happened in. I can't \nremember. And they insisted, I went to Graham and I \nsaid look, this is what's happened, this is the third \nweek in a row that my children have been to confession \nand or reconciliation as they call it, ~ .... J : .: .. : ~ ... . _: .. ·.! ..... : ~· ... : .~ .•. ...:. .. t : ~,: .. ~. : \nPOC: Tell me this, when you take them to we'll call it \nconfession, more familiar, you take them from the \nCOM.1004.0005.0019_R\n; ' \n( \n-19-\nscho_ol to the Church. \nMB: Mmm . \n· POC: Usually at' what time in. the morning. \nMB: · About ten. • \nPOC: .. Yes, · and he ' d be, you had a conf essi onal box there. \nMB: . Mmm. \nPOC: Not an old style confessional box, but just a room \nr· suppose. \nMB: A room in which he closed the door. \nPOC: • si?:oW, s~ meri.t '\"in--the':chd> syst em '__whe:r_l ·: you h ad t he \n· P~f~.s~I:fi:i~:~tlie · ~'iadie· ··wrt:h:: th_~ · · · · ·· · ., \nB: \n·.~:·:,..:,~\"!!' , ........ ~\" -·-· ·,.~ ... .. . -::·'!'' • . • • . . .• .,,. . ...... ,:···. •.• • \n:~-or.: :tt.h\"e , modern one ·where: they sJ.:t: ·p n . eacq side of . \n; \"r'\"t ,._ _.,_, ., ..... . , , ~ I • • ' • •• ' • I ' •-,. •.(1- ;, Jt ·., I \n-::;tne'~ - commun1on · rail ::or something.· ·· •. ~·-.. ; ; ..;;• .. ;..-:, . . . . . . '.. · . . . \nPOC: Yes, in any event, but that was the thing and he \nclosed the door. And how many kids would you \nusually have in your class. \nMB: 30 probably somewhere near 35 because we always \nCOM.1004.0005.0020_R\n( \ne \nc e \n-20-\nhad the maximum. \nPOC: And then, and how long would confession take. \nWould you go over in a bunch and come back in a \nbunch. \nMB: Usually you went over as a whole class and that was, \nbecause there was no one to leave with them, you \ncouldn't leave kids unguarded, sort of unsafe, little \ndid you know that, but you couldn't send them back \nto the classroom, you had to stay with them and I \nwasn't prepared to send kids into him, I thought, no. \nPOC: -~~1~-immret~~~-~~-Bij: . _,.· \nb~· ~= \nMB: . : ~· . \nPOC: \nMB: Mmm. \nMB: -~~\"\"Ef ~~~~;,<:flu~: ~~- tMi::~~~i?'n~ '..- ~s•W~-~if'Rtffg . \n~~ .. nh~~eaar~ ··.1 ·. :~.~.: ... ~~~...-. ?it \nCOM.1004.0005.0021_R\nr \ne \n\\ __ \ne \n-21-\nI thou-ght, mmmm, :even good manner would say, drop \nyour han:ds sort of. \nPOC : . And, so you went to Graha~ did you. \nMB: Yes. \nPOC : And you said well look, you're not· going to take \nthem to confession1 that'~ it. \nMB:· Yes . \nPOC: And, what happened after that. \nMB : Two people form the CEO came and saw me. Allan \nDooley who ' s suppose to be our .CEO rep. \nB: What do you mean our CEO . \nMB: He was supposed to be the -representative of the \nteachers to the CEO. \nPOC: A Priest. \nMB: Yes, a Priest. I don't know who it was. Allan \n.·: \nCOM.1004.0005.0022_R\n( \ne \n-22-\nDooley will remember he's now CEO with South \nAdelaide. \nPOC: Yes, I've spoken to him. \nI've got a file of his, I just had half an hour \nconference with him. But, well the Priest, wasn't \nHilton Deacon was it. \nMB: I don ' t know. I was so shocked by what happened. \nPOC: Well tell me what happened. \nMB: Well in my innocence I thought they would be able \nto protect the children. Someone sort of said to \nme later, what had happened and what disquiet I \nfelt and I felt I couldn't take them to reconciliation \nanymore. Now, as I said it's a long time ago, this \nis 1997 and its 1985. So I can't remember verbatim \nhave to send them to confession. I'm saying no, no \nI don't, I have a right to a free conscience, I said \nI'm sorry I ' m not sending them, you send your kids \nif you like, but not taking these kids to \nreconciliation. And they said, don't know how it came ' \nup, I know I did then say well if you won ' t do anything \nCOM.1004.0005.0023_R\n( -\ne \n-23-\nI'll have to tell someone else. I do~ ' t know who it \nwas, I didn ' t ever tell my brother who was a lawy.er '· \nbut I let them know I had a brother who was a lawyer. \nPOC : Who was he. \nMB: John Hibbett and he ' s. \nPOC: Hibbett and · McKin is it \nMB: No, Engall Lobb and something or other, Lakes Entrance \nand I never did tell him because I just felt I was -\nreally ashamed of my Church. \nB : Cah.' Lt:)'us~ -·butt· in, did 'they come · out. and see you at \ntne:~~ ·schoor~ : or:· .· · ... . . • :.·~.·~'· \"'.;. \nMB: Yes. \nB: Subsequently aid. you have to come· into the city to. \nsee them. \nMB : No, no. \nCOM.1004.0005.0024_R\n( \ne \nC .. ·' \ne \n-24-\nPOC : \nMB: He was held up at the office and said will you take \n..... f · \nthem over to t he Church. I said I ' ll take them · \nove·r\\~ to the church but I ' m not · sending them in so \nh.e . ··~~me · over then, yes. \n.. ~ \nPOC: And was that the, that's what getting towards the end \nof the year now, that would be the last confession for \n85. Did you stay at the school. \nMB: No, Graham offered me employment and I felt he wanted \nme to do the grade 4 again. I said no I couldn' t, \nthere would be ongoing hassles where I would have to \nsend them to reconciliation yet again and I said I'm \nnot, I'm not going to do it. Because I'd then heard \nother whispers from whom I don ' t know, about other \nthings happening in reconciliation. Father was \nsupposed to always have it out on the alter and when \nI went back when Graham left and they got in Lally \nMcGrath, all the old rules dropped. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.1004.0005.0002_R",
+        "COM.1004.0005.0003_R",
+        "COM.1004.0005.0004_R",
+        "COM.1004.0005.0005_R",
+        "COM.1004.0005.0006_R",
+        "COM.1004.0005.0007_R",
+        "COM.1004.0005.0008_R",
+        "COM.1004.0005.0009_R",
+        "COM.1004.0005.0010_R",
+        "COM.1004.0005.0011_R",
+        "COM.1004.0005.0012_R",
+        "COM.1004.0005.0013_R",
+        "COM.1004.0005.0014_R",
+        "COM.1004.0005.0015_R",
+        "COM.1004.0005.0016_R",
+        "COM.1004.0005.0017_R",
+        "COM.1004.0005.0018_R",
+        "COM.1004.0005.0019_R",
+        "COM.1004.0005.0020_R",
+        "COM.1004.0005.0021_R",
+        "COM.1004.0005.0022_R",
+        "COM.1004.0005.0023_R",
+        "COM.1004.0005.0024_R",
+        "COM.1004.0005.0025_R",
+        "COM.1004.0005.0026_R",
+        "COM.1004.0005.0027_R",
+        "COM.1004.0005.0028_R",
+        "COM.1004.0005.0029_R",
+        "COM.1004.0005.0030_R",
+        "COM.1004.0005.0031_R",
+        "COM.1004.0005.0032_R",
+        "COM.1004.0005.0033_R",
+        "COM.1004.0005.0034_R",
+        "COM.1004.0005.0035_R",
+        "COM.1004.0005.0036_R",
+        "COM.1004.0005.0037_R",
+        "COM.1004.0005.0038_R",
+        "COM.1004.0005.0039_R",
+        "COM.1004.0005.0040_R",
+        "COM.1004.0005.0041_R",
+        "COM.1004.0005.0042_R",
+        "COM.1004.0005.0043_R",
+        "COM.1004.0005.0044_R",
+        "COM.1004.0005.0045_R",
+        "COM.1004.0005.0046_R",
+        "COM.1004.0005.0047_R",
+        "COM.1004.0005.0048_R",
+        "COM.1004.0005.0049_R",
+        "COM.1004.0005.0050_R",
+        "COM.1004.0005.0051_R",
+        "COM.1004.0005.0052_R",
+        "COM.1004.0005.0053_R",
+        "COM.1004.0005.0054_R",
+        "COM.1004.0005.0055_R",
+        "COM.1004.0005.0056_R",
+        "COM.1004.0005.0057_R",
+        "COM.1004.0005.0058_R",
+        "COM.1004.0005.0059_R",
+        "COM.1004.0005.0060_R",
+        "COM.1004.0005.0061_R",
+        "COM.1004.0005.0062_R",
+        "COM.1004.0005.0063_R",
+        "COM.1004.0005.0064_R",
+        "COM.1004.0005.0065_R",
+        "COM.1004.0005.0066_R",
+        "COM.1004.0005.0067_R",
+        "COM.1004.0005.0068_R",
+        "COM.1004.0005.0069_R",
+        "COM.1004.0005.0070_R",
+        "COM.1004.0005.0071_R",
+        "COM.1004.0005.0072_R",
+        "COM.1004.0005.0073_R",
+        "COM.1004.0005.0074_R",
+        "COM.1004.0005.0075_R",
+        "COM.1004.0005.0076_R",
+        "COM.1004.0005.0077_R",
+        "COM.1004.0005.0078_R",
+        "COM.1004.0005.0079_R",
+        "COM.1004.0005.0080_R",
+        "COM.1004.0005.0081_R",
+        "COM.1004.0005.0082_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "document",
+        "reference",
+        "reference from",
+        "references",
+        "referred",
+        "document which"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "MB:",
+        "POC:",
+        "MB: Yes",
+        "MB :",
+        "POC :",
+        "(",
+        "B:",
+        "MB: No",
+        "POC: Yes",
+        "(~",
+        "that",
+        "years",
+        "Doveton",
+        "MB: Mmm",
+        "12.30 p.m. today. Mr. Brasher, Marie's husband has"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential",
+        "pii",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "pii",
+      "redacted"
+    ],
+    "title_candidates": [
+      "COM.1004.0005.0002.riv",
+      "{'x-default': 'COM.1004.0005.0002.riv'}",
+      "!"
+    ]
+  },
+  "analysis_fingerprint": "785eae7c755e78f93eec8983d505b9025bc3abfa794b50c9913d14b3dde28113",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89b04214f6bcef4f1a0e0e99a37effaf5ec85f63b84fd4ee24f54b5c67da2704.v001.json"
+}

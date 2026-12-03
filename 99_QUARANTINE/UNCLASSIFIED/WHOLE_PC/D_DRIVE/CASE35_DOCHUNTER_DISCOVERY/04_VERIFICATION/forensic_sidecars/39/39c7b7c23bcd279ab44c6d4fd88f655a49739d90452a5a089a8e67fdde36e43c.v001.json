@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151905.6963997,
+  "sha256": "39c7b7c23bcd279ab44c6d4fd88f655a49739d90452a5a089a8e67fdde36e43c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0179.pdf",
+    "name": "CTJH.221.06053.0179.pdf",
+    "size": 43770,
+    "mtime": 1795423432.018453,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0179.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0179.pdf",
+      "retrieved_at": "2026-12-01T19:05:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0179.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06053.0179",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0179.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0179.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 43770,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "W\fd»c8ŸﬂV\u0010:˛ªó\bu",
+      {
+        "hex": "ad46a4e8742c5742a68d0871e6ccd736",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230337+11'00'",
+      "/ModDate": "D:20150807100701+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0179",
+      "/csft_bates_NumEnd": "0179"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:03:37",
+      "xmp_modify_date": "2015-08-07T00:07:01",
+      "xmp_metadata_date": "2015-08-07T00:07:01",
+      "xmpmm_document_id": "uuid:836075d5-fc7a-4076-bb9c-af641615cfd9",
+      "xmpmm_instance_id": "uuid:5388ecfe-1b2a-439e-8196-c108e16a7edf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1452,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 838.56,
+            "width": 591.84,
+            "height": 838.56
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 838.56,
+            "width": 591.84,
+            "height": 838.56
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a9746cf75ae767a56a26e8b1b0aa0393a026557157d291b07aac580d6d3fb8a2",
+    "text_chars": 1452,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\39\\39c7b7c23bcd279ab44c6d4fd88f655a49739d90452a5a089a8e67fdde36e43c.v001.txt",
+    "text": "St. MARTIN OF TOURS \nparish of macleod. \nRev. Mgr. G. Cudmore, \nVicar General, \nArchdiocese of Melbourne, \nP.O. Box 146, \nEAST MELBOURNE, VIC. 3002. \nDear Monsignor Cudmore, \n3rd. May, 1993. \nThrough you, I hereby tender my resignation as Parish Priest of the \nparish of St. Martin of Tours, Macleod/Rosanna. I have spent over thirteen \nyears as a pastor of this parish and thank the diocese for the opportunity \nof being of service to the Church of Melbourne over the past thirty­\nsix years and the last thirteen years as pastor in what I consider \none of the best parishes in the Archdiocese in a period which has been \none of great pastoral growth, though there is. much to be done yet, \nand I trust that a more pastoral priest than I will breathe a new spirit \nand heart into the place .. \nI also tender my resignation as President of the Association of Canonical \nAdministrators of Loyola College, Watsonia and as a member of the \nDiocesan Extension and Maintenance Commission and the Finance Committee \nof tha t body. \nAs I am not yet of pensionable age and have not much in the way of \nresources with which to support myself. I would have preferred to leave \nacti ve ministry al together, however, I would be grateful if I could \nbe considered for the posi tion as Chaplain to Villa Madonna Hostel, \nWantirna, which you indicated was available. \nYours faithfully, \n(Fr. Des Gannon) \n5 silk street. rosanna 3OB4 tel. 4574275 \nCTJH.221.06053.0179\n",
+    "text_excerpt": "St. MARTIN OF TOURS \nparish of macleod. \nRev. Mgr. G. Cudmore, \nVicar General, \nArchdiocese of Melbourne, \nP.O. Box 146, \nEAST MELBOURNE, VIC. 3002. \nDear Monsignor Cudmore, \n3rd. May, 1993. \nThrough you, I hereby tender my resignation as Parish Priest of the \nparish of St. Martin of Tours, Macleod/Rosanna. I have spent over thirteen \nyears as a pastor of this parish and thank the diocese for the opportunity \nof being of service to the Church of Melbourne over the past thirty­\nsix years and the last thirteen years as pastor in what I consider \none of the best parishes in the Archdiocese in a period which has been \none of great pastoral growth, though there is. much to be done yet, \nand I trust that a more pastoral priest than I will breathe a new spirit \nand heart into the place .. \nI also tender my resignation as President of the Association of Canonical \nAdministrators of Loyola College, Watsonia and as a member of the \nDiocesan Extension and Maintenance Commission and the Finance Committee \nof tha t body. \nAs I am not yet of pensionable age and have not much in the way of \nresources with which to support myself. I would have preferred to leave \nacti ve ministry al together, however, I would be grateful if I could \nbe considered for the posi tion as Chaplain to Villa Madonna Hostel, \nWantirna, which you indicated was available. \nYours faithfully, \n(Fr. Des Gannon) \n5 silk street. rosanna 3OB4 tel. 4574275 \nCTJH.221.06053.0179\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06053.0179"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06053.0179"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<570C64BB6338989456103A1DAAF30875><AD46A4E8742C5742A68D0871E6CCD736>",
+        "/ID [<570C64BB6338989456103A1DAAF30875> <AD46A4E8742C5742A68D0871E6CCD736>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "St. MARTIN OF TOURS parish of macleod"
+    ]
+  },
+  "analysis_fingerprint": "72f461e0e45de26dec8dab95d8210f3f71c0ceb59a37cc72eb440d160852cd4b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\39\\39c7b7c23bcd279ab44c6d4fd88f655a49739d90452a5a089a8e67fdde36e43c.v001.json"
+}

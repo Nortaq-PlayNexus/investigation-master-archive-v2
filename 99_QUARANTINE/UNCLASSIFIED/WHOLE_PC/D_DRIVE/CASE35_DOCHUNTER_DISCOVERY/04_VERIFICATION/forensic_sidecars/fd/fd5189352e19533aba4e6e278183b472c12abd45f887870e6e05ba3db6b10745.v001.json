@@ -1,0 +1,183 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143041.8997893,
+  "sha256": "fd5189352e19533aba4e6e278183b472c12abd45f887870e6e05ba3db6b10745",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0384.pdf",
+    "name": "CCI.0247.00002.0384.pdf",
+    "size": 78736,
+    "mtime": 1795421462.5907772,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0384.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0384.pdf",
+      "retrieved_at": "2026-12-01T16:37:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0384.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0151",
+      "VIC.0026.0001.0152",
+      "CCI.0247.00002.0384"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 78736,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Wä¦…¤éâÅq}ÂãØ¦\u0006\u0015",
+      "ŁæA'9†§M¿yŠŠYH„¿"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201319-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630173105+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:19",
+      "xmp_modify_date": "2015-06-30T07:31:05",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:31:05",
+      "xmpmm_document_id": "uuid:899bd7dc-3711-4bda-b791-5dc6e6cde423",
+      "xmpmm_instance_id": "uuid:16e7890b-f6d5-4778-bf65-eb32ea40cdeb",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2023,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 614.16,
+            "top": 867.6,
+            "width": 614.16,
+            "height": 867.6
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 613.2,
+            "top": 867.12,
+            "width": 612.479999,
+            "height": 866.399999
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1496,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 615.84,
+            "top": 868.8,
+            "width": 615.84,
+            "height": 868.8
+          },
+          "crop_box": {
+            "left": 1.67999,
+            "bottom": 1.2,
+            "right": 614.16,
+            "top": 867.6,
+            "width": 612.48001,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e13bd8787e0d188ec2522f719ecafdef7786956287b2f4a251c71e24f6cc613e",
+    "text_chars": 3520,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fd\\fd5189352e19533aba4e6e278183b472c12abd45f887870e6e05ba3db6b10745.v001.txt",
+    "text": ") \n-\n' \nCCI.024 7.00002.0384 \nPersonal and Strictly Confidential. \nReverend Ronald Pickering, P.P., \nCatholic Presbytery, \n73 North Road, \nGARDENVALE, Vie. \nDear Father Pickering, \n19th February, 1988. \nAlthough your personal and strictly \nconfidential letter of 12th February, 1988, is quite \noffensive and not in character with other correspondence \nwhich was more gracious, I will not enter into the \njudgements you make but rather pick up the core of your \nmessage. \nYour letter provides me with a dilenuna. I \nhave a Claytons resignation. It appears to be a case of \na resignation not being a resignation. I speak of your \npresent appointment as parish priest. Should you wish to \nresign as parish priest I would ask you to present that \nrequest in writing. \nShould the judgements you make in your letter \nbe carefully considered and incapable of review and \nrevision, then I could understand your request for \nrelease. In view of the statements in your letter, it \ncould even be demanded in conscience. On the other hand \nyou have had the opportunity freely to exercise your \nministry; the particular quality of your service has \nevoked an appropriate response. Such people may not as \neasily receive similar service without you. I am \nconfident that with them you would engender loyalty and \nfidelity to the Church, even the particular Church of \nMelbourne. \nThe grounds provided for your request for \nrelease appear thin. There are interpretations given to \nparticular events which hardly warrant the resignation of \na parish priest of a conununity which has little or no \nassociation with the particular events. \nYou are also quite young. I can only \nconclude that you would wish to find some willing bishop \nof a diocese where you could work more happily than in \nthe terms of the expressions of your letter. In view of \nthe strength of your statements, that I can understand. \nPlease know that willingly I would want to help you; if \nyou cannot live out your priesthood happily in Melbourne, \nVIC.0026.0001.0151 \nCCI.024 7.00002.0385 \nRev. R. Pickering, P.P., \nGARDENVALE. \n/2. \nthen let it be somewhere where your not inconsiderable \ntalents can be offered in priestly service. You ask for \nrelease; you state specifically that you are not \nresigning. In view of your professed position, I wish \nonly to help you live joyfully the priesthood with which \nyou have been gifted. \nMay I therefore give you the opportunity to \nreflect on the content of thi.S letter. I shall await \nyour reply. \nI also wish to raise with you the initiative \nwhich you have supported in the formation of St. James• \nChurch, Gardenvale Centenary Restoration Committee. \nWhile I can have nothing but admiration for an initiative \nwhich has that stated aim in view, I would wish any \nsuccessor to be in such a position that he would find it \ndifficult to accept the organisation or some aspects of \nit. You state.that you are \"about to sever\": that sounds \nextremely imminent. I must also suppose that it means \nthat you discontinue your postition as parish priest. \nI would appreciate your not binding your successor to \nmatters about which he should have right to judge -\nshould resignation be what you have in mind. \nI have sought to respond to your letter as a \nlife-long (if I discount the first 27 years of my life) \nfriend and as a person for whose considerable talents I \nhave great admiration. \nWith cordial greetings and best wishes, I \nremain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nVIC.0026.0001.0152 \n) \n) ",
+    "text_excerpt": ") \n-\n' \nCCI.024 7.00002.0384 \nPersonal and Strictly Confidential. \nReverend Ronald Pickering, P.P., \nCatholic Presbytery, \n73 North Road, \nGARDENVALE, Vie. \nDear Father Pickering, \n19th February, 1988. \nAlthough your personal and strictly \nconfidential letter of 12th February, 1988, is quite \noffensive and not in character with other correspondence \nwhich was more gracious, I will not enter into the \njudgements you make but rather pick up the core of your \nmessage. \nYour letter provides me with a dilenuna. I \nhave a Claytons resignation. It appears to be a case of \na resignation not being a resignation. I speak of your \npresent appointment as parish priest. Should you wish to \nresign as parish priest I would ask you to present that \nrequest in writing. \nShould the judgements you make in your letter \nbe carefully considered and incapable of review and \nrevision, then I could understand your request for \nrelease. In view of the statements in your letter, it \ncould even be demanded in conscience. On the other hand \nyou have had the opportunity freely to exercise your \nministry; the particular quality of your service has \nevoked an appropriate response. Such people may not as \neasily receive similar service without you. I am \nconfident that with them you would engender loyalty and \nfidelity to the Church, even the particular Church of \nMelbourne. \nThe grounds provided for your request for \nrelease appear thin. There are interpretations given to \nparticular events which hardly warrant the resignation of \na parish priest of a conununity which has little or no \nassociation with the particular events. \nYou are also quite young. I can only \nconclude that you would wish to find some willing bishop \nof a diocese where you could work more happily than in \nthe terms of the expressions of your letter. In view of \nthe strength of your statements, that I can understand. \nPlease know that willingly I would want to help you; if \nyou cannot live out your priesthood happily in Melbourne, \nVIC.0026.0001.0151 \nCCI.024 7.00002.0385 \nRev. R. Pickering, P.P., \nGARDENVALE. \n/2. \nthen let it be somewhere where your not inconsiderable \ntalents can be offered in priestly service. You ask for \nrelease; you state specifically that you are not \nresigning. In view of your professed position, I wish \nonly to help you live joyfully the priesthood with which \nyou have been gifted. \nMay I therefore give you the opportunity to \nreflect on the content of thi.S letter. I shall await \nyour reply. \nI also wish to raise with you the initiative \nwhich you have supported in the formation of St. James• \nChurch, Gardenvale Centenary Restoration Committee. \nWhile I can have nothing but admiration for an initiative \nwhich has that stated aim in view, I would wish any \nsuccessor to be in such a position that he would find it \ndifficult to accept the organisation or some aspects of \nit. You state.that you are \"about to sever\": that sounds \nextremely imminent. I must also suppose that it means \nthat you discontinue your postition as parish priest. \nI would appreciate your not binding your successor to \nmatters about which he should have right to judge -\nshould resignation be what you have in mind. \nI have sought to respond to your letter as a \nlife-long (if I discount the first 27 years of my life) \nfriend and as a person for whose considerable talents I \nhave great admiration. \nWith cordial greetings and best wishes, I \nremain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nVIC.0026.0001.0152 \n) \n) "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0151",
+        "VIC.0026.0001.0152"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0151",
+        "VIC.0026.0001.0152"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reflect"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<57E4A683A4E9E2C5717DC2E3D8A60615><95E641273981A74DBF79979759488CBF>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      ") -"
+    ]
+  },
+  "analysis_fingerprint": "e97f5e9cfb089a23257b4f37f581f832219b27a0adb5bef4868f15a02d1bee4e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fd\\fd5189352e19533aba4e6e278183b472c12abd45f887870e6e05ba3db6b10745.v001.json"
+}

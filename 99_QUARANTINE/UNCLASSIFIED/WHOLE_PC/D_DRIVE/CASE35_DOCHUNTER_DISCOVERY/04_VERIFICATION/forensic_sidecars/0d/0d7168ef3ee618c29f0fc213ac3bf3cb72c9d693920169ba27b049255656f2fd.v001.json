@@ -1,0 +1,274 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161114.4125047,
+  "sha256": "0d7168ef3ee618c29f0fc213ac3bf3cb72c9d693920169ba27b049255656f2fd",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0765.001.0001.pdf",
+    "name": "STAT.0765.001.0001.pdf",
+    "size": 188804,
+    "mtime": 1795424974.1631577,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0765.001.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0765.001.0001.pdf",
+      "retrieved_at": "2026-12-01T21:38:33Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0765.001.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "STAT.0765.001.0001",
+      "STAT.0765.001.0002",
+      "STAT.0765.001.0003",
+      "STAT.0765.001.0004"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 188804,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ðAœ\u0006\nj+@„ÁÂï/IG^",
+      "ªìåãÏ\u0011¦F·m/Cú„Ë×"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151113171911+11'00'",
+      "/Creator": "SAOP2041001060",
+      "/ModDate": "D:20151113171911+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-13T06:19:11",
+      "xmp_modify_date": "2015-11-13T06:19:11",
+      "xmp_creator_tool": "SAOP2041001060",
+      "xmp_metadata_date": "2015-11-13T06:19:11",
+      "xmpmm_document_id": "uuid:9f422fd4-21ad-49ae-8c09-72c41253bca2",
+      "xmpmm_instance_id": "uuid:244b45da-2ab7-4145-b0f7-63d3246f7016",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 103,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1939,
+          "has_text": true,
+          "image_count": 29,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2663,
+          "has_text": true,
+          "image_count": 27,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2777,
+          "has_text": true,
+          "image_count": 32,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1500,
+          "has_text": true,
+          "image_count": 15,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.68,
+            "top": 608.08,
+            "width": 867.68,
+            "height": 621.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "263e4b3d7d4deac595f9260e45cdac34c970f486675797ec311a6a5ed129d959",
+    "text_chars": 8882,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d7168ef3ee618c29f0fc213ac3bf3cb72c9d693920169ba27b049255656f2fd.v001.txt",
+    "text": "ROYAL COMMISSION INTO \nINSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE \nLETTERS PATENT ISSUED 11JANUARY2013 \nSTATEMENT OF JOHN ROSS CHAMPION \nDate of Document: 13 November 2015 \nFiled on behalf of: The State of Victoria \nPrepared by: \nOffice of Public Prosecutions \n565 Lonsdale Street \nMelbourne VIC 3000 \nSolicitor's Code: 7977 \nTelephone: +61 3 8684 0444 \nFacsimile: +61 3 8684 0449 \nDX 300077 Melbourne \nRef: 1250885 \nAttention: Stephen Lee \nI, John Ross Champion, of 565 Lonsdale Street, Melbourne, Victoria, Director of Public \nProsecutions can say as follows: \n1. I am the Director of Public Prosecutions for the State of Victoria. I began this \nappointment in November 2011. \n2. I refer to the letter from Mr Tony Giugni of the Royal Commission, dated \n2 November 2015 containing an Annexure with questions relating to Father \nNazareno \nFasciale. \n3. I have no personal knowledge of this matter. The information I am providing in this \nstatement is based on extracts from Office of Public Prosecutions (OPP) file \nmanagement systems and information supplied to me by various legal and \nadministrative staff, as well as information supplied by the Royal Commission. \n4. It appears that this matter was referred to the OPP by Victoria Police for advice in \nMarch 1995. \n5. In March 1995 the Director of Public Prosecutions was Mr Geoffrey Flatman QC; the \nChief Crown Prosecutor was Mr Paul Coghlan QC; and the Officer in Charge of the \nCircuit Section was Mr Kevin Anderson. \n6. Mr Bruce Horsburgh was, and currently is, a legal executive in the Circuit Section. \nBruce Horsburgh is a staff member of the OPP and is currently on long service \nleave. \n7. None of the people mentioned in paragraph 5 are currently members of the Victorian \nPublic Prosecutions Service. Geoffrey Flatman QC is deceased; Paul Coghlan, is an \nActing Justice of the Supreme Court of Victoria; and Kevin Anderson, is retired. \n2243556_2\\C \nSTAT.0765.001.0001\n-\n2\n~ \n8. \nThe \ndecisio\nn \nas \nto \nwhether \nor \nnot \nto \nfile \ncharges \nis \nultimately \na \nmatter \nfor \nVictoria \nPolice\n. \nHowever, \nVictoria \nPolice \noccasionally \nseek \nadvice \nfrom \nthis \nOffice \nas \nto \nwhether \nor \nnot \nit \nis \nappropriate \nto \nfile \ncharges, \nand \ndid \nso \nat \nthe \ntime \nof \nthese \nevents. \n9. \nIn \n1995 \nthe \nDirector's \npower \nto \nprovide \nadvice \nto \nex\nternal \nagencies \nwas \nnot \nformally \nrecognised \nin \nlegislation\n. \nAmendments \nto \nthe \nPublic \nProsecutions \nAct \nin \n2011 \nformalised \nthat \npower, \nhowever \nit \nhad \nbeen \ncommon \npractice \nprior \nto \nthose \namendments \nfor \nthe \nDPP \nto \nprovide \nsuch \nadvice. \n10. \nIt appears \nthat \nno \nadvice \nwas \nprovided \nto \nVictoria \nPolice \nbefore \nthe \ndeath \nof \nFather \nFasciale \nin \nMarch \n1996\n. \nThere \nis \nno \nrecord \nof \nadvi.ce \nhaving \nbeen \ngiven. \n11. \nAn \ninitial \nsearch \nfor \ndocuments \nin \nthe \nname \nof \n'Fasciale' \ndid \nnot \nreveal \nany \nphysical \nor \nelectronic \ndocuments \nrelating \nto \nthis \nmatter. \nAccordingly, \nnothing \ncould \nbe \nlocated \nto \nproduce \nin \nresponse \nto \nC-NP-1372\n. \n12. \nA \nfurther \nsearch \nhas \nsince \nrevealed \na \nsingle \nelectronic \nrecord \nunder \nthe \nname \n'Naserone \nFaschiale' \nwhich \ncontains \nonly \nvery \nbasic \ninformation\n·about \nthe \nmatter\n. \n13\n. \nA \nspelling \nmismatch \nbetween \nthe \nnames \n'Fasciale' \nand \n'Faschiale' \nis \nlikely \nto \nexplain \nthe \ninability \nof \nthe \nOPP \nto \ninitially \nlocate \na \nrecord \nrelating \nto \nFather \nFasciale\n. \n14. \nThe \nelectronic \nrecord \nidentifies \nthe \nInformant \nas \n'SID \nP. \nGreaney' \nfrom \nGeelong \nCIB, \nthe \ncase \nofficer \nas \n'K. \nAnderson', \ntype \nof \nfile \nas \n'Advice', \nand \na \ndate \nof \n20 \nMarch \n1995\n. \nThe \nfile \nhad \na \nfile \nnumber \nof \n'95/65'\n. \n15. \nA \nscreenshot \nof \nthis \nrecord \nis \nattached \nto \nthis \nstatement \nat \nAttachment \nA. \n16. \nIn \n1995 \nthe \nOPP's \nrecord \nmanagement \nsystem \nwas \nthe \nCase \nManagement \nSystem \n(CMS)\n. \nThe \nelectronic \nrecord \nreferred \nto \nabove \nindicates \nthat \na \nCMS \nadvice \nfile \nwas \ncreated \nand \nwas \nassigned \nthe \nCMS \nnumber \n'95/65'\n. \n17\n. \nFurther \nsearches \nfollowing \nthe \nlocation \nof \nthis \nelectronic \nfile \ndid \nnot \nlocate \na \nmatching \nphysical \nfile. \nIt \nis \npossible \nthat \nno \nsuch \nphysical \nfile \nwas \never \ncreated, \nand \nthat \nthe \nelectronic \nrecord \nwas \ngenerated \nsolely \non \nthe \nbasis \nof \nthe \nbrief \nsupplied \nby \npolice. \n18. \nIt \nwas \nthe \npractice \nof \nthe \nOPP \nin \n1995 \nthat \nwhen \na \nCMS \nfile \nof \nthis \ntype \nwas \nclosed, \nand \nif \na \nphysical \nfile \nexisted, \nthe \nphysical \nfile \nwould \nbe \nsent \nto \nthe \nVictorian \nPublic \nRecords \nOffice. \n2243556\n_2\\C \n2 \nSTAT.0765.001.0002\n-3 \n-\n19\n. \nStaff \nof \nthe \nOPP \nRecords \nSection \nretain \nlists \nof \nfiles \nsent \nto \nthe \nPublic \nRecords \nOffice\n. Those \nlists \nindicate \nthat \nfile \n'95/65' \nwas \nnever \nsent \nto \nthe \nPublic \nRecords \nOffice, \nwhich \nfurther \nsuggests \nthat \nno \nphysical \nfile \nwas \ncreated. \n20\n. \nAn \nalternative \nexplanation \nis \nthat \na \nphysical \nfile \ndid \nex\nist \nbut \nwas \nmisp\nlaced \nand \nthus \nnever \nsent \nto \nthe \nPublic \nRecords \nOffice. \n21. \nEnquiries \nhave \nbeen \nmade \nwith \nthe \nrelevant \nstaff \nof \nthe \nCrown \nProsecutors \nChambers \nas \nto \nwhether \nany \nrecords \nof \nthe \nChief \nCrown \nProsecutor \nfrom \n1995 \nhave \nbeen \nretained. \nThose \nstaff \nadvise \nthat \nno \nsuch \nrecords \nare \navailable\n. \n22\n. \nIn \nthe \nabsence \nof \nany \nother \ndocuments, \nI believe \nit \nis \nnot \npossible \nto \nfurther \nexplain \nthe \nreason \nwhy \nno \ndecision \nwas \nmade\n, or \nto \nreveal \nany \ncommunication \nwith \nVictoria \nPolice \nor \nthe \nCatholic \nArchdiocese \nof \nMelbourne \n(if \nany \nin \nthe \nlatter \ncase)\n. \nIt \nis \napparent \nfrom \nthe \npolice \ncorrespondence \nwhich \nwas \nenclosed \nin \nthe \nletter \nof \n2 \nNovember \n2015 \nthat \nthere \nwas \nat \nleast \nsome \ndelay \ncaused \nby \nthe \nloss \nof \nthe \nbr\nief \nin \nlate \n1995. \n23\n. \nGiven the \nabsence \nof \nrecords \nto \nrefe.r \nto, \nit \nappea\nrs \nto \nme \nnot \npossible \nto \nprovide \nanswers \nto \nquestions \n1 a-f \nof \nAnnexure \nA \nto \nthe \nletter \nof \nMr. \nTony \nGiugni \naddressed \nto \nme\n. \n24\n. \nI am \nunable \nto \noffer \nany \nfurther \nexplanation \nas \nto \nwhy \nno \ndocuments \napart \nfrom \nthe \nsingle \nelectronic \nrecord \nreferred \nto \nabove \nare \nable \nto \nbe \nprovided \nin \nresponse \nto \nC~ \nNP-1372. \n25. \nIn \n1995, \nthe \nOPP \ndid \nnot \nhave \nits \nown \nPolicy \nin \nrelation \nto \nthe \ngeneral \nprosecutorial \ndiscretion, \nas \nit does \nnow. \nInstead, \nit adopted \nand \napplied \nthe \n'Prosecutor\nial \nGuidelines' \nwhich \nhad \npreviously \nbeen \nagreed \nupon \nby \nall \nAustralian \nDPPs \nand \nwhich \nwere \npublished \neach \nyear \nin \nthe \nVictorian \nDPP's \nAnnual \nReport\n. An \nextract \nfrom \nthe \n1994-1995 \nAnnual \nReport \ncontaining \nthe\nse \nGuidelines \nis \nattached \nas \nAttachment \nR \n26\n. \nThose \nare \nthe \nGuidelines \nwhich \nwould \nhave \nbeen \napplicable \nto \nany \nadvice \nas \nto \nwhether \nany \ncharges \nshould \nhave \nbeen \npursued \nagainst \nFasciale\n. \nIn \nthe \nabsence \nof \nfurther \ninformation \nabout \nthe \nallegations \nand \nevidence \nin \nissue, \nit is \nnot \nposs\nible \nto \ngive \nany \nfurther \ndetails \nabout \nhow \nthe \nGuidelines \nwould \nhave \noperated \nor \napplied \nin \nthis \ncase. \n27\n. \nIn \n1995, \nthe \nOPP \ndid \nnot \nhave \nany \nformal \nPolicy \nin \nrelation \nto \nthe \nprocess \nfor \ngiving \nadvice \nto \nexternal \nagencies \nsuch \nas \nVictoria \nPolic\ne. \nBy \ncontrast\n, there \nis \nnow \n(and \n2243556_2\n\\C \n3 \nSTAT.0765.001.0003\nhas \nbeen \nsince \nJuly \n2008) \na \nformal \nPolicy \nwhich \nprovides \nprocesses \nand \ntime­\nframes \nfor \nthe \nprocessing \nof \nrequests \nfor \nadvice. \n28\n. \nThe \npresent \nAdvice \nPolicy \nprovides \na \nprocess \nfor \nthe \nreceiving \nof \nrequests \nfor \nadvice \nand \nthe \nallocation \nof \nsuch \nfiles, \neach \nof \nwhich \nis \ncreated \nas \na \nfile \nunder \nthe \ncurrent \nfile \nmanagement \nsystem, \nknown \nas \n'PRISM'. \n29\n.. \nThe \nprocess \nfor \nthe \nreceiving \nof \nsuch \nrequests \nfor \nadvice \nand \ntheir \nsubsequent \nprocessing \nis \nnow \nsupervised \nby \nan \nAdvice \nCo-Ordinator. \n30. \nWhen \na \nPRISM \nadvice \nfile \nis \nclosed, \nthe \nphysical \nfile \nis \nretained \nwithin \nthe \nOPP \nfor \na \nshort \ntime \nbefore \nbeing \nsent \nto \nthe \nPublic \nRecords \nOffice. \n31. \nIf \nthe \nadvice \nin \nissue \nresults \nin \na \nprosecution \nbeing \ninstituted, \nand \nthat \nprosecution \nis \nto \nbe \nconducted \nby the \nOPP, \nRecords \nstaff \nretrieve \nthe \nadvice \nfile \nand \nphysically \njoin \nit with \nthe \nprosecution \nfile. \n32. \nIn \nmy \nopinion, \nthe \napparent \nmishandling \nof \nthe \nFasciale \nfile \nin \n1995 \nand \n1996 \nwould \nbe \nunlikely \nto \noccur \nunder \ncurrent \nprocesses \nwithin \nthe \nOPP. \n33. \nThe \ncurrent \nPolicies \nrelating \nto \nthe \nGeneral \nProsecutorial \nDiscretion \nand \nProviding \nAdvice \nto \nExternal \nAgencies \nare \nattached \nas \nAttachment \nC . \nSigned \nby \n...... ....... 1\\~.,........___~:'.. \nJ \nJohn \nRoss \nChampion \nSC \nat \nMelbourne \nthis \n13th \nday \nof \nNovember \n2015 \n2243556_2\n\\C \n4 \nSTAT.0765.001.0004",
+    "text_excerpt": "ROYAL COMMISSION INTO \nINSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE \nLETTERS PATENT ISSUED 11JANUARY2013 \nSTATEMENT OF JOHN ROSS CHAMPION \nDate of Document: 13 November 2015 \nFiled on behalf of: The State of Victoria \nPrepared by: \nOffice of Public Prosecutions \n565 Lonsdale Street \nMelbourne VIC 3000 \nSolicitor's Code: 7977 \nTelephone: +61 3 8684 0444 \nFacsimile: +61 3 8684 0449 \nDX 300077 Melbourne \nRef: 1250885 \nAttention: Stephen Lee \nI, John Ross Champion, of 565 Lonsdale Street, Melbourne, Victoria, Director of Public \nProsecutions can say as follows: \n1. I am the Director of Public Prosecutions for the State of Victoria. I began this \nappointment in November 2011. \n2. I refer to the letter from Mr Tony Giugni of the Royal Commission, dated \n2 November 2015 containing an Annexure with questions relating to Father \nNazareno \nFasciale. \n3. I have no personal knowledge of this matter. The information I am providing in this \nstatement is based on extracts from Office of Public Prosecutions (OPP) file \nmanagement systems and information supplied to me by various legal and \nadministrative staff, as well as information supplied by the Royal Commission. \n4. It appears that this matter was referred to the OPP by Victoria Police for advice in \nMarch 1995. \n5. In March 1995 the Director of Public Prosecutions was Mr Geoffrey Flatman QC; the \nChief Crown Prosecutor was Mr Paul Coghlan QC; and the Officer in Charge of the \nCircuit Section was Mr Kevin Anderson. \n6. Mr Bruce Horsburgh was, and currently is, a legal executive in the Circuit Section. \nBruce Horsburgh is a staff member of the OPP and is currently on long service \nleave. \n7. None of the people mentioned in paragraph 5 are currently members of the Victorian \nPublic Prosecutions Service. Geoffrey Flatman QC is deceased; Paul Coghlan, is an \nActing Justice of the Supreme Court of Victoria; and Kevin Anderson, is retired. \n2243556_2\\C \nSTAT.0765.001.0001\n-\n2\n~ \n8. \nThe \ndecisio\nn \nas \nto \nwhether \nor \nnot \nto \nfile \ncharges \nis \nultimately \na \nmatter \nfor \nVictoria \nPolice\n. \nHowever, \nVictoria \nPolice \noccasionally \nseek \nadvice \nfrom \nthis \nOffice \nas \nto \nwhether \nor \nnot \nit \nis \nappropriate \nto \nfile \ncharges, \nand \ndid \nso \nat \nthe \ntime \nof \nthese \nevents. \n9. \nIn \n1995 \nthe \nDirector's \npower \nto \nprovide \nadvice \nto \nex\nternal \nagencies \nwas \nnot \nformally \nrecognised \nin \nlegislation\n. \nAmendments \nto \nthe \nPublic \nProsecutions \nAct \nin \n2011 \nformalised \nthat \npower, \nhowever \nit \nhad \nbeen \ncommon \npractice \nprior \nto \nthose \namendments \nfor \nthe \nDPP \nto \nprovide \nsuch \nadvice. \n10. \nIt appears \nthat \nno \nadvice \nwas \nprovided \nto \nVictoria \nPolice \nbefore \nthe \ndeath \nof \nFather \nFasciale \nin \nMarch \n1996\n. \nThere \nis \nno \nrecord \nof \nadvi.ce \nhaving \nbeen \ngiven. \n11. \nAn \ninitial \nsearch \nfor \ndocuments \nin \nthe \nname \nof \n'Fasciale' \ndid \nnot \nreveal \nany \nphysical \nor \nelectronic \ndocuments \nrelating \nto \nthis \nmatter. \nAccordingly, \nnothing \ncould \nbe \nlocated \nto \nproduce \nin \nresponse \nto \nC-NP-1372\n. \n12. \nA \nfurther \nsearch \nhas \nsince \nrevealed \na \nsingle \nelectronic \nrecord \nunder \nthe \nname \n'Naserone \nFaschiale' \nwhich \ncontains \nonly \nvery \nbasic \ninformation\n·about \nthe \nmatter\n. \n13\n. \nA \nspelling \nmismatch \nbetween \nthe \nnames \n'Fasciale' \nand \n'Faschiale' \nis \nlikely \nto \nexplain \nthe \ninability \nof \nthe \nOPP \nto \ninitially \nlocate \na \nrecord \nrelating \nto \nFather \nFasciale\n. \n14. \nThe \nelectronic \nrecord \nidentifies \nthe \nInformant \nas \n'SID \nP. \nGreaney' \nfrom \nGeelong \nCIB, \nthe \ncase \nofficer \nas \n'K. \nAnderson', \ntype \nof \nfile \nas \n'Advice', \nand \na \ndate \nof \n20 \nMarch \n1995\n. \nThe \nfile \nhad \na \nfile \nnumber \nof \n'95/65'\n. \n15. \nA \nscreenshot \nof \nthis \nrecord \nis \nattached \nto \nthis \nstatement \nat \nAttachment \nA. \n16. \nIn \n1995 \nthe \nOPP's \nrecord \nmanagement \nsystem \nwas \nthe \nCase \nManagement \nSystem \n(CMS)\n. \nThe \nelectronic \nrecord \nreferred \nto \nabove \nindicates \nthat \na \nCMS \nadvice \nfile \nwas \ncreated \nand \nwas \nassigned \nthe \nCMS \nnumber \n'95/65'\n. \n17\n. \nFurther \nsearches \nfollowing \nthe \nlocation \nof \nthis \nelectronic \nfile \ndid \nnot \nlocate \na \nmatching \nphysical \nfile. \nIt \nis \npossible \nthat \nno \nsuch \nphysical \nfile \nwas \never \ncreated, \nand \nthat \nthe \nelectronic \nrecord \nwas \ngenerated \nsolely \non \nthe \nbasis \nof \nthe \nbrief \nsupplied \nby \npolice. \n18. \nIt \nwas \nthe \npractice \nof \nthe \nOPP \nin \n1995 \nthat \nwhen \na \nCMS \nfile \nof \nthis \ntype \nwas \nclosed, \nand \nif \na \nphysical \nfile \nexisted, \nthe \nphysical \nfile \nwould \nbe \nsent \nto \nthe \nVictorian \nPublic \nRecords \nOffice. \n2243556\n_2\\C \n2 \nSTAT.0765.001.0002\n-3 \n-\n19\n. \nStaff \nof \nthe \nOPP \nRecords \nSection \nretain \nlists \nof \nfiles \nsent \nto \nthe \nPublic \nRecords \nOffice\n. Those \nlists \nindicate \nthat \nfile \n'95/65' \nwas \nnever \nsent \nto \nthe \nPublic \nRecords \nOffice, \nwhich \nfurther \nsuggests \nthat \nno \nphysical \nfile \nwas \ncreated. \n20\n. \nAn \nalternative \nexplanation \nis \nthat \na \nphysical \nfile \ndid \nex\nist \nbut \nwas \nmisp\nlaced \nand \nthus \nnever \nsent \nto \nthe \nPublic \nRecords \nOffice. \n21. \nEnquiries \nhave \nbeen \nmade \nwith \nthe \nrelevant \nstaff \nof \nthe \nCrown \nProsecutors \nChambers \nas \nto \nwhether \nany \nrecords \nof \nthe \nChief \nCrown \nProsecutor \nfrom \n1995 \nhave \nbeen \nretained. \nThose \nstaff \nadvise \nthat \nno \nsuch \nrecords \nare \navailable\n. \n22\n. \nIn \nthe \nabsence \nof \nany \nother \ndocuments, \nI believe \nit \nis \nnot \npossible \nto \nfurther \nexplain \nthe \nreason \nwhy \nno \ndecision \nwas \nmade\n, or \nto \nreveal \nany \ncommunication \nwith \nVictoria \nPolice \nor \nthe \nCatholic \nArchdiocese \nof \nMelbourne \n(if \nany \nin \nthe \nlatter \ncase)\n. \nIt \nis \napparent \nfrom \nthe \npolice \ncorrespondence \nwhich \nwas \nenclosed \nin \nthe \nletter \nof \n2 \nNovember \n2015 \nthat \nthere \nwas \nat \nleast \nsome \ndelay \ncaused \nby \nthe \nloss \nof \nthe \nbr\nief \nin \nlate \n1995. \n23\n. \nGiven the \nabsence \nof \nrecords \nto \nrefe.r \nto, \nit \nappea\nrs \nto \nme \nnot \npossible \nto \nprovide \nanswers \nto \nquestions \n1 a-f \nof \nAnnexure \nA \nto \nthe \nletter \nof \nMr. \nTony \nGiugni \naddressed \nto \nme\n. \n24\n. \nI am \nunable \nto \noffer \nany \nfurther \nexplanation \nas \nto \nwhy \nno \ndocuments \napart \nfrom \nthe \nsingle \nelectronic \nrecord \nreferred \nto \nabove \nare \nable \nto \nbe \nprovided \nin \nresponse \nto \nC~ \nNP-1372. \n25. \nIn \n1995, \nthe \nOPP \ndid \nnot \nhave \nits \nown \nPolicy \nin \nrelation \nto \nthe \ngeneral \nprosecutorial \ndiscretion, \nas \nit does \nnow. \nInstead, \nit adopted \nand \napplied \nthe \n'Prosecutor\nial \nGuidelines' \nwhich \nhad \npreviously \nbeen \nagreed \nupon \nby \nall \nAustralian \nDPPs \nand \nwhich \nwere \npublished \neach \nyear \nin \nthe \nVictorian \nDPP's \nAnnual \nReport\n. An \nextract \nfrom \nthe \n1994-1995 \nAnnual \nReport \ncontaining \nthe\nse \nGuidelines \nis \nattached \nas \nAttachment \nR \n26\n. \nThose \nare \nthe \nGuidelines \nwhich \nwould \nhave \nbeen \napplicable \nto \nany \nadvice \nas \nto \nwhether \nany \ncharges \nshould \nhave \nbeen \npursued \nagainst \nFasciale\n. \nIn \nthe \nabsence \nof \nfurther \ninformation \nabout \nthe \nallegations \nand \nevidence \nin \nissue, \nit is \nnot \nposs\nible \nto \ngive \nany \nfurther \ndetails \nabout \nhow \nthe \nGuidelines \nwould \nhave \noperated \nor \napplied \nin \nthis \ncase. \n27\n. \nIn \n1995, \nthe \nOPP \ndid \nnot \nhave \nany \nformal \nPolicy \nin \nrelation \nto \nthe \nprocess \nfor \ngiving \nadvice \nto \nexternal \nagencies \nsuch \nas \nVictoria \nPolic\ne. \nBy \ncontrast\n, there \nis \nnow \n(and \n2243556_2\n\\C \n3 \nSTAT.0765.001.0003\nhas \nbeen \nsince \nJuly \n2008) \na \nformal \nPolicy \nwhich \nprovides \nprocesses \nand \ntime­\nframes \nfor \nthe \nprocessing \nof \nrequests \nfor \nadvice. \n28\n. \nThe \npresent \nAdvice \nPolicy \nprovides \na \nprocess \nfor \nthe \nreceiving \nof \nrequests \nfor \nadvice \nand \nthe \nallocation \nof \nsuch \nfiles, \neach \nof \nwhich \nis \ncreated \nas \na \nfile \nunder \nthe \ncurrent \nfile \nmanagement \nsystem, \nknown \nas \n'PRISM'. \n29\n.. \nThe \nprocess \nfor \nthe \nreceiving \nof \nsuch \nrequests \nfor \nadvice \nand \ntheir \nsubsequent \nprocessing \nis \nnow \nsupervised \nby \nan \nAdvice \nCo-Ordinator. \n30. \nWhen \na \nPRISM \nadvice \nfile \nis \nclosed, \nthe \nphysical \nfile \nis \nretained \nwithin \nthe \nOPP \nfor \na \nshort \ntime \nbefore \nbeing \nsent \nto \nthe \nPublic \nRecords \nOffice. \n31. \nIf \nthe \nadvice \nin \nissue \nresults \nin \na \nprosecution \nbeing \ninstituted, \nand \nthat \nprosecution \nis \nto \nbe \nconducted \nby the \nOPP, \nRecords \nstaff \nretrieve \nthe \nadvice \nfile \nand \nphysically \njoin \nit with \nthe \nprosecution \nfile. \n32. \nIn \nmy \nopinion, \nthe \napparent \nmishandling \nof \nthe \nFasciale \nfile \nin \n1995 \nand \n1996 \nwould \nbe \nunlikely \nto \noccur \nunder \ncurrent \nprocesses \nwithin \nthe \nOPP. \n33. \nThe \ncurrent \nPolicies \nrelating \nto \nthe \nGeneral \nProsecutorial \nDiscretion \nand \nProviding \nAdvice \nto \nExternal \nAgencies \nare \nattached \nas \nAttachment \nC . \nSigned \nby \n...... ....... 1\\~.,........___~:'.. \nJ \nJohn \nRoss \nChampion \nSC \nat \nMelbourne \nthis \n13th \nday \nof \nNovember \n2015 \n2243556_2\n\\C \n4 \nSTAT.0765.001.0004"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "STAT.0765.001.0001",
+        "STAT.0765.001.0002",
+        "STAT.0765.001.0003",
+        "STAT.0765.001.0004"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "13 November 2015",
+        "2 November 2015",
+        "20 March 1995"
+      ],
+      "bates_or_control": [
+        "Document",
+        "Ref: 1250885",
+        "file management",
+        "referred",
+        "file charges",
+        "documents",
+        "record under",
+        "record relating",
+        "record identifies",
+        "file number",
+        "record management",
+        "record referred",
+        "file existed",
+        "file would",
+        "file under"
+      ],
+      "agency_names": [
+        "Victoria Police",
+        "Office of Public Prosecutions",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "the",
+        "to",
+        "of",
+        "file",
+        "in",
+        "and",
+        "is",
+        "was",
+        "as",
+        "that",
+        "for",
+        "advice",
+        "not",
+        "any",
+        "record",
+        "this",
+        "been",
+        "physical",
+        "which",
+        "no",
+        "electronic",
+        "Records",
+        "have",
+        "from",
+        "did",
+        "1995",
+        "Public",
+        "such"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<F0419C060A6A2B408CC1C2EF2F49475E><AAECE5E3CF11A646B76D2F43FA8CCBD7>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "ROYAL COMMISSION INTO INSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE"
+    ]
+  },
+  "analysis_fingerprint": "f58ef0312b68d78732adc5617ae62d959648905d63a4da6bb74eba732723fe61",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d7168ef3ee618c29f0fc213ac3bf3cb72c9d693920169ba27b049255656f2fd.v001.json"
+}

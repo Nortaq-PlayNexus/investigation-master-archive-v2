@@ -1,0 +1,206 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155720.5667827,
+  "sha256": "347dca33ea1e34dd5a3491511c7c2e69b54e77543f0358c278a1ae9635c49eeb",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0204.pdf",
+    "name": "CTJH.221.10008.0204.pdf",
+    "size": 112559,
+    "mtime": 1795423777.731358,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0204.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0204.pdf",
+      "retrieved_at": "2026-12-01T20:08:40Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0204.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0204",
+      "CTJH.221.10008.0205",
+      "CTJH.221.10008.0206",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0204.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0204.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 112559,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "êÂ¥zÇd\u0002\u0006Ã~IèÜ~K`",
+      "r¹{±t<8J»-¨™í™‰’"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114101+11'00'",
+      "/ModDate": "D:20151119092019+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:41:01",
+      "xmp_modify_date": "2015-11-18T22:20:19",
+      "xmp_metadata_date": "2015-11-18T22:20:19",
+      "xmpmm_document_id": "uuid:a18ef516-a3fe-4ba9-a501-f464f048b596",
+      "xmpmm_instance_id": "uuid:57a9ff0e-819f-472a-8e38-b732486c9728",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1776,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2500,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2074,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "747689d44928fa22c9750ce7d08c146252104b70df5002604f77e13f8aae6fcd",
+    "text_chars": 6352,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\34\\347dca33ea1e34dd5a3491511c7c2e69b54e77543f0358c278a1ae9635c49eeb.v001.txt",
+    "text": "CTJH.221.10008.0204\n( \nMINUTES \nMeeting of the Curia to be held 81h floor. James Goold House \n228 Victoria Parade. East Melbourne on Wednesday, \n7th April, 2004 at 12.30pm \n1. Opening Prayer \n2. Present: Archbishop Hart, Bishops O'Connell, Coleridge, \nProwse,and Monsignor \nTomlinson. \n3. Apologies : Bishop Deakin \n4. Minutes of Previous Meeting -101h March, 2004 \nMoved J O'Connell seconded C Prowse that the Minutes of the \nprevious meeting be accepted CARRIED \n5. Matters Arising from the Minutes \n5.1 Father John Darbyshire, Donvale Following the \nrecommendation of the last Curia Meeting, the Archbishop wrote \nto Father Darbyshire advising that he would not be extending the \ntwelve month contract. Father Darbyshire responded, advising \nthe Archbishop that he had written to his bishop to arrange for his \nreturn to the Lismore Diocese. \n5.2 E.V. for Migrants - The Archbishop has been in touch with the \nProvincial of the Jesuits to discuss the appointment of Father \nSlowik as Episcopal Vicar for Migrants. The Provincial will \nconsider the appointment, but such an appointment would require \nthe sanction of the Superior General. \n6. Priests: \n6.1 Father B Robinson - withdrawal of writ suing Archdiocese, \nArchbishop Little & Bishop O'Connell Father Noel Oliver has \nreturned to the Parish from sick leave and Father Robinson is \nmore involved with the Williamstown Parish. The psychiatrist has \nsent a copy to the Vicar General of the report he made to the \nAlfred Hospital. It supports Father Robinson's return to \nchaplaincy at the Alfred. \n6.2 Father A Szewczyk - appointment to Cathedral 7.06.2004. \nFather Szewczyk has asked for six weeks' holiday to visit Poland \nwhich has been granted. He will return in time to take up the \nappointment at the Cathedral. \nCTJH.221.10008.0205\n( \n( \n6.3 Father J O'Connor, Mansfield - no further report in the absence \nof Bishop Deakin. \n6.4 Father Julian Langridge - hopes to return to Parish after Easter. \nFather Langridge and Ms Maria Kirkwood have an appointment to \nmeet with the Archbishop and Vicar General regarding the \nparishioner who has been causing Father Langridge concern. \n6.5 Fr James Darunday 's application to come here from Philippines. \nFather Darunday's curriculum vitae indicated that he has usually \nonly spent one to two years in an appointment. This together with \nan observation made to one of the bishops that he was unsettled, \nprompted the Curia to recommend that Father Darunday be \nadvised that any decision to accept him for a twelve month's \ncontract would be delayed for a year to see if he settled in his \npresent appointment. \n7. Korean Community - report of Bishop Deakin attached. Bishop \nDeakin's report was noted. The Archbishop had \nreceived a letter from \nFather Paddy Duggan in support of the chaplain. \nB. Permanent Diaconate - Papers distributed with Consultors' Minutes \nThe matter was referred to the next Curia Meeting for further \nconsideration and for the establishment of a Committee to examine the \nissue more deeply with reference to the Archdiocese. The Curia was \nasked to consider suitable members of the Committee including the \nVocations Director, and an experienced and pastoral parish priest and \none or two others. \n9. Sri Lankan Community - request for the appointment of a Migrant \nChaplain (letter of Sister Anestine Perera of the Australian Sri Lanka \nCatholic Association Inc). The Curia questioned the need for a chaplain \nand the funding. It was suggested that the perceived need by Sister \nAnestine might be somewhat subjective and that a conversation with \nSister Bernadette Fox might be helpful. It was also suggested that \nadvice from Fr Albert Yogarajah on the need might be sought. \n10. General Business \n10.1 Support for Father Greg Bennet and Ms Maria Kirkwood. The \nneed to ensure support for these people in their important work \nwas recognised. Support is offered through supervision. The \nArchbishop and the Vicar General will meet with Father Bennet \nand separately with Ms Kirkwood. \n10.2 Candidates for Further Study The Archbishop asked the Curia \nto consider suggestions of priests suitable for further study, \nparticularly in the area of Theology, Scripture, History, Canon \nLaw, Social Work and in preparation for Ministry to Priests. \nCTJH.221.10008.0206\n( \n( \n10.3 Youth Apostolate The Archbishop reported that the Youth \nMarch on Palm Sunday of about 800 was very successful and \nwell presented. The Mass that followed at the Cathedral was an \nenthusiastic celebration. The Archbishop sought advice on \nwhether the Archdiocese should sponsor one or two of the youth \nto attend the Paris gathering. To gain from the experience, a \nfamiliarity with French would seem essential. \n10.4 Docklands Bishop Coleridge reported that Mr Bruce Russell has \nbeen appointed by the Christian Churches to co-ordinate an \necumenical initiative in the Docklands. He has been appointed \nfor a three year term. \n10.5 Chaplaincy to the Universities A review of the strategy and \npersonnel working in university chaplaincy would seem timely. \nInitiatives that engage the undergraduates is essential as is \npersonnel who can relate to these students. Bishop Coleridge will \npresent a proposal to the Curia. Mgr Tom Doyle and Father Greg \nBennet will be asked to canvass with Father Michael Elligate what \nfuture ministry he would consider. \n10.6 Capital Projects To ensure that the Regional Bishop is aware of \nall capital works in their region, Mr Steve Elder will be asked to \ninclude a step in the process of referral to the Regional Bishop. \n10.7 Altona North Church Father Paul Tru and his architect, Mr \nGerard Smith presented the plans for the new church to the Vicar \nGeneral. In turn he will show them to the Regional Bishop. \nConcern was expressed that the decision for the new church be \npresented to the parish in a manner to ensure full support for the \nproject. \n10.8 Communion Services Concern was expressed that Communion \nServices on Sundays might be being offered in lieu of Mass on \nsome occasions in the Belgrave Parish. Enquiries will be made \nafter Easter and clarification made that this is not permitted. \n11. Matters brought forward by the Business Manager (1.45pm) \nIn the absence of Mr Exell, Mr Adrian Klep presented the Business \nManager's agenda. \nNext Meeting: WEDNESDAY 21•1 April. 2004 at 12:30pm ",
+    "text_excerpt": "CTJH.221.10008.0204\n( \nMINUTES \nMeeting of the Curia to be held 81h floor. James Goold House \n228 Victoria Parade. East Melbourne on Wednesday, \n7th April, 2004 at 12.30pm \n1. Opening Prayer \n2. Present: Archbishop Hart, Bishops O'Connell, Coleridge, \nProwse,and Monsignor \nTomlinson. \n3. Apologies : Bishop Deakin \n4. Minutes of Previous Meeting -101h March, 2004 \nMoved J O'Connell seconded C Prowse that the Minutes of the \nprevious meeting be accepted CARRIED \n5. Matters Arising from the Minutes \n5.1 Father John Darbyshire, Donvale Following the \nrecommendation of the last Curia Meeting, the Archbishop wrote \nto Father Darbyshire advising that he would not be extending the \ntwelve month contract. Father Darbyshire responded, advising \nthe Archbishop that he had written to his bishop to arrange for his \nreturn to the Lismore Diocese. \n5.2 E.V. for Migrants - The Archbishop has been in touch with the \nProvincial of the Jesuits to discuss the appointment of Father \nSlowik as Episcopal Vicar for Migrants. The Provincial will \nconsider the appointment, but such an appointment would require \nthe sanction of the Superior General. \n6. Priests: \n6.1 Father B Robinson - withdrawal of writ suing Archdiocese, \nArchbishop Little & Bishop O'Connell Father Noel Oliver has \nreturned to the Parish from sick leave and Father Robinson is \nmore involved with the Williamstown Parish. The psychiatrist has \nsent a copy to the Vicar General of the report he made to the \nAlfred Hospital. It supports Father Robinson's return to \nchaplaincy at the Alfred. \n6.2 Father A Szewczyk - appointment to Cathedral 7.06.2004. \nFather Szewczyk has asked for six weeks' holiday to visit Poland \nwhich has been granted. He will return in time to take up the \nappointment at the Cathedral. \nCTJH.221.10008.0205\n( \n( \n6.3 Father J O'Connor, Mansfield - no further report in the absence \nof Bishop Deakin. \n6.4 Father Julian Langridge - hopes to return to Parish after Easter. \nFather Langridge and Ms Maria Kirkwood have an appointment to \nmeet with the Archbishop and Vicar General regarding the \nparishioner who has been causing Father Langridge concern. \n6.5 Fr James Darunday 's application to come here from Philippines. \nFather Darunday's curriculum vitae indicated that he has usually \nonly spent one to two years in an appointment. This together with \nan observation made to one of the bishops that he was unsettled, \nprompted the Curia to recommend that Father Darunday be \nadvised that any decision to accept him for a twelve month's \ncontract would be delayed for a year to see if he settled in his \npresent appointment. \n7. Korean Community - report of Bishop Deakin attached. Bishop \nDeakin's report was noted. The Archbishop had \nreceived a letter from \nFather Paddy Duggan in support of the chaplain. \nB. Permanent Diaconate - Papers distributed with Consultors' Minutes \nThe matter was referred to the next Curia Meeting for further \nconsideration and for the establishment of a Committee to examine the \nissue more deeply with reference to the Archdiocese. The Curia was \nasked to consider suitable members of the Committee including the \nVocations Director, and an experienced and pastoral parish priest and \none or two others. \n9. Sri Lankan Community - request for the appointment of a Migrant \nChaplain (letter of Sister Anestine Perera of the Australian Sri Lanka \nCatholic Association Inc). The Curia questioned the need for a chaplain \nand the funding. It was suggested that the perceived need by Sister \nAnestine might be somewhat subjective and that a conversation with \nSister Bernadette Fox might be helpful. It was also suggested that \nadvice from Fr Albert Yogarajah on the need might be sought. \n10. General Business \n10.1 Support for Father Greg Bennet and Ms Maria Kirkwood. The \nneed to ensure support for these people in their important work \nwas recognised. Support is offered through supervision. The \nArchbishop and the Vicar General will meet with Father Bennet \nand separately with Ms Kirkwood. \n10.2 Candidates for Further Study The Archbishop asked the Curia \nto consider suggestions of priests suitable for further study, \nparticularly in the area of Theology, Scripture, History, Canon \nLaw, Social Work and in preparation for Ministry to Priests. \nCTJH.221.10008.0206\n( \n( \n10.3 Youth Apostolate The Archbishop reported that the Youth \nMarch on Palm Sunday of about 800 was very successful and \nwell presented. The Mass that followed at the Cathedral was an \nenthusiastic celebration. The Archbishop sought advice on \nwhether the Archdiocese should sponsor one or two of the youth \nto attend the Paris gathering. To gain from the experience, a \nfamiliarity with French would seem essential. \n10.4 Docklands Bishop Coleridge reported that Mr Bruce Russell has \nbeen appointed by the Christian Churches to co-ordinate an \necumenical initiative in the Docklands. He has been appointed \nfor a three year term. \n10.5 Chaplaincy to the Universities A review of the strategy and \npersonnel working in university chaplaincy would seem timely. \nInitiatives that engage the undergraduates is essential as is \npersonnel who can relate to these students. Bishop Coleridge will \npresent a proposal to the Curia. Mgr Tom Doyle and Father Greg \nBennet will be asked to canvass with Father Michael Elligate what \nfuture ministry he would consider. \n10.6 Capital Projects To ensure that the Regional Bishop is aware of \nall capital works in their region, Mr Steve Elder will be asked to \ninclude a step in the process of referral to the Regional Bishop. \n10.7 Altona North Church Father Paul Tru and his architect, Mr \nGerard Smith presented the plans for the new church to the Vicar \nGeneral. In turn he will show them to the Regional Bishop. \nConcern was expressed that the decision for the new church be \npresented to the parish in a manner to ensure full support for the \nproject. \n10.8 Communion Services Concern was expressed that Communion \nServices on Sundays might be being offered in lieu of Mass on \nsome occasions in the Belgrave Parish. Enquiries will be made \nafter Easter and clarification made that this is not permitted. \n11. Matters brought forward by the Business Manager (1.45pm) \nIn the absence of Mr Exell, Mr Adrian Klep presented the Business \nManager's agenda. \nNext Meeting: WEDNESDAY 21•1 April. 2004 at 12:30pm "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0204",
+        "CTJH.221.10008.0205",
+        "CTJH.221.10008.0206"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0204",
+        "CTJH.221.10008.0205",
+        "CTJH.221.10008.0206"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred",
+        "reference",
+        "Docklands",
+        "referral"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<EAC2A57AC7640206C37E49E8DC7E4B60><72B97BB1743C384ABB2DA892ED928B90>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0204 ("
+    ]
+  },
+  "analysis_fingerprint": "eb11a83a16fda69ee1b7df42ff608ce7250c73a7b74536bbcd1208564ae2e91d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\34\\347dca33ea1e34dd5a3491511c7c2e69b54e77543f0358c278a1ae9635c49eeb.v001.json"
+}

@@ -1,0 +1,207 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158504.2329254,
+  "sha256": "cb1d802a0cb9b8f93c9201f7a47770fa71b20a4b2ba24082917869ce9b32e4c2",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01021.0009.pdf",
+    "name": "CTJH.222.01021.0009.pdf",
+    "size": 72733,
+    "mtime": 1795424517.5647836,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01021.0009.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01021.0009.pdf",
+      "retrieved_at": "2026-12-01T20:55:03Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01021.0009.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01021.0009",
+      "CTJH.222.01021.0010",
+      "CTJH.222.01021.0011",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01021.0009.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01021.0009.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 72733,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "åü÷ìä\u0012QC°¤\u0005Üƒ‰ﬁƒ",
+      "Œ−H'£m/HŽ\"1„dø´ú"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019140828+11'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20151019140828+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T03:08:28",
+      "xmp_modify_date": "2015-10-19T03:08:28",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2015-10-19T03:08:28",
+      "xmpmm_document_id": "uuid:cbfdde20-4f1f-4041-b380-94ab2e25f995",
+      "xmpmm_instance_id": "uuid:db51681d-8920-4440-af5d-e7cae5bc62a7",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1281,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1011,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.48,
+            "width": 596.88,
+            "height": 843.48
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 175,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9487c981c7f3177fdea995a5cbe2c41a2ce6c5a49fb6c9a094754e17fc378081",
+    "text_chars": 2469,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cb\\cb1d802a0cb9b8f93c9201f7a47770fa71b20a4b2ba24082917869ce9b32e4c2.v001.txt",
+    "text": ";J \n' \n1. \n!:!1:k 5. \n\\.• \nt/1 y f.,Y.,. .. i\\11'' \nMEETING WITH THE ARCHBISHOP LITTLE \nRE C.E.O. MATTERS ON FRIDAY 30TH APRIL, 1993 \nSt. Leo's College, Box Hill \nMessage from Provincial Council of Christian Brothers (26/4/93) \n--....._ ... er from me 27/4/93 \n-~ir decision to close \nt. -\n- emolments \n- fmance \n'-\"'=--\" . - prOVISIOn \nA!;9hbishop's Approval ~ongregation-owned school). \nVft.l ~ {~ ~ '.I.I<H \nSt. James' College, East Bentleigh \nD.L.S. Provincial Council - Brother James Taylor available for \nanother 3 years \nReview this year \nKeep close monitoring for future \nEmolments 1992 377 (Total) Yr. 7 99 \n1993 370 (Total) Yr. 7 109 \n1994 383 (Total) Yr. 7 100 \nLoreto, Mandeville Hall \nChaplaincy \n- ~ No communication from the school! \nCorrespondence with the Provincial \nCatholic Catechism ,, f4.;t;;;;r; \nBishop's Committee Appointees \n,a,d_.~ \n.:..::.:..-----\n- \"vf!~+- fff). \nMrs. Clara Geoghan \nFr. Carey Burke \n- ./Archbishops 'English' Copy \nDateline \nperhaps mainly with Diocesan \n(Province) R.E. Directors etc. \nCommitting, checking .correlation with Guidelines / / \nMeeting with Bishop M95PhY ./ ../ \nInvitation(?) to,Bishop,('.pnstant (cf. P.M.) to Fr. Berjard ~~' \nMathden (cf article, P.N.) \n\"Year 13\" \nDevelopments \ncf Briefing Paper CTJH.222.01021.0009\n\n-2-\n6. Enrolments 1993 \nGeneral (document) \nBy Religious Denominations (document) \nYear 7 emolment meetings \n7. V.C.S.A. \nContinuing meetings \nSome agreements \nImplications of new Victorian legislation - Possibility of federal \nawards- collective agreements or individual agreements (on \nconditions agreed by Dioceses?) \n8. Archdiocesan Development Committee Meeting (3rd June) \n9. \n10. \nReport on Secondary Provision \nMonitoring of Primary Schools \"Under 100\" \nCurrent Planning Initiatives - Primary \nStatistics \nOther Issues \nDeficit Funding \ncf G.A.C. Documents \n-Secondary \nIs there need for letter from Archbishop? \nState Funding \nRelationship with present Government \n11. ~ Fr. Peter sear \n----\n/ \n12. R.E. Guidelines \nRevision \nConsultative Committees (2nd Term 1993) \nProduction and Publication Processes \n(3/4 Terms 1993 \n1/2 Terms 1994) \nInservice 3rd Term 1994 \nPublication 4th Term 1994 \n(Paralleled with inservice/and also inservice regarding Catechism \nof the Catholic Church) CTJH.222.01021.0010\n\n13. \n14. \n15. \n1/. \n17 \n• \n• \n-3- tlpd \nBaysi~ols' t{ ~ 'Y' \n\"Inner Suburbs\" Secondary Schools • ~d ~ · \nMelbourn~ocesan E~uca_tion Assembly \n\"\" ~a.,# ... CTJH.222.01021.0011\n",
+    "text_excerpt": ";J \n' \n1. \n!:!1:k 5. \n\\.• \nt/1 y f.,Y.,. .. i\\11'' \nMEETING WITH THE ARCHBISHOP LITTLE \nRE C.E.O. MATTERS ON FRIDAY 30TH APRIL, 1993 \nSt. Leo's College, Box Hill \nMessage from Provincial Council of Christian Brothers (26/4/93) \n--....._ ... er from me 27/4/93 \n-~ir decision to close \nt. -\n- emolments \n- fmance \n'-\"'=--\" . - prOVISIOn \nA!;9hbishop's Approval ~ongregation-owned school). \nVft.l ~ {~ ~ '.I.I<H \nSt. James' College, East Bentleigh \nD.L.S. Provincial Council - Brother James Taylor available for \nanother 3 years \nReview this year \nKeep close monitoring for future \nEmolments 1992 377 (Total) Yr. 7 99 \n1993 370 (Total) Yr. 7 109 \n1994 383 (Total) Yr. 7 100 \nLoreto, Mandeville Hall \nChaplaincy \n- ~ No communication from the school! \nCorrespondence with the Provincial \nCatholic Catechism ,, f4.;t;;;;r; \nBishop's Committee Appointees \n,a,d_.~ \n.:..::.:..-----\n- \"vf!~+- fff). \nMrs. Clara Geoghan \nFr. Carey Burke \n- ./Archbishops 'English' Copy \nDateline \nperhaps mainly with Diocesan \n(Province) R.E. Directors etc. \nCommitting, checking .correlation with Guidelines / / \nMeeting with Bishop M95PhY ./ ../ \nInvitation(?) to,Bishop,('.pnstant (cf. P.M.) to Fr. Berjard ~~' \nMathden (cf article, P.N.) \n\"Year 13\" \nDevelopments \ncf Briefing Paper CTJH.222.01021.0009\n\n-2-\n6. Enrolments 1993 \nGeneral (document) \nBy Religious Denominations (document) \nYear 7 emolment meetings \n7. V.C.S.A. \nContinuing meetings \nSome agreements \nImplications of new Victorian legislation - Possibility of federal \nawards- collective agreements or individual agreements (on \nconditions agreed by Dioceses?) \n8. Archdiocesan Development Committee Meeting (3rd June) \n9. \n10. \nReport on Secondary Provision \nMonitoring of Primary Schools \"Under 100\" \nCurrent Planning Initiatives - Primary \nStatistics \nOther Issues \nDeficit Funding \ncf G.A.C. Documents \n-Secondary \nIs there need for letter from Archbishop? \nState Funding \nRelationship with present Government \n11. ~ Fr. Peter sear \n----\n/ \n12. R.E. Guidelines \nRevision \nConsultative Committees (2nd Term 1993) \nProduction and Publication Processes \n(3/4 Terms 1993 \n1/2 Terms 1994) \nInservice 3rd Term 1994 \nPublication 4th Term 1994 \n(Paralleled with inservice/and also inservice regarding Catechism \nof the Catholic Church) CTJH.222.01021.0010\n\n13. \n14. \n15. \n1/. \n17 \n• \n• \n-3- tlpd \nBaysi~ols' t{ ~ 'Y' \n\"Inner Suburbs\" Secondary Schools • ~d ~ · \nMelbourn~ocesan E~uca_tion Assembly \n\"\" ~a.,# ... CTJH.222.01021.0011\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01021.0009",
+        "CTJH.222.01021.0010",
+        "CTJH.222.01021.0011"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01021.0009",
+        "CTJH.222.01021.0010",
+        "CTJH.222.01021.0011"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "26/4/93",
+        "27/4/93"
+      ],
+      "bates_or_control": [
+        "document",
+        "Documents"
+      ],
+      "agency_names": [
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<E5FCF7ECE4125143B0A405DC868B9386><968A4827A36D2F489922318C64F8B4FA>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "J '"
+    ]
+  },
+  "analysis_fingerprint": "07a9fcc66613458a493bd634c066b9e1549a4521e2578b1c62078d7ac365481c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cb\\cb1d802a0cb9b8f93c9201f7a47770fa71b20a4b2ba24082917869ce9b32e4c2.v001.json"
+}

@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156324.9655817,
+  "sha256": "3996db4b60ffd666125e83c32e1a5411f58218dedf979275f8537d283d998b69",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0219.pdf",
+    "name": "CTJH.221.14002.0219.pdf",
+    "size": 93694,
+    "mtime": 1795423825.7422287,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0219.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0219.pdf",
+      "retrieved_at": "2026-12-01T20:18:44Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0219.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0219",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0219.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0219.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 93694,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "±5øz_]#L„HłsA7„º",
+      "\u0013zá˙⁄ƒMH¯J†¨€§m\r"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120161039+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120161039+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T05:10:39",
+      "xmp_modify_date": "2015-11-20T05:10:39",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T05:10:39",
+      "xmpmm_document_id": "uuid:8c357104-d706-4a60-a86d-d6345de19256",
+      "xmpmm_instance_id": "uuid:8585f524-dd8e-4de5-8f31-54c6f8f64ee0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 885,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 599.04,
+            "top": 844.32,
+            "width": 599.04,
+            "height": 844.32
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 0.960007,
+            "right": 597.12,
+            "top": 843.36,
+            "width": 595.68,
+            "height": 842.399993
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0780edbedbbbf26ade5563502d92d3a984e79f5baa8ed075322cb54b4e59b1f6",
+    "text_chars": 885,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\39\\3996db4b60ffd666125e83c32e1a5411f58218dedf979275f8537d283d998b69.v001.txt",
+    "text": "• \n• \n20 February 2001 \nMr Peter O'Callaghan QC \nIndependent Commissioner \nRoom 1815 Owen Dixon Chambers West \n525 Lonsdale Street \nMELBOURNE VIC 3000 \nDear Mr O'Callaghan, \nCT JH.221.14002.021 9 \nThe Archbishop has asked me to be in touch with you concerning what \nyou would recommend with regard to Father Barry Robinson. I enclose a \ncopy of the agreement which governs his access to restricted ministry which \nhe performs in association with the Parish of Williamstown and with a limited \naccess to hospital chaplaincy. \nFather Robinson has indicated his willingness to assist in the AIDS \nMinistry and the Archbishop would be grateful for any recommendation which \nyou would care to make to him, bearing in mind the attached documentation . \nWith many thanks and all good wishes, \nYours sincerely in Christ, \nMost Reverend Denis J Hart DD \nTitular Bishop of Vagada \nVICAR GENERAL ",
+    "text_excerpt": "• \n• \n20 February 2001 \nMr Peter O'Callaghan QC \nIndependent Commissioner \nRoom 1815 Owen Dixon Chambers West \n525 Lonsdale Street \nMELBOURNE VIC 3000 \nDear Mr O'Callaghan, \nCT JH.221.14002.021 9 \nThe Archbishop has asked me to be in touch with you concerning what \nyou would recommend with regard to Father Barry Robinson. I enclose a \ncopy of the agreement which governs his access to restricted ministry which \nhe performs in association with the Parish of Williamstown and with a limited \naccess to hospital chaplaincy. \nFather Robinson has indicated his willingness to assist in the AIDS \nMinistry and the Archbishop would be grateful for any recommendation which \nyou would care to make to him, bearing in mind the attached documentation . \nWith many thanks and all good wishes, \nYours sincerely in Christ, \nMost Reverend Denis J Hart DD \nTitular Bishop of Vagada \nVICAR GENERAL "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "20 February 2001"
+      ],
+      "bates_or_control": [
+        "documentation"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<B135F87A5F5D234C8C489B7341378CBA><137AE11B87864D48AF4A81A8A0A76D0D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• •"
+    ]
+  },
+  "analysis_fingerprint": "13a6ee84b58d9400887972b422b8a00ae8b0ca1e7f27c696d9cae4b9ea576939",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\39\\3996db4b60ffd666125e83c32e1a5411f58218dedf979275f8537d283d998b69.v001.json"
+}

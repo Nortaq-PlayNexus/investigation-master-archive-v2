@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147212.9134235,
+  "sha256": "af0f18e7070764b783d9cf94b37da9782d11f4e31a81a2d4e8a275d84ac8465c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0026.pdf",
+    "name": "CTJH.221.06008.0026.pdf",
+    "size": 22281,
+    "mtime": 1795422210.539291,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0026.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0026.pdf",
+      "retrieved_at": "2026-12-01T17:46:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0026.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06008.0026",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0026.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0026.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 22281,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "c4efc219bed8ce49beeb7be4ad3ee690",
+        "truncated": false
+      },
+      "3Ùj›Û=¬J¹ñãÓ’í±\r"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:5019e93e-53e2-46c6-9c1b-4b2ad5489aed",
+      "xmpmm_instance_id": "uuid:d640ad26-de08-49e2-b527-edf760d9bc58",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 339,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 847.68,
+            "width": 595.2,
+            "height": 847.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 847.68,
+            "width": 595.2,
+            "height": 847.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "645fa17bec2cc68ab7a308dc64efc2af1f6b8e24381d0df3fe298d19c223ad15",
+    "text_chars": 339,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\af\\af0f18e7070764b783d9cf94b37da9782d11f4e31a81a2d4e8a275d84ac8465c.v001.txt",
+    "text": "CTJH.221.06008.0026\n! \nRev Fr Wilfred Baker PP \nSt James' Presbytery \n177 Somerset Street \nRICHMOND NORTH VIC 3121 \nDear Father Baker, \n2nd June, 1994 \nAs soon as convenient, would you kindly telephone this office to \narrange an appointment to see me here. \nWith every good wish, \nYours sincerely, \nRev. Mons. G. A. Cudmore \nVicar General ",
+    "text_excerpt": "CTJH.221.06008.0026\n! \nRev Fr Wilfred Baker PP \nSt James' Presbytery \n177 Somerset Street \nRICHMOND NORTH VIC 3121 \nDear Father Baker, \n2nd June, 1994 \nAs soon as convenient, would you kindly telephone this office to \narrange an appointment to see me here. \nWith every good wish, \nYours sincerely, \nRev. Mons. G. A. Cudmore \nVicar General "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06008.0026"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06008.0026"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<C4EFC219BED8CE49BEEB7BE4AD3EE690><33D96A89DB3DAC4AB9F1E3D390EDB10D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06008.0026 !"
+    ]
+  },
+  "analysis_fingerprint": "5a5f24f41cb77479babfdf9e9fc5805a0a8fbdb53ca82bf5a1a74b4c995be0a8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\af\\af0f18e7070764b783d9cf94b37da9782d11f4e31a81a2d4e8a275d84ac8465c.v001.json"
+}

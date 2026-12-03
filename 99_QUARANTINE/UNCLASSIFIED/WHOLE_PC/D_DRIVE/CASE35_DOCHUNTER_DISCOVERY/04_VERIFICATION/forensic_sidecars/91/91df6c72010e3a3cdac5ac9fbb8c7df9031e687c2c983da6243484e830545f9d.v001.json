@@ -1,0 +1,179 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142861.704271,
+  "sha256": "91df6c72010e3a3cdac5ac9fbb8c7df9031e687c2c983da6243484e830545f9d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0254.pdf",
+    "name": "CCI.0247.00002.0254.pdf",
+    "size": 44322,
+    "mtime": 1795421447.6574645,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0254.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0254.pdf",
+      "retrieved_at": "2026-12-01T16:34:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0254.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0021",
+      "VIC.0026.0001.0022",
+      "CCI.0247.00002.0254"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 44322,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "rƒO«\u0013~{\n+ÆÍsïhÇ¦",
+      {
+        "hex": "27ff582dffeba84384a17ffb401abc2e",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201313-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172739+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:13",
+      "xmp_modify_date": "2015-06-30T07:27:39",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:27:39",
+      "xmpmm_document_id": "uuid:af76f571-9c5e-40a3-9c4f-d5784bd223a2",
+      "xmpmm_instance_id": "uuid:a608ad87-4e1d-4696-9f7f-941557caaef0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1332,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 455,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 625.92,
+            "top": 876.24,
+            "width": 625.92,
+            "height": 876.24
+          },
+          "crop_box": {
+            "left": 6.72,
+            "bottom": 5.03999,
+            "right": 619.2,
+            "top": 871.44,
+            "width": 612.48,
+            "height": 866.4000100000001
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ae2350bd324fded90ce936c6438d0de21e3dc82ff1dcb475ec8995844d8fef4d",
+    "text_chars": 1788,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\91\\91df6c72010e3a3cdac5ac9fbb8c7df9031e687c2c983da6243484e830545f9d.v001.txt",
+    "text": "25TH June 2002 \nMost Reverend M P McMahon OP \nBishop of Nottingham \nWilson House \nDerby Road \nNOTTINGHAM NG1 SAW \nENGLAND U K \nDear Bishop McMahon, \nCCI.024 7.00002.0254 \nVIC.0026.0001.0021 \nI write to you as the Vicar General of the Melbourne Archdiocese, \nAustralia. Some years ago, a priest of the Archdiocese of Melbourne, \nReverend Ronald Dennis Pickering, fled the Archdiocese without permission \nonce allegations of sexual abuse against minors surfaced in regard to his \nparish activities in Gardenvale, one of the parishes of our archdiocese. \nSince that time many more allegations have arisen of a most serious \nnature. Regrettably the Archdiocese has been unable to locate Father \nPickering to invite his response to these allegations. However, we do believe \nhe resides somewhere in southern England. \nIn recent weeks I have come across a possible point of contact with \nFather Pickering. Although there is no specific address attached, the town \nwhich is cited is Sleaford, which I believe is a parish in your own diocese. \nI simply write to you making an enquiry as to whether Father Ronald \nDennis Pickering is known to you. He does not have faculties from the \nArchdiocese of Melbourne. Clearly we are keen to locate him and to insist \nthat he comes back to Australia to face these serious allegations. \n. ... ./2 \n2 \n• \n• \nCCI.024 7.00002.0255 \nVIC.0026.0001.0022 \n2 \nIf he is known to you at all I would very much appreciate you contacting \nme at the above address indicating how I can be in touch with Father \nPickering. \nYou may wish, My Lord, to also notify your brother Bishops in the area \nof Father Pickering's situation. \nThank you so much for your attention to this important matter. \nYours sincerely in Christ, \nMonsignor Christopher Prowse \nVICAR GENERAL \n) \n) ",
+    "text_excerpt": "25TH June 2002 \nMost Reverend M P McMahon OP \nBishop of Nottingham \nWilson House \nDerby Road \nNOTTINGHAM NG1 SAW \nENGLAND U K \nDear Bishop McMahon, \nCCI.024 7.00002.0254 \nVIC.0026.0001.0021 \nI write to you as the Vicar General of the Melbourne Archdiocese, \nAustralia. Some years ago, a priest of the Archdiocese of Melbourne, \nReverend Ronald Dennis Pickering, fled the Archdiocese without permission \nonce allegations of sexual abuse against minors surfaced in regard to his \nparish activities in Gardenvale, one of the parishes of our archdiocese. \nSince that time many more allegations have arisen of a most serious \nnature. Regrettably the Archdiocese has been unable to locate Father \nPickering to invite his response to these allegations. However, we do believe \nhe resides somewhere in southern England. \nIn recent weeks I have come across a possible point of contact with \nFather Pickering. Although there is no specific address attached, the town \nwhich is cited is Sleaford, which I believe is a parish in your own diocese. \nI simply write to you making an enquiry as to whether Father Ronald \nDennis Pickering is known to you. He does not have faculties from the \nArchdiocese of Melbourne. Clearly we are keen to locate him and to insist \nthat he comes back to Australia to face these serious allegations. \n. ... ./2 \n2 \n• \n• \nCCI.024 7.00002.0255 \nVIC.0026.0001.0022 \n2 \nIf he is known to you at all I would very much appreciate you contacting \nme at the above address indicating how I can be in touch with Father \nPickering. \nYou may wish, My Lord, to also notify your brother Bishops in the area \nof Father Pickering's situation. \nThank you so much for your attention to this important matter. \nYours sincerely in Christ, \nMonsignor Christopher Prowse \nVICAR GENERAL \n) \n) "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0021",
+        "VIC.0026.0001.0022"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0021",
+        "VIC.0026.0001.0022"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<72864FAB137E7B0A2BC6CD73EF68C7A6><27FF582DFFEBA84384A17FFB401ABC2E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "25TH June 2002 Most Reverend M P McMahon OP"
+    ]
+  },
+  "analysis_fingerprint": "c41fb6ce7117030b63990cfcb1ef7a15f306060dd19dbafff14ac98c58175a48",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\91\\91df6c72010e3a3cdac5ac9fbb8c7df9031e687c2c983da6243484e830545f9d.v001.json"
+}

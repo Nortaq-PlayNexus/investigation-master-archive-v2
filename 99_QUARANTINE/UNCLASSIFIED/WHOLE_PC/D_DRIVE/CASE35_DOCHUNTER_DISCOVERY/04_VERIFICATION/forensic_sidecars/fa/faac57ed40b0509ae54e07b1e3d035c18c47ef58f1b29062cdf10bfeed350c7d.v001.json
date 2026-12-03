@@ -1,0 +1,246 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146448.5127943,
+  "sha256": "faac57ed40b0509ae54e07b1e3d035c18c47ef58f1b29062cdf10bfeed350c7d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0001.pdf",
+    "name": "CTJH.221.06002.0001.pdf",
+    "size": 119008,
+    "mtime": 1795422113.7612622,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0001.pdf",
+      "retrieved_at": "2026-12-01T17:34:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06002.0001",
+      "CTJH.221.06002.0002",
+      "CTJH.221.06002.0003",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0001.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0001.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 119008,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "RıŽÛé˜⁄A½ªçI9—õ×",
+      "–¶óÎÑGŽAŽÅFÚò@\"¼"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121122094315+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721074450+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0001",
+      "/csft_bates_NumEnd": "0003"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-21T22:43:15",
+      "xmp_modify_date": "2015-07-20T21:44:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-20T21:44:50",
+      "xmpmm_document_id": "uuid:a0337cb5-0e4d-4e59-ac84-36fedbd807ab",
+      "xmpmm_instance_id": "uuid:f09a3af5-abe1-4e78-9456-53347b3b7149",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 5802,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 846.24,
+            "width": 592.32,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 846.24,
+            "width": 592.32,
+            "height": 846.24
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 4258,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 847.92,
+            "width": 592.32,
+            "height": 847.92
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 847.92,
+            "width": 592.32,
+            "height": 847.92
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2435,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "02f6f6dc01b6c2c4e4eb1a8c62abeb94032b704680547b7610a30ecc55d93748",
+    "text_chars": 12497,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fa\\faac57ed40b0509ae54e07b1e3d035c18c47ef58f1b29062cdf10bfeed350c7d.v001.txt",
+    "text": "Commission into Sexual Abuse\nMarilyn Stefanile\nFrom:Bishop [bishop @rcd- abdn.org]\nSent:Tuesday, 11 August 2009 9:26 PM\nTo:Marilyn Stefanile\nSubject: RE: Email from Peter O'Callaghan\nDear Mr O'Callaghan\nThank you for this e-mail.\nC.4K,W(0 gPage 1 of 3\n1\n(can confirm immediately that the funeral andthe burial of Ronald Pickering took place on the\ntiny island of Papa Stronsay\ndi Tuesday 16th June 2009.I can give you considerably more information,not all of it\nnecessarily relevant to your enquiry,\nand if necessary i can probably obtain further information.\npapa Stronsay is a tiny island, about one kilometre long,in the Orkney group of islands, which\nsre part of the territory of\nthis Diocese of Aberdeen. The immediately adjacentmuch larger island (though it is only ten\nkilometres long) is called\nStronsay.I emphasise the distinction between Stronsay andPapa Stronsay in case it may\nprove significant. The tiny\nisland of Papa Stronsay is owned by a group whose leaderbroke away from the Redemptorists\nabout twenty years ago.\nUntil early 2008 he and the group (as members joinedit or left it) was closely associated with\nthe \"Lefebvrist\" movement and\nwas therefore \"out of communion\" with theRoman Catholic authorities. For the last ten years\nthis group has had a\nmonastery on this island. Previously they had beenlocated in South -East England in an area\nknown as the Isle of Sheppey.\nFefore that again, they were located in France, though theleader is (I believe) originally a\nNewzealander\nIn 2008 the leaders of this group approached the Romanauthorities and requested, and\nsubsequently obtained, removal\nof the ecclesiastical censures previously imposed upon thethree priests who had made this\nrequest. (Not all the priests in\nthe group agreed to make this request, and threeremain out of communion\" and have left the\ngroup.)\nThe ecclesiastical status of the group as a whole(there are about twenty people involved, in all)\nis at this time being worked\nen-in Rome and in my office, with a view to establishing properconstitutions etc.\nOn Monday 15th and Tuesday 16th June i happened tobe visiting the group on their island, and\ndiscovered that entirely\ncoincidentally, this funeral had been arranged. Although Ihad no objection to the funeral, I did\nnot take part either in the\nceremony in their chapel or in the processionto the burial site some half -mile awayelsewhere\non °the island. Therefore, I\nwas not present at the graveside, but Idid watch the procession from a distance.\ni was a little troubled that the burial might be takingplace without authorization from the local\n(civic) authorities and that it might\nbe a \"one -off but I when I raised these pointswith the leader of the group (the superior of the\nMonastery) he reassured me\nthat there had already been several burials therein recent years. On the other point I am not\n12/08/2009\nCommission into Sexual Abuse \nMarilyn Stefanile \nFrom: Bishop [bishop@rcd-abdn.org] \nSent: Tuesday, 11 August 2009 9:26 PM \nTo: Marilyn Stefanile \n.Subject: RE: Email fromPeterO.Callaghan \nDear Mr O'Callaghan \nThank you for this e-mail. \nPage 1 of3 \nI can confirm immediately that the funeral and the burial of Ronald Pickering took place on the \ntiny island of Papa Stronsay \non Tuesday 16th June 2009. I can give you considerably more information, not all of it \nnecessarily relevant to your enquiry, \nand if necessary I can probably obtain further information. \n~apa Stronsay is a tiny island, about one kilometre long, in the Orkney group of islands, which \nfife part of the territory of \nthis Diocese of Aberdeen. The immediately adjacent much larger island (though it is only ten \nKilometres long) is called \nStronsay. I emphasise the distinction between Stronsay and Papa Stronsay in case it may \nprove significant. The tiny \nisland of Papa Stronsay is owned by a group whose leader broke away from the Redemptorists \nabout twenty years ago. \nUntil early 2008 he and the group (as members joined it or left it) was closely associated with \nthe \"Lefebvrist\" movement and \nwas therefore \"out of communion\" with the Roman Catholic authorities. For the last ten years \nthis group has had a \nmonastery on this island. Previously they had been located in South-East England in an area \nkl10wn as the Isle of Sheppey. \ne.efore that again, they were located in France, though the leader is (I believe) originally a \nNewzealander \nIn 2008 the leaders of this group approached the Roman authorities and requested, and \nsubsequently obtained, removal \nof the ecclesiastical censures previously imposed upon the three priests who had made this \nrequest. (Not all the priests in \nthe group agreed to make this request, and three remain \"out of communion\" and have left the \ngroup.) \nThe ecclesiastical status of the group as a whole (there are about twenty people involved, in all) \nis: at this time being worked \non- in Rome and in my office, with a view to establishing proper constitutions etc. \nOn Monday 15th and Tuesday 16th June I happened to be visiting the group on their island, and \ndiscovered that, entirely \ncoincidentally, this funeral had been arranged. Although I had no objection to the funeral, I did \nnot take part either in the \nceremony in their chapel or in the procession to the burial site some half-mile away elsewhere \non-the island. Therefore, I \nwas not present at the graveside, but I did watch the procession from a distance. \nI was a little troubled that the burial might be taking place without authorization from the local \n(civic) authorities and that it might \nbe a \"one-off\" but I when I raised these points with the leader of the group (the superior of the \nmonastery) he reassured me \nttlat there had already been several burials there in recent years. On the other point I am not \n12/08/2009 \nCTJH.221.06002.0001\n\nCommission into Sexual AbusePage 2 of 3\nnow surebut of course, if the\nlúcal authorities were notified, then that would now be part of the public record.\nAs far as I understood, the funeral and the burial had been arranged between the monastery\nsuperior and a lady who had been\nlooking after Ronald Pickering in England in recent years especially as his health failed. She was\npresent at the funeral and burial,\nI do not have her name or contact details but if it would be useful to you I can certainly ask the\nMonastery superior to give me\nthis information.I would assume that she was and perhaps still is a \"Lefebvrist\" and that that\nexplains her closeness to this group\nand her reason for asking that the burial should take place on Papa Stronsay.\nAs, I mentioned in my letter to Archbishop Hart, the superior of the monastery was very uneasy\nabout letting anyone else know\nthat the funeral had taken place, saying that this lady had forbidden him to inform Melbourne.I told\nhim that the diocese in\nwhich the man was or had been incardinated must be told and that I would pass that information\non.I did not have any conver-\nsation with the ladyin fact, I do not think that I even met her.\nI hope this reply has been helpful, even if rather too lengthy. Let me know if you want me to seek\nfurther information.\nYours sincerely\n+,Peter A, Moran\nBishop of Aberdeen\nRC Diocese of Aberdeen Charitable Trust, a registered Scottish charity, No. SC 005122\nFrom Marilyn Stefanile [ mailto :mstefaniie @vlcbar.com.au]\nSent: 11 August 2009 01:12\nTo Bishop\nSubject Email from Peter O'Callaghan\nPlease findletter attached.\nIndependent Commissioner\nPeter O'Callaghan Q.0\nPrivate and Confidential\nRt Rev Peter A Moran\nBishop of Aberdeen\nabdn.org\nDear Bishop Moran\nOwen Dixon Chambers West\n18/15\n205 William Street\nMelbourne 3000\n10th August 2009\nTel:9225 7979\nFax: 9225 7114\nE -mail piocallaohanc vicbar,com.au\nbishop(aïrcd-\nI am the Independent Commissioner appointed by the Archdiocese ofMelbourne to enquire\nintoallegations of sexual abuse by priests,religious and lay persons within the\n12/08/2009\nCommission into Sexual Abuse Page 2 of3 \nnow sure - but of course, if the \nI~cal authorities were notified, then that would now be part of the public record. \nPIS far as I understood, the funeral and the burial had been arranged between the monastery \nsuperior and a lady who had been \nlooking after Ronald Pickering in England in recent years especially as his health failed. She was \npresent at the funeral and burial. \nI do not have her name or contact details but if it would be useful to you I can certainly ask the \nnionastery superior to give me \nthis information. I would assume that she was and perhaps still is a \"Lefebvrist\" and that that \nexplains her closeness to this group \nand her reason for asking that the burial should take place on Papa Stronsay. \nAs, I mentioned in my letter to Archbishop Hart, the superior of the monastery was very uneasy \nab.6ut letting anyone else know \nthat the funeral had taken place, saying that this lady had forbidden him to inform Melbourne. I told \nhkn that the diocese in \nwhich tne man was or had been incardinated must be told and that I would pass that information \non. I did not have any conver-\nsation with the lady - in fact, I do not think that I even met her. \nI hbpe this reply has been helpful, even if rather too lengthy. Let me know if you want me to seek \nfurther information. \nYours sincerely \ni;:,:Peter A. Moran \n!;3ishop of Aberdeen \nRC DIocese of Aberdeen Charitable Trust, a registered Scottish charity, No. SC 005122 \nFrom: Marilyn Stefanile [mailto:mstefanile@vlcbar.com.au] \nSent: 11 August 2009 01:12 \nTo: Bishop \nSubject: Email fromPeterQ.Caliaghan \nPlease find letter attached. \nIndependent Commissioner \nPeter O'Callaghan Q.C \nPrivate and Confidential \nRt Rev Peter A Moran \nBishop of Aberdeen \nabdn.org \nDear Bishop Moran \nOwen Dixon Chambers West \n18/15 \n205 WIlliam Street \nMelbourne 3000 \n10th August 2009 \nTel: 9225 7979 \nFax: 92257114 \nE-mail p!ocallaghan@vicbar.com.au \nbishop@rcd-\nI am the Independent Commissioner appointed by the Archdiocese of Melbourne to enquire \ninto allegations of sexual abuse by priests, religious and lay persons within the \n12/08/2009 \nCTJH.221.06002.0002\n\nCommission into Sexual AbusePage 3 of 3\nArchdiocese.\nRe: Ronald D Pickering\nI have been provided with your letter of 17 June 2009 to Archbishop Hart, and his reply of\n25 June 2009.The allusion by His Grace to \"some matters of misconduct\" were\nunfortunately correct. Fr Pickering was a notorious pedophile.\nFortunately, there has been no publicity of the death of Ronald Pickering. Had there been it\nwould have revived the ire of at least some of his victims.\nMy purpose in writing to you is to obtain some details of Fr Pickering, which can be\nconfidentially recorded.\nFr Kyne of St Hugh's Church Lincoln has advised that he was called to the hospital to\nminister to Fr Pickering. Apparently he had been a parishioner of St Hugh's living in\nBranston Booth, a small village in Lincolnshire.\nThere had been unsubstantiated statements that Fr Pickering had been buried on the\nisland of Papa Stronsay.I would be most obliged if you could confirm this was the fact, and\nif possible explain how he did come to be buried there.\nI trust that this will not cause inconvenience and I thank you in anticipation.\nMy kindest regards.\nYours sincerely\nPeter J O'Callaghan\nIndependent Commissioner\n12/08/2009\nConunission into Sexual Abuse Page 3 of3 \nArchdiocese. \nRe: Ronald 0 Pickering \nI have been provided with your letter of 17 June 2009 to Archbishop Hart, and his reply of \n25 June 2009. The allusion by His Grace to \"some matters of misconduct\" were \nunfortunately correct. Fr Pickering was a notorious pedophile. \nFortunately, there has been no publicity of the death of Ronald Pickering. Had there been it \nwould have revived the ire of at least some of his victims. \nMy purpose in writing to you is to obtain some details of Fr Pickering, which can be \nconfidentially recorded. \nFr Kyne of St Hugh's Church Lincoln has advised that he was called to the hospital to \nminister to Fr Pickering. Apparently he had been a parishioner of St Hugh's living in \nBranston Booth, a small village in Lincolnshire. \nThere had been unsubstantiated statements that Fr Pickering had been buried on the \nisland of Papa Stronsay. I would be most obliged if you could confirm this was the fact, and \nif possible explain how he did come to be buried there. \nI trust that this will not cause inconvenience and I thank you in anticipation. \nMy kindest regards. \nYours sincerely \nPeter J O'Ca\\laghan \nIndependent Commissioner \n12/08/2009 \n.' \nCTJH.221.06002.0003\n",
+    "text_excerpt": "Commission into Sexual Abuse\nMarilyn Stefanile\nFrom:Bishop [bishop @rcd- abdn.org]\nSent:Tuesday, 11 August 2009 9:26 PM\nTo:Marilyn Stefanile\nSubject: RE: Email from Peter O'Callaghan\nDear Mr O'Callaghan\nThank you for this e-mail.\nC.4K,W(0 gPage 1 of 3\n1\n(can confirm immediately that the funeral andthe burial of Ronald Pickering took place on the\ntiny island of Papa Stronsay\ndi Tuesday 16th June 2009.I can give you considerably more information,not all of it\nnecessarily relevant to your enquiry,\nand if necessary i can probably obtain further information.\npapa Stronsay is a tiny island, about one kilometre long,in the Orkney group of islands, which\nsre part of the territory of\nthis Diocese of Aberdeen. The immediately adjacentmuch larger island (though it is only ten\nkilometres long) is called\nStronsay.I emphasise the distinction between Stronsay andPapa Stronsay in case it may\nprove significant. The tiny\nisland of Papa Stronsay is owned by a group whose leaderbroke away from the Redemptorists\nabout twenty years ago.\nUntil early 2008 he and the group (as members joinedit or left it) was closely associated with\nthe \"Lefebvrist\" movement and\nwas therefore \"out of communion\" with theRoman Catholic authorities. For the last ten years\nthis group has had a\nmonastery on this island. Previously they had beenlocated in South -East England in an area\nknown as the Isle of Sheppey.\nFefore that again, they were located in France, though theleader is (I believe) originally a\nNewzealander\nIn 2008 the leaders of this group approached the Romanauthorities and requested, and\nsubsequently obtained, removal\nof the ecclesiastical censures previously imposed upon thethree priests who had made this\nrequest. (Not all the priests in\nthe group agreed to make this request, and threeremain out of communion\" and have left the\ngroup.)\nThe ecclesiastical status of the group as a whole(there are about twenty people involved, in all)\nis at this time being worked\nen-in Rome and in my office, with a view to establishing properconstitutions etc.\nOn Monday 15th and Tuesday 16th June i happened tobe visiting the group on their island, and\ndiscovered that entirely\ncoincidentally, this funeral had been arranged. Although Ihad no objection to the funeral, I did\nnot take part either in the\nceremony in their chapel or in the processionto the burial site some half -mile awayelsewhere\non °the island. Therefore, I\nwas not present at the graveside, but Idid watch the procession from a distance.\ni was a little troubled that the burial might be takingplace without authorization from the local\n(civic) authorities and that it might\nbe a \"one -off but I when I raised these pointswith the leader of the group (the superior of the\nMonastery) he reassured me\nthat there had already been several burials therein recent years. On the other point I am not\n12/08/2009\nCommission into Sexual Abuse \nMarilyn Stefanile \nFrom: Bishop [bishop@rcd-abdn.org] \nSent: Tuesday, 11 August 2009 9:26 PM \nTo: Marilyn Stefanile \n.Subject: RE: Email fromPeterO.Callaghan \nDear Mr O'Callaghan \nThank you for this e-mail. \nPage 1 of3 \nI can confirm immediately that the funeral and the burial of Ronald Pickering took place on the \ntiny island of Papa Stronsay \non Tuesday 16th June 2009. I can give you considerably more information, not all of it \nnecessarily relevant to your enquiry, \nand if necessary I can probably obtain further information. \n~apa Stronsay is a tiny island, about one kilometre long, in the Orkney group of islands, which \nfife part of the territory of \nthis Diocese of Aberdeen. The immediately adjacent much larger island (though it is only ten \nKilometres long) is called \nStronsay. I emphasise the distinction between Stronsay and Papa Stronsay in case it may \nprove significant. The tiny \nisland of Papa Stronsay is owned by a group whose leader broke away from the Redemptorists \nabout twenty years ago. \nUntil early 2008 he and the group (as members joined it or left it) was closely associated with \nthe \"Lefebvrist\" movement and \nwas therefore \"out of communion\" with the Roman Catholic authorities. For the last ten years \nthis group has had a \nmonastery on this island. Previously they had been located in South-East England in an area \nkl10wn as the Isle of Sheppey. \ne.efore that again, they were located in France, though the leader is (I believe) originally a \nNewzealander \nIn 2008 the leaders of this group approached the Roman authorities and requested, and \nsubsequently obtained, removal \nof the ecclesiastical censures previously imposed upon the three priests who had made this \nrequest. (Not all the priests in \nthe group agreed to make this request, and three remain \"out of communion\" and have left the \ngroup.) \nThe ecclesiastical status of the group as a whole (there are about twenty people involved, in all) \nis: at this time being worked \non- in Rome and in my office, with a view to establishing proper constitutions etc. \nOn Monday 15th and Tuesday 16th June I happened to be visiting the group on their island, and \ndiscovered that, entirely \ncoincidentally, this funeral had been arranged. Although I had no objection to the funeral, I did \nnot take part either in the \nceremony in their chapel or in the procession to the burial site some half-mile away elsewhere \non-the island. Therefore, I \nwas not present at the graveside, but I did watch the procession from a distance. \nI was a little troubled that the burial might be taking place without authorization from the local \n(civic) authorities and that it might \nbe a \"one-off\" but I when I raised these points with the leader of the group (the superior of the \nmonastery) he reassured me \nttlat there had already been several burials there in recent years. On the other point I am not \n12/08/2009 \nCTJH.221.06002.0001\n\nCommission into Sexual AbusePage 2 of 3\nnow surebut of course, if the\nlúcal authorities were notified, then that would now be part of the public record.\nAs far as I understood, the funeral and the burial had been arranged between the monastery\nsuperior and a lady who had been\nlooking after Ronald Pickering in England in recent years especially as his health failed. She was\npresent at the funeral and burial,\nI do not have her name or contact details but if it would be useful to you I can certainly ask the\nMonastery superior to give me\nthis information.I would assume that she was and perhaps still is a \"Lefebvrist\" and that that\nexplains her closeness to this group\nand her reason for asking that the burial should take place on Papa Stronsay.\nAs, I mentioned in my letter to Archbishop Hart, the superior of the monastery was very uneasy\nabout letting anyone else know\nthat the funeral had taken place, saying that this lady had forbidden him to inform Melbourne.I told\nhim that the diocese in\nwhich the man was or had been incardinated must be told and that I would pass that information\non.I did not have any conver-\nsation with the ladyin fact, I do not think that I even met her.\nI hope this reply has been helpful, even if rather too lengthy. Let me know if you want me to seek\nfurther information.\nYours sincerely\n+,Peter A, Moran\nBishop of Aberdeen\nRC Diocese of Aberdeen Charitable Trust, a registered Scottish charity, No. SC 005122\nFrom Marilyn Stefanile [ mailto :mstefaniie @vlcbar.com.au]\nSent: 11 August 2009 01:12\nTo Bishop\nSubject Email from Peter O'Callaghan\nPlease findletter attached.\nIndependent Commissioner\nPeter O'Callaghan Q.0\nPrivate and Confidential\nRt Rev Peter A Moran\nBishop of Aberdeen\nabdn.org\nDear Bishop Moran\nOwen Dixon Chambers West\n18/15\n205 William Street\nMelbourne 3000\n10th August 2009\nTel:9225 7979\nFax: 9225 7114\nE -mail piocallaohanc vicbar,com.au\nbishop(aïrcd-\nI am the Independent Commissioner appointed by the Archdiocese ofMelbourne to enquire\nintoallegations of sexual abuse by priests,religious and lay persons within the\n12/08/2009\nCommission into Sexual Abuse Page 2 of3 \nnow sure - but of course, if the \nI~cal authorities were notified, then that would now be part of the public record. \nPIS far as I understood, the funeral and the burial had been arranged between the monastery \nsuperior and a lady who had been \nlooking after Ronald Pickering in England in recent years especially as his health failed. She was \npresent at the funeral and burial. \nI do not have her name or contact details but if it would be useful to you I can certainly ask the \nnionastery superior to give me \nthis information. I would assume that she was and perhaps still is a \"Lefebvrist\" and that that \nexplains her closeness to this group \nand her reason for asking that the burial should take place on Papa Stronsay. \nAs, I mentioned in my letter to Archbishop Hart, the superior of the monastery was very uneasy \nab.6ut letting anyone else know \nthat the funeral had taken place, saying that this lady had forbidden him to inform Melbourne. I told \nhkn that the diocese in \nwhich tne man was or had been incardinated must be told and that I would pass that information \non. I did not have any conver-\nsation with the lady - in fact, I do not think that I even met her. \nI hbpe this reply has been helpful, even if rather too lengthy. Let me know if you want me to seek \nfurther information. \nYours sincerely \ni;:,:Peter A. Moran \n!;3ishop of Aberdeen \nRC DIocese of Aberdeen Charitable Trust, a registered Scottish charity, No. SC 005122 \nFrom: Marilyn Stefanile [mailto:mstefanile@vlcbar.com.au] \nSent: 11 August 2009 01:12 \nTo: Bishop \nSubject: Email fromPeterQ.Caliaghan \nPlease find letter attached. \nIndependent Commissioner \nPeter O'Callaghan Q.C \nPrivate and Confidential \nRt Rev Peter A Moran \nBishop of Aberdeen \nabdn.org \nDear Bishop Moran \nOwen Dixon Chambers West \n18/15 \n205 WIlliam Street \nMelbourne 3000 \n10th August 2009 \nTel: 9225 7979 \nFax: 92257114 \nE-mail p!ocallaghan@vicbar.com.au \nbishop@rcd-\nI am the Independent Commissioner appointed by the Archdiocese of Melbourne to enquire \ninto allegations of sexual abuse by priests, religious and lay persons within the \n12/08/2009 \nCTJH.221.06002.0002\n\nCommission into Sexual AbusePage 3 of 3\nArchdiocese.\nRe: Ronald D Pickering\nI have been provided with your letter of 17 June 2009 to Archbishop Hart, and his reply of\n25 June 2009.The allusion by His Grace to \"some matters of misconduct\" were\nunfortunately correct. Fr Pickering was a notorious pedophile.\nFortunately, there has been no publicity of the death of Ronald Pickering. Had there been it\nwould have revived the ire of at least some of his victims.\nMy purpose in writing to you is to obtain some details of Fr Pickering, which can be\nconfidentially recorded.\nFr Kyne of St Hugh's Church Lincoln has advised that he was called to the hospital to\nminister to Fr Pickering. Apparently he had been a parishioner of St Hugh's living in\nBranston Booth, a small village in Lincolnshire.\nThere had been unsubstantiated statements that Fr Pickering had been buried on the\nisland of Papa Stronsay.I would be most obliged if you could confirm this was the fact, and\nif possible explain how he did come to be buried there.\nI trust that this will not cause inconvenience and I thank you in anticipation.\nMy kindest regards.\nYours sincerely\nPeter J O'Callaghan\nIndependent Commissioner\n12/08/2009\nConunission into Sexual Abuse Page 3 of3 \nArchdiocese. \nRe: Ronald 0 Pickering \nI have been provided with your letter of 17 June 2009 to Archbishop Hart, and his reply of \n25 June 2009. The allusion by His Grace to \"some matters of misconduct\" were \nunfortunately correct. Fr Pickering was a notorious pedophile. \nFortunately, there has been no publicity of the death of Ronald Pickering. Had there been it \nwould have revived the ire of at least some of his victims. \nMy purpose in writing to you is to obtain some details of Fr Pickering, which can be \nconfidentially recorded. \nFr Kyne of St Hugh's Church Lincoln has advised that he was called to the hospital to \nminister to Fr Pickering. Apparently he had been a parishioner of St Hugh's living in \nBranston Booth, a small village in Lincolnshire. \nThere had been unsubstantiated statements that Fr Pickering had been buried on the \nisland of Papa Stronsay. I would be most obliged if you could confirm this was the fact, and \nif possible explain how he did come to be buried there. \nI trust that this will not cause inconvenience and I thank you in anticipation. \nMy kindest regards. \nYours sincerely \nPeter J O'Ca\\laghan \nIndependent Commissioner \n12/08/2009 \n.' \nCTJH.221.06002.0003\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06002.0001",
+        "CTJH.221.06002.0002",
+        "CTJH.221.06002.0003"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06002.0001",
+        "CTJH.221.06002.0002",
+        "CTJH.221.06002.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "11 August 2009",
+        "12/08/2009",
+        "17 June 2009",
+        "25 June 2009"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "12/08/2009",
+        "Yours sincerely",
+        "Independent Commissioner",
+        "Bishop of Aberdeen",
+        "Commission into Sexual Abuse",
+        "Marilyn Stefanile",
+        "Dear Mr O'Callaghan",
+        "Thank you for this e-mail",
+        "tiny island of Papa Stronsay",
+        "necessarily relevant to your enquiry",
+        "prove significant. The tiny",
+        "about twenty years ago",
+        "the \"Lefebvrist\" movement and",
+        "this group has had a",
+        "Newzealander",
+        "subsequently obtained, removal",
+        "request. (Not all the priests in",
+        "group.)",
+        "not take part either in the",
+        "(civic) authorities and that it might",
+        "superior and a lady who had been",
+        "looking after Ronald Pickering in England in recent years especially as his health failed. She was",
+        "I do not have her name or contact details but if it would be useful to you I can certainly ask the",
+        "explains her closeness to this group",
+        "and her reason for asking that the burial should take place on Papa Stronsay",
+        "As, I mentioned in my letter to Archbishop Hart, the superior of the monastery was very uneasy",
+        "further information",
+        "Sent: 11 August 2009 01:12",
+        "Private and Confidential",
+        "Rt Rev Peter A Moran"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<529A99DBE91F8741BDAAE7493984F5D7><85B6F3CED147994199C546DAF24022BC>",
+        "/ID [<529A99DBE91F8741BDAAE7493984F5D7> <85B6F3CED147994199C546DAF24022BC>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "Commission into Sexual Abuse Marilyn Stefanile"
+    ]
+  },
+  "analysis_fingerprint": "eb8a84d9ebb3a7f86e610f70c80a8157e18dcbc310fe8b45b5a8992846508a7f",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fa\\faac57ed40b0509ae54e07b1e3d035c18c47ef58f1b29062cdf10bfeed350c7d.v001.json"
+}

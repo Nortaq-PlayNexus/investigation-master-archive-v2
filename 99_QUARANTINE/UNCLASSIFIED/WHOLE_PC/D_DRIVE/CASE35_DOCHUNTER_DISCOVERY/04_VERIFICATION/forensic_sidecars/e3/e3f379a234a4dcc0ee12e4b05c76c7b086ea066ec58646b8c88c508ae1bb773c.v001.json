@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158247.265486,
+  "sha256": "e3f379a234a4dcc0ee12e4b05c76c7b086ea066ec58646b8c88c508ae1bb773c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0104.pdf",
+    "name": "CTJH.222.01011.0104.pdf",
+    "size": 344583,
+    "mtime": 1795424405.9055505,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0104.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0104.pdf",
+      "retrieved_at": "2026-12-01T20:50:47Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0104.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01011.0104",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0104.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0104.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 344583,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Y¡PCú[R7Þ3„ñ«MŠú",
+      "Aó\n’ò}®O•S‹\u0002˝hß\r"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715123056+10'00'",
+      "/ModDate": "D:20150720201112+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0104",
+      "/csft_bates_NumEnd": "0104"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:30:56",
+      "xmp_modify_date": "2015-07-20T10:11:12",
+      "xmp_metadata_date": "2015-07-20T10:11:12",
+      "xmpmm_document_id": "uuid:26d9e6db-840e-43bb-88c7-b9972a984de3",
+      "xmpmm_instance_id": "uuid:d830ca4c-cb86-4750-a6af-56a493314bc0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1162,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1de1330ca25da6a853570a6f3b7e95d596818b8e01e2c765a8500cdf0d14a9a9",
+    "text_chars": 1162,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e3\\e3f379a234a4dcc0ee12e4b05c76c7b086ea066ec58646b8c88c508ae1bb773c.v001.txt",
+    "text": "CA THOLIC EDUCAT ION OFFICE \nRev. Monsignor G. Cudmore, \nVicar General, \nARCHDIOCESE OF MELBOURNE, \nDear Monsignor Cudmore, \nC ORRESPONDENCE TO \nRe: Parish Primary School, Doveton \nC,HHOLIC DIOCESAN CENTRE \n383 ALBERT STREET \nEAST MELBOURNE 3002 \nTelephone: 665 0333 \nBOX 146. PO .. EAST MELBOURNE v 002 \nFACSIM ILE 663 .1 417 \nOUR REFERENCE \n4th May, 1993 \nI have been concerned about the actions of Rev. Peter Searson with \nregard to the school on two counts viz. \n(1) the safety of the pupils in the Parish Primary School and \n(2) the apparent vulnerability of the Archbishop and the Archdiocese in \nsuch matters. \nI asked Father Mark Reynolds to seek the advice of our Solicitors, \nMinter Ellison Morris Fletcher, with regard to these matters. Mr. Richard West of \nthat firm has given us advice and I have sought and received his consent to my \nforwarding this on to you. \nI am very conscious of the sensitivities on such occasions and am of the \nopinion that it is wise to seek such advice. \nI hope this is helpful in any further discussions. \nWith every best wish, \nYours sincerely, \n(Rev. T. M. Doyle) \nDIRECIOR OF CATHOLIC EDUCATION \nCTJH.222.01011.0104\n",
+    "text_excerpt": "CA THOLIC EDUCAT ION OFFICE \nRev. Monsignor G. Cudmore, \nVicar General, \nARCHDIOCESE OF MELBOURNE, \nDear Monsignor Cudmore, \nC ORRESPONDENCE TO \nRe: Parish Primary School, Doveton \nC,HHOLIC DIOCESAN CENTRE \n383 ALBERT STREET \nEAST MELBOURNE 3002 \nTelephone: 665 0333 \nBOX 146. PO .. EAST MELBOURNE v 002 \nFACSIM ILE 663 .1 417 \nOUR REFERENCE \n4th May, 1993 \nI have been concerned about the actions of Rev. Peter Searson with \nregard to the school on two counts viz. \n(1) the safety of the pupils in the Parish Primary School and \n(2) the apparent vulnerability of the Archbishop and the Archdiocese in \nsuch matters. \nI asked Father Mark Reynolds to seek the advice of our Solicitors, \nMinter Ellison Morris Fletcher, with regard to these matters. Mr. Richard West of \nthat firm has given us advice and I have sought and received his consent to my \nforwarding this on to you. \nI am very conscious of the sensitivities on such occasions and am of the \nopinion that it is wise to seek such advice. \nI hope this is helpful in any further discussions. \nWith every best wish, \nYours sincerely, \n(Rev. T. M. Doyle) \nDIRECIOR OF CATHOLIC EDUCATION \nCTJH.222.01011.0104\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01011.0104"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01011.0104"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "REFERENCE"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<59A15043FA5B5237DE338CF1AB4D97FA><41F30A90F27DAE4F805388021C68DF0D>",
+        "/ID [<59A15043FA5B5237DE338CF1AB4D97FA> <41F30A90F27DAE4F805388021C68DF0D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CA THOLIC EDUCAT ION OFFICE Rev. Monsignor G. Cudmore"
+    ]
+  },
+  "analysis_fingerprint": "a446e5b028f7ce0dc1185a6a4882faab8b9b0d2f8572ba1b9ff6e43336d160a8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e3\\e3f379a234a4dcc0ee12e4b05c76c7b086ea066ec58646b8c88c508ae1bb773c.v001.json"
+}

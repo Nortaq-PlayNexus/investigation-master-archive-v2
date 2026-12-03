@@ -1,0 +1,179 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796166964.6709032,
+  "sha256": "8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\royal_commission\\8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442__USCIS-Receipt-Number-November-2026.pdf",
+    "name": "8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442__USCIS-Receipt-Number-November-2026.pdf",
+    "size": 237954,
+    "mtime": 1796166964.0783882,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d0a25b5b5b5b50d"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://th.usembassy.gov/wp-content/uploads/sites/249/2026/12/USCIS-Receipt-Number-November-2026.pdf",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\royal_commission\\8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442__USCIS-Receipt-Number-November-2026.pdf",
+      "retrieved_at": "2026-12-01T23:16:04Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "https://th.usembassy.gov/wp-content/uploads/sites/249/2026/12/USCIS-Receipt-Number-November-2026.pdf"
+    ],
+    "archival_identifiers": [
+      "8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442__USCIS-Receipt-Number-November-2026"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 237954,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "104cc36be4b86f4e8e82c6640624a600",
+        "truncated": false
+      },
+      {
+        "hex": "104cc36be4b86f4e8e82c6640624a600",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_Enabled": "true",
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_SetDate": "2024-02-29T04:07:44Z",
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_Method": "Privileged",
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_Name": "f30005bf-2fd1-4054-8399-820295de1e28",
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_SiteId": "66cf5074-5afe-48d1-a691-a12b2121f44b",
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_ActionId": "e42a3b25-498d-421e-9243-c5bcbe27264e",
+      "/MSIP_Label_f30005bf-2fd1-4054-8399-820295de1e28_ContentBits": "2",
+      "/CreationDate": "D:20261130150215+07'00'",
+      "/ModDate": "D:20261130150215+07'00'"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "xmp_create_date": "2026-11-30T08:02:15",
+      "xmp_modify_date": "2026-11-30T08:02:15",
+      "xmpmm_document_id": "uuid:6BC34C10-B8E4-4E6F-8E82-C6640624A600",
+      "xmpmm_instance_id": "uuid:6BC34C10-B8E4-4E6F-8E82-C6640624A600",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 0,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 329,
+          "has_text": true,
+          "image_count": 0,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 410,
+          "has_text": true,
+          "image_count": 0,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "cd904a70162667b779eeae42c6d932f5bb7674df30b1fd092b024d773fe9b636",
+    "text_chars": 740,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8d\\8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442.v001.txt",
+    "text": " \nSBU -PRIVACY OR PII \nUSCIS Receipt Number \nLIN2490088495 \nLIN2490104385 \nLIN2490151425 \nLIN2490124974 \nLIN2490198093 \nLIN2490174013 \nLIN2590051788 \nLIN2590084343 \nLIN2590090736 \nLIN2590086070 \nLIN2590105488 \nLIN2590118078 \nLIN2590090737 \nLIN2590143025 \nLIN2590151927 \nLIN2590151493 \nLIN2590161222 \nLIN2590109403 \nLIN2590187845 \n \nSBU -PRIVACY OR PII \nLIN2590133695* \nLIN2590155116* \nLIN2590176730* \nLIN2290135641* \n * (Pick up in Chiang Mai) \n \n \n \n*For document pick-up at the U.S. Consulate General in Chiang Mai,  \nplease contact us at conschiangmai@state.gov to schedule a date and time. \nPlease include your first name, last name, and date of birth in the email.  \nSubject line should read: Chiang Mai USCIS Travel Document Pick-up. ",
+    "text_excerpt": " \nSBU -PRIVACY OR PII \nUSCIS Receipt Number \nLIN2490088495 \nLIN2490104385 \nLIN2490151425 \nLIN2490124974 \nLIN2490198093 \nLIN2490174013 \nLIN2590051788 \nLIN2590084343 \nLIN2590090736 \nLIN2590086070 \nLIN2590105488 \nLIN2590118078 \nLIN2590090737 \nLIN2590143025 \nLIN2590151927 \nLIN2590151493 \nLIN2590161222 \nLIN2590109403 \nLIN2590187845 \n \nSBU -PRIVACY OR PII \nLIN2590133695* \nLIN2590155116* \nLIN2590176730* \nLIN2290135641* \n * (Pick up in Chiang Mai) \n \n \n \n*For document pick-up at the U.S. Consulate General in Chiang Mai,  \nplease contact us at conschiangmai@state.gov to schedule a date and time. \nPlease include your first name, last name, and date of birth in the email.  \nSubject line should read: Chiang Mai USCIS Travel Document Pick-up. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "document pick-up"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "SBU -PRIVACY OR PII"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<104CC36BE4B86F4E8E82C6640624A600><104CC36BE4B86F4E8E82C6640624A600>"
+      ],
+      "markers": [
+        "pii"
+      ]
+    },
+    "markers": [
+      "pii"
+    ],
+    "title_candidates": [
+      "SBU -PRIVACY OR PII USCIS Receipt Number"
+    ]
+  },
+  "analysis_fingerprint": "b19e629f9156abaee51cf1406605f9c0b275fa545b76e231569af27497710917",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8d\\8d6934903e456a7448bd7b727e5b0d55bb01cd77162509b7b46626420cbcd442.v001.json"
+}

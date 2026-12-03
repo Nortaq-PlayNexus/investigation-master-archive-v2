@@ -1,0 +1,45 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A24-9fb427bd2656",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "LSD/historical-scientific",
+      "Newhaven"
+    ],
+    "hosts": [
+      "researchoutput.csu.edu.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Dr Howard Whitaker and LSD-assisted therapy at Mayday Hills Psychiatric Hospital Metadata/repository landing route; contextual Mayday Hills source, not a Newhaven finding. Charles Sturt University research output Charles Sturt University research output https://researchoutput.csu.edu.au/en/publications/dr-howard-whitaker-and-lsd-assisted-therapy-at-mayday-hills-psych/ https://researchoutput.csu.edu.au/en/publications/dr-howard-whitaker-and-lsd-assisted-therapy-at-mayday-hills-psych/ html 2026"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://researchoutput.csu.edu.au/en/publications/dr-howard-whitaker-and-lsd-assisted-therapy-at-mayday-hills-psych/",
+  "final_url": "https://researchoutput.csu.edu.au/en/publications/dr-howard-whitaker-and-lsd-assisted-therapy-at-mayday-hills-psych/",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "0e84db5e4c6ee157db1d8f83f8a8c7242c40ce058e2a3fd837363282fc680803",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-0e84db5e4c6ee157",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-0e84db5e4c6ee157.html",
+  "sha256": "0e84db5e4c6ee157db1d8f83f8a8c7242c40ce058e2a3fd837363282fc680803",
+  "bytes": 69268,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-0e84db5e4c6ee157.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: Dr Howard Whitaker and LSD-assisted therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia - Charles Sturt University Research Output Skip to main navigation Skip to search Skip to main content Charles Sturt University Research Output Home Search content at Charles Sturt University Research Output Home Resear",
+    "page 1: Dr Howard Whitaker and LSD-assisted therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia - Charles Sturt University Research Output Skip to main navigation Skip to search Skip to main content Charles Sturt University Research Output Home Search c"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

@@ -1,0 +1,202 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796159930.0248814,
+  "sha256": "165f367d4385e9b46c62d15bc0ec6d8764f2e627add2e59c400cca9a9afab870",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\EXH.0035.020.0001.pdf",
+    "name": "EXH.0035.020.0001.pdf",
+    "size": 228944,
+    "mtime": 1795424683.891,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.0035.020.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\EXH.0035.020.0001.pdf",
+      "retrieved_at": "2026-12-01T21:18:49Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.0035.020.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "EXH.0035.020.0001",
+      "EXH.0035.020.0002",
+      "EXH.0035.020.0003"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 228944,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "äwNŽr‘Ì‹⁄á¤îHb¿Ł",
+      {
+        "hex": "cc5198748a127949a134ffdda267c1ad",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151125161644+10'00'",
+      "/Creator": "RICOH MP C5503",
+      "/ModDate": "D:20151125172913+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "25/11/2015",
+      "/iCourts.Stamper.Time": "5:29 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-25T06:16:44",
+      "xmp_modify_date": "2015-11-25T06:29:13",
+      "xmp_creator_tool": "RICOH MP C5503",
+      "xmp_metadata_date": "2015-11-25T06:29:13",
+      "xmpmm_document_id": "uuid:063e46dd-9a02-41a6-af09-ffd892d90eab",
+      "xmpmm_instance_id": "uuid:eb7f4ed2-b1ca-413f-8249-e7b1a6c76dcb",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1274,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.92,
+            "width": 621.2,
+            "height": 867.92
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.92,
+            "width": 621.2,
+            "height": 867.92
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1198,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.92,
+            "width": 621.2,
+            "height": 867.92
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.92,
+            "width": 621.2,
+            "height": 867.92
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 809,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.92,
+            "width": 621.2,
+            "height": 867.92
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.92,
+            "width": 621.2,
+            "height": 867.92
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "93a3e05b6ec8644c74fc48bf1af8eaf8cbc05b017030868d80c6f9bd8c3ce9a6",
+    "text_chars": 3283,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\16\\165f367d4385e9b46c62d15bc0ec6d8764f2e627add2e59c400cca9a9afab870.v001.txt",
+    "text": "GRAEME SLEEMAN -APPLICATIONS FOR POSITION OF \nPRINCIPAL AT CATHOLIC PRIMARY SCHOOLS FROM 25/9/1986 \nGenerally up to the end of 1988, I had made 10 unsuccessful applications. I made a \nfurther application in 1990/1991 and four further applications in 1996. All the \napplications totalling 15 were unsuccessful. \nDetail \n1. 25th September, 1986 -\n• Mt Eliza Parish School \n2. 25th September, 1986 -\n• Frankston Parish School - interviewed - unsuccessful. \n3. July 1987 -\n• Townsville Parish School - interviewed - unsuccessful. Told there was a \njob in Mt Isa for me. \n4. July 1987 -\n• Catholic Parish School at Mt Isa - flew to Mt Isa from Townsville. Met by \nParish Priest who said that the appointment was made from Townsville but \nhe would recommend it. Contacted my family and indicated that it looked \nlike we would be moving to Mt Isa. I returned home, waited for some time, \nrang Townsville on several occasions, could not get anyone from \nTownsville to respond. Eventually about a month later I contacted the \nParish Priest who had been away on holiday and he told me that someone \nelse had been appointed. He said no-one can give me an answer why you \nweren't appointed. I rang Townsville numerous times but was not able to \nget onto the director. \nEXH.0035.020.0001\n•' \n5. \n2 \nSeptember/October, 1987 -\n• St Thomas' Catholic Primary at Sale. I had been principal there between \napproximately 1977 and 1981 before I returned to Melbourne to obtain \nappropriate qualifications (Bachelor of Education). I had many contacts \nthere and I believed I \nwould obtain the job. Terry Synan from the Catholic \nEducation Office came to my home to inform me I did not get the job. \ncould not get a rational reason from him as to why I had been rejected. \n6. Early December 1987 -\n• Hampton Park Parish Primary - I knew several people on the interview \npanel. I believed I would get the job particularly as Allan Dooley was on \nthe interview panel - did not get the job. \n7. Late December 1987 -\n• Bacchus Marsh - Parish Priest Father Brian Glashen was a family friend of \nmy parents. Application rejected. Father Glashen advised that he had put \nall his efforts into getting me the job. There was no explanation as to why I \ndid not get the job. \n8. End of 1988 -\n• Parish school in Tasmania - application rejected. \n9. End of 1988-\n• Rockhampton Parish School - application rejected. \n10. End of 1988 -\n• Palm Island Qld Parish School - application rejected. \nEXH.0035.020.0002\n3 \n11. 1990/1991 -\n• Katherine Parish Primary School - rang Parish Priest Father \"Crasher\" \nKran whom I knew. He said, come up the job is yours. He asked me \nwhen I could come. We agreed Wednesday next week and he said he \nwould organise the travel. I told my family I had the job and they were \ndevastated at having to move. Two days before I was due to move, I rang \nKran, didn't get an answer. Next day I managed to speak to Kran. He \nsaid he hadn't been able to get back to me because he wasn't really sure \nwhat was happening and said that we are withdrawing the offer. \n12, 13, 14 & 15. 1996-\n• I was working in the Lismore Diocese at Grafton and made four \napplications for Parish schools in the Diocese. I did not get an interview. \n• I have not made an application since that time. \nEXH.0035.020.0003",
+    "text_excerpt": "GRAEME SLEEMAN -APPLICATIONS FOR POSITION OF \nPRINCIPAL AT CATHOLIC PRIMARY SCHOOLS FROM 25/9/1986 \nGenerally up to the end of 1988, I had made 10 unsuccessful applications. I made a \nfurther application in 1990/1991 and four further applications in 1996. All the \napplications totalling 15 were unsuccessful. \nDetail \n1. 25th September, 1986 -\n• Mt Eliza Parish School \n2. 25th September, 1986 -\n• Frankston Parish School - interviewed - unsuccessful. \n3. July 1987 -\n• Townsville Parish School - interviewed - unsuccessful. Told there was a \njob in Mt Isa for me. \n4. July 1987 -\n• Catholic Parish School at Mt Isa - flew to Mt Isa from Townsville. Met by \nParish Priest who said that the appointment was made from Townsville but \nhe would recommend it. Contacted my family and indicated that it looked \nlike we would be moving to Mt Isa. I returned home, waited for some time, \nrang Townsville on several occasions, could not get anyone from \nTownsville to respond. Eventually about a month later I contacted the \nParish Priest who had been away on holiday and he told me that someone \nelse had been appointed. He said no-one can give me an answer why you \nweren't appointed. I rang Townsville numerous times but was not able to \nget onto the director. \nEXH.0035.020.0001\n•' \n5. \n2 \nSeptember/October, 1987 -\n• St Thomas' Catholic Primary at Sale. I had been principal there between \napproximately 1977 and 1981 before I returned to Melbourne to obtain \nappropriate qualifications (Bachelor of Education). I had many contacts \nthere and I believed I \nwould obtain the job. Terry Synan from the Catholic \nEducation Office came to my home to inform me I did not get the job. \ncould not get a rational reason from him as to why I had been rejected. \n6. Early December 1987 -\n• Hampton Park Parish Primary - I knew several people on the interview \npanel. I believed I would get the job particularly as Allan Dooley was on \nthe interview panel - did not get the job. \n7. Late December 1987 -\n• Bacchus Marsh - Parish Priest Father Brian Glashen was a family friend of \nmy parents. Application rejected. Father Glashen advised that he had put \nall his efforts into getting me the job. There was no explanation as to why I \ndid not get the job. \n8. End of 1988 -\n• Parish school in Tasmania - application rejected. \n9. End of 1988-\n• Rockhampton Parish School - application rejected. \n10. End of 1988 -\n• Palm Island Qld Parish School - application rejected. \nEXH.0035.020.0002\n3 \n11. 1990/1991 -\n• Katherine Parish Primary School - rang Parish Priest Father \"Crasher\" \nKran whom I knew. He said, come up the job is yours. He asked me \nwhen I could come. We agreed Wednesday next week and he said he \nwould organise the travel. I told my family I had the job and they were \ndevastated at having to move. Two days before I was due to move, I rang \nKran, didn't get an answer. Next day I managed to speak to Kran. He \nsaid he hadn't been able to get back to me because he wasn't really sure \nwhat was happening and said that we are withdrawing the offer. \n12, 13, 14 & 15. 1996-\n• I was working in the Lismore Diocese at Grafton and made four \napplications for Parish schools in the Diocese. I did not get an interview. \n• I have not made an application since that time. \nEXH.0035.020.0003"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "EXH.0035.020.0001",
+        "EXH.0035.020.0002",
+        "EXH.0035.020.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "25/9/1986"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "GRAEME SLEEMAN -APPLICATIONS FOR POSITION OF PRINCIPAL AT CATHOLIC PRIMARY SCHOOLS FROM 25/9/1986"
+    ]
+  },
+  "analysis_fingerprint": "2f4b80f3fd117df3790d33b56fdfae562a4dd80a5c3be49b72545e28b0acee66",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\16\\165f367d4385e9b46c62d15bc0ec6d8764f2e627add2e59c400cca9a9afab870.v001.json"
+}

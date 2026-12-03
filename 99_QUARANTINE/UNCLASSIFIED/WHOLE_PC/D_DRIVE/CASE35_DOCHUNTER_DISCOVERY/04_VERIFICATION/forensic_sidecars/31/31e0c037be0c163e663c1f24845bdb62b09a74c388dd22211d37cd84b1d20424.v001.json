@@ -1,0 +1,161 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156542.4543047,
+  "sha256": "31e0c037be0c163e663c1f24845bdb62b09a74c388dd22211d37cd84b1d20424",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0357.pdf",
+    "name": "CTJH.221.14002.0357.pdf",
+    "size": 97607,
+    "mtime": 1795423861.0874918,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0357.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0357.pdf",
+      "retrieved_at": "2026-12-01T20:22:22Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0357.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221 .14002.0357",
+      "CTJH.221.14002.0357",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0357.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0357.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 97607,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "64ea2ee99b16f54996ae730316a13959",
+        "truncated": false
+      },
+      ":E\f»ž8ëD‹ÁMûóZú\n"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120161039+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120161039+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T05:10:39",
+      "xmp_modify_date": "2015-11-20T05:10:39",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T05:10:39",
+      "xmpmm_document_id": "uuid:67baac7b-dff2-4975-af03-1eecf98c66f6",
+      "xmpmm_instance_id": "uuid:432ec032-2fad-467e-ba9c-4592557dc491",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 783,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e7eaf36c8ebf453962ae6a5fe28b3f305c392f9fb1daeaf65cb35f356a9edd12",
+    "text_chars": 783,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\31\\31e0c037be0c163e663c1f24845bdb62b09a74c388dd22211d37cd84b1d20424.v001.txt",
+    "text": "Most Reverend Bernard Cardinal Law \nArchbishop of Boston, \nCardinal's Residence \nREDACTED \nBRIGHTON \nMASSACHUSETTS 02135-3192 \nUSA \nYour Eminence, \nCTJH.221 .14002.0357 \n11th April, 1994 \nThank you for your letter of 21st March, 1994 to Archbishop Little \nconcerning Father Barry Robinson. \nThe Archbishop is at present absent from Melbourne at a plenary session of \nthe Australian Episcopal Conference. I can assure Your Eminence that the \nArchbishop is most grateful for all you have done for Father Robinson, and for the \nsympathetic and practical measures you have taken. \nFather Robinson has now returned to Melbourne and so hopefully this matter \nwill be of no further trouble for you . \nWith every good wish, \nYours respectfully in Christ,. \n~-\nVery Reveren~n B Waters .____) ",
+    "text_excerpt": "Most Reverend Bernard Cardinal Law \nArchbishop of Boston, \nCardinal's Residence \nREDACTED \nBRIGHTON \nMASSACHUSETTS 02135-3192 \nUSA \nYour Eminence, \nCTJH.221 .14002.0357 \n11th April, 1994 \nThank you for your letter of 21st March, 1994 to Archbishop Little \nconcerning Father Barry Robinson. \nThe Archbishop is at present absent from Melbourne at a plenary session of \nthe Australian Episcopal Conference. I can assure Your Eminence that the \nArchbishop is most grateful for all you have done for Father Robinson, and for the \nsympathetic and practical measures you have taken. \nFather Robinson has now returned to Melbourne and so hopefully this matter \nwill be of no further trouble for you . \nWith every good wish, \nYours respectfully in Christ,. \n~-\nVery Reveren~n B Waters .____) "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221 .14002.0357"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221 .14002.0357"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<64EA2EE99B16F54996AE730316A13959><3A450CBB9E38EB4488C14DFBF35AFA0A>"
+      ],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "Most Reverend Bernard Cardinal Law Archbishop of Boston"
+    ]
+  },
+  "analysis_fingerprint": "fde502ee5109fec1f879e87ab7bd30818eadba99d07c2c50e061949b7f81c512",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\31\\31e0c037be0c163e663c1f24845bdb62b09a74c388dd22211d37cd84b1d20424.v001.json"
+}

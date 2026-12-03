@@ -1,0 +1,192 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144267.6158571,
+  "sha256": "513f9111fa218e80ead761fd81ab91067ad30691f3bc55e2d765357622f566c7",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0073.0001.0047_R.pdf",
+    "name": "COM.0073.0001.0047_R.pdf",
+    "size": 446574,
+    "mtime": 1795421643.6757982,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0073.0001.0047_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0073.0001.0047_R.pdf",
+      "retrieved_at": "2026-12-01T16:57:47Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0073.0001.0047_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "COM.0073.0001.0047_R",
+      "COM.0073.0001.0048_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 446574,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ﬂ\u0001Ý¬Ò~6dG0qÊO9„\u000b",
+      "¼5\u00172R-ãH¤7€öúM¨Œ"
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151110173024+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151110173606+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0073.0001.0047.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "5:35 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0073.0001.0047.riv"
+      },
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T06:30:24",
+      "xmp_modify_date": "2015-11-10T06:36:06",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-10T06:36:06",
+      "xmpmm_document_id": "uuid:a7ab20d9-ae64-4ae9-b189-cf4b62515416",
+      "xmpmm_instance_id": "uuid:13a8ba15-d44d-4abe-b95e-a842674cb05d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3620,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1606,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e76fb3b949c5911197461b510c00385368b4e52e481ed4813efea8f3b09d50e7",
+    "text_chars": 5227,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\513f9111fa218e80ead761fd81ab91067ad30691f3bc55e2d765357622f566c7.v001.txt",
+    "text": "PS.1428.001.0001\nP\nS\n.\n1\n4\n2\n8\n.\n0\n0\n1\n.\n0\n0\n0\n1\nCOM.0073.0001.0047_R\n0 \nc \n- 1 -\nNAME:: REDACTED \nADDRESS : \nOCCUPATION: PHONE: \nSTATES: My full , I am 38 year old and my date \nof birth is the • reside at an address with my \nboyfriend, I do not wish this address to be recorded. \n2. I have attended at the Newport Community Policing Squad office to speak \nof a number of incidentR which occurred when I was much younger probably about \nsix or seven years old, I may have been younger than this. The incidents \ninvolved a Catholic PriPst by the name of Father FASCIALE. \n3. Father FASCIALE was one of the parish priests from my primary school. I \nattended at St BRIGIDS Primary School in Fitzroy, as did my sister ';J@•Mt1= I \nremember that Father FASCIALE came to our house quite often while I was \ngrowing up. Even befor e I started school. My mother has told me that she \nand my father met him during the return trip from Italy my family made in \n1961. I was about four years old 1961. He began to visit after this, never \non special occasions, he would just drop in. It is difficult for me to \nknow exactly how old I was or what year it was when he would visit my home, \nbut I would guess that it would be beween the years of 1961 to about 1965. \n-\n4. I remember that thP incidents that I have mentioned took place in the \nkitchen of my parents home. The address of this house was \nNo r th Carlton. My parents moved out of this house when I was wenty~one \nyears old. I remember t hat my mother and often my grandmother would be with \nmy sister 'Qd•M11= Father FASCIALE and I in the kitchen. I remember that ~ ......... \nand I would sit en his J. ap and -wilile he -w-culd contiuue to chat with w.y ~ \nand grandmother. While we were seated on his lap he would place his hands \nunder my dress and touch my genitals. He would rub my vagina and would have \nthis sick smile on his £ace. I do not remember if he ever placed his hand \ninside my underwear, I don•t think he did, if he did I think that I would be \nable to recall. I could not be sure how often this happened or when. I know \nthat this took place in the 1960• s but I can not be much clearer about the \ndate than that. \nI \n5. This same thing WO\\i ld have happened a number of times, I · recall feeling \nthat what he was doing was wrong but as he was an adult and as this happened \nin my own home- I did not. question it at the time. I r ecall feeling quite \nconfused about what he was doing but I did not speak about it with my parents \nor 'fl!\"jC'; \n6. I remember that lat er 'd@'M''I and I would hide in the back yard , so as to \navoid him when he visitPd. My mother would encourage us to hide when he \narrived, so I guess that· she must have been aware that he was up to something, \nhowever we never spoken about. Fr. FASCIALE would sometimes come out and look \nfor us, my mother would come out as well so if he found us he would not have \nbeen able to touch us. I feel that my mother knew what was going on but she \nwas not able to confront him with this because he was the Italian parish \npriest and she would not. have dared to speak out against him. \n' 7. Fr FASCIALE continued to visit my family right up until we were \nteenagers. Mum always l1elped us avoid him. Even when we were older he \nwould still make me uncomfortable, he would always try and hold 'dd'ftil= and I \nwhen ever he saw us. H~ would put his arms around me and squeeze me but he \n---\n_ ... _ :wo.uld_not_le,t _me._go. _ L.felt- .even this- was.-.a-form .of .. sexual--ha.rassment- as--I ---····- ·· ·- - -\ndid not want him to touch me in this way. \nREDACTED \nI \n· ·· · · . ·--·.· · \nPS.1428.001.0001\nCOM.0073.0001.0048_R\n0 \n0 \n·-~ - . \n- 2 -\n8. I did not talk about any of this until I was older: ~and I did not \nreally talk about it until we were in late teens when we wo~mind each \nother of that horrible Fr. FASCIALE but we never put what he did into words \nalthough I was sure she knew what I meant. It felt as if we had to keep it a \nsecret. Then about twenty years ago, when I was in my late teens ~and I \nwent to visit the Organ Pipes National Park, while we were there we~r . \nFASCIALE he was with a Broup of school boys. When I saw him it brought back · \nmemories and I wondered if he was still doing the same sort of thing. I spoke \nto li1iBii about this and she felt the same way but we felt we could not do \nany~ about it. I think what really stopped me from saying anything was · \nthe fact that I felt ashamed about what . he had done to us, and did not really \nwant to have to talk about it to anybody else. \n9. I want to report these matters because Fr. FASCIALE should be made \naccountable for what he has done, also I hope that in doing this I may prevent \nany other children from being abused in such a way. \nREDACTED \nStatement taken and \nby me at Newport \non . ~-.. \nREDACTED \nD.L.YOUJtA \nS/C 27203 \nsignature witnessed \n~ 7'·00,f'~ ......................... -\nI hereby acknowledge thnt this statement is true and correct and I make it in \nthe belief that a person making a false statement in the circumstances is \n.liable to the penalties of perjury. \nREDACTED \nAcknowledgement taken and signature \nwitnessed by me at Newport , \nth 19tll of Jul 1995 at 9·oc/' /J1 \n·--",
+    "text_excerpt": "PS.1428.001.0001\nP\nS\n.\n1\n4\n2\n8\n.\n0\n0\n1\n.\n0\n0\n0\n1\nCOM.0073.0001.0047_R\n0 \nc \n- 1 -\nNAME:: REDACTED \nADDRESS : \nOCCUPATION: PHONE: \nSTATES: My full , I am 38 year old and my date \nof birth is the • reside at an address with my \nboyfriend, I do not wish this address to be recorded. \n2. I have attended at the Newport Community Policing Squad office to speak \nof a number of incidentR which occurred when I was much younger probably about \nsix or seven years old, I may have been younger than this. The incidents \ninvolved a Catholic PriPst by the name of Father FASCIALE. \n3. Father FASCIALE was one of the parish priests from my primary school. I \nattended at St BRIGIDS Primary School in Fitzroy, as did my sister ';J@•Mt1= I \nremember that Father FASCIALE came to our house quite often while I was \ngrowing up. Even befor e I started school. My mother has told me that she \nand my father met him during the return trip from Italy my family made in \n1961. I was about four years old 1961. He began to visit after this, never \non special occasions, he would just drop in. It is difficult for me to \nknow exactly how old I was or what year it was when he would visit my home, \nbut I would guess that it would be beween the years of 1961 to about 1965. \n-\n4. I remember that thP incidents that I have mentioned took place in the \nkitchen of my parents home. The address of this house was \nNo r th Carlton. My parents moved out of this house when I was wenty~one \nyears old. I remember t hat my mother and often my grandmother would be with \nmy sister 'Qd•M11= Father FASCIALE and I in the kitchen. I remember that ~ ......... \nand I would sit en his J. ap and -wilile he -w-culd contiuue to chat with w.y ~ \nand grandmother. While we were seated on his lap he would place his hands \nunder my dress and touch my genitals. He would rub my vagina and would have \nthis sick smile on his £ace. I do not remember if he ever placed his hand \ninside my underwear, I don•t think he did, if he did I think that I would be \nable to recall. I could not be sure how often this happened or when. I know \nthat this took place in the 1960• s but I can not be much clearer about the \ndate than that. \nI \n5. This same thing WO\\i ld have happened a number of times, I · recall feeling \nthat what he was doing was wrong but as he was an adult and as this happened \nin my own home- I did not. question it at the time. I r ecall feeling quite \nconfused about what he was doing but I did not speak about it with my parents \nor 'fl!\"jC'; \n6. I remember that lat er 'd@'M''I and I would hide in the back yard , so as to \navoid him when he visitPd. My mother would encourage us to hide when he \narrived, so I guess that· she must have been aware that he was up to something, \nhowever we never spoken about. Fr. FASCIALE would sometimes come out and look \nfor us, my mother would come out as well so if he found us he would not have \nbeen able to touch us. I feel that my mother knew what was going on but she \nwas not able to confront him with this because he was the Italian parish \npriest and she would not. have dared to speak out against him. \n' 7. Fr FASCIALE continued to visit my family right up until we were \nteenagers. Mum always l1elped us avoid him. Even when we were older he \nwould still make me uncomfortable, he would always try and hold 'dd'ftil= and I \nwhen ever he saw us. H~ would put his arms around me and squeeze me but he \n---\n_ ... _ :wo.uld_not_le,t _me._go. _ L.felt- .even this- was.-.a-form .of .. sexual--ha.rassment- as--I ---····- ·· ·- - -\ndid not want him to touch me in this way. \nREDACTED \nI \n· ·· · · . ·--·.· · \nPS.1428.001.0001\nCOM.0073.0001.0048_R\n0 \n0 \n·-~ - . \n- 2 -\n8. I did not talk about any of this until I was older: ~and I did not \nreally talk about it until we were in late teens when we wo~mind each \nother of that horrible Fr. FASCIALE but we never put what he did into words \nalthough I was sure she knew what I meant. It felt as if we had to keep it a \nsecret. Then about twenty years ago, when I was in my late teens ~and I \nwent to visit the Organ Pipes National Park, while we were there we~r . \nFASCIALE he was with a Broup of school boys. When I saw him it brought back · \nmemories and I wondered if he was still doing the same sort of thing. I spoke \nto li1iBii about this and she felt the same way but we felt we could not do \nany~ about it. I think what really stopped me from saying anything was · \nthe fact that I felt ashamed about what . he had done to us, and did not really \nwant to have to talk about it to anybody else. \n9. I want to report these matters because Fr. FASCIALE should be made \naccountable for what he has done, also I hope that in doing this I may prevent \nany other children from being abused in such a way. \nREDACTED \nStatement taken and \nby me at Newport \non . ~-.. \nREDACTED \nD.L.YOUJtA \nS/C 27203 \nsignature witnessed \n~ 7'·00,f'~ ......................... -\nI hereby acknowledge thnt this statement is true and correct and I make it in \nthe belief that a person making a false statement in the circumstances is \n.liable to the penalties of perjury. \nREDACTED \nAcknowledgement taken and signature \nwitnessed by me at Newport , \nth 19tll of Jul 1995 at 9·oc/' /J1 \n·--"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "COM.0073.0001.0047_R",
+        "COM.0073.0001.0048_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED",
+        "PS.1428.001.0001"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<9401DDACD27E3664473071CA4F398C0B><BC351732522DE348A437A0F6FA4DA896>"
+      ],
+      "markers": [
+        "classified",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "classified",
+      "redacted"
+    ],
+    "title_candidates": [
+      "COM.0073.0001.0047.riv",
+      "{'x-default': 'COM.0073.0001.0047.riv'}",
+      "PS.1428.001.0001 P"
+    ]
+  },
+  "analysis_fingerprint": "c5064793561c817bf303b679489d17874325e330f5602905a1b3439dac8197c2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\513f9111fa218e80ead761fd81ab91067ad30691f3bc55e2d765357622f566c7.v001.json"
+}

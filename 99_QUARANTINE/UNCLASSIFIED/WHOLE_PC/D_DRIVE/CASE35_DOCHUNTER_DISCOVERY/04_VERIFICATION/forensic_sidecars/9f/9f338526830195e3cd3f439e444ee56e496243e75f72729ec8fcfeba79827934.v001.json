@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155199.5583544,
+  "sha256": "9f338526830195e3cd3f439e444ee56e496243e75f72729ec8fcfeba79827934",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09013.0190.pdf",
+    "name": "CTJH.221.09013.0190.pdf",
+    "size": 26611,
+    "mtime": 1795423731.8354075,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09013.0190.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09013.0190.pdf",
+      "retrieved_at": "2026-12-01T19:59:59Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09013.0190.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.09013.0190",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09013.0190.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09013.0190.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 26611,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "36a1bf9851c56e4e9286ee7f307cdf14",
+        "truncated": false
+      },
+      "Ì-’n·´)D¥±¤ˆÌrr¤"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133204+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133204+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:04",
+      "xmp_modify_date": "2015-11-23T02:32:04",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:04",
+      "xmpmm_document_id": "uuid:3034ebe0-f172-44ce-b9f8-6fa11ee45b9e",
+      "xmpmm_instance_id": "uuid:3a2b49ce-e230-48f4-92ef-57bc325f0b7a",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 788,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.92,
+            "top": 847.08,
+            "width": 601.92,
+            "height": 847.08
+          },
+          "crop_box": {
+            "left": 3.24001,
+            "bottom": 2.52,
+            "right": 598.68,
+            "top": 844.92,
+            "width": 595.43999,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "3470e2ad758c2ecde2caaad4b55f2733bce8178ac8fcb2eba37b08415e83107c",
+    "text_chars": 788,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9f\\9f338526830195e3cd3f439e444ee56e496243e75f72729ec8fcfeba79827934.v001.txt",
+    "text": "CTJH.221.09013.0190\nMEMO- BAKER \n~-Hrroillgnoiit\"--tfiese--':if11ffielilt-..I1lll~it-weeks;, Sue Sharkey telephoned me this \nmorning to say that she had been contacted by the Principal of North Richmond \nParish School • there is quite an amount of talk apparently among his staff but one \nstaff member is more particularly distressed because they were expecting that some \ncharges might be laid concerning the Parish Priest's behaviour. This has not \nhappened and they were concerned. I said to Sue that I would discuss this with \nMaria Kirkwood; at this stage it pertained to the Pastoral Response through the \nschool rather than to the direct counselling offered by Sue Sharkey unless there is a \nperson who needs professional counsel directly, when they would be fed into her \nsystem. ",
+    "text_excerpt": "CTJH.221.09013.0190\nMEMO- BAKER \n~-Hrroillgnoiit\"--tfiese--':if11ffielilt-..I1lll~it-weeks;, Sue Sharkey telephoned me this \nmorning to say that she had been contacted by the Principal of North Richmond \nParish School • there is quite an amount of talk apparently among his staff but one \nstaff member is more particularly distressed because they were expecting that some \ncharges might be laid concerning the Parish Priest's behaviour. This has not \nhappened and they were concerned. I said to Sue that I would discuss this with \nMaria Kirkwood; at this stage it pertained to the Pastoral Response through the \nschool rather than to the direct counselling offered by Sue Sharkey unless there is a \nperson who needs professional counsel directly, when they would be fed into her \nsystem. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.09013.0190"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.09013.0190"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<36A1BF9851C56E4E9286EE7F307CDF14><CC2D906EB7B42944A5B1A41ACC7272A4>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.09013.0190 MEMO- BAKER"
+    ]
+  },
+  "analysis_fingerprint": "2b051899f95487825ad83388a500c389b96d209be08d7bafb7ed610a3ac30ffe",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9f\\9f338526830195e3cd3f439e444ee56e496243e75f72729ec8fcfeba79827934.v001.json"
+}

@@ -1,0 +1,211 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154812.9021494,
+  "sha256": "e883ffe2784dde31a6094027be586cff8391163aa061cd5c9f8f209208ddb89d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06061.0016.pdf",
+    "name": "CTJH.221.06061.0016.pdf",
+    "size": 157075,
+    "mtime": 1795423658.8012059,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06061.0016.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06061.0016.pdf",
+      "retrieved_at": "2026-12-01T19:53:32Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06061.0016.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06061.0016",
+      "CTJH.221.06061.0017",
+      "CTJH.221.06061.0018",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06061.0016.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06061.0016.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 157075,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "5870b7f1f3ed6b4ea1c023b8d9b7f67f",
+        "truncated": false
+      },
+      "€'¯ÿ:ÊFNƒ‹gôõpºl"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130133837+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130133837+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T02:38:37",
+      "xmp_modify_date": "2015-11-30T02:38:37",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T02:38:37",
+      "xmpmm_document_id": "uuid:8e89eaf6-81cf-418c-91d4-e8d12ef5525d",
+      "xmpmm_instance_id": "uuid:26c973ec-ea4d-456a-8fbd-c9465c1ac676",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1844,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1667,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2258,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fec18586d1ea0890e4a1a8279e3f6675ad172f07fbc4f8a3db3d479e89be0c6e",
+    "text_chars": 5771,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e8\\e883ffe2784dde31a6094027be586cff8391163aa061cd5c9f8f209208ddb89d.v001.txt",
+    "text": "EDA.0021.0001.0080\nCTJH.221.06061.0016\nMINUfES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL \nADVISORY BOARD HELD IN THE BOARDROOM ON TUESDAY, \n12APRIL,1995 AT 2.00PM. \nPRESENT: Most Rev. T.F. Little, D.D., K.B.E. (Chairman) \nMost Rev. P. Connors, D.D. \nMost Rev. H. Deakin, D.D. \nMost Rev. G. Pell, D.D. \nRev. Mons. J. Murray, E.V. \nRev. J. Mullally, P.P. \nRev. J. McMahon, P.P. \nRev. P. Rogers \nAPOLOGIES: Most Rev. J. O'Connell, D.D. \nRev. Mons. G. Cudmore, V.G. \nRev. Fr. B. Cosgriff \n2. Minutes of the meeting held on 7 March, 1995 were read and confirmed. \nCARRIED \n3. ARCHBISHOP'S OFFICE \nFr. Smith has relinquished his position as secretary. The Archbishop \ninformed the Board that Fr. Denis Stanley has accepted appointment as \nprivate secretary to the Archbishop for a period of three years, when \nthere will be a review. He will commence duties on Tuesday, 9 May. \n4. MENTONE \nThe Board noted with sadness the death of Fr M Leach. Meantime, Fr \nMurphy, the local Dean, has accepted appointment as Director of the \nnational migration and refugees office in Canberra for a period of three \nyears, after which there shall be a review. His time commences July 1, \n1995. His salary will be on a par with his remuneration in the \nArchdiocese. Meantime, Bishop Pell will cogitate on a suitable \nreplacement. \n5. ESSENDON \nFr Stanley's appointment means no Assistant Priest at Essendon, at least \nfor the time being. Fr Mullally expressed interest in Fr Arthur Pinto's \narrival in October from India. His expression of interest was noted. \n6. FR JOE TIEN \nFr Joseph Tien has been invited to go to Vietnam to restore some \nsemblance of Church law and order. It seems that several months a year \nis the initial request. Sympathy for the request was expressed. The \nArchbishop asked from Fr Tien some positive plan. To date it has not \narrived. \nEDA.0021.0001.0081\nCTJH.221.06061.0017\n7. FR JOHN VAN SUYLEN \nFr Van Suylen has been reconciled to his Archbishop, and a suitable \nfinancial arrangement is in the process of being put together to provide \nsome relief in Fr Van Suylen's circumstances. The movement for \nreconciliation is joined and becomes effective upon an acceptable \nconclusion to such arrangement. He will then commence his sabbatical. \nCausa flnita est, Deo volente. \n8. WEST MELBOURNE \nComplaints have surfaced concerning the efforts by the very new parish \npriest to invigorate the financial affairs of the parish. \n9. CONFIDENTIALITY/CONSULTATION \nFr Joe McMahon reported somewhat on the progress over the \nConfidentiality/Consultation issue. Fr Mason will eventually emerge, and \nthe Archbishop reminded Fr McMahon of a suitable honorarium to Fr \nMason for his efforts. \n10. HOSPITAL CHAPLAINCY, PASTORAL CARE, CHAPLAINCY SERVICES \nHospital chaplaincy was put on agenda to keep it alive. \n11. FR BARRY ROBINSON \nThe Archbishop reported that Fr Cosgriff has flown to Canada to accept a \nreport. \n12. FR ROBERT NINK \nThe Archbishop saw Fr Nink recently and forbad him to return to his parish, \nbut rather to seek help. \n13. FR TERRY BERGIN \nReport on his progress. \n14. FR KEVIN EATON \nA report was given on his efforts to change things somewhat in his parish. \nAfter mention that he might be a saint by one perceptive board member, it \nwas suggested that the parish's affairs be monitored and serious complairlS be \nworked through with him. \n15. FR GERRY FITZPATRICK \nReport. \n16. FR PHILIP CASEY \nFr P Casey has been installed in Southern Cross Homes, Macleod. \n17. FR MAURICE AHERN \nReport. \nEDA.0021.0001.0082\nCTJH.221.06061.0018\n18. RELATIONSHIPS OF PAB WITH: \na) PASTORAL LEADERSHIP BOARD \nThe Archbishop read from minutes of 15/3/95 meeting of the Pastoral \nLeadership Board where the PLB expressed a desire for close association with \nthe PAB. The hope was expressed that with two members of the PLB \nmembers of the PAB, sufficient liaison was established. The need for greater \ncollaboration was generally expressed. \nb) SENATE OF PRIESTS \nThe Archbishop indicated that a motion had been received concerning \nmembership of the PAB. General discussion followed. It was pointed out that \nmany of the PAB are ex-officio members. The Archbishop expressed the value \nhe found in having tried and trusted members. \n19. SIX YEAR APPOINTMENTS \nThe Archbishop informed the Board that four parish priests sought renewal of \ntheir appointments • Fr Jim Staunton, April; Fr John Cunningham, November; \nFr Graham Redfern, January; Fr Ross McKenney, May. \n20. ANTHONY SHALLUE \nReport. \n21. FR ARTHUR PINTO \nFr. Pinto sought leave to come in October, with his own Archbishop's blessing. \nThe Board agreed. \n22. FR BRIAN BAINBRIDGE \nReport on his wish to seek an appointment to the parish of St Albans, with the \napproval of the parish priest. The Archbishop has proposed that he be \nappointed assistant priest. Details of his remuneration and work are to be \nworked out in due course. \n23. FR DAVID DANIEL \nOn sick leave. The Archbishop notified the Board that Fr Beasley was seeking \nlight on the subject of remuneration for Fr Daniel. The Board was unable to \noblige. \n24. PARK ORCHARDS/WARRANDYTE \nBishop Deakin reported that to date there was nothing to report. \n25. FR MICHAEL KALKA \nFr Michael Kalka seeks to be bi-ritual. He seems to have an open misere in \nthe matter. \n26. ADVICE \nFr Ryan's recent letter about a course in Boston was discussed at length. The \nArchbishop expressed a strong wish that Fr Joe McMahon should go, and \nBishop Connors expressed a readiness to go. There was general agreement. \n27. FR EDWARD BURNS \nHis present condition and attending problems were discussed. Bishops \nConnors and Deakin would discuss the matter and hopefully arrive at a \ncommon plan of action, following discussion by Bishop Connors with a \nparishioner. ",
+    "text_excerpt": "EDA.0021.0001.0080\nCTJH.221.06061.0016\nMINUfES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL \nADVISORY BOARD HELD IN THE BOARDROOM ON TUESDAY, \n12APRIL,1995 AT 2.00PM. \nPRESENT: Most Rev. T.F. Little, D.D., K.B.E. (Chairman) \nMost Rev. P. Connors, D.D. \nMost Rev. H. Deakin, D.D. \nMost Rev. G. Pell, D.D. \nRev. Mons. J. Murray, E.V. \nRev. J. Mullally, P.P. \nRev. J. McMahon, P.P. \nRev. P. Rogers \nAPOLOGIES: Most Rev. J. O'Connell, D.D. \nRev. Mons. G. Cudmore, V.G. \nRev. Fr. B. Cosgriff \n2. Minutes of the meeting held on 7 March, 1995 were read and confirmed. \nCARRIED \n3. ARCHBISHOP'S OFFICE \nFr. Smith has relinquished his position as secretary. The Archbishop \ninformed the Board that Fr. Denis Stanley has accepted appointment as \nprivate secretary to the Archbishop for a period of three years, when \nthere will be a review. He will commence duties on Tuesday, 9 May. \n4. MENTONE \nThe Board noted with sadness the death of Fr M Leach. Meantime, Fr \nMurphy, the local Dean, has accepted appointment as Director of the \nnational migration and refugees office in Canberra for a period of three \nyears, after which there shall be a review. His time commences July 1, \n1995. His salary will be on a par with his remuneration in the \nArchdiocese. Meantime, Bishop Pell will cogitate on a suitable \nreplacement. \n5. ESSENDON \nFr Stanley's appointment means no Assistant Priest at Essendon, at least \nfor the time being. Fr Mullally expressed interest in Fr Arthur Pinto's \narrival in October from India. His expression of interest was noted. \n6. FR JOE TIEN \nFr Joseph Tien has been invited to go to Vietnam to restore some \nsemblance of Church law and order. It seems that several months a year \nis the initial request. Sympathy for the request was expressed. The \nArchbishop asked from Fr Tien some positive plan. To date it has not \narrived. \nEDA.0021.0001.0081\nCTJH.221.06061.0017\n7. FR JOHN VAN SUYLEN \nFr Van Suylen has been reconciled to his Archbishop, and a suitable \nfinancial arrangement is in the process of being put together to provide \nsome relief in Fr Van Suylen's circumstances. The movement for \nreconciliation is joined and becomes effective upon an acceptable \nconclusion to such arrangement. He will then commence his sabbatical. \nCausa flnita est, Deo volente. \n8. WEST MELBOURNE \nComplaints have surfaced concerning the efforts by the very new parish \npriest to invigorate the financial affairs of the parish. \n9. CONFIDENTIALITY/CONSULTATION \nFr Joe McMahon reported somewhat on the progress over the \nConfidentiality/Consultation issue. Fr Mason will eventually emerge, and \nthe Archbishop reminded Fr McMahon of a suitable honorarium to Fr \nMason for his efforts. \n10. HOSPITAL CHAPLAINCY, PASTORAL CARE, CHAPLAINCY SERVICES \nHospital chaplaincy was put on agenda to keep it alive. \n11. FR BARRY ROBINSON \nThe Archbishop reported that Fr Cosgriff has flown to Canada to accept a \nreport. \n12. FR ROBERT NINK \nThe Archbishop saw Fr Nink recently and forbad him to return to his parish, \nbut rather to seek help. \n13. FR TERRY BERGIN \nReport on his progress. \n14. FR KEVIN EATON \nA report was given on his efforts to change things somewhat in his parish. \nAfter mention that he might be a saint by one perceptive board member, it \nwas suggested that the parish's affairs be monitored and serious complairlS be \nworked through with him. \n15. FR GERRY FITZPATRICK \nReport. \n16. FR PHILIP CASEY \nFr P Casey has been installed in Southern Cross Homes, Macleod. \n17. FR MAURICE AHERN \nReport. \nEDA.0021.0001.0082\nCTJH.221.06061.0018\n18. RELATIONSHIPS OF PAB WITH: \na) PASTORAL LEADERSHIP BOARD \nThe Archbishop read from minutes of 15/3/95 meeting of the Pastoral \nLeadership Board where the PLB expressed a desire for close association with \nthe PAB. The hope was expressed that with two members of the PLB \nmembers of the PAB, sufficient liaison was established. The need for greater \ncollaboration was generally expressed. \nb) SENATE OF PRIESTS \nThe Archbishop indicated that a motion had been received concerning \nmembership of the PAB. General discussion followed. It was pointed out that \nmany of the PAB are ex-officio members. The Archbishop expressed the value \nhe found in having tried and trusted members. \n19. SIX YEAR APPOINTMENTS \nThe Archbishop informed the Board that four parish priests sought renewal of \ntheir appointments • Fr Jim Staunton, April; Fr John Cunningham, November; \nFr Graham Redfern, January; Fr Ross McKenney, May. \n20. ANTHONY SHALLUE \nReport. \n21. FR ARTHUR PINTO \nFr. Pinto sought leave to come in October, with his own Archbishop's blessing. \nThe Board agreed. \n22. FR BRIAN BAINBRIDGE \nReport on his wish to seek an appointment to the parish of St Albans, with the \napproval of the parish priest. The Archbishop has proposed that he be \nappointed assistant priest. Details of his remuneration and work are to be \nworked out in due course. \n23. FR DAVID DANIEL \nOn sick leave. The Archbishop notified the Board that Fr Beasley was seeking \nlight on the subject of remuneration for Fr Daniel. The Board was unable to \noblige. \n24. PARK ORCHARDS/WARRANDYTE \nBishop Deakin reported that to date there was nothing to report. \n25. FR MICHAEL KALKA \nFr Michael Kalka seeks to be bi-ritual. He seems to have an open misere in \nthe matter. \n26. ADVICE \nFr Ryan's recent letter about a course in Boston was discussed at length. The \nArchbishop expressed a strong wish that Fr Joe McMahon should go, and \nBishop Connors expressed a readiness to go. There was general agreement. \n27. FR EDWARD BURNS \nHis present condition and attending problems were discussed. Bishops \nConnors and Deakin would discuss the matter and hopefully arrive at a \ncommon plan of action, following discussion by Bishop Connors with a \nparishioner. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06061.0016",
+        "CTJH.221.06061.0017",
+        "CTJH.221.06061.0018"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06061.0016",
+        "CTJH.221.06061.0017",
+        "CTJH.221.06061.0018"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "July 1, 1995",
+        "15/3/95"
+      ],
+      "bates_or_control": [
+        "refugees"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Report"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<5870B7F1F3ED6B4EA1C023B8D9B7F67F><A027AFFF3ACA464E868867F4F570BA6C>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "EDA.0021.0001.0080 CTJH.221.06061.0016"
+    ]
+  },
+  "analysis_fingerprint": "39abc149e4dbbbf37c5f743b4e8e123e08ca82a84eeb076f6c7f4aff069fd17a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e8\\e883ffe2784dde31a6094027be586cff8391163aa061cd5c9f8f209208ddb89d.v001.json"
+}

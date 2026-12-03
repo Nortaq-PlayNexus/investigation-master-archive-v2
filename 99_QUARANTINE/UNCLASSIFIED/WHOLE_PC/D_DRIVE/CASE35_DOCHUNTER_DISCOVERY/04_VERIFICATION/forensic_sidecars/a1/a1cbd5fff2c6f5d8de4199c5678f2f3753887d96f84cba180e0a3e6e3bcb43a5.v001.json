@@ -1,0 +1,318 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796164844.3948798,
+  "sha256": "a1cbd5fff2c6f5d8de4199c5678f2f3753887d96f84cba180e0a3e6e3bcb43a5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3037.004.0070_R.pdf",
+    "name": "VPOL.3037.004.0070_R.pdf",
+    "size": 1807784,
+    "mtime": 1795426083.728148,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0070_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3037.004.0070_R.pdf",
+      "retrieved_at": "2026-12-01T22:40:43Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0070_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VPOL.3037.004.0070_R",
+      "VPOL.3037.004.0071_R",
+      "VPOL.3037.004.0072_R",
+      "VPOL.3037.004.0073_R",
+      "VPOL.3037.004.0074_R",
+      "VPOL.3037.004.0075_R",
+      "VPOL.3037.004.0076_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0070_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3037.004.0070_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1807784,
+    "encrypted": false,
+    "page_count": 7,
+    "pages_examined": 7,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "db89e0db9fca8044b61d2c275763c420",
+        "truncated": false
+      },
+      ">'\u0006¤©øòO…Ïﬂ\u0012- \u000bw"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184358+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184358+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:58",
+      "xmp_modify_date": "2015-11-11T07:43:58",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:58",
+      "xmpmm_document_id": "uuid:b9bbf178-fc1b-411a-ab85-ee72d84a2c93",
+      "xmpmm_instance_id": "uuid:191ebc37-46b0-47da-8a9e-0b9e13fa804f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 7,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2463,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3207,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 270,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 608.2,
+            "width": 867.92,
+            "height": 621.2
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 3307,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 3672,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2293,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 3375,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1977,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8a540c5da9452dc0726a8295066ec4360478643658701bbbf68e5e2d3bfccfc8",
+    "text_chars": 20300,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a1\\a1cbd5fff2c6f5d8de4199c5678f2f3753887d96f84cba180e0a3e6e3bcb43a5.v001.txt",
+    "text": "I JR.. 'LJ£'1AIL.tn.JC-.. 2AC.K.{.,R-0UA.JD g; UcSWtL \n/VI. a or:-6,~ARbotJ. ftLf: (\\_)_ o.[j uuf. \ni\"o 11 i...,..IM \nC:ufZ1HC.fl \nINFORMATION RE \nSUBJECT: Priest SEARSON \nSOURCE: anon \nRECEIVED BY: Sgt Carroll \nDATE RECEIVED: 30.11.90 \nREFERENCE NO: 018590 \nSTATES: Anon letter received containing the following: \nWell nothing has eventuated from the previous letter about the \nPriest Searson from Doveton who is molesting the children in the confessional \namong other things. \nWould seem that you would sooner sweep it under the carpet \nirrespective of what happens to the children now or in the future. \nWell perhaps it may be better to wait until something more drastic \nhappens. \nWonder why you haven't made some form of enquiry like trying to \nlocate the Principal ( Sleeman ) who tried and had a break down as a result, \nbelieve he is in Gippsland somewhere and still on work care and attending \n\"shrinks\". The Priest must have you all bluffed or is it that you don't want \nto bring the Church down. \nIt is the action of an individual, not the Church. \nWill you wait and dismiss the claim as false this timeor put it \naside until some parent goes along and shoots the bastard. \nMake some enquiries you fools, ask a few questions of the teachers \nwhy Sleeman left. ask Sleeman himself, speak to some parents about the \nmatter. There is more than what you may think. \nThis letter was origninally sent to the Truth Newspaper . \n13.12.90 UPDATE \nstated such: \nObtained first letter from S/C RYNHART. First letter \nAround two years ago a school at Doveton wasthe subject of many media \nreporters trying to find out the problem that existed in this Catholic School, \nbut it was surpressed to save the image of the Catholic Organisation. \nThe problem that existed was the missappropriation of funds by the \nPriest and the molesting of children by the Priest. The parents put their \nfaith in the Principal of the school who eventualy went to th Bishop and \nconveyed to him what was happening and was told to return and resolve the \nmatter himself. \nThe principal (Mr Sleeman) suffered a nervous breakdown and attended \napparently many (shrinks) Doctors but his complaints fell on deaf ears and \ntoday the problem still exists of Father Searson still taking the children to \nthe Confessional sitting them on his lap (Boys & Girls aJike) and pJaying \nwith their private parts to say the least. God only knows what else he may \nbe doing to them. \nVPOL.3037.004.0070_R\nApparently nothing has been done about this Priest who has since that \ntime built another church in recognition to himself. \nHe was apparently at Sunbury prior to coming to Doveton and they were \never so glad to get rid of him. \nHe is said to be ex Army somehow and still has in his possession an \nArmy Revolver which he quite often brandishes. \nThe parents of the victims put their faith in the Principal, but since \nhe was unable to do anything and broke down as a result of the whole sordid \ndeal, other teachers are more afraid that he was and are prepared to let \n\"sleeping dogs lie\" or turn a blind eye to the matter. After all who could \nbelieve, the Priest or someone who is trying to cause trouble for him. \nThe Priest is a liar and very cunning man who suceeded in the removal \nof someone who was a threat to him, but should you be successful in locating \nthe Principal, he may now have a change of heart. \nIt is never-the-less shameful that a man (correction) an animalcan \ntake advantage of the garment he wears to take out his sordid sex acts on \nchildren and get away with it since this event. What harm is he doing to \nthe children, how will it affect their lives in the future. PLEASE FOR GOD'S \nSAKE DO SOMETHING ABOUT THIS MATTER. \nThis letter was sent to HSV 7 (attention Pamela Graeme) \nContacted the Principal of the school, Mr. Graeme SLEEMAN, who is now \nliving in Longford at the Longford General Store, RMB 6016 South Gippsland \nHighway, Longford. Phone (051) 497 320. Sleeman confirmrd a lot of the \ninformation in the letter, stating the school that he used to teach in was The \nHoly Family Catholic Church and School, Power Road, DOVETON. Phone: \nand that he had to resign from his position as the school principal because \nhe had a nervous breakdown. This breakdown was due to the investigation that \nhe undertook about SEARSON. \nSleeman also stated that SEARSON was also a Minister of Religion at Our \nLady of Mt. Carmel, in Sunbury (Next door tto the Sunbury Police Station). \nSEARSON left this school to go to Doveton over the same type ~f allegations \nthat have been made against him at his current school. Supposedly, a nun at \nOur Lady of Mt. Carmel took up the investigation over these allegations and \nended up wiht the same result as SLEEMAN, a nervous breakdown. The nuns name \nis Sister Mary GAVIGAN (or similar). Sleeman suggested that we do not talk \nto any other person regarding the case till we talk to him, as he has a file \nabout the whole situation that he believes will be of great assistance to us. \nApparently this whole episode has ruined SLEEMANS life, he had a nervous \nbreakdown, and was forced to leave his job, had reporters from Hinch chasing \nhim for his story, and eventually had to leave Melbourne. He states that \non whats left of his file, he should have names of victims, parents of the \nvictims, and teachers at the school who knew what SEARSON was up to. Have \norganised to attend at his home address in Longford with S/C RYNHART to obtain \nas muchinformation as possible about the whole sorry affair. \nAlso attempted to contact any Member at Sunbury Police Station who was \nworking during the affair in about 1984 -85. \nVPOL.3037.004.0071_R\nSuspects Details: \nNAME: Peter Lloyd Anthony SEARSON \nADDR: Doveton REDACTED \nDOB 04.04.23 \nIBR ; l;Jij1f4.tilas \n(Priors attached) \nELECT: Employed as Minister of Religion at \n30.03 .84. DOB: 04.04.23 \nG&F : To be done \nTELE: To be done \nREDACTED since \n14 .12. 90 UPDATE Attended at Sleemans home address in Longford with S/C \nRYNHART and spoke in lenght to Sleeman about what he knew of the priest. \nSLEEMAN originally went to the Holy Family Catholic Church in the early \n1980's. At this time the school was in rack and ruin, with vandalism \ncosting $20,000 dollars a year, truancy running at 75%, however after 1 year \nSLEEMAN had turned this around to vandalism costing $5.00 a year, and truancy \nalmost non existant. Although he stated that some of his methods were not \n'by the book' . the Catholic Education Organization (CEO) were i mpressed with \nhis work as was the families of all of the children who attended at the \nschool. \nAfter Sleeman had spent a year at the school and all was running well, \nhe was informed that a priest by the name of Father Peter Lloyd SEARSON was \ncoming to replace the outgoing parish priest. Sleeman was informed by many \npeople, other preists included, that he should be very carefull with searson \nbecause he had caused a lot of trouble at the previous parish that he was at, \nOur lady of St. Carmel in Sunbury, and was the cause of one of the nuns at \nthis establishments nervous breakdown. It is said that the same allegation \ncame forward about SEARSON in Sunbury as they did in Doveton; and the nur. \ntried to solve the problem and convince people of his acts, however she went \ndown instead of him. As Sleeman s t ated to me, he di d not hear one good word \nabout SEARSON before he came to Doveton . \nWhen SEARSO N arrived at Dove ton , the school was apparently being run \nvery well (as stated before} with the familys and students taking a lot of \npride in their school. It was used by all during the day, and sometimes in \nthe evening, (365 days a year} and could be classed as a 24 hour school. \nApparently SEARSON did not like this idea and almost immediately on his \narrival he erected an 8 ft fence right around the perimeter of the school. \nAlmost as soon as this was done the school started to experience burglaries , \nvandalism and the like. He also started to rub both students, teachers, and \nparents up the wrong way, supposedly treating his Blue Heeler dog 'REX ' better \nthan he treated any persons at the school. \nWithin a short time rumors staretd to fly within the school about \nSEARSON touching up children, taking money from the school funds, and \nbasically ruining all the good work that Sleeman and his colleagues had done . \nThe school started going downhill very quickly because of his interference in \nthe running of the school, in both the financial and the academic way. There \nhave also been allegations from various members within the school of pilfering \nmoney from the school coffers. An example of this is that the priest SEARSON \nhas just built a church that no one in the parish wanted, nor did they think \nthey could afford, and as word has it SEARSON had to provide $500,000 in cash \nup front before building could commence. \nEven though a ll of this was going on, there was nothing the members from \nVPOL.3037.004.0072_R\nEven though all of this was going on, there was nothing the members from \nthe school(i.e. principal, accountant etc) could do. \nThe Catholic church system is run in the way that SEARSON is appointed \nas the Parish Manager, and in this position he has the sole right to hire and \nfire, thus his hold over the teachers, and the hierachy in town are powerless \nto do anything about his action unless they are proved to be Moraal or \nfinancially outragous, and as it is known in the Catholic church system, this \nnever really happens (or so they chose to believe). \nPeter WILLIAMS, the Parish Accountant, Does not even have full access \nto all of the Parish Books, he only sees the ones that SEARSON wants him to \nsee. \nOn the subject of sexual assaults, I have spoken to Senior Sergeant \nStephen VAUGHAN, and he has provided me with scant details of a couple of \nincidents that have happened over the past couple of years. \nThe first incident involved a young girl called Julie STEWART and \nsupposedly happened about 2 years ago. STEWART was taken into the confessional \nbox by SEARSON and came out shortly after in hysterics. She was spoken to \nby a teacher called Shirley BARRETT and apparently allegations of indecent \nassault were detailed to her by the child. The exact details of this \ncomplaint are not known just yet, however the mothers details are to be \nobtained for me by Senior Sergeant VAUGHAN. The chi lds mother was then \ninformed of these allegations who subsequently went to the principal. \nSLEEMAN informed Mrs. STEWART to write a letter of complaint to Arch Bishop \nFrank LITTLE, detailing her complaint, and if possible to go in and see him \nabout the same, as there was nothing he could do about it. \nMrs. STEWART, in company of two other parents, Mrs. \nof Doveton, Phone :l;Jij1f4i1I, and Mrs !;Jij1f.rDI attend fed at \nthe Arch Diasis Office in East Melbourne and apparently saw a manilla folder \nfull of complaint letters on the Arch Bishops office about SEARSON. The Arch \nBishop told the parents that he would speak to SEARSON abnout the complaints \nabout him which he did. \nREDACTED \nSEARSON was then summonsed to speak to the Arch Bishop who gave him a \nrap over the knuckles and told him that he was not allowed to sit young \nchildren on his knee in the confessional box. Other than this, there seems \nto be no other form of restrictions placed on SEARSON by the heirarchy in the \nCatholic Church. As it seems from this they seem to want to sweep it under \nthe carpet and pretend it doesnt exist. \nAnother incident that involved the priest was one with two young boys \nwho cleaned the school after hours. The boys, l;Jij1f4ffl• exact names not \nknown, were cleaning the school one night when they were confronted by SEARSON \nwho was brandishing a revolver. SEARSON stated to the boys that he thought \nthat they were intruders in the school and he apologized to them for acting \nin such a way. Word has it that SEARSON knew that it was the boys that were \nin the school that evening, but because he had an intense dislike for the boys \nand their mother, he was trying to scare them out of their job so that he \ncould employ who he wanted. Dandenong Police were informed of this instance \nand in due course executed a warrant on the premises trying to locate the \nfirearm. They never did. SEARSON does not have a shooters licence and by \nconfronting the boys, succeedesd in doing what he had hoped. Very shortly \nafter, both boys quit their jobs at the school. S/Sgt. VAUGHAN has not heard \nany more about the firearm or any sightings of it in the last year, however \nhe believes that it does exist and will be sighted again. \nVPOL.3037.004.0073_R\nS/Sgt. VAUGHAN knows that ther was an allegation of sexual assault \nagainst SEARSON only a short time ago but does not know the full details of \nit. He will speak to his wife about it andd try to get more info for me on \n18th December when I hope to be able to speak to him at length about it. \nCONTACTS: \nDoveton \nSenior Sergeant Stephen VAUGHAN \nC/O TAS 380 7330 \n(Former President of Parents & Friends Assoc.) \nWife still heavily envolved in the school \nHelen & Julie (DOB:03.09.75) STEWART \nREDACTED Dandenong \n791 1640 \nDaughter Julie was a victim of SEARSON \nShirley BARRETT \nC/0 Holy Family Catholic Church \n792 4317 \nSaw STEWART child after Sexual assault. \nMrs REDACTED \nAdd. and phone not known at this stage. \nMother of children who were confronted by SEARSON when he \nproduced the firearm. \nMarie BRASHER \n4 Montgomery Avenue, Mt. Waverley \n(H) 233 2675 (W)791 1853 \nteacher at school at time of alledged offences. \nFirst person to speak to STEWART after offence \nApparently leaving for Canberra ot the end of 1990. \nWill attempt to see S/Sgt VAUGHAN on 18th Dec. \n19 .12. 90 UPDATE \nContacted Fraud Squad to explain the situation regarding what is \nhappening to the money in the parish and to ask advice. Spoke to Laurel \nTAYLOR who stated that if more information came to hand about the \nmismanagement of funds etc. from the school coffers, and a complaint was laid \nby someone in a position of authority (ie Parish accountant, principal) they \nwould probably be able to help us out. \nThey have two investigative accountants in the squad, Dave MORRISON 865 \n2593, and Mark SPITTLE 265 2597, who would be able to help us. Will obtain \nmore info and ring Laurel for more advice. Also stated to find if the \nschools accounts are on computer, re: 'dumping' information. \nAttended and spoke to Vice principal Shirley BARRETT who told me a lot \nabout SEARSONS activities in and about the school. \nApparently BARRETT knew SEARSON from Sunbury, so she knew of his \nexploits in that area. BARRETT stated that she personally had heard all of \nthe innuendo floating about the school about his liking for young boys and \ngirls , but could provide no concrete facts or victims about the same. \nHowever she pointed at several facts that lead her to believe her instincts. \nVPOL.3037.004.0074_R\nApproximately 4 - 6 years ago BARRETT found two young girls walking out \nof the school church. When she approached the girls and asked them what \nthey had been doing, they stated that they had been doing hand stands in the \nchurch because Father had asked them to show him how they do them. This has \nsupposedly happened on a few occasions, and now the teachers have told the \nchildren never to go and see father by themselves, but to go in groups of two \nor more. \nBARRETT also knew of an incident with a young girl called Julie STEWART \nbut did not know the exact details, nor had she spoken to the young girl about \nthe incident, but because STEWART was taken out of the school by her mother \nshortly after the incident, she assumed that something sexual had happened to \nthe girl. \nThe incident went as such. \nJulie STEWART was in Grade 5 at the time and one class of theirs was to \ngo to the church and have reconcilliation. Julie was called in to the \nconfessional by Father SEARSON who sat her on his knee. She made her hold \nhis hand and eventually exposed his penis and made her play with it. Shortly \nafter this, Julie ran out of the confessional in hysterics. She apparently \nran out to a teacher called Marie BRASHER and told her the story. At this \nstage I have not been in contact with either the victim or BRASHER, but was \ntold of this story bv IRT\\/ I Julie STEWARTS best friend. \nI attended at IBTV I home and she told me what STEWART had told her \nand also stated that all of the children had to sit on fathers lap during \nreconcilliation and hold his hand . She also told me that father asked her \nif she loved him. \nAfter this incident (mid 1986?) father was spoken to by Arch Bishop \nFrank LITTLE who told him that he was not to have reconcilliation with the \nchildren on their own but was to conduct it as a group. Apparently he abided \nby this rule for a short time but is now taking reconcilliation on his own \nand sitting the children on his knee again. \nBARRETT deailed many other events that have taken place at the school, \nhowever none have disclosed any offences of a sexual nature on the children, \nbut more his ability to manipulate the parish funds, children, their parents, \nand teachers alike. \nThere have been incidents where SEARSON has struck a child over the head \nwith a clip board, where he has physically assaulted (by pushing etc) a mother \nfor not paying her school fees and many others. \nWord has it that when the Doveton Post Office was being renovated, \nSEARSON rented one of the school portables to Post Office. Although it is \nknown that money was recieved from the Post Office, BARRETT has stated that \nnoboby in the school has ever sighted receipts, let alone the money. No one \nseems to know what has happened to it. \nAnother incident of intrest is when SEARSON took 4 Grade 6 boys into the \nchurch where there was a dead body. In the catholic Church, during a funeral \nand with the families permission, the body can be viewed. This body was \nunder a cloth, and after standing the boys aroud the table pulled the cloth \nfrom the face and told the boys, \"Thats what your going to look like when your \ndead\". After this incident, two of the boys were very distressed, having \nnightmares etc for some time. Although this is not a criminal offence, it \nshould enlarge the picture of what SEARSON is like. \nVPOL.3037.004.0075_R\nBARRETT gave me a few more contacts to speak to in relation to the \nmatters. \nMeg GREEN. Social worker at the school at the time of the STEWART \nincident. Now works at the ANZ Bank somewhere \nRaymer WARD. Social worker at Doveton Primary School . \nNorm LAWLER. Regional Consultant \nContact Phone Numbers for all these to be obtained by BARRETT . \nAlso stated that Dot LANE, School Secretary, has a great deal of \nknowledge of what money has gone missing and will talk to Police about it . \nAddress~. • I• I Endeavor Hills. \nPhone: • 1 • 1 \nI \n24.12.90 UPDATE Spoke with Det. S/ Sgt Ian CAMERON of EDG C.I.B who stated \nthat SEARSON supposedly handed an ex army revolver in to Doveton Police about \n8 months ago. Will check this up to confirm it. \nAlso spoke with Robin MULLINDER (756 6696) who wa s the C.P.S officer for \nthe area about 3 years ago (now out of the job). Stated that there should \nbe a lot of children who have been molested in the same way th~t STEWART has \nbeen molested, however she said that there may be trouble in ge tting more than \n1 complaint because SEARSON picks onl;Jij114!Jl4children who are not very well \noff. Also because the!tlj1f4+J1j1I are so head strong on their religion, they \nare to scared to make a complaint about him because they believe that he will \nkick them out of the school and the parish should they complain about him. \nAlso spoke to Meg GREEN(w:658 1143), social worker for the area about \nthe time that MULLINDER was around, and she stated the same that MULLINDER \ndid. Mainly that there were large amounts of children that made it known \nthat they were molested, but would not make a formal complaint about it. \nBoth MULLINDER and GREEN stated that they would get their heads together \nand attempt to obtain same names of children that have been touched up by \nSEARSON and would get back to me on the same. One name they gave me was a \nyoung girl by the name of Will attempt to check this out. REDACTED \nVPOL.3037.004.0076_R",
+    "text_excerpt": "I JR.. 'LJ£'1AIL.tn.JC-.. 2AC.K.{.,R-0UA.JD g; UcSWtL \n/VI. a or:-6,~ARbotJ. ftLf: (\\_)_ o.[j uuf. \ni\"o 11 i...,..IM \nC:ufZ1HC.fl \nINFORMATION RE \nSUBJECT: Priest SEARSON \nSOURCE: anon \nRECEIVED BY: Sgt Carroll \nDATE RECEIVED: 30.11.90 \nREFERENCE NO: 018590 \nSTATES: Anon letter received containing the following: \nWell nothing has eventuated from the previous letter about the \nPriest Searson from Doveton who is molesting the children in the confessional \namong other things. \nWould seem that you would sooner sweep it under the carpet \nirrespective of what happens to the children now or in the future. \nWell perhaps it may be better to wait until something more drastic \nhappens. \nWonder why you haven't made some form of enquiry like trying to \nlocate the Principal ( Sleeman ) who tried and had a break down as a result, \nbelieve he is in Gippsland somewhere and still on work care and attending \n\"shrinks\". The Priest must have you all bluffed or is it that you don't want \nto bring the Church down. \nIt is the action of an individual, not the Church. \nWill you wait and dismiss the claim as false this timeor put it \naside until some parent goes along and shoots the bastard. \nMake some enquiries you fools, ask a few questions of the teachers \nwhy Sleeman left. ask Sleeman himself, speak to some parents about the \nmatter. There is more than what you may think. \nThis letter was origninally sent to the Truth Newspaper . \n13.12.90 UPDATE \nstated such: \nObtained first letter from S/C RYNHART. First letter \nAround two years ago a school at Doveton wasthe subject of many media \nreporters trying to find out the problem that existed in this Catholic School, \nbut it was surpressed to save the image of the Catholic Organisation. \nThe problem that existed was the missappropriation of funds by the \nPriest and the molesting of children by the Priest. The parents put their \nfaith in the Principal of the school who eventualy went to th Bishop and \nconveyed to him what was happening and was told to return and resolve the \nmatter himself. \nThe principal (Mr Sleeman) suffered a nervous breakdown and attended \napparently many (shrinks) Doctors but his complaints fell on deaf ears and \ntoday the problem still exists of Father Searson still taking the children to \nthe Confessional sitting them on his lap (Boys & Girls aJike) and pJaying \nwith their private parts to say the least. God only knows what else he may \nbe doing to them. \nVPOL.3037.004.0070_R\nApparently nothing has been done about this Priest who has since that \ntime built another church in recognition to himself. \nHe was apparently at Sunbury prior to coming to Doveton and they were \never so glad to get rid of him. \nHe is said to be ex Army somehow and still has in his possession an \nArmy Revolver which he quite often brandishes. \nThe parents of the victims put their faith in the Principal, but since \nhe was unable to do anything and broke down as a result of the whole sordid \ndeal, other teachers are more afraid that he was and are prepared to let \n\"sleeping dogs lie\" or turn a blind eye to the matter. After all who could \nbelieve, the Priest or someone who is trying to cause trouble for him. \nThe Priest is a liar and very cunning man who suceeded in the removal \nof someone who was a threat to him, but should you be successful in locating \nthe Principal, he may now have a change of heart. \nIt is never-the-less shameful that a man (correction) an animalcan \ntake advantage of the garment he wears to take out his sordid sex acts on \nchildren and get away with it since this event. What harm is he doing to \nthe children, how will it affect their lives in the future. PLEASE FOR GOD'S \nSAKE DO SOMETHING ABOUT THIS MATTER. \nThis letter was sent to HSV 7 (attention Pamela Graeme) \nContacted the Principal of the school, Mr. Graeme SLEEMAN, who is now \nliving in Longford at the Longford General Store, RMB 6016 South Gippsland \nHighway, Longford. Phone (051) 497 320. Sleeman confirmrd a lot of the \ninformation in the letter, stating the school that he used to teach in was The \nHoly Family Catholic Church and School, Power Road, DOVETON. Phone: \nand that he had to resign from his position as the school principal because \nhe had a nervous breakdown. This breakdown was due to the investigation that \nhe undertook about SEARSON. \nSleeman also stated that SEARSON was also a Minister of Religion at Our \nLady of Mt. Carmel, in Sunbury (Next door tto the Sunbury Police Station). \nSEARSON left this school to go to Doveton over the same type ~f allegations \nthat have been made against him at his current school. Supposedly, a nun at \nOur Lady of Mt. Carmel took up the investigation over these allegations and \nended up wiht the same result as SLEEMAN, a nervous breakdown. The nuns name \nis Sister Mary GAVIGAN (or similar). Sleeman suggested that we do not talk \nto any other person regarding the case till we talk to him, as he has a file \nabout the whole situation that he believes will be of great assistance to us. \nApparently this whole episode has ruined SLEEMANS life, he had a nervous \nbreakdown, and was forced to leave his job, had reporters from Hinch chasing \nhim for his story, and eventually had to leave Melbourne. He states that \non whats left of his file, he should have names of victims, parents of the \nvictims, and teachers at the school who knew what SEARSON was up to. Have \norganised to attend at his home address in Longford with S/C RYNHART to obtain \nas muchinformation as possible about the whole sorry affair. \nAlso attempted to contact any Member at Sunbury Police Station who was \nworking during the affair in about 1984 -85. \nVPOL.3037.004.0071_R\nSuspects Details: \nNAME: Peter Lloyd Anthony SEARSON \nADDR: Doveton REDACTED \nDOB 04.04.23 \nIBR ; l;Jij1f4.tilas \n(Priors attached) \nELECT: Employed as Minister of Religion at \n30.03 .84. DOB: 04.04.23 \nG&F : To be done \nTELE: To be done \nREDACTED since \n14 .12. 90 UPDATE Attended at Sleemans home address in Longford with S/C \nRYNHART and spoke in lenght to Sleeman about what he knew of the priest. \nSLEEMAN originally went to the Holy Family Catholic Church in the early \n1980's. At this time the school was in rack and ruin, with vandalism \ncosting $20,000 dollars a year, truancy running at 75%, however after 1 year \nSLEEMAN had turned this around to vandalism costing $5.00 a year, and truancy \nalmost non existant. Although he stated that some of his methods were not \n'by the book' . the Catholic Education Organization (CEO) were i mpressed with \nhis work as was the families of all of the children who attended at the \nschool. \nAfter Sleeman had spent a year at the school and all was running well, \nhe was informed that a priest by the name of Father Peter Lloyd SEARSON was \ncoming to replace the outgoing parish priest. Sleeman was informed by many \npeople, other preists included, that he should be very carefull with searson \nbecause he had caused a lot of trouble at the previous parish that he was at, \nOur lady of St. Carmel in Sunbury, and was the cause of one of the nuns at \nthis establishments nervous breakdown. It is said that the same allegation \ncame forward about SEARSON in Sunbury as they did in Doveton; and the nur. \ntried to solve the problem and convince people of his acts, however she went \ndown instead of him. As Sleeman s t ated to me, he di d not hear one good word \nabout SEARSON before he came to Doveton . \nWhen SEARSO N arrived at Dove ton , the school was apparently being run \nvery well (as stated before} with the familys and students taking a lot of \npride in their school. It was used by all during the day, and sometimes in \nthe evening, (365 days a year} and could be classed as a 24 hour school. \nApparently SEARSON did not like this idea and almost immediately on his \narrival he erected an 8 ft fence right around the perimeter of the school. \nAlmost as soon as this was done the school started to experience burglaries , \nvandalism and the like. He also started to rub both students, teachers, and \nparents up the wrong way, supposedly treating his Blue Heeler dog 'REX ' better \nthan he treated any persons at the school. \nWithin a short time rumors staretd to fly within the school about \nSEARSON touching up children, taking money from the school funds, and \nbasically ruining all the good work that Sleeman and his colleagues had done . \nThe school started going downhill very quickly because of his interference in \nthe running of the school, in both the financial and the academic way. There \nhave also been allegations from various members within the school of pilfering \nmoney from the school coffers. An example of this is that the priest SEARSON \nhas just built a church that no one in the parish wanted, nor did they think \nthey could afford, and as word has it SEARSON had to provide $500,000 in cash \nup front before building could commence. \nEven though a ll of this was going on, there was nothing the members from \nVPOL.3037.004.0072_R\nEven though all of this was going on, there was nothing the members from \nthe school(i.e. principal, accountant etc) could do. \nThe Catholic church system is run in the way that SEARSON is appointed \nas the Parish Manager, and in this position he has the sole right to hire and \nfire, thus his hold over the teachers, and the hierachy in town are powerless \nto do anything about his action unless they are proved to be Moraal or \nfinancially outragous, and as it is known in the Catholic church system, this \nnever really happens (or so they chose to believe). \nPeter WILLIAMS, the Parish Accountant, Does not even have full access \nto all of the Parish Books, he only sees the ones that SEARSON wants him to \nsee. \nOn the subject of sexual assaults, I have spoken to Senior Sergeant \nStephen VAUGHAN, and he has provided me with scant details of a couple of \nincidents that have happened over the past couple of years. \nThe first incident involved a young girl called Julie STEWART and \nsupposedly happened about 2 years ago. STEWART was taken into the confessional \nbox by SEARSON and came out shortly after in hysterics. She was spoken to \nby a teacher called Shirley BARRETT and apparently allegations of indecent \nassault were detailed to her by the child. The exact details of this \ncomplaint are not known just yet, however the mothers details are to be \nobtained for me by Senior Sergeant VAUGHAN. The chi lds mother was then \ninformed of these allegations who subsequently went to the principal. \nSLEEMAN informed Mrs. STEWART to write a letter of complaint to Arch Bishop \nFrank LITTLE, detailing her complaint, and if possible to go in and see him \nabout the same, as there was nothing he could do about it. \nMrs. STEWART, in company of two other parents, Mrs. \nof Doveton, Phone :l;Jij1f4i1I, and Mrs !;Jij1f.rDI attend fed at \nthe Arch Diasis Office in East Melbourne and apparently saw a manilla folder \nfull of complaint letters on the Arch Bishops office about SEARSON. The Arch \nBishop told the parents that he would speak to SEARSON abnout the complaints \nabout him which he did. \nREDACTED \nSEARSON was then summonsed to speak to the Arch Bishop who gave him a \nrap over the knuckles and told him that he was not allowed to sit young \nchildren on his knee in the confessional box. Other than this, there seems \nto be no other form of restrictions placed on SEARSON by the heirarchy in the \nCatholic Church. As it seems from this they seem to want to sweep it under \nthe carpet and pretend it doesnt exist. \nAnother incident that involved the priest was one with two young boys \nwho cleaned the school after hours. The boys, l;Jij1f4ffl• exact names not \nknown, were cleaning the school one night when they were confronted by SEARSON \nwho was brandishing a revolver. SEARSON stated to the boys that he thought \nthat they were intruders in the school and he apologized to them for acting \nin such a way. Word has it that SEARSON knew that it was the boys that were \nin the school that evening, but because he had an intense dislike for the boys \nand their mother, he was trying to scare them out of their job so that he \ncould employ who he wanted. Dandenong Police were informed of this instance \nand in due course executed a warrant on the premises trying to locate the \nfirearm. They never did. SEARSON does not have a shooters licence and by \nconfronting the boys, succeedesd in doing what he had hoped. Very shortly \nafter, both boys quit their jobs at the school. S/Sgt. VAUGHAN has not heard \nany more about the firearm or any sightings of it in the last year, however \nhe believes that it does exist and will be sighted again. \nVPOL.3037.004.0073_R\nS/Sgt. VAUGHAN knows that ther was an allegation of sexual assault \nagainst SEARSON only a short time ago but does not know the full details of \nit. He will speak to his wife about it andd try to get more info for me on \n18th December when I hope to be able to speak to him at length about it. \nCONTACTS: \nDoveton \nSenior Sergeant Stephen VAUGHAN \nC/O TAS 380 7330 \n(Former President of Parents & Friends Assoc.) \nWife still heavily envolved in the school \nHelen & Julie (DOB:03.09.75) STEWART \nREDACTED Dandenong \n791 1640 \nDaughter Julie was a victim of SEARSON \nShirley BARRETT \nC/0 Holy Family Catholic Church \n792 4317 \nSaw STEWART child after Sexual assault. \nMrs REDACTED \nAdd. and phone not known at this stage. \nMother of children who were confronted by SEARSON when he \nproduced the firearm. \nMarie BRASHER \n4 Montgomery Avenue, Mt. Waverley \n(H) 233 2675 (W)791 1853 \nteacher at school at time of alledged offences. \nFirst person to speak to STEWART after offence \nApparently leaving for Canberra ot the end of 1990. \nWill attempt to see S/Sgt VAUGHAN on 18th Dec. \n19 .12. 90 UPDATE \nContacted Fraud Squad to explain the situation regarding what is \nhappening to the money in the parish and to ask advice. Spoke to Laurel \nTAYLOR who stated that if more information came to hand about the \nmismanagement of funds etc. from the school coffers, and a complaint was laid \nby someone in a position of authority (ie Parish accountant, principal) they \nwould probably be able to help us out. \nThey have two investigative accountants in the squad, Dave MORRISON 865 \n2593, and Mark SPITTLE 265 2597, who would be able to help us. Will obtain \nmore info and ring Laurel for more advice. Also stated to find if the \nschools accounts are on computer, re: 'dumping' information. \nAttended and spoke to Vice principal Shirley BARRETT who told me a lot \nabout SEARSONS activities in and about the school. \nApparently BARRETT knew SEARSON from Sunbury, so she knew of his \nexploits in that area. BARRETT stated that she personally had heard all of \nthe innuendo floating about the school about his liking for young boys and \ngirls , but could provide no concrete facts or victims about the same. \nHowever she pointed at several facts that lead her to believe her instincts. \nVPOL.3037.004.0074_R\nApproximately 4 - 6 years ago BARRETT found two young girls walking out \nof the school church. When she approached the girls and asked them what \nthey had been doing, they stated that they had been doing hand stands in the \nchurch because Father had asked them to show him how they do them. This has \nsupposedly happened on a few occasions, and now the teachers have told the \nchildren never to go and see father by themselves, but to go in groups of two \nor more. \nBARRETT also knew of an incident with a young girl called Julie STEWART \nbut did not know the exact details, nor had she spoken to the young girl about \nthe incident, but because STEWART was taken out of the school by her mother \nshortly after the incident, she assumed that something sexual had happened to \nthe girl. \nThe incident went as such. \nJulie STEWART was in Grade 5 at the time and one class of theirs was to \ngo to the church and have reconcilliation. Julie was called in to the \nconfessional by Father SEARSON who sat her on his knee. She made her hold \nhis hand and eventually exposed his penis and made her play with it. Shortly \nafter this, Julie ran out of the confessional in hysterics. She apparently \nran out to a teacher called Marie BRASHER and told her the story. At this \nstage I have not been in contact with either the victim or BRASHER, but was \ntold of this story bv IRT\\/ I Julie STEWARTS best friend. \nI attended at IBTV I home and she told me what STEWART had told her \nand also stated that all of the children had to sit on fathers lap during \nreconcilliation and hold his hand . She also told me that father asked her \nif she loved him. \nAfter this incident (mid 1986?) father was spoken to by Arch Bishop \nFrank LITTLE who told him that he was not to have reconcilliation with the \nchildren on their own but was to conduct it as a group. Apparently he abided \nby this rule for a short time but is now taking reconcilliation on his own \nand sitting the children on his knee again. \nBARRETT deailed many other events that have taken place at the school, \nhowever none have disclosed any offences of a sexual nature on the children, \nbut more his ability to manipulate the parish funds, children, their parents, \nand teachers alike. \nThere have been incidents where SEARSON has struck a child over the head \nwith a clip board, where he has physically assaulted (by pushing etc) a mother \nfor not paying her school fees and many others. \nWord has it that when the Doveton Post Office was being renovated, \nSEARSON rented one of the school portables to Post Office. Although it is \nknown that money was recieved from the Post Office, BARRETT has stated that \nnoboby in the school has ever sighted receipts, let alone the money. No one \nseems to know what has happened to it. \nAnother incident of intrest is when SEARSON took 4 Grade 6 boys into the \nchurch where there was a dead body. In the catholic Church, during a funeral \nand with the families permission, the body can be viewed. This body was \nunder a cloth, and after standing the boys aroud the table pulled the cloth \nfrom the face and told the boys, \"Thats what your going to look like when your \ndead\". After this incident, two of the boys were very distressed, having \nnightmares etc for some time. Although this is not a criminal offence, it \nshould enlarge the picture of what SEARSON is like. \nVPOL.3037.004.0075_R\nBARRETT gave me a few more contacts to speak to in relation to the \nmatters. \nMeg GREEN. Social worker at the school at the time of the STEWART \nincident. Now works at the ANZ Bank somewhere \nRaymer WARD. Social worker at Doveton Primary School . \nNorm LAWLER. Regional Consultant \nContact Phone Numbers for all these to be obtained by BARRETT . \nAlso stated that Dot LANE, School Secretary, has a great deal of \nknowledge of what money has gone missing and will talk to Police about it . \nAddress~. • I• I Endeavor Hills. \nPhone: • 1 • 1 \nI \n24.12.90 UPDATE Spoke with Det. S/ Sgt Ian CAMERON of EDG C.I.B who stated \nthat SEARSON supposedly handed an ex army revolver in to Doveton Police about \n8 months ago. Will check this up to confirm it. \nAlso spoke with Robin MULLINDER (756 6696) who wa s the C.P.S officer for \nthe area about 3 years ago (now out of the job). Stated that there should \nbe a lot of children who have been molested in the same way th~t STEWART has \nbeen molested, however she said that there may be trouble in ge tting more than \n1 complaint because SEARSON picks onl;Jij114!Jl4children who are not very well \noff. Also because the!tlj1f4+J1j1I are so head strong on their religion, they \nare to scared to make a complaint about him because they believe that he will \nkick them out of the school and the parish should they complain about him. \nAlso spoke to Meg GREEN(w:658 1143), social worker for the area about \nthe time that MULLINDER was around, and she stated the same that MULLINDER \ndid. Mainly that there were large amounts of children that made it known \nthat they were molested, but would not make a formal complaint about it. \nBoth MULLIND"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [
+        "VPOL.3037.004.0070_R",
+        "VPOL.3037.004.0071_R",
+        "VPOL.3037.004.0072_R",
+        "VPOL.3037.004.0073_R",
+        "VPOL.3037.004.0074_R",
+        "VPOL.3037.004.0075_R",
+        "VPOL.3037.004.0076_R"
+      ],
+      "archival_identifiers": [
+        "VPOL.3037.004.0070_R",
+        "VPOL.3037.004.0071_R",
+        "VPOL.3037.004.0072_R",
+        "VPOL.3037.004.0073_R",
+        "VPOL.3037.004.0074_R",
+        "VPOL.3037.004.0075_R",
+        "VPOL.3037.004.0076_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "REFERENCE",
+        "Doctors",
+        "file about"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "I JR.. 'LJ£'1AIL.tn.JC-.. 2AC.K.{.,R-0UA.JD g; UcSWtL /VI. a or:-6,~ARbotJ. ftLf: (\\_)_ o.[j uuf"
+    ]
+  },
+  "analysis_fingerprint": "9d6c7bbd4c89133d2150da1f377033a16e0c09913421f5a076c11bd4de080269",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a1\\a1cbd5fff2c6f5d8de4199c5678f2f3753887d96f84cba180e0a3e6e3bcb43a5.v001.json"
+}

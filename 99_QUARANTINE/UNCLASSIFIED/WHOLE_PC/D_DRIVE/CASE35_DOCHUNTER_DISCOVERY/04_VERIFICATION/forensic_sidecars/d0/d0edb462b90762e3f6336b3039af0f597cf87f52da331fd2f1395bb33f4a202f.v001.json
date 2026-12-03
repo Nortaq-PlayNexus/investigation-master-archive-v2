@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149479.4400437,
+  "sha256": "d0edb462b90762e3f6336b3039af0f597cf87f52da331fd2f1395bb33f4a202f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0058.pdf",
+    "name": "CTJH.221.06046.0058.pdf",
+    "size": 38377,
+    "mtime": 1795422760.203282,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0058.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0058.pdf",
+      "retrieved_at": "2026-12-01T18:24:39Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0058.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06046.0058",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0058.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0058.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 38377,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¿U‡ﬁ©æÿT;}D¥\fí,Ö",
+      {
+        "hex": "ec1087bf7fe5e84292073190df534e4e",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230507+11'00'",
+      "/ModDate": "D:20150728105647+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0058",
+      "/csft_bates_NumEnd": "0058"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:05:07",
+      "xmp_modify_date": "2015-07-28T00:56:47",
+      "xmp_metadata_date": "2015-07-28T00:56:47",
+      "xmpmm_document_id": "uuid:c95a75cd-ff8b-4f21-8c59-8ded69f35d76",
+      "xmpmm_instance_id": "uuid:036dc881-bcb7-47a2-b6d2-4f354f828c47",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1123,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.0,
+            "top": 839.52,
+            "width": 588.0,
+            "height": 839.52
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.0,
+            "top": 839.52,
+            "width": 588.0,
+            "height": 839.52
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a0c12dcbeed91f84b8a780a9fae6f9911926ca02df24557c8a0866448fe23b18",
+    "text_chars": 1123,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d0\\d0edb462b90762e3f6336b3039af0f597cf87f52da331fd2f1395bb33f4a202f.v001.txt",
+    "text": "Rev Father Des Gannon \nPO Box 1073 \nBOX HILL VIC 3128 \nDear Father Gannon, \n8 April 1998 \nRecently I have had the opportunity to consider steps which may be of \nassistance for your well being. I am very much aware of the difficulties which \nyou have experienced and would like to do what I can to assist you. I would \nlike to encourage you to undergo some form of on-going counselling and \nrehabilitation to minimise the risk of further falls and to bring healing to \nyourself. \nI believe that you may have had some counselling, but urge you to take \nup further treatment at Archdiocesan expense. Professor Richard Ball can be \ncontacted through P.O. Box 276, Fitzroy, Victoria 3065 or telephone (9486 \n0222) when he as the director of the Encompass programme would be willing \nto see you and to provide a programme of assistance which may aid your \nsense of well being and overall healing. \nI do believe that this offer is appropriate at this time and would \nencourage you to be in touch with Professor Ball. \nWith every good wish for Easter, \nYours Sincerely in Christ, \n111 \nARCHBISHOP OF MELBOURNE \nCTJH.221.06046.0058\n",
+    "text_excerpt": "Rev Father Des Gannon \nPO Box 1073 \nBOX HILL VIC 3128 \nDear Father Gannon, \n8 April 1998 \nRecently I have had the opportunity to consider steps which may be of \nassistance for your well being. I am very much aware of the difficulties which \nyou have experienced and would like to do what I can to assist you. I would \nlike to encourage you to undergo some form of on-going counselling and \nrehabilitation to minimise the risk of further falls and to bring healing to \nyourself. \nI believe that you may have had some counselling, but urge you to take \nup further treatment at Archdiocesan expense. Professor Richard Ball can be \ncontacted through P.O. Box 276, Fitzroy, Victoria 3065 or telephone (9486 \n0222) when he as the director of the Encompass programme would be willing \nto see you and to provide a programme of assistance which may aid your \nsense of well being and overall healing. \nI do believe that this offer is appropriate at this time and would \nencourage you to be in touch with Professor Ball. \nWith every good wish for Easter, \nYours Sincerely in Christ, \n111 \nARCHBISHOP OF MELBOURNE \nCTJH.221.06046.0058\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06046.0058"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06046.0058"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "8 April 1998"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<BF558293A9E6FF543B7D44A50CED2CD6><EC1087BF7FE5E84292073190DF534E4E>",
+        "/ID [<BF558293A9E6FF543B7D44A50CED2CD6> <EC1087BF7FE5E84292073190DF534E4E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Rev Father Des Gannon PO Box 1073"
+    ]
+  },
+  "analysis_fingerprint": "e6ab5ba65287c4975665671cd3ed5b1bf87b833f0a33932bbc8e33da7d74a822",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d0\\d0edb462b90762e3f6336b3039af0f597cf87f52da331fd2f1395bb33f4a202f.v001.json"
+}

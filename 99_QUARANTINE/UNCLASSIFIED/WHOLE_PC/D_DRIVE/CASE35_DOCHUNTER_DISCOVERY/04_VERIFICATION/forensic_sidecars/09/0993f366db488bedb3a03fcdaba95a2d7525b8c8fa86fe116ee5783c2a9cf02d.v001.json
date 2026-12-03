@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142730.462671,
+  "sha256": "0993f366db488bedb3a03fcdaba95a2d7525b8c8fa86fe116ee5783c2a9cf02d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0082_R_0.pdf",
+    "name": "CCI.0247.00002.0082_R_0.pdf",
+    "size": 115437,
+    "mtime": 1795421423.1643195,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0082_R_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0082_R_0.pdf",
+      "retrieved_at": "2026-12-01T16:32:10Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0082_R_0.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC. 0026.0002. 0082",
+      "CCI.0247.00002.0082_R",
+      "CCI.0247.00002.0082_R_0"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 115437,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\tﬂ}zk8gM¬™{çµﬂO¦",
+      "·¯â¿X*hI»˜n ;†å€"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151112123335+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151112123335+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/11/2015",
+      "/iCourts.Stamper.Time": "12:34 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T01:33:35",
+      "xmp_modify_date": "2015-11-12T01:33:35",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-12T01:33:35",
+      "xmpmm_document_id": "uuid:15ce6f34-135d-4ec3-8baa-b9f6d6ce3299",
+      "xmpmm_instance_id": "uuid:bdaa0870-3cbf-4fcf-9f0d-1bba876bbc01",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 115,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 629.0,
+            "top": 882.0,
+            "width": 642.0,
+            "height": 895.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 629.0,
+            "top": 882.0,
+            "width": 642.0,
+            "height": 895.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2452b65d6b60a925ab048771eb76627ee7605bc4c69ad6cdf4a79bd05718e77c",
+    "text_chars": 115,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\09\\0993f366db488bedb3a03fcdaba95a2d7525b8c8fa86fe116ee5783c2a9cf02d.v001.txt",
+    "text": "VIC. 0026.0002. 0082 \nDR PHILIP J. TIERNAN \n' 249441F PROVIDER No. \nREDACTED \nREDACTED \n) \n) \nCCI.0247.00002.0082_R",
+    "text_excerpt": "VIC. 0026.0002. 0082 \nDR PHILIP J. TIERNAN \n' 249441F PROVIDER No. \nREDACTED \nREDACTED \n) \n) \nCCI.0247.00002.0082_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC. 0026.0002. 0082"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC. 0026.0002. 0082",
+        "CCI.0247.00002.0082_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "VIC. 0026.0002. 0082 DR PHILIP J. TIERNAN"
+    ]
+  },
+  "analysis_fingerprint": "bd437c0358990cc0b1037fc9d861b8e66d1b69830d63b5c7b87a1b1371552fd2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\09\\0993f366db488bedb3a03fcdaba95a2d7525b8c8fa86fe116ee5783c2a9cf02d.v001.json"
+}

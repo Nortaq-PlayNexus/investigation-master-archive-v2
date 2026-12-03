@@ -1,0 +1,149 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143506.6589708,
+  "sha256": "4c11abe0b2eafd42d8f455de19cffe7edf6816a179af526edb31a9bab7179b87",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0027_R.pdf",
+    "name": "COM.0007.0002.0027_R.pdf",
+    "size": 128803,
+    "mtime": 1795421519.8596723,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0027_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0027_R.pdf",
+      "retrieved_at": "2026-12-01T16:45:06Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0027_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0007.0002.0027_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 128803,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "urÛSo\u0014÷C†»mwèRù\n",
+      "j¿ÒÈ@\r\bN‚#â˝:˙ˆó"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123134546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123134546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:45:46",
+      "xmp_modify_date": "2015-11-23T02:45:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:45:46",
+      "xmpmm_document_id": "uuid:257afa18-2ddc-4fe3-b682-1828990e8851",
+      "xmpmm_instance_id": "uuid:b19f34c1-7195-4807-bb2b-57568b707b63",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 710,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e1ee90b481b66c702429726c6b9a94692971e2d2f3a568e3d41a6c4219a1913d",
+    "text_chars": 710,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c11abe0b2eafd42d8f455de19cffe7edf6816a179af526edb31a9bab7179b87.v001.txt",
+    "text": "17 November, 1993 \n,:~!~131 l \nNEWHAVEN VIC 3925 \nDear IBTL ~ \nI presume you are well and truly settled back into life again and quite \nbusy at school. I look forward to hearing from you with regard to the \nestablishment of the Trust and the plan to restore the grave and \nheadstone of REDACTED \nr am sorry to bother you about this other matter, but 1 would be pleased \nif you could possibly make arrangements to come and see rne about the \nmatters concerning Fr. Bill Baker. As I indicated to you in Sydney, \nthere have been many rumours but no facts. I would appreciate the \nopportunity to discuss this with you in the near future. \nI remain, \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \nCOM.0007.0002.0027_R",
+    "text_excerpt": "17 November, 1993 \n,:~!~131 l \nNEWHAVEN VIC 3925 \nDear IBTL ~ \nI presume you are well and truly settled back into life again and quite \nbusy at school. I look forward to hearing from you with regard to the \nestablishment of the Trust and the plan to restore the grave and \nheadstone of REDACTED \nr am sorry to bother you about this other matter, but 1 would be pleased \nif you could possibly make arrangements to come and see rne about the \nmatters concerning Fr. Bill Baker. As I indicated to you in Sydney, \nthere have been many rumours but no facts. I would appreciate the \nopportunity to discuss this with you in the near future. \nI remain, \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \nCOM.0007.0002.0027_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0007.0002.0027_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "17 November, 1993 ,:~!~131 l"
+    ]
+  },
+  "analysis_fingerprint": "3860f22f78804adf808b3f1072203610f965a2974e79e3813a68b4960e75e5b8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c11abe0b2eafd42d8f455de19cffe7edf6816a179af526edb31a9bab7179b87.v001.json"
+}

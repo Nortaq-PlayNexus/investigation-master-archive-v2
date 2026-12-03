@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149488.7783487,
+  "sha256": "e76866e3ac4b339226fb5dcbd97f11c0117654ae65f299fc92393cc938f6efb6",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0084.pdf",
+    "name": "CTJH.221.06046.0084.pdf",
+    "size": 35788,
+    "mtime": 1795422760.943217,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0084.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0084.pdf",
+      "retrieved_at": "2026-12-01T18:24:48Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0084.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06046.0084",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0084.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0084.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 35788,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "8d80adb164849d247c14d95485bfb2e3",
+        "truncated": false
+      },
+      "\u0007L)\u0017â,ýF‹\n\u0001oŸv½\u0006"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230517+11'00'",
+      "/ModDate": "D:20150728105855+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0084",
+      "/csft_bates_NumEnd": "0084"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:05:17",
+      "xmp_modify_date": "2015-07-28T00:58:55",
+      "xmp_metadata_date": "2015-07-28T00:58:55",
+      "xmpmm_document_id": "uuid:738596d8-3307-44aa-b913-108a99593459",
+      "xmpmm_instance_id": "uuid:69a275b6-2fca-473e-9419-68fe87a5ac4c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 588,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.48,
+            "width": 591.84,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.48,
+            "width": 591.84,
+            "height": 840.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ff0abd7ed40f87302db5f13c24d0f06e352c757721a7974222fbf1b3909842b0",
+    "text_chars": 588,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e7\\e76866e3ac4b339226fb5dcbd97f11c0117654ae65f299fc92393cc938f6efb6.v001.txt",
+    "text": "•• \nJ. E. O'CONNOR F.CI.L.A. \nCHARTERED LOSS ADJUSTER \n716 INKERMAN ROAD, NORTH CAULFIELD. 3161 \nTel: (03) 509 3929 Fax: (03) 5094378 \nP.O. Box 2176, Caulfield Junction. 3161 \nCONFIDENTIAL & PRIVILEGED - FOR CONSIDERATION \nOF CLIENT COMPANY AND ITS LEGAL ADVISORS ONLY \n1st August 1995 \nMonsignor Gerald Cudmore \nVicar General \nCatholic Diocesan Offices \n402 Albert Street \nEAST MELBOURNE 3002 \nDear Monsignor \nRe: DESMOND GANNON \nI am enclosing a transcript of the interview I had with Des Gannon at Sale on 31st July \n1995. \nYours faithfully \nI~~~' \nJ .E. O'Connor \nCTJH.221.06046.0084\n",
+    "text_excerpt": "•• \nJ. E. O'CONNOR F.CI.L.A. \nCHARTERED LOSS ADJUSTER \n716 INKERMAN ROAD, NORTH CAULFIELD. 3161 \nTel: (03) 509 3929 Fax: (03) 5094378 \nP.O. Box 2176, Caulfield Junction. 3161 \nCONFIDENTIAL & PRIVILEGED - FOR CONSIDERATION \nOF CLIENT COMPANY AND ITS LEGAL ADVISORS ONLY \n1st August 1995 \nMonsignor Gerald Cudmore \nVicar General \nCatholic Diocesan Offices \n402 Albert Street \nEAST MELBOURNE 3002 \nDear Monsignor \nRe: DESMOND GANNON \nI am enclosing a transcript of the interview I had with Des Gannon at Sale on 31st July \n1995. \nYours faithfully \nI~~~' \nJ .E. O'Connor \nCTJH.221.06046.0084\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06046.0084"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06046.0084"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<8D80ADB164849D247C14D95485BFB2E3><074C2917E22CFD46880A016F9876BD06>",
+        "/ID [<8D80ADB164849D247C14D95485BFB2E3> <074C2917E22CFD46880A016F9876BD06>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "•• J. E. O'CONNOR F.CI.L.A"
+    ]
+  },
+  "analysis_fingerprint": "415f875a24bbae8373c391d1a95ab0d46d308abc18de4f84adac2e7986234318",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e7\\e76866e3ac4b339226fb5dcbd97f11c0117654ae65f299fc92393cc938f6efb6.v001.json"
+}

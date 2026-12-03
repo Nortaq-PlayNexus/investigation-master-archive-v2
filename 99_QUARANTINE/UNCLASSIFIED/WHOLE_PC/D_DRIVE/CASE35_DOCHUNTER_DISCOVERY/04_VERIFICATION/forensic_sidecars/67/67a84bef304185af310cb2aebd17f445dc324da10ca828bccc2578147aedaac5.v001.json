@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155167.3291779,
+  "sha256": "67a84bef304185af310cb2aebd17f445dc324da10ca828bccc2578147aedaac5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09001.0202.pdf",
+    "name": "CTJH.221.09001.0202.pdf",
+    "size": 158728,
+    "mtime": 1795423727.6092646,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09001.0202.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09001.0202.pdf",
+      "retrieved_at": "2026-12-01T19:59:27Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09001.0202.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.09001.0202",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09001.0202.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09001.0202.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 158728,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Ì»Šä«MÖM¯‰ý¼×ê+\u0003",
+      {
+        "hex": "0080324ce82af340a6438637a69bdca7",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151118100110+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151118100110+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-17T23:01:10",
+      "xmp_modify_date": "2015-11-17T23:01:10",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-17T23:01:10",
+      "xmpmm_document_id": "uuid:bf3f9652-7d5e-431b-9477-2749820aac95",
+      "xmpmm_instance_id": "uuid:efc2b660-675b-47c4-86ab-81bbf98ace7b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1504,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a1030c2f3cc4f5229d5b40e09b5b1848ddb5551f6ac15f56c964ddc1f2ac3af2",
+    "text_chars": 1504,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\67\\67a84bef304185af310cb2aebd17f445dc324da10ca828bccc2578147aedaac5.v001.txt",
+    "text": "( \n\"· \n21st March 2002 \nMost Reverend H Deakin DD \nMortlach \n16 Parkside Street \nBLACKBURN VIC 3130 \nDear Hilton, \nCT JH.221 .09001 .0202 \nThank you for your fax which I received today regarding entitlements \nthat will be due to David Daniel when he comes out of prison. \nYou may wish to use the following information when you contact David \nregarding his entitlements which are as follows: \n1. If David was on sickness benefits before he entered prison that benefit \ncontinues once he is released. He would need to liaise with the \nappropriate Government agency to re-enact that benefit. \n2. The Priests' Retirement Foundation will offer him an annual stipend of \n$12,000. \n3. Rent for any accommodation he wishes to organise will come out of the \n$12,000 stipend. The Foundation does not organise the rental \naccommodation. Mr Bill Burton from our Property Office, phone \n9926.5618, is happy to assist David with organising appropriate rental \naccommodation for him according to David's requirements. \n4. No car is made available to David. This was the case in the past but that \nservice has been discontinued. \n5. Private hospital insurance is paid by the foundation as well. David would \nneed to liaise directly with Fr Gerry Beasley on that matter. \nI hope this information has been of assistance to you, Hilton. Although \nthe new Vicar General has much to do, he has always got plenty of time to \nassist you in the future! · \nYours sincerely in Christ, \nMonsignor Christopher Prowse \nVICAR GENERAL ",
+    "text_excerpt": "( \n\"· \n21st March 2002 \nMost Reverend H Deakin DD \nMortlach \n16 Parkside Street \nBLACKBURN VIC 3130 \nDear Hilton, \nCT JH.221 .09001 .0202 \nThank you for your fax which I received today regarding entitlements \nthat will be due to David Daniel when he comes out of prison. \nYou may wish to use the following information when you contact David \nregarding his entitlements which are as follows: \n1. If David was on sickness benefits before he entered prison that benefit \ncontinues once he is released. He would need to liaise with the \nappropriate Government agency to re-enact that benefit. \n2. The Priests' Retirement Foundation will offer him an annual stipend of \n$12,000. \n3. Rent for any accommodation he wishes to organise will come out of the \n$12,000 stipend. The Foundation does not organise the rental \naccommodation. Mr Bill Burton from our Property Office, phone \n9926.5618, is happy to assist David with organising appropriate rental \naccommodation for him according to David's requirements. \n4. No car is made available to David. This was the case in the past but that \nservice has been discontinued. \n5. Private hospital insurance is paid by the foundation as well. David would \nneed to liaise directly with Fr Gerry Beasley on that matter. \nI hope this information has been of assistance to you, Hilton. Although \nthe new Vicar General has much to do, he has always got plenty of time to \nassist you in the future! · \nYours sincerely in Christ, \nMonsignor Christopher Prowse \nVICAR GENERAL "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<CCBB97E4AB4DD64DAF8BFDBCD7EA2B03><0080324CE82AF340A6438637A69BDCA7>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "( \"·"
+    ]
+  },
+  "analysis_fingerprint": "4ace43a8dce5e195a88102a0f172b4bd30cd5b1f986d565c093f7e5e07e8290d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\67\\67a84bef304185af310cb2aebd17f445dc324da10ca828bccc2578147aedaac5.v001.json"
+}

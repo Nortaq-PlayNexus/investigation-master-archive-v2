@@ -1,0 +1,267 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152620.1568687,
+  "sha256": "a79445f85e51827d47f0070cc1381d9b0543fc77ab440c7f7842c5adf84c336f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0388.pdf",
+    "name": "CTJH.221.06059.0388.pdf",
+    "size": 202703,
+    "mtime": 1795423500.0984893,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0388.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0388.pdf",
+      "retrieved_at": "2026-12-01T19:16:59Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0388.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0388",
+      "CTJH.221.06059.0389",
+      "CTJH.221.06059.0390",
+      "CTJH.221.06059.0391",
+      "CTJH.221.06059.0392",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0388.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0388.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 202703,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "d881241d804b8e4fb9648bd207169f9d",
+        "truncated": false
+      },
+      {
+        "hex": "13f02e57e2abda4d943f1b40d6317f63",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716052720+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151002125638+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0388",
+      "/csft_bates_NumEnd": "0392",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T19:27:20",
+      "xmp_modify_date": "2015-10-02T02:56:38",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-10-02T02:56:38",
+      "xmpmm_document_id": "uuid:85581cdc-aaf0-4f4f-9925-ecb5b086b285",
+      "xmpmm_instance_id": "uuid:f636c196-e145-46d7-a15a-de51a85e88d9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1066,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1421,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1495,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1386,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 594,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "264dabb9aa3dfe4568cb936575c968c6a5f1fabfce8b1f006862b6e5064b3a2f",
+    "text_chars": 5966,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a7\\a79445f85e51827d47f0070cc1381d9b0543fc77ab440c7f7842c5adf84c336f.v001.txt",
+    "text": "CTJH.221.06059.0388\n~INUTES OF CURIA MEETING \nTHURSDAY, 3RD FEBRUARY, 1994 \nSECTION A \n1. \n2. \nPROPERTY UPDATE \nPARISH MATTERS \nAspendale \nNorth Melbourne \nAirport West School \nNew Gisborne School \nAs per status report. \nA group in the parish are \nusing a private house for \nparish retreats with the \nencouragement of Father \nGill. Caution advised \nregarding liability. \nRoof of the Church requiring \nurgent repairs. Seems little \noption at this stage but to \nrepair. \nThe Archbishop expressed \nconcern regarding the \nquestion of alienating \nchurch property for \nrecurrent costs of the \nschool. \nMr. Exell to prepare advice \nfor the Archbishop. \n3. CATHEDRAL RESTORATION \nContracts for Stage 2 have been signed, and work \non the windows commenced. \nThe Appeal continues on target and the parishes' \nCommittee is working well. \n4 • l.N1'El<NA1•J.:O.NAL Y~ OF 'l~ :E'AMILY \nBudget has been approved; the Religious Art \nProject is under way. \n5 . TOMORROW'S CHURCH REPORT \nMr. Exell has prepared a paper for the Archbishop \non the financial implications of the Report. \nCTJH.221.06059.0389\n2 \n6. SPECIAL ISSUES - Asset Protection \nDue to discovery the number of written comments to \nbe kept to a minimum. Whether Church assets are \nsubject to Trusts is still being discussed. \nBishop Connors indicated that Special Issues \ninsurance will likely finish at the end of June. \n7 • CHARITABLE FUND DONATIONS \nDonations recently made to St. Joseph' s Home for \nChildren and to the St Vincent de Paul Society to \nbe ratified by the Fund's sub-committee. \n8. AGED CARE \nFernhill: a fear expressed in correspondence that \nthe control is being lost to the Church, with \nconsequences for our idea of dying with dignity, \netc. Mr. Exell to investigate further the title \nto the property and the parish's rights. It never \nwas parish land. \nSunshine: the Mercy Sisters are transferring beds \nback; we are looking to Catholic Homes for the \nElderly. \nGeelong: this could become the model Catholic aged \ncare hostel; the Mercy Sisters are interested. \n9. TRINITY REGIONAL COLLEGE \nFine work by Peter Hansen has shown original \nAgreement to retain always the percentages fixed \nat the beginning. \n10. EDUCATIONAL PROVISION, WERRIBEE AREA \nMr. Exell advised that we will go ahead to buy \nland even though the Parish Priests of the area \nare at loggerheads over parish boundaries. \n11. DIOCESAN CENTRE RENOVATIONS \nThese and other work in Albert Street properties \nnearing completion and satisfactorily done. \nCTJH.221.06059.0390\n3 \n12. INDUSTRY ASSISTANCE ENQUIRY \nIssues paper not yet published so this matter is \npresently on hold. Individual dioceses entitled \nto make a submission but the real input will come \nfrom the Bishops's Conference. \n13. GALILEE/BAYSIDE SCHOOLS \nA tribute to those involved that the children were \nable to start on time in the new school. \n14. RAMSAY WILLIAMS \nHe did not turn up for work at Catholic \nCommunications. \n15 BENEDICTINE SISTERS CROYDON \nMr. Exell still working on the property issue. \nFather Waters to be consulted about the period of \nexclaustration for the nuns. \n16. COLUMBANS' LAND FOR RETIRED PRIESTS \nAs the Columbans no longer wish to lease the land \nthey are to advise on a price for its sale. There \nwill be room for 10 priests only. \n17. AUSTRALIAN SECURITIES COMMISSION \nDrafting of submission to the public hearing now \ncompleted; the text will be brought to the \nArchbishop from Mr. Neville of the ACBC \nSecretariat. \n18. TIMORESE/PORTUGUESE COMMUNITIES \nThey spoke to the Archbishop (and Bishop De akin) \nbut have not come back. \n19. FATHER P. HOWARD \nLast year we did allow him to use lecturing money \nfrom· I~1onash; \\'le must be careful of the issue of \nprecedent (cf.refusal to Father Tony Ireland). \nCould the help be to the seminary staff for \ncomputers? \nSECTION B \n1. RELIGIOUS PASTORAL ASSOCIATES \nResignations noted. Situation at Heidelberg: \nShould the Parish Priest remain in Office? His \nintention to remain was noted and supported. \nCTJH.221.06059.0391\n., .... \n4 \nMR. K. MORLEY Is CONFERENCE \nArchbishop not keen to be involved; will reply -\nyou are a private organisation, it is up to you \nwhat you do. \n3. PROFESSOR BRIGGS \nBishop Connors agrees with her statements and \nBishop O'Connell's reply is awaited. The \nseriousness of the problem was acknowledged. \n4 • MR. ADRIAN PERVAN \n5. \nIt was decided not to proceed vith his c;p:plication \nfor admission to the Seminary. \nPRIESTS ON LEAVE \nPaper by Father I. Waters \ninvestigate who are these \nArchdiocese, and then we will \ndocument. \ntabled. VG to \npriests of the \nlook again at the \n6 • FATHER GREG BOURKE \nOn diocesan payroll until June, how did that \nhappen? Still, we must do the right thing by him, \nand by all other priests seeking study leave. \n7. MULGRAVE AND FATHER M. WHEELER \nHis views and their timing. \n8. WORLD DAY OF THE SICK \nAnnually set for 11 February (wrong time of the \nyear for us) . Write to Father Mogg asking what \nshould we do about it. \n9. COMMITTEE FOR LAITY \nMelbourne Contact ?. Matter deferred. \n10. EV FOR COMMUNICATIONS \nFather Chamberlin' s resignation noted. The \nquestion of a possible successor was deferred. \n11. EV FOR SOCIAL WELFARE \nShould the title be changed to Social Services. No \ninterest indicated. \n12 ACU GRADUATION - BALLARAT \nArchbishop unavailable, and will reply suitably. \nUpto Ballarat to request substitute. \nCTJH.221.06059.0392\n13. \n14. \n15. \n16. \n5 \nVOCATIONS DIRECTOR \nBishop Connors tabled report on his meeting with \nthe Director. No enthusiasm for visit by Bob \nShea. \nSPECIAL COLLECTION DAY \nFather Waters' paper tabled in reference to the \nSt. Vincent de Paul Society request. Archbishop \nto take this paper and this issue to Senate of \nPriests. \nPASTORAL ASSOCIATE, WEST HEIDELEERG \nResignation and its implications discussed. \nBISHOP OF GOROKA \nBishop Deakin noted his presence in Melbourne and \nthe contact he has with him. \nNext meeting of Curia, Thursday, 17th February, 1994 \nat 2.00 p.m. ",
+    "text_excerpt": "CTJH.221.06059.0388\n~INUTES OF CURIA MEETING \nTHURSDAY, 3RD FEBRUARY, 1994 \nSECTION A \n1. \n2. \nPROPERTY UPDATE \nPARISH MATTERS \nAspendale \nNorth Melbourne \nAirport West School \nNew Gisborne School \nAs per status report. \nA group in the parish are \nusing a private house for \nparish retreats with the \nencouragement of Father \nGill. Caution advised \nregarding liability. \nRoof of the Church requiring \nurgent repairs. Seems little \noption at this stage but to \nrepair. \nThe Archbishop expressed \nconcern regarding the \nquestion of alienating \nchurch property for \nrecurrent costs of the \nschool. \nMr. Exell to prepare advice \nfor the Archbishop. \n3. CATHEDRAL RESTORATION \nContracts for Stage 2 have been signed, and work \non the windows commenced. \nThe Appeal continues on target and the parishes' \nCommittee is working well. \n4 • l.N1'El<NA1•J.:O.NAL Y~ OF 'l~ :E'AMILY \nBudget has been approved; the Religious Art \nProject is under way. \n5 . TOMORROW'S CHURCH REPORT \nMr. Exell has prepared a paper for the Archbishop \non the financial implications of the Report. \nCTJH.221.06059.0389\n2 \n6. SPECIAL ISSUES - Asset Protection \nDue to discovery the number of written comments to \nbe kept to a minimum. Whether Church assets are \nsubject to Trusts is still being discussed. \nBishop Connors indicated that Special Issues \ninsurance will likely finish at the end of June. \n7 • CHARITABLE FUND DONATIONS \nDonations recently made to St. Joseph' s Home for \nChildren and to the St Vincent de Paul Society to \nbe ratified by the Fund's sub-committee. \n8. AGED CARE \nFernhill: a fear expressed in correspondence that \nthe control is being lost to the Church, with \nconsequences for our idea of dying with dignity, \netc. Mr. Exell to investigate further the title \nto the property and the parish's rights. It never \nwas parish land. \nSunshine: the Mercy Sisters are transferring beds \nback; we are looking to Catholic Homes for the \nElderly. \nGeelong: this could become the model Catholic aged \ncare hostel; the Mercy Sisters are interested. \n9. TRINITY REGIONAL COLLEGE \nFine work by Peter Hansen has shown original \nAgreement to retain always the percentages fixed \nat the beginning. \n10. EDUCATIONAL PROVISION, WERRIBEE AREA \nMr. Exell advised that we will go ahead to buy \nland even though the Parish Priests of the area \nare at loggerheads over parish boundaries. \n11. DIOCESAN CENTRE RENOVATIONS \nThese and other work in Albert Street properties \nnearing completion and satisfactorily done. \nCTJH.221.06059.0390\n3 \n12. INDUSTRY ASSISTANCE ENQUIRY \nIssues paper not yet published so this matter is \npresently on hold. Individual dioceses entitled \nto make a submission but the real input will come \nfrom the Bishops's Conference. \n13. GALILEE/BAYSIDE SCHOOLS \nA tribute to those involved that the children were \nable to start on time in the new school. \n14. RAMSAY WILLIAMS \nHe did not turn up for work at Catholic \nCommunications. \n15 BENEDICTINE SISTERS CROYDON \nMr. Exell still working on the property issue. \nFather Waters to be consulted about the period of \nexclaustration for the nuns. \n16. COLUMBANS' LAND FOR RETIRED PRIESTS \nAs the Columbans no longer wish to lease the land \nthey are to advise on a price for its sale. There \nwill be room for 10 priests only. \n17. AUSTRALIAN SECURITIES COMMISSION \nDrafting of submission to the public hearing now \ncompleted; the text will be brought to the \nArchbishop from Mr. Neville of the ACBC \nSecretariat. \n18. TIMORESE/PORTUGUESE COMMUNITIES \nThey spoke to the Archbishop (and Bishop De akin) \nbut have not come back. \n19. FATHER P. HOWARD \nLast year we did allow him to use lecturing money \nfrom· I~1onash; \\'le must be careful of the issue of \nprecedent (cf.refusal to Father Tony Ireland). \nCould the help be to the seminary staff for \ncomputers? \nSECTION B \n1. RELIGIOUS PASTORAL ASSOCIATES \nResignations noted. Situation at Heidelberg: \nShould the Parish Priest remain in Office? His \nintention to remain was noted and supported. \nCTJH.221.06059.0391\n., .... \n4 \nMR. K. MORLEY Is CONFERENCE \nArchbishop not keen to be involved; will reply -\nyou are a private organisation, it is up to you \nwhat you do. \n3. PROFESSOR BRIGGS \nBishop Connors agrees with her statements and \nBishop O'Connell's reply is awaited. The \nseriousness of the problem was acknowledged. \n4 • MR. ADRIAN PERVAN \n5. \nIt was decided not to proceed vith his c;p:plication \nfor admission to the Seminary. \nPRIESTS ON LEAVE \nPaper by Father I. Waters \ninvestigate who are these \nArchdiocese, and then we will \ndocument. \ntabled. VG to \npriests of the \nlook again at the \n6 • FATHER GREG BOURKE \nOn diocesan payroll until June, how did that \nhappen? Still, we must do the right thing by him, \nand by all other priests seeking study leave. \n7. MULGRAVE AND FATHER M. WHEELER \nHis views and their timing. \n8. WORLD DAY OF THE SICK \nAnnually set for 11 February (wrong time of the \nyear for us) . Write to Father Mogg asking what \nshould we do about it. \n9. COMMITTEE FOR LAITY \nMelbourne Contact ?. Matter deferred. \n10. EV FOR COMMUNICATIONS \nFather Chamberlin' s resignation noted. The \nquestion of a possible successor was deferred. \n11. EV FOR SOCIAL WELFARE \nShould the title be changed to Social Services. No \ninterest indicated. \n12 ACU GRADUATION - BALLARAT \nArchbishop unavailable, and will reply suitably. \nUpto Ballarat to request substitute. \nCTJH.221.06059.0392\n13. \n14. \n15. \n16. \n5 \nVOCATIONS DIRECTOR \nBishop Connors tabled report on his meeting with \nthe Director. No enthusiasm for visit by Bob \nShea. \nSPECIAL COLLECTION DAY \nFather Waters' paper tabled in reference to the \nSt. Vincent de Paul Society request. Archbishop \nto take this paper and this issue to Senate of \nPriests. \nPASTORAL ASSOCIATE, WEST HEIDELEERG \nResignation and its implications discussed. \nBISHOP OF GOROKA \nBishop Deakin noted his presence in Melbourne and \nthe contact he has with him. \nNext meeting of Curia, Thursday, 17th February, 1994 \nat 2.00 p.m. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0388",
+        "CTJH.221.06059.0389",
+        "CTJH.221.06059.0390",
+        "CTJH.221.06059.0391",
+        "CTJH.221.06059.0392"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0388",
+        "CTJH.221.06059.0389",
+        "CTJH.221.06059.0390",
+        "CTJH.221.06059.0391",
+        "CTJH.221.06059.0392"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refusal",
+        "document. tabled",
+        "reference"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<D881241D804B8E4FB9648BD207169F9D><13F02E57E2ABDA4D943F1B40D6317F63>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0388 ~INUTES OF CURIA MEETING"
+    ]
+  },
+  "analysis_fingerprint": "546c7c4335c22f2c71ce06c8aaecae419e066a95d881b38448f5a5b1e1c467ed",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a7\\a79445f85e51827d47f0070cc1381d9b0543fc77ab440c7f7842c5adf84c336f.v001.json"
+}

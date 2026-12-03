@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157690.3220599,
+  "sha256": "973de2ee172571e40c70341f7c239b75cd22d997b5a493ed2b6a9d2a20c3b184",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0087.pdf",
+    "name": "CTJH.222.01006.0087.pdf",
+    "size": 185407,
+    "mtime": 1795424249.9533033,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0087.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0087.pdf",
+      "retrieved_at": "2026-12-01T20:41:30Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0087.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01006.0087",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0087.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0087.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 185407,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Õü\u0013I\"\u000f‚^[Îx¯zûw\f",
+      {
+        "hex": "168f289a48dad745a161d4c344e76848",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715123036+10'00'",
+      "/ModDate": "D:20151124154547+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0087",
+      "/csft_bates_NumEnd": "0087",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T02:30:36",
+      "xmp_modify_date": "2015-11-24T04:45:47",
+      "xmp_metadata_date": "2015-11-24T04:45:47",
+      "xmpmm_document_id": "uuid:61032de3-5b51-48a4-9d5d-e22c776ea45b",
+      "xmpmm_instance_id": "uuid:eb184761-f3e9-495d-af40-abe05184fc47",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 536,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 842.4,
+            "width": 595.2,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 842.4,
+            "width": 595.2,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "11eda52a54c2fa2a84e3b2c91368399c46a6bbb00842a8578e5d10406ca14588",
+    "text_chars": 536,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\97\\973de2ee172571e40c70341f7c239b75cd22d997b5a493ed2b6a9d2a20c3b184.v001.txt",
+    "text": "CTJH.222.01006.0087\nMe sage - o<= I c. \\ \\ Page 1 of I \nMood, Maria \n~,;,JJlc__ \n~~ \n~ \nFrom: Nugara, Florida \nSent: Friday, 2 November 2007 12:14 PM \nU1~ \nTo: Kirkwood, Maria \nCc: Robertson, Julie \nDear Maria - Father Julian Langridge from St Patrick's in Lilydale called . \nPis call after 2.30 pm - 9739 5977 \nThanks \nFlo \nFlorida Nugara \nCatholic Education Office \nJames Goold House \n228 Victoria Parade \nEast Melbourne 3002 \nPhone: 9267 0228 \nfnugara@ceo.melb.catholic.edu.au \n2/11 /2007 \n(f~~ \n@~~ \n~·~~ \n~-\n~L-~~~ \nt9-.J n kvoe ~ ",
+    "text_excerpt": "CTJH.222.01006.0087\nMe sage - o<= I c. \\ \\ Page 1 of I \nMood, Maria \n~,;,JJlc__ \n~~ \n~ \nFrom: Nugara, Florida \nSent: Friday, 2 November 2007 12:14 PM \nU1~ \nTo: Kirkwood, Maria \nCc: Robertson, Julie \nDear Maria - Father Julian Langridge from St Patrick's in Lilydale called . \nPis call after 2.30 pm - 9739 5977 \nThanks \nFlo \nFlorida Nugara \nCatholic Education Office \nJames Goold House \n228 Victoria Parade \nEast Melbourne 3002 \nPhone: 9267 0228 \nfnugara@ceo.melb.catholic.edu.au \n2/11 /2007 \n(f~~ \n@~~ \n~·~~ \n~-\n~L-~~~ \nt9-.J n kvoe ~ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01006.0087"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01006.0087"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "2 November 2007"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<D5FC1349220F915E5BCE78AF7AFB770C><168F289A48DAD745A161D4C344E76848>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.222.01006.0087 Me sage - o<= I c. \\ \\ Page 1 of I"
+    ]
+  },
+  "analysis_fingerprint": "02c45d2c9408d7b9fa41ce2bd35bf2d8b2ab69fa7e107a174ddfb30d61810112",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\97\\973de2ee172571e40c70341f7c239b75cd22d997b5a493ed2b6a9d2a20c3b184.v001.json"
+}

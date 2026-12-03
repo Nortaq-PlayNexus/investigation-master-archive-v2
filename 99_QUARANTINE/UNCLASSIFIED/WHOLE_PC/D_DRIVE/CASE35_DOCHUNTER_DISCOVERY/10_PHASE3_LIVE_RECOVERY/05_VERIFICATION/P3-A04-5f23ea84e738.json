@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A04-5f23ea84e738",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 78.0,
+    "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+    "anchors": [
+      "Newhaven",
+      "VPRS 267/P0002/194845",
+      "exact Case Study 35 archival identifier"
+    ],
+    "hosts": [
+      "prov.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": true,
+    "visible_text": "VPRS 267/P0002/194845 — Salvatore Adamo v Robert Kiel and Newhaven Private Hospital Proprietary Limited Official PROV catalogue record VPRS 267/P0002/194845; physical archival record; no digital copy stated. Public Record Office Victoria Public Record Office Victoria https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A5E38430-F35D-11E9-AE98-9F498F017C74 https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A5E38430-F35D-11E9-AE98-9F498F017C74 html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A5E38430-F35D-11E9-AE98-9F498F017C74",
+  "final_url": "https://prov.vic.gov.au/collection/api/v1/get_entity?entity_type=Record&entity_id=A5E38430-F35D-11E9-AE98-9F498F017C74",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "e1e5e16ccaed4f002327c9e015991e770d165c22c0e332daafe7a157e3c9ca3e",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-e1e5e16ccaed4f00",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-e1e5e16ccaed4f00.html",
+  "sha256": "e1e5e16ccaed4f002327c9e015991e770d165c22c0e332daafe7a157e3c9ca3e",
+  "bytes": 2424,
+  "page_count": null,
+  "extraction_path": "",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

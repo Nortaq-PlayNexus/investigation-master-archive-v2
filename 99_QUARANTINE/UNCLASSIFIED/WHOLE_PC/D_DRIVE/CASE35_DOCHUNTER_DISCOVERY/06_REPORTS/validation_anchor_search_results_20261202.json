@@ -1,0 +1,136 @@
+{
+  "schema": "govdoc.case35.validation_anchor_search_only",
+  "schema_version": 1,
+  "started_at": 1796202307.6044552,
+  "finished_at": 1796202419.7293563,
+  "queries": [
+    "\"Kedesh\" \"The Family\"",
+    "\"Kedesh\" Hamilton-Byrne",
+    "\"St Gabriel's\" \"The Family\"",
+    "\"St Paul's\" \"Phillip Island\" Hamilton-Byrne",
+    "\"Lake Eildon\" Newhaven police",
+    "\"Newhaven\" \"Victoria Police\" FOI",
+    "\"CCI.0247.00002.0001\"",
+    "\"CTJH\" Hamilton-Byrne",
+    "\"Royal Commission\" unrelated child welfare report",
+    "\"government court\" unrelated annual report"
+  ],
+  "connectors": [
+    "google",
+    "bing",
+    "duckduckgo",
+    "govinfo",
+    "uk_tna",
+    "local_index"
+  ],
+  "candidate_count": 3,
+  "network_fetch_of_candidate_documents": false,
+  "errors": [],
+  "candidates": [
+    {
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/7eac7a91-0bba-43e1-bd7d-c4e0c473b8e0",
+      "doc_url": "",
+      "title": "Ecclesiastical Duties and Revenues Commission",
+      "snippet": "EDR · 1835-1837 · The surviving records of the Ecclesiastical Duties and Revenue Commission is only a small proportion of the records that were created and consists of the Letters Patent appointing the two Commissions during 1835; the minute book; two series of minutes of evidence based on the oral testimony given by witnesses subdivided into fair copies of the minutes and the amended copies of the minutes of evidence corrected by the witnesses themselves and three of the four published reports. However only a small proportion of the minutes of evidence survives and occasionally some of the do",
+      "source": "uk_tna",
+      "filetype": "record",
+      "date": null,
+      "authors": null,
+      "publisher": "Lambeth Palace Library",
+      "archive_url": null,
+      "extra": {},
+      "id": "a48e1cdbd5db",
+      "sources": [
+        "uk_tna"
+      ],
+      "host": "discovery.nationalarchives.gov.uk",
+      "score": 8.2,
+      "conf": "low",
+      "evidence": "record",
+      "match": {
+        "cov": 0.0,
+        "missing": [
+          "St Gabriel's",
+          "The Family"
+        ],
+        "in_title": false
+      },
+      "hidden": null,
+      "near": false,
+      "query": "\"St Gabriel's\" \"The Family\"",
+      "connector": null,
+      "result_url": "https://discovery.nationalarchives.gov.uk/details/r/7eac7a91-0bba-43e1-bd7d-c4e0c473b8e0"
+    },
+    {
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/725fe9fd-caa3-4368-9fe2-5e80399d4c1e",
+      "doc_url": "",
+      "title": "Letters received by Lord and Lady Desborough, and their children",
+      "snippet": "DE/Rv/C1-C2852 · 1859-1971 · A [No other identification] Cawsand, Wentworth, Surrey DE/Rv/C1/1 to Lady Desborough 1941 McLAREN Henry Duncan ACCOUNTANTS, SOCIETY OF INCORPORATED Incorporated Accountants' Hall, Victoria Embankment, WC2 DE/Rv/C2/1 to Lady Desborough 1945 ACHELIS Elisabeth, The World Calendar Association, Inc International Building, 650 Fifth Avenue, New York 20, USA DE/Rv/C3/1 to Lord Desborough 1945 DE/Rv/C4/1-2 to Lady Desborough 1945;1948 ACHESON Louisa, née Montagu, Countess of Gosford DE/Rv/C5/1 to Lord Desborough [c 1916] DE/Rv/C6/1 to Lady Desborough [c 1923] ACHESON Patri",
+      "source": "uk_tna",
+      "filetype": "record",
+      "date": "01/01/1859",
+      "authors": null,
+      "publisher": "Hertfordshire Archives and Local Studies",
+      "archive_url": null,
+      "extra": {},
+      "id": "d6f973ea902e",
+      "sources": [
+        "uk_tna"
+      ],
+      "host": "discovery.nationalarchives.gov.uk",
+      "score": 8.2,
+      "conf": "low",
+      "evidence": "record",
+      "match": {
+        "cov": 0.0,
+        "missing": [
+          "St Paul's",
+          "Phillip Island",
+          "Hamilton-Byrne"
+        ],
+        "in_title": false
+      },
+      "hidden": null,
+      "near": false,
+      "query": "\"St Paul's\" \"Phillip Island\" Hamilton-Byrne",
+      "connector": null,
+      "result_url": "https://discovery.nationalarchives.gov.uk/details/r/725fe9fd-caa3-4368-9fe2-5e80399d4c1e"
+    },
+    {
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/1a1b3597-e2cb-4b52-8ed7-3e0c6e007056",
+      "doc_url": "",
+      "title": "Fulham Papers Colonial",
+      "snippet": "FP/1-40 · 1626-1822 · The two main divisions of the documents are General Correspondence (vols. i to xx) and Ordination Papers, subsequent to 1748 (vols. xxi to xxxii). Within the first of these divisions, the papers are arranged by colony and by date within each colony. The colonies are presented alphabetically within two sections, the continental colonies and the West Indies. While perhaps less logical than a geographical or historical order, this arrangement has been adopted because of its greater convenience for reference. Volumes XXI-XXXII: Ordination Papers These are testimonials and oth",
+      "source": "uk_tna",
+      "filetype": "record",
+      "date": "01/01/1626",
+      "authors": null,
+      "publisher": "Lambeth Palace Library",
+      "archive_url": null,
+      "extra": {},
+      "id": "abfa3d256f7c",
+      "sources": [
+        "uk_tna"
+      ],
+      "host": "discovery.nationalarchives.gov.uk",
+      "score": 8.2,
+      "conf": "low",
+      "evidence": "record",
+      "match": {
+        "cov": 0.0,
+        "missing": [
+          "government court",
+          "unrelated",
+          "annual",
+          "report"
+        ],
+        "in_title": false
+      },
+      "hidden": null,
+      "near": false,
+      "query": "\"government court\" unrelated annual report",
+      "connector": null,
+      "result_url": "https://discovery.nationalarchives.gov.uk/details/r/1a1b3597-e2cb-4b52-8ed7-3e0c6e007056"
+    }
+  ]
+}

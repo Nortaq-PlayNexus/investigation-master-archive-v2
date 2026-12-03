@@ -1,0 +1,134 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145497.93552,
+  "sha256": "f5099984ff0b6b48b2bf5a30d1b2a581aa638138a5660b131fbb0d4bab0e74a8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0224.pdf",
+    "name": "COM.0172.0001.0224.pdf",
+    "size": 24292,
+    "mtime": 1795421849.972229,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0224.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0224.pdf",
+      "retrieved_at": "2026-12-01T17:18:17Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0224.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0224"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 24292,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823120103+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:23 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1678,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "75462db294e819e9dc2de5e86b390600deec7d6a9ee1c47e0e437224e80ae13f",
+    "text_chars": 1678,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f5\\f5099984ff0b6b48b2bf5a30d1b2a581aa638138a5660b131fbb0d4bab0e74a8.v001.txt",
+    "text": "TELEPHONE: 6621977\nM E M O\nW:His Grace,\nMost Rev. T.F.Little, D.D.,K.B.E.,Archbishop ofMelbourne\nFROM:Rev. MonsignorP.J. Connors\nVicar General\nDATE:31st October,1985\nSUBJECT:PARISH OF DOUEON\nJ..)Fes..\nVICAR GRAL\nCATHOLIC DIOCESANCENTRE\n383 ALBERT STREET\nEAST MELBOURNE3002\nCORRESPONDENCE TO:\nBOX 146 P.O.EAST MELBOURNE3002\nYour Grace,\nI attacha memo which Ireceived fromMr. Norm Lalor,an Officerof the CatholicEducation Office,concerning certainproblemswhich haveoccurred in theParish ofDoveton.\nOn the 24thSeptember Idiscussed theallegations withFatherSearson.In brief, heclaims thatthe taperecorder is usedfor the playingof hymns whilehe iscelebrating theSacramentof Reconciliation.As for the othermatter he assuredme thatin future hewould insistupon the use ofa kneeler.\nAfter theinterview FatherSearson rang backto ask for thenamesof theinformants, whichI refused togive to him.\nOn the 29thOctober I metwith Mr. GrahamSleeman, thePrincipalof the ParishPrimary School.I told him that.I wasaware of theallegationswhich I haddiscussed withFather Searsonand that Ihad to acceptthe explanationsgiven by FatherSearson.Mr. Sleemanthen wenton to discuss withne the difficultsituation whichnowexists in theParish ofDoveton.We both agreedthat it wouldbemost difficultto proveany allegationsagainst FatherSearson,who has createda climate of suspicionand lack oftrust in theParish.\nI could puton paper many otherpoints raisedby Mr. Sleeman,e.g.Father Searson'sobsession withthe celebrationof theEucharistand the FirstRite ofReconciliation.I told Mr.Sleeman thatthere was nothingthat we coulddo at thisstage otherthan tomonitor thesituation.\nRev. MonsigndrP.J. Connors\nCOM.0172.0001.0224",
+    "text_excerpt": "TELEPHONE: 6621977\nM E M O\nW:His Grace,\nMost Rev. T.F.Little, D.D.,K.B.E.,Archbishop ofMelbourne\nFROM:Rev. MonsignorP.J. Connors\nVicar General\nDATE:31st October,1985\nSUBJECT:PARISH OF DOUEON\nJ..)Fes..\nVICAR GRAL\nCATHOLIC DIOCESANCENTRE\n383 ALBERT STREET\nEAST MELBOURNE3002\nCORRESPONDENCE TO:\nBOX 146 P.O.EAST MELBOURNE3002\nYour Grace,\nI attacha memo which Ireceived fromMr. Norm Lalor,an Officerof the CatholicEducation Office,concerning certainproblemswhich haveoccurred in theParish ofDoveton.\nOn the 24thSeptember Idiscussed theallegations withFatherSearson.In brief, heclaims thatthe taperecorder is usedfor the playingof hymns whilehe iscelebrating theSacramentof Reconciliation.As for the othermatter he assuredme thatin future hewould insistupon the use ofa kneeler.\nAfter theinterview FatherSearson rang backto ask for thenamesof theinformants, whichI refused togive to him.\nOn the 29thOctober I metwith Mr. GrahamSleeman, thePrincipalof the ParishPrimary School.I told him that.I wasaware of theallegationswhich I haddiscussed withFather Searsonand that Ihad to acceptthe explanationsgiven by FatherSearson.Mr. Sleemanthen wenton to discuss withne the difficultsituation whichnowexists in theParish ofDoveton.We both agreedthat it wouldbemost difficultto proveany allegationsagainst FatherSearson,who has createda climate of suspicionand lack oftrust in theParish.\nI could puton paper many otherpoints raisedby Mr. Sleeman,e.g.Father Searson'sobsession withthe celebrationof theEucharistand the FirstRite ofReconciliation.I told Mr.Sleeman thatthere was nothingthat we coulddo at thisstage otherthan tomonitor thesituation.\nRev. MonsigndrP.J. Connors\nCOM.0172.0001.0224"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0224"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "TELEPHONE: 6621977 M E M O"
+    ]
+  },
+  "analysis_fingerprint": "ed3bd29045850931b7e59b6a0a5945c1d35768871c5bc1c4286c92aaff2283c5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f5\\f5099984ff0b6b48b2bf5a30d1b2a581aa638138a5660b131fbb0d4bab0e74a8.v001.json"
+}

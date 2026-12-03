@@ -1,0 +1,46 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A13-da26db9d1bd5",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "www.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "St Paul's Training School for Boys, Newhaven, Phillip Island — official guide Official institutional guide for St Paul's/Phillip Island; separate from Newhaven Private Hospital in Kew. Victorian Government Victorian Government https://www.vic.gov.au/st-pauls-training-school-boys https://www.vic.gov.au/st-pauls-training-school-boys html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://www.vic.gov.au/st-pauls-training-school-boys",
+  "final_url": "https://www.vic.gov.au/st-pauls-training-school-boys",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "response_sha256": "d6432eee5a073c8f4206a16ca87fd0b1775dd6c9a13122bc5f5df3281f14e3e3",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-d6432eee5a073c8f",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-d6432eee5a073c8f.html",
+  "sha256": "d6432eee5a073c8f4206a16ca87fd0b1775dd6c9a13122bc5f5df3281f14e3e3",
+  "bytes": 174060,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-d6432eee5a073c8f.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: residents of institutions St Paul's Training School for Boys (1928–79) A guide to finding historical records from St Paul's Training School for Boys. The school was established at Newhaven in 1928 by the Mission of St James and St John. On this page Summary St Paul's Training School for Boys history in brief Warning about distressing information Disclaimer Source List of records held by the department Summary Auspice : Mission of St James and S",
+    "page 1: St Paul's Training School for Boys (1928–79) | vic.gov.au Skip to main content Menu ⁠ Education and training ⁠ Environment, energy and climate ⁠ Families and communities ⁠ Health and social support ⁠ Housing and construction ⁠ Jobs, work and business ⁠ Law, crime and j",
+    "page 1: spice : Mission of St James and St John Name : St Paul's Training School for Boys (1928 – 55) Later names : St Paul's Home for Boys (1955 – 79) Address : Boys Home Road, Newhaven, Phillip Island St Paul's Training School for Boys history in brief In the 1920s and 1930s, two homes operated at Newhaven on Phillip Island. St Paul's Training School for Boys was established at Newhaven in 1928 by the Mission of St James and St John. In 1934, the Seaside G"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

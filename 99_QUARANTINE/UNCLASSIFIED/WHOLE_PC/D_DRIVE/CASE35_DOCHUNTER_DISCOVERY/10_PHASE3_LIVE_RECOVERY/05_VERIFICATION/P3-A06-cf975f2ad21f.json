@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-cf975f2ad21f",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Daily Telegraph 3 April 1953 — Newhaven Private Hospital, East Kew Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article248858156 https://nla.gov.au/nla.news-article248858156 html 1953-04-03"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://nla.gov.au/nla.news-article248858156",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/248858156",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "934413ea7491b6a925873a8d0703cc4a48756ad1fc3941a07e996473bd3f533a",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-934413ea7491b6a9",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-934413ea7491b6a9.html",
+  "sha256": "934413ea7491b6a925873a8d0703cc4a48756ad1fc3941a07e996473bd3f533a",
+  "bytes": 77619,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-934413ea7491b6a9.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: Thurs.— An Italian mental patient broke a leg today when he jumped 30 feet from a roof. The patient jumped mto tne arms oi a doctor and a police man. Aged 26, he had escaped from Newhaven Private Hospital, East Kew. Half an hour after his escape police chased him into the backyard of a house. The man vanished, but appeared a fefw seconds later on the roof of the house. For two hours he spoke in Italian to a crowd which had gathered. A speciali"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

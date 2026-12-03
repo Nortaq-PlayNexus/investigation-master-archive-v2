@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-b33591f828f1",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "The Age 22 December 1952 — Newhaven Private Hospital advertisement Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article205424607 https://nla.gov.au/nla.news-article205424607 html 1952-12-22"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://nla.gov.au/nla.news-article205424607",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/205424607",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "685505a3f74258a3a4a6d69a0fa2138c18da83e5325e0e74871b169436cbf5e6",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-685505a3f74258a3",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-685505a3f74258a3.html",
+  "sha256": "685505a3f74258a3a4a6d69a0fa2138c18da83e5325e0e74871b169436cbf5e6",
+  "bytes": 303069,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-685505a3f74258a3.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: o taking a full- time position with the company in the New Year. For full particulars apply paddle bros. pty. ltd.. paddle bros, pty. ltd.. 4 Reld-strcet. North F|t2roy. JW1195. — NEWHAVEN Private Hospital rc,3SJ\"esldent Trained Sister. King WY1120. I TTOUSE MASTER, for senior boys, XX experience and ability In hand ling boys essential. 'Apply in writ-- Ing, Warden, St. John's Home for Boys, Canterbury. — PRIVATE hospital requires wYiiPfi ned N"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

@@ -1,0 +1,25 @@
+# Saffin letter field-by-field comparison — checkpoint 006
+
+The comparison concerns the displayed pages, not authenticated DOJ originals.
+
+| Field | EFTA00265258 | EFTA00262394 | EFTA00262317 | Finding |
+|---|---|---|---|---|
+| date | Printed 8 February 2016; no visible date annotation. | Printed 8 February 2016; blue star marks added around date. | Printed 8 February 2016; blue star marks added around date. | Same printed date; variants add marks. |
+| project_description | Printed heading: "The Specialist Medical Centre" Project. | Printed heading: "The Specialist Medical Centre" Project; handwritten/typed additions identify Medical Business Plan / MSIC. | Printed heading: "The Specialist Medical Centre" Project; handwritten/typed Medical Business Plan / MSIC addition. | Same printed project; variants add Medical Business Plan/MSIC wording. |
+| period | Printed period 2007–2010. | Printed period 2007–2010; underlining/circling and added 2007–2010 narrative. | Printed period 2007–2010; marked/underlined in the annotation layer. | Same printed 2007–2010 period; annotation emphasis differs. |
+| recipient_salutation | Recipient and salutation are black-redacted in the displayed copy. | Jacqueline Pearce and Port Pirie are visibly displayed in this variant; the clean copy and V3 retain a black-redacted recipient state. | Recipient and salutation remain black-redacted in this occurrence. | Redaction state differs; V2 displays Jacqueline Pearce, V1/V3 do not. |
+| role_list | Printed list: Michael Fetherstonhaugh—Business Adviser; Craig Blieschke—Business Development Officer; Jarred Davies—Workforce Development Officer; Terry Reichelt—Economic Development Officer. | Same printed four-name/four-role list; Michael Fetherstonhaugh is circled/highlighted. OCR distortions do not establish a printed spelling change. | Same printed four-name/four-role list; Michael Fetherstonhaugh is circled/highlighted. OCR is incomplete but visual layout supports the same printed list. | Same substantive four-person list; OCR/marking differences are not printed-body proof. |
+| signature | Printed Kelly-Anne Saffin, Chief Executive Officer; faint signature visible. | Same printed Kelly-Anne Saffin, Chief Executive Officer. | Same printed Kelly-Anne Saffin, Chief Executive Officer. | Same displayed signatory/title. |
+| letterhead | Regional Development Australia Yorke and Mid North; full footer logos/partners visible. | Same RDA letterhead; lower portion includes clipped/overlaid RDA, Enterprise Connect and contact-card material not present as a clean single-page footer. | Same RDA letterhead; different crop/scan context and clipped lower contact-card/footer material compared with V1. | Same RDA family; crop/footer/contact-card presentation differs. |
+| annotations | No substantive handwriting or added relationship assertions visible on the page. | Extensive blue/red annotations assert connections involving Scott Bowman, Michael Fetherstonhaugh, Gail Gardner, Roger Gardner, Paul Gardner and Peter Bannister, plus motorcycle-club/organised-targeting language. These are annotation content only. | Distinct, shorter/differently placed blue/red annotation set, including Scott Bowman, Paul Gardner and SAPOL references; top notes also mention organised targeting. | V2 and V3 carry distinct added assertions; V1 does not. |
+| redactions | Recipient/contact area redacted; no red annotation layer. | Different redaction state from V1: recipient visible; contact-card/header areas and some lower material are obscured or clipped. | Recipient remains redacted; annotation and crop state differ from V2. | Recipient/contact redaction coverage differs. |
+| page_structure | Single clean-looking one-page letter with standard letterhead and footer. | Underlying letter page plus a visible lower contact-card/compilation layer; not a clean source-page presentation. | Single displayed page with an annotation layer and lower compilation/contact-card fragments. | Same one-page base, but compilation/contact-card layers differ. |
+| version_explanation | Clean-looking working copy. | Annotated/compiled variant. | Annotated/compiled variant. | Most consistent with later annotation and compilation-state differences; editing versus separate official versions remains unresolved. |
+
+## Assessment
+
+- Printed date, project description, 2007–2010 period, four role entries, letterhead, signatory and page structure identify one substantive letter family.
+- `EFTA00262394` displays the recipient as Jacqueline Pearce and has extensive blue/red notes; `EFTA00262317` retains a redacted recipient and a different note set; `EFTA00265258` is clean-looking.
+- The added relationship/crime assertions are annotation material, not part of the clean printed letter.
+- The differences are most consistent with later annotation and compilation/crop states, but editing before scanning, separate versions, annotation sequence and annotator identity remain **NOT ESTABLISHED**.
+- Repetition across copies is not independent corroboration.

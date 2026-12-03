@@ -1,0 +1,243 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154111.204591,
+  "sha256": "d13a19c37e4c88c9e0622368bea822e12e842bcff6c810128beb67bb1ad298b5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0036.pdf",
+    "name": "CTJH.221.06060.0036.pdf",
+    "size": 656486,
+    "mtime": 1795423583.4471169,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0036.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0036.pdf",
+      "retrieved_at": "2026-12-01T19:41:51Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0036.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0036",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0036.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0036.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 656486,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ŽJÍ^6\u0006²Òß{¢öÈsrï",
+      "¾eﬂ@ãÜúFœøÎ.ù,.Ê"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004359+10'00'",
+      "/ModDate": "D:20151002123457+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_NumBegin": "0036",
+      "/csft_bates_NumEnd": "0040",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T14:43:59",
+      "xmp_modify_date": "2015-10-02T02:34:57",
+      "xmp_metadata_date": "2015-10-02T02:34:57",
+      "xmpmm_document_id": "uuid:5e53ab63-46b8-493a-8d73-19ade8d5d2f8",
+      "xmpmm_instance_id": "uuid:1b0d877f-46f2-4b8e-8658-abaef14bf9e8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1555,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1609,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1433,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1526,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 497,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "12cadcc405b2d49169d2bf88c63b697da93d1cc772436dcc65103f1994aa636f",
+    "text_chars": 6624,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d1\\d13a19c37e4c88c9e0622368bea822e12e842bcff6c810128beb67bb1ad298b5.v001.txt",
+    "text": "/ :. \n//~ \nPRESENT: \nAPOLOGY: \nMINUTES OF THE MEETING OF THE \nARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD AT THE DIOCESAN CENTRE ON \nWEDNESDAY, 5TH MARCH, 1986. \nMost Reverend T.F. Little, D.D., K.B.E. \nMost Reverend E.G. Perkins, V.G., P.P. \nMost Reverend J.P. O'Connell,D.D. ,V.G. ,P.P. \nRev. Mgr. J.W. Murray , E.V., P.P . \nRev. Mgr. P.J. Connors , D.C.L., V.G. \nRev. W. O'Driscoll, P.P. \nRev. J. Mullally, P.P. \nRev. ~ M. Fitzpatrick \nRev. J. McMahon \nRev. J. Grech \nRev. P. Dalton \nRev. W. Attard \nMost Reverend J.A. Kelly, D.D., V.G., P.P. \nMinutes of the meeting held on 3rd and 8th January , \n1986 were read and confirmed. \n1. SABBATICAL LEAVE \nIt was decided that the matter of Sabbatical Leave \nshould be placed on the agenda for the next \nmeeting. \n2. MILITARY VACARIATE. \nIt was noted that the Archdiocese of Melbourne has \n4 priests acting as chaplains on full-time \nappointment to the Military Vacariate. It would \ntherefore appear that the Archdiocese is meeting \nits obligations according to the terms of the \nagreement. Possibly the agreement should be \nrevised. \n3. PARISH OF CAULFIELD \nIt was decided that Father Anthony Hicks should be \nappointed Administrator of the Parish of \nCaulfield. One-third of his remuneration is to \ncome from the Marriage Tribunal budget, whilst the \nremainder will come from the Parish. However, a \ndecision on the making of this appointment is to \nbe delayed until the next meeting so that some \nclarification can be made concerning the division \nof administration. \nEDA.0020.0001.0131CTJH.221.06060.0036\n\n(2) \n4. REV. D. SHEEHAN \nFather Sheehan is to be given approval for 3 \nmonths leave to carry out Y.C.W. chaplaincy duties \nin Sydney, provided he has been given a formal \napprobation by the competent authorities in \nSydney. Due attention is to be given to his \nplace of residence, which must also be approved by \nthe Archbishop of Sydney. His remuneration is \nalso to be provided for. \n5. REV. B. McCORMACK, P.P. \nIt was agreed that Father Kevin Smith should \nadminister the Parish of Kyneton from the 2nd \nApril until such time as Father McCormack has \nrecuperated from surgery. \n6. REV. JOHN VAN SUYLEN, P.P. \nIt was noted that Father Van Suylen may require \nsome extended recreational leave from his duties \nas Parish Priest of Wantirna. Father Fitzpatrick \ninformed the members that Father Van Suylen would \nbe making a retreat in March. \n7. REV. F. ELLUL \nFather Ellul has informed the Archbishop that \naccommodation is no longer available for him at \nSt. Vincent De Paul's Orphanage, South Melbourne. \nHe is to be advised to make arrangements for \nanother chaplaincy appointment. \n9. REV. B. HAYES \nFather Hayes has returned to the Archdiocese after \noverseas studies. The Vicar General is to make \narrangements for him to return to the Parish of \nEast kew as a boarder. \n10. REV. A. CALLINAN \nFather Tony Callinan has been residing at the \nBacchus March presbytery over the past month. \nHis present state of health is the repetition of \nsimilar events in the past. Probably he will \nmake a quick return to good health, but the \nsituation will require monitoring. \nEDA.0020.0001.0132CTJH.221.06060.0037\n\n(3 ) \n11. PARISH OF WILLIAMSTOWN \nBishop O'Connell will make contact with Father \nMerrick, P.P. and will monitor the demands which \nare being made on the Parish Priest. \n12. REV. J. HANNON \nIt was agreed that Father John Hannon may take up \nresidence at East Preston as a boarder on his \nreturn from Canada. \n13. PARISH OF GARDENVALE \nFather R. Pickering, P.P. has informed the \nArchbishop that he wishes to take extended leave \nof absence from the Parish of Gardenvale. The \nVicar General is to arrange for Father L. Harney, \nO.Carm. and Father R. Byrne, O.F.M. to administer \nthe Parish. \n14. REV. H. RANGER \nFather Ranger has asked the Archbishop, with the \nsupport of Father E. Smith, P.P. to be given the \nFaculties of the Archdiocese. Bishop O'Connell \nwill speak with Bishop E. Kelly, M.S.C. The \nmembers also recommended that a check should be \nmade on the insurance and Public Liability \ninsurance for the Parish of West St. Kilda. Mr. \nC. O'Malley, Catholic Church Insurance, should be \nasked to attend to this matter. \n15. ANALYSIS OF AGE & DISTRIBUTION \nThe members were in receipt of a paper prepared by \nBishop Perkins. Father P. Dalton and Father W. \nAttard are to prepare a presentation for the next \nmeeting. \n16. REV. C. BUSSER \nIt was decided that letters of excardination \nshould be granted to Father Busser so that he may \nbe incardinated into the Archdiocese of Brisbane. \nEDA.0020.0001.0133CTJH.221.06060.0038\n\n(4) \n17. REV. M. QUIGLEY \nIt was agreed that Father Quigley should be given \nan indication of the intention of the Archbishop \nto allow him to remain at Oakleigh until January, \n1989, so that he may carry out arrangements for \nthe centenary of the Parish. \n18. OVERSEAS STUDIES \nThe Archbishop noted that details for the overseas \nstudies for Fathers G. Smith, C. Toms and A. Kerin \nare to be finalised. It was noted that Father D. \nCameron has made arrangements for a supply until \nearly May after the departure of Father G. Smith. \nBishop O'Connell will discuss with Father John \nAldag, P.P. the pastoral requirements of the \nParish of Kingsville. \n19. REV. W. ATTARD \nIt was agreed that Father W. Attard should be \nassessed for the Rulla course at the Gregorian \nUniversity in Rome. \n20. PARISH OF KILMORE \nFather P. Rankin, P.P. has asked the Parish Priest \nof Yea to accept pastoral care for the Strath \nCreek Section of the Kilmore Parish. We shall \nawait further information from the two Parish \nPriests. \n21. PARISH OF RESERVOIR \nSome attention needs to be given to the \nappropriate division of administration in the \nParish of Reservoir. \n22. REV. D. COLLELLA \nLetters of excardination are to be given to Father \nCollella when he finds an \"Episcopus Benevolens\". \n23. PARISH OF MT. EVELYN \nThe Archbishop asked for some consideration to be \ngiven to the pastoral requirements of the Parish \nof Mt. Evelyn. It seems that Father Oliver is in \nneed of extended recreational leave. \nEDA.0020.0001.0134CTJH.221.06060.0039\n\n(5 ) \n24. REV. G. REYNOLDS \nFather Reynolds has asked the Archbishop to give \nhim leave to test his vocation to the \nContemplative life. It was recommended that \nFather Reynolds complete his present term of \noffice and that he is to be informed that his \ncontribution to the pastoral life of the \nArchdiocese is truly significant. \nThe next meeting of the Board will take place on the \n9TH APRIL, 1986. Father Hilton Deakin is also to be \ninvited to attend. \nEDA.0020.0001.0135CTJH.221.06060.0040\n",
+    "text_excerpt": "/ :. \n//~ \nPRESENT: \nAPOLOGY: \nMINUTES OF THE MEETING OF THE \nARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD AT THE DIOCESAN CENTRE ON \nWEDNESDAY, 5TH MARCH, 1986. \nMost Reverend T.F. Little, D.D., K.B.E. \nMost Reverend E.G. Perkins, V.G., P.P. \nMost Reverend J.P. O'Connell,D.D. ,V.G. ,P.P. \nRev. Mgr. J.W. Murray , E.V., P.P . \nRev. Mgr. P.J. Connors , D.C.L., V.G. \nRev. W. O'Driscoll, P.P. \nRev. J. Mullally, P.P. \nRev. ~ M. Fitzpatrick \nRev. J. McMahon \nRev. J. Grech \nRev. P. Dalton \nRev. W. Attard \nMost Reverend J.A. Kelly, D.D., V.G., P.P. \nMinutes of the meeting held on 3rd and 8th January , \n1986 were read and confirmed. \n1. SABBATICAL LEAVE \nIt was decided that the matter of Sabbatical Leave \nshould be placed on the agenda for the next \nmeeting. \n2. MILITARY VACARIATE. \nIt was noted that the Archdiocese of Melbourne has \n4 priests acting as chaplains on full-time \nappointment to the Military Vacariate. It would \ntherefore appear that the Archdiocese is meeting \nits obligations according to the terms of the \nagreement. Possibly the agreement should be \nrevised. \n3. PARISH OF CAULFIELD \nIt was decided that Father Anthony Hicks should be \nappointed Administrator of the Parish of \nCaulfield. One-third of his remuneration is to \ncome from the Marriage Tribunal budget, whilst the \nremainder will come from the Parish. However, a \ndecision on the making of this appointment is to \nbe delayed until the next meeting so that some \nclarification can be made concerning the division \nof administration. \nEDA.0020.0001.0131CTJH.221.06060.0036\n\n(2) \n4. REV. D. SHEEHAN \nFather Sheehan is to be given approval for 3 \nmonths leave to carry out Y.C.W. chaplaincy duties \nin Sydney, provided he has been given a formal \napprobation by the competent authorities in \nSydney. Due attention is to be given to his \nplace of residence, which must also be approved by \nthe Archbishop of Sydney. His remuneration is \nalso to be provided for. \n5. REV. B. McCORMACK, P.P. \nIt was agreed that Father Kevin Smith should \nadminister the Parish of Kyneton from the 2nd \nApril until such time as Father McCormack has \nrecuperated from surgery. \n6. REV. JOHN VAN SUYLEN, P.P. \nIt was noted that Father Van Suylen may require \nsome extended recreational leave from his duties \nas Parish Priest of Wantirna. Father Fitzpatrick \ninformed the members that Father Van Suylen would \nbe making a retreat in March. \n7. REV. F. ELLUL \nFather Ellul has informed the Archbishop that \naccommodation is no longer available for him at \nSt. Vincent De Paul's Orphanage, South Melbourne. \nHe is to be advised to make arrangements for \nanother chaplaincy appointment. \n9. REV. B. HAYES \nFather Hayes has returned to the Archdiocese after \noverseas studies. The Vicar General is to make \narrangements for him to return to the Parish of \nEast kew as a boarder. \n10. REV. A. CALLINAN \nFather Tony Callinan has been residing at the \nBacchus March presbytery over the past month. \nHis present state of health is the repetition of \nsimilar events in the past. Probably he will \nmake a quick return to good health, but the \nsituation will require monitoring. \nEDA.0020.0001.0132CTJH.221.06060.0037\n\n(3 ) \n11. PARISH OF WILLIAMSTOWN \nBishop O'Connell will make contact with Father \nMerrick, P.P. and will monitor the demands which \nare being made on the Parish Priest. \n12. REV. J. HANNON \nIt was agreed that Father John Hannon may take up \nresidence at East Preston as a boarder on his \nreturn from Canada. \n13. PARISH OF GARDENVALE \nFather R. Pickering, P.P. has informed the \nArchbishop that he wishes to take extended leave \nof absence from the Parish of Gardenvale. The \nVicar General is to arrange for Father L. Harney, \nO.Carm. and Father R. Byrne, O.F.M. to administer \nthe Parish. \n14. REV. H. RANGER \nFather Ranger has asked the Archbishop, with the \nsupport of Father E. Smith, P.P. to be given the \nFaculties of the Archdiocese. Bishop O'Connell \nwill speak with Bishop E. Kelly, M.S.C. The \nmembers also recommended that a check should be \nmade on the insurance and Public Liability \ninsurance for the Parish of West St. Kilda. Mr. \nC. O'Malley, Catholic Church Insurance, should be \nasked to attend to this matter. \n15. ANALYSIS OF AGE & DISTRIBUTION \nThe members were in receipt of a paper prepared by \nBishop Perkins. Father P. Dalton and Father W. \nAttard are to prepare a presentation for the next \nmeeting. \n16. REV. C. BUSSER \nIt was decided that letters of excardination \nshould be granted to Father Busser so that he may \nbe incardinated into the Archdiocese of Brisbane. \nEDA.0020.0001.0133CTJH.221.06060.0038\n\n(4) \n17. REV. M. QUIGLEY \nIt was agreed that Father Quigley should be given \nan indication of the intention of the Archbishop \nto allow him to remain at Oakleigh until January, \n1989, so that he may carry out arrangements for \nthe centenary of the Parish. \n18. OVERSEAS STUDIES \nThe Archbishop noted that details for the overseas \nstudies for Fathers G. Smith, C. Toms and A. Kerin \nare to be finalised. It was noted that Father D. \nCameron has made arrangements for a supply until \nearly May after the departure of Father G. Smith. \nBishop O'Connell will discuss with Father John \nAldag, P.P. the pastoral requirements of the \nParish of Kingsville. \n19. REV. W. ATTARD \nIt was agreed that Father W. Attard should be \nassessed for the Rulla course at the Gregorian \nUniversity in Rome. \n20. PARISH OF KILMORE \nFather P. Rankin, P.P. has asked the Parish Priest \nof Yea to accept pastoral care for the Strath \nCreek Section of the Kilmore Parish. We shall \nawait further information from the two Parish \nPriests. \n21. PARISH OF RESERVOIR \nSome attention needs to be given to the \nappropriate division of administration in the \nParish of Reservoir. \n22. REV. D. COLLELLA \nLetters of excardination are to be given to Father \nCollella when he finds an \"Episcopus Benevolens\". \n23. PARISH OF MT. EVELYN \nThe Archbishop asked for some consideration to be \ngiven to the pastoral requirements of the Parish \nof Mt. Evelyn. It seems that Father Oliver is in \nneed of extended recreational leave. \nEDA.0020.0001.0134CTJH.221.06060.0039\n\n(5 ) \n24. REV. G. REYNOLDS \nFather Reynolds has asked the Archbishop to give \nhim leave to test his vocation to the \nContemplative life. It was recommended that \nFather Reynolds complete his present term of \noffice and that he is to be informed that his \ncontribution to the pastoral life of the \nArchdiocese is truly significant. \nThe next meeting of the Board will take place on the \n9TH APRIL, 1986. Father Hilton Deakin is also to be \ninvited to attend. \nEDA.0020.0001.0135CTJH.221.06060.0040\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "meeting"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<994ACD5E3606B2D2DF7BA2F6C87372EF><BE659440E3DCFA469CF8CE2EF92C2ECA>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "/ :. //~"
+    ]
+  },
+  "analysis_fingerprint": "116fca4b7dfd4b1083db67e58bd1953bb09d888610b7162227a2ae31ef79ac08",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d1\\d13a19c37e4c88c9e0622368bea822e12e842bcff6c810128beb67bb1ad298b5.v001.json"
+}

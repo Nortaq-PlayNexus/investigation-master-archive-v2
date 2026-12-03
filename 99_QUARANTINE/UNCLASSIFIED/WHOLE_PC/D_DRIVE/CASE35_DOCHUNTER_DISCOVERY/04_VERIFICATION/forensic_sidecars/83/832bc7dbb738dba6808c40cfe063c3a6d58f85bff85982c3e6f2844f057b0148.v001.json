@@ -1,0 +1,197 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146113.6852767,
+  "sha256": "832bc7dbb738dba6808c40cfe063c3a6d58f85bff85982c3e6f2844f057b0148",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COR.9999.014.0003_R_0.pdf",
+    "name": "COR.9999.014.0003_R_0.pdf",
+    "size": 233807,
+    "mtime": 1795422101.913418,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COR.9999.014.0003_R_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COR.9999.014.0003_R_0.pdf",
+      "retrieved_at": "2026-12-01T17:28:33Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COR.9999.014.0003_R_0.pdf"
+    ],
+    "archival_identifiers": [
+      "COR.9999.014.0003_R",
+      "COR.9999.014.0004_R",
+      "COR.9999.014.0003_R_0"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 233807,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "4ae0eb44ffbc87dea5745bd3b7359fb6",
+        "truncated": false
+      },
+      "i7ðé“M×Nı´Ó\u0015Û¥¼ô"
+    ],
+    "metadata": {
+      "/Author": "william.argent",
+      "/CreationDate": "D:20160412122541+10'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20160412122712+10'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COR.9999.014.0003.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/04/2016",
+      "/iCourts.Stamper.Time": "12:27 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COR.9999.014.0003.riv"
+      },
+      "dc_creator": [
+        "william.argent"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2016-04-12T02:25:41",
+      "xmp_modify_date": "2016-04-12T02:27:12",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2016-04-12T02:27:12",
+      "xmpmm_document_id": "uuid:fd83c352-c436-40bd-9734-ae7e7ad5379d",
+      "xmpmm_instance_id": "uuid:20ba2476-8b3b-4171-a8b4-a757fe11d9d6",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2372,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 665,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b6974e1b628b810ccf85243e7f4deede9bbbed766035f8663ff24138d6d4ff01",
+    "text_chars": 3038,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\83\\832bc7dbb738dba6808c40cfe063c3a6d58f85bff85982c3e6f2844f057b0148.v001.txt",
+    "text": "Our reference . \nMORJKH/CATH4300-911 2779 \nYour reference \n18 March 2016 \nBy email \nMr Tony Giugni \n8 Chlfley \n8-12 ChifJey Square Sydney NSW 2000 \nGPO Box 9925 Sydney NSW 2001 \nTel +61 29210 6500 \nFax +6129210 6611 \nwww.corfs.com.a u \nRoyal Commission into lnstitutiof'!al \nResponses into Child Sexual Abuse \nGPO Box 5283 \nSydney NSW 2001 \nDear Mr Giugni \nRoyal Commission into Institutional Responses \nCORRS \nCHAM6ERS \nWESTGARTH \nlavvyers . \nSydney \nMelboumc \nOr1shane \nPer1h \nto Child Sexual Abuse (Royal Commission} I Case Study 28 \nWe refer to the hearing of Cardinal Pell's evidence to the Royal Commission from \n29 February to 3 March 2016 and the folder of documents marked exhibit 28-148. \nCardinal Pell's counsel reserved the tender of, inter alia, the document behind tab 7, being \na canonical advice prepared by Cardinal Velasio De Paolis on !he compentencles of the \nCollege of Consultors and the Diocesan Consultors (T16557:36-39). This followed a \nrequest from Counsel Assisting to be provided with a copy of the letter of instruction in \nrelation to that advice, In respect of which instructions needed to be sought. \nOn behalf of Cardinal Pell we press the tender of Cardinal De Paolis' advice. We are \nInstructed that Cardinal Pell made an oral request to Cardinal De Paolis to provide an \naccurate description of the role of consulter and hence assist the Royal Commission. \nCardinal De Paolis is a professional Canon Lawyer and retired Professor of Canon Law \nwho lectured and worked in Church law from 1971 until the present. and was a member of \nthe Supreme Tribunal of the Apostolic Segnatura (t11e Highest Appellate Court of the \nChurch) and the Pontifical Commission for the Interpretation of Legislative Texts (both from \n2010 untll 2015). Cardinal De Paolis holds a: \n(a) law degree from La Sapienza University; \n(b) licentiate in theology from the Pontifical University of Saint Thomas Aquinas; and \n(c) doctorate In canon law from the Pontifical Gregorian University. \nFrom 1971to1980, Cardinal De Paolis was an Extraordinary Professor, and from 1983 \nonward, an Ordinary Professor of !he Faculty of Canon Law at the Pontifical Gregorian \nUniversity. From 1987 on, he was also appointed a Professor at tile Pontifical Urbanlan \nUniversity; and became Dean of the Faculty of Theology in 1998. In 2003 he was \nl. \n15428270/1 \nCOR.9999.014.0003_R\n18 Marc~ 2016 \nRoyal Commission Into Institutional Response~ into Child Sexual \nAbuse \nRoyal Commission into Institutional Responses \nto Chlld Sexual Abuse {Royal Commission) I Case Study 28 \n.. \nnominated Secretary of the Supreme Tribunal of the Apostolic Segnatura. In 2008 Cardinal \nDe Paolis became President of the Prefecture forthe Economic Affiars of lhe Holy See and \nretired from that role in 2011. He is one of the most senior and respected church lawyers in \nthe Vatican. \nIf the Commission has any queries, please contact the. writer. \nYours failhfully \nCorrs Chambers Westgarth \n#P~ \nMichael do Rozario \nPartner \n15426270/1 page 2. \nCOR.9999.014.0004_R",
+    "text_excerpt": "Our reference . \nMORJKH/CATH4300-911 2779 \nYour reference \n18 March 2016 \nBy email \nMr Tony Giugni \n8 Chlfley \n8-12 ChifJey Square Sydney NSW 2000 \nGPO Box 9925 Sydney NSW 2001 \nTel +61 29210 6500 \nFax +6129210 6611 \nwww.corfs.com.a u \nRoyal Commission into lnstitutiof'!al \nResponses into Child Sexual Abuse \nGPO Box 5283 \nSydney NSW 2001 \nDear Mr Giugni \nRoyal Commission into Institutional Responses \nCORRS \nCHAM6ERS \nWESTGARTH \nlavvyers . \nSydney \nMelboumc \nOr1shane \nPer1h \nto Child Sexual Abuse (Royal Commission} I Case Study 28 \nWe refer to the hearing of Cardinal Pell's evidence to the Royal Commission from \n29 February to 3 March 2016 and the folder of documents marked exhibit 28-148. \nCardinal Pell's counsel reserved the tender of, inter alia, the document behind tab 7, being \na canonical advice prepared by Cardinal Velasio De Paolis on !he compentencles of the \nCollege of Consultors and the Diocesan Consultors (T16557:36-39). This followed a \nrequest from Counsel Assisting to be provided with a copy of the letter of instruction in \nrelation to that advice, In respect of which instructions needed to be sought. \nOn behalf of Cardinal Pell we press the tender of Cardinal De Paolis' advice. We are \nInstructed that Cardinal Pell made an oral request to Cardinal De Paolis to provide an \naccurate description of the role of consulter and hence assist the Royal Commission. \nCardinal De Paolis is a professional Canon Lawyer and retired Professor of Canon Law \nwho lectured and worked in Church law from 1971 until the present. and was a member of \nthe Supreme Tribunal of the Apostolic Segnatura (t11e Highest Appellate Court of the \nChurch) and the Pontifical Commission for the Interpretation of Legislative Texts (both from \n2010 untll 2015). Cardinal De Paolis holds a: \n(a) law degree from La Sapienza University; \n(b) licentiate in theology from the Pontifical University of Saint Thomas Aquinas; and \n(c) doctorate In canon law from the Pontifical Gregorian University. \nFrom 1971to1980, Cardinal De Paolis was an Extraordinary Professor, and from 1983 \nonward, an Ordinary Professor of !he Faculty of Canon Law at the Pontifical Gregorian \nUniversity. From 1987 on, he was also appointed a Professor at tile Pontifical Urbanlan \nUniversity; and became Dean of the Faculty of Theology in 1998. In 2003 he was \nl. \n15428270/1 \nCOR.9999.014.0003_R\n18 Marc~ 2016 \nRoyal Commission Into Institutional Response~ into Child Sexual \nAbuse \nRoyal Commission into Institutional Responses \nto Chlld Sexual Abuse {Royal Commission) I Case Study 28 \n.. \nnominated Secretary of the Supreme Tribunal of the Apostolic Segnatura. In 2008 Cardinal \nDe Paolis became President of the Prefecture forthe Economic Affiars of lhe Holy See and \nretired from that role in 2011. He is one of the most senior and respected church lawyers in \nthe Vatican. \nIf the Commission has any queries, please contact the. writer. \nYours failhfully \nCorrs Chambers Westgarth \n#P~ \nMichael do Rozario \nPartner \n15426270/1 page 2. \nCOR.9999.014.0004_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COR.9999.014.0003_R",
+        "COR.9999.014.0004_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "18 March 2016",
+        "3 March 2016"
+      ],
+      "bates_or_control": [
+        "reference . MORJKH/CATH4300-911",
+        "reference",
+        "documents",
+        "exhibit 28-148",
+        "document behind",
+        "doctorate"
+      ],
+      "agency_names": [],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Royal Commission into Institutional Responses"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COR.9999.014.0003.riv",
+      "{'x-default': 'COR.9999.014.0003.riv'}",
+      "Our reference . MORJKH/CATH4300-911 2779"
+    ]
+  },
+  "analysis_fingerprint": "ef0df79d43b153949f496d4f6e634d86a65203efae04d45aea1dd46758faa142",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\83\\832bc7dbb738dba6808c40cfe063c3a6d58f85bff85982c3e6f2844f057b0148.v001.json"
+}

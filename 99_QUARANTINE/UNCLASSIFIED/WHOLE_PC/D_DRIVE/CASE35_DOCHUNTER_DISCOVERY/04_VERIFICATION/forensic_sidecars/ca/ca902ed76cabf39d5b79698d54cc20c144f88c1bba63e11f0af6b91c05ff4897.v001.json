@@ -1,0 +1,137 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796172838.2921898,
+  "sha256": "ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897__COMPLETED-AGAR-SECTION2-202021.pdf",
+    "name": "ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897__COMPLETED-AGAR-SECTION2-202021.pdf",
+    "size": 249580,
+    "mtime": 1796172838.0225987,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://betchworth-pc.gov.uk/wp-content/uploads/2026/08/COMPLETED-AGAR-SECTION2-202021.pdf",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897__COMPLETED-AGAR-SECTION2-202021.pdf",
+      "retrieved_at": "2026-12-02T00:53:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "https://betchworth-pc.gov.uk/wp-content/uploads/2026/08/COMPLETED-AGAR-SECTION2-202021.pdf"
+    ],
+    "archival_identifiers": [
+      "ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897__COMPLETED-AGAR-SECTION2-202021"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 249580,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ÂÓ®s−\u0015QH“ŁÖ\u0005Ê–•}",
+      "ÂÓ®s−\u0015QH“ŁÖ\u0005Ê–•}"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20210612115904+01'00'",
+      "/ModDate": "D:20210612115904+01'00'",
+      "/Producer": "EPSON Scan"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "EPSON Scan",
+      "xmp_create_date": "2021-06-12T10:59:04",
+      "xmp_modify_date": "2021-06-12T10:59:04",
+      "xmp_metadata_date": "2021-06-12T10:59:04",
+      "xmpmm_document_id": "uuid:421b8711-8855-487a-959c-7e07fc47e8c1",
+      "xmpmm_instance_id": "uuid:02523f93-0ea9-4cf7-ba32-91f718f77a73",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 1,
+      "image_count": 1,
+      "text_pages": 0,
+      "blank_or_image_only_pages": 1,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "has_text": false,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.0,
+            "top": 842.0,
+            "width": 595.0,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.0,
+            "top": 842.0,
+            "width": 595.0,
+            "height": 842.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text_chars": 0,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897__COMPLETED-AGAR-SECTION2-202021.pdf.extracted.txt",
+    "text": "",
+    "text_excerpt": ""
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<C2D3AE738A1551488D95D605CA85807D><C2D3AE738A1551488D95D605CA85807D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": []
+  },
+  "analysis_fingerprint": "9d2a0b66cc0f0a609fff066c625caeb990a4d7f1269c9f3d1f99f33707c7b382",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ca\\ca902ed76cabf39d5b79698d54cc20c144f88c1bba63e11f0af6b91c05ff4897.v001.json"
+}

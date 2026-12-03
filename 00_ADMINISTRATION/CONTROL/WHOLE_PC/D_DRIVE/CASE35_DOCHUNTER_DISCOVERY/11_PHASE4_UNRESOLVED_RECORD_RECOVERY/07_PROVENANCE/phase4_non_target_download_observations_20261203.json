@@ -1,0 +1,41 @@
+{
+  "schema": "case35.phase4.non_target_download_observations",
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-02T15:19:52.486849+00:00",
+  "policy": "User-supplied local downloads are recorded for audit only; they are not target evidence, are not added to the VPRS 24 source register, and do not establish catalogue identity, custody, PID, inquest number or finding.",
+  "target_boundary": {
+    "excluded_from": [
+      "P2-COURT-007",
+      "P3-A07",
+      "VPRS 24/71/827A",
+      "Kevin Joseph Storey/Story Newhaven inquest"
+    ],
+    "site_boundary": "No inference or cross-reference was made between these downloads and Kew/East Kew Newhaven Private Hospital.",
+    "acquisition_status": "USER_SUPPLIED_LOCAL_DOWNLOADS_NOT_PHASE4_FETCHES",
+    "v7_gate_status": "NO_PHASE4_GATE_ASSIGNED"
+  },
+  "observations": [
+    {
+      "observation_id": "P4-OBS-USER-PROV-0134952103",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\httpsimages.prov.vic.gov.aumanifests0134952103imagesmanifest.pdf",
+      "source_url_inferred_from_filename": "https://images.prov.vic.gov.au/manifests/0134952103/images/manifest.pdf",
+      "bytes": 10786208,
+      "sha256": "c0e6cc6410e64163692e07a63caf41ef504b00b435739d9474d3c1394bbac7b9",
+      "pages": 9,
+      "observed_description": "Image-only 1924 George Morris inquest PDF; visual review and OCR did not identify Storey, Story, Newhaven or a 1975 reference.",
+      "disposition": "NON_TARGET_OBSERVATION_QUARANTINED"
+    },
+    {
+      "observation_id": "P4-OBS-USER-PROV-5134981457",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\httpsimages.prov.vic.gov.aumanifests5134981457imagesmanifest.pdf",
+      "source_url_inferred_from_filename": "https://images.prov.vic.gov.au/manifests/5134981457/images/manifest.pdf",
+      "bytes": 13882620,
+      "sha256": "26e7e125e87eb8c8af77d762969c2031d0c509a43fc9c1e07bdaf961668c3f15",
+      "pages": 12,
+      "observed_description": "Image-only 1924 John Buist Walker inquest PDF; visual review and OCR did not identify Storey, Story, Newhaven or a 1975 reference.",
+      "disposition": "NON_TARGET_OBSERVATION_QUARANTINED"
+    }
+  ],
+  "no_target_status_change": true,
+  "no_phase2_or_phase3_modification": true
+}

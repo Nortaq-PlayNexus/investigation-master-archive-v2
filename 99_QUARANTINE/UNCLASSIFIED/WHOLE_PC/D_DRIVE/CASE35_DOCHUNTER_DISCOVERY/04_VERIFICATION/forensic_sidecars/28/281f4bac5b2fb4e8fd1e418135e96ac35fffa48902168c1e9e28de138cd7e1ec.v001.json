@@ -1,0 +1,211 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158565.7924507,
+  "sha256": "281f4bac5b2fb4e8fd1e418135e96ac35fffa48902168c1e9e28de138cd7e1ec",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0074_R.pdf",
+    "name": "CTJH.222.02001.0074_R.pdf",
+    "size": 751772,
+    "mtime": 1795424528.1882699,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0074_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0074_R.pdf",
+      "retrieved_at": "2026-12-01T20:56:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0074_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02001.0074_R",
+      "CTJH.222.02001.0075_R",
+      "CTJH.222.02001.0076_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0074_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0074_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 751772,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0017oˇ )@!C„HèàªHÁ,",
+      {
+        "hex": "b4bab1c77889bf4a9ba0739c3dd9de9f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184357+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184357+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:57",
+      "xmp_modify_date": "2015-11-11T07:43:57",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:57",
+      "xmpmm_document_id": "uuid:954f0ef1-4760-4ed2-a0a3-6d259e2765b5",
+      "xmpmm_instance_id": "uuid:751b94ca-f758-4f65-9370-29f103616c30",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2241,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.0,
+            "top": 856.0,
+            "width": 623.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.0,
+            "top": 856.0,
+            "width": 623.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2494,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.0,
+            "top": 861.0,
+            "width": 629.0,
+            "height": 874.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.0,
+            "top": 861.0,
+            "width": 629.0,
+            "height": 874.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 439,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.68,
+            "top": 857.56,
+            "width": 624.68,
+            "height": 870.56
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.68,
+            "top": 857.56,
+            "width": 624.68,
+            "height": 870.56
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "566849a19ca84df712af78c6832270359cede7cff92589108f1781257cdcf83a",
+    "text_chars": 5176,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\28\\281f4bac5b2fb4e8fd1e418135e96ac35fffa48902168c1e9e28de138cd7e1ec.v001.txt",
+    "text": ",· \n( \n.,.. -- ·,phone 762 7300 \nRev. T.M.Doyle \nDirector \ncatholic Education Offic \nP.O. Box 146 \nEAST MELBOURNE 3002. \nCONFIDENTIAL \nDear Father Doyle, \nCATHOLIC EDUCATION OFFICE \nOF VICTORIA \nWantima South Group \nSuite 2, 173 Boronia Road, \nBoronia 3155 \nMarch, 1988. \nI am writing regarding two matters which have arisen recently at \nHoly Family School, Doveton. \nThe first incident regards a complaint from a parent, Mrs \nldj•f4i1IF1, who maintains that Father Searson struck her son to the \nface with a clipboard last Wednesday, 9th March. In my \ndis cuss ions w.i th Mrs l;Jj•f4il# and in speaking with her son, \nl;Jij1f.rDJil#I, it appears as though Father Searson requested !\"\";J'\"\"j\"\"'1t .. {.1 ... i\"\"\"I'\"\"#• to \n:serve at Mass on the Wednesday morning. l;Jj•f+t;il# was no'E rostered \nto do such and so he did not attend. Just before the end of \nschool Father Searson spoke to a number of boys from the Grade 5 \nand 6 class, of which l;Jij•f4414 is a member, and when l;Jij1f.rDJil#I \nindicated his reasons for not attending Father clipped him across \nthe face. As a result Mrs ldj•f4+1Flmaintains that she needed to \napply an ice-pack to his cheek on his arrival at home and that he \nwas absent for the next two days because of the injury. There was \nno physical evidence of the injury when I visited the home today. \nMrsldj•f4i1lj~irnmediately approached Father Searson about the \nincident and he denied that it took place. I understand that she \nthen visited the Vicar General on Friday the llth March. \nThis evening I spoke with Father Searson about the incident and \nhe again denied the charge saying that he may have tappedld#l•f4414 \non the shoulder but that nothing else happened. He indicated that \nhe could present children who were present at the time and who \nsaw what happened to assist me in clarifying the situation. Mrs \nl;Jj•f4i1lj1] was also prepared to nominate witnesses who saw the \nevent take place. I reminded him of the risks involved in \ntouching any children in any way what so ever. \nIt is my opinion that to pursue the matter further will not help \nto clarify the situation. Father Searson has lead me to believe \nthat he would not, and will not strike children and that he will \nCTJH.222.02001.0074_R\n.-. \nbe more careful in his work with children. I have passed this on \nto Mrs l~j•f+tffl:Wand she is happy with the assurance about the \nfuture, and unless you wish me to pursue the matter any further, \nI shall let it rest at this point. \nThe second matter is also one of serious concern to me and \nregards an incident which took place sometime last week. This \nmatter has been drawn to my attention by staff as it was related \nto them by children. Co-incidently, Mrs l;Jij1f4i1l#I and i;Jj•f+tffl:W \nraised the matter with me during my visit to their home. \nEarly one morning, last week, children maintain that Father \nSearson and his dog came across a cat lying in the school grounds \nnear a boundary fence. According to the children the cat was \nalive. Father picked the cat up by the tail, swung it around \nthrough the air and threw it over the cyclone wire fence which \nsurrounds the school grounds. The cat lay dead on the nature \nstrip. Father asked the children not to say anything about this \nevent. I raised this matter with Father Searson, this evening, \nand he agreed that the details were correct except that the cat \nwas dead before he picked it up by the tail, swung it around and \nthrew it over the fence. He did this because the cat would be a \nhealth hazard to children. I suggested that a dead cat on the \nnature strip might equally be a health hazard to which he replied \nthat it was then the Council's responsibility, not his \nresponsibility if it was on the nature strip. I further suggested \nthat the responsible action would have been to bury the cat or \narrange for its disposal himself and that to do what he did, \nregardless of whether children were present or not, was not \nprudent and should not have taken place. He answered that he \ndidn't think clearly at the time, as he was in a hurry to get to \n8.30am Mass. He agreed that it was not the right thing to do. \nI am not sure what I can say in regard to this incident except \nthat such an act, whether the cat was alive or not, leaves me \nspeechless and wondering why Father Searson acted in such a way. \nI initially found the story from the teachers hard to believe and \nstill find the circumstances surrounding this event, astonishing. \nThese two incidents add to the already very long list of \ninappropriate and unusual events which I have detailed in many \nletters. These particular events are just two which have recently \noccured, and which have caused the Principal and staff further \nCTJH.222.02001.0075_R\nongoing concern about the leadership which is offered by Father \nSearson to the school community. I support such concern on their \npart and believe that relationships between staff and Father \nSearson are very poor and that his actions are the major \ncontributing factor to this state of affairs. \nShould you require any further information please let me know, \nYours sincerely \nAllan Dooley \nEducational Consultant. \nCTJH.222.02001.0076_R",
+    "text_excerpt": ",· \n( \n.,.. -- ·,phone 762 7300 \nRev. T.M.Doyle \nDirector \ncatholic Education Offic \nP.O. Box 146 \nEAST MELBOURNE 3002. \nCONFIDENTIAL \nDear Father Doyle, \nCATHOLIC EDUCATION OFFICE \nOF VICTORIA \nWantima South Group \nSuite 2, 173 Boronia Road, \nBoronia 3155 \nMarch, 1988. \nI am writing regarding two matters which have arisen recently at \nHoly Family School, Doveton. \nThe first incident regards a complaint from a parent, Mrs \nldj•f4i1IF1, who maintains that Father Searson struck her son to the \nface with a clipboard last Wednesday, 9th March. In my \ndis cuss ions w.i th Mrs l;Jj•f4il# and in speaking with her son, \nl;Jij1f.rDJil#I, it appears as though Father Searson requested !\"\";J'\"\"j\"\"'1t .. {.1 ... i\"\"\"I'\"\"#• to \n:serve at Mass on the Wednesday morning. l;Jj•f+t;il# was no'E rostered \nto do such and so he did not attend. Just before the end of \nschool Father Searson spoke to a number of boys from the Grade 5 \nand 6 class, of which l;Jij•f4414 is a member, and when l;Jij1f.rDJil#I \nindicated his reasons for not attending Father clipped him across \nthe face. As a result Mrs ldj•f4+1Flmaintains that she needed to \napply an ice-pack to his cheek on his arrival at home and that he \nwas absent for the next two days because of the injury. There was \nno physical evidence of the injury when I visited the home today. \nMrsldj•f4i1lj~irnmediately approached Father Searson about the \nincident and he denied that it took place. I understand that she \nthen visited the Vicar General on Friday the llth March. \nThis evening I spoke with Father Searson about the incident and \nhe again denied the charge saying that he may have tappedld#l•f4414 \non the shoulder but that nothing else happened. He indicated that \nhe could present children who were present at the time and who \nsaw what happened to assist me in clarifying the situation. Mrs \nl;Jj•f4i1lj1] was also prepared to nominate witnesses who saw the \nevent take place. I reminded him of the risks involved in \ntouching any children in any way what so ever. \nIt is my opinion that to pursue the matter further will not help \nto clarify the situation. Father Searson has lead me to believe \nthat he would not, and will not strike children and that he will \nCTJH.222.02001.0074_R\n.-. \nbe more careful in his work with children. I have passed this on \nto Mrs l~j•f+tffl:Wand she is happy with the assurance about the \nfuture, and unless you wish me to pursue the matter any further, \nI shall let it rest at this point. \nThe second matter is also one of serious concern to me and \nregards an incident which took place sometime last week. This \nmatter has been drawn to my attention by staff as it was related \nto them by children. Co-incidently, Mrs l;Jij1f4i1l#I and i;Jj•f+tffl:W \nraised the matter with me during my visit to their home. \nEarly one morning, last week, children maintain that Father \nSearson and his dog came across a cat lying in the school grounds \nnear a boundary fence. According to the children the cat was \nalive. Father picked the cat up by the tail, swung it around \nthrough the air and threw it over the cyclone wire fence which \nsurrounds the school grounds. The cat lay dead on the nature \nstrip. Father asked the children not to say anything about this \nevent. I raised this matter with Father Searson, this evening, \nand he agreed that the details were correct except that the cat \nwas dead before he picked it up by the tail, swung it around and \nthrew it over the fence. He did this because the cat would be a \nhealth hazard to children. I suggested that a dead cat on the \nnature strip might equally be a health hazard to which he replied \nthat it was then the Council's responsibility, not his \nresponsibility if it was on the nature strip. I further suggested \nthat the responsible action would have been to bury the cat or \narrange for its disposal himself and that to do what he did, \nregardless of whether children were present or not, was not \nprudent and should not have taken place. He answered that he \ndidn't think clearly at the time, as he was in a hurry to get to \n8.30am Mass. He agreed that it was not the right thing to do. \nI am not sure what I can say in regard to this incident except \nthat such an act, whether the cat was alive or not, leaves me \nspeechless and wondering why Father Searson acted in such a way. \nI initially found the story from the teachers hard to believe and \nstill find the circumstances surrounding this event, astonishing. \nThese two incidents add to the already very long list of \ninappropriate and unusual events which I have detailed in many \nletters. These particular events are just two which have recently \noccured, and which have caused the Principal and staff further \nCTJH.222.02001.0075_R\nongoing concern about the leadership which is offered by Father \nSearson to the school community. I support such concern on their \npart and believe that relationships between staff and Father \nSearson are very poor and that his actions are the major \ncontributing factor to this state of affairs. \nShould you require any further information please let me know, \nYours sincerely \nAllan Dooley \nEducational Consultant. \nCTJH.222.02001.0076_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02001.0074_R",
+        "CTJH.222.02001.0075_R",
+        "CTJH.222.02001.0076_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02001.0074_R",
+        "CTJH.222.02001.0075_R",
+        "CTJH.222.02001.0076_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "· ("
+    ]
+  },
+  "analysis_fingerprint": "fabb78b962034172eae7b032b04f8a46c52b85c4bc467f48b5381a50484e9514",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\28\\281f4bac5b2fb4e8fd1e418135e96ac35fffa48902168c1e9e28de138cd7e1ec.v001.json"
+}

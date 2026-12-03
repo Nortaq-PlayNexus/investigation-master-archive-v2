@@ -1,0 +1,205 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144560.7355168,
+  "sha256": "ef89b65474a07545aba0614f8b86ab38ce4e1dcce45846c8b2edb1589b3db399",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0253_R.pdf",
+    "name": "COM.0078.0001.0253_R.pdf",
+    "size": 468535,
+    "mtime": 1795421674.216451,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0253_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0253_R.pdf",
+      "retrieved_at": "2026-12-01T17:02:40Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0253_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0253_R",
+      "COM.0078.0001.0254_R",
+      "COM.0078.0001.0255_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 468535,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0015¥~!™\u0006ØO‰}WJ¸÷bè",
+      "I+^Z]ﬂ˙L£èyºžcÖ\n"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:3cb2e163-f712-4a0b-a92b-93d675e2f6d7",
+      "xmpmm_instance_id": "uuid:b23dd412-c4db-4059-abaa-da4271c95928",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1971,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 706,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 67,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "20915a9bbfd9cb16963bb370fdb1027e18983ddecb5d978e8dcfbcabeda33d5c",
+    "text_chars": 2746,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ef\\ef89b65474a07545aba0614f8b86ab38ce4e1dcce45846c8b2edb1589b3db399.v001.txt",
+    "text": "I \nCATHOLIC EDUCATION OFFICE DATE : 20 August, 1996 \nTO \nFROM \n. RE \nI \nINTRA - OFFICE MEMO \nI c6NFf BMf ll \nREF. NO.: \nCONF\\DEN1\\~L \nRev. T. M. Doyle \nMs Maria Kirkwood \nFATHER PETER SEARSON - HOLY FAMILY, DOVETON \n:.· \n·_, \nAs you would be aware'· complaints have consistently \nreached this Office with r 'egards .to Fr. Searson since 1982. \nThe complaints range from concerns over financial management \nissues (Building program _: , Sunbury 1982; purchase of a motor \n( -, vehicle 1982) to alleged harassment of parents, (Mrs. 1'19•1441# \n1989) and pupils (April 1993 - knife to chest of female \nstudent) and some referenc'e to possible \nchildren (November 1985) . f.~9;;}£~,~:~)1~1E,~:cei¥ \n'i\\',~~~· ~.~?Jy:)8/RilJc.fla'fti(~8W~~''f;f0w\\'(i·3IT~May',Y~f:dl~::~ ~\\),/f:litiP'. ~§~~h \"s summ ...... o \" \nissues. The letter from Richard West notes that while name \nof the allegations appear strong enough to warrant charges \nit states \"the fact that over the years a number of \nsuggestions have been made from a number of different people \nthat there is something urttoward about Father Searson's \nbehaviour with children is '. ~ in my view, sufficient to \nwarrant· some investigation':. of his conduct inview of his \nposition of responsibilit ~!. to the .'children· in. his Parish\",. \nOn Friday June 25, 1J~93 a meeting was held in the VG' s \nOffice. Present were, Mori~igno:t Cudmor'e, Fr. Searson and \nyourself. Notes of the irlterview indicate that the VG \ninformed Fr. Searson that ~he was being giVen\\ a formal \nwarning in accordance wit ~~ Canoris ~ 1740 :;a:ria.'::·1 '.741, to be \nconfirmed in writing. ''(''. . \nFurther concerns have been raised at various times this \nyear by Mr. Ray Adams, the Principal of Holy Family, \nDoveton. His complaints range, yet again, from financial \nmatters (qualified audit 1995; use of school funds for \nmaintenance of the presbytery) and issues of staff harassment \nii{; \n:t?:::-\n··:f \n'{ Page 1 \n'···.· \nCOM.0078.0001.0253_R\nCATHOLIC EDUCATION OFFICE DATE : 20 August, 1996 \nI \nINTRA - OFFICE MEMO \nI coNFIDENTIAL \nREF. NO.: \nTO Rev. T. M. Doyle \nFROM Ms Maria Kirkwood \nRE FATHER PETER SEARSON - HOLY FAMILY, DOVETON \nA formal letter of complaint reached this Office on \n9 August from two members of staff who experienced public \nhumiliation during a parish weekday Mass. \nI believe that the school community requires more \nsupport than the Office can give in the pastoral sense.~;~A~~~ \n. ful 1 :.•invest:igation:,and. f ... or: the·.·<remo:val.,..of .• Fr ..• Si=arson; woul.d \n<- -~;§-:~m;iY;f. oi;,;'.,i§@:r:<:-;~;:::;f~~;~:~,-'Sri-~-tf l,:~;~~'rf§~~,§-§';~:-\\~~-~j};rs&:~ '~/~::~~~~~;~f -zf-<'\", \n~age 2 \nCOM.0078.0001.0254_R\na~~ ~~!!~ ~--71 ~/ \n00-ru:. \ncl flr J U_,_~fl \nCOM.0078.0001.0255_R",
+    "text_excerpt": "I \nCATHOLIC EDUCATION OFFICE DATE : 20 August, 1996 \nTO \nFROM \n. RE \nI \nINTRA - OFFICE MEMO \nI c6NFf BMf ll \nREF. NO.: \nCONF\\DEN1\\~L \nRev. T. M. Doyle \nMs Maria Kirkwood \nFATHER PETER SEARSON - HOLY FAMILY, DOVETON \n:.· \n·_, \nAs you would be aware'· complaints have consistently \nreached this Office with r 'egards .to Fr. Searson since 1982. \nThe complaints range from concerns over financial management \nissues (Building program _: , Sunbury 1982; purchase of a motor \n( -, vehicle 1982) to alleged harassment of parents, (Mrs. 1'19•1441# \n1989) and pupils (April 1993 - knife to chest of female \nstudent) and some referenc'e to possible \nchildren (November 1985) . f.~9;;}£~,~:~)1~1E,~:cei¥ \n'i\\',~~~· ~.~?Jy:)8/RilJc.fla'fti(~8W~~''f;f0w\\'(i·3IT~May',Y~f:dl~::~ ~\\),/f:litiP'. ~§~~h \"s summ ...... o \" \nissues. The letter from Richard West notes that while name \nof the allegations appear strong enough to warrant charges \nit states \"the fact that over the years a number of \nsuggestions have been made from a number of different people \nthat there is something urttoward about Father Searson's \nbehaviour with children is '. ~ in my view, sufficient to \nwarrant· some investigation':. of his conduct inview of his \nposition of responsibilit ~!. to the .'children· in. his Parish\",. \nOn Friday June 25, 1J~93 a meeting was held in the VG' s \nOffice. Present were, Mori~igno:t Cudmor'e, Fr. Searson and \nyourself. Notes of the irlterview indicate that the VG \ninformed Fr. Searson that ~he was being giVen\\ a formal \nwarning in accordance wit ~~ Canoris ~ 1740 :;a:ria.'::·1 '.741, to be \nconfirmed in writing. ''(''. . \nFurther concerns have been raised at various times this \nyear by Mr. Ray Adams, the Principal of Holy Family, \nDoveton. His complaints range, yet again, from financial \nmatters (qualified audit 1995; use of school funds for \nmaintenance of the presbytery) and issues of staff harassment \nii{; \n:t?:::-\n··:f \n'{ Page 1 \n'···.· \nCOM.0078.0001.0253_R\nCATHOLIC EDUCATION OFFICE DATE : 20 August, 1996 \nI \nINTRA - OFFICE MEMO \nI coNFIDENTIAL \nREF. NO.: \nTO Rev. T. M. Doyle \nFROM Ms Maria Kirkwood \nRE FATHER PETER SEARSON - HOLY FAMILY, DOVETON \nA formal letter of complaint reached this Office on \n9 August from two members of staff who experienced public \nhumiliation during a parish weekday Mass. \nI believe that the school community requires more \nsupport than the Office can give in the pastoral sense.~;~A~~~ \n. ful 1 :.•invest:igation:,and. f ... or: the·.·<remo:val.,..of .• Fr ..• Si=arson; woul.d \n<- -~;§-:~m;iY;f. oi;,;'.,i§@:r:<:-;~;:::;f~~;~:~,-'Sri-~-tf l,:~;~~'rf§~~,§-§';~:-\\~~-~j};rs&:~ '~/~::~~~~~;~f -zf-<'\", \n~age 2 \nCOM.0078.0001.0254_R\na~~ ~~!!~ ~--71 ~/ \n00-ru:. \ncl flr J U_,_~fl \nCOM.0078.0001.0255_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0253_R",
+        "COM.0078.0001.0254_R",
+        "COM.0078.0001.0255_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referenc"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "CATHOLIC EDUCATION OFFICE DATE : 20 August, 1996",
+        "INTRA - OFFICE MEMO",
+        "REF. NO.:"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "I CATHOLIC EDUCATION OFFICE DATE : 20 August, 1996"
+    ]
+  },
+  "analysis_fingerprint": "0b547aaba942fa259c624681713dae9c516303dfd54621d56bcca7755665c649",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ef\\ef89b65474a07545aba0614f8b86ab38ce4e1dcce45846c8b2edb1589b3db399.v001.json"
+}

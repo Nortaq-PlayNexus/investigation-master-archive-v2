@@ -1,0 +1,220 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796159875.2849681,
+  "sha256": "cc7c7e0dfab43f16af6e7e6d35bd88846dc55f43fa3cd7c767e6ae418758c61f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.73001.0001.pdf",
+    "name": "CTJH.500.73001.0001.pdf",
+    "size": 638417,
+    "mtime": 1795424679.406228,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.73001.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.73001.0001.pdf",
+      "retrieved_at": "2026-12-01T21:17:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.73001.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.500.73001.0001",
+      "CTJH.500.73001.0002",
+      "CTJH.500.73001.0003",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.73001.0001.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.73001.0001.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 638417,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "5172adbff4e37c40ae05ab56bcb4475c",
+        "truncated": false
+      },
+      "f¥úÈKc!L®ôñ=gÒÇM"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20160318164944+10'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20160321142812+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0001",
+      "/csft_bates_NumEnd": "0003"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2016-03-18T06:49:44",
+      "xmp_modify_date": "2016-03-21T03:28:12",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2016-03-21T03:28:12",
+      "xmpmm_document_id": "uuid:60fbe127-54be-4943-acb1-ef13c48bc39a",
+      "xmpmm_instance_id": "uuid:a95067b0-493b-4679-afc5-c54ac3d6922c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1923,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 596.88,
+            "height": 843.84
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2996,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.68,
+            "top": 844.92,
+            "width": 598.68,
+            "height": 844.92
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 1.44,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 595.4399999999999,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1872,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "172fc91840a017fd3bab684cdc9fd0066058967f702f7ca5939da845a2281027",
+    "text_chars": 6793,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cc7c7e0dfab43f16af6e7e6d35bd88846dc55f43fa3cd7c767e6ae418758c61f.v001.txt",
+    "text": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35- Archdiocese of Melbourne I Witness Statement of Thomas Michael Ooyle \nWitness Statement \nName Thomas Michael Doyle \nAddress An address known to the Commission \nOccupation Priest, Former Director of Catholic Education, Melbourne \nDate 18 March 2016 \nMy name is Thomas Michael Doyle. I am 81 years of age. \n2 On 19 November 2015, I provided a statement to the Royal Commission for the purposes of Case \nStudy 35 (November Statement). I also provided oral evidence to the Royal Commission in Case \nStudy 35 on 26 November 2015. \n3 On 10 March 2016, the Royal Commission wrote to me and asked that I provide another statement in \nrespect of three specific matters set out in the letter. The purpose of this statement is to provide my \nresponse to those matters. \n4 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and Counsel in \nresponse to and compliance with a notice issued by the Royal Commission in connection with a \nhearing into Case Study 35. lt is produced to the Royal Commission on the basis that it will be \ntendered and received in evidence pursuant to the Commonwealth or State legislation applicable to \nthis Royal Commission case study. \nBackground \n5 My education and work background are set out in my November Statement. \nRequest from Royal Commission \n6 The Royal Commission has asked me to address the following matters: \n(a) Any discussion with then Bishop Pell regarding Father Searson and the content of the \ndiscussion. \n(b) Whether I became aware of any other discussion between Bishop Pell and any other officer of \nthe CEO in relation to Father Searson and, if so, the content of the discussion. \n(c) My response to the evidence given by Cardinal Pell at T16371-T16390 including specifically: \nSognature Wotness • . 36541646 2_Drah statement of Monsognor Tom Doyt1 CTJH.500.73001.0001\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne 1 Witness Statement of Thomas Michael Doyle \n(i) the evidence that representatives of the CEO failed to provide Bishop Pell with an \nadequate briefing in relation to problems with Father Searson, despite Bishop Pell \nasking for such a briefing; \n(ii) the evidence that in the circumstances the CEO deceived Bishop Pell ; \n(iii) the explanation given in his evidence that representatives of the CEO were reluctant to \nbe frank with Bishop Pell because they were 'keen to keep the lid on the situation' and \nfearful of the line that Bishop Pell might take, including that he might take decisive \naction; \n(iv) the evidence that the CEO advised Bishop Pell that previous allegations of sexual \nmisconduct against Father Searson had already been sati sfactorily investigated and \ndealt with appropriately, which resulted in Bishop Pell being deceived; and \n(v) the explanation given by Bishop Pell in his evidence that the CEO kept information from \nhim because the CEO was acting to protect the Archbishop. \n7 I provide my response to these matters as follows. \n8 I do not remember ever having a discussion with or attending any briefings of Bishop Pell concerning \nFather Searson in the period when he was a Regional Bishop. The CEO did not report to the \nRegional Bishops, and they were rarely involved in discussions about school issues. On those \nissues, I dealt directly with Archbishop Little and sometimes the Vicar General. \n9 I did not attend the meeting in November 1989 between Bishop Pell and staff members of Holy \nFamily School. I do not remember being told by CEO staff about the meeting at the time but I might \nhave been. I am not aware of any other discussion between Bishop Pell and any officers of the CEO \nin relation to Father Searson. \n10 In relation to Cardinal Pell's evidence that the CEO did not provide him with an adequate briefing in \nrelation to the problems with Father Searson, and that in the circumstances he was deceived, I \nbelieve the Cardinal's perception of the CEO's actions is wrong. I do not believe any representative \nof the CEO would have intended to deceive Bishop Pell. I did not do so. As Director of the CEO, I \nwould never have asked any person at the CEO to engage in any deception or withhold information, \nand I never did so. \n11 Cardinal Pell indicated during his evidence that Norm Lalor provided him with the briefing he \nrequested in respect of Father Searson. Mr Lalor was a dedicated and honest employee of the CEO. \nI do not believe that he would have deceived Bishop Pell in respect of any matter. I was always \nhappy with Mr Lalor's work, and I continue to have a very high opinion of him. \n12 I do not understand the basis for Cardinal Pell's evidence that representatives of the CEO were \nreluctant to be frank with him because they were keen to \"keep the lid on the situation\", and were \nWotness Page 2 CTJH.500.73001.0002\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne 1 Witness Statement of Thomas Michael Doyle \nfearful of any decisive action he might take. I was not aware of any person at the CEO having a \nreluctance to be frank with Bishop Pell. \n13 In 1989, CEO personnel (including me) had for a number of years been trying to get Archbishop Little \nto take decisive action in respect of Father Searson and he would not do so. lt does not make sense \nto me that the CEO would be reluctant to be frank with Bishop Pell because he would take the \ndecisive action we had been trying to get Archbishop Little to take. We would have welcomed \n\"decisive action\" and in Cardinal Pell's terms we wanted to \"take the lid off' the situation and have it \naddressed. \n14 In 1989 I did not believe that the issues relating to Father Searson's misconduct had been \nsatisfactorily dealt with. I do not believe anyone at the CEO would have told Bishop Pell otherwise. \n15 I am not aware of the CEO having deliberately kept information from Bishop Pell to protect \nArchbishop Little. I was certainly not acting to protect Archbishop Little, and I do not believe any \nother representative of the CEO was doing so. \n16 There were differences between Bishop Pell and me on theological issues and religious education, \nand we disagreed on these issues over the years. But our discussions were professional and the \nCardinal kept me on in my position after he became Archbishop. I would be disappointed to think \nthe Cardinal might have the view that any differences on theological or educational issues ever led to \ninformation being deliberately withheld from him by me or by CEO staff, and I do not believe that was \nthe case. \nSignature \nName Thomas Doyle \nDate 18 March 2016 Date 18 March 2016 \nS1gnature W1tness Page 3 CTJH.500.73001.0003\n",
+    "text_excerpt": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35- Archdiocese of Melbourne I Witness Statement of Thomas Michael Ooyle \nWitness Statement \nName Thomas Michael Doyle \nAddress An address known to the Commission \nOccupation Priest, Former Director of Catholic Education, Melbourne \nDate 18 March 2016 \nMy name is Thomas Michael Doyle. I am 81 years of age. \n2 On 19 November 2015, I provided a statement to the Royal Commission for the purposes of Case \nStudy 35 (November Statement). I also provided oral evidence to the Royal Commission in Case \nStudy 35 on 26 November 2015. \n3 On 10 March 2016, the Royal Commission wrote to me and asked that I provide another statement in \nrespect of three specific matters set out in the letter. The purpose of this statement is to provide my \nresponse to those matters. \n4 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and Counsel in \nresponse to and compliance with a notice issued by the Royal Commission in connection with a \nhearing into Case Study 35. lt is produced to the Royal Commission on the basis that it will be \ntendered and received in evidence pursuant to the Commonwealth or State legislation applicable to \nthis Royal Commission case study. \nBackground \n5 My education and work background are set out in my November Statement. \nRequest from Royal Commission \n6 The Royal Commission has asked me to address the following matters: \n(a) Any discussion with then Bishop Pell regarding Father Searson and the content of the \ndiscussion. \n(b) Whether I became aware of any other discussion between Bishop Pell and any other officer of \nthe CEO in relation to Father Searson and, if so, the content of the discussion. \n(c) My response to the evidence given by Cardinal Pell at T16371-T16390 including specifically: \nSognature Wotness • . 36541646 2_Drah statement of Monsognor Tom Doyt1 CTJH.500.73001.0001\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne 1 Witness Statement of Thomas Michael Doyle \n(i) the evidence that representatives of the CEO failed to provide Bishop Pell with an \nadequate briefing in relation to problems with Father Searson, despite Bishop Pell \nasking for such a briefing; \n(ii) the evidence that in the circumstances the CEO deceived Bishop Pell ; \n(iii) the explanation given in his evidence that representatives of the CEO were reluctant to \nbe frank with Bishop Pell because they were 'keen to keep the lid on the situation' and \nfearful of the line that Bishop Pell might take, including that he might take decisive \naction; \n(iv) the evidence that the CEO advised Bishop Pell that previous allegations of sexual \nmisconduct against Father Searson had already been sati sfactorily investigated and \ndealt with appropriately, which resulted in Bishop Pell being deceived; and \n(v) the explanation given by Bishop Pell in his evidence that the CEO kept information from \nhim because the CEO was acting to protect the Archbishop. \n7 I provide my response to these matters as follows. \n8 I do not remember ever having a discussion with or attending any briefings of Bishop Pell concerning \nFather Searson in the period when he was a Regional Bishop. The CEO did not report to the \nRegional Bishops, and they were rarely involved in discussions about school issues. On those \nissues, I dealt directly with Archbishop Little and sometimes the Vicar General. \n9 I did not attend the meeting in November 1989 between Bishop Pell and staff members of Holy \nFamily School. I do not remember being told by CEO staff about the meeting at the time but I might \nhave been. I am not aware of any other discussion between Bishop Pell and any officers of the CEO \nin relation to Father Searson. \n10 In relation to Cardinal Pell's evidence that the CEO did not provide him with an adequate briefing in \nrelation to the problems with Father Searson, and that in the circumstances he was deceived, I \nbelieve the Cardinal's perception of the CEO's actions is wrong. I do not believe any representative \nof the CEO would have intended to deceive Bishop Pell. I did not do so. As Director of the CEO, I \nwould never have asked any person at the CEO to engage in any deception or withhold information, \nand I never did so. \n11 Cardinal Pell indicated during his evidence that Norm Lalor provided him with the briefing he \nrequested in respect of Father Searson. Mr Lalor was a dedicated and honest employee of the CEO. \nI do not believe that he would have deceived Bishop Pell in respect of any matter. I was always \nhappy with Mr Lalor's work, and I continue to have a very high opinion of him. \n12 I do not understand the basis for Cardinal Pell's evidence that representatives of the CEO were \nreluctant to be frank with him because they were keen to \"keep the lid on the situation\", and were \nWotness Page 2 CTJH.500.73001.0002\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne 1 Witness Statement of Thomas Michael Doyle \nfearful of any decisive action he might take. I was not aware of any person at the CEO having a \nreluctance to be frank with Bishop Pell. \n13 In 1989, CEO personnel (including me) had for a number of years been trying to get Archbishop Little \nto take decisive action in respect of Father Searson and he would not do so. lt does not make sense \nto me that the CEO would be reluctant to be frank with Bishop Pell because he would take the \ndecisive action we had been trying to get Archbishop Little to take. We would have welcomed \n\"decisive action\" and in Cardinal Pell's terms we wanted to \"take the lid off' the situation and have it \naddressed. \n14 In 1989 I did not believe that the issues relating to Father Searson's misconduct had been \nsatisfactorily dealt with. I do not believe anyone at the CEO would have told Bishop Pell otherwise. \n15 I am not aware of the CEO having deliberately kept information from Bishop Pell to protect \nArchbishop Little. I was certainly not acting to protect Archbishop Little, and I do not believe any \nother representative of the CEO was doing so. \n16 There were differences between Bishop Pell and me on theological issues and religious education, \nand we disagreed on these issues over the years. But our discussions were professional and the \nCardinal kept me on in my position after he became Archbishop. I would be disappointed to think \nthe Cardinal might have the view that any differences on theological or educational issues ever led to \ninformation being deliberately withheld from him by me or by CEO staff, and I do not believe that was \nthe case. \nSignature \nName Thomas Doyle \nDate 18 March 2016 Date 18 March 2016 \nS1gnature W1tness Page 3 CTJH.500.73001.0003\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.500.73001.0001",
+        "CTJH.500.73001.0002",
+        "CTJH.500.73001.0003"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.500.73001.0001",
+        "CTJH.500.73001.0002",
+        "CTJH.500.73001.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "18 March 2016",
+        "19 November 2015",
+        "26 November 2015",
+        "10 March 2016"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Case Study 35 - Archdiocese of Melbourne 1 Witness Statement of Thomas Michael Doyle"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<5172ADBFF4E37C40AE05AB56BCB4475C><66A5FAC84B63214CAEF4F13D67D2C74D>",
+        "/ID [<5172ADBFF4E37C40AE05AB56BCB4475C> <66A5FAC84B63214CAEF4F13D67D2C74D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Royal Commission into Institutional Responses to Child Sexual Abuse Case Study 35- Archdiocese of Melbourne I Witness Statement of Thomas Michael Ooyle"
+    ]
+  },
+  "analysis_fingerprint": "ae074b11782e1ad42e5a6b0a667771ab601351f538fc44db0492f75e3ce10853",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cc7c7e0dfab43f16af6e7e6d35bd88846dc55f43fa3cd7c767e6ae418758c61f.v001.json"
+}

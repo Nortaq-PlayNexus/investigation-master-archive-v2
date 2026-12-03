@@ -1,0 +1,359 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161012.9144123,
+  "sha256": "d56727bb2de3cf4a4238554d48c353730eac3ebd4d40adf792d1ff3f3508f3c0",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0763.001.0001_R.pdf",
+    "name": "STAT.0763.001.0001_R.pdf",
+    "size": 4591575,
+    "mtime": 1795424961.0939877,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0763.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0763.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:36:51Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0763.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "STAT.0763.001.0001_R",
+      "STAT.0763.001.0002_R",
+      "STAT.0763.001.0003_R",
+      "STAT.0763.001.0004_R",
+      "STAT.0763.001.0005_R",
+      "STAT.0763.001.0006_R",
+      "STAT.0763.001.0007_R",
+      "STAT.0763.001.0008_R",
+      "STAT.0763.001.0009_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 4591575,
+    "encrypted": false,
+    "page_count": 9,
+    "pages_examined": 9,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "úD·¹ã½’N“˘#í5rÀ#",
+      {
+        "hex": "04d64523bead6a46bdce809bf382dd19",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151116180738+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151116180738+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "16/11/2015",
+      "/iCourts.Stamper.Time": "6:07 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T07:07:38",
+      "xmp_modify_date": "2015-11-16T07:07:38",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-16T07:07:38",
+      "xmpmm_document_id": "uuid:3ccded60-86d3-4a1d-90e3-11a4e210ad27",
+      "xmpmm_instance_id": "uuid:401d79b6-3519-46e4-900c-09f29be6040b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 9,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1352,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1725,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2060,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1921,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2082,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1957,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1815,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 614.92,
+            "top": 860.2,
+            "width": 627.92,
+            "height": 873.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 614.92,
+            "top": 860.2,
+            "width": 627.92,
+            "height": 873.2
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1970,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 1072,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d37b97b276611aff8eeb2e12829416b6dec9dcc500135105b7df22a733dd46a1",
+    "text_chars": 15962,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d5\\d56727bb2de3cf4a4238554d48c353730eac3ebd4d40adf792d1ff3f3508f3c0.v001.txt",
+    "text": "Na me \nAddress \nOccupation \nDate \nStatement \nKnown to the Royal Commission \nteO(C. ht' r \n11 November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets oul the evidence that I am prepared to give \nto the Roya l Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is 1....ls_vc _ _ ___ __ ___,'. I am 34 years old. \n3. I was born int o a devout Catholic family in Doveton. I am the - of five children, with \nthree llil sisters and a !Rf''j''! brother. As a family, we would attend Holy Family \nChu rch in Doveton every weekend for mass, usually the 6:30pm Saturday night mass. \n4. From as early as I can recall, the parish priest at Holy Family parish was Fath er Peter \nSearson (Fr Searson). \nHoly Family Primary School \n5. My three llilsisters all attended Holy Family Primary School (Holy Family). I started in \nPreparatory grade at Holy Family in 1987 when I was five and a half years old. \n6. Ms Barrett was my Prep teacher, and I also had Ms Brasher for a period in Prep. In Grade 1 \nI had Ms Bartlett, Grade 2, Ms Horan, Grade 3 and Grade 4, Ms Nolan, and Grades 5 and \n:;8~:,::n r~·z 1 recall ~·-~:;~~;~~'.or~~,: ::~~:~~ ~~' ~ s ~·' · ~ \nPRECOSS v3 \nSTAT.0763.001.0001_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 2 of 9 \nStatement ofiBVC !continued \nMcGrath, but during my time at Holy Family, the principal changed and when I finished, \nthe principal was Mr Ray Adams. \n7. Holy Family is located on the same block as the Holy Family Parish Church. The church is \nclosest to Power Road, then next to the church is the presbytery. Behind the presbytery \nis the school. \nFather Peter Searson \n8. I never had much to do with Fr Searson in my early years at Holy Family. When I was in \nGrade 4, near the end of the year, Fr Searson came to the classroom and asked all the \nGrade 4 boys if they would be interested in serving as altar boys. I had always thought it \nwould be a cool thing to do, getting to dress up, play with the wine and the bread, and be \ninvolved in things that regu lar members of the congregation weren't. I thought it would \nbe great to be in a position of responsibility. \n9. The first step in becoming an altar boy was to attend an information session, w here \nFr Searson explained the role of an altar boy. He said altar boys had to bow at the right \ntimes, ring the bells, take the hosts across to the altar for the service, and carry the \nprocessional cross. Following the information session, I attended some t raining with the \nother boys who were interested in being altar boys. The training was conducted in the \nchurch by Fr Searson one afternoon during class time. There was just the one training \nsession, and then I served as an altar boy at some masses as a trial run to see if I enjoyed \nthe role and wanted to continue. \nSignature: ._r_vc _______ _,I ................... wit n ess•~ ......................... . \nSTAT.0763.001.0002_R\nStat ement in the matter of CS35: Catholic Archdiocese of M elbourne Page 3 of 9 \nStatement of lsvc !continued \n10. In 1992, when I was in Grade 5, I began performing duties as an altar boy. Depending on \nthe day, different numbers of altar boys would be required to serve at the mass. Weekday \nmasses would usually have about two or three altar boys, while on weekends t here may \nbe five or six. Usually on a weekend there would be several masses, one on Saturday \nevening, then two on Sunday. For some occasions all of the congregations would join \ntogether for one large mass, and on these occasions, there may be ten to 15 altar boys. It \nalso depended on how many boys wanted to serve on a particular day. Usually, if I wanted \nto serve, then as long as I was able to obtain some robes, I could serve. \n11. I served as an altar boy for about five years. While at primary school at Holy Fami ly, I \nserved as an altar boy usually once during the week, and then at the Saturday night mass. \nAfter I finished primary school, I no longer served at weekday masses, but continued to \nserve on weekends. \n12. While at primary school, I participated in all of the sacraments, such as First Reconciliation \nand confirmation. After you had done your First Reconciliation, you attended regular \nconfession. I remember confession was held in the Holy Family Church. Th e whole class \nwould go to the church and wait in the pews. One by one the kids would go into the \nconfessional with Fr Searson. \n13. The confessional was a small room off the sacristy, so it was not in the main part of the \nchurch. There was a door that was used by Fr Searson and was accessed via a little \npathway down the side of the church. There was also a door in the wall opposite the altar. \nThe confessional was a single room with a chair and a prayer kneeler. l would kneel beside \nFr Searson who sat in the chair with the door closed. There was no curtain, screen or wall \nsignature: .r.__v_c ________ __,~ · ··· · ······· Witness•·~· ···························· \nSTAT.0763.001.0003_R\nStatement in the matter of CS35 : Catholic Archdiocese of M elbourne \nStatement otf'C ___Jcontinued \nPage 4 of 9 \nbetween us. After confessing, we would go out to the altar and say our penance, then go \nback to class. \n14. Growing up in a Catholic family meant that I was raised thinking that the parish priest was \nto be respected and held in very high regard. I was very keen to try to please the priest, \nand Fr Searson encouraged kids helping him with certain chores. When I was about ten \nyears old, at the beginning of 1992, I volunteered to go to the presbytery to help with \nFr Searson's garden. I would do some weeding or trim hedges. Sometimes, I would be \nbored at lunchtime so I would ask the teacher on playground duty if I could go over and \nwork in Fr Searson's garden. I would often go on my own. Occasionally, I might take a \nfriend over with me. \n15. I remember that some of the teachers seemed hesitant about letting me go over to the \npresbytery, and some even said 'no', but I don't reca ll which teachers, and I was never \ngiven a reason if I was not allowed to go. I can remember the expression on one teacher's \nface when I asked her if I could go over to the presbytery at lunchtime. I can't remember \nwhich teacher it was. She looked to t he presbytery and then to the school and I could see \nthe indecision on her face. \n16. On many occasions when I was helping with the chores, Fr Searson would come out of \nthe presbytery and talk to me. He was usually very frien dly and encouraging. I also \nremember that when I served as an altar boy, he would often come and straighten my \nclothes, make sure my belt was straight, or adjust my collar. \n17. As the year progressed, Fr Searson would give me opportunities to do things that the \nother kids would not get the chance to do. I remember him letting me ring and order the \nSignature: '-la_vc _________ __,, u Witness ~:~ u u \nSTAT.0763.001.0004_R\nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne Page 5 of 9 \nStatement of ave _Jontinued \nhosts for mass, or he would give me greater responsibility than other altar boys. Being \none of five children, even though I grew up in a very loving family, I found I really enjoyed \nthe extra attention I was getting from Fr Searson. I really liked the robes, the respect and \nthe responsibility that went with serving and I found myself considering becoming a \npriest. \n18. About the middle of 1992, when I had been working in his garden on my own, Fr Searson \ninvited me inside the presbytery to help with something, it might have been helping him \nto move a table. After this first occasion, he continued to find reasons to invite me inside \nthe house, and gradually this developed into Fr Searson sexually abusing me. I don't even \nrecall how it started. I have tried to block it all out, but I remember Fr Searson raped me \nanally and orally about ten times over the course of the next four or five years. \n19. At first, when the abuse started, I was shocked. I didn't know what to do. Often, when Fr \nSearson had finished, he would give me a box of candy or something. I remember now \nthat at the time I just felt trapped. It was like I had woken up in this place thinking, 'how \nthe hell did I get here?' I didn't understand what was happening rea lly. \n20. Not long after the abuse started, I remember my parents asking me, 'Did Fr Searson touch \nyou?' I am not sure why they thought that might have happened, but I denied it. I was not \nable to explain what had ha ppened, and I was very embarrassed and confused. I also felt \nit was my fault. \n21. I continued to help in Fr Searson's garden until the end of 1994. I continued to serve as \nan altar boy until 1995 when I was in Year 8. I did not want to attract any attention to \nmyself. I was worried that if I were to stop, I would have people ask me about why I had \nSignature: ... t~ ............................... l .................. Witness: ... ~ ................................ . \nSTAT.0763.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 6 of 9 \nStatement of ~vc !continued \nstopped serving or why I was behaving differently and I would have to admit what had \nhappened to me. When I stopped serving as an altar boy, mum started asking me why I \nwas no longer serving so I went back to being an altar boy again for another year, finally \nfin ishing in 1996. \n22. I recall in 1992 at school climbing up on top of the cu pboard in the classroom and I would \nask the other kids to pass work up, or sha rpen my pencil for me. My teacher, Miss \nBvC I d k h I .d 'N I' k. Fenandez, said, 'Come down'l..______] you cant o war up t ere. I sa1 , o, m war mg \nup here.' She said, 'It's dirty,l8vc I it's dusty'. So I cleaned it up so I could sit there. I didn't \ndo it every day, just when I felt I needed to separate myself from everything else. It was \nmy little secure area where I was safe. In the end, my teacher just accepted it. She didn't \nask me about why I wanted to sit up there, and as far as I am aware, never spoke to my \nparents about it. \n23. I continued to serve as an altar boy even after I left Holy Family and went to high school, \nand the abuse by Fr Searson continued. In Year 8, I started trying to distance myself from \nFr Searson. I was still serving on the altar, but I started arriving at mass just in time to help \nout and then I would leave immediately after the service finished. This reduced the abuse \nas Fr Searson no longer had the same opportunities as before. I also changed my group of \nfriends and really distanced myself from most people I had anything to do with in primary \nschool. \n24. I think Fr Searson left Holy Family parish about 1997. I took the opportunity to stop serving \naltogether. I remember Fr Searson was there one day, and gone the next. I don't recall \nSignature:L__vc _______ .....JI .................... Witness• -~····· ············· · ···· · ······· \nSTAT.0763.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 7 of9 \nStatement ofiBVC lcontinued \nhearing any explanation about why Fr Searson left the parish. All of a sudden we had a \nnew priest, Father Pinto. \nLife after child sexual abuse \n25. About 1996, there was a big issue in my family that went on for a couple of years. It \nresulted in a lot of friction and the stress stirred up a lot of emotions in me regarding my \nabuse. This led to me suffering from obsessive-compulsive spasm release disorder, which \nI was told was my body going into spasms because I had shutdown emotionally and did \nnot let any emotions emerge. I found that at school, while I cou ld feel extremes of \nemotion, day to day emotional responses were something I just couldn't understand. This \nlack of emotional response continued until later, as a teacher, I was able to reconnect a.nd \nfeel sympathetic again. I then had to relearn appropriate emotional expressions to \neveryday situations, something which has taken a long time. \n26. After completing high school, I went to';11'7f'1''University. I completed a Bache lor of \nScience, honours degree, and then a Graduate Diploma of Education. In 2006, I started \nteaching maths and science at a secondary college. \n27. In 2013, I was the acting assistant principal for the senior school. I was doing a normal \nteaching load, and also performing duties as the head of senior school in charge of 300 or \nmore kids. One day, a female student disclosed to me that she was going through a rape \ntrial and she was worried about giving evidence. I saw myself in her and I felt if I could \nsave her, maybe I could save myself. \ns;gnature r. I ~ . .•.•••••................................... Witness· . . ..... ... . .. ····································· \nSTAT.0763.001.0007_R\nStatement in the matte r of CS35: Catholic Archdiocese of Melbourne Page 8 of 9 \nStatement of ~BVC \"]continued \n28. I disclosed the abuse to my parents for the first time in 2014. I was petrified - it was the \nfirst time I had told anyone. I have since opened up to my family, but conversations about \nt he abuse are still guarded. \n29. My family believed me when I told them - they didn' t doubt me for a second. If t hey had, \nI don't think I would be here now. I believe they also feel a lot of gu ilt over the abuse, that \nthey allowed it to happen, but it's not their fault. \n30. I find it extremely difficult coming to terms with the abuse. I am gay, and I am also trying \nto reconcile that wit h my Catholic faith. I st ill have my faith, though I don't go to chu rch \nregularly like I used to. My faith still helps me feel safe, and is a refuge for me. \n31. I don't have a partner. I have never had a partner. I ca n't trust somebody enough to have \nthat sort of relationship. Even friendships I find very difficult. Once I make a good friend, \nand they prove they will be there for me, then they are a friend for life. I am hyper-vigilant \naround my nephews and nieces. I like cuddling t hem when I am prepared for it, but \nspontaneous affection causes me anxiety. I avoid having to bath my nephews and nieces, \nor having any interaction with t hem if they are not fully clothed. \n32. I have considered su icide. For me, it's like my escape plan. If life just gets too ha rd, I will \nalways be able to take a cou ple of extra pills, or a trip down to the river. For a long time, \nI felt it was my first option if things went bad, but now I just keep it at the back of my mind \n- a final option. \n33 . I can't be away from home. Rega rdless of what I am doing or what time it is, I will always \ncome home because my home is where I am safe. As a child, after the abuse started, when \nSignature: .l._BV_C _________ Lm .. Witness ~ •••• • .•• \nSTAT.0763.001.0008_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 9 of 9 \nStatement ofiBVC jcontinued \nI was invited to a sleep-over at a friend's house I would want to come home after about \nten minutes. \n34. I would like to travel overseas one day. I have never been overseas, and if I don't start \nmaking plans, it won't happen. I have decided that in 2020 I am going to take a trip to \nEngland. \n35. I still suffer from my obsessive-compulsive spasm release disorder, and I started taking \nmedication for that in 2003. The medication was another attempt by me to mask the \nphysical symptoms in order to avoid having to disclose my abuse, and avoid having to deal \nwith the mental health issues I suffer from. I am now ready to tell my story, and I hope \nthat it will be a healing process for me. \nSigned: · ~lsvc -~! .................. . \nDate: .... ..1. .t./~!. /t~~ .... : .................... ................ . \nWitness: ·* ·································· \nDate: ......... J.Lt. !.<. . \\.~S ................................... .... . \nSTAT.0763.001.0009_R",
+    "text_excerpt": "Na me \nAddress \nOccupation \nDate \nStatement \nKnown to the Royal Commission \nteO(C. ht' r \n11 November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets oul the evidence that I am prepared to give \nto the Roya l Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is 1....ls_vc _ _ ___ __ ___,'. I am 34 years old. \n3. I was born int o a devout Catholic family in Doveton. I am the - of five children, with \nthree llil sisters and a !Rf''j''! brother. As a family, we would attend Holy Family \nChu rch in Doveton every weekend for mass, usually the 6:30pm Saturday night mass. \n4. From as early as I can recall, the parish priest at Holy Family parish was Fath er Peter \nSearson (Fr Searson). \nHoly Family Primary School \n5. My three llilsisters all attended Holy Family Primary School (Holy Family). I started in \nPreparatory grade at Holy Family in 1987 when I was five and a half years old. \n6. Ms Barrett was my Prep teacher, and I also had Ms Brasher for a period in Prep. In Grade 1 \nI had Ms Bartlett, Grade 2, Ms Horan, Grade 3 and Grade 4, Ms Nolan, and Grades 5 and \n:;8~:,::n r~·z 1 recall ~·-~:;~~;~~'.or~~,: ::~~:~~ ~~' ~ s ~·' · ~ \nPRECOSS v3 \nSTAT.0763.001.0001_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 2 of 9 \nStatement ofiBVC !continued \nMcGrath, but during my time at Holy Family, the principal changed and when I finished, \nthe principal was Mr Ray Adams. \n7. Holy Family is located on the same block as the Holy Family Parish Church. The church is \nclosest to Power Road, then next to the church is the presbytery. Behind the presbytery \nis the school. \nFather Peter Searson \n8. I never had much to do with Fr Searson in my early years at Holy Family. When I was in \nGrade 4, near the end of the year, Fr Searson came to the classroom and asked all the \nGrade 4 boys if they would be interested in serving as altar boys. I had always thought it \nwould be a cool thing to do, getting to dress up, play with the wine and the bread, and be \ninvolved in things that regu lar members of the congregation weren't. I thought it would \nbe great to be in a position of responsibility. \n9. The first step in becoming an altar boy was to attend an information session, w here \nFr Searson explained the role of an altar boy. He said altar boys had to bow at the right \ntimes, ring the bells, take the hosts across to the altar for the service, and carry the \nprocessional cross. Following the information session, I attended some t raining with the \nother boys who were interested in being altar boys. The training was conducted in the \nchurch by Fr Searson one afternoon during class time. There was just the one training \nsession, and then I served as an altar boy at some masses as a trial run to see if I enjoyed \nthe role and wanted to continue. \nSignature: ._r_vc _______ _,I ................... wit n ess•~ ......................... . \nSTAT.0763.001.0002_R\nStat ement in the matter of CS35: Catholic Archdiocese of M elbourne Page 3 of 9 \nStatement of lsvc !continued \n10. In 1992, when I was in Grade 5, I began performing duties as an altar boy. Depending on \nthe day, different numbers of altar boys would be required to serve at the mass. Weekday \nmasses would usually have about two or three altar boys, while on weekends t here may \nbe five or six. Usually on a weekend there would be several masses, one on Saturday \nevening, then two on Sunday. For some occasions all of the congregations would join \ntogether for one large mass, and on these occasions, there may be ten to 15 altar boys. It \nalso depended on how many boys wanted to serve on a particular day. Usually, if I wanted \nto serve, then as long as I was able to obtain some robes, I could serve. \n11. I served as an altar boy for about five years. While at primary school at Holy Fami ly, I \nserved as an altar boy usually once during the week, and then at the Saturday night mass. \nAfter I finished primary school, I no longer served at weekday masses, but continued to \nserve on weekends. \n12. While at primary school, I participated in all of the sacraments, such as First Reconciliation \nand confirmation. After you had done your First Reconciliation, you attended regular \nconfession. I remember confession was held in the Holy Family Church. Th e whole class \nwould go to the church and wait in the pews. One by one the kids would go into the \nconfessional with Fr Searson. \n13. The confessional was a small room off the sacristy, so it was not in the main part of the \nchurch. There was a door that was used by Fr Searson and was accessed via a little \npathway down the side of the church. There was also a door in the wall opposite the altar. \nThe confessional was a single room with a chair and a prayer kneeler. l would kneel beside \nFr Searson who sat in the chair with the door closed. There was no curtain, screen or wall \nsignature: .r.__v_c ________ __,~ · ··· · ······· Witness•·~· ···························· \nSTAT.0763.001.0003_R\nStatement in the matter of CS35 : Catholic Archdiocese of M elbourne \nStatement otf'C ___Jcontinued \nPage 4 of 9 \nbetween us. After confessing, we would go out to the altar and say our penance, then go \nback to class. \n14. Growing up in a Catholic family meant that I was raised thinking that the parish priest was \nto be respected and held in very high regard. I was very keen to try to please the priest, \nand Fr Searson encouraged kids helping him with certain chores. When I was about ten \nyears old, at the beginning of 1992, I volunteered to go to the presbytery to help with \nFr Searson's garden. I would do some weeding or trim hedges. Sometimes, I would be \nbored at lunchtime so I would ask the teacher on playground duty if I could go over and \nwork in Fr Searson's garden. I would often go on my own. Occasionally, I might take a \nfriend over with me. \n15. I remember that some of the teachers seemed hesitant about letting me go over to the \npresbytery, and some even said 'no', but I don't reca ll which teachers, and I was never \ngiven a reason if I was not allowed to go. I can remember the expression on one teacher's \nface when I asked her if I could go over to the presbytery at lunchtime. I can't remember \nwhich teacher it was. She looked to t he presbytery and then to the school and I could see \nthe indecision on her face. \n16. On many occasions when I was helping with the chores, Fr Searson would come out of \nthe presbytery and talk to me. He was usually very frien dly and encouraging. I also \nremember that when I served as an altar boy, he would often come and straighten my \nclothes, make sure my belt was straight, or adjust my collar. \n17. As the year progressed, Fr Searson would give me opportunities to do things that the \nother kids would not get the chance to do. I remember him letting me ring and order the \nSignature: '-la_vc _________ __,, u Witness ~:~ u u \nSTAT.0763.001.0004_R\nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne Page 5 of 9 \nStatement of ave _Jontinued \nhosts for mass, or he would give me greater responsibility than other altar boys. Being \none of five children, even though I grew up in a very loving family, I found I really enjoyed \nthe extra attention I was getting from Fr Searson. I really liked the robes, the respect and \nthe responsibility that went with serving and I found myself considering becoming a \npriest. \n18. About the middle of 1992, when I had been working in his garden on my own, Fr Searson \ninvited me inside the presbytery to help with something, it might have been helping him \nto move a table. After this first occasion, he continued to find reasons to invite me inside \nthe house, and gradually this developed into Fr Searson sexually abusing me. I don't even \nrecall how it started. I have tried to block it all out, but I remember Fr Searson raped me \nanally and orally about ten times over the course of the next four or five years. \n19. At first, when the abuse started, I was shocked. I didn't know what to do. Often, when Fr \nSearson had finished, he would give me a box of candy or something. I remember now \nthat at the time I just felt trapped. It was like I had woken up in this place thinking, 'how \nthe hell did I get here?' I didn't understand what was happening rea lly. \n20. Not long after the abuse started, I remember my parents asking me, 'Did Fr Searson touch \nyou?' I am not sure why they thought that might have happened, but I denied it. I was not \nable to explain what had ha ppened, and I was very embarrassed and confused. I also felt \nit was my fault. \n21. I continued to help in Fr Searson's garden until the end of 1994. I continued to serve as \nan altar boy until 1995 when I was in Year 8. I did not want to attract any attention to \nmyself. I was worried that if I were to stop, I would have people ask me about why I had \nSignature: ... t~ ............................... l .................. Witness: ... ~ ................................ . \nSTAT.0763.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 6 of 9 \nStatement of ~vc !continued \nstopped serving or why I was behaving differently and I would have to admit what had \nhappened to me. When I stopped serving as an altar boy, mum started asking me why I \nwas no longer serving so I went back to being an altar boy again for another year, finally \nfin ishing in 1996. \n22. I recall in 1992 at school climbing up on top of the cu pboard in the classroom and I would \nask the other kids to pass work up, or sha rpen my pencil for me. My teacher, Miss \nBvC I d k h I .d 'N I' k. Fenandez, said, 'Come down'l..______] you cant o war up t ere. I sa1 , o, m war mg \nup here.' She said, 'It's dirty,l8vc I it's dusty'. So I cleaned it up so I could sit there. I didn't \ndo it every day, just when I felt I needed to separate myself from everything else. It was \nmy little secure area where I was safe. In the end, my teacher just accepted it. She didn't \nask me about why I wanted to sit up there, and as far as I am aware, never spoke to my \nparents about it. \n23. I continued to serve as an altar boy even after I left Holy Family and went to high school, \nand the abuse by Fr Searson continued. In Year 8, I started trying to distance myself from \nFr Searson. I was still serving on the altar, but I started arriving at mass just in time to help \nout and then I would leave immediately after the service finished. This reduced the abuse \nas Fr Searson no longer had the same opportunities as before. I also changed my group of \nfriends and really distanced myself from most people I had anything to do with in primary \nschool. \n24. I think Fr Searson left Holy Family parish about 1997. I took the opportunity to stop serving \naltogether. I remember Fr Searson was there one day, and gone the next. I don't recall \nSignature:L__vc _______ .....JI .................... Witness• -~····· ············· · ···· · ······· \nSTAT.0763.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 7 of9 \nStatement ofiBVC lcontinued \nhearing any explanation about why Fr Searson left the parish. All of a sudden we had a \nnew priest, Father Pinto. \nLife after child sexual abuse \n25. About 1996, there was a big issue in my family that went on for a couple of years. It \nresulted in a lot of friction and the stress stirred up a lot of emotions in me regarding my \nabuse. This led to me suffering from obsessive-compulsive spasm release disorder, which \nI was told was my body going into spasms because I had shutdown emotionally and did \nnot let any emotions emerge. I found that at school, while I cou ld feel extremes of \nemotion, day to day emotional responses were something I just couldn't understand. This \nlack of emotional response continued until later, as a teacher, I was able to reconnect a.nd \nfeel sympathetic again. I then had to relearn appropriate emotional expressions to \neveryday situations, something which has taken a long time. \n26. After completing high school, I went to';11'7f'1''University. I completed a Bache lor of \nScience, honours degree, and then a Graduate Diploma of Education. In 2006, I started \nteaching maths and science at a secondary college. \n27. In 2013, I was the acting assistant principal for the senior school. I was doing a normal \nteaching load, and also performing duties as the head of senior school in charge of 300 or \nmore kids. One day, a female student disclosed to me that she was going through a rape \ntrial and she was worried about giving evidence. I saw myself in her and I felt if I could \nsave her, maybe I could save myself. \ns;gnature r. I ~ . .•.•••••................................... Witness· . . ..... ... . .. ····································· \nSTAT.0763.001.0007_R\nStatement in the matte r of CS35: Catholic Archdiocese of Melbourne Page 8 of 9 \nStatement of ~BVC \"]continued \n28. I disclosed the abuse to my parents for the first time in 2014. I was petrified - it was the \nfirst time I had told anyone. I have since opened up to my family, but conversations about \nt he abuse are still guarded. \n29. My family believed me when I told them - they didn' t doubt me for a second. If t hey had, \nI don't think I would be here now. I believe they also feel a lot of gu ilt over the abuse, that \nthey allowed it to happen, but it's not their fault. \n30. I find it extremely difficult coming to terms with the abuse. I am gay, and I am also trying \nto reconcile that wit h my Catholic faith. I st ill have my faith, though I don't go to chu rch \nregularly like I used to. My faith still helps me feel safe, and is a refuge for me. \n31. I don't have a partner. I have never had a partner. I ca n't trust somebody enough to have \nthat sort of relationship. Even friendships I find very difficult. Once I make a good friend, \nand they prove they will be there for me, then they are a friend for life. I am hyper-vigilant \naround my nephews and nieces. I like cuddling t hem when I am prepared for it, but \nspontaneous affection causes me anxiety. I avoid having to bath my nephews and nieces, \nor having any interaction with t hem if they are not fully clothed. \n32. I have considered su icide. For me, it's like my escape plan. If life just gets too ha rd, I will \nalways be able to take a cou ple of extra pills, or a trip down to the river. For a long time, \nI felt it was my first option if things went bad, but now I just keep it at the back of my mind \n- a final option. \n33 . I can't be away from home. Rega rdless of what I am doing or what time it is, I will always \ncome home because my home is where I am safe. As a child, after the abuse started, when \nSignature: .l._BV_C _________ Lm .. Witness ~ •••• • .•• \nSTAT.0763.001.0008_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 9 of 9 \nStatement ofiBVC jcontinued \nI was invited to a sleep-over at a friend's house I would want to come home after about \nten minutes. \n34. I would like to travel overseas one day. I have never been overseas, and if I don't start \nmaking plans, it won't happen. I have decided that in 2020 I am going to take a trip to \nEngland. \n35. I still suffer from my obsessive-compulsive spasm release disorder, and I started taking \nmedication for that in 2003. The medication was another attempt by me to mask the \nphysical symptoms in order to avoid having to disclose my abuse, and avoid having to deal \nwith the mental health issues I suffer from. I am now ready to tell my story, and I hope \nthat it will be a healing process for me. \nSigned: · ~lsvc -~! .................. . \nDate: .... ..1. .t./~!. /t~~ .... : .................... ................ . \nWitness: ·* ·································· \nDate: ......... J.Lt. !.<. . \\.~S ................................... .... . \nSTAT.0763.001.0009_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "STAT.0763.001.0001_R",
+        "STAT.0763.001.0002_R",
+        "STAT.0763.001.0003_R",
+        "STAT.0763.001.0004_R",
+        "STAT.0763.001.0005_R",
+        "STAT.0763.001.0006_R",
+        "STAT.0763.001.0007_R",
+        "STAT.0763.001.0008_R",
+        "STAT.0763.001.0009_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "11 November 2015"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Na me Address"
+    ]
+  },
+  "analysis_fingerprint": "41403e04f02860a93d9ff9be8ff7c56515b4fc9b34c772d85c42b82272e050d4",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d5\\d56727bb2de3cf4a4238554d48c353730eac3ebd4d40adf792d1ff3f3508f3c0.v001.json"
+}

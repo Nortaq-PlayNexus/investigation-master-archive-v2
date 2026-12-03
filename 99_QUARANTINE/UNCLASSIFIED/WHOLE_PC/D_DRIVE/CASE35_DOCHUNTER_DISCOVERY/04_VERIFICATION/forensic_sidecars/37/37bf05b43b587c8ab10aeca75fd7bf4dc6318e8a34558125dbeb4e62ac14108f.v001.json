@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151896.0094838,
+  "sha256": "37bf05b43b587c8ab10aeca75fd7bf4dc6318e8a34558125dbeb4e62ac14108f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0171.pdf",
+    "name": "CTJH.221.06053.0171.pdf",
+    "size": 45149,
+    "mtime": 1795423431.3188553,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0171.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0171.pdf",
+      "retrieved_at": "2026-12-01T19:04:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0171.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06053.0171",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0171.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0171.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 45149,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "f6eeaacd5ed8a59fa0c16677213b30fe",
+        "truncated": false
+      },
+      "pﬂoZ^ÚÎM¹ÈÒ´Ž\bÙº"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230335+11'00'",
+      "/ModDate": "D:20150807100643+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0171",
+      "/csft_bates_NumEnd": "0171"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:03:35",
+      "xmp_modify_date": "2015-08-07T00:06:43",
+      "xmp_metadata_date": "2015-08-07T00:06:43",
+      "xmpmm_document_id": "uuid:85552585-e9de-4ad7-aa37-199b48b20e5b",
+      "xmpmm_instance_id": "uuid:5160240b-81fa-493f-bbd2-3b92eb894622",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1252,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 838.08,
+            "width": 588.96,
+            "height": 838.08
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 838.08,
+            "width": 588.96,
+            "height": 838.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1f94a1a76c85ce42dcd934788c9f8ad6f67c8853e2426020009eca54ede52ecf",
+    "text_chars": 1252,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\37\\37bf05b43b587c8ab10aeca75fd7bf4dc6318e8a34558125dbeb4e62ac14108f.v001.txt",
+    "text": "• \nRev D Gannon PP \nCatholic Presbytery \n5 Silk Street \nROSANNA VIC 3084 \nDear Fr. Gannon, \nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vic. 3002 \nCorrespondence to: \nP.O. Box 146, East Melbourne, 3002 \nTelephone: (03) 6670377 \nFacsimile: (03) 6670317 \n7 May, 1993 \nThank you for your letter of 3 May in which you tender your resignation \nas Parish Priest. I have passed the letter to the Archbishop. \nYour resignation as preside~t of the Association of Canonical \nAdministrators of Loyola College, Watsonia and your resignation as a \nmember of the Diocesan Extention & Maintenance Fund is also accepted. \nI, too, am sorry that this action has been necessary. \nUnfortunately the position of chaplain at Villa Maria Hostel, Wantirna \nwas offered yesterday to Fr. Petrauskas, who had applied for it about a \nmonth ago. He has been told to approach Villa Maria and make \napplication. Should such an application be accepted, I regret that the \nposition will not be available for you. If that is the case, we will \nneed to discuss further your future. \nPlease feel free to make contact by phone or letter at any time. Our \nfrienship continues. \n·ncerely, \n/~ \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \nCTJH.221.06053.0171\n",
+    "text_excerpt": "• \nRev D Gannon PP \nCatholic Presbytery \n5 Silk Street \nROSANNA VIC 3084 \nDear Fr. Gannon, \nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vic. 3002 \nCorrespondence to: \nP.O. Box 146, East Melbourne, 3002 \nTelephone: (03) 6670377 \nFacsimile: (03) 6670317 \n7 May, 1993 \nThank you for your letter of 3 May in which you tender your resignation \nas Parish Priest. I have passed the letter to the Archbishop. \nYour resignation as preside~t of the Association of Canonical \nAdministrators of Loyola College, Watsonia and your resignation as a \nmember of the Diocesan Extention & Maintenance Fund is also accepted. \nI, too, am sorry that this action has been necessary. \nUnfortunately the position of chaplain at Villa Maria Hostel, Wantirna \nwas offered yesterday to Fr. Petrauskas, who had applied for it about a \nmonth ago. He has been told to approach Villa Maria and make \napplication. Should such an application be accepted, I regret that the \nposition will not be available for you. If that is the case, we will \nneed to discuss further your future. \nPlease feel free to make contact by phone or letter at any time. Our \nfrienship continues. \n·ncerely, \n/~ \nRev. Monsignor G.A. Cudmore \nVICAR GENERAL \nCTJH.221.06053.0171\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06053.0171"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06053.0171"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "VICAR GENERAL"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<F6EEAACD5ED8A59FA0C16677213B30FE><70946F5A5EDACE4DB9C8D2B49908D9BA>",
+        "/ID [<F6EEAACD5ED8A59FA0C16677213B30FE> <70946F5A5EDACE4DB9C8D2B49908D9BA>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• Rev D Gannon PP"
+    ]
+  },
+  "analysis_fingerprint": "c488e1988da55cccd41d53738cb91f8ed7f0b07ff27ab6f1803e2a2483da3bd3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\37\\37bf05b43b587c8ab10aeca75fd7bf4dc6318e8a34558125dbeb4e62ac14108f.v001.json"
+}

@@ -1,0 +1,371 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161064.3337984,
+  "sha256": "573424119038172cdc7f3dd51bc587eb9c466dd70cb57b297d4786f3533366bd",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0764.001.0001_R.pdf",
+    "name": "STAT.0764.001.0001_R.pdf",
+    "size": 4730343,
+    "mtime": 1795424972.877749,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0764.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0764.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:37:43Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0764.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0133",
+      "STAT.0764.001.0001_R",
+      "STAT.0764.001.0002_R",
+      "STAT.0764.001.0003_R",
+      "STAT.0764.001.0004_R",
+      "STAT.0764.001.0005_R",
+      "STAT.0764.001.0006_R",
+      "COM.0078.0001.0246",
+      "STAT.0764.001.0007_R",
+      "STAT.0764.001.0008_R",
+      "STAT.0764.001.0009_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 4730343,
+    "encrypted": false,
+    "page_count": 9,
+    "pages_examined": 9,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Áy\u0017ÎÑÒ€Dµ/\u0014¯ã¨Vˇ",
+      "NÔùð>Ï&IµRª®˜d×ã"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151116150813+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151116150813+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "16/11/2015",
+      "/iCourts.Stamper.Time": "3:08 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T04:08:13",
+      "xmp_modify_date": "2015-11-16T04:08:13",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-16T04:08:13",
+      "xmpmm_document_id": "uuid:18c9d27d-0e22-4490-8621-bc082a928c66",
+      "xmpmm_instance_id": "uuid:a4582fd4-61fd-458d-b548-4e166dc043b3",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 9,
+      "text_pages": 9,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1400,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1870,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2018,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1691,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1916,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1795,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2083,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1982,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 748,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "900f267d6b550bd9e889ab8855617d04e194bb46374846d0996792dc5b3c630e",
+    "text_chars": 15511,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\57\\573424119038172cdc7f3dd51bc587eb9c466dd70cb57b297d4786f3533366bd.v001.txt",
+    "text": "Name \nAddress \nOccupation \nDate \nStatement \nSimon Stack \nKnown to the Royal Commission \nTeacher \n11(_ November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accu rately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and bel ief. \n2. My full name is Simon Stack. I am 57 years old. \n3. In 1976, I finished high school at St Bede's College. In 1977, I commenced at Christ \nCampus, which is now the Australian Catholic University. In 1979, I postponed my \nstudies and travelled overseas. I later completed a Diploma of Teaching and a Bachelor \nof Education. I also studied a further eight units of theology at t he Catholic Theological \nCollege. \n4. From 1981 to 1984, I was a teacher's aide at Ch ildren's cottages in Kew. In 1986, I \nworked as a house parent for the Department of Community Services in Dandenong. In \n1987, I started as a primary school teacher at St Catherine's Catholic Primary School in \nLalor. In 1988, I taught at Sacred Heart Catholic School in St Kilda East. In 1989, I taught \nat Holy Family School in Doveton (Holy Family) for one year. In 1990, I taught at St \nAugustine's College in Kyabram. In 1991, I taught at Ou r Lady of Fatima Catholic Primary \nSTAT.0764.001.0001_R\nStatement In the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack co ntinued \nPage 2 of 9 \n1997 to 2000, I taught at St Bede's College in Mentone. In 2001, I was appointed Deputy \nPrincipal at Monivae College in Hamilton. I worked there for t hree years. In 2005, I \ntaught at St Mary's Primary School for one year. In 2006, I moved to Sa lesian College, \nChadstone. In 2008, I began teaching at Emmaus College, where I have been working for \nthe last 7 years. \nHoly Family School, Doveton \n5. I had decided to take a year off from teaching in 1989. However, in late 1988, a friend \ncontacted me and said she had taken a part-time position as a drama and music teacher \nat Holy Family, but she was unable to take up the position because she fell pregnant. \nShe told me that the position would become vacant. I applied for the position. \n6. In late 1988, I had an interview with the principal, Lalie McGrath. I also had a short \ninterview with the parish priest, Father Peter Searson (Fr Searson). I had not met or \nheard of Fr Searson before the interview. \n7. I got the position. I was only at Holy Family for the year of 1989. I taught music and \ndrama for two or three days a week with all classes, from preparatory to grade 6. \n8. I found Fr Searson to be a private person who was quite difficult to talk to. I recall that \nhe was generally polite and professional towards me. The presbytery, where Fr Sea rson \nlived, was on the school grounds. I often saw Fr Searson in the school playground talking \nto students. \n9. Soon after I commenced at Holy Family, I began to hear stories about Fr Searson from \nthe other teachers and the principal. I do not recall any specific conversations, but I \nremember being told that Fr Searson made children sit on his lap at confession, \nWitness: .. ~ ......................... . \nSTAT.0764.001.0002_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 3of9 \ndisplayed cruelty to animals, turned off lights in classrooms, removed light bulbs to save \nmoney, wore an army uniform and sometimes carried a gun. I did not see any of these \nthings, but I believed them to be true. I did not think that the teachers would be lying \nabout or fabricating those things, particularly during the climate of the late 1980s, \nwhere teachers were fearful about keeping long-term employment. \n10. One teacher at the school, who is now my wife, Dorothy Lute, told me in 1989 that a \nboy reported to her that Fr Searson pointed a gun at him. I reca ll Dorothy, and other \nteachers, telling me that they were worried about taking children to confession with Fr \nSearson. I do not recall if they said why they were concerned about Fr Searson taking \nchildren to confession or what they thought might happen, but I recal l discussion about \nFr Searson having children sit on his lap at confession as referred to in paragraph [9] \nabove. Dorothy told me that she would accompany her students to the church and wait \nin the pews while they were at confession. \n11. I recall that some teachers shared rumours about Fr Searson from Sunbury. I do not \nrecall what any of the rumours were specifically. I think the rumours were of a sexual \nnature in relation to Fr Searson and children. \n12. On one occasion, I saw Fr Searson come out of the boys' toilets. I think it was at \nlunchtime. I thought this was strange and inappropriate, because he had his own toilet \nin the presbytery and there was also a staff toilet close to the boys' toilets. I had never \nseen an adult enter the boys' toilets before. I immediately reported the matter to Lalie. \nShe asked me to go in and check whether there were any boys in the boys' toilets. I felt \nuncomfortable about entering the boys' toilets because I thought it was inappropriate \nWitness: ..... ~ .............. ...... . \nSTAT.0764.001.0003_R\nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 4 of 9 \nand it was not normal for a teacher to enter them. I went inside but I did not find any \nstudents in there. \n13. Lalie told me later t hat day that she had spoken with Fr Searson. She told me that Fr \nSearson had said he was in the toilet looking for altar boys. I found t his susp icious \nbecause the school playground was full of students. l think I rolled my eyes when La lie \ntold me that. Lalie said words to the effect of 'Well that's what he told me'. \n14. During my time at Holy Family I began to develop a close working relationship with Lalie \nand Dorothy. I felt alarmed about some of the things they told me. I specifically recall \nDorothy telling me about one incident involving some grade 6 boys in her class who \nwere serving at a funeral mass. Dorothy told me that the boys came to speak to her in a \ndistressed state. She told me that they told her that Fr Searson had asked them if they \nhad ever seen a dead body. When they replied that they had not, he asked, 'Would you \nlike to see one?' Before t hey could answer, Fr Searson opened the coffin and showed \nthem the body, saying, 'She looks quite beautiful, doesn't she?' I felt alarmed because I \nt hought it was wrong to show children a dead body. \n15. I remember asking Lalie and Dorothy whether they had reported the incidents referred \nto in paragraph [14) above to the Catholic Education Office (CEO). Lalie told me that \nthings had been reported, but I do not recall her saying what had been reported or who \nit had been reported to. \nSignature: ..... Witness: .......... . \nSTAT.0764.001.0004_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nMeeting with CEO zone consultant \nPage 5 of 9 \n16. The CEO is the board of governance for Catholic schools within the Archdiocese. The \nCEO is responsible for pastoral care for staff and students, counselling for students or \nstaff where required, staff professional development, dealing with issues within the \nschool and managing the curriculum. There is a zone consultant who is responsible for \nschools within a particular geographical area. In 1989, the practice was that any \nproblems within the school would be reported to the principal. The principal would then \nreport to the CEO. \n17. I do not recall who the zone consultant was while I was at Holy Family, but I remember \nthat a meeting was organised during 1989. I do not recall how it came about. The \nmeeting was held in the school staffroom. I do not remember the date of the meeting. I \nthink the staff who attended the meeting with the zone consultant were Lalie McGrath, \nDorothy Lute, Shirley Barrett, Vicki Gair, Margaret Johnson, Sue Cahill, Patricia Cartright, \nNellie Raffa, Catherine Holt and Marie Brasher. I don't recall when in 1989 the meeting \noccurred. \n18. I don't remember specifically what was said, but I can remember requesting that \nminutes be taken. I remember saying that it was important that things be documented. \nThe zone consultant said that it was not necessary to take minutes as it was just a \ndiscussion. I recall discussing Fr Searson's unusual behaviour with the zone consultant, \nincluding Fr Searson switching off classroom lights and heaters while classes were being \ntaught, picking up a dead cat and swinging it over a fence in front of children, frequently \nwearing army fatigues and carrying a firearm. I have been shown a list of incidents and \nWitness:~~· ········ · ········ · ···· \nSTAT.0764.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 6 of 9 \ngrievances marked as CTJH.221.06039.0133. I believe that all of the incidents on that list \nwould have been raised at the meeting with the zone consultant. \n19. I remember the zone consultant said we needed concrete evidence of wrongdoing. I can \nremember the zone consultant praised staff for the work we were doing and for \nuphold ing the Catholic ethos. She encouraged us to keep up the good work. I found this \npatronizing. The zone consultant also said that there was nothing the CEO cou ld do, \nbecause the parish priest was responsible to the Archdiocese. \n20. I felt flat, disappointed and angry at the end of the meeting. I had hoped the CEO would \ntake some action about Fr Searson, but there was no solution or outcome offered by the \nzone consultant. \nMeeting with Bishop George Pell \n21. After the meeting with the zone consu ltant, nothing happened. \n22. My older sister, Mary, was a Catholic school teacher. She was also a mentor to me. I had \ntold her that the staff had concerns about Fr Searson. Mary advised me to write to the \nArchdiocese about Fr Searson. She suggested that we phrase our concerns as being \nabout the 'mental wellbeing' of Fr Searson. She said that if we put our concerns to the \nArchdiocese in this way, then the Archdiocese would have to take action as it was \nresponsible for Fr Searson's welfare. I was hopeful that the Archdiocese would do \nsomething about him. \n23. I can remember that staff began to discuss taking the matter to the Archdiocese and the \npossibility of a meeting with Bishop Pell. He was the regional bishop for the area within \nWitness: ....................................................... . \nSTAT.0764.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 7 of 9 \nthe Archdiocese of Melbourne. Some teachers were against the idea because they were \nanxious about their job security, but many of the staff were in favour of the idea. \n24. I commenced drafting a letter to be sent to Bishop Pell. I have been shown a letter \ndated 23 June 1989 marked as COM.0078.0001.0246. The letter is addressed to Father \nDoyle, the Director of the CEO. It is difficult to recall, but I think this is the letter that I \nhelped prepare. I am not sure why it is addressed to Father Doyle instead of Bishop Pell. \nI can also see on the letter that Gerry Palmer of the VCPSA (the teachers' union) is \nmentioned, but I do not have any recollection of Gerry Palmer. It is possible there was \nalso another letter addressed to Bishop Pell, but I cannot recall. \n25. As mentioned at [18] above, I have also been shown a list of incidents and grievances in \nrelation to Fr Searson. I recall that the list was attached to the letter addressed to Father \nDoyle. \n26. I don't recall how the meeting with Bishop Pell was arranged. It would have taken place \nin 1989 as this was the on ly year I was at Holy Family, but I can't recall when. I attended \nthe meeting. I think about 4 to 7 teachers attended and that this included Dorothy, \nShirley Barrett, Sue Cahill, Vicki Gair and Nellie Raffa. I don't recall anyone from the \nVCPSA attending. I also don't recall anyone from the CEO being at the meeting. \n27. The meeting took place in the presbytery at the parish church in Mentone, where \nBishop Pell lived. The meeting was in the morning at about lO:OOam, but I can't recall if \nit was a Saturday or a weekday. The meeting took place in a small room that I would \ndescribe as a waiting room. I recall we mentioned all of the incidents and grievances on \nthe list mentioned at [18] above. We might have also raised Fr Searson carrying a gun, \nSignature'·~······················ · · ·· ···· · · Witnes\" .~ ........................... . \nSTAT.0764.001.0007_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 8 of 9 \nbut I can't remember. I believe we may have told Bishop Pell about our meeting with \nthe zone consultant. \n28. I remember telling Bishop Pell that the staff at Holy Fam ily did not think that Fr Searson \nwas sane. I remember saying words to the effect of 'We do not think that Fr Searson is a \nwell man and he is in your care.' \n29. Bishop Pell was professional and polite and he listened to our concerns. I felt that when \nwe raised Fr Searson's mental health and the Archdiocese's responsibilities, the tone of \nthe meeting changed. Bishop Pell frowned and said words to the effect of 'You don't \nneed to tell me how to do my job. I know what my responsibilit ies are'. \n30. I don't recall asking for a specific outcome, but I said words to the effect of 'Something \nneeds to be done'. At the conclusion of the meeting, Bishop Pel l said words to the effect \nof 'I will look into the matter and I will deal with it'. I don't recall Bishop Pell asking us to \nwrite down our concerns and sign it. \n31. I don't recall any action being taken. I felt that the lack of action taken by the \nArchdiocese fa iled to honour the concerns of the staff. By the time I left the school at \nthe end of that year nothing, to my knowledge, had been done. \n32. My wife has told me that she recalls there being a second meeting with Bishop Pell and \nthat I arrived to the meeting late as the time had been rescheduled and I had been \nuncontactable. She told me that she remembers Bishop Pell being dismissive of me. I \nthink I remember that, but I can't remember anything that was said at that meeting. \n33. Some years after leaving Holy Family (I do not remember which year), I received a \ntelephone call from Peter O'Callaghan. Mr O'Callaghan was a Queen's Counsel who was \nSignature~············ · ···················· Witnes\" · ·~··························· \nSTAT.0764.001.0008_R\nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 9 of 9 \nworking for Pell, who was by that stage the Archbishop of Melbourne. Mr O'Ca llaghan \nwas assisting Archbishop Pell with the Archdiocesan response to clergy sexual abuse. I \nrecal l that Dorothy and I met with Mr O'Callaghan at our house in Tootgarook. I am \ncertain that we told Mr O'Ca llaghan about everything that appears on the list \nmentioned at (18] above and our meetings with the zone consu ltant and Bishop Pell In \n1989, but I can't recall specifically the order and detail of what was discussed. \nSigned: \nDate: \nWitness: \nDate: ............. ~.~./.u . ./..1.5. ................................ . \nSTAT.0764.001.0009_R",
+    "text_excerpt": "Name \nAddress \nOccupation \nDate \nStatement \nSimon Stack \nKnown to the Royal Commission \nTeacher \n11(_ November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accu rately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and bel ief. \n2. My full name is Simon Stack. I am 57 years old. \n3. In 1976, I finished high school at St Bede's College. In 1977, I commenced at Christ \nCampus, which is now the Australian Catholic University. In 1979, I postponed my \nstudies and travelled overseas. I later completed a Diploma of Teaching and a Bachelor \nof Education. I also studied a further eight units of theology at t he Catholic Theological \nCollege. \n4. From 1981 to 1984, I was a teacher's aide at Ch ildren's cottages in Kew. In 1986, I \nworked as a house parent for the Department of Community Services in Dandenong. In \n1987, I started as a primary school teacher at St Catherine's Catholic Primary School in \nLalor. In 1988, I taught at Sacred Heart Catholic School in St Kilda East. In 1989, I taught \nat Holy Family School in Doveton (Holy Family) for one year. In 1990, I taught at St \nAugustine's College in Kyabram. In 1991, I taught at Ou r Lady of Fatima Catholic Primary \nSTAT.0764.001.0001_R\nStatement In the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack co ntinued \nPage 2 of 9 \n1997 to 2000, I taught at St Bede's College in Mentone. In 2001, I was appointed Deputy \nPrincipal at Monivae College in Hamilton. I worked there for t hree years. In 2005, I \ntaught at St Mary's Primary School for one year. In 2006, I moved to Sa lesian College, \nChadstone. In 2008, I began teaching at Emmaus College, where I have been working for \nthe last 7 years. \nHoly Family School, Doveton \n5. I had decided to take a year off from teaching in 1989. However, in late 1988, a friend \ncontacted me and said she had taken a part-time position as a drama and music teacher \nat Holy Family, but she was unable to take up the position because she fell pregnant. \nShe told me that the position would become vacant. I applied for the position. \n6. In late 1988, I had an interview with the principal, Lalie McGrath. I also had a short \ninterview with the parish priest, Father Peter Searson (Fr Searson). I had not met or \nheard of Fr Searson before the interview. \n7. I got the position. I was only at Holy Family for the year of 1989. I taught music and \ndrama for two or three days a week with all classes, from preparatory to grade 6. \n8. I found Fr Searson to be a private person who was quite difficult to talk to. I recall that \nhe was generally polite and professional towards me. The presbytery, where Fr Sea rson \nlived, was on the school grounds. I often saw Fr Searson in the school playground talking \nto students. \n9. Soon after I commenced at Holy Family, I began to hear stories about Fr Searson from \nthe other teachers and the principal. I do not recall any specific conversations, but I \nremember being told that Fr Searson made children sit on his lap at confession, \nWitness: .. ~ ......................... . \nSTAT.0764.001.0002_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 3of9 \ndisplayed cruelty to animals, turned off lights in classrooms, removed light bulbs to save \nmoney, wore an army uniform and sometimes carried a gun. I did not see any of these \nthings, but I believed them to be true. I did not think that the teachers would be lying \nabout or fabricating those things, particularly during the climate of the late 1980s, \nwhere teachers were fearful about keeping long-term employment. \n10. One teacher at the school, who is now my wife, Dorothy Lute, told me in 1989 that a \nboy reported to her that Fr Searson pointed a gun at him. I reca ll Dorothy, and other \nteachers, telling me that they were worried about taking children to confession with Fr \nSearson. I do not recall if they said why they were concerned about Fr Searson taking \nchildren to confession or what they thought might happen, but I recal l discussion about \nFr Searson having children sit on his lap at confession as referred to in paragraph [9] \nabove. Dorothy told me that she would accompany her students to the church and wait \nin the pews while they were at confession. \n11. I recall that some teachers shared rumours about Fr Searson from Sunbury. I do not \nrecall what any of the rumours were specifically. I think the rumours were of a sexual \nnature in relation to Fr Searson and children. \n12. On one occasion, I saw Fr Searson come out of the boys' toilets. I think it was at \nlunchtime. I thought this was strange and inappropriate, because he had his own toilet \nin the presbytery and there was also a staff toilet close to the boys' toilets. I had never \nseen an adult enter the boys' toilets before. I immediately reported the matter to Lalie. \nShe asked me to go in and check whether there were any boys in the boys' toilets. I felt \nuncomfortable about entering the boys' toilets because I thought it was inappropriate \nWitness: ..... ~ .............. ...... . \nSTAT.0764.001.0003_R\nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 4 of 9 \nand it was not normal for a teacher to enter them. I went inside but I did not find any \nstudents in there. \n13. Lalie told me later t hat day that she had spoken with Fr Searson. She told me that Fr \nSearson had said he was in the toilet looking for altar boys. I found t his susp icious \nbecause the school playground was full of students. l think I rolled my eyes when La lie \ntold me that. Lalie said words to the effect of 'Well that's what he told me'. \n14. During my time at Holy Family I began to develop a close working relationship with Lalie \nand Dorothy. I felt alarmed about some of the things they told me. I specifically recall \nDorothy telling me about one incident involving some grade 6 boys in her class who \nwere serving at a funeral mass. Dorothy told me that the boys came to speak to her in a \ndistressed state. She told me that they told her that Fr Searson had asked them if they \nhad ever seen a dead body. When they replied that they had not, he asked, 'Would you \nlike to see one?' Before t hey could answer, Fr Searson opened the coffin and showed \nthem the body, saying, 'She looks quite beautiful, doesn't she?' I felt alarmed because I \nt hought it was wrong to show children a dead body. \n15. I remember asking Lalie and Dorothy whether they had reported the incidents referred \nto in paragraph [14) above to the Catholic Education Office (CEO). Lalie told me that \nthings had been reported, but I do not recall her saying what had been reported or who \nit had been reported to. \nSignature: ..... Witness: .......... . \nSTAT.0764.001.0004_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nMeeting with CEO zone consultant \nPage 5 of 9 \n16. The CEO is the board of governance for Catholic schools within the Archdiocese. The \nCEO is responsible for pastoral care for staff and students, counselling for students or \nstaff where required, staff professional development, dealing with issues within the \nschool and managing the curriculum. There is a zone consultant who is responsible for \nschools within a particular geographical area. In 1989, the practice was that any \nproblems within the school would be reported to the principal. The principal would then \nreport to the CEO. \n17. I do not recall who the zone consultant was while I was at Holy Family, but I remember \nthat a meeting was organised during 1989. I do not recall how it came about. The \nmeeting was held in the school staffroom. I do not remember the date of the meeting. I \nthink the staff who attended the meeting with the zone consultant were Lalie McGrath, \nDorothy Lute, Shirley Barrett, Vicki Gair, Margaret Johnson, Sue Cahill, Patricia Cartright, \nNellie Raffa, Catherine Holt and Marie Brasher. I don't recall when in 1989 the meeting \noccurred. \n18. I don't remember specifically what was said, but I can remember requesting that \nminutes be taken. I remember saying that it was important that things be documented. \nThe zone consultant said that it was not necessary to take minutes as it was just a \ndiscussion. I recall discussing Fr Searson's unusual behaviour with the zone consultant, \nincluding Fr Searson switching off classroom lights and heaters while classes were being \ntaught, picking up a dead cat and swinging it over a fence in front of children, frequently \nwearing army fatigues and carrying a firearm. I have been shown a list of incidents and \nWitness:~~· ········ · ········ · ···· \nSTAT.0764.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 6 of 9 \ngrievances marked as CTJH.221.06039.0133. I believe that all of the incidents on that list \nwould have been raised at the meeting with the zone consultant. \n19. I remember the zone consultant said we needed concrete evidence of wrongdoing. I can \nremember the zone consultant praised staff for the work we were doing and for \nuphold ing the Catholic ethos. She encouraged us to keep up the good work. I found this \npatronizing. The zone consultant also said that there was nothing the CEO cou ld do, \nbecause the parish priest was responsible to the Archdiocese. \n20. I felt flat, disappointed and angry at the end of the meeting. I had hoped the CEO would \ntake some action about Fr Searson, but there was no solution or outcome offered by the \nzone consultant. \nMeeting with Bishop George Pell \n21. After the meeting with the zone consu ltant, nothing happened. \n22. My older sister, Mary, was a Catholic school teacher. She was also a mentor to me. I had \ntold her that the staff had concerns about Fr Searson. Mary advised me to write to the \nArchdiocese about Fr Searson. She suggested that we phrase our concerns as being \nabout the 'mental wellbeing' of Fr Searson. She said that if we put our concerns to the \nArchdiocese in this way, then the Archdiocese would have to take action as it was \nresponsible for Fr Searson's welfare. I was hopeful that the Archdiocese would do \nsomething about him. \n23. I can remember that staff began to discuss taking the matter to the Archdiocese and the \npossibility of a meeting with Bishop Pell. He was the regional bishop for the area within \nWitness: ....................................................... . \nSTAT.0764.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 7 of 9 \nthe Archdiocese of Melbourne. Some teachers were against the idea because they were \nanxious about their job security, but many of the staff were in favour of the idea. \n24. I commenced drafting a letter to be sent to Bishop Pell. I have been shown a letter \ndated 23 June 1989 marked as COM.0078.0001.0246. The letter is addressed to Father \nDoyle, the Director of the CEO. It is difficult to recall, but I think this is the letter that I \nhelped prepare. I am not sure why it is addressed to Father Doyle instead of Bishop Pell. \nI can also see on the letter that Gerry Palmer of the VCPSA (the teachers' union) is \nmentioned, but I do not have any recollection of Gerry Palmer. It is possible there was \nalso another letter addressed to Bishop Pell, but I cannot recall. \n25. As mentioned at [18] above, I have also been shown a list of incidents and grievances in \nrelation to Fr Searson. I recall that the list was attached to the letter addressed to Father \nDoyle. \n26. I don't recall how the meeting with Bishop Pell was arranged. It would have taken place \nin 1989 as this was the on ly year I was at Holy Family, but I can't recall when. I attended \nthe meeting. I think about 4 to 7 teachers attended and that this included Dorothy, \nShirley Barrett, Sue Cahill, Vicki Gair and Nellie Raffa. I don't recall anyone from the \nVCPSA attending. I also don't recall anyone from the CEO being at the meeting. \n27. The meeting took place in the presbytery at the parish church in Mentone, where \nBishop Pell lived. The meeting was in the morning at about lO:OOam, but I can't recall if \nit was a Saturday or a weekday. The meeting took place in a small room that I would \ndescribe as a waiting room. I recall we mentioned all of the incidents and grievances on \nthe list mentioned at [18] above. We might have also raised Fr Searson carrying a gun, \nSignature'·~······················ · · ·· ···· · · Witnes\" .~ ........................... . \nSTAT.0764.001.0007_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 8 of 9 \nbut I can't remember. I believe we may have told Bishop Pell about our meeting with \nthe zone consultant. \n28. I remember telling Bishop Pell that the staff at Holy Fam ily did not think that Fr Searson \nwas sane. I remember saying words to the effect of 'We do not think that Fr Searson is a \nwell man and he is in your care.' \n29. Bishop Pell was professional and polite and he listened to our concerns. I felt that when \nwe raised Fr Searson's mental health and the Archdiocese's responsibilities, the tone of \nthe meeting changed. Bishop Pell frowned and said words to the effect of 'You don't \nneed to tell me how to do my job. I know what my responsibilit ies are'. \n30. I don't recall asking for a specific outcome, but I said words to the effect of 'Something \nneeds to be done'. At the conclusion of the meeting, Bishop Pel l said words to the effect \nof 'I will look into the matter and I will deal with it'. I don't recall Bishop Pell asking us to \nwrite down our concerns and sign it. \n31. I don't recall any action being taken. I felt that the lack of action taken by the \nArchdiocese fa iled to honour the concerns of the staff. By the time I left the school at \nthe end of that year nothing, to my knowledge, had been done. \n32. My wife has told me that she recalls there being a second meeting with Bishop Pell and \nthat I arrived to the meeting late as the time had been rescheduled and I had been \nuncontactable. She told me that she remembers Bishop Pell being dismissive of me. I \nthink I remember that, but I can't remember anything that was said at that meeting. \n33. Some years after leaving Holy Family (I do not remember which year), I received a \ntelephone call from Peter O'Callaghan. Mr O'Callaghan was a Queen's Counsel who was \nSignature~············ · ···················· Witnes\" · ·~··························· \nSTAT.0764.001.0008_R\nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Simon Stack continued \nPage 9 of 9 \nworking for Pell, who was by that stage the Archbishop of Melbourne. Mr O'Ca llaghan \nwas assisting Archbishop Pell with the Archdiocesan response to clergy sexual abuse. I \nrecal l that Dorothy and I met with Mr O'Callaghan at our house in Tootgarook. I am \ncertain that we told Mr O'Ca llaghan about everything that appears on the list \nmentioned at (18] above and our meetings with the zone consu ltant and Bishop Pell In \n1989, but I can't recall specifically the order and detail of what was discussed. \nSigned: \nDate: \nWitness: \nDate: ............. ~.~./.u . ./..1.5. ................................ . \nSTAT.0764.001.0009_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0133"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0133",
+        "STAT.0764.001.0001_R",
+        "STAT.0764.001.0002_R",
+        "STAT.0764.001.0003_R",
+        "STAT.0764.001.0004_R",
+        "STAT.0764.001.0005_R",
+        "STAT.0764.001.0006_R",
+        "COM.0078.0001.0246",
+        "STAT.0764.001.0007_R",
+        "STAT.0764.001.0008_R",
+        "STAT.0764.001.0009_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "23 June 1989"
+      ],
+      "bates_or_control": [
+        "referred",
+        "documented"
+      ],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Statement of Simon Stack continued",
+        "Statement in the matter of CS35: Catholic Archdiocese of Melbourne",
+        "Statement in the matter of CS35 : Catholic Archdiocese of Melbourne"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Name Address"
+    ]
+  },
+  "analysis_fingerprint": "5acbd019edba3fcc45d2aecd31cce9c0349234ed2adcf37ec71bf82d8fe7ac0f",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\57\\573424119038172cdc7f3dd51bc587eb9c466dd70cb57b297d4786f3533366bd.v001.json"
+}

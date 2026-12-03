@@ -1,0 +1,205 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152188.476785,
+  "sha256": "d1f81bcf812d94dcdc84b445eb8eb1dc7b7e8c857d92e580d79b6bb675965ec1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06058.0008.pdf",
+    "name": "CTJH.221.06058.0008.pdf",
+    "size": 178766,
+    "mtime": 1795423476.8392193,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06058.0008.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06058.0008.pdf",
+      "retrieved_at": "2026-12-01T19:09:48Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06058.0008.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06058.0008",
+      "CTJH.221.06058.0009",
+      "CTJH.221.06058.0010",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06058.0008.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06058.0008.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 178766,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "’Ì¬ÿb€ˇ–7ã\u000bB¦@×ù",
+      "¯»Ê7:\u0001t@⁄˝p`Ì¡bE"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004203+10'00'",
+      "/ModDate": "D:20151002121213+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_NumBegin": "0008",
+      "/csft_bates_NumEnd": "0010",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T14:42:03",
+      "xmp_modify_date": "2015-10-02T02:12:13",
+      "xmp_metadata_date": "2015-10-02T02:12:13",
+      "xmpmm_document_id": "uuid:f24db80b-2ae9-4e26-bfd7-b0d453ba296c",
+      "xmpmm_instance_id": "uuid:3bac158e-3ca4-478e-adfe-b1f1546306d2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1641,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2401,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1820,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "067660c0fb82c3c7638c24870b54f279b8ae8a25b93243dca66289c2e608c36f",
+    "text_chars": 5864,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d1\\d1f81bcf812d94dcdc84b445eb8eb1dc7b7e8c857d92e580d79b6bb675965ec1.v001.txt",
+    "text": "MINUTES OF THE MEETING OF THE DIOCESAN CONSULTORS \nHELD AT THE DIOCESAN CENTRE ON \nPRESENT: \nTUESDAY, 15TH FEBRUARY, 1983 \nMost Reverend T.F. Little, D.D., K.B.E. \nReverend Mgr. P.J. Connors, D.C.L., V.G. \nReverend Mgr. J. Murray, E.V., P.P. \nVery Reverend T. Brophy, E.V., P.P. \nReverend W.A. O'Driscoll, P.P. \nReverend N. Coghlan, P.P. \nReverend J. Mullally, P.P. \nReverend P. Dalton. \nReverend M. Casey. \nReverend A. Feeney. \nReverend J. Grech. \nAPOLOGIES: Most Reverend J.A. Kelly, D.D., V.G., P.P. \nMost Reverend E.G. Perkins, D.D., V.G., P.P. \nMost Reverend J.P. O'Connell, D.D., V.G., P.P. \nMinutes of the meeting held on Wednesday, 15th December, \n1982, and Thursday, 6th January, 1983, were read and \nconfirmed. \n1. Parish of North Fawkner: The Archbishop \ninformed the Consultors that Father Meilak has resigned \nfrom his appointment as Assistant Priest in the Parish \nof North Fawkner within 29 hours of his arrival. The \nConsultors gave their approval for the decision of the \nArchbishop to transfer Father F. Barone from the Parish \nof East Reservoir to North Fawkner. \nGeneral discussion then took place on the \nadvisability of drawing up guidelines for the acceptance \nof priests from Malta into the Archdiocese. It was agreed \nthat there is no need for such action to be taken at this \ntime. \n2. Parish of Kyneton: The Archbishop informed \nthe Consultors that he had appointed Father Cornelius Groot \nas Assistant Priest in the Parish of Kyneton. It was the \nwish of Father Groot to be appointed to a country parish. \nHe also intends to attend the St.Peter.~Centre Course in \nCanberra after Easter. \n/2. \nCTJH.221.06058.0008\n\n3. Father E. Khoshaba: Father Koshaba has \narrived in Melbourne to take up a part-time appointment \nas Chaplain to the Chaldean Community. It was expected \nthat Father Koshaba would possess sufficient expertise \nin English to work as an Assistant Priest in a parish. \nAt the present time he is taking English Courses. There \nis a present need to find a sympathetic priest who will \nencourage Father Koshaba. It was agreed that the Vicar \nGeneral should approach Father S.P. O'Connell, Parish \nPriest of Coburg. \n4. Parishes of Sunbury and Werribee: The \n/2. \nArchbishop gave reports on the situations concerning \nclergy personnel in the Parishes of Sunbury and Werribee. \nIt was agreed that the matter should be kept under review. \n5. Monsignor K. Toomey: Monsignor Toomey has \nwritten to the Archbishop giving reasons why it would be \nmost difficult for him to reside in a Presbytery whilst \ncarrying out his duties as full-time Director to the \nPontifical Mission Aid Societies. The Consultors agreed \nthat the matter should be allowed to stand at least for \nthe present. \n6. Submission of Father E. Hodgens, Director of \nPastoral ~.F:Orma~Eipn: Father Hodgens had made a submission \non behalf of AAPROCC suggesting that one priest should take \ncare of the whole range of clergy formation from pre­\nSeminary until after Ordination. The Consultors took the \nview that in a diocese the size of Melbourne such a task \nwould be impossible for one man. There is need for \nregular , if informal, contact between the personnel \nresponsible for clergy formation. \n7. Parish of East Ringwood: Medical advice \nis to be sought as to when Father Cyril Blake can resume \nhis appointment as Parish Priest. It may then be necessary \nto discuss with Father Peter Robinson the possibility of \nhis postponing his St. Peter~Centre Course until the \nsecond half of the year. \n8. Submission of Father Grant O'Neill: After \nexamination of Father O'Neill's submission, which centred \non the guidelines used by the Consultors in recommending \nappointments of Parish Priests by the Archbishop, it was \nagreed that some of the details in the letter should be \nseriously examined at the meeting of the Consultors in \nMarch. The Vicar General is to make a written response \nto Father O'Neill's letter informing him that the E.V. \nfor Clergy will be pleased to discuss the letter with \nFather O'Neill. \n/3. \nCTJH.221.06058.0009\n\n9. Father Luis Carneiro: The Consul tors \nrecommended that Father Carneiro should not be given an \ninvitation to take up an appointment in the Archdiocese \nof Melbourne. \n10. Parish of Warburton: The Consultors \ngave their 'nihil obstat' to the suggestion that Father \nJohn Hennessy, S.A.C. should be appointed Parish Priest \nof Warburton in 1984. \n11. Father Hal Ranger: Father R Maguire, \nParish Priest of South Melbourne has written to the \nArchbishop offering accommodation at the South Melbourne \nPresbytery for Father Ranger and suggesting that Father \nRanger might act as part-time Chaplain to St. Kevin's \nJunior School, Toorak. Upon receipt of a reply from the \nDiOCese of Toowoomba the Archbishop wi 11 then interview \nFather Ranger. \n12. Father N. McKie: Father McKie has now \nindicated that he would be pleased to accept an appointment \nas Parish Priest to Yea. The E.V. for Clergy is to discuss \nwith Father F. McLaughlin, Adm. whether he intends to resign \nfrom his appointment at Easter 1983. \n13. Chaplaincy Service to the Corrective \n/3. \nServices Division of the Social Welfare Department: The Vicar \nGeneral read to the Consultors a report which he forwarded to \nthe Archbishop on 4th January, 1983, setting out the concerns \nof Father John Brosnan. It was agreed that the Vicar General \nshould consult with the E.V. for Social Welfare as td what \naction should be taken. \n14. Residence for the Chaplain to Melbourne \nUniversity: Father J. r.fullally informed the Consultors that \na preliminary meeting had already taken place of the sub­\ncommittee formed by the Archbishop. The Archbishop recommended \nthat the sub-committee should seek the advice of Father Brian \nFleming. \nThe next meeting of the Consulto \ntake place on Tuesday, 8th March, 1983, at 2.00 \nthe Diocesan Centre. \nCTJH.221.06058.0010\n",
+    "text_excerpt": "MINUTES OF THE MEETING OF THE DIOCESAN CONSULTORS \nHELD AT THE DIOCESAN CENTRE ON \nPRESENT: \nTUESDAY, 15TH FEBRUARY, 1983 \nMost Reverend T.F. Little, D.D., K.B.E. \nReverend Mgr. P.J. Connors, D.C.L., V.G. \nReverend Mgr. J. Murray, E.V., P.P. \nVery Reverend T. Brophy, E.V., P.P. \nReverend W.A. O'Driscoll, P.P. \nReverend N. Coghlan, P.P. \nReverend J. Mullally, P.P. \nReverend P. Dalton. \nReverend M. Casey. \nReverend A. Feeney. \nReverend J. Grech. \nAPOLOGIES: Most Reverend J.A. Kelly, D.D., V.G., P.P. \nMost Reverend E.G. Perkins, D.D., V.G., P.P. \nMost Reverend J.P. O'Connell, D.D., V.G., P.P. \nMinutes of the meeting held on Wednesday, 15th December, \n1982, and Thursday, 6th January, 1983, were read and \nconfirmed. \n1. Parish of North Fawkner: The Archbishop \ninformed the Consultors that Father Meilak has resigned \nfrom his appointment as Assistant Priest in the Parish \nof North Fawkner within 29 hours of his arrival. The \nConsultors gave their approval for the decision of the \nArchbishop to transfer Father F. Barone from the Parish \nof East Reservoir to North Fawkner. \nGeneral discussion then took place on the \nadvisability of drawing up guidelines for the acceptance \nof priests from Malta into the Archdiocese. It was agreed \nthat there is no need for such action to be taken at this \ntime. \n2. Parish of Kyneton: The Archbishop informed \nthe Consultors that he had appointed Father Cornelius Groot \nas Assistant Priest in the Parish of Kyneton. It was the \nwish of Father Groot to be appointed to a country parish. \nHe also intends to attend the St.Peter.~Centre Course in \nCanberra after Easter. \n/2. \nCTJH.221.06058.0008\n\n3. Father E. Khoshaba: Father Koshaba has \narrived in Melbourne to take up a part-time appointment \nas Chaplain to the Chaldean Community. It was expected \nthat Father Koshaba would possess sufficient expertise \nin English to work as an Assistant Priest in a parish. \nAt the present time he is taking English Courses. There \nis a present need to find a sympathetic priest who will \nencourage Father Koshaba. It was agreed that the Vicar \nGeneral should approach Father S.P. O'Connell, Parish \nPriest of Coburg. \n4. Parishes of Sunbury and Werribee: The \n/2. \nArchbishop gave reports on the situations concerning \nclergy personnel in the Parishes of Sunbury and Werribee. \nIt was agreed that the matter should be kept under review. \n5. Monsignor K. Toomey: Monsignor Toomey has \nwritten to the Archbishop giving reasons why it would be \nmost difficult for him to reside in a Presbytery whilst \ncarrying out his duties as full-time Director to the \nPontifical Mission Aid Societies. The Consultors agreed \nthat the matter should be allowed to stand at least for \nthe present. \n6. Submission of Father E. Hodgens, Director of \nPastoral ~.F:Orma~Eipn: Father Hodgens had made a submission \non behalf of AAPROCC suggesting that one priest should take \ncare of the whole range of clergy formation from pre­\nSeminary until after Ordination. The Consultors took the \nview that in a diocese the size of Melbourne such a task \nwould be impossible for one man. There is need for \nregular , if informal, contact between the personnel \nresponsible for clergy formation. \n7. Parish of East Ringwood: Medical advice \nis to be sought as to when Father Cyril Blake can resume \nhis appointment as Parish Priest. It may then be necessary \nto discuss with Father Peter Robinson the possibility of \nhis postponing his St. Peter~Centre Course until the \nsecond half of the year. \n8. Submission of Father Grant O'Neill: After \nexamination of Father O'Neill's submission, which centred \non the guidelines used by the Consultors in recommending \nappointments of Parish Priests by the Archbishop, it was \nagreed that some of the details in the letter should be \nseriously examined at the meeting of the Consultors in \nMarch. The Vicar General is to make a written response \nto Father O'Neill's letter informing him that the E.V. \nfor Clergy will be pleased to discuss the letter with \nFather O'Neill. \n/3. \nCTJH.221.06058.0009\n\n9. Father Luis Carneiro: The Consul tors \nrecommended that Father Carneiro should not be given an \ninvitation to take up an appointment in the Archdiocese \nof Melbourne. \n10. Parish of Warburton: The Consultors \ngave their 'nihil obstat' to the suggestion that Father \nJohn Hennessy, S.A.C. should be appointed Parish Priest \nof Warburton in 1984. \n11. Father Hal Ranger: Father R Maguire, \nParish Priest of South Melbourne has written to the \nArchbishop offering accommodation at the South Melbourne \nPresbytery for Father Ranger and suggesting that Father \nRanger might act as part-time Chaplain to St. Kevin's \nJunior School, Toorak. Upon receipt of a reply from the \nDiOCese of Toowoomba the Archbishop wi 11 then interview \nFather Ranger. \n12. Father N. McKie: Father McKie has now \nindicated that he would be pleased to accept an appointment \nas Parish Priest to Yea. The E.V. for Clergy is to discuss \nwith Father F. McLaughlin, Adm. whether he intends to resign \nfrom his appointment at Easter 1983. \n13. Chaplaincy Service to the Corrective \n/3. \nServices Division of the Social Welfare Department: The Vicar \nGeneral read to the Consultors a report which he forwarded to \nthe Archbishop on 4th January, 1983, setting out the concerns \nof Father John Brosnan. It was agreed that the Vicar General \nshould consult with the E.V. for Social Welfare as td what \naction should be taken. \n14. Residence for the Chaplain to Melbourne \nUniversity: Father J. r.fullally informed the Consultors that \na preliminary meeting had already taken place of the sub­\ncommittee formed by the Archbishop. The Archbishop recommended \nthat the sub-committee should seek the advice of Father Brian \nFleming. \nThe next meeting of the Consulto \ntake place on Tuesday, 8th March, 1983, at 2.00 \nthe Diocesan Centre. \nCTJH.221.06058.0010\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06058.0008",
+        "CTJH.221.06058.0009",
+        "CTJH.221.06058.0010"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06058.0008",
+        "CTJH.221.06058.0009",
+        "CTJH.221.06058.0010"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "/2",
+        "/3"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<90CCACFF62A0198537E30B42A640D7F9><AFBBCA373A017440871C7060CCA16245>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "MINUTES OF THE MEETING OF THE DIOCESAN CONSULTORS HELD AT THE DIOCESAN CENTRE ON"
+    ]
+  },
+  "analysis_fingerprint": "3e3c362ebe34a09c717205a5998f930aa651a3eb9351b38966bfcf81e8bcc978",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d1\\d1f81bcf812d94dcdc84b445eb8eb1dc7b7e8c857d92e580d79b6bb675965ec1.v001.json"
+}

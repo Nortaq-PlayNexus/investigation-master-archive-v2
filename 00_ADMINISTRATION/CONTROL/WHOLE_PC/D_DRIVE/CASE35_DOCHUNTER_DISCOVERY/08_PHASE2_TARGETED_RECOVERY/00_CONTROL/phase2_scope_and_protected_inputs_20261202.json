@@ -1,0 +1,120 @@
+{
+  "classification_vocabulary": [
+    "DISPROVEN",
+    "FACT",
+    "HYPOTHESIS",
+    "INVESTIGATIVE LEAD",
+    "REPORTED",
+    "STRONGLY SUPPORTED",
+    "UNRESOLVED"
+  ],
+  "final_authorization_state": {
+    "deletion_authorized": false,
+    "mass_acquisition_authorized": false,
+    "pilot_executed": false,
+    "resume_authorized": false
+  },
+  "generated_at": "2026-12-02T12:00:00Z",
+  "identity_rule": "Newhaven Kew/East Kew and St Paul's/Phillip Island remain distinct; names alone do not establish institutional links.",
+  "method": [
+    "read-only examination of existing local registers, preserved extracts and metadata",
+    "lawful bibliographic/repository metadata recovery only",
+    "mocked v7 classifier validation with zero document fetches",
+    "new outputs confined to this Phase 2 workspace"
+  ],
+  "phase": "Phase 2 targeted documentary recovery and evidence-network expansion",
+  "preservation_boundaries": {
+    "canonical_register_preserved": true,
+    "checkpoint_100_preserved": true,
+    "corpus_939_manifest_preserved": true,
+    "deletion_executed": false,
+    "discovery_database_preserved": true,
+    "document_acquisition_executed": false,
+    "mass_discovery_resumed": false,
+    "missing_sidecars_75_preserved_as_unavailable": true,
+    "relevance_database_preserved": true
+  },
+  "protected_input_observations": [
+    {
+      "bytes": 198643,
+      "exists": true,
+      "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv",
+      "sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0"
+    },
+    {
+      "bytes": 2321416,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\11_MASTER_REGISTERS_AND_DATABASES\\MASTER_SOURCE_REGISTER.csv",
+      "sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56"
+    },
+    {
+      "bytes": 1708,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\checkpoint.json",
+      "sha256": "7b4c05db8b775e7cf3788f61de530e0a758d13bc312a1b5edc50247501ed3700"
+    },
+    {
+      "bytes": 284471296,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\discovery.sqlite3",
+      "sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7"
+    },
+    {
+      "bytes": 2060718080,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\relevance.sqlite3",
+      "sha256": "af2ee37a22fababc10740b2518c8a933702b181f298c6c143be48972364c6e94"
+    },
+    {
+      "bytes": 166828,
+      "exists": true,
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\discovery.py",
+      "sha256": "da3fd0cb41c48e858a52e3b56fcc9d06abc40b62eac8bae581aaf2d40bc5c622"
+    },
+    {
+      "bytes": 80366,
+      "exists": true,
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\relevance.py",
+      "sha256": "055c3c9867aacdc5e86f523a1b3c74d9aac698736b27190dd3e18452e7f6f041"
+    },
+    {
+      "bytes": 9079,
+      "exists": true,
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\tests\\test_relevance.py",
+      "sha256": "45cb047d23c264fa87bd2b8e7ce66f164128f30c75e052bd10559cf9311fe359"
+    },
+    {
+      "bytes": 10945,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\consolidated_readiness_20261202.json",
+      "sha256": "c716e0d5ccf6a7f3b7ea4167350e0d74326471a83f7de1ef573b99a89434f397"
+    },
+    {
+      "bytes": 46334,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\v7_control_register_20261202.json",
+      "sha256": "05cc1ac2a24ad893c79d956b099e16b7ad77509b83abb4a77ad6d03623e08c1c"
+    },
+    {
+      "bytes": 21911,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\expanded_relevance_gate_interception_test_20261202.json",
+      "sha256": "793de7459dffdca3d070354c3e6fe3426e49fff18ef3be450f1febebd5cbbd85"
+    },
+    {
+      "bytes": 1727051,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\final_non_destructive_gate_validation_20261202.json",
+      "sha256": "46c967549cd8d9f8dfa7b43d0a4ec816c03c5054a3440b58524b0b7e640b6d2f"
+    },
+    {
+      "bytes": 126365,
+      "exists": true,
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\sidecar_quarantine_disposition_20261202.json",
+      "sha256": "8d1cec0e98833a4fe35d48e8a3e58f59b534fca560c65a701a9cad998b2bfb64"
+    }
+  ],
+  "schema": "govdoc.case35.phase2.scope_and_protected_inputs",
+  "schema_version": 1,
+  "workspace": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY"
+}

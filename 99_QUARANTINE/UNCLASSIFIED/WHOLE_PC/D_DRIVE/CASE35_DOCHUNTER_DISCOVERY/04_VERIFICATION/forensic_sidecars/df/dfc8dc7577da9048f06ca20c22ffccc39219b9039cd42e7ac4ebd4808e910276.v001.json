@@ -1,0 +1,157 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157308.39578,
+  "sha256": "dfc8dc7577da9048f06ca20c22ffccc39219b9039cd42e7ac4ebd4808e910276",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01002.0009.pdf",
+    "name": "CTJH.222.01002.0009.pdf",
+    "size": 106914,
+    "mtime": 1795424060.8852832,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01002.0009.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01002.0009.pdf",
+      "retrieved_at": "2026-12-01T20:35:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01002.0009.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01002.0009",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01002.0009.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01002.0009.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 106914,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\"¢uJÏ`ÉÒ^8…ÅG-EK",
+      {
+        "hex": "f235223ed790be4485fa989f8c0da7c2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "adrian.agius",
+      "/CreationDate": "D:20151125175600+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151125180121+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.222.01002.0009.riv"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.222.01002.0009.riv"
+      },
+      "dc_creator": [
+        "adrian.agius"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-25T06:56:00",
+      "xmp_modify_date": "2015-11-25T07:01:21",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-25T07:01:21",
+      "xmpmm_document_id": "uuid:5d1dd15e-1816-4be6-927f-c97fb88e33bd",
+      "xmpmm_instance_id": "uuid:e2b3d4bb-2e25-4e6c-b22d-50ae0af3ce3b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1017,
+          "has_text": true,
+          "image_count": 6,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4951a782b69ef3c43e4a7d6d88d4ee45f435c7d3b03d48cb4a099ecd88c4e663",
+    "text_chars": 1017,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\df\\dfc8dc7577da9048f06ca20c22ffccc39219b9039cd42e7ac4ebd4808e910276.v001.txt",
+    "text": "Mr G Sleeman \nR.M.B 6016 \nSouth Gippsland Highway \nLONGFORD VIC, 3851 \nDear Mr Sleeman, \n. . . \nCT JH.222.01002.0009 \n• e_ ·.1:. \nTa1uoncno 6d:> 0333 \n23 October, 1992 \nI am writing in connection with your recent \napplication and interview at the Catholic Education Office for \nthe position of principal of a parish primary school in the \nArchdiocese of Melbourne. \nHis Grace the Archbishop has approved of the \nrecommendation of the Catholic Education Office that your \napplication be made available for further consideration by the \nappropriate parish selection panels. As a consequence, your \napplication will be forwarded to the parishes of your choice. \nIf you are unsuccessful at parish interviews for \npositions advertised in September 1992, you may apply for \nother principalship positions advertised this year by writing \nto the Catholic Education Office, indicating the vacancies you \nwish to apply for. \nWith every best wish, \nYours sincerely, \n(Rev. M. G. Reynolds) \nACTING DIRECTOR OF CATHOLIC EDUCATION ",
+    "text_excerpt": "Mr G Sleeman \nR.M.B 6016 \nSouth Gippsland Highway \nLONGFORD VIC, 3851 \nDear Mr Sleeman, \n. . . \nCT JH.222.01002.0009 \n• e_ ·.1:. \nTa1uoncno 6d:> 0333 \n23 October, 1992 \nI am writing in connection with your recent \napplication and interview at the Catholic Education Office for \nthe position of principal of a parish primary school in the \nArchdiocese of Melbourne. \nHis Grace the Archbishop has approved of the \nrecommendation of the Catholic Education Office that your \napplication be made available for further consideration by the \nappropriate parish selection panels. As a consequence, your \napplication will be forwarded to the parishes of your choice. \nIf you are unsuccessful at parish interviews for \npositions advertised in September 1992, you may apply for \nother principalship positions advertised this year by writing \nto the Catholic Education Office, indicating the vacancies you \nwish to apply for. \nWith every best wish, \nYours sincerely, \n(Rev. M. G. Reynolds) \nACTING DIRECTOR OF CATHOLIC EDUCATION "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<22A2754ACF60C9D25E3883C5472D454B><F235223ED790BE4485FA989F8C0DA7C2>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.222.01002.0009.riv",
+      "{'x-default': 'CTJH.222.01002.0009.riv'}",
+      "Mr G Sleeman R.M.B 6016"
+    ]
+  },
+  "analysis_fingerprint": "f8b3d679322e526ae68ad5cc1bc2f35a46f569136f524ceccecffcd32800be49",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\df\\dfc8dc7577da9048f06ca20c22ffccc39219b9039cd42e7ac4ebd4808e910276.v001.json"
+}

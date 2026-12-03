@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145404.197986,
+  "sha256": "889323a7f566bb36ddc8c161577842047a8e76fa807773fdd9b7e86e4c4d2435",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0179_R.pdf",
+    "name": "COM.0172.0001.0179_R.pdf",
+    "size": 314149,
+    "mtime": 1795421792.4747856,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0179_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0179_R.pdf",
+      "retrieved_at": "2026-12-01T17:16:44Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0179_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0179_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 314149,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "9faa9c2ae54d614ca07903106a13d4b6",
+        "truncated": false
+      },
+      "ùw<Ö‰f¯Mƒ)Eâ×™\\1"
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151113105622+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151113105622+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "13/11/2015",
+      "/iCourts.Stamper.Time": "10:57 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T23:56:22",
+      "xmp_modify_date": "2015-11-12T23:56:22",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-12T23:56:22",
+      "xmpmm_document_id": "uuid:d2775380-b2f0-4d07-945a-e865b925cf25",
+      "xmpmm_instance_id": "uuid:e664e653-0d69-4a3f-be15-fb5688e74a36",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 353,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "30a20e80705754278a141ea426144f45000ecf4cb0b477ca88681140ff0ff86c",
+    "text_chars": 353,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\889323a7f566bb36ddc8c161577842047a8e76fa807773fdd9b7e86e4c4d2435.v001.txt",
+    "text": "12/1.0/86 \nWe the undersigned Parishioners and Pnre.nts with children a.ttendin.g the \nHoly Family School Doveton, respectfully ask for the immediate removal \nof Father Searson who holds the position of PRrish Priest. Our reasons \nfor doing so are varied but have resulted in a. complete l ack of con_fident'.te \nREDACTED \nREDACTED \nCOM.0172.0001.0179_R",
+    "text_excerpt": "12/1.0/86 \nWe the undersigned Parishioners and Pnre.nts with children a.ttendin.g the \nHoly Family School Doveton, respectfully ask for the immediate removal \nof Father Searson who holds the position of PRrish Priest. Our reasons \nfor doing so are varied but have resulted in a. complete l ack of con_fident'.te \nREDACTED \nREDACTED \nCOM.0172.0001.0179_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0179_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "12/1.0/86 We the undersigned Parishioners and Pnre.nts with children a.ttendin.g the"
+    ]
+  },
+  "analysis_fingerprint": "200bc9203aed4691093e5ffb225c181865d72fa9ab7d4d8df40c776d50943aaf",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\889323a7f566bb36ddc8c161577842047a8e76fa807773fdd9b7e86e4c4d2435.v001.json"
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151070.0031376,
+  "sha256": "109b06d69d184e592d12493b5465e9fe7b232a7edaae9103cd00a82f6d3aec5e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0102.pdf",
+    "name": "CTJH.221.06052.0102.pdf",
+    "size": 39582,
+    "mtime": 1795423222.7696137,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0102.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0102.pdf",
+      "retrieved_at": "2026-12-01T18:51:09Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0102.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06052.0102",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0102.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0102.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 39582,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "4*’—ôÐˇDŒq\u0001´ﬂ-‹w",
+      "Þ”\\\u0017¤>²LŸý¡G¹KA•"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130133836+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130133836+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T02:38:36",
+      "xmp_modify_date": "2015-11-30T02:38:36",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T02:38:36",
+      "xmpmm_document_id": "uuid:4d49d3eb-ace1-4de6-a4c3-2829d4fd5710",
+      "xmpmm_instance_id": "uuid:3c51a1c3-715e-494b-a764-f5a687aeccab",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1025,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8622ddb6999fe2ee3bff265af5ccbcb5bdceb3a30447f632cbbdb4c549360b4a",
+    "text_chars": 1025,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\10\\109b06d69d184e592d12493b5465e9fe7b232a7edaae9103cd00a82f6d3aec5e.v001.txt",
+    "text": "CTJH.221.06052.0102\n-\nReverend Gerard Beasley PP \nSecretary \nPriests' Retirement Foundation \nP 0 Box 239 \nFOOTSCRAY VIC 3011 \nDear Father Beasley, \n23 May 1995 \nI write with reference to Father David Daniel, an \nincardinated priest of this Archdiocese whose recent \nresignation from the Office of Parish Priest of \nHealesville has been accepted by me in my capacity as \nArchbishop of Melbourne. \nI present Father Daniel for consideration by your \nFoundation as if he were a \"Retired Priest\" of the \nArchdiocese in accordance with the provisions of article \n2. 1 . 9 of the Charter of the Retired Priests' Foundation. \nI understand that Father Daniel finds himself in \nnecessitous circumstances at the present time. \nI suggest that this consideration for Father \nDaniel continue U:ntil such time as Father Daniel receives \nanother appointment. However, I should be willing for \nhis case to be reviewed every six months. \nWith cordial greetings and best wishes, I remain, \nYours sincerely in Christ, \nt ARCHBISHOP OF MELBOURNE ",
+    "text_excerpt": "CTJH.221.06052.0102\n-\nReverend Gerard Beasley PP \nSecretary \nPriests' Retirement Foundation \nP 0 Box 239 \nFOOTSCRAY VIC 3011 \nDear Father Beasley, \n23 May 1995 \nI write with reference to Father David Daniel, an \nincardinated priest of this Archdiocese whose recent \nresignation from the Office of Parish Priest of \nHealesville has been accepted by me in my capacity as \nArchbishop of Melbourne. \nI present Father Daniel for consideration by your \nFoundation as if he were a \"Retired Priest\" of the \nArchdiocese in accordance with the provisions of article \n2. 1 . 9 of the Charter of the Retired Priests' Foundation. \nI understand that Father Daniel finds himself in \nnecessitous circumstances at the present time. \nI suggest that this consideration for Father \nDaniel continue U:ntil such time as Father Daniel receives \nanother appointment. However, I should be willing for \nhis case to be reviewed every six months. \nWith cordial greetings and best wishes, I remain, \nYours sincerely in Christ, \nt ARCHBISHOP OF MELBOURNE "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06052.0102"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06052.0102"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "23 May 1995"
+      ],
+      "bates_or_control": [
+        "reference"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<342A9084F4D01944967101B4942D8877><DE8E5C17A43EB24C98FDA147B94B4180>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06052.0102 -"
+    ]
+  },
+  "analysis_fingerprint": "98007c852c53528fd190944981ca78b62b68e74c3be9b90cd5f2324b700f56e6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\10\\109b06d69d184e592d12493b5465e9fe7b232a7edaae9103cd00a82f6d3aec5e.v001.json"
+}

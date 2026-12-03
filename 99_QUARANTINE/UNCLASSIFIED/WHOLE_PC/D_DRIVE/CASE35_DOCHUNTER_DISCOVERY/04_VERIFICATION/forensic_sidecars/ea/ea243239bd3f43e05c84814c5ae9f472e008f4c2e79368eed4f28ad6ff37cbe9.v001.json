@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149325.6188297,
+  "sha256": "ea243239bd3f43e05c84814c5ae9f472e008f4c2e79368eed4f28ad6ff37cbe9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0242.pdf",
+    "name": "CTJH.221.06045.0242.pdf",
+    "size": 18048,
+    "mtime": 1795422730.5499187,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0242.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0242.pdf",
+      "retrieved_at": "2026-12-01T18:22:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0242.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06045.0242",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0242.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0242.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 18048,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "42e18b3ddb4cc245b50d2cda00166b16",
+        "truncated": false
+      },
+      "¿…‚øî‘*H¾˚IL‡ÏI¶"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130133836+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130133836+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T02:38:36",
+      "xmp_modify_date": "2015-11-30T02:38:36",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T02:38:36",
+      "xmpmm_document_id": "uuid:2ada085e-438f-465e-a7b8-c31ab27ae3ab",
+      "xmpmm_instance_id": "uuid:20c7f57b-2b75-4210-af1b-e243540e5908",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 328,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.96,
+            "width": 591.84,
+            "height": 840.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.96,
+            "width": 591.84,
+            "height": 840.96
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "160f1dae79a07d100031b24c0aebece75f208568460ccaba3df6888c4f4a93ea",
+    "text_chars": 328,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ea\\ea243239bd3f43e05c84814c5ae9f472e008f4c2e79368eed4f28ad6ff37cbe9.v001.txt",
+    "text": "CTJH.221.06045.0242\n• \nRev Fr David Daniel PP \nSt Brigid's Presbytery \nPO Box 73 \nHEALESVILLE VIC 3777 \nDear Father Daniel, \n2nd June, 1994 \nAs soon as convenient, would you kindly telephone this office to \narrange an appointment to see me here. \nWith every good wish, \nYours sincerely, \nRev. Mons. G. A. Cudmore \nVicar General ",
+    "text_excerpt": "CTJH.221.06045.0242\n• \nRev Fr David Daniel PP \nSt Brigid's Presbytery \nPO Box 73 \nHEALESVILLE VIC 3777 \nDear Father Daniel, \n2nd June, 1994 \nAs soon as convenient, would you kindly telephone this office to \narrange an appointment to see me here. \nWith every good wish, \nYours sincerely, \nRev. Mons. G. A. Cudmore \nVicar General "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06045.0242"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06045.0242"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<42E18B3DDB4CC245B50D2CDA00166B16><BF8391F8EE8F2A48BE1E494C82CF49B6>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06045.0242 •"
+    ]
+  },
+  "analysis_fingerprint": "d330d99bd81451530dca0cb984c4290dba1acfa2813e68f7e9b676a3ff4fbb83",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ea\\ea243239bd3f43e05c84814c5ae9f472e008f4c2e79368eed4f28ad6ff37cbe9.v001.json"
+}

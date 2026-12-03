@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151881.5064116,
+  "sha256": "062a7d5d20845b56e034cbc7ddd6d713401272ee5be1d386f489343108ee55a0",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0117.pdf",
+    "name": "CTJH.221.06053.0117.pdf",
+    "size": 49549,
+    "mtime": 1795423430.5247104,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0117.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0117.pdf",
+      "retrieved_at": "2026-12-01T19:04:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0117.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06053.0117",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0117.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0117.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 49549,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "f5989f4e75684f4648d254f0d0793ac7",
+        "truncated": false
+      },
+      "N´`SªËð@„-–Ð/w˛è"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230300+11'00'",
+      "/ModDate": "D:20150807100315+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0117",
+      "/csft_bates_NumEnd": "0117"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:03:00",
+      "xmp_modify_date": "2015-08-07T00:03:15",
+      "xmp_metadata_date": "2015-08-07T00:03:15",
+      "xmpmm_document_id": "uuid:4eaddd4b-22db-4a91-8e54-c657b23046ce",
+      "xmpmm_instance_id": "uuid:968a07e3-aa7d-4d5b-a33e-05b0e752e6d2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1617,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 840.0,
+            "width": 591.36,
+            "height": 840.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 840.0,
+            "width": 591.36,
+            "height": 840.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "02f97e480bee554eeaa299ee32a0848805310c084ec64c8061aa147fb771605f",
+    "text_chars": 1617,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\06\\062a7d5d20845b56e034cbc7ddd6d713401272ee5be1d386f489343108ee55a0.v001.txt",
+    "text": "ENCOMPASS AUSTRALASIA \nMay 17, 1999 \nEncompass Melbourne \nLocated at 16 Gertrude Street Fitzroy Vic 3065 \nPostal Address: P.O. Box 276 Fitzroy Vic 3065 \nPh: +61 3 9486 0222 Fax: +61 3 9486 0200 \nBishop Denis Hart \nArchdiocese of Melbourne \nPO Box 146 \nEAST MELBOURNE Vic 3002 \nDear Bishop Hart, \nFather Des Gannon completed the full-time program at Encompass Melbourne on \n5/2/1999. Through the continuing care program he has been in twice-weekly individual \npsychotherapy and weekly group psychotherapy. With the closure of the Melbourne \noffice of Encompass these services will discontinue as of 14/5/1999. \nAs previously indicated, Father Gannon's prognosis is guarded, given his age, the \nduration and extent of his psycho-sexual pathology and the modest degree of his progress \nduring his treatment. Therefore further psychological and psychiatric assistance for Father \nGannon would need to monitor his mental state and his activities. He is still very \nidentified with dysfunctional others who have histories of psycho-sexual difficulties and \nthis continues to be of concern. \nIt is recommended that he have monthly appointments with Professor Richard Ball as his \non-going psychiatrist. Given that he has agreed to continue with his individual \npsychotherapy, it is recommended that he continue with Ms June Blenkhorn as his on­\ngoing psychotherapist. I understand that Father Gannon sees the need for these \narrangements and is agreeable to them. \nYours sincerely \nBen Nisenbaum \nPsychologist \n. '; . . \nEncompass Sydney Ph: +61 2 9716 5602 \nAC.N. 079 854 747 \n:.~ \n~. r::;:· . '. ' .. \nCTJH.221.06053.0117\n",
+    "text_excerpt": "ENCOMPASS AUSTRALASIA \nMay 17, 1999 \nEncompass Melbourne \nLocated at 16 Gertrude Street Fitzroy Vic 3065 \nPostal Address: P.O. Box 276 Fitzroy Vic 3065 \nPh: +61 3 9486 0222 Fax: +61 3 9486 0200 \nBishop Denis Hart \nArchdiocese of Melbourne \nPO Box 146 \nEAST MELBOURNE Vic 3002 \nDear Bishop Hart, \nFather Des Gannon completed the full-time program at Encompass Melbourne on \n5/2/1999. Through the continuing care program he has been in twice-weekly individual \npsychotherapy and weekly group psychotherapy. With the closure of the Melbourne \noffice of Encompass these services will discontinue as of 14/5/1999. \nAs previously indicated, Father Gannon's prognosis is guarded, given his age, the \nduration and extent of his psycho-sexual pathology and the modest degree of his progress \nduring his treatment. Therefore further psychological and psychiatric assistance for Father \nGannon would need to monitor his mental state and his activities. He is still very \nidentified with dysfunctional others who have histories of psycho-sexual difficulties and \nthis continues to be of concern. \nIt is recommended that he have monthly appointments with Professor Richard Ball as his \non-going psychiatrist. Given that he has agreed to continue with his individual \npsychotherapy, it is recommended that he continue with Ms June Blenkhorn as his on­\ngoing psychotherapist. I understand that Father Gannon sees the need for these \narrangements and is agreeable to them. \nYours sincerely \nBen Nisenbaum \nPsychologist \n. '; . . \nEncompass Sydney Ph: +61 2 9716 5602 \nAC.N. 079 854 747 \n:.~ \n~. r::;:· . '. ' .. \nCTJH.221.06053.0117\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06053.0117"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06053.0117"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "May 17, 1999",
+        "5/2/1999",
+        "14/5/1999"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<F5989F4E75684F4648D254F0D0793AC7><4EB46053AACBF0408C2D85D02F771DE8>",
+        "/ID [<F5989F4E75684F4648D254F0D0793AC7> <4EB46053AACBF0408C2D85D02F771DE8>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "ENCOMPASS AUSTRALASIA May 17, 1999"
+    ]
+  },
+  "analysis_fingerprint": "40cf31c6c8311a36d1e11b35d12db375578250db6415cd4050ecc8d0bfabdb51",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\06\\062a7d5d20845b56e034cbc7ddd6d713401272ee5be1d386f489343108ee55a0.v001.json"
+}

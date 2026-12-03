@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147145.1152422,
+  "sha256": "19386d188b7a1531f72bb225fb721472f0de35fc36797da0a243603cc7a1ee9d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06006.0005.pdf",
+    "name": "CTJH.221.06006.0005.pdf",
+    "size": 26445,
+    "mtime": 1795422202.7891278,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06006.0005.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06006.0005.pdf",
+      "retrieved_at": "2026-12-01T17:45:45Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06006.0005.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06006.0005",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06006.0005.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06006.0005.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 26445,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¥a\u0010þ\u0010šQM»´H6ﬁ\u000f3\u0007",
+      "Jk’(ÚCŁM—¬ˆÚ}i‰•"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123094325+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124153402+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0005",
+      "/csft_bates_NumEnd": "0005",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2012-11-22T22:43:25",
+      "xmp_modify_date": "2015-11-24T04:34:02",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:34:02",
+      "xmpmm_document_id": "uuid:4a3e7375-9b3e-4a3d-b7f2-dc5c2d4d20fd",
+      "xmpmm_instance_id": "uuid:c8a34d42-1353-44c9-9022-6f6739a4ef52",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 644,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 844.32,
+            "width": 592.32,
+            "height": 844.32
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 844.32,
+            "width": 592.32,
+            "height": 844.32
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "607d98e6299243d6c299e4309035152e8db0088cf59d98d4320e13d473ea8caf",
+    "text_chars": 644,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\19\\19386d188b7a1531f72bb225fb721472f0de35fc36797da0a243603cc7a1ee9d.v001.txt",
+    "text": "CTJH.221.06006.0005\nIn causa: BAKER \nIn re: GRAVIORA DELICTA \nHis Excellency \nMost Reverend Giuseppe Lazzarotto \nApostolic Nuncio in Australia \nApostolic Nunciature \nP 0 Box 3633 \nMANUKA A C T 2603 \nYour Excellency, \n7 December 2010 \nIn the enclosed package are three copies of the Acts of the Preliminary \nInvestigation in the case of: \nWilfred BAKER \nI would be most grateful if these could be forwarded to His Excellency, Most \nReverend Luis Francisco Ladaria, S.J., Secretary of the Congregation for the \nDoctrine of the Faith. \nWith thanks for your assistance, \nYours respectfully, \nReverend John Salvano \nSecretary to the Tribunal \njs:vs ",
+    "text_excerpt": "CTJH.221.06006.0005\nIn causa: BAKER \nIn re: GRAVIORA DELICTA \nHis Excellency \nMost Reverend Giuseppe Lazzarotto \nApostolic Nuncio in Australia \nApostolic Nunciature \nP 0 Box 3633 \nMANUKA A C T 2603 \nYour Excellency, \n7 December 2010 \nIn the enclosed package are three copies of the Acts of the Preliminary \nInvestigation in the case of: \nWilfred BAKER \nI would be most grateful if these could be forwarded to His Excellency, Most \nReverend Luis Francisco Ladaria, S.J., Secretary of the Congregation for the \nDoctrine of the Faith. \nWith thanks for your assistance, \nYours respectfully, \nReverend John Salvano \nSecretary to the Tribunal \njs:vs "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06006.0005"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06006.0005"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "7 December 2010"
+      ],
+      "bates_or_control": [
+        "Doctrine"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A56110FE109D514DBBB44836930F3307><4A6B9028DA43954D84AC1ADA7D698B80>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06006.0005 In causa: BAKER"
+    ]
+  },
+  "analysis_fingerprint": "a82f8023297ebec5d125dab389ad09f6b9e7fb0eba1f1551ba7613b3fe5d11a4",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\19\\19386d188b7a1531f72bb225fb721472f0de35fc36797da0a243603cc7a1ee9d.v001.json"
+}

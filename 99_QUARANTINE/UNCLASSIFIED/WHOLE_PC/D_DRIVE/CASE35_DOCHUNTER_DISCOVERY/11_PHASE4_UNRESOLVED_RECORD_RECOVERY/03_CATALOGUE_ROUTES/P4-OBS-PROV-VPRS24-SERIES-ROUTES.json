@@ -1,0 +1,39 @@
+{
+  "schema": "case35.phase4.catalogue_route_observation",
+  "schema_version": 1,
+  "observation_id": "P4-OBS-PROV-VPRS24-SERIES-ROUTES",
+  "observed_at_utc": "2026-12-02T14:58:00.106733+00:00",
+  "target": "VPRS 24 item 71 827A reported Newhaven inquest lead",
+  "routes": [
+    {
+      "role": "series_about",
+      "url": "https://prov.vic.gov.au/archive/VPRS24/about",
+      "gate_id": "P4-GATE-PROV-VPRS24-ABOUT",
+      "capture": {
+        "document_id": "P4-DOC-prov-vprs24-about.html",
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\03_CATALOGUE_ROUTES\\P4-DOC-prov-vprs24-about.html",
+        "bytes": 2424,
+        "sha256": "6be47ac579a8c853958f9cf073468a2d8bbfb5eb6e5225a6014b554e87036bdb",
+        "status": 202,
+        "waf_header": "challenge",
+        "gate_id": "P4-GATE-PROV-VPRS24-ABOUT"
+      }
+    },
+    {
+      "role": "series_record_groupings",
+      "url": "https://prov.vic.gov.au/archive/VPRS24/record_groupings",
+      "gate_id": "P4-GATE-PROV-VPRS24-GROUPINGS",
+      "capture": {
+        "document_id": "P4-DOC-prov-vprs24-record-groupings.html",
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\03_CATALOGUE_ROUTES\\P4-DOC-prov-vprs24-record-groupings.html",
+        "bytes": 2424,
+        "sha256": "845e7d04288a5901fe464625889bd59421f11d03d7e942d5a8df321f6629ff69",
+        "status": 202,
+        "waf_header": "challenge",
+        "gate_id": "P4-GATE-PROV-VPRS24-GROUPINGS"
+      }
+    }
+  ],
+  "conclusion": "Both additional ordinary public GET routes returned HTTP 202 with x-amzn-waf-action: challenge and no admitted catalogue content. Together with the /records result, the tested public VPRS 24 route family is transport-blocked; no item title, PID, custody, date, grouping or Newhaven relation was obtained.",
+  "boundary": "WAF transport observations only; no challenge token, cookie, browser automation or access-control bypass was used."
+}

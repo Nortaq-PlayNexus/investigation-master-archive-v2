@@ -1,0 +1,643 @@
+{
+  "schema": "case35.phase2.independent_audit.documentary_dependency_graph",
+  "schema_version": 1,
+  "audit_date": "2026-12-02",
+  "purpose": "Show which unresolved documentary leads depend on other records and which original records can confirm or disprove the relationship.",
+  "method_boundary": "This graph is a planning product derived from local Phase 2 outputs and cited local source registers. No network request, document fetch, archive request, database write, or pilot execution occurred.",
+  "authorization_state": {
+    "resume_authorized": false,
+    "deletion_authorized": false,
+    "mass_acquisition_authorized": false,
+    "pilot_executed": false
+  },
+  "identity_rules": [
+    "Newhaven Private Hospital in Kew/East Kew and St Paul's Training School/Home in Newhaven, Phillip Island remain separate nodes.",
+    "A catalogue title establishes record identity, not record contents or liability.",
+    "A person name is not an identity match without independent identifiers.",
+    "A secondary or reported source can identify a dependency but cannot substitute for the original record."
+  ],
+  "nodes": [
+    {
+      "node_id": "N01",
+      "kind": "archival_item",
+      "label": "VPRS 17369/P0001/2990 — Newhaven registrations, certificates, proprietors and transfers",
+      "classification": "STRONGLY SUPPORTED",
+      "status": "catalogue_only",
+      "priority": "CRITICAL",
+      "original_source_available": "physical catalogue item; access restriction flag; no digital copy",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\ARCHIVAL_RECORDS_DOSSIER.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S048_prov_newhaven_catalogue_api.md"
+      ]
+    },
+    {
+      "node_id": "N02",
+      "kind": "archival_item",
+      "label": "VPRS 17369/P0001/8037 — Newhaven buildings, plans and approvals",
+      "classification": "STRONGLY SUPPORTED",
+      "status": "catalogue_only",
+      "priority": "CRITICAL",
+      "original_source_available": "physical catalogue item; access restriction flag; no digital copy",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\86_NORMANBY_ROAD_BUILDING_RECONSTRUCTION.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S048_prov_newhaven_catalogue_api.md"
+      ]
+    },
+    {
+      "node_id": "N03",
+      "kind": "archival_item",
+      "label": "VPRS 17369/P0001/6616 — Newhaven staffing, directors, managers and approvals",
+      "classification": "STRONGLY SUPPORTED",
+      "status": "catalogue_only",
+      "priority": "CRITICAL",
+      "original_source_available": "physical catalogue item; access restriction flag; no digital copy",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\ARCHIVAL_RECORDS_DOSSIER.md"
+      ]
+    },
+    {
+      "node_id": "N04",
+      "kind": "archival_court_item",
+      "label": "VPRS 267/P0002/194845 — Salvatore Adamo v Robert Kiel and Newhaven Private Hospital Proprietary Limited",
+      "classification": "FACT",
+      "status": "catalogue_title_only",
+      "priority": "CRITICAL",
+      "original_source_available": "physical open catalogue item; no digital copy",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_COURT_PROCEEDINGS_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S048_prov_newhaven_catalogue_api.md"
+      ]
+    },
+    {
+      "node_id": "N05",
+      "kind": "property_record_set",
+      "label": "Kew rate books, Sands and McDougall directories, Map Library 820 BJE and Goldthorns subdivision",
+      "classification": "INVESTIGATIVE LEAD",
+      "status": "not_examined",
+      "priority": "HIGH",
+      "original_source_available": "repository/physical collection routes identified",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_PROPERTY_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0019_PROPERTY_CHAIN_CONTRADICTION.md"
+      ]
+    },
+    {
+      "node_id": "N06",
+      "kind": "coronial_record",
+      "label": "Newhaven male-patient death and reported 1992/1993 inquest",
+      "classification": "REPORTED",
+      "status": "identity_and_file_unresolved",
+      "priority": "CRITICAL",
+      "original_source_available": "Coroners Court/PROV route; possible VPRS 24 item 71 827A not confirmed",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_court_police_record_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\05_EVIDENCE_EXTRACTIONS\\docs\\CORONIAL_REGISTER_NEWHAVEN_CONSOLIDATED_2026-11-26.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S050_trove_newhaven_contemporary_newspapers.md"
+      ]
+    },
+    {
+      "node_id": "N07",
+      "kind": "archival_item",
+      "label": "Department of Health Hallucinogens file F12/0316",
+      "classification": "INVESTIGATIVE LEAD",
+      "status": "thesis_reported_file_not_located",
+      "priority": "CRITICAL",
+      "original_source_available": "custody/series unresolved",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S037_F12_0316_hallucinogens_archival_lead.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\05_EVIDENCE_EXTRACTIONS\\docs\\CORONERS_COURT_1993_RESEARCH_PLAN.md"
+      ]
+    },
+    {
+      "node_id": "N08",
+      "kind": "legal_instrument",
+      "label": "Poisons (Hallucinogenic Drugs) Regulations 1967 / statutory rule 20/1967",
+      "classification": "FACT",
+      "status": "publication_notice_only; commencement_unresolved",
+      "priority": "HIGH",
+      "original_source_available": "official Gazette page notice; complete official instrument not independently preserved in Phase 2",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S033_victoria_gazette_1967_p281.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\15_REPORTS_AND_DOSSIERS\\reports\\INITIAL_NEWHAVEN_HISTORICAL_RECONSTRUCTION_REPORT.md"
+      ]
+    },
+    {
+      "node_id": "N09",
+      "kind": "archival_series",
+      "label": "VPRS 18069/P0002 and guide-listed VH files for St Paul's/Seaside Garden/Mission homes",
+      "classification": "STRONGLY SUPPORTED",
+      "status": "finding_aid_only; item_paths_unresolved",
+      "priority": "HIGH",
+      "original_source_available": "physical/restricted records route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_archival_identifier_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\ARCHIVAL_DISCOVERY_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ]
+    },
+    {
+      "node_id": "N10",
+      "kind": "institutional_archive",
+      "label": "Mission of St James and St John / Anglicare Victoria records",
+      "classification": "STRONGLY SUPPORTED",
+      "status": "custody_route_known; holdings_not_itemised",
+      "priority": "HIGH",
+      "original_source_available": "Anglicare Heritage/Redress and predecessor-record route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_institution_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\CLAIM_EVIDENCE_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\ARCHIVAL_DISCOVERY_REGISTER.csv"
+      ]
+    },
+    {
+      "node_id": "N11",
+      "kind": "property_record_set",
+      "label": "St Paul's/Seaside Garden/Boys Home Road titles and leases, Phillip Island",
+      "classification": "INVESTIGATIVE LEAD",
+      "status": "not_examined",
+      "priority": "HIGH",
+      "original_source_available": "Land Use Victoria/PROV/local records route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_property_entity_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_PROPERTY_REGISTER.csv"
+      ]
+    },
+    {
+      "node_id": "N12",
+      "kind": "police_archive",
+      "label": "Operation Forest primary files and stable catalogue identifiers",
+      "classification": "REPORTED",
+      "status": "no_stable_primary_identifier",
+      "priority": "CRITICAL",
+      "original_source_available": "possible Victoria Police/PROV/NAA route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_court_police_record_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\15_REPORTS_AND_DOSSIERS\\reports\\operation_forest_deep_dive.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S006_presskit.md"
+      ]
+    },
+    {
+      "node_id": "N13",
+      "kind": "court_child_welfare_record",
+      "label": "1987 Lake Eildon/Kai Lama raid, Children's Court and custody records",
+      "classification": "REPORTED",
+      "status": "no_primary_order_or_warrant",
+      "priority": "CRITICAL",
+      "original_source_available": "Children's Court/child-welfare/Victoria Police route unresolved",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_court_police_record_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S001_bbc_2019.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S006_presskit.md"
+      ]
+    },
+    {
+      "node_id": "N14",
+      "kind": "court_exhibit_set",
+      "label": "1993 US extradition complaint, Australian affidavits and approximately 400-page exhibit package",
+      "classification": "FACT",
+      "status": "existence_and_general_composition_only",
+      "priority": "HIGH",
+      "original_source_available": "US docket/reporter and Australian originating-record routes",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_court_police_record_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S009_extradition_1993.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\05_EVIDENCE_EXTRACTIONS\\docs\\EVIDENCE_CORRECTION_REPORT_2026-11-26.md"
+      ]
+    },
+    {
+      "node_id": "N15",
+      "kind": "court_record",
+      "label": "Australian criminal disposition and sentencing records for Anne and William Hamilton-Byrne",
+      "classification": "REPORTED",
+      "status": "reported_outcome_not_fully_primary_verified",
+      "priority": "HIGH",
+      "original_source_available": "Victorian court/official law-report route unresolved",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_court_police_record_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S009_extradition_1993.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\metadata\\legal\\EVIDENCE-LEGAL-004.json"
+      ]
+    },
+    {
+      "node_id": "N16",
+      "kind": "institutional_relationship_claim",
+      "label": "The Family <> Newhaven Private Hospital Kew/East Kew",
+      "classification": "REPORTED",
+      "status": "relationship_unverified",
+      "priority": "CRITICAL",
+      "original_source_available": "VPRS, health, property, staff and coronial dependencies",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_person_relationship_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_ENTITY_RELATIONSHIP_REGISTER.csv"
+      ]
+    },
+    {
+      "node_id": "N17",
+      "kind": "institutional_relationship_claim",
+      "label": "Mission/St Gabriel's/St Paul's Phillip Island transfer network",
+      "classification": "REPORTED",
+      "status": "institution_identity_supported; transfer_unverified",
+      "priority": "HIGH",
+      "original_source_available": "VPRS 18069 and Anglicare/Mission records route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_person_relationship_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\CLAIM_EVIDENCE_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ]
+    },
+    {
+      "node_id": "N18",
+      "kind": "person_identity",
+      "label": "Howard Whitaker / Lance Howard Whitaker",
+      "classification": "UNRESOLVED",
+      "status": "identity_disambiguation_pending",
+      "priority": "CRITICAL",
+      "original_source_available": "professional, employment and hospital personnel records route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_person_relationship_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S051_watts_clark_munday_mayday_hills.md"
+      ]
+    },
+    {
+      "node_id": "N19",
+      "kind": "academic_source",
+      "label": "Watts, Clark and Munday — Mayday Hills LSD-assisted therapy article",
+      "classification": "FACT",
+      "status": "metadata_only; full_text_unavailable",
+      "priority": "MEDIUM",
+      "original_source_available": "CSU/DOI lawful repository route; no full text in Phase 2",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_academic_metadata_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S051_watts_clark_munday_mayday_hills.md"
+      ]
+    },
+    {
+      "node_id": "N20",
+      "kind": "academic_source",
+      "label": "Cusack — Anne Hamilton-Byrne and the Family",
+      "classification": "STRONGLY SUPPORTED",
+      "status": "metadata/abstract_only; full_text_unavailable",
+      "priority": "HIGH",
+      "original_source_available": "Crossref/OpenAlex/Project MUSE/lawful library route",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_academic_metadata_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\15_REPORTS_AND_DOSSIERS\\reports\\phase8\\agents\\agent_10\\academic_sources.csv"
+      ]
+    },
+    {
+      "node_id": "N21",
+      "kind": "court_property_record",
+      "label": "Kibby v Registrar of Titles / Santiniketan Park Association Inc",
+      "classification": "FACT",
+      "status": "captured judgment; property context only",
+      "priority": "HIGH",
+      "original_source_available": "local extracted judgment and preserved original",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_court_police_record_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S016_kibby_v_registrar_of_titles_1998.md"
+      ]
+    },
+    {
+      "node_id": "N22",
+      "kind": "corporate_property_record",
+      "label": "Santiniketan Park Association, Santiniketan Trust and Life For All Creatures later registry records",
+      "classification": "FACT",
+      "status": "later_registry_observations; continuity_unresolved",
+      "priority": "MEDIUM",
+      "original_source_available": "ABR/registry metadata; historical title/corporate records not complete",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_property_entity_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S052_abr_life_for_all_creatures.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S053_abr_santiniketan_park_association.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S054_abr_santiniketan_trust.md"
+      ]
+    },
+    {
+      "node_id": "N23",
+      "kind": "institutional_property_record_set",
+      "label": "St Gabriel's and Kedesh property, registration and institutional records",
+      "classification": "REPORTED",
+      "status": "summary_only; originals_not_examined",
+      "priority": "MEDIUM",
+      "original_source_available": "Anglicare/PROV/health/title routes identified",
+      "references": [
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_institution_register_20261202.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\CLAIM_EVIDENCE_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E01",
+      "from": "N01",
+      "to": "N16",
+      "relationship": "could confirm or disprove proprietor/licensing component of reported Family-Newhaven relationship",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\ARCHIVAL_RECORDS_DOSSIER.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md"
+      ],
+      "expected_resolution": "A primary certificate or transfer identifies the legal proprietor/operator, address and relevant dates."
+    },
+    {
+      "edge_id": "E02",
+      "from": "N02",
+      "to": "N05",
+      "relationship": "could resolve the 85/86 Normanby and building/site continuity conflict",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\86_NORMANBY_ROAD_BUILDING_RECONSTRUCTION.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0019_PROPERTY_CHAIN_CONTRADICTION.md"
+      ],
+      "expected_resolution": "Plans or approval records give a date-specific address, lot, building or cross-reference."
+    },
+    {
+      "edge_id": "E03",
+      "from": "N03",
+      "to": "N16",
+      "relationship": "could confirm or disprove reported Newhaven staffing/administration links",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_ENTITY_RELATIONSHIP_REGISTER.csv"
+      ],
+      "expected_resolution": "An official personnel/approval record identifies person, role, date and site; a name-only occurrence is insufficient."
+    },
+    {
+      "edge_id": "E04",
+      "from": "N04",
+      "to": "N01",
+      "relationship": "may identify legal entity, proprietor, address or related records",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_COURT_PROCEEDINGS_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S048_prov_newhaven_catalogue_api.md"
+      ],
+      "expected_resolution": "Pleadings or orders disclose the entity's legal status or refer to health/property records."
+    },
+    {
+      "edge_id": "E05",
+      "from": "N05",
+      "to": "N01",
+      "relationship": "independent address/property records can anchor catalogue items to a parcel",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_PROPERTY_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0019_PROPERTY_CHAIN_CONTRADICTION.md"
+      ],
+      "expected_resolution": "Date-matched rate books/directories/maps identify owner, occupier and street number."
+    },
+    {
+      "edge_id": "E06",
+      "from": "N06",
+      "to": "N16",
+      "relationship": "original inquest/death records could test reported clinical and institutional claims",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\05_EVIDENCE_EXTRACTIONS\\docs\\CORONIAL_REGISTER_NEWHAVEN_CONSOLIDATED_2026-11-26.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S050_trove_newhaven_contemporary_newspapers.md"
+      ],
+      "expected_resolution": "Case number, deceased identity, finding, hospital and any exhibits/medical references are established."
+    },
+    {
+      "edge_id": "E07",
+      "from": "N07",
+      "to": "N08",
+      "relationship": "could authenticate the letter/regulation chronology cited by secondary scholarship",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S037_F12_0316_hallucinogens_archival_lead.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\15_REPORTS_AND_DOSSIERS\\reports\\INITIAL_NEWHAVEN_HISTORICAL_RECONSTRUCTION_REPORT.md"
+      ],
+      "expected_resolution": "Original file metadata or contents establish the 28 November 1966 letter and its relationship to the instrument."
+    },
+    {
+      "edge_id": "E08",
+      "from": "N08",
+      "to": "N16",
+      "relationship": "defines regulatory context but cannot by itself establish Newhaven implementation",
+      "dependency_status": "context_only",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S033_victoria_gazette_1967_p281.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0016_REGULATION_PROVISION_NOTES.md"
+      ],
+      "expected_resolution": "Official instrument clarifies the legal rule; separate hospital records are still required for application."
+    },
+    {
+      "edge_id": "E09",
+      "from": "N09",
+      "to": "N17",
+      "relationship": "could contain original inspection, ward, staffing and transfer evidence",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\ARCHIVAL_DISCOVERY_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ],
+      "expected_resolution": "Exact item and lawful access decision, followed by target-specific passage or a bounded negative result."
+    },
+    {
+      "edge_id": "E10",
+      "from": "N10",
+      "to": "N17",
+      "relationship": "could establish actual Mission-to-St Paul's transfers and custody",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\CLAIM_EVIDENCE_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ],
+      "expected_resolution": "Admission/transfer/annual record identifies institution, date, cohort and destination."
+    },
+    {
+      "edge_id": "E11",
+      "from": "N11",
+      "to": "N17",
+      "relationship": "could establish Phillip Island site boundaries and operator continuity",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_PROPERTY_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ],
+      "expected_resolution": "Title/lease/rate record confirms site and preserves separation from Kew."
+    },
+    {
+      "edge_id": "E12",
+      "from": "N12",
+      "to": "N13",
+      "relationship": "police operational records may identify raid trigger, site, children and custody chain",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\15_REPORTS_AND_DOSSIERS\\reports\\operation_forest_reconstruction.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\15_REPORTS_AND_DOSSIERS\\reports\\operation_forest_deep_dive.md"
+      ],
+      "expected_resolution": "Primary police files reconcile date/site/count and link to court or welfare records."
+    },
+    {
+      "edge_id": "E13",
+      "from": "N13",
+      "to": "N12",
+      "relationship": "Children's Court or welfare records may identify the operation and police file references",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_COURT_PROCEEDINGS_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S014_creese_settlement_notice.md"
+      ],
+      "expected_resolution": "Orders/applications identify date, applicants, site, children and cross-referenced police/agency records."
+    },
+    {
+      "edge_id": "E14",
+      "from": "N14",
+      "to": "N12",
+      "relationship": "extradition exhibits may identify Australian police affidavits and Operation Forest source records",
+      "dependency_status": "partial",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S009_extradition_1993.md"
+      ],
+      "expected_resolution": "Docket/exhibit metadata identifies affidavit authors, exhibits and originating Australian file numbers."
+    },
+    {
+      "edge_id": "E15",
+      "from": "N14",
+      "to": "N15",
+      "relationship": "extradition materials may identify charges or later Australian court proceedings",
+      "dependency_status": "partial",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S009_extradition_1993.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\05_EVIDENCE_EXTRACTIONS\\docs\\EVIDENCE_CORRECTION_REPORT_2026-11-26.md"
+      ],
+      "expected_resolution": "Official docket or Australian record links extradition allegations to the final disposition without treating probable cause as conviction."
+    },
+    {
+      "edge_id": "E16",
+      "from": "N21",
+      "to": "N22",
+      "relationship": "judicial property findings provide period-specific identity context for later entity records",
+      "dependency_status": "partial",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S016_kibby_v_registrar_of_titles_1998.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S053_abr_santiniketan_park_association.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S054_abr_santiniketan_trust.md"
+      ],
+      "expected_resolution": "Corporate/title records either establish continuity for a defined period or show separate legal entities."
+    },
+    {
+      "edge_id": "E17",
+      "from": "N18",
+      "to": "N03",
+      "relationship": "identity resolution is required before Newhaven staffing records can be connected to Mayday Hills research",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S051_watts_clark_munday_mayday_hills.md"
+      ],
+      "expected_resolution": "Independent professional/employment identifiers establish same-person or separate-person outcome."
+    },
+    {
+      "edge_id": "E18",
+      "from": "N19",
+      "to": "N18",
+      "relationship": "Mayday Hills article may identify Whitaker employment or archive references but does not establish Newhaven",
+      "dependency_status": "context_only",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S051_watts_clark_munday_mayday_hills.md",
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_academic_metadata_register_20261202.csv"
+      ],
+      "expected_resolution": "Full lawful reference access produces an identity-relevant source, or the Mayday Hills-only boundary is confirmed."
+    },
+    {
+      "edge_id": "E19",
+      "from": "N20",
+      "to": "N12",
+      "relationship": "Cusack bibliography may identify police or court source references for the 1987-1990s chronology",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\15_REPORTS_AND_DOSSIERS\\reports\\phase8\\agents\\agent_10\\academic_sources.csv",
+        "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_academic_metadata_register_20261202.csv"
+      ],
+      "expected_resolution": "Page-specific bibliography item or archive reference yields a bounded primary search."
+    },
+    {
+      "edge_id": "E20",
+      "from": "N20",
+      "to": "N16",
+      "relationship": "Cusack bibliography may identify Newhaven or Family source material, but article claims remain secondary",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\LAKE_EILDON_THE_FAMILY\\15_REPORTS_AND_DOSSIERS\\reports\\phase8\\agents\\agent_10\\academic_sources.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md"
+      ],
+      "expected_resolution": "A cited original record identifies a Newhaven person, institution or event with stable provenance."
+    },
+    {
+      "edge_id": "E21",
+      "from": "N23",
+      "to": "N17",
+      "relationship": "St Gabriel's/Kedesh institutional records may confirm or limit the Mission transfer network",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\CLAIM_EVIDENCE_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\MISSING_RECORDS_REGISTER.md"
+      ],
+      "expected_resolution": "Primary report/register identifies a transfer or shows that the broad summary cannot be tied to St Paul's."
+    },
+    {
+      "edge_id": "E22",
+      "from": "N16",
+      "to": "N01",
+      "relationship": "reported Family-Newhaven control claim depends on official health/proprietor evidence",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\MASTER_ENTITY_RELATIONSHIP_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\THE_FAMILY_WHITAKER_RELATIONSHIP_AUDIT.md"
+      ],
+      "expected_resolution": "VPRS 2990 and companion records either document a target-specific connection or leave the claim reported only."
+    },
+    {
+      "edge_id": "E23",
+      "from": "N16",
+      "to": "N06",
+      "relationship": "reported institutional practice/control claims depend on original coronial and regulatory records",
+      "dependency_status": "unresolved",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\05_EVIDENCE_EXTRACTIONS\\docs\\CORONIAL_REGISTER_NEWHAVEN_CONSOLIDATED_2026-11-26.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\15_REPORTS_AND_DOSSIERS\\reports\\INITIAL_NEWHAVEN_HISTORICAL_RECONSTRUCTION_REPORT.md"
+      ],
+      "expected_resolution": "Coronial/regulatory records identify what was investigated or found, without inferring guilt from association."
+    },
+    {
+      "edge_id": "E24",
+      "from": "N17",
+      "to": "N16",
+      "relationship": "separation finding must be maintained unless a specific title/personnel/corporate record links the sites",
+      "dependency_status": "negative_boundary",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\CLAIM_EVIDENCE_REGISTER.csv",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\ADVERSARIAL_REVIEW.md"
+      ],
+      "expected_resolution": "A target-specific legal/personnel/property record is required to move beyond separate-institution status."
+    },
+    {
+      "edge_id": "E25",
+      "from": "N07",
+      "to": "N16",
+      "relationship": "F12/0316 may illuminate regulatory context but cannot establish Newhaven practice without hospital-specific records",
+      "dependency_status": "context_only",
+      "supporting_sources": [
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S037_F12_0316_hallucinogens_archival_lead.md",
+        "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0016_REGULATION_PROVISION_NOTES.md"
+      ],
+      "expected_resolution": "Original administrative record establishes what the Department did; a separate Newhaven file is still needed for site-specific application."
+    }
+  ]
+}

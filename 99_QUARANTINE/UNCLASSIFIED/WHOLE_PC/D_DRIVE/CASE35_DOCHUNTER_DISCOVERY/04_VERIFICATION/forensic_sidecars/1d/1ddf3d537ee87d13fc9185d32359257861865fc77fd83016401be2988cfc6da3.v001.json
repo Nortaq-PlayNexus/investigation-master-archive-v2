@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145219.421555,
+  "sha256": "1ddf3d537ee87d13fc9185d32359257861865fc77fd83016401be2988cfc6da3",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0105_R.pdf",
+    "name": "COM.0172.0001.0105_R.pdf",
+    "size": 683236,
+    "mtime": 1795421770.5991912,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0105_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0105_R.pdf",
+      "retrieved_at": "2026-12-01T17:13:39Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0105_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0105_R",
+      "COM.0172.0001.0106_R",
+      "COM.0172.0001.0107_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 683236,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "to4X4æãJ±“ZVGÁSw",
+      "(eõ$ÅÅ?L› ²¼\u000b•ÿR"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:30448752-49cb-42da-9157-df1f68e5b76f",
+      "xmpmm_instance_id": "uuid:ca0d5c02-a65a-49a8-8f59-065cd3e8487c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1599,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2025,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1474,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6562d156bd2cc859ee05ff5c8afe51eff5eca73ce9ff20b8714c787803ba9505",
+    "text_chars": 5100,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1d\\1ddf3d537ee87d13fc9185d32359257861865fc77fd83016401be2988cfc6da3.v001.txt",
+    "text": "File Note - Re: REDACTED \nOn 26 August 1997 REDACTED attended the offices of the Commission, \naccompanied by his mother, •· \nW§l@had made contact with me as a result of receiving a letter I had forwarded \nREDACTED to him. He stated that his date of birth is 1981 and his present \naddress is REDACTED Narre Warren. \nHe is presently a Year 11 student at St. John's Dandenong. -commenced \nat Holy Family, Doveton in Grade 2 in 1988. He remained as a student there until \nthe end of Grade 6 in 1992. \nWhen lva':M1arrived Fr. Searson was the Parish Priest and as such he was \ninvolved in the religious education of students and played a prominent role in the \nschool affairs. \nWI:'@ indicated a very strong dislike of Fr. Searson and when pressed to explain \nhis reasons he cited the following incidents: \n(a) That Fr. Searson continually pressured him and other boys to act as altar \nboys when they did not wish to do so. \n(b) Fr. Searson continually asked for favours such as weeding his garden. \n(c) Fr. Searson punched REDACTED in the ribs so as to wind him in \napproximately Grade 5 or 6. This occurred when lii.1'5J,ld9•&ttllij and \nsome other boys were standing in the room adjoining the Church at Holy \nFamily. Fr. Searson struck lift''@' quite forcefully and then attempted to \nlaugh it off as a joke. \n(d) Fr. Searson was sometimes drunk at the start of Mass, could barely walk \nstraight and he smelled strongly of alcohol. \n(e) One day in Grade 5 or 6lfi':fflarrived earlier than usual for school, at \napproximately 5 to 8. Fr. Searson approached him and told him to come \nCOM.0172.0001.0105_R\n2 \nwith him over towards the presbytery. When they approached the \npresbytery Fr. Searson commenced screaming abuse atlijj:'itlfor arriving \nat school too early and told him that he should never do it again. OOj:'@ \nwas extremely fearful and was on the verge of tears as he believed Fr. \nSearson was about to hit him. Fr. Searson's telephone then rang and went \nhe to answer it and told BJj~1@to stay where he was. li@il then sprinted \nto the school office and banged on the windows pleading to be allowed in. \nThe secretary (whose name [fi':ttl@ cannot recall) let him in to the office and \ntold him to hide under the table. Some minutes later Fr. Searson appeared \nat the office and asked the secretary whether she had seen OO§'~Mtl_ The \nsecretary stated that she had not. \n(f) Some students accidentally stood on some of Fr. Searson's plants when \nthey were playing in the vicinity of the presbytery. Fr. Searson demanded \n$160 each from the boys. Most of the boys refused to pay but one boy did \npay Fr. Searson $160. \n00i':'f1stated that he did not have any direct knowledge of sexual abuse by Fr. \nSearson, but that he remembered hearing from IBTW I many years ago that \nFr. Searson had two beds at the presbytery and one of the beds was used to rape \npeople.[fi':fi'said that this was probably just fabrication by-\nlVl:1f.!also stated that at St. John's Dandenong on the day before our interview \nIBTW lhad informed[ijj~1@that Fr. Searson made him sit on his knee when \nhe was a student at Holy Family School. [ijj~1@obtained the impression that this \nhad only happened the once although he was not sure. \nI read toldj•14'the contents of the typewritten document contained in the papers \nrelating to Fr. Searson. This typewritten document states in relation to -\n\"Father gives me the no feeling when he touches me. Once I went serving \nand father his me in the neck. And once father felt me. I thick father is gay. \nI recon his will start to feel us all over. I should have not served but father \nCOM.0172.0001.0106_R\n3 \npushed me to serve. If I never served this would never happened to me or \nthe order boys that this is happening to them too. Next year father will be \npicking on the other boys. Last term on the holiday's father rang me up and \ntold me to come and serve so I had to and about 4 weeks ago father came \nto my house and started talking to my parent's and he was liing . Maybe this \nholiday father is going to ring me up and tell me to serve. And last of all \nfather calls me (a play on his name -l:Mtays this should be '\"1;11•7+1\") \nand I hate it.\" \n-seemed surprised at first when he heard the contents of that document, but \nhe then stated that he did remember making those comments to Carmel Giddings. \nHe remembered that she took notes and then typed those notes up. He stated that \nhe did remember being hit in the neck by Fr. Searson now that he had been \nreminded. He was adamant however that Father had never ''felt\" him. It is \npossible, that in the presence of his mother,[;Jj~ttpwas reluctant to discuss this \nissue. I attempted to reassure him in this regard. He insisted that he had not been \ntouched or assaulted in that way by Fr. Searson. \noo;~m•asked for my email address in order that he could forward me the details \nregardinglBTW ~ He stated, on departing, that he would try to remember \nanything else. It may be that he will provide further information to me in the \nabsence of his mother. \n('- ·> \n\\ · Jeff Gleeson \n27 August 1997 \nCOM.0172.0001.0107_R",
+    "text_excerpt": "File Note - Re: REDACTED \nOn 26 August 1997 REDACTED attended the offices of the Commission, \naccompanied by his mother, •· \nW§l@had made contact with me as a result of receiving a letter I had forwarded \nREDACTED to him. He stated that his date of birth is 1981 and his present \naddress is REDACTED Narre Warren. \nHe is presently a Year 11 student at St. John's Dandenong. -commenced \nat Holy Family, Doveton in Grade 2 in 1988. He remained as a student there until \nthe end of Grade 6 in 1992. \nWhen lva':M1arrived Fr. Searson was the Parish Priest and as such he was \ninvolved in the religious education of students and played a prominent role in the \nschool affairs. \nWI:'@ indicated a very strong dislike of Fr. Searson and when pressed to explain \nhis reasons he cited the following incidents: \n(a) That Fr. Searson continually pressured him and other boys to act as altar \nboys when they did not wish to do so. \n(b) Fr. Searson continually asked for favours such as weeding his garden. \n(c) Fr. Searson punched REDACTED in the ribs so as to wind him in \napproximately Grade 5 or 6. This occurred when lii.1'5J,ld9•&ttllij and \nsome other boys were standing in the room adjoining the Church at Holy \nFamily. Fr. Searson struck lift''@' quite forcefully and then attempted to \nlaugh it off as a joke. \n(d) Fr. Searson was sometimes drunk at the start of Mass, could barely walk \nstraight and he smelled strongly of alcohol. \n(e) One day in Grade 5 or 6lfi':fflarrived earlier than usual for school, at \napproximately 5 to 8. Fr. Searson approached him and told him to come \nCOM.0172.0001.0105_R\n2 \nwith him over towards the presbytery. When they approached the \npresbytery Fr. Searson commenced screaming abuse atlijj:'itlfor arriving \nat school too early and told him that he should never do it again. OOj:'@ \nwas extremely fearful and was on the verge of tears as he believed Fr. \nSearson was about to hit him. Fr. Searson's telephone then rang and went \nhe to answer it and told BJj~1@to stay where he was. li@il then sprinted \nto the school office and banged on the windows pleading to be allowed in. \nThe secretary (whose name [fi':ttl@ cannot recall) let him in to the office and \ntold him to hide under the table. Some minutes later Fr. Searson appeared \nat the office and asked the secretary whether she had seen OO§'~Mtl_ The \nsecretary stated that she had not. \n(f) Some students accidentally stood on some of Fr. Searson's plants when \nthey were playing in the vicinity of the presbytery. Fr. Searson demanded \n$160 each from the boys. Most of the boys refused to pay but one boy did \npay Fr. Searson $160. \n00i':'f1stated that he did not have any direct knowledge of sexual abuse by Fr. \nSearson, but that he remembered hearing from IBTW I many years ago that \nFr. Searson had two beds at the presbytery and one of the beds was used to rape \npeople.[fi':fi'said that this was probably just fabrication by-\nlVl:1f.!also stated that at St. John's Dandenong on the day before our interview \nIBTW lhad informed[ijj~1@that Fr. Searson made him sit on his knee when \nhe was a student at Holy Family School. [ijj~1@obtained the impression that this \nhad only happened the once although he was not sure. \nI read toldj•14'the contents of the typewritten document contained in the papers \nrelating to Fr. Searson. This typewritten document states in relation to -\n\"Father gives me the no feeling when he touches me. Once I went serving \nand father his me in the neck. And once father felt me. I thick father is gay. \nI recon his will start to feel us all over. I should have not served but father \nCOM.0172.0001.0106_R\n3 \npushed me to serve. If I never served this would never happened to me or \nthe order boys that this is happening to them too. Next year father will be \npicking on the other boys. Last term on the holiday's father rang me up and \ntold me to come and serve so I had to and about 4 weeks ago father came \nto my house and started talking to my parent's and he was liing . Maybe this \nholiday father is going to ring me up and tell me to serve. And last of all \nfather calls me (a play on his name -l:Mtays this should be '\"1;11•7+1\") \nand I hate it.\" \n-seemed surprised at first when he heard the contents of that document, but \nhe then stated that he did remember making those comments to Carmel Giddings. \nHe remembered that she took notes and then typed those notes up. He stated that \nhe did remember being hit in the neck by Fr. Searson now that he had been \nreminded. He was adamant however that Father had never ''felt\" him. It is \npossible, that in the presence of his mother,[;Jj~ttpwas reluctant to discuss this \nissue. I attempted to reassure him in this regard. He insisted that he had not been \ntouched or assaulted in that way by Fr. Searson. \noo;~m•asked for my email address in order that he could forward me the details \nregardinglBTW ~ He stated, on departing, that he would try to remember \nanything else. It may be that he will provide further information to me in the \nabsence of his mother. \n('- ·> \n\\ · Jeff Gleeson \n27 August 1997 \nCOM.0172.0001.0107_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0105_R",
+        "COM.0172.0001.0106_R",
+        "COM.0172.0001.0107_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "26 August 1997",
+        "27 August 1997"
+      ],
+      "bates_or_control": [
+        "File Note",
+        "refused",
+        "document contained",
+        "document states",
+        "document"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "pii",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "pii",
+      "redacted"
+    ],
+    "title_candidates": [
+      "File Note - Re: REDACTED On 26 August 1997 REDACTED attended the offices of the Commission"
+    ]
+  },
+  "analysis_fingerprint": "d509aefeb14909003df4ca9c25182033b6b18ce8f7082d566b87a063ebfe654e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1d\\1ddf3d537ee87d13fc9185d32359257861865fc77fd83016401be2988cfc6da3.v001.json"
+}

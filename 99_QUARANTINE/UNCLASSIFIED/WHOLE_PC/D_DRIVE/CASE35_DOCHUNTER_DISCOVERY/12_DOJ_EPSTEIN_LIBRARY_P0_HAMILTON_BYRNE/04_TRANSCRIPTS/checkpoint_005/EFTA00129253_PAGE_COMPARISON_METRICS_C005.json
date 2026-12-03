@@ -1,0 +1,444 @@
+{
+  "created_utc": "2026-12-02T17:57:12.170793Z",
+  "scope": "EFTA00129247.pdf versus EFTA00129253_1.pdf",
+  "method": {
+    "render_source": "Existing checkpoint_002 page PNGs at 1700x2250 px",
+    "registration": "OpenCV affine ECC used only as a diagnostic alignment; not an authorship or document-authentication test",
+    "redaction_diagnostic": "Solid dark connected components with threshold <20 and area >500 px; bounding boxes are diagnostic, not a reconstruction of concealed text",
+    "visual_review": "Human visual inspection of all six EFTA00129253_1 pages against corresponding EFTA00129247 pages"
+  },
+  "files": [
+    {
+      "file": "EFTA00129247.pdf",
+      "relative_path": "01_PRIMARY_SOURCES\\EFTA00129247.pdf",
+      "sha256": "1d640ffd81a401ffad0a8425d6785c181e2ea1a77c47b9989a894ea7b2349335",
+      "size_bytes": 1324097,
+      "page_count": 6,
+      "page_rects_pt": [
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ]
+      ],
+      "rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metadata": {
+        "format": "PDF 1.5",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    {
+      "file": "EFTA00129253_1.pdf",
+      "relative_path": "01_PRIMARY_SOURCES\\EFTA00129253_1.pdf",
+      "sha256": "37051c2e9c7cf22ec32e33f7fac21437a4d2dfd99facd7b5a8715b8f03b58cb6",
+      "size_bytes": 1319089,
+      "page_count": 6,
+      "page_rects_pt": [
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ],
+        [
+          612.0,
+          810.0
+        ]
+      ],
+      "rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metadata": {
+        "format": "PDF 1.5",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "file_page_ids": {
+        "a": "EFTA00129247",
+        "b": "EFTA00129253"
+      },
+      "render_size_px": [
+        1700,
+        2250
+      ],
+      "png_sha256": {
+        "a": "5c018b42e9f579db47d06a7619d8805e550801b020237b35fb213db91418acd6",
+        "b": "390724776ca156ad5db2be3549cd0ad4123225d919a9ca33c818e05471d10b79"
+      },
+      "same_render_hash": false,
+      "raw_mean_abs_pixel_diff_0_255": 7.814656732026144,
+      "raw_diff_bbox_threshold_gt25": [
+        819,
+        290,
+        1679,
+        2231
+      ],
+      "ecc_affine": 0.8773692420956751,
+      "nonredacted_ink_correlation": 0.9723882204976196,
+      "nonredacted_ink_mean_abs_diff_0_1": 0.019770167768001556,
+      "nonredacted_ink_p95_abs_diff_0_1": 0.09671500325202942,
+      "nonredacted_ink_pixels": 209519,
+      "solid_dark_component_boxes_gt500px": {
+        "EFTA00129247": [
+          {
+            "x": 1231,
+            "y": 304,
+            "w": 129,
+            "h": 577,
+            "area": 74433
+          },
+          {
+            "x": 825,
+            "y": 685,
+            "w": 275,
+            "h": 1280,
+            "area": 352000
+          }
+        ],
+        "EFTA00129253_1": [
+          {
+            "x": 1138,
+            "y": 290,
+            "w": 231,
+            "h": 560,
+            "area": 127190
+          },
+          {
+            "x": 821,
+            "y": 781,
+            "w": 264,
+            "h": 1142,
+            "area": 298710
+          },
+          {
+            "x": 1148,
+            "y": 1531,
+            "w": 23,
+            "h": 52,
+            "area": 557
+          }
+        ]
+      },
+      "image_refs": {
+        "a": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129247_p1.png",
+        "b": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129253_1_p1.png"
+      }
+    },
+    {
+      "page": 2,
+      "file_page_ids": {
+        "a": "EFTA00129248",
+        "b": "EFTA00129254"
+      },
+      "render_size_px": [
+        1700,
+        2250
+      ],
+      "png_sha256": {
+        "a": "13187f876d0aa9b19b9362636edbdf39484dd7bacc209241da9e3ab7e62139f7",
+        "b": "408639169263b52a4e469137cf4d14cecd63cbc66a6b00a7fdeae626d930f62a"
+      },
+      "same_render_hash": false,
+      "raw_mean_abs_pixel_diff_0_255": 0.0256559477124183,
+      "raw_diff_bbox_threshold_gt25": [
+        1644,
+        2207,
+        1679,
+        2231
+      ],
+      "ecc_affine": 0.9991951518733202,
+      "nonredacted_ink_correlation": 0.9999996905872207,
+      "nonredacted_ink_mean_abs_diff_0_1": 0.00012643948139157146,
+      "nonredacted_ink_p95_abs_diff_0_1": 0.0005025833961553872,
+      "nonredacted_ink_pixels": 150092,
+      "solid_dark_component_boxes_gt500px": {
+        "EFTA00129247": [],
+        "EFTA00129253_1": []
+      },
+      "image_refs": {
+        "a": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129247_p2.png",
+        "b": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129253_1_p2.png"
+      }
+    },
+    {
+      "page": 3,
+      "file_page_ids": {
+        "a": "EFTA00129249",
+        "b": "EFTA00129255"
+      },
+      "render_size_px": [
+        1700,
+        2250
+      ],
+      "png_sha256": {
+        "a": "7fd5876a4a382e75e0faad7e9f9257c860ace568a52d428924cfcc98a92f13b2",
+        "b": "b95c29296d30554e34c897c64fe787e9df63aee4c96c585668e6bc6907ae0699"
+      },
+      "same_render_hash": false,
+      "raw_mean_abs_pixel_diff_0_255": 0.020418300653594772,
+      "raw_diff_bbox_threshold_gt25": [
+        1644,
+        2207,
+        1678,
+        2231
+      ],
+      "ecc_affine": 0.9994399256616253,
+      "nonredacted_ink_correlation": 0.9999993719987765,
+      "nonredacted_ink_mean_abs_diff_0_1": 0.00019881257321685553,
+      "nonredacted_ink_p95_abs_diff_0_1": 0.0007140591624192894,
+      "nonredacted_ink_pixels": 159162,
+      "solid_dark_component_boxes_gt500px": {
+        "EFTA00129247": [],
+        "EFTA00129253_1": []
+      },
+      "image_refs": {
+        "a": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129247_p3.png",
+        "b": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129253_1_p3.png"
+      }
+    },
+    {
+      "page": 4,
+      "file_page_ids": {
+        "a": "EFTA001292410",
+        "b": "EFTA00129256"
+      },
+      "render_size_px": [
+        1700,
+        2250
+      ],
+      "png_sha256": {
+        "a": "fd3f1ae4fc85fac1612a8ebd5f49fecd269a556707c31da53a4bfe3c37d40f53",
+        "b": "92c76fd80de88f5270756eb11bffbf98d4e83b0d9e88d13b1f14d14c71869283"
+      },
+      "same_render_hash": false,
+      "raw_mean_abs_pixel_diff_0_255": 1.8068841830065359,
+      "raw_diff_bbox_threshold_gt25": [
+        1025,
+        1971,
+        1678,
+        2231
+      ],
+      "ecc_affine": 0.9421853040783336,
+      "nonredacted_ink_correlation": 0.9983111518695212,
+      "nonredacted_ink_mean_abs_diff_0_1": 0.010575246065855026,
+      "nonredacted_ink_p95_abs_diff_0_1": 0.035755742341279984,
+      "nonredacted_ink_pixels": 162073,
+      "solid_dark_component_boxes_gt500px": {
+        "EFTA00129247": [
+          {
+            "x": 1025,
+            "y": 1956,
+            "w": 571,
+            "h": 132,
+            "area": 63686
+          }
+        ],
+        "EFTA00129253_1": [
+          {
+            "x": 1046,
+            "y": 1988,
+            "w": 529,
+            "h": 131,
+            "area": 68245
+          }
+        ]
+      },
+      "image_refs": {
+        "a": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129247_p4.png",
+        "b": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129253_1_p4.png"
+      }
+    },
+    {
+      "page": 5,
+      "file_page_ids": {
+        "a": "EFTA001292411",
+        "b": "EFTA00129257"
+      },
+      "render_size_px": [
+        1700,
+        2250
+      ],
+      "png_sha256": {
+        "a": "e884b87e36f15adbbeaf3eb1d5a4ef57d79bc6eebcf94fd220ad9c671f3c38cd",
+        "b": "310a7365958d9421b6805fb45578ecba7a345ebc1abe5ae4ca7821771e4ef748"
+      },
+      "same_render_hash": false,
+      "raw_mean_abs_pixel_diff_0_255": 1.2460622222222222,
+      "raw_diff_bbox_threshold_gt25": [
+        433,
+        173,
+        1679,
+        2230
+      ],
+      "ecc_affine": 0.9568366834022471,
+      "nonredacted_ink_correlation": 0.9999923749736604,
+      "nonredacted_ink_mean_abs_diff_0_1": 0.0008698386372998357,
+      "nonredacted_ink_p95_abs_diff_0_1": 0.002405233681201935,
+      "nonredacted_ink_pixels": 153320,
+      "solid_dark_component_boxes_gt500px": {
+        "EFTA00129247": [
+          {
+            "x": 433,
+            "y": 175,
+            "w": 517,
+            "h": 117,
+            "area": 60281
+          }
+        ],
+        "EFTA00129253_1": [
+          {
+            "x": 473,
+            "y": 192,
+            "w": 450,
+            "h": 93,
+            "area": 40954
+          }
+        ]
+      },
+      "image_refs": {
+        "a": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129247_p5.png",
+        "b": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129253_1_p5.png"
+      }
+    },
+    {
+      "page": 6,
+      "file_page_ids": {
+        "a": "EFTA001292412",
+        "b": "EFTA00129258"
+      },
+      "render_size_px": [
+        1700,
+        2250
+      ],
+      "png_sha256": {
+        "a": "000fb28e9306951bc84f5405f3c86af476b3f810b570f798484165177e3d82e9",
+        "b": "aa4ab18833d8aa24eb069ace8e109abfaa2c945503fd0c2a4f8a2317959b8bed"
+      },
+      "same_render_hash": false,
+      "raw_mean_abs_pixel_diff_0_255": 4.221231111111111,
+      "raw_diff_bbox_threshold_gt25": [
+        540,
+        1396,
+        1678,
+        2231
+      ],
+      "ecc_affine": 0.8846589026033623,
+      "nonredacted_ink_correlation": 0.9997011516598978,
+      "nonredacted_ink_mean_abs_diff_0_1": 0.004732505884021521,
+      "nonredacted_ink_p95_abs_diff_0_1": 0.014854758977890015,
+      "nonredacted_ink_pixels": 123726,
+      "solid_dark_component_boxes_gt500px": {
+        "EFTA00129247": [
+          {
+            "x": 638,
+            "y": 1396,
+            "w": 525,
+            "h": 75,
+            "area": 37588
+          },
+          {
+            "x": 540,
+            "y": 1473,
+            "w": 795,
+            "h": 94,
+            "area": 67291
+          }
+        ],
+        "EFTA00129253_1": [
+          {
+            "x": 569,
+            "y": 1396,
+            "w": 781,
+            "h": 244,
+            "area": 167517
+          }
+        ]
+      },
+      "image_refs": {
+        "a": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129247_p6.png",
+        "b": "04_TRANSCRIPTS\\checkpoint_002\\page_images\\EFTA00129253_1_p6.png"
+      }
+    }
+  ],
+  "conclusion": {
+    "classification": "SUBSTANTIVE_DUPLICATE_CONFIRMED_PAGE_LEVEL",
+    "byte_identical": false,
+    "render_identical": false,
+    "same_six_page_letter_or_envelope": true,
+    "new_substantive_wording_observed": false,
+    "new_claim_ids": [],
+    "independent_corroboration": false,
+    "limitations": [
+      "Different redaction masks and image processing prevent a conclusion that the PDFs are the same scan or byte-level release.",
+      "The comparison establishes correspondence of the submitted material, not the truth of any allegation in it.",
+      "Redacted text was not reconstructed or inferred."
+    ]
+  }
+}

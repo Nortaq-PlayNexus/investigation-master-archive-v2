@@ -1,0 +1,216 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144339.1600316,
+  "sha256": "b479fc98506b4b8e3467dc4a76f9f97fca78be1c925d2b0543db6044b86d1302",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0043_R.pdf",
+    "name": "COM.0078.0001.0043_R.pdf",
+    "size": 1083182,
+    "mtime": 1795421653.7114546,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0043_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0043_R.pdf",
+      "retrieved_at": "2026-12-01T16:58:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0043_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0043_R",
+      "COM.0078.0001.0044_R",
+      "COM.0078.0001.0045_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1083182,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "fdefcfc34e59604cadd13768a30faa85",
+        "truncated": false
+      },
+      "(¡Å°xIÐGŽ±Î\u0004Ð‡dI"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184349+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184349+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:49",
+      "xmp_modify_date": "2015-11-11T07:43:49",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:49",
+      "xmpmm_document_id": "uuid:f02aaeb6-7121-4e93-9600-3cd4ae72aa5f",
+      "xmpmm_instance_id": "uuid:f19ec944-56dc-4775-9188-6add2d37a97e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2415,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2717,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2858,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2f56ab65d42a35a729dd5e384431af41c95ff2d072e5d0d1b9b257736792ed31",
+    "text_chars": 7992,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b4\\b479fc98506b4b8e3467dc4a76f9f97fca78be1c925d2b0543db6044b86d1302.v001.txt",
+    "text": "24103 '97 13:10 45'61 3 9792 3113 HOLY FAMILY P S \nfacsimile \nTRANSMITTAL - ----·-···••·•·tt···\" .... - ···---·- -·--·-··· ... - .. --------· . .... .. _,._ \n10: Mr Peter O'Callaghan \nfax nr.: 9608 7114 \nre; Father Peter Searson \ndate; 24 March 1997 \npa9es: 4, including this cover sheet. \nPeter, \nSummary of notes as requested: \n11-06-1992 \nI arrived at school late to be told that Carmel Giddings had not taken her dass to Mass, as \nrequested by Father Peter earlier in the week. \nCarmel asked to see me at lunchtime. She made a phone call and was talking to Meredith \n(Doveton Hallam Community Health Centre). Meredith spoke to mt. and I went a.cross to \ncliscuss her concems:-\nUnu~ual, immature respon.ses of several boy~ to the Sex Edu.cation Course being \nconducted (}.t the School. Eg. \"That i.sn 't the Holy Bible under Father's cassock\" \"I don't \nneed to kn.ow about this I am going to be a priest\" Child blocking ears so as not ro hear the \nlesson and shaking head. \nThe behaviour of the boys is of concern to Meredith in the light of a disclosure of sexual \nharassment of a teenage gfrl by Father Peter. \n12-06-1992 \nRayma Ward, a Social Worker for the Dove ton Cluster, came to talk to one of the boys \ninvolved in the above concerns. There was no explicit disclosure. The Grade 6 boys get \ntogether to talk about Father. They don't like him. They don't trust him. They do not like \ndoing what he asks chem to do. \nAnother boy, ld9•7+ttlt;•1. does not want to talk about what Father asks him to do when the \nothers are sent away. Eg. Away you all go, lsl@1t+ttl17!•lwait a moment I want to see you. \n2~-06-1992 \nIBTW I- Reported an incident wilh Father that occurred in 1991. He and another boy \nwere in Father's laundry, Father attempted to tuck the other boy's shirt in and to pull up his \ntrousers. !BTW r,vent ro run away as he felt uncomfortable in Father's presence. Father \nattempted to tucklBTW I's shirt in as well,IBTW I moved away - Father said he was only \njoking. \nIBTW I's responses during sex education classes \nwere/are of concern to the workers from the Doveton \nHallam Community Health Centre. \nREDACTED - Father hits him1 Father thinks it is \nin fun. Slaps him on the face and pushes and prods \nhim in the c:hesL \nFrom the desk oL \nA11yAdams \nF'rlnclpal \nHoly Family School \n100 Power Road \nDov.eton \nAU$!ralia \n3177 \n03 97911853 \nFax: o~ 9792 a11s \nHllB096 E 19 \nCOM.0078.0001.0043_R\n-· ··, .. - -·-... \n24/03 '97 13:10 'l°S\"61 3 9792 3113 HOLY FAMIL\\'\" P S \nREDACTED • Father hit her with a stick as she was getting off the Parish Bus. Hit at the \nback of her legs. \nREDACTED - Hit with stick on the same occasion. \n, /BTW / &~ -Don't like being hit, across the face, \npunched in the chest and finger du~y are treated like dirt around the older REDACTED \nservers. Don't like being screamed at. /BTW !was forced to sit on Father's knee. He \nhadn't been serving, Father wanted to have a chat with him alone in the Presbytery when \n!BTW !went to pick up the key for Oz Tennis. /BTW /felt very uncomfortable. \nlilj•ttljjf!tlis not allowed to go to Father's house alone at the direction of Mrl~;Jr.!!@~•t .. 41...,.+\"\"\"I-@ \nFeeling of being locked in - no way of escape from house or yard. \"Father is weird!\" \nThe boys are too frightened to say anything to Father or to refuse his requests. \n30-7-1992 \n/BTW /came back from serving mass very upset with Father. Father had trodden on his \nfoot and .squeezed his arm after mass in the Sacristy. I advised /BTW ~ o speak with his \nparents. \n31-07-1992 \n/BTW j s father does not want him to serve at mass any more. \n5-8-1992 \n/BTW I and came to see me at the end of lunch break. \nFather had spoken to them regarding serving on the altar. He called them weak and naughty \nand told Rex, his dog, not to bite them He squeezed/BTW /'s hand and pushed.lpunchcd him \nin the side. \nREDACTED \nI suggested to the boys that they tell their parents and to come and see me tomorrow. \nAll of the boys are adamant that they will never serve again. They have had enough. \n2-4-1993 \nREDACTED REDACTED told me that this morning when she and had finished putting \nup the slides containing the hymns for Benediction. Father Peter produced a large knife and \nheld it to her chest (touching) and said \"'Don't walk into it''. She said that she felt scared. The \nknife was larger than the carving knife I showed liJ§l•tM from the Staff Room. \nWhen I held the knifelil§l•Mshowed fear and visibly moved away from me. \nParents could not be contacted so I reported the matter to the Police as advised by Father \nMark Reynolds of the Catholic Education Office. \n5-5-1993 \nMts Taylor spoke to me regarding what Father had said to her son, lil§l•Mil when he went to \nreceive communion at mass last night lil§l•ttljl approached Father with his hands extended \nand Father said \"That would be right!''lil§l•f4@1is very confused about what Father meant by \nthis remark. \n20-10-1993. Minutes of Special Staff Meeting. \nFather opened the meeting with the Parish Prayer. \nDiscussion:-\n*Problems within the Church - Bad press coverage \nZ · . .6d Zt :H l6/E0/lo'Z HtlB096 E t9 \nCOM.0078.0001.0044_R\n24/03 '97 13:11 fi'61 3 9792 3113 HOLY FA~llLY P S \n*Rumours ~ Should always check with the source \n*Letter from Rome - to all priests re study and updating \n*Second letter asking why there has been no reply \n*Discussions with Vicar General and Bishops \n*Acceptance into course finalised this morning \n*Flying to Rome to commence course this evening, ling Parish Centre at 5.00pm \n*Course ending in 5 weeks, possible earlier return if th~ course is not suitable \n*Mass and break.fast with the Pope at the end of the course an incentjv(~ to stay. \nMeeting closed 4.35pm \nComments:-\n* Father left on Wednesday 20th with Beryl 0 'Neill & Beth McDonnell to fly to USA for some \ncourse of 12 days duration \n*Beth McDonnell & Dan McCormack have to co-sign all school Gen.era.l Account cheques­\nSchool lefr. withou.r: money Jo r the du.ration of Beth's absence \n*Staff noted apprehension from Father regarding the impending trip. \n13-12-1995 \nSee letcer attached to the end of this fax. \n25-6~1996 \nFather Peter rang me at 9.50am approx. To see if I was free to see a l\\·lrsm regarding \nenrolments for next y~ar - 2 students, a Prep and a Grade 3 or 4. Father stated that there was \nalso another girl in Grade 6 at Doveton Heights P.S. who wisbed to attend St. John's next \nyear. He suggested enrolment at Holy Family for next term but did not hold much hope. \nMrsltiEiltland liia•fl, her Gr. 6 daughter came across to the school. 1 invited them into my \nOffice to complete the application fonns for the two younger children. Mrs -broke into \nrears saying that Fatber had accused her of not caring for her children and stated that unless \nshe enrolledfij•1+tt1at Holy Family she would not get into St. John's in 1997. \nMrs -stated that she had only been to see Father regarding enrolment for the two \nyounger children and the reception of First Communion foeitJ3•1rDJ in preparation for \nattending the College. Father refused to discuss the Communion and told Mrs-that she \nwould need to make another appointment. \nI calmed Mrs - down and suggested that she go home and have a talk about the best \ncourse of action and ring me a.t school later. Mrs-thanked me and said that the two \nyounger children will be definitely coming next year and that she wou]d let rne know about \nldi•hDJlater. \nThe children have not been at Holy Family since this meeting. \n19-11-1996 \nReport to me from Doug Reeves, Physical Education Teacher. \nFather Peter screamed at a Prep child three times for tapping a hollow plastic bat on the \nsurface of the tennis courts. He then yelled at the teacher regarding tbis behaviour in front of \npassing parents and my class. \nI also have numerous accountS of financial activities that have not been carried out correctly, \nthat have resulted in the school paying for Parish Accounts. \n~t \n£ :Bd ZJ : H l6/£0/J.Z HJlB096 £ J9 \nCOM.0078.0001.0045_R",
+    "text_excerpt": "24103 '97 13:10 45'61 3 9792 3113 HOLY FAMILY P S \nfacsimile \nTRANSMITTAL - ----·-···••·•·tt···\" .... - ···---·- -·--·-··· ... - .. --------· . .... .. _,._ \n10: Mr Peter O'Callaghan \nfax nr.: 9608 7114 \nre; Father Peter Searson \ndate; 24 March 1997 \npa9es: 4, including this cover sheet. \nPeter, \nSummary of notes as requested: \n11-06-1992 \nI arrived at school late to be told that Carmel Giddings had not taken her dass to Mass, as \nrequested by Father Peter earlier in the week. \nCarmel asked to see me at lunchtime. She made a phone call and was talking to Meredith \n(Doveton Hallam Community Health Centre). Meredith spoke to mt. and I went a.cross to \ncliscuss her concems:-\nUnu~ual, immature respon.ses of several boy~ to the Sex Edu.cation Course being \nconducted (}.t the School. Eg. \"That i.sn 't the Holy Bible under Father's cassock\" \"I don't \nneed to kn.ow about this I am going to be a priest\" Child blocking ears so as not ro hear the \nlesson and shaking head. \nThe behaviour of the boys is of concern to Meredith in the light of a disclosure of sexual \nharassment of a teenage gfrl by Father Peter. \n12-06-1992 \nRayma Ward, a Social Worker for the Dove ton Cluster, came to talk to one of the boys \ninvolved in the above concerns. There was no explicit disclosure. The Grade 6 boys get \ntogether to talk about Father. They don't like him. They don't trust him. They do not like \ndoing what he asks chem to do. \nAnother boy, ld9•7+ttlt;•1. does not want to talk about what Father asks him to do when the \nothers are sent away. Eg. Away you all go, lsl@1t+ttl17!•lwait a moment I want to see you. \n2~-06-1992 \nIBTW I- Reported an incident wilh Father that occurred in 1991. He and another boy \nwere in Father's laundry, Father attempted to tuck the other boy's shirt in and to pull up his \ntrousers. !BTW r,vent ro run away as he felt uncomfortable in Father's presence. Father \nattempted to tucklBTW I's shirt in as well,IBTW I moved away - Father said he was only \njoking. \nIBTW I's responses during sex education classes \nwere/are of concern to the workers from the Doveton \nHallam Community Health Centre. \nREDACTED - Father hits him1 Father thinks it is \nin fun. Slaps him on the face and pushes and prods \nhim in the c:hesL \nFrom the desk oL \nA11yAdams \nF'rlnclpal \nHoly Family School \n100 Power Road \nDov.eton \nAU$!ralia \n3177 \n03 97911853 \nFax: o~ 9792 a11s \nHllB096 E 19 \nCOM.0078.0001.0043_R\n-· ··, .. - -·-... \n24/03 '97 13:10 'l°S\"61 3 9792 3113 HOLY FAMIL\\'\" P S \nREDACTED • Father hit her with a stick as she was getting off the Parish Bus. Hit at the \nback of her legs. \nREDACTED - Hit with stick on the same occasion. \n, /BTW / &~ -Don't like being hit, across the face, \npunched in the chest and finger du~y are treated like dirt around the older REDACTED \nservers. Don't like being screamed at. /BTW !was forced to sit on Father's knee. He \nhadn't been serving, Father wanted to have a chat with him alone in the Presbytery when \n!BTW !went to pick up the key for Oz Tennis. /BTW /felt very uncomfortable. \nlilj•ttljjf!tlis not allowed to go to Father's house alone at the direction of Mrl~;Jr.!!@~•t .. 41...,.+\"\"\"I-@ \nFeeling of being locked in - no way of escape from house or yard. \"Father is weird!\" \nThe boys are too frightened to say anything to Father or to refuse his requests. \n30-7-1992 \n/BTW /came back from serving mass very upset with Father. Father had trodden on his \nfoot and .squeezed his arm after mass in the Sacristy. I advised /BTW ~ o speak with his \nparents. \n31-07-1992 \n/BTW j s father does not want him to serve at mass any more. \n5-8-1992 \n/BTW I and came to see me at the end of lunch break. \nFather had spoken to them regarding serving on the altar. He called them weak and naughty \nand told Rex, his dog, not to bite them He squeezed/BTW /'s hand and pushed.lpunchcd him \nin the side. \nREDACTED \nI suggested to the boys that they tell their parents and to come and see me tomorrow. \nAll of the boys are adamant that they will never serve again. They have had enough. \n2-4-1993 \nREDACTED REDACTED told me that this morning when she and had finished putting \nup the slides containing the hymns for Benediction. Father Peter produced a large knife and \nheld it to her chest (touching) and said \"'Don't walk into it''. She said that she felt scared. The \nknife was larger than the carving knife I showed liJ§l•tM from the Staff Room. \nWhen I held the knifelil§l•Mshowed fear and visibly moved away from me. \nParents could not be contacted so I reported the matter to the Police as advised by Father \nMark Reynolds of the Catholic Education Office. \n5-5-1993 \nMts Taylor spoke to me regarding what Father had said to her son, lil§l•Mil when he went to \nreceive communion at mass last night lil§l•ttljl approached Father with his hands extended \nand Father said \"That would be right!''lil§l•f4@1is very confused about what Father meant by \nthis remark. \n20-10-1993. Minutes of Special Staff Meeting. \nFather opened the meeting with the Parish Prayer. \nDiscussion:-\n*Problems within the Church - Bad press coverage \nZ · . .6d Zt :H l6/E0/lo'Z HtlB096 E t9 \nCOM.0078.0001.0044_R\n24/03 '97 13:11 fi'61 3 9792 3113 HOLY FA~llLY P S \n*Rumours ~ Should always check with the source \n*Letter from Rome - to all priests re study and updating \n*Second letter asking why there has been no reply \n*Discussions with Vicar General and Bishops \n*Acceptance into course finalised this morning \n*Flying to Rome to commence course this evening, ling Parish Centre at 5.00pm \n*Course ending in 5 weeks, possible earlier return if th~ course is not suitable \n*Mass and break.fast with the Pope at the end of the course an incentjv(~ to stay. \nMeeting closed 4.35pm \nComments:-\n* Father left on Wednesday 20th with Beryl 0 'Neill & Beth McDonnell to fly to USA for some \ncourse of 12 days duration \n*Beth McDonnell & Dan McCormack have to co-sign all school Gen.era.l Account cheques­\nSchool lefr. withou.r: money Jo r the du.ration of Beth's absence \n*Staff noted apprehension from Father regarding the impending trip. \n13-12-1995 \nSee letcer attached to the end of this fax. \n25-6~1996 \nFather Peter rang me at 9.50am approx. To see if I was free to see a l\\·lrsm regarding \nenrolments for next y~ar - 2 students, a Prep and a Grade 3 or 4. Father stated that there was \nalso another girl in Grade 6 at Doveton Heights P.S. who wisbed to attend St. John's next \nyear. He suggested enrolment at Holy Family for next term but did not hold much hope. \nMrsltiEiltland liia•fl, her Gr. 6 daughter came across to the school. 1 invited them into my \nOffice to complete the application fonns for the two younger children. Mrs -broke into \nrears saying that Fatber had accused her of not caring for her children and stated that unless \nshe enrolledfij•1+tt1at Holy Family she would not get into St. John's in 1997. \nMrs -stated that she had only been to see Father regarding enrolment for the two \nyounger children and the reception of First Communion foeitJ3•1rDJ in preparation for \nattending the College. Father refused to discuss the Communion and told Mrs-that she \nwould need to make another appointment. \nI calmed Mrs - down and suggested that she go home and have a talk about the best \ncourse of action and ring me a.t school later. Mrs-thanked me and said that the two \nyounger children will be definitely coming next year and that she wou]d let rne know about \nldi•hDJlater. \nThe children have not been at Holy Family since this meeting. \n19-11-1996 \nReport to me from Doug Reeves, Physical Education Teacher. \nFather Peter screamed at a Prep child three times for tapping a hollow plastic bat on the \nsurface of the tennis courts. He then yelled at the teacher regarding tbis behaviour in front of \npassing parents and my class. \nI also have numerous accountS of financial activities that have not been carried out correctly, \nthat have resulted in the school paying for Parish Accounts. \n~t \n£ :Bd ZJ : H l6/£0/J.Z HJlB096 £ J9 \nCOM.0078.0001.0045_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0043_R",
+        "COM.0078.0001.0044_R",
+        "COM.0078.0001.0045_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "24 March 1997",
+        "11-06-1992",
+        "12-06-1992",
+        "30-7-1992",
+        "31-07-1992",
+        "5-8-1992",
+        "2-4-1993",
+        "5-5-1993",
+        "20-10-1993",
+        "13-12-1995",
+        "19-11-1996"
+      ],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "24103 '97 13:10 45'61 3 9792 3113 HOLY FAMILY P S facsimile"
+    ]
+  },
+  "analysis_fingerprint": "cf0910f9b9823b07c28ab04a587156f78ecff04d082c765755208fa102afad4c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b4\\b479fc98506b4b8e3467dc4a76f9f97fca78be1c925d2b0543db6044b86d1302.v001.json"
+}

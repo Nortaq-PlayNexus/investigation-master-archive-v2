@@ -1,0 +1,245 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160092.4868672,
+  "sha256": "80683f2529c695f55709744d45c83792a98fc58f2febda7002d47d2f9b3ace5e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\EXH.035.035.0001_R.pdf",
+    "name": "EXH.035.035.0001_R.pdf",
+    "size": 2489130,
+    "mtime": 1795424833.2688968,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.035.035.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\EXH.035.035.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:21:32Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.035.035.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "EXH.035.035.0001_R",
+      "EXH.035.035.0002_R",
+      "EXH.035.035.0003_R",
+      "EXH.035.035.0004_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2489130,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "^|üˇ¢°¶i }µÿ#£$î",
+      "<w\u0017\u0001Ìõ>L¾‰ôX8zæO"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151201200021+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151201200118+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "EXH.035.035.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "8:01 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "EXH.035.035.0001.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-01T09:00:21",
+      "xmp_modify_date": "2015-12-01T09:01:18",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-01T09:01:18",
+      "xmpmm_document_id": "uuid:36f51df5-7921-40b4-bc00-55ef478ae4d3",
+      "xmpmm_instance_id": "uuid:9d0d1880-de21-4393-8c8d-cb91a89449c7",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1407,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2777,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2763,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1159,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "48693d2184d3fe4981c5e0f8173098f5c80e9939b6e6dd21e2caa1d6a2a0f14a",
+    "text_chars": 8109,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\80\\80683f2529c695f55709744d45c83792a98fc58f2febda7002d47d2f9b3ace5e.v001.txt",
+    "text": "( \n( \nCommission into Sexual Abuse \nPeter O'Callaghan Q.C \nPrivate, Confidential and Without Prejudice \nMr G. Sleeman \nREDACTED \nFax No. REDACTED \nDear Graeme \nOwen Dixon Chambers West \n18/15 \n205 William Street \nMelbourne 3000 \n20 October 2003 \nTel: 9225 7979 \nFax: 9225 71 14 \ne-mail pjocallaghan@vicbar.com.au. \n,, \nI refer to your letter of 18 September, and advise as follows. When referring \nto the Archdiocese this includes all what might be called its agencies. \nIn paragraph 1 you state, \n\"I would like to know what formula or basis you used to arrive at the \nfigure suggested.\" \nI did not have any formula or basis for that figure. As appears below my \nrecommendation for an ex gratia payment by the Archdiocese is based upon \nsympathy for the position in which you have found yourself, consequent upon \nyour having resigned as principal of the Holy Family School, Doveton. \nYou say in paragraph 2, \n\"In making an offer as you have, are you indicating that the Church is \nor has accepted that it is morally and ethically bound to grant an ex \ngratia payment to me.\" \nIn stating what I may recommend, I make no offer, because I am not \nempowered to do so. For reasons which I set out hereunder I do not consider \nthat there was or is any legal or moral obligation on the Archdiocese to make \npayments to you. Any payment would be ex gratia (\"out of grace and not as \nof right\"). \nEXH.035.035.0001_R\n( \n( \n2 \nThe Archdiocese is unaware at this point of time at what I propose to \nI \nrecommend. As I explained to you in conference, disquiet was expressed at \nthe fact that I had made payments to you, and it was made quite clear to me \nthe Archdiocese did not accept any liability for those payments. \n& f: believe there will be surprise and concern at my recommendation. This is \n\\:'.) because the Archdiocese does not believe that it did anything legally or \nmorally wrong, and I must say that I cannot identify any conduct of the \nArchdiocese which was legally or morally wrong. \nThe fact is that you resigned, because you found the relationship with Fr \nSearson (\"Searson\") intolerable, and which you expressed in your letter of \nresignation as constituting irreconcilable differences between you and him. \nThe essential and overriding fact in considering your resignation is that, \ndespite the complaints which \nhad been made against Searson between May \n1985, and November 1985 raising strong suspicions, they did not constitute \nproof sufficient to warrant or enable the removal of Searson. Similarly the \nposition in 1986. \nFollowing your meeting with Arnett he spoke with Monsignor Connors, and \nconsequently Arnett told you that Searson would remain at Doveton for the \nindefinite future. This necessarily reflecte~ the inability of the Archdiocese to \nremove or dismiss Searson, despite yours and others' concerns. \nBecause you found the position intolerable you resigned. But what could the \nArchdiocese have done, in order to prevent you resigning apart from, as I \ngather was the case, advising you not to. In.so far as it could be implied, that \nyou would not resign if Searson were disciplined or removed, this was not \npossible because complaints were unsubstantiated. At the time, as I \nunderstand you, you wanted to have action taken to reform Searson. \nSpecifically, you have stated that you did not want him removed because, as \nyou say, at that time anyway, there was the belief that a person could be \nreformed. \nPrior to resigning in September 1986, you had agreed in discussions with \nMonsignor Connors and Peter Arnett that your complaints about Searson \ncould not be substantiated. Undoubtedly you and others had very strong \nsuspicions that Searson was acting improperly, but that is not proof. When \nconfronted with the allegations, Searson refuted them, and these refutations \ncould not be rebutted. \nFollowing your resignation, the inability to remove Searson continued. \nAB in or about 1987/88 was interviewed by the police, and because she was \nupset at the attitude of the policeman, she did not give as full an account of \nwhat had happen ~d. as she did to me some ten years later. The police \ndetermined to t~ke no action. \nEXH.035.035.0002_R\n( \n3 \nSimilarly when you were interviewed by the police, you told them what you \nknew, but that apparently was not sufficient for the police to take the matter \nfurther. \nThe prominent legal firm of Minter Ellison in 1993 analysed a litany of \ncomplaints, and finally concluded that there was no basis upon which Searson \ncould be disciplined let alone removed. \nIn May 1993, Monsignor Cudmore administered a formal canonical warning to \nSearson. \nThe salient fact is that notwithstanding his questionable conduct Searson \ncontinued as parish priest during the few years of Lalie McGrath's \nprincipalship, and up till 1997, during the principalship of Ray Adams who \nremains the principal. Put another way Season continued as parish priest at \nDoveton for more than ten years after your resignation. \nIn 1997 AB decided that she would give a detailed account of what had \nhappened in the confessional in 1985. This led to the hearing in which you \nparticipated. Having accepted AB's evidence, in my capacity as Independent \nCommissioner I recommended that Searson (who had been previously \nplaced on administrative leave) should not be restored to the ministry, and \nacting upon that recommendation the Archbishop met with Searson, who, \ninter alia, resigned, and his faculties were removed. (It is to be noted that the \nCongregation at the Vatican upheld Searson's appeal against the removal of \nhis faculties, but because he had resigned, he has not and will not be given \nany opportunity to act as a priest. ) \nAll the above poses the question, what was the wrong occasioned you in \n1986 by the Archdiocese. My answer must be none. \nIn subsequently applying for principalships you said in response to questions \nas to why you resigned that you did so for personal reasons. You state this \nwas pursuant to the advice of AD. / \nYou did not say that you resigned because you believed that Searson had \nengaged \nin sexual misconduct, or even that you had strong suspicions this \nwas so. Of course had you said this, the difficulty would have been that the \npersons to whom you were applying would have observed that Searson \ncontinued as the parish priest of Doveton. \nFor me to recommend that the Archdiocese make an ex gratia payment, it is \nnecessary for me to be satisfied that there was a legal or a moral wrong \nper;{ormed by the Archdiocese. I cannot really say that that is the position, but \nI am prepared to say that in all the circumstances, I consider that the \nunfortunate \nposition in which you find yourself in ought to attract an ex gratia \ngesture from the Archdiocese in the terms suggested. But I can give no \nguarantee that my recommendation will be accepted. \nThe basis upon which I can make a recommendation is as follows: \nEXH.035.035.0003_R\n4 \nWhilst it is difficult to look back and say what would in fact have happened, \nhad the relevant facts been known in 1986, it seems likely, in that event, you \nwould have continued as Principal. \nWhilst I find no fault with the Archdiocese in what took place in 1986, I am \nsatisfied that Searson's conduct, the true nature and extent of which is now \nknown, led to your resignation and the consequent difficulties flowing there \nfrom. \nIt is on that basis that I propose to recommend to the Archdiocese that a \npayment by way of subvention be made. \nI hay~ said to you previously that even if you had a legal claim arising in 1986, \nconstituted by the Archdiocese having breached your contract of employment \nand effectively bringing about a constructive but wrongful dismissal {which I \nhasten to emphasise is not the case) your entitlement to damages would at \nbest have been the value of the unexpired portion of your contract, less any \namounts which you would have earned from other employment during that \nperiod. \nIf you have any comments on the above please advise. \nYours sincerely, \nPeter O'Callaghan \nIndependent Commissioner \nEXH.035.035.0004_R",
+    "text_excerpt": "( \n( \nCommission into Sexual Abuse \nPeter O'Callaghan Q.C \nPrivate, Confidential and Without Prejudice \nMr G. Sleeman \nREDACTED \nFax No. REDACTED \nDear Graeme \nOwen Dixon Chambers West \n18/15 \n205 William Street \nMelbourne 3000 \n20 October 2003 \nTel: 9225 7979 \nFax: 9225 71 14 \ne-mail pjocallaghan@vicbar.com.au. \n,, \nI refer to your letter of 18 September, and advise as follows. When referring \nto the Archdiocese this includes all what might be called its agencies. \nIn paragraph 1 you state, \n\"I would like to know what formula or basis you used to arrive at the \nfigure suggested.\" \nI did not have any formula or basis for that figure. As appears below my \nrecommendation for an ex gratia payment by the Archdiocese is based upon \nsympathy for the position in which you have found yourself, consequent upon \nyour having resigned as principal of the Holy Family School, Doveton. \nYou say in paragraph 2, \n\"In making an offer as you have, are you indicating that the Church is \nor has accepted that it is morally and ethically bound to grant an ex \ngratia payment to me.\" \nIn stating what I may recommend, I make no offer, because I am not \nempowered to do so. For reasons which I set out hereunder I do not consider \nthat there was or is any legal or moral obligation on the Archdiocese to make \npayments to you. Any payment would be ex gratia (\"out of grace and not as \nof right\"). \nEXH.035.035.0001_R\n( \n( \n2 \nThe Archdiocese is unaware at this point of time at what I propose to \nI \nrecommend. As I explained to you in conference, disquiet was expressed at \nthe fact that I had made payments to you, and it was made quite clear to me \nthe Archdiocese did not accept any liability for those payments. \n& f: believe there will be surprise and concern at my recommendation. This is \n\\:'.) because the Archdiocese does not believe that it did anything legally or \nmorally wrong, and I must say that I cannot identify any conduct of the \nArchdiocese which was legally or morally wrong. \nThe fact is that you resigned, because you found the relationship with Fr \nSearson (\"Searson\") intolerable, and which you expressed in your letter of \nresignation as constituting irreconcilable differences between you and him. \nThe essential and overriding fact in considering your resignation is that, \ndespite the complaints which \nhad been made against Searson between May \n1985, and November 1985 raising strong suspicions, they did not constitute \nproof sufficient to warrant or enable the removal of Searson. Similarly the \nposition in 1986. \nFollowing your meeting with Arnett he spoke with Monsignor Connors, and \nconsequently Arnett told you that Searson would remain at Doveton for the \nindefinite future. This necessarily reflecte~ the inability of the Archdiocese to \nremove or dismiss Searson, despite yours and others' concerns. \nBecause you found the position intolerable you resigned. But what could the \nArchdiocese have done, in order to prevent you resigning apart from, as I \ngather was the case, advising you not to. In.so far as it could be implied, that \nyou would not resign if Searson were disciplined or removed, this was not \npossible because complaints were unsubstantiated. At the time, as I \nunderstand you, you wanted to have action taken to reform Searson. \nSpecifically, you have stated that you did not want him removed because, as \nyou say, at that time anyway, there was the belief that a person could be \nreformed. \nPrior to resigning in September 1986, you had agreed in discussions with \nMonsignor Connors and Peter Arnett that your complaints about Searson \ncould not be substantiated. Undoubtedly you and others had very strong \nsuspicions that Searson was acting improperly, but that is not proof. When \nconfronted with the allegations, Searson refuted them, and these refutations \ncould not be rebutted. \nFollowing your resignation, the inability to remove Searson continued. \nAB in or about 1987/88 was interviewed by the police, and because she was \nupset at the attitude of the policeman, she did not give as full an account of \nwhat had happen ~d. as she did to me some ten years later. The police \ndetermined to t~ke no action. \nEXH.035.035.0002_R\n( \n3 \nSimilarly when you were interviewed by the police, you told them what you \nknew, but that apparently was not sufficient for the police to take the matter \nfurther. \nThe prominent legal firm of Minter Ellison in 1993 analysed a litany of \ncomplaints, and finally concluded that there was no basis upon which Searson \ncould be disciplined let alone removed. \nIn May 1993, Monsignor Cudmore administered a formal canonical warning to \nSearson. \nThe salient fact is that notwithstanding his questionable conduct Searson \ncontinued as parish priest during the few years of Lalie McGrath's \nprincipalship, and up till 1997, during the principalship of Ray Adams who \nremains the principal. Put another way Season continued as parish priest at \nDoveton for more than ten years after your resignation. \nIn 1997 AB decided that she would give a detailed account of what had \nhappened in the confessional in 1985. This led to the hearing in which you \nparticipated. Having accepted AB's evidence, in my capacity as Independent \nCommissioner I recommended that Searson (who had been previously \nplaced on administrative leave) should not be restored to the ministry, and \nacting upon that recommendation the Archbishop met with Searson, who, \ninter alia, resigned, and his faculties were removed. (It is to be noted that the \nCongregation at the Vatican upheld Searson's appeal against the removal of \nhis faculties, but because he had resigned, he has not and will not be given \nany opportunity to act as a priest. ) \nAll the above poses the question, what was the wrong occasioned you in \n1986 by the Archdiocese. My answer must be none. \nIn subsequently applying for principalships you said in response to questions \nas to why you resigned that you did so for personal reasons. You state this \nwas pursuant to the advice of AD. / \nYou did not say that you resigned because you believed that Searson had \nengaged \nin sexual misconduct, or even that you had strong suspicions this \nwas so. Of course had you said this, the difficulty would have been that the \npersons to whom you were applying would have observed that Searson \ncontinued as the parish priest of Doveton. \nFor me to recommend that the Archdiocese make an ex gratia payment, it is \nnecessary for me to be satisfied that there was a legal or a moral wrong \nper;{ormed by the Archdiocese. I cannot really say that that is the position, but \nI am prepared to say that in all the circumstances, I consider that the \nunfortunate \nposition in which you find yourself in ought to attract an ex gratia \ngesture from the Archdiocese in the terms suggested. But I can give no \nguarantee that my recommendation will be accepted. \nThe basis upon which I can make a recommendation is as follows: \nEXH.035.035.0003_R\n4 \nWhilst it is difficult to look back and say what would in fact have happened, \nhad the relevant facts been known in 1986, it seems likely, in that event, you \nwould have continued as Principal. \nWhilst I find no fault with the Archdiocese in what took place in 1986, I am \nsatisfied that Searson's conduct, the true nature and extent of which is now \nknown, led to your resignation and the consequent difficulties flowing there \nfrom. \nIt is on that basis that I propose to recommend to the Archdiocese that a \npayment by way of subvention be made. \nI hay~ said to you previously that even if you had a legal claim arising in 1986, \nconstituted by the Archdiocese having breached your contract of employment \nand effectively bringing about a constructive but wrongful dismissal {which I \nhasten to emphasise is not the case) your entitlement to damages would at \nbest have been the value of the unexpired portion of your contract, less any \namounts which you would have earned from other employment during that \nperiod. \nIf you have any comments on the above please advise. \nYours sincerely, \nPeter O'Callaghan \nIndependent Commissioner \nEXH.035.035.0004_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "EXH.035.035.0001_R",
+        "EXH.035.035.0002_R",
+        "EXH.035.035.0003_R",
+        "EXH.035.035.0004_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "20 October 2003"
+      ],
+      "bates_or_control": [
+        "referring",
+        "reflecte",
+        "reformed",
+        "refuted",
+        "refutations"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "EXH.035.035.0001.riv",
+      "{'x-default': 'EXH.035.035.0001.riv'}",
+      "( ("
+    ]
+  },
+  "analysis_fingerprint": "57c8fe71e02eb1c1f4555389cf3250bf03ed58f78908593fba637758b3176902",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\80\\80683f2529c695f55709744d45c83792a98fc58f2febda7002d47d2f9b3ace5e.v001.json"
+}

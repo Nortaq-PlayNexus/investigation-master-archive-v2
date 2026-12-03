@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147382.1591346,
+  "sha256": "659432049210163e8f14db481a931ecbc8fa4d083959b12aa8fa47db781fc295",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0151.pdf",
+    "name": "CTJH.221.06008.0151.pdf",
+    "size": 59575,
+    "mtime": 1795422238.4714954,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0151.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0151.pdf",
+      "retrieved_at": "2026-12-01T17:49:42Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0151.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06008.0151",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0151.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0151.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 59575,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "4473e159bbad5c48bfb48539eaafb9e5",
+        "truncated": false
+      },
+      "Ÿî\u0015²'‘˙L¯q|7\u0002•ïï"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133203+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133203+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:03",
+      "xmp_modify_date": "2015-11-23T02:32:03",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:03",
+      "xmpmm_document_id": "uuid:5c84189a-3c26-42d3-bed8-3130247b722f",
+      "xmpmm_instance_id": "uuid:e0ee8841-5994-4e75-b30b-d4250c4cbe39",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1625,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 564.0,
+            "top": 738.96,
+            "width": 564.0,
+            "height": 738.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 564.0,
+            "top": 738.96,
+            "width": 564.0,
+            "height": 738.96
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1b383338e7baf9dbb6b809a55e5c4e8de97e2b518ae81e2cbc1ae775e72aa0a9",
+    "text_chars": 1625,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\65\\659432049210163e8f14db481a931ecbc8fa4d083959b12aa8fa47db781fc295.v001.txt",
+    "text": "CTJH.221.06008.0151\nRev. Msgr. H. Deakin, V.G., \nCatholic Diocesan Centre \nP.O. Box 146 \nEAST MELBOURNE Vic 3002 \nDear Monsignor Deakin, \n20th June 1989 \nRe:- PROPOSED EXTENDED LEAVE -\nALTERNATIVE CHEQUE SIGNATORY \nI am waiting with bated breath f~r the Archbishop's approval for me \nto take extended leave, commencing 12th July and finishing late in \nNovember. \nPresuming that he may have some delight in allowing me such a pro­\ntracted absence, I must find some way - regretfully - in which the \ncarefully managed finances of the parish may be handled by another \nperson. \nThe priest who will provide service here during my absence springs \nto mind as the most likely potential bearer of this awesome and \nglorious responsibility. \nFather Paul Duffy, S.J., immediate past Provincial of his renowned \nSociety, is the priest who has offered to bear the burden and wear \nthe mantle as interim Acting Parish Priest of Eltham during these \nbleak months. \nI would be most grateful, therefore, if you were to notify the \nmanager of the bank with which the parish deals, and the Manager \nof the Catholic Schools Provident Fund, and anyone else who may be \ninterested or involved, that Fr. Duffy's signature may replace \nmine during the time of my absence: and that with regard to all \nbank and Provident Fund accounts. \nIn particular, Mr. A. Spiers is manager of the National Australia \nBank, Arthur St, Eltham, 3095; and y9u will have a record some­\nwhere of the manager of the Schools Provident Fund. \nWith cordial greetings and best wishes and all that sort of thing, \n(Rev. Wilfred J. Baker, P.P.) \nHENRY STREET, EL THAM, 3095 ",
+    "text_excerpt": "CTJH.221.06008.0151\nRev. Msgr. H. Deakin, V.G., \nCatholic Diocesan Centre \nP.O. Box 146 \nEAST MELBOURNE Vic 3002 \nDear Monsignor Deakin, \n20th June 1989 \nRe:- PROPOSED EXTENDED LEAVE -\nALTERNATIVE CHEQUE SIGNATORY \nI am waiting with bated breath f~r the Archbishop's approval for me \nto take extended leave, commencing 12th July and finishing late in \nNovember. \nPresuming that he may have some delight in allowing me such a pro­\ntracted absence, I must find some way - regretfully - in which the \ncarefully managed finances of the parish may be handled by another \nperson. \nThe priest who will provide service here during my absence springs \nto mind as the most likely potential bearer of this awesome and \nglorious responsibility. \nFather Paul Duffy, S.J., immediate past Provincial of his renowned \nSociety, is the priest who has offered to bear the burden and wear \nthe mantle as interim Acting Parish Priest of Eltham during these \nbleak months. \nI would be most grateful, therefore, if you were to notify the \nmanager of the bank with which the parish deals, and the Manager \nof the Catholic Schools Provident Fund, and anyone else who may be \ninterested or involved, that Fr. Duffy's signature may replace \nmine during the time of my absence: and that with regard to all \nbank and Provident Fund accounts. \nIn particular, Mr. A. Spiers is manager of the National Australia \nBank, Arthur St, Eltham, 3095; and y9u will have a record some­\nwhere of the manager of the Schools Provident Fund. \nWith cordial greetings and best wishes and all that sort of thing, \n(Rev. Wilfred J. Baker, P.P.) \nHENRY STREET, EL THAM, 3095 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06008.0151"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06008.0151"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "record some"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<4473E159BBAD5C48BFB48539EAAFB9E5><98EE15B2278F1B4CAF717C370280EFEF>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06008.0151 Rev. Msgr. H. Deakin, V.G"
+    ]
+  },
+  "analysis_fingerprint": "cfcb6a681608d234620eb1f4574210417b90199964533b1599557fd5a48b4df2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\65\\659432049210163e8f14db481a931ecbc8fa4d083959b12aa8fa47db781fc295.v001.json"
+}

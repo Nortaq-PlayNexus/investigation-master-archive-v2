@@ -1,0 +1,149 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147118.7968023,
+  "sha256": "d0dbb018dc782f1975cfe362d28dda4ecc2188145581018a44da07649a607128",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0035.pdf",
+    "name": "CTJH.221.06005.0035.pdf",
+    "size": 21515,
+    "mtime": 1795422200.6651871,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0035.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0035.pdf",
+      "retrieved_at": "2026-12-01T17:45:18Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0035.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06005.0035",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0035.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0035.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 21515,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0004Ç\bç=B\u0007E»u‘Ó˛Ì—«",
+      "†â\u0013GóD&KŁ;J!þM<•"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:ab7b3593-51f1-4488-b2bc-d0f57fffda48",
+      "xmpmm_instance_id": "uuid:5f5361cf-2b64-4db2-9c3a-793518631d46",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 480,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 846.24,
+            "width": 592.32,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 846.24,
+            "width": 592.32,
+            "height": 846.24
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "00d02f6777c3fa78a8a6b91c2e49c4c24f14e50f7c4d93c546eccf936d7da376",
+    "text_chars": 480,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d0\\d0dbb018dc782f1975cfe362d28dda4ecc2188145581018a44da07649a607128.v001.txt",
+    "text": "CTJH.221.06005.0035\nArchdiocese of Melbourne \nIn causa: BAKER \nIn re: SACRAE ORDINATIONIS \nI, ............ ~~~ .. ~.l?.~~~.G~t\\her~ ......................... ............ . \nswear that I have told the truth, the whole truth, and nothing but the truth, \ninsofar as I know it, so help me God. \n(Date): .......... C/. ... . !)II.!} 11. :$~ ... .;/..()./~ ..... . \nSigned: .......... ~ ... If.~·············· \ndL ~ Before: . . . . . . . ......... ;y_ ..... ~ ..... . \nCase Instructor ",
+    "text_excerpt": "CTJH.221.06005.0035\nArchdiocese of Melbourne \nIn causa: BAKER \nIn re: SACRAE ORDINATIONIS \nI, ............ ~~~ .. ~.l?.~~~.G~t\\her~ ......................... ............ . \nswear that I have told the truth, the whole truth, and nothing but the truth, \ninsofar as I know it, so help me God. \n(Date): .......... C/. ... . !)II.!} 11. :$~ ... .;/..()./~ ..... . \nSigned: .......... ~ ... If.~·············· \ndL ~ Before: . . . . . . . ......... ;y_ ..... ~ ..... . \nCase Instructor "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06005.0035"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06005.0035"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<04C708E73D420745BB758FD31DCC84AB><81E21347F344264B953B4A21FE4D3C80>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06005.0035 Archdiocese of Melbourne"
+    ]
+  },
+  "analysis_fingerprint": "c40c909ec8e97c3f8504be2df315d138aab5d3055c70263500a8832ee850a942",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d0\\d0dbb018dc782f1975cfe362d28dda4ecc2188145581018a44da07649a607128.v001.json"
+}

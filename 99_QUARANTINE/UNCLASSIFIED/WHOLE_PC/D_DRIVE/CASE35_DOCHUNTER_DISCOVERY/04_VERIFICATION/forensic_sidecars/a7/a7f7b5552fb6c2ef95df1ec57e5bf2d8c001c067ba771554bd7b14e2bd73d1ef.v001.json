@@ -1,0 +1,221 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149333.9277403,
+  "sha256": "a7f7b5552fb6c2ef95df1ec57e5bf2d8c001c067ba771554bd7b14e2bd73d1ef",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0244_R.pdf",
+    "name": "CTJH.221.06045.0244_R.pdf",
+    "size": 2030393,
+    "mtime": 1795422737.331654,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0244_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0244_R.pdf",
+      "retrieved_at": "2026-12-01T18:22:13Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0244_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06045.0244_R",
+      "CTJH.221.06045.0245_R",
+      "CTJH.221.06045.0246_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0244_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0244_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2030393,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0001ë±§(æTú§Y‰Õ\u000eRg^",
+      "GVxŽGﬁêH‘Z)W5ø\u0003_"
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151202132802+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151202132843+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.06045.0244.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "2/12/2015",
+      "/iCourts.Stamper.Time": "1:29 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.06045.0244.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-02T02:28:02",
+      "xmp_modify_date": "2015-12-02T02:28:43",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-02T02:28:43",
+      "xmpmm_document_id": "uuid:8ce842f4-20e1-4248-bf69-05c398e9bbe1",
+      "xmpmm_instance_id": "uuid:09ea1dd4-de5f-4fb8-823b-4a62936c350f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1733,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1047,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1270,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "32b6855ec36e7f8b375e008a2a48f4364814e2a209cc2a62f91bafcf9275ee7a",
+    "text_chars": 4052,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a7\\a7f7b5552fb6c2ef95df1ec57e5bf2d8c001c067ba771554bd7b14e2bd73d1ef.v001.txt",
+    "text": "BTG \n• \n• \n. ·-...:... ~':,,.._-~----:~·':.!'.,· ~-~-: .. ~- - -· -· \nMgr G. Cudmore, \nst Patrick's cathedral, \nMelbourne. \nDear Gerry, \n- -:-.. --·-~------ ----\n24 February, 1994 \nFollowing i s an outline of the questions surrounding Fr \nDavid Daniel as best as I can recall them. I am sending this \nto you as a help to discussing this with the members of his \nfamily who are prepared to meet you. \nPrelude : \nThe, matter was J?r.esented to me by chance through a \nof lBTG _J when she asked me to \nher 25th wedding anniversary mass. The reason for \ncelebratin the mass was that REDACTED \ncomment \ncelebrate \nDavid not \n_BT_G ___ --1 \"let slip\" the reason \nsometimes we want to let \nI then took the matter up the following day because I was \nnot prepared to \"sit on\" information involving any form of \nsexual complaint or abuse by a priest. The picture became \nbigger and more extensive than I had first realised . \niBTG i gave me permission to speak with you as the \nVicar- General, after which I had a further discussion with \nher and followed this with a discussion with both ~G \nand her husband IH•Mfti ___ _. \nIBTG !indicated after this last meeting that she would be \nspeaking about the matter, i nforming \nthem that s e a spo en wi me and that the matter was now \ngoing to the cathedral for attention. -\nIBTG J and ~ both feel pleased that something is to be \ndone to nelp David. They also feel that ~ \nwil l be pleased to have the matter out i ~e \nresolution brought about which would firstly be a help to \n~and hopefully will bring about some \n~for REDACTED \nSacred Heart Mission st Kilda Inc. \n87 Grey Street, St Kilda West, 3182, Victoria, Australia. Telephone: (03) 5371166 Facsimile: (03) 525 3268 \nCTJH.221.06045.0244_R\n/ \nAN OUTLINE OF EVENTS \nat \nafter pursuing the matter did the \nsomething to him emerge. Needless \nto be anything serious. \nsimi ar story came t en \ne- ere. only \nof David doing \nwas not thought \nwhich she had tended to disregard, as did her husban \nAgain, as with ·-1 and her husband, neither parent ha \nquestioned 1ii9•74L in detail as they were not sure how \nserious the matter was, hoping that it was just something \nslight, that it would go away, etc. In short, they did not \nknow what to do . \n~en talked to \n- liJH•Mfll sail:idi::r:..nm \nheard from her son Ill' iiifllil• \nplace if David was o e \nll;Jii'11+1811ii'181 · · wanted to 111• 111.,.-then arranged to have lunch with David and \ntalk about all of these allegations and clear the matter. \nHe became angry and walked out of the restaurant, accusing \n~of making him out to be a homosexual. He \n~eft IM•Mtllt sitting in the restaurant. He then \nrangiBTG I al5out i-c, very angry and defensive. \nthis \nREDACTED \nREDACTED \nREDACTED \nabout '8-_ years ago, \nstories. \nCTJH.221.06045.0245_R\n• \nJ • \nSOME CONCERNS \nREDACTED \nwho refuses to listen to any \nof these stories nor does he want to discuss the matter. The \nchildren of I two boys aged 14 ldj•WJIH•* and 7 \no en spend time at David's presbytery~ \nover during the holidays. Given the experiences liii:lillli:lll \nREDACTED \nREDACTED \nlives with her husband and young \nfamily in a s are si ua ion with She knows \nnothing of the allegations. Again, are \nconcerned about the children. \nSUMMARY : \nIs seems that all this came to a head \nalthough obviously the incidents took \nshortly before this. \nREDACTED \ntf \nabout £ years ago, \nplace. in the period \nThe facts as they perceive them is that certainly something \ndid happen with the four children. They have no idea \nwhether anythi ng happened with other children, nor whether \nanything has happened in any way with anybody since that \ntime. REDACTED \nThe children involved are liJj•hll now aged 21 ( 12 at the time, \nthey estimate) , 'M'f'@'\" 2 2 ( 13 then) , --· · • 2 0 ( 11 then) \nand ';\"•ttJla•• 20 (then 11) . \nI trust that this helps you in your deliberations. ~IB_TG~~~~---' \n~will await a call from you .. •• to discuss \n~ext step in this process . ~happy to \nmeet with you, with one or more i1iiilliillllll \nYours sincerely, \nCTJH.221.06045.0246_R",
+    "text_excerpt": "BTG \n• \n• \n. ·-...:... ~':,,.._-~----:~·':.!'.,· ~-~-: .. ~- - -· -· \nMgr G. Cudmore, \nst Patrick's cathedral, \nMelbourne. \nDear Gerry, \n- -:-.. --·-~------ ----\n24 February, 1994 \nFollowing i s an outline of the questions surrounding Fr \nDavid Daniel as best as I can recall them. I am sending this \nto you as a help to discussing this with the members of his \nfamily who are prepared to meet you. \nPrelude : \nThe, matter was J?r.esented to me by chance through a \nof lBTG _J when she asked me to \nher 25th wedding anniversary mass. The reason for \ncelebratin the mass was that REDACTED \ncomment \ncelebrate \nDavid not \n_BT_G ___ --1 \"let slip\" the reason \nsometimes we want to let \nI then took the matter up the following day because I was \nnot prepared to \"sit on\" information involving any form of \nsexual complaint or abuse by a priest. The picture became \nbigger and more extensive than I had first realised . \niBTG i gave me permission to speak with you as the \nVicar- General, after which I had a further discussion with \nher and followed this with a discussion with both ~G \nand her husband IH•Mfti ___ _. \nIBTG !indicated after this last meeting that she would be \nspeaking about the matter, i nforming \nthem that s e a spo en wi me and that the matter was now \ngoing to the cathedral for attention. -\nIBTG J and ~ both feel pleased that something is to be \ndone to nelp David. They also feel that ~ \nwil l be pleased to have the matter out i ~e \nresolution brought about which would firstly be a help to \n~and hopefully will bring about some \n~for REDACTED \nSacred Heart Mission st Kilda Inc. \n87 Grey Street, St Kilda West, 3182, Victoria, Australia. Telephone: (03) 5371166 Facsimile: (03) 525 3268 \nCTJH.221.06045.0244_R\n/ \nAN OUTLINE OF EVENTS \nat \nafter pursuing the matter did the \nsomething to him emerge. Needless \nto be anything serious. \nsimi ar story came t en \ne- ere. only \nof David doing \nwas not thought \nwhich she had tended to disregard, as did her husban \nAgain, as with ·-1 and her husband, neither parent ha \nquestioned 1ii9•74L in detail as they were not sure how \nserious the matter was, hoping that it was just something \nslight, that it would go away, etc. In short, they did not \nknow what to do . \n~en talked to \n- liJH•Mfll sail:idi::r:..nm \nheard from her son Ill' iiifllil• \nplace if David was o e \nll;Jii'11+1811ii'181 · · wanted to 111• 111.,.-then arranged to have lunch with David and \ntalk about all of these allegations and clear the matter. \nHe became angry and walked out of the restaurant, accusing \n~of making him out to be a homosexual. He \n~eft IM•Mtllt sitting in the restaurant. He then \nrangiBTG I al5out i-c, very angry and defensive. \nthis \nREDACTED \nREDACTED \nREDACTED \nabout '8-_ years ago, \nstories. \nCTJH.221.06045.0245_R\n• \nJ • \nSOME CONCERNS \nREDACTED \nwho refuses to listen to any \nof these stories nor does he want to discuss the matter. The \nchildren of I two boys aged 14 ldj•WJIH•* and 7 \no en spend time at David's presbytery~ \nover during the holidays. Given the experiences liii:lillli:lll \nREDACTED \nREDACTED \nlives with her husband and young \nfamily in a s are si ua ion with She knows \nnothing of the allegations. Again, are \nconcerned about the children. \nSUMMARY : \nIs seems that all this came to a head \nalthough obviously the incidents took \nshortly before this. \nREDACTED \ntf \nabout £ years ago, \nplace. in the period \nThe facts as they perceive them is that certainly something \ndid happen with the four children. They have no idea \nwhether anythi ng happened with other children, nor whether \nanything has happened in any way with anybody since that \ntime. REDACTED \nThe children involved are liJj•hll now aged 21 ( 12 at the time, \nthey estimate) , 'M'f'@'\" 2 2 ( 13 then) , --· · • 2 0 ( 11 then) \nand ';\"•ttJla•• 20 (then 11) . \nI trust that this helps you in your deliberations. ~IB_TG~~~~---' \n~will await a call from you .. •• to discuss \n~ext step in this process . ~happy to \nmeet with you, with one or more i1iiilliillllll \nYours sincerely, \nCTJH.221.06045.0246_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06045.0244_R",
+        "CTJH.221.06045.0245_R",
+        "CTJH.221.06045.0246_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06045.0244_R",
+        "CTJH.221.06045.0245_R",
+        "CTJH.221.06045.0246_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refuses"
+      ],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "CTJH.221.06045.0244.riv",
+      "{'x-default': 'CTJH.221.06045.0244.riv'}",
+      "BTG •"
+    ]
+  },
+  "analysis_fingerprint": "2e1afe77e658106f289533c901bd56215abf65d58d2129e8ceb6aec506fe2d73",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a7\\a7f7b5552fb6c2ef95df1ec57e5bf2d8c001c067ba771554bd7b14e2bd73d1ef.v001.json"
+}

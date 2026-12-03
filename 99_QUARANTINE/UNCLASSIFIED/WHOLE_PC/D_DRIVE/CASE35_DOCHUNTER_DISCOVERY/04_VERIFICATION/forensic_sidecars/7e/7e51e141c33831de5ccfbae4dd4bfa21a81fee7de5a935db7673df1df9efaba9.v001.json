@@ -1,0 +1,207 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142587.1767666,
+  "sha256": "7e51e141c33831de5ccfbae4dd4bfa21a81fee7de5a935db7673df1df9efaba9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00055.0011_R.pdf",
+    "name": "CCI.0001.00055.0011_R.pdf",
+    "size": 2519775,
+    "mtime": 1795421391.6940792,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00055.0011_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00055.0011_R.pdf",
+      "retrieved_at": "2026-12-01T16:29:46Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00055.0011_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "CCI.0001.00055.0011_R",
+      "CCI.0001.00055.0012_R",
+      "CCI.0001.00055.0013_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2519775,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "€AÃ˝-`\u000bFŸwœáº¤˜ł",
+      {
+        "hex": "2cb0d3c4ad2b96498d49237c314214f4",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110161014+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151110161014+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:10 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:10:14",
+      "xmp_modify_date": "2015-11-10T05:10:14",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-10T05:10:14",
+      "xmpmm_document_id": "uuid:c74411e5-652d-4221-8bb5-66b8458bbc50",
+      "xmpmm_instance_id": "uuid:df17d6e2-6737-4729-a4ad-7d50f2e735a1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 9,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2774,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 639.0,
+            "top": 878.0,
+            "width": 652.0,
+            "height": 891.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 639.0,
+            "top": 878.0,
+            "width": 652.0,
+            "height": 891.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3246,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 661.0,
+            "top": 896.0,
+            "width": 674.0,
+            "height": 909.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 661.0,
+            "top": 896.0,
+            "width": 674.0,
+            "height": 909.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1861,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 872.0,
+            "width": 644.0,
+            "height": 885.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 872.0,
+            "width": 644.0,
+            "height": 885.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "bf489df647353e4440e3bdd62dddfe67d962af22e2ccba7fd3b76e06d0126f08",
+    "text_chars": 7883,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7e\\7e51e141c33831de5ccfbae4dd4bfa21a81fee7de5a935db7673df1df9efaba9.v001.txt",
+    "text": "PS.1428.001.0001\nPS.1428.001.0001\nIBTF \n.. . ... , ..... . \nM~ foJI name is IBTF I. I a~ 68 years.of age, separated and h~:we \n::· ~=::~ears. l. have one dBughter from this m~rrlB e BTA 1~T:but she is known to everyone ~slBTA I~ BTA aA een man·1cd \n.~ 1 . n1Ame ie now~ I was around 2.2 yef\\rS of age· when I had \nEJnd I had her at home--m-Malta with the a~siRtance of a midwife. \nv...r~ ·resided in Malta for . about 10 years ai;>d in, about 1956, !BfAland I \n· atcd to Australia with my parents. My husqand remained~. \n·ou1d have been around ·s years old when we moved to Australia. ¥..'e \n. straight into a _house in North Carlton when, we arrived_. _This was my \nhrothors house, 'l'he addre$S of thi.s house1 .. was; t North REDACTED \nC~rlt.on. \n-W:e liv£.1d at with. my brother, and, my parents, \nl;Jj•f+MI and - 1 • . 1 _ • My fo~nily ~t\\S .aiways been ?ought up \nREDACTED REDACTED \n·with a strict Catholic Fmth and were very involvtd m th~ Catholic Church. \n\\\\''hon we arrived in North Carlton we made contact· with our local parifl>h priest \nfr{Hn SL Bridgettes in Nicholso.n Streot1 Nor·t.h Fitzroy. IBTAh I attendod the \np1;inH~ry school that was attached to the church and the pans pd.est .. Father \nNr?;areno FASCIALE ~ would attend our home once a month ~ usually on the \nf\\ri;t Friday of each month - and offer Confession. alld· Holy Communion to my \np~rents who were ill an~ could not at.tend mass e~ch Sunday wi~ the rei;t of \nthe family. \nI \nI \nM7 mother passed away in November 1959 and rny father was still too ill t.o \nat.tcmd Church with us so Father FASCIALE kept (:()ming nroun.d to th() house \nc~r.h month to offer him Confession and Holy Comm.union. \nI r.:.:c:all in early 1960 I wcis ·working for John FOSrER and Sons in Nicholson \nS~rcet., North Fitz.roy. It wa8 tight next to St. Bridgettes and was t.e:x:tHe mill. \nI ~va:;; a weaver there _for about 13 years. I recall this day getting a phone c~H \nfr(it'n IBTA \n1 \nI who was absolutely hystel'ical and crying and screaming on the \npJ:ione. could not make heads n_or tai.l what sh~ was saying and I thought \ntlpt my father rnust have passed away or something. All she kept saying to \nm'.e was 'please mummy come home, come home, . . She did not tell me what \nw~s wrong over the phone and I. immediately wenL and spoke to my boss · Mt \n8~~.RRAT.L - and I left work 'for th.(:! day to go home. and see ~hat wa$ wrong. \n. . \n\\\\1hon l got. home I went inside and saw IB~A Ii~ the loungeroom, she was \nsc~·cmn1ng and crying and I had to go ·tip to · ~r and· grab hold of her for some \ntim.e and console her. She was .just ;SObqing an.cl was. out of ·control. I had \nIl~V(:H\" Seen her like thi0 before and this type of bchaviOUt' Wa8 -Ye'(y ()l)t Ol \n~1-)arncter for her . \n. ~. \nCCI.0001.00055.0011_R\nPS.1428.001.0001\nPS.1428.001.0001\n~IB_TF ______ lcontinuad. \nAtkr a while I managed to be aMe to speak to her a~1d she told me tl~at 'FathP.r \nF~~lALE did something dirty to me nnunmy'. I dpn't recall \":hat tun& ~f day \nthis ·was - I do not know wheth~rlBTA\n1 \nI had been tr} school tlns day or J.f she \nhad· stayed homCJ for ~ome reason but do know that this was not the 'nonn<tr \n~diodulcd day for Father FASCIALE's visit to out h.ou$e - it was not the first \n:Fti.d;:\\y of tho month. I used to set \\lp a small t~ble for him when h? came \nwith a couple of candlel'J Qn it, th& crucH'i'ltt some wat.er and other little bits and \npi~c~~ that he needed and I know t.het l d.id not have this set for hf.m this d~y. \n1 did not know he was going to be attonding at our home. \nl : \nOnce she calmed dow1~ I ~sked her what did he do :and she told me that af\\-Or \nspb~king to my father he told hitn to go out of the x>oom so he could talk to h~I\" \nal~m.e. My father did this andlBTA lwas alone int.he lotmgel'C>Om with Father \nF A,SCI ALB. She said that he was sitting on the coµ ch and pulled her towards \nhi~n. She sai.d he was asking her about her 'period~· and if she had them yet. \nBTA was only young and didn•t know at this tim~ what hor •periods' wore. \n, '1~<} s: ... id to him 'no' and that she didn't know what 'they were and he lifted her \ndr~ss up and moved his hand to her •mut..chu' - 'mutchu' is the name for vagina \nw+ µse in our family - and stuck his finger up intO her 'mutchu\n1 \nthrough her \nury<l~J·pnnts and was 'poking' her and saying 'this is ·where your blood will come \nfr<t1~1'. From all thatlBT~ I told me, Father FASCtALE did. actually in~1·t his \nfu\\gcr into her vagina t ough her underpants - so her underpant.s wore over \nth~ top of his finger a~ he inserted it. \nAl;l J,ht:? time ahe was telling me this she was cryi~g so hard and r cried with \nhtjr ~ I could not beHove or undorstand what she was telling me. I juat know \nthj1t I was atlgry and had to go down to tho ch1,1rch. straight away and find out \n·what. was going on. I know my fathor was in th~ next room while this was \nh<'ippening and had no idea of what was going on . . . \nA(tor calntlng IBTA I down I went to St. Bridget.tes to see ths Superior Pr-ioi:.t \nth~·.te - Father LITTLE - and I told him what l~Tt) had told me about Father \nF ASClALE. His reaction. was one of shock an sked hi~ permission to talk \nto, PA..SCIALE mys0lf and he gave rne this permission. The same ni&ht I lent \ndqwn to the church to see Father FASCIALE ;rnd I toJd him what BTA had \ntnid n1e ~d he was quite agitated then he said trrfi sorry . it's true • afwr all \ntl~cse things happen • I am a man made of flesh E\\n4 blood and have feelings'. \nI t:nnld. have killed him I was so ang1y and said 'you are meant to be ~ man of \ng~d and I respee:ted you and i.£ you feel this way then you should get out of the \nd~u~·ch and ~l;}t mm:ried so you leave us and our ohilpren alone'. \nI \nAft.t.~X' this I went home and later that evening Fatho.r LITTLE came around and \nvi[~nally told me to keep quiot and not to say anyt;hing to anybody a~out this \nm~i#.eJ'. I was not satisfied wit.h this reaction ar advice at all so I dccidod \nm}·sdf to take the matter further. \nCCI.0001.00055.0012_R\nPS.1428.001.0001\nPS.1428.001.0001\nIBTF I ~. -------~continued. P~GE a. \nA fOl1ple of days later it was a Sunday and IBTA I $ri4 I attended m~as as usual. \nI remembct when we were leavinglBTA I saying to: me •Father FASCIALE is \ncoz'.n; ng - lets go', She was shaking and was very ;frightened. I looked over \nan!i fiaw him and he indicated to me to stay - I did. i Whon everyone had gone \nho 1 cinme up to m.e and handed me a cardboard bo.'X. ll'\\Bide the box wa~ 'ti \nst~tuc of 'Our Lady' and h~ asked me to take this home and pray for peace \nL'-~~wc·cn us. I took it but ended up giving it away because I could not even \nsl<ind to }f)ok at it. · \nI ..yont to see Monseigy1our MORAN in at St. Patric)ts in town and spoke with \nhiq1 about the tntitter involving Father FASCAILE !tnd IB~A hi· He told me as \nFath(!t r.ITTLE did .. to tty and forget it and get on Wit t ings because it is \nhRd ·ror the church and bad for the priests. I was hi shock that this soomcd to \nbe '.a)I of their attitudes. I feel they took advanta.g~ of my faith and used this \nto ;keep me quiet - because I was Catholic we CO\\lld' not speak out and had to \nob6y o\\lr Superiors or I thought something bad might happen to us · and also \not1t (if l'cspcct for the Monseigneur. \nThis is whei-e the matt.el· was left wltil now. \nI \nSt-~t.eni~nt taken and signature witnessed \nby _111e this 28th day of May, 1994, flt Knox \nPo}icl~· Station at 5.40 pm. \nB. '.THOMPSON. \nSenior Conlit~blo 25529. \nIBTF \n1 h.cr,;by acknowledge that this st.atement is ttue &nq correct and make it. in the \nhc\\fr1f that any person makfrlg a false statement in the circumstances is liHble \n~ to ~l~e pc~nalties of perjury. \nIBTF \nAc~r'lowledgement taken and sign~h1re witnessed \nby .me this 28t.h day of May, 1994, at Knox. \nPo}ice Station at 5A5 pm. \nlt ~'HOMPSON. \nSc~ior Constable 25529. \nCCI.0001.00055.0013_R",
+    "text_excerpt": "PS.1428.001.0001\nPS.1428.001.0001\nIBTF \n.. . ... , ..... . \nM~ foJI name is IBTF I. I a~ 68 years.of age, separated and h~:we \n::· ~=::~ears. l. have one dBughter from this m~rrlB e BTA 1~T:but she is known to everyone ~slBTA I~ BTA aA een man·1cd \n.~ 1 . n1Ame ie now~ I was around 2.2 yef\\rS of age· when I had \nEJnd I had her at home--m-Malta with the a~siRtance of a midwife. \nv...r~ ·resided in Malta for . about 10 years ai;>d in, about 1956, !BfAland I \n· atcd to Australia with my parents. My husqand remained~. \n·ou1d have been around ·s years old when we moved to Australia. ¥..'e \n. straight into a _house in North Carlton when, we arrived_. _This was my \nhrothors house, 'l'he addre$S of thi.s house1 .. was; t North REDACTED \nC~rlt.on. \n-W:e liv£.1d at with. my brother, and, my parents, \nl;Jj•f+MI and - 1 • . 1 _ • My fo~nily ~t\\S .aiways been ?ought up \nREDACTED REDACTED \n·with a strict Catholic Fmth and were very involvtd m th~ Catholic Church. \n\\\\''hon we arrived in North Carlton we made contact· with our local parifl>h priest \nfr{Hn SL Bridgettes in Nicholso.n Streot1 Nor·t.h Fitzroy. IBTAh I attendod the \np1;inH~ry school that was attached to the church and the pans pd.est .. Father \nNr?;areno FASCIALE ~ would attend our home once a month ~ usually on the \nf\\ri;t Friday of each month - and offer Confession. alld· Holy Communion to my \np~rents who were ill an~ could not at.tend mass e~ch Sunday wi~ the rei;t of \nthe family. \nI \nI \nM7 mother passed away in November 1959 and rny father was still too ill t.o \nat.tcmd Church with us so Father FASCIALE kept (:()ming nroun.d to th() house \nc~r.h month to offer him Confession and Holy Comm.union. \nI r.:.:c:all in early 1960 I wcis ·working for John FOSrER and Sons in Nicholson \nS~rcet., North Fitz.roy. It wa8 tight next to St. Bridgettes and was t.e:x:tHe mill. \nI ~va:;; a weaver there _for about 13 years. I recall this day getting a phone c~H \nfr(it'n IBTA \n1 \nI who was absolutely hystel'ical and crying and screaming on the \npJ:ione. could not make heads n_or tai.l what sh~ was saying and I thought \ntlpt my father rnust have passed away or something. All she kept saying to \nm'.e was 'please mummy come home, come home, . . She did not tell me what \nw~s wrong over the phone and I. immediately wenL and spoke to my boss · Mt \n8~~.RRAT.L - and I left work 'for th.(:! day to go home. and see ~hat wa$ wrong. \n. . \n\\\\1hon l got. home I went inside and saw IB~A Ii~ the loungeroom, she was \nsc~·cmn1ng and crying and I had to go ·tip to · ~r and· grab hold of her for some \ntim.e and console her. She was .just ;SObqing an.cl was. out of ·control. I had \nIl~V(:H\" Seen her like thi0 before and this type of bchaviOUt' Wa8 -Ye'(y ()l)t Ol \n~1-)arncter for her . \n. ~. \nCCI.0001.00055.0011_R\nPS.1428.001.0001\nPS.1428.001.0001\n~IB_TF ______ lcontinuad. \nAtkr a while I managed to be aMe to speak to her a~1d she told me tl~at 'FathP.r \nF~~lALE did something dirty to me nnunmy'. I dpn't recall \":hat tun& ~f day \nthis ·was - I do not know wheth~rlBTA\n1 \nI had been tr} school tlns day or J.f she \nhad· stayed homCJ for ~ome reason but do know that this was not the 'nonn<tr \n~diodulcd day for Father FASCIALE's visit to out h.ou$e - it was not the first \n:Fti.d;:\\y of tho month. I used to set \\lp a small t~ble for him when h? came \nwith a couple of candlel'J Qn it, th& crucH'i'ltt some wat.er and other little bits and \npi~c~~ that he needed and I know t.het l d.id not have this set for hf.m this d~y. \n1 did not know he was going to be attonding at our home. \nl : \nOnce she calmed dow1~ I ~sked her what did he do :and she told me that af\\-Or \nspb~king to my father he told hitn to go out of the x>oom so he could talk to h~I\" \nal~m.e. My father did this andlBTA lwas alone int.he lotmgel'C>Om with Father \nF A,SCI ALB. She said that he was sitting on the coµ ch and pulled her towards \nhi~n. She sai.d he was asking her about her 'period~· and if she had them yet. \nBTA was only young and didn•t know at this tim~ what hor •periods' wore. \n, '1~<} s: ... id to him 'no' and that she didn't know what 'they were and he lifted her \ndr~ss up and moved his hand to her •mut..chu' - 'mutchu' is the name for vagina \nw+ µse in our family - and stuck his finger up intO her 'mutchu\n1 \nthrough her \nury<l~J·pnnts and was 'poking' her and saying 'this is ·where your blood will come \nfr<t1~1'. From all thatlBT~ I told me, Father FASCtALE did. actually in~1·t his \nfu\\gcr into her vagina t ough her underpants - so her underpant.s wore over \nth~ top of his finger a~ he inserted it. \nAl;l J,ht:? time ahe was telling me this she was cryi~g so hard and r cried with \nhtjr ~ I could not beHove or undorstand what she was telling me. I juat know \nthj1t I was atlgry and had to go down to tho ch1,1rch. straight away and find out \n·what. was going on. I know my fathor was in th~ next room while this was \nh<'ippening and had no idea of what was going on . . . \nA(tor calntlng IBTA I down I went to St. Bridget.tes to see ths Superior Pr-ioi:.t \nth~·.te - Father LITTLE - and I told him what l~Tt) had told me about Father \nF ASClALE. His reaction. was one of shock an sked hi~ permission to talk \nto, PA..SCIALE mys0lf and he gave rne this permission. The same ni&ht I lent \ndqwn to the church to see Father FASCIALE ;rnd I toJd him what BTA had \ntnid n1e ~d he was quite agitated then he said trrfi sorry . it's true • afwr all \ntl~cse things happen • I am a man made of flesh E\\n4 blood and have feelings'. \nI t:nnld. have killed him I was so ang1y and said 'you are meant to be ~ man of \ng~d and I respee:ted you and i.£ you feel this way then you should get out of the \nd~u~·ch and ~l;}t mm:ried so you leave us and our ohilpren alone'. \nI \nAft.t.~X' this I went home and later that evening Fatho.r LITTLE came around and \nvi[~nally told me to keep quiot and not to say anyt;hing to anybody a~out this \nm~i#.eJ'. I was not satisfied wit.h this reaction ar advice at all so I dccidod \nm}·sdf to take the matter further. \nCCI.0001.00055.0012_R\nPS.1428.001.0001\nPS.1428.001.0001\nIBTF I ~. -------~continued. P~GE a. \nA fOl1ple of days later it was a Sunday and IBTA I $ri4 I attended m~as as usual. \nI remembct when we were leavinglBTA I saying to: me •Father FASCIALE is \ncoz'.n; ng - lets go', She was shaking and was very ;frightened. I looked over \nan!i fiaw him and he indicated to me to stay - I did. i Whon everyone had gone \nho 1 cinme up to m.e and handed me a cardboard bo.'X. ll'\\Bide the box wa~ 'ti \nst~tuc of 'Our Lady' and h~ asked me to take this home and pray for peace \nL'-~~wc·cn us. I took it but ended up giving it away because I could not even \nsl<ind to }f)ok at it. · \nI ..yont to see Monseigy1our MORAN in at St. Patric)ts in town and spoke with \nhiq1 about the tntitter involving Father FASCAILE !tnd IB~A hi· He told me as \nFath(!t r.ITTLE did .. to tty and forget it and get on Wit t ings because it is \nhRd ·ror the church and bad for the priests. I was hi shock that this soomcd to \nbe '.a)I of their attitudes. I feel they took advanta.g~ of my faith and used this \nto ;keep me quiet - because I was Catholic we CO\\lld' not speak out and had to \nob6y o\\lr Superiors or I thought something bad might happen to us · and also \not1t (if l'cspcct for the Monseigneur. \nThis is whei-e the matt.el· was left wltil now. \nI \nSt-~t.eni~nt taken and signature witnessed \nby _111e this 28th day of May, 1994, flt Knox \nPo}icl~· Station at 5.40 pm. \nB. '.THOMPSON. \nSenior Conlit~blo 25529. \nIBTF \n1 h.cr,;by acknowledge that this st.atement is ttue &nq correct and make it. in the \nhc\\fr1f that any person makfrlg a false statement in the circumstances is liHble \n~ to ~l~e pc~nalties of perjury. \nIBTF \nAc~r'lowledgement taken and sign~h1re witnessed \nby .me this 28t.h day of May, 1994, at Knox. \nPo}ice Station at 5A5 pm. \nlt ~'HOMPSON. \nSc~ior Constable 25529. \nCCI.0001.00055.0013_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "CCI.0001.00055.0011_R",
+        "CCI.0001.00055.0012_R",
+        "CCI.0001.00055.0013_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "PS.1428.001.0001",
+        "IBTF"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "PS.1428.001.0001 PS.1428.001.0001"
+    ]
+  },
+  "analysis_fingerprint": "4dc8e92f1bdc83198a85d15c6c959869f4413965067cdf9d64491e710bf6119d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7e\\7e51e141c33831de5ccfbae4dd4bfa21a81fee7de5a935db7673df1df9efaba9.v001.json"
+}

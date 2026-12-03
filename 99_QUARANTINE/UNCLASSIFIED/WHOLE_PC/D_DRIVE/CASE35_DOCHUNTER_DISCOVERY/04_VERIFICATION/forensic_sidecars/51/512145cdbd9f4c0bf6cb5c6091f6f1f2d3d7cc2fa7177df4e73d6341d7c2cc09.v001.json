@@ -1,0 +1,161 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157991.2713423,
+  "sha256": "512145cdbd9f4c0bf6cb5c6091f6f1f2d3d7cc2fa7177df4e73d6341d7c2cc09",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0120_R.pdf",
+    "name": "CTJH.222.01010.0120_R.pdf",
+    "size": 2298028,
+    "mtime": 1795424355.208407,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0120_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0120_R.pdf",
+      "retrieved_at": "2026-12-01T20:46:31Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0120_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0120_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0120_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0120_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2298028,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0010\u0004<jwwÐC¶Í\u0002[˘Ë@\u0003",
+      {
+        "hex": "c97fb5eae7722c449f5445ce66cb8ae2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184356+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184356+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:56",
+      "xmp_modify_date": "2015-11-11T07:43:56",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:56",
+      "xmpmm_document_id": "uuid:87ce9ab0-1200-45ec-868d-8be758c53faa",
+      "xmpmm_instance_id": "uuid:cc1d9dc2-1861-486b-8a1e-cd7e7803efee",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1107,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0a07fcebe5efcd13d394cc6a93a4250db917e30e7fb5f455e1834a297ddce776",
+    "text_chars": 1107,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\512145cdbd9f4c0bf6cb5c6091f6f1f2d3d7cc2fa7177df4e73d6341d7c2cc09.v001.txt",
+    "text": "St. Patrick's Cathedral. \nMelbourne Vic., 3002 \n24th \nMr Simon Stack \nREDACTED \nBRIGHTON VIC 3186 \nDear Mr. Stack, \nThe scatter gun approach of your letter \nwhich reached my office on 22nd November, 1989, gives \nsome indication of the depth of reaction which you have \nfelt following the publication in the newsletter of 5th \nNovember, 1989, of Holy Family Parish, Doveton, of the \narticle \"Parents Role in Catholic Education\", by John F. \nKippley. \nI thank you for referring the matter to me, \nunderstand somewhat the depths of your feelings, and will \nreserve my final judgement till later. \nAt ~his stage I believe that you have \nsufficiently conveyed your mind on the matter to dispense \nfor the present with the interview for which you ask. \nYou will appreciate that fires continually are ignited in \nmany areas of my responsibility and I must entrust to \nothers who enjoy my delegated authority the personal \nassociation with parties which see themselves as offended \nseek. \nWith cordial greetings and best wishes, I \nremain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nCTJH.222.01010.0120_R",
+    "text_excerpt": "St. Patrick's Cathedral. \nMelbourne Vic., 3002 \n24th \nMr Simon Stack \nREDACTED \nBRIGHTON VIC 3186 \nDear Mr. Stack, \nThe scatter gun approach of your letter \nwhich reached my office on 22nd November, 1989, gives \nsome indication of the depth of reaction which you have \nfelt following the publication in the newsletter of 5th \nNovember, 1989, of Holy Family Parish, Doveton, of the \narticle \"Parents Role in Catholic Education\", by John F. \nKippley. \nI thank you for referring the matter to me, \nunderstand somewhat the depths of your feelings, and will \nreserve my final judgement till later. \nAt ~his stage I believe that you have \nsufficiently conveyed your mind on the matter to dispense \nfor the present with the interview for which you ask. \nYou will appreciate that fires continually are ignited in \nmany areas of my responsibility and I must entrust to \nothers who enjoy my delegated authority the personal \nassociation with parties which see themselves as offended \nseek. \nWith cordial greetings and best wishes, I \nremain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nCTJH.222.01010.0120_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0120_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01010.0120_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referring"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "St. Patrick's Cathedral. Melbourne Vic., 3002"
+    ]
+  },
+  "analysis_fingerprint": "a3e8e05984dfb2246e9f3160d049e7f955e2e144043c565ee835ec01cc16c358",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\512145cdbd9f4c0bf6cb5c6091f6f1f2d3d7cc2fa7177df4e73d6341d7c2cc09.v001.json"
+}

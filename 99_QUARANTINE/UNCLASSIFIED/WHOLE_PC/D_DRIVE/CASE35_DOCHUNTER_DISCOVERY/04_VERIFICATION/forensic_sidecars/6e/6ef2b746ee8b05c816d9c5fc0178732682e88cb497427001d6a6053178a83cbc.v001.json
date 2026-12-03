@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156179.8682399,
+  "sha256": "6ef2b746ee8b05c816d9c5fc0178732682e88cb497427001d6a6053178a83cbc",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14001.0130.pdf",
+    "name": "CTJH.221.14001.0130.pdf",
+    "size": 129184,
+    "mtime": 1795423803.4037664,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14001.0130.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14001.0130.pdf",
+      "retrieved_at": "2026-12-01T20:16:19Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14001.0130.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221 .14001 .0130",
+      "CTJH.221.14001.0130",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14001.0130.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14001.0130.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 129184,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "349d7f305905b940a7fc38abd2e4170f",
+        "truncated": false
+      },
+      "\u0004nð€»°9I¥6‰…ł‰\u0001À"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120161038+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120161038+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T05:10:38",
+      "xmp_modify_date": "2015-11-20T05:10:38",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T05:10:38",
+      "xmpmm_document_id": "uuid:64f49c2c-15b9-4fc7-b79e-0dc15e9598ab",
+      "xmpmm_instance_id": "uuid:c61022c9-74f5-41da-88db-76c3d070d326",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1301,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.56,
+            "top": 844.8,
+            "width": 598.56,
+            "height": 844.8
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 1.44,
+            "right": 597.12,
+            "top": 843.84,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "25995a4c28d99b8acd7b329e2c9ed5d74d66f00c69b2f2c4c6b3c31a9eadacea",
+    "text_chars": 1301,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6e\\6ef2b746ee8b05c816d9c5fc0178732682e88cb497427001d6a6053178a83cbc.v001.txt",
+    "text": "t . • \n·e \nCTJH.221 .14001 .0130 \n23rd Septembre, 1992. \nReverend Richard G Lennon \nArchdiocese of Boston \n2121 Commonwealth Avenue \nBRIGHTON MASSACHUSETrS 02135-3193 USA \nDear Father Lennon, \nOn behalf of Archbishop Little, who is at \npresent absent from the Archdiocese, I write to \nacknowledge receipt of your letter, dated 14th September, \n1992, concerning Father Barry Robinson, a priest of the \nArchdiocese of Melbourne. \nIn response to the questions contained in \nyour letter / I am pleased to advise you that Father \nRobinson does have permission to reside in the \nArchdiocese of Boston for a period of two years. This \ntwo year period is to be regarded as study leave. \nThe Archbishop of Melbourne has no \ninformation concerning behaviour by Father Robinson that \nmight incur serious criminal. penalty or serious civil \ndamages. \nFather Robinson is a priest in good \nstanding in the Archdiocese of Melbourne. It is expected \nhe will return to Melbourne at the end of two years \nwhen he will take up an appointment in the Archdiocese. \nI trust \nsatisfactory to your \nRobinson's suitability \nArchdiocese of Boston. \nthis information will be \npurposes in considering Father \nfor priestly ministry in the \nWith every best wish, \nYours sincerely in Chri st, \nBISHOP J .P. O'CONNELL \nADMINISTRATOR ",
+    "text_excerpt": "t . • \n·e \nCTJH.221 .14001 .0130 \n23rd Septembre, 1992. \nReverend Richard G Lennon \nArchdiocese of Boston \n2121 Commonwealth Avenue \nBRIGHTON MASSACHUSETrS 02135-3193 USA \nDear Father Lennon, \nOn behalf of Archbishop Little, who is at \npresent absent from the Archdiocese, I write to \nacknowledge receipt of your letter, dated 14th September, \n1992, concerning Father Barry Robinson, a priest of the \nArchdiocese of Melbourne. \nIn response to the questions contained in \nyour letter / I am pleased to advise you that Father \nRobinson does have permission to reside in the \nArchdiocese of Boston for a period of two years. This \ntwo year period is to be regarded as study leave. \nThe Archbishop of Melbourne has no \ninformation concerning behaviour by Father Robinson that \nmight incur serious criminal. penalty or serious civil \ndamages. \nFather Robinson is a priest in good \nstanding in the Archdiocese of Melbourne. It is expected \nhe will return to Melbourne at the end of two years \nwhen he will take up an appointment in the Archdiocese. \nI trust \nsatisfactory to your \nRobinson's suitability \nArchdiocese of Boston. \nthis information will be \npurposes in considering Father \nfor priestly ministry in the \nWith every best wish, \nYours sincerely in Chri st, \nBISHOP J .P. O'CONNELL \nADMINISTRATOR "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221 .14001 .0130"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221 .14001 .0130"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<349D7F305905B940A7FC38ABD2E4170F><046EF0A0BBB03949A5368B839B8B01C0>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "t . • ·e"
+    ]
+  },
+  "analysis_fingerprint": "83070e61cd543a389e5c72908f8290c207646bb5acb4bfa60beeb71e2000be58",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6e\\6ef2b746ee8b05c816d9c5fc0178732682e88cb497427001d6a6053178a83cbc.v001.json"
+}

@@ -1,0 +1,193 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154052.389329,
+  "sha256": "a89f33645035340088b281c5d3aff7b5913c904fd1b38bf1f0b5b0eced3c3fc4",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0023.pdf",
+    "name": "CTJH.221.06060.0023.pdf",
+    "size": 136941,
+    "mtime": 1795423579.391392,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0023.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0023.pdf",
+      "retrieved_at": "2026-12-01T19:40:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0023.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0023",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0023.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0023.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 136941,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "€Ú—Á\\X\u0001[ł[0C–ÈkN",
+      "\u000fïC˝\u0007çóC¿&˛csm\u000fÄ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004357+10'00'",
+      "/ModDate": "D:20151002123456+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_NumBegin": "0023",
+      "/csft_bates_NumEnd": "0025",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T14:43:57",
+      "xmp_modify_date": "2015-10-02T02:34:56",
+      "xmp_metadata_date": "2015-10-02T02:34:56",
+      "xmpmm_document_id": "uuid:47bf3f07-c8eb-4f20-94ac-484bf0692187",
+      "xmpmm_instance_id": "uuid:dc87afe9-74c4-4a1a-85d3-9192136477c6",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1359,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1774,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1203,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e920d3286bbc4a3b34e6ea080aaf7359b8718b295ecba6fefe6499d9fd34bce4",
+    "text_chars": 4338,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a8\\a89f33645035340088b281c5d3aff7b5913c904fd1b38bf1f0b5b0eced3c3fc4.v001.txt",
+    "text": "MINUTES OF THE MEETING OF THE \nARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD AT THE DIOCESAN CENTRE ON \nWEDNESDAY, 5TH NOVEMBER, 1986 AT 2.00 P.M. \nPRESENT: Most Rev. T.F. Little, D.D. , K.B.E. \nMost Rev. E.G. Perkins, V.G. , P.P. \nMost Rev. J.P.O'Connell,D.D.,V.G. ,P.P. \nRev. Mgr. P.J. Connors, D.C.L. , V.G. \nRev. Mgr. J.W. Murray, E. V., P.P. \nRev. M. Fitzpatrick \nRev. J. McMahon \nRev. J. Mullally, P.P. \nRev. H. Deakin, P.P. \nRev. P. Dalton \nRev. J. Grech \nAPOLOGY: Rev. B. Attard \nMinutes of the meeting held on the 1st October were \nread and confirmed after it was noted that the Parish \nof Altona will become vacant upon the presentation of a \nletter of resignation from Father B. Torr, P.P. \n1. REV. GRANT O'NEILL \nThe Vicar General tabled a letter addressed to \nthe members of the Archbishop's Personnel \nAdvisory Board which was immediately studied by \nthem. \n2. PARISH OF MELTON SOUTH \nThe members recommended that Father F. Bellett \nbe appointed Parish Priest of Melton South. \nThis appointment is to take effect as soon as \nFather Bellett makes contact with the Vicar \nGeneral or returns to his Parish after his \npresent vacation. \n3. ARCHBISHOP'S SECRETARY \nThe members discussed the \nArchbishop's Secretary. \nsuggestions were made for \nArchbishop. \nwork profile for the \nA number of \nconsideration by the \nEDA.0020.0001.0101CTJH.221.06060.0023\n\n(2) \n4. PARISH OF DOVE TON \nFather Peter Searson has written to inform the \nArchbishop that he seeks a transfer from the \nParish of Doveton to another suitable Parish. \nHe is to be advised that it is noted that he \nconsiders that he ought to leave his present \nappointment for the sake of the Parish. \nMeanwhile he is to be informed that no suitable \nParish is available. \n5. PARISH OF WANTIRNA. \nThe Archbishop has written to Father Van \nSuylen, P.P. seeking from him a letter of \nresignation from his present appointment as \nParish Priest of Wantirna. The members gave \nattention to the possibility that Father Van \nSuylen will enter into a contract with his Lay \nPastoral Associates within the near future. \nIt will be important for Father Van Suylen to \nreceive a letter from the Schools Provident \nFund withdrawing their offer. \n6. Y.C.W. CHAPLAIN \nThe members were presented with a letter from \nMr. Tony Lai, full-time worker with the Y.C.W. \nmovement, in which he asks for a \nre-consideration of the decision not to make \navailable a full-time chaplain when Father \nDenis Sheehan completes his present \nappointment. The members decided to follow \nthrough the action as outlined in the minutes \nof the October meeting. Meanwhile, Father J. \nRuys is to be contacted by the Archbishop. \n7. REV. LEO COSHAN, S.V.D. \nFather Leo Coshan, a Divine Word Father, \npresently appointed to a Parish in Scotland, \nhas written to Fr. Kevin Ryan concerning \ninformation as to the possibility of his being \nincardinated into the Archdiocese of Melbourne \nwhere he has a number of relatives. He is to \nbe advised by the Vicar General that no \nconsideration can be given to his enquiry until \nhe receives a recommendation from his own \nsuperiors. \nEDA.0020.0001.0102CTJH.221.06060.0024\n\n(3) \n8. REV. M. MIFSUD \nFather Michael Mifsud has written to the \nArchbishop seeking leave of absence from the \nArchbishop during 1987. Archbishop Little will \ndiscuss with Father Mifsud the advisability of \nsuch a procedure. \n9. HOSPITAL CHAPLAINS \nMonsignor Connors and Father Michael \nFitzpatrick gave a report on their discussions \nwith the Very Rev. K. Mogg, Episcopal Vicar for \nSocial Welfare. \nThe members recommendated that Father Anthony \nShallue should be left in his present \nappointment for another 12 months. \nFather Norman Healey is to be approached by \nFather Fitzpatrick concerning an appointment as \nfull-time chaplain to St. Vincent's Hospital. \nFather Peter McCartin has indicated some \nwillingness to accept the appointment as \nChaplain to the Mercy Hospital. \n10. ANNUAL APPOINTMENTS OF CLERGY. \nA Special Committee comprising Monsignor P. \nConnors, Fathers M. Fitzpatrick and J. McMahon \nwill give attention to possible appointments \nprior to the next meeting of the Personnel \nAdvisory Board. \nThe next meeting of the Board will take place on \nWednesday, lOth December, 1986 at 10.00 ~:I!!_._ \n---000---\n/ ~'\"----~--.-----/ \n1---r­\nf \n\" ~f \nEDA.0020.0001.0103CTJH.221.06060.0025\n",
+    "text_excerpt": "MINUTES OF THE MEETING OF THE \nARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD AT THE DIOCESAN CENTRE ON \nWEDNESDAY, 5TH NOVEMBER, 1986 AT 2.00 P.M. \nPRESENT: Most Rev. T.F. Little, D.D. , K.B.E. \nMost Rev. E.G. Perkins, V.G. , P.P. \nMost Rev. J.P.O'Connell,D.D.,V.G. ,P.P. \nRev. Mgr. P.J. Connors, D.C.L. , V.G. \nRev. Mgr. J.W. Murray, E. V., P.P. \nRev. M. Fitzpatrick \nRev. J. McMahon \nRev. J. Mullally, P.P. \nRev. H. Deakin, P.P. \nRev. P. Dalton \nRev. J. Grech \nAPOLOGY: Rev. B. Attard \nMinutes of the meeting held on the 1st October were \nread and confirmed after it was noted that the Parish \nof Altona will become vacant upon the presentation of a \nletter of resignation from Father B. Torr, P.P. \n1. REV. GRANT O'NEILL \nThe Vicar General tabled a letter addressed to \nthe members of the Archbishop's Personnel \nAdvisory Board which was immediately studied by \nthem. \n2. PARISH OF MELTON SOUTH \nThe members recommended that Father F. Bellett \nbe appointed Parish Priest of Melton South. \nThis appointment is to take effect as soon as \nFather Bellett makes contact with the Vicar \nGeneral or returns to his Parish after his \npresent vacation. \n3. ARCHBISHOP'S SECRETARY \nThe members discussed the \nArchbishop's Secretary. \nsuggestions were made for \nArchbishop. \nwork profile for the \nA number of \nconsideration by the \nEDA.0020.0001.0101CTJH.221.06060.0023\n\n(2) \n4. PARISH OF DOVE TON \nFather Peter Searson has written to inform the \nArchbishop that he seeks a transfer from the \nParish of Doveton to another suitable Parish. \nHe is to be advised that it is noted that he \nconsiders that he ought to leave his present \nappointment for the sake of the Parish. \nMeanwhile he is to be informed that no suitable \nParish is available. \n5. PARISH OF WANTIRNA. \nThe Archbishop has written to Father Van \nSuylen, P.P. seeking from him a letter of \nresignation from his present appointment as \nParish Priest of Wantirna. The members gave \nattention to the possibility that Father Van \nSuylen will enter into a contract with his Lay \nPastoral Associates within the near future. \nIt will be important for Father Van Suylen to \nreceive a letter from the Schools Provident \nFund withdrawing their offer. \n6. Y.C.W. CHAPLAIN \nThe members were presented with a letter from \nMr. Tony Lai, full-time worker with the Y.C.W. \nmovement, in which he asks for a \nre-consideration of the decision not to make \navailable a full-time chaplain when Father \nDenis Sheehan completes his present \nappointment. The members decided to follow \nthrough the action as outlined in the minutes \nof the October meeting. Meanwhile, Father J. \nRuys is to be contacted by the Archbishop. \n7. REV. LEO COSHAN, S.V.D. \nFather Leo Coshan, a Divine Word Father, \npresently appointed to a Parish in Scotland, \nhas written to Fr. Kevin Ryan concerning \ninformation as to the possibility of his being \nincardinated into the Archdiocese of Melbourne \nwhere he has a number of relatives. He is to \nbe advised by the Vicar General that no \nconsideration can be given to his enquiry until \nhe receives a recommendation from his own \nsuperiors. \nEDA.0020.0001.0102CTJH.221.06060.0024\n\n(3) \n8. REV. M. MIFSUD \nFather Michael Mifsud has written to the \nArchbishop seeking leave of absence from the \nArchbishop during 1987. Archbishop Little will \ndiscuss with Father Mifsud the advisability of \nsuch a procedure. \n9. HOSPITAL CHAPLAINS \nMonsignor Connors and Father Michael \nFitzpatrick gave a report on their discussions \nwith the Very Rev. K. Mogg, Episcopal Vicar for \nSocial Welfare. \nThe members recommendated that Father Anthony \nShallue should be left in his present \nappointment for another 12 months. \nFather Norman Healey is to be approached by \nFather Fitzpatrick concerning an appointment as \nfull-time chaplain to St. Vincent's Hospital. \nFather Peter McCartin has indicated some \nwillingness to accept the appointment as \nChaplain to the Mercy Hospital. \n10. ANNUAL APPOINTMENTS OF CLERGY. \nA Special Committee comprising Monsignor P. \nConnors, Fathers M. Fitzpatrick and J. McMahon \nwill give attention to possible appointments \nprior to the next meeting of the Personnel \nAdvisory Board. \nThe next meeting of the Board will take place on \nWednesday, lOth December, 1986 at 10.00 ~:I!!_._ \n---000---\n/ ~'\"----~--.-----/ \n1---r­\nf \n\" ~f \nEDA.0020.0001.0103CTJH.221.06060.0025\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A0DA84C15C58015B9B5B304385C86B4E><0FEF431C07E7F343BF261D63736D0FC4>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "MINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD"
+    ]
+  },
+  "analysis_fingerprint": "ee351f5cac668a88194d2c2bae8d6ff1a0c2bfca9a1f338268de176fc896cf1d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a8\\a89f33645035340088b281c5d3aff7b5913c904fd1b38bf1f0b5b0eced3c3fc4.v001.json"
+}

@@ -1,0 +1,371 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161677.9547606,
+  "sha256": "e4a6c90e4603442ae946757cc72b4a073989d75cc40211bc592c89793592f355",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0777.001.0001_R.pdf",
+    "name": "STAT.0777.001.0001_R.pdf",
+    "size": 5360712,
+    "mtime": 1795425027.1114943,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0777.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0777.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:47:56Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0777.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "STAT.0777.001.0001_R",
+      "STAT.0777.001.0002_R",
+      "STAT.0777.001.0003_R",
+      "STAT.0777.001.0004_R",
+      "STAT.0777.001.0005_R",
+      "STAT.0777.001.0006_R",
+      "STAT.0777.001.0007_R",
+      "STAT.0777.001.0008_R",
+      "STAT.0777.001.0009_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 5360712,
+    "encrypted": false,
+    "page_count": 9,
+    "pages_examined": 9,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "AÞ⁄±\u0007—\u0002å?Ÿ˚¹ÊF:8",
+      {
+        "hex": "dfadaade26a8d74898539c9f3ef171b8",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151119155709+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151119155843+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "STAT.0777.001.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "19/11/2015",
+      "/iCourts.Stamper.Time": "3:59 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "STAT.0777.001.0001.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-19T04:57:09",
+      "xmp_modify_date": "2015-11-19T04:58:43",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-19T04:58:43",
+      "xmpmm_document_id": "uuid:5a0f518c-88b3-4133-a102-c0c804e7be29",
+      "xmpmm_instance_id": "uuid:ff117e7e-cac5-4c4d-b1c2-94fc22075fb8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 16,
+      "text_pages": 9,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1582,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.76,
+            "top": 862.12,
+            "width": 631.76,
+            "height": 875.12
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.76,
+            "top": 862.12,
+            "width": 631.76,
+            "height": 875.12
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2045,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2150,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2096,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2067,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1839,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2130,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 620.2,
+            "top": 863.56,
+            "width": 633.2,
+            "height": 876.56
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 620.2,
+            "top": 863.56,
+            "width": 633.2,
+            "height": 876.56
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1387,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.76,
+            "top": 862.12,
+            "width": 631.76,
+            "height": 875.12
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.76,
+            "top": 862.12,
+            "width": 631.76,
+            "height": 875.12
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 965,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.76,
+            "top": 862.12,
+            "width": 631.76,
+            "height": 875.12
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.76,
+            "top": 862.12,
+            "width": 631.76,
+            "height": 875.12
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "382ba80af964b8c22ef91ade97597f7c571fa8acbb6dd85aeeea48d5fa1a2c30",
+    "text_chars": 16269,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e4\\e4a6c90e4603442ae946757cc72b4a073989d75cc40211bc592c89793592f355.v001.txt",
+    "text": "Royal Commission \nName \nAddress \nOccupation \nDate \nStatement \nBVD \nKnown to the Royal Commission \nCar Detailer \n;r. ~o Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. This statement has been prepared on the basis that the Commission will issue a Notice to \nProduce under Royal Commissions Act 1902 (Cth) s 2(3A) for the production of a signed \ncopy. \n3. My full name is BVD. I am 47 yea rs old. \n4. I was born in Moonee Ponds in Melbourne. My father was a truck driver at the time of my \nbirth, and my mother was an Italian and a devout Catholic whose family emigrated to \nAustralia just before World War II. I have a younger brother,liilland we grew up in the \nMelbourne suburb of Sunbury in Melbourne's north-west. Both my parents are deceased. \n5. My mother would take me and my brother to church every Sunday. We attended Our \nLady of Mount Carmel Parish church (OLMC Church) in Sunbury. I remember the pa rish \npriest when I first started going to the church was Father Jim FEENAN. \n6. I attended Our Lady of Mount Carmel Catholic Primary School (OLM C School). I think I \nstarted in 1974, in the Preparatory Year. The principal of the school was Sister Mary \nREDACTED \n' \nGAVE GHAN. \n~ &' \n...................... .... Witness: ... !?'.::::::::;;::: .... ~ ........................ . Signature: ... \nPRECOSS v3 \nSTAT.0777.001.0001_R\nStatement in the matter of CS35: Cat holic Archdiocese of M elbourne \nStatement of BVD continued \nPage 2 of 9 \n7. I attended OLMC School for the duration of my primary school years. It was run by the \nSisters of St Joseph. I remember some of my teachers being Ms INGLIS, Sister Agnella, \nSister Shirley, Sister Theresa and Sister Geraldine, my Grade 6 teacher. \n8. OLMC Church is co-located with the school, and the presbytery where the pa rish priest \nlives is also at the same location. I lived about a five minute drive from the school. \nFather Peter SEARSON \n9. About 1977, FEENAN left the parish and was replaced by Father Peter SEARSON \n{SEARSON). With my mother being a devout Catholic, I was raised to respect priests and \nhold them in very high regard. I was very submissive as a child, and I was scared of \nSEARSON. He was a very scary man, and very intimidating, with a gaze that would just \npierce you, like he was looking right through you. I found it difficult to even make eye \ncontact with him. \n10. While at OLMC School, I served as an altar boy. I think I began serving when I was in Grade \n3, so it would have been 1977, and I would have been about eight or nine years old. As an \naltar boy, we would first go to the sacristy and get dressed up in robes prior to the mass \nstarting. There were different types of robes, and SEARSON would tell us which robes he \nwanted us to wear on each occasion. During the mass, altar boys would perform duties \nsuch as ringing the bell, bringing up the water and the wine, and assisting at the altar \nwhen SEARSON was doing the sacraments. On special occasions, altar boys would also \ncarry the processional cross. \n11. I remember that when I was getting dressed in my robes in the sacristy prior to the mass, \nSEARSON would come and check that the altar boys were dressed properly, adjusting our \nrobes, straightening our belts and things like that. He was always a bit touchy and he paid \nSignature: . . ~4~ .................. Witness: ~: ........................ . \nSTAT.0777.001.0002_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of BVD continued \nPage 3 of 9 \na lot of attention to the lower half of my body, particularly around the waist and groin \narea. It didn' t worry me too much at the time. \n12. I don't recall any of the altar boys complaining about SEARSON being touchy. I would not \nhave complained because I was too scared of SEARSON to say a bad word about him. \nSometimes when preparing for a service, I would be getting changed and SEARSON would \nbe as nice as pie one minute, then he'd turn and whack you for some reason, then he'd \nbe fine again. You just had to do whatever he said. But he could be very unpredictable. \n13. I served as an altar boy for about three years, from around 1977 to 1980. \n14. My mother was close to SEARSON. She would take flowers to the church, and help out \nwhen his maid or housekeeper was sick or away. She'd cook meals for him and take them \naround to his house. I think during one of these visits to the presbytery, SEARSON \nmentioned that he needed someone to wash his car. My mother volunteered me to do it. \n15. I think it would have been around September 1978 when I first began washing SEARSON's \ncar. I was nine or ten years old and I think it was in Spring. I remember the grass was \ngrowing and flowers were out. My mum came home one day and said, 'You are going to \nwash Father's car for him'. I wasn't given a choice. I wasn't happy about the job because \nI didn't like SEARSON. I was scared of him, but I was also raised to respect him which \ncaused me some personal conflict. I think SEARSON paid me fifty cents to wash his car, \nand I also mowed the grass as well. I would do it every week on Saturday morning. \n16. I think I usually rode my bike to the presbytery to wash his car. He had a fairly new Ford \nCortina, which I think was green. About the fourth occasion, I mowed the grass and \nwashed his car. While washing the car I splashed water over myself and SEARSON took \nme inside. He told me to take off my clothes and he took a towel and began drying me \nSignature: .......... Witness: .... ~~······· · ····· \nSTAT.0777.001.0003_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of BVD continued \nPage 4 of 9 \noff. He spent most of the time drying my genitals, though he didn't touch me skin-on-skin. \nI didn't say anything at the time because I thought he was just being nice. \n17. The following Saturday I again went to the presbytery to mow the grass and wash \nSEARSON's car. After I had finished, SEARSON said to me, 'Come back in the office and \nwe'll fix you up like we did last week.' This time SEARSON told me to take off all of my \nclothes. He then masturbated in front of me. \n18. Over the next few weeks, SEARSON progressed from just masturbating to making me turn \naround and bend over the desk. He would then penetrate me with his fingers while he \nmasturbated. A couple of times he tried to put his penis in but it was too big. That \nhappened every Saturday, or nearly every Saturday, for six months. I recall there may \nhave been a 1 or 2 week break as our parents used to take us on holidays to Phillip Island \nor Rosebud every year. \n19. There was no way I could tell anyone. SEARSON threatened me saying I would go to hell \nif I told anyone, that the devil was punishing me for my sins and this is how he was doing \nit, that if I told anyone, I'd be taken away from my family and sent to a child's camp. I was \nterrified. \n20. The only person I was more scared of than SEARSON was my mother. There is no way I \ncould have told her what was happening. She was a very fiery Italian and if I had told her \nI didn't want to go to SEARSON's place, she would yell at me, or belt me. \n21. At one point, I remember my mother did ask me, 'Why are you so quiet? What's the \nmatter with you?' I said, 'No, no, nothing mum. I'm fine. I'm fine'. I thought that she would \nbelieve the priest over me and so I had nowhere to go. As a result, I came up with a plan \nto do a sh it job and get the sack. I started leaving big lines of un-mowed grass in the middle \nof the lawn. SEARSON would come out and point out the bits I missed and clip me across \nREDACTED \nSignature: . \nSTAT.0777.001.0004_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 5 of 9 \nStatement of BVD continued \nthe ears, saying, 'If you do that again, you won't be coming back and I'll get someone \nelse.' Eventually that is what happened. I stopped going to the presbytery to help \nSEARSON about 1978. \n22. At school, kids had to go to confession about once a fortnight. The whole class would go \nover to the church and one by one we would go into the confessional. The confessional \nwas in the sacristy and there was a screen between the priest and the children, but the \npriest would know who it was who was there. Nothing happened to me during confession. \n23. I remember vividly one day SEARSON coming into my class after confession. He got me to \nstand up in front of the class and said, 'BVD gave the most sincere and honest confession \nI've heard since I've been a priest', as if to say, 'You' re my special little boy!' Everyone was \nclapping, but I was about to burst into tears. I just sat down and said nothing. This \noccurred during the time that SEARSON was abusing me. I also remember my teacher, \nwho I think was Ms INGLIS at the t ime, praising me. \n24. After I finished working at SEARSON's house, the abuse stopped. I would still see SEARSON \nas he was the parish priest and I cont inued attending OLMC School and OLMC Church. \nMum would also invite SEARSON for dinner about every three months, where he would \nbe the perfect gentleman. I don't think dad liked SEARSON much, but he was just as scared \nof mum as I was. \nDisclosing the abuse \n25. In October 2007 I was in a bad car accident. I fractured some vertebrae in my neck and I \nwas on a myriad of different medications. One of the medications was prescribed for pain \nrelief, but it is also an anti-depressant. I realised after about six months of the medication \nthat I was feeling much better than I had throughout my entire life. I discovered that I \nREDACTED \nSignature: . . ~~ ....................... Witness: ....................... z~ .. -::. ................... . \nSTAT.0777.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of M elbourne Page 6 of 9 \nStatement of BVD continued \nhave been depressed my whole life. I started this medication a few years after the \naccident. \n26. I then started seeing a psychologist and was diagnosed as having chronic and severe post­\nt raumatic stress disorder. I have been receiving professional help since. \n27. In 2011, I was going through a Family Court matter with the mother of my second \ndaughter. I was trying to get custody of my daughter because I was extremely protective \nof her and I did not want her to be, even remotely, in a position to be abused as I was, \nand I did not want to disclose my sexual abuse beca use I thought it might impact on my \nchances of winning the Court case. At the completion of the Court matter, I told my lawyer \nabout the abuse, as I had developed a good relationship with her. I knew she cou ldn't tell \nanyone because of client/lawyer privilege. That was the first time I ever told anyone about \nthe abuse. \n28. Since that time, I have told my eldest daughter and a few other people. I have told my \nthen cu rrent counse llor and other health professionals. \nLife after SEARSON \n29. The abuse shattered my innocence, my ability to trust, and my faith in humanity. At first, \nI was literally scared to death of telling anyone. As I got older, I began to question myself: \n'How could you be so stupid? Why didn't you bash him?' All of these things were going \nthrough my head - if I saw SEARSON now I'd knock the living Christ out of him. Then I \nbecame ashamed and embarrassed. Self-loathing is a very powerful and draining emotion \nthat has consumed me for the majority of my life. \nREDACTED \nSignature: .. - ~ ............................. Witness: ........................................................ . \nSTAT.0777.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of BVD continued \nPage 7 of 9 \n30. I just tried to suppress it, and I have been trying to do that for the majority of my adult \nlife. It's affected me profoundly as far as my socia l life, my relationships and my parenting \nare concerned, especially with my first daughter. \n31. I have attempted suicide three times. I was put into a psychiatric hospital for five days, \nand even then I tried to make up excuses as to what was wrong with me. I still wouldn' t \nadmit the abuse. I used the breakup of my relationship as an excuse, but in reality the \nrelationship broke up because of the abuse. \n32. I am unable to maintain normal romantic relationships or sexual relationships. Whenever \nI develop feelings of love for a woman, I immediately find it very difficult to have a normal \nsexual relationship with them as I have a very strong feeling that I am defiling them by \nthe sexual act and this serves to completely destroy my sex drive which has always been \nthe cause of my relationship break ups. This has had a severe impact on every relationship \nI've been in and I have now reluctantly accepted that I will never be able to have a life \ncompanion. One of my biggest regrets is not having someone to sha re the rest of my life \nwith. Family is the most valuable possession we have and I believe I have been robbed of \nthat. \n33. I sit at home in the dark with the door locked because that is the only place I feel safe. I \ndon't enjoy socialising with people regularly apart one or two very close friends. When I \nam out with friends other than them, I play the clown, taking the mickey out of people. I \ntry to keep things light and jovial so I don't have to get too personal. I have always used \nthis as a mechanism to try and deflect people away from my true state of mind, including \nmyself. \n34. I am also very paranoid and tend to think of the extremes of a given situation which is \nalmost always an irrational interpretation yet these feelings are totally overwhelming and \nI find it very difficult to supress them. \nSTAT.0777.001.0007_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 8 of 9 \nStatement of BVD continued \nOutcomes from the Royal Commission \n35. I want the church to be held accountable for what happened to me. I believe the church \nhierarchy knew what was happening but chose to do nothing about it. I want them to \nknow how much it has affected our lives, and how much it has taken away. I want \nsomeone to say sorry. I want justice. \n36. I never considered seeking compensation, I was not after money. But now, I am thinking \nof my daughters, especially my youngest who has special needs. I would like to be able to \nset her up for life so that I know she is financially secure. I have read about kids who were \nabused in the United States and the Catholic Church was paying out multi-million dollar \nsettlements for incidents that, on the surface, appeared to be much less severe than the \nabuse against me. I know our legal systems are different yet I fail to see any moral \njustification as to why victims in different countries get vastly different compensation \namounts. The peace of mind I would receive from being able to ensure my daughters are \nprovided for financially will go a long way to helping me reconcile with my past. \nREDACTED \nSignature: \n. <-~:__-\n······················ Witness: ........................................................ . \nSTAT.0777.001.0008_R\nStatement in t he matter of CS35 : Catholic Archdiocese of Melbourne Page 9 of 9 \nStatement of BVD continued \n37. The shame, the embarrassment, the lack of trust, the deep regret and sadness of the \nmissed opportunities of my life - I have lived with all these things, but t he strongest \nemotion I have now is anger. Due to my ca r accident I have been unfortunate enough to \nhave experienced both severe physical pain and, due to the torture I was subjected to as \nch ild, severe emotional pain and the emotional pain is many orders of magnitude worse \nthan any physical pain. If I can help someone else by telling my story, then hopefully some \ngood will have come out of it. \nREDACTED \nSigned: \nDate: .. 1.1. .~.M.~~.~.~ ... !.4?.t!--\nWitness: ····- ~-~;,;,r.;E.o.c.£ 4<\"!? 3 (VP) \nDate: .. l.~ .. /...!l/.2 .. Q(?.. ~ ................... . \nSignature: .. . ~~ ..... Witness: .................. :':':' ................................... . \nSTAT.0777.001.0009_R",
+    "text_excerpt": "Royal Commission \nName \nAddress \nOccupation \nDate \nStatement \nBVD \nKnown to the Royal Commission \nCar Detailer \n;r. ~o Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. This statement has been prepared on the basis that the Commission will issue a Notice to \nProduce under Royal Commissions Act 1902 (Cth) s 2(3A) for the production of a signed \ncopy. \n3. My full name is BVD. I am 47 yea rs old. \n4. I was born in Moonee Ponds in Melbourne. My father was a truck driver at the time of my \nbirth, and my mother was an Italian and a devout Catholic whose family emigrated to \nAustralia just before World War II. I have a younger brother,liilland we grew up in the \nMelbourne suburb of Sunbury in Melbourne's north-west. Both my parents are deceased. \n5. My mother would take me and my brother to church every Sunday. We attended Our \nLady of Mount Carmel Parish church (OLMC Church) in Sunbury. I remember the pa rish \npriest when I first started going to the church was Father Jim FEENAN. \n6. I attended Our Lady of Mount Carmel Catholic Primary School (OLM C School). I think I \nstarted in 1974, in the Preparatory Year. The principal of the school was Sister Mary \nREDACTED \n' \nGAVE GHAN. \n~ &' \n...................... .... Witness: ... !?'.::::::::;;::: .... ~ ........................ . Signature: ... \nPRECOSS v3 \nSTAT.0777.001.0001_R\nStatement in the matter of CS35: Cat holic Archdiocese of M elbourne \nStatement of BVD continued \nPage 2 of 9 \n7. I attended OLMC School for the duration of my primary school years. It was run by the \nSisters of St Joseph. I remember some of my teachers being Ms INGLIS, Sister Agnella, \nSister Shirley, Sister Theresa and Sister Geraldine, my Grade 6 teacher. \n8. OLMC Church is co-located with the school, and the presbytery where the pa rish priest \nlives is also at the same location. I lived about a five minute drive from the school. \nFather Peter SEARSON \n9. About 1977, FEENAN left the parish and was replaced by Father Peter SEARSON \n{SEARSON). With my mother being a devout Catholic, I was raised to respect priests and \nhold them in very high regard. I was very submissive as a child, and I was scared of \nSEARSON. He was a very scary man, and very intimidating, with a gaze that would just \npierce you, like he was looking right through you. I found it difficult to even make eye \ncontact with him. \n10. While at OLMC School, I served as an altar boy. I think I began serving when I was in Grade \n3, so it would have been 1977, and I would have been about eight or nine years old. As an \naltar boy, we would first go to the sacristy and get dressed up in robes prior to the mass \nstarting. There were different types of robes, and SEARSON would tell us which robes he \nwanted us to wear on each occasion. During the mass, altar boys would perform duties \nsuch as ringing the bell, bringing up the water and the wine, and assisting at the altar \nwhen SEARSON was doing the sacraments. On special occasions, altar boys would also \ncarry the processional cross. \n11. I remember that when I was getting dressed in my robes in the sacristy prior to the mass, \nSEARSON would come and check that the altar boys were dressed properly, adjusting our \nrobes, straightening our belts and things like that. He was always a bit touchy and he paid \nSignature: . . ~4~ .................. Witness: ~: ........................ . \nSTAT.0777.001.0002_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of BVD continued \nPage 3 of 9 \na lot of attention to the lower half of my body, particularly around the waist and groin \narea. It didn' t worry me too much at the time. \n12. I don't recall any of the altar boys complaining about SEARSON being touchy. I would not \nhave complained because I was too scared of SEARSON to say a bad word about him. \nSometimes when preparing for a service, I would be getting changed and SEARSON would \nbe as nice as pie one minute, then he'd turn and whack you for some reason, then he'd \nbe fine again. You just had to do whatever he said. But he could be very unpredictable. \n13. I served as an altar boy for about three years, from around 1977 to 1980. \n14. My mother was close to SEARSON. She would take flowers to the church, and help out \nwhen his maid or housekeeper was sick or away. She'd cook meals for him and take them \naround to his house. I think during one of these visits to the presbytery, SEARSON \nmentioned that he needed someone to wash his car. My mother volunteered me to do it. \n15. I think it would have been around September 1978 when I first began washing SEARSON's \ncar. I was nine or ten years old and I think it was in Spring. I remember the grass was \ngrowing and flowers were out. My mum came home one day and said, 'You are going to \nwash Father's car for him'. I wasn't given a choice. I wasn't happy about the job because \nI didn't like SEARSON. I was scared of him, but I was also raised to respect him which \ncaused me some personal conflict. I think SEARSON paid me fifty cents to wash his car, \nand I also mowed the grass as well. I would do it every week on Saturday morning. \n16. I think I usually rode my bike to the presbytery to wash his car. He had a fairly new Ford \nCortina, which I think was green. About the fourth occasion, I mowed the grass and \nwashed his car. While washing the car I splashed water over myself and SEARSON took \nme inside. He told me to take off my clothes and he took a towel and began drying me \nSignature: .......... Witness: .... ~~······· · ····· \nSTAT.0777.001.0003_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of BVD continued \nPage 4 of 9 \noff. He spent most of the time drying my genitals, though he didn't touch me skin-on-skin. \nI didn't say anything at the time because I thought he was just being nice. \n17. The following Saturday I again went to the presbytery to mow the grass and wash \nSEARSON's car. After I had finished, SEARSON said to me, 'Come back in the office and \nwe'll fix you up like we did last week.' This time SEARSON told me to take off all of my \nclothes. He then masturbated in front of me. \n18. Over the next few weeks, SEARSON progressed from just masturbating to making me turn \naround and bend over the desk. He would then penetrate me with his fingers while he \nmasturbated. A couple of times he tried to put his penis in but it was too big. That \nhappened every Saturday, or nearly every Saturday, for six months. I recall there may \nhave been a 1 or 2 week break as our parents used to take us on holidays to Phillip Island \nor Rosebud every year. \n19. There was no way I could tell anyone. SEARSON threatened me saying I would go to hell \nif I told anyone, that the devil was punishing me for my sins and this is how he was doing \nit, that if I told anyone, I'd be taken away from my family and sent to a child's camp. I was \nterrified. \n20. The only person I was more scared of than SEARSON was my mother. There is no way I \ncould have told her what was happening. She was a very fiery Italian and if I had told her \nI didn't want to go to SEARSON's place, she would yell at me, or belt me. \n21. At one point, I remember my mother did ask me, 'Why are you so quiet? What's the \nmatter with you?' I said, 'No, no, nothing mum. I'm fine. I'm fine'. I thought that she would \nbelieve the priest over me and so I had nowhere to go. As a result, I came up with a plan \nto do a sh it job and get the sack. I started leaving big lines of un-mowed grass in the middle \nof the lawn. SEARSON would come out and point out the bits I missed and clip me across \nREDACTED \nSignature: . \nSTAT.0777.001.0004_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 5 of 9 \nStatement of BVD continued \nthe ears, saying, 'If you do that again, you won't be coming back and I'll get someone \nelse.' Eventually that is what happened. I stopped going to the presbytery to help \nSEARSON about 1978. \n22. At school, kids had to go to confession about once a fortnight. The whole class would go \nover to the church and one by one we would go into the confessional. The confessional \nwas in the sacristy and there was a screen between the priest and the children, but the \npriest would know who it was who was there. Nothing happened to me during confession. \n23. I remember vividly one day SEARSON coming into my class after confession. He got me to \nstand up in front of the class and said, 'BVD gave the most sincere and honest confession \nI've heard since I've been a priest', as if to say, 'You' re my special little boy!' Everyone was \nclapping, but I was about to burst into tears. I just sat down and said nothing. This \noccurred during the time that SEARSON was abusing me. I also remember my teacher, \nwho I think was Ms INGLIS at the t ime, praising me. \n24. After I finished working at SEARSON's house, the abuse stopped. I would still see SEARSON \nas he was the parish priest and I cont inued attending OLMC School and OLMC Church. \nMum would also invite SEARSON for dinner about every three months, where he would \nbe the perfect gentleman. I don't think dad liked SEARSON much, but he was just as scared \nof mum as I was. \nDisclosing the abuse \n25. In October 2007 I was in a bad car accident. I fractured some vertebrae in my neck and I \nwas on a myriad of different medications. One of the medications was prescribed for pain \nrelief, but it is also an anti-depressant. I realised after about six months of the medication \nthat I was feeling much better than I had throughout my entire life. I discovered that I \nREDACTED \nSignature: . . ~~ ....................... Witness: ....................... z~ .. -::. ................... . \nSTAT.0777.001.0005_R\nStatement in the matter of CS35: Catholic Archdiocese of M elbourne Page 6 of 9 \nStatement of BVD continued \nhave been depressed my whole life. I started this medication a few years after the \naccident. \n26. I then started seeing a psychologist and was diagnosed as having chronic and severe post­\nt raumatic stress disorder. I have been receiving professional help since. \n27. In 2011, I was going through a Family Court matter with the mother of my second \ndaughter. I was trying to get custody of my daughter because I was extremely protective \nof her and I did not want her to be, even remotely, in a position to be abused as I was, \nand I did not want to disclose my sexual abuse beca use I thought it might impact on my \nchances of winning the Court case. At the completion of the Court matter, I told my lawyer \nabout the abuse, as I had developed a good relationship with her. I knew she cou ldn't tell \nanyone because of client/lawyer privilege. That was the first time I ever told anyone about \nthe abuse. \n28. Since that time, I have told my eldest daughter and a few other people. I have told my \nthen cu rrent counse llor and other health professionals. \nLife after SEARSON \n29. The abuse shattered my innocence, my ability to trust, and my faith in humanity. At first, \nI was literally scared to death of telling anyone. As I got older, I began to question myself: \n'How could you be so stupid? Why didn't you bash him?' All of these things were going \nthrough my head - if I saw SEARSON now I'd knock the living Christ out of him. Then I \nbecame ashamed and embarrassed. Self-loathing is a very powerful and draining emotion \nthat has consumed me for the majority of my life. \nREDACTED \nSignature: .. - ~ ............................. Witness: ........................................................ . \nSTAT.0777.001.0006_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of BVD continued \nPage 7 of 9 \n30. I just tried to suppress it, and I have been trying to do that for the majority of my adult \nlife. It's affected me profoundly as far as my socia l life, my relationships and my parenting \nare concerned, especially with my first daughter. \n31. I have attempted suicide three times. I was put into a psychiatric hospital for five days, \nand even then I tried to make up excuses as to what was wrong with me. I still wouldn' t \nadmit the abuse. I used the breakup of my relationship as an excuse, but in reality the \nrelationship broke up because of the abuse. \n32. I am unable to maintain normal romantic relationships or sexual relationships. Whenever \nI develop feelings of love for a woman, I immediately find it very difficult to have a normal \nsexual relationship with them as I have a very strong feeling that I am defiling them by \nthe sexual act and this serves to completely destroy my sex drive which has always been \nthe cause of my relationship break ups. This has had a severe impact on every relationship \nI've been in and I have now reluctantly accepted that I will never be able to have a life \ncompanion. One of my biggest regrets is not having someone to sha re the rest of my life \nwith. Family is the most valuable possession we have and I believe I have been robbed of \nthat. \n33. I sit at home in the dark with the door locked because that is the only place I feel safe. I \ndon't enjoy socialising with people regularly apart one or two very close friends. When I \nam out with friends other than them, I play the clown, taking the mickey out of people. I \ntry to keep things light and jovial so I don't have to get too personal. I have always used \nthis as a mechanism to try and deflect people away from my true state of mind, including \nmyself. \n34. I am also very paranoid and tend to think of the extremes of a given situation which is \nalmost always an irrational interpretation yet these feelings are totally overwhelming and \nI find it very difficult to supress them. \nSTAT.0777.001.0007_R\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne Page 8 of 9 \nStatement of BVD continued \nOutcomes from the Royal Commission \n35. I want the church to be held accountable for what happened to me. I believe the church \nhierarchy knew what was happening but chose to do nothing about it. I want them to \nknow how much it has affected our lives, and how much it has taken away. I want \nsomeone to say sorry. I want justice. \n36. I never considered seeking compensation, I was not after money. But now, I am thinking \nof my daughters, especially my youngest who has special needs. I would like to be able to \nset her up for life so that I know she is financially secure. I have read about kids who were \nabused in the United States and the Catholic Church was paying out multi-million dollar \nsettlements for incidents that, on the surface, appeared to be much less severe than the \nabuse against me. I know our legal systems are different yet I fail to see any moral \njustification as to why victims in different countries get vastly different compensation \namounts. The peace of mind I would receive from being able to ensure my daughters are \nprovided for financially will go a long way to helping me reconcile with my past. \nREDACTED \nSignature: \n. <-~:__-\n······················ Witness: ........................................................ . \nSTAT.0777.001.0008_R\nStatement in t he matter of CS35 : Catholic Archdiocese of Melbourne Page 9 of 9 \nStatement of BVD continued \n37. The shame, the embarrassment, the lack of trust, the deep regret and sadness of the \nmissed opportunities of my life - I have lived with all these things, but t he strongest \nemotion I have now is anger. Due to my ca r accident I have been unfortunate enough to \nhave experienced both severe physical pain and, due to the torture I was subjected to as \nch ild, severe emotional pain and the emotional pain is many orders of magnitude worse \nthan any physical pain. If I can help someone else by telling my story, then hopefully some \ngood will have come out of it. \nREDACTED \nSigned: \nDate: .. 1.1. .~.M.~~.~.~ ... !.4?.t!--\nWitness: ····- ~-~;,;,r.;E.o.c.£ 4<\"!? 3 (VP) \nDate: .. l.~ .. /...!l/.2 .. Q(?.. ~ ................... . \nSignature: .. . ~~ ..... Witness: .................. :':':' ................................... . \nSTAT.0777.001.0009_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "STAT.0777.001.0001_R",
+        "STAT.0777.001.0002_R",
+        "STAT.0777.001.0003_R",
+        "STAT.0777.001.0004_R",
+        "STAT.0777.001.0005_R",
+        "STAT.0777.001.0006_R",
+        "STAT.0777.001.0007_R",
+        "STAT.0777.001.0008_R",
+        "STAT.0777.001.0009_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Statement of BVD continued",
+        "REDACTED",
+        "Statement in the matter of CS35: Catholic Archdiocese of Melbourne"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "STAT.0777.001.0001.riv",
+      "{'x-default': 'STAT.0777.001.0001.riv'}",
+      "Royal Commission Name"
+    ]
+  },
+  "analysis_fingerprint": "0123c941386f0cb71ea8b48395c90fdeeb89f9c927124c83a4a92f3f6d6251f5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e4\\e4a6c90e4603442ae946757cc72b4a073989d75cc40211bc592c89793592f355.v001.json"
+}

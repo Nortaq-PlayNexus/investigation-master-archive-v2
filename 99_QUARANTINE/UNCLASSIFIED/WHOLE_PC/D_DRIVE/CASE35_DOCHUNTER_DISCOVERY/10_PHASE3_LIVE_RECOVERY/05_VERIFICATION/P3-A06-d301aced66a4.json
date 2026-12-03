@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-d301aced66a4",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Broadford Courier 23 January 1959 — Newhaven Private Hospital, Kew Contemporary newspaper notice identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article281820747 https://nla.gov.au/nla.news-article281820747 html 1959-01-23"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://nla.gov.au/nla.news-article281820747",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/281820747",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "8674ffe9432dd946db451fb18b8251924e9f6a0c3a61b88d59ba48ea39998585",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-8674ffe9432dd946",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-8674ffe9432dd946.html",
+  "sha256": "8674ffe9432dd946db451fb18b8251924e9f6a0c3a61b88d59ba48ea39998585",
+  "bytes": 86772,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-8674ffe9432dd946.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: tration properties X Pos Y Pos Width Height Mouse: X 0 , Y 0 Caption Cancel Metadata Heading Subheadings Authors Abstract Mr Henry P. Zwar, O.B;E, of Gower Street, Preston died at Newhaven Private Hospital Kew on Monday January 11 Cancel Save Save & Exit Cancel — Em Dash ½ One Half £ Pound ¼ One Quarter ¾ Three Quarters Æ Ligature AE æ Ligature ae Œ Ligature OE œ Ligature oe ° Degree ¶ Pilcrow § Section Ä A with Umlaut ä a with Umlaut Ö O with"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

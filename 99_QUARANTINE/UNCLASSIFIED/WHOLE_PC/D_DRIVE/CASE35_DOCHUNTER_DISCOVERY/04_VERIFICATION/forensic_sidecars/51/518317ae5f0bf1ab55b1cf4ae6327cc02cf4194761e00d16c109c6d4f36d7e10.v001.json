@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145504.605813,
+  "sha256": "518317ae5f0bf1ab55b1cf4ae6327cc02cf4194761e00d16c109c6d4f36d7e10",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0227.pdf",
+    "name": "COM.0172.0001.0227.pdf",
+    "size": 5070,
+    "mtime": 1795421852.356102,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0227.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0227.pdf",
+      "retrieved_at": "2026-12-01T17:18:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0227.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0227"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 5070,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823120203+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:23 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 433,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "bfdce4c5f7f2f4375e49f55e0bb5caa43c1bc2f401ce5c6998a24dfa5101ec44",
+    "text_chars": 433,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\518317ae5f0bf1ab55b1cf4ae6327cc02cf4194761e00d16c109c6d4f36d7e10.v001.txt",
+    "text": "Peter SEARSON\nsaw me today andasked that hebe transfeeredfromhis presentparish at themajor changesat the beginningof nextyear.\nHe believesthat he hasgiven goodservice ina bigand demandingparish.His healthis deteriorating- he had a\nbenign growthremoved fromhis larynxearlier thisyear and he has\nnow been advisedthat he hsdiabetes.\nHe wouldwelcome asmaller parishsuitable to hisageand capacities.\n17th November,1983.\nCOM.0172.0001.0227",
+    "text_excerpt": "Peter SEARSON\nsaw me today andasked that hebe transfeeredfromhis presentparish at themajor changesat the beginningof nextyear.\nHe believesthat he hasgiven goodservice ina bigand demandingparish.His healthis deteriorating- he had a\nbenign growthremoved fromhis larynxearlier thisyear and he has\nnow been advisedthat he hsdiabetes.\nHe wouldwelcome asmaller parishsuitable to hisageand capacities.\n17th November,1983.\nCOM.0172.0001.0227"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0227"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Peter SEARSON saw me today andasked that hebe transfeeredfromhis presentparish at themajor changesat the beginningof nextyear"
+    ]
+  },
+  "analysis_fingerprint": "22ab7bc198470d2d94b77a7266bf106d6f2408214098a1025f17ac18a32d78e9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\518317ae5f0bf1ab55b1cf4ae6327cc02cf4194761e00d16c109c6d4f36d7e10.v001.json"
+}

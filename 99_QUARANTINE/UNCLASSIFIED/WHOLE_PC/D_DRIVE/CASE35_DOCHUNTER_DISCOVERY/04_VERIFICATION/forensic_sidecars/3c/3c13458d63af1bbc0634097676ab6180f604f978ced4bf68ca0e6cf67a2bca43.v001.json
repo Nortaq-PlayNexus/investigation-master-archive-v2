@@ -1,0 +1,161 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151159.373322,
+  "sha256": "3c13458d63af1bbc0634097676ab6180f604f978ced4bf68ca0e6cf67a2bca43",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0006.pdf",
+    "name": "CTJH.221.06053.0006.pdf",
+    "size": 148453,
+    "mtime": 1795423238.5558746,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0006.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0006.pdf",
+      "retrieved_at": "2026-12-01T18:52:39Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0006.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06053.0006",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0006.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0006.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 148453,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ììdGË>óKŒÍ¨äˆN8à",
+      {
+        "hex": "3814371f43c97047852cc1c143857fdf",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123094619+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124153914+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0006",
+      "/csft_bates_NumEnd": "0006",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2012-11-22T22:46:19",
+      "xmp_modify_date": "2015-11-24T04:39:14",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:39:14",
+      "xmpmm_document_id": "uuid:d48baad3-f272-42b0-b955-f358d51372ce",
+      "xmpmm_instance_id": "uuid:502a43d6-8655-4e50-b699-cd959ace9bd1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 642,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 847.68,
+            "width": 592.32,
+            "height": 847.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 847.68,
+            "width": 592.32,
+            "height": 847.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "470f17cd72b0080352013f890645173cf15622bade01312ea49baf5b2050a3ef",
+    "text_chars": 642,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3c\\3c13458d63af1bbc0634097676ab6180f604f978ced4bf68ca0e6cf67a2bca43.v001.txt",
+    "text": "CTJH.221.06053.0006\n• \n• \n21 December 2011 \nRev Desmond Gannon \nUnit 1/102 Hutton Street \nTHORNBUR'I Vic 3071 \nDear Father Gannon, \nIn recent months I have referred your case to the Congregation for Doctrine of \nthe Faith, who has directed that, in view of the provisions of Sacramentorum \nsanctitas tutela, art.13, I should impose a penal precept upon you concerning \nyour permanent removal from public ministry and from places where an \noffence is libely to tabe place. \nI commend you to an ongoing life of prayer and penance and I assure you of \nmy own prayers. \nWith every good wish, \n'lours sincerely in Christ, \nARCHBISHOP OF MELBOURNE ",
+    "text_excerpt": "CTJH.221.06053.0006\n• \n• \n21 December 2011 \nRev Desmond Gannon \nUnit 1/102 Hutton Street \nTHORNBUR'I Vic 3071 \nDear Father Gannon, \nIn recent months I have referred your case to the Congregation for Doctrine of \nthe Faith, who has directed that, in view of the provisions of Sacramentorum \nsanctitas tutela, art.13, I should impose a penal precept upon you concerning \nyour permanent removal from public ministry and from places where an \noffence is libely to tabe place. \nI commend you to an ongoing life of prayer and penance and I assure you of \nmy own prayers. \nWith every good wish, \n'lours sincerely in Christ, \nARCHBISHOP OF MELBOURNE "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06053.0006"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06053.0006"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "21 December 2011"
+      ],
+      "bates_or_control": [
+        "referred",
+        "Doctrine"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<ECEC6447CB3EF34B96CDA8E41A4E38E0><3814371F43C97047852CC1C143857FDF>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06053.0006 •"
+    ]
+  },
+  "analysis_fingerprint": "d3ede27f57f1191394e225e1fc8ae30e5e996bbe4ec509a41889cd63ae80edfc",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3c\\3c13458d63af1bbc0634097676ab6180f604f978ced4bf68ca0e6cf67a2bca43.v001.json"
+}

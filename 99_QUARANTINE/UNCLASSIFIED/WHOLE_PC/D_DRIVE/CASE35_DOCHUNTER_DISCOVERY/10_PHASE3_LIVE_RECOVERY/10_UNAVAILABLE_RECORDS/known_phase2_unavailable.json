@@ -1,0 +1,77 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "created_at": "2026-12-02T12:36:25+00:00",
+  "classification": "UNAVAILABLE_OR_UNRESOLVED; not evidence of absence",
+  "records": [
+    {
+      "action_id": "P3-A08",
+      "identifier": "F12/0316",
+      "source_url": "",
+      "repository": "Victorian Department of Health successor records / PROV",
+      "status": "NO_REGISTERED_SOURCE_URL",
+      "reason": "Phase 2 source is a thesis-reported file reference; no independently located official item URL.",
+      "responsible_institution": "Victorian Department of Health successor records / PROV",
+      "next_action": "Resolve custodian, series, box/item and lawful metadata route before any file request."
+    },
+    {
+      "action_id": "P3-A08",
+      "identifier": "FOI-00071607",
+      "source_url": "",
+      "repository": "Unresolved FOI/archival route",
+      "status": "NO_REGISTERED_SOURCE_URL",
+      "reason": "Identifier has no independently resolved agency, title or public record page.",
+      "responsible_institution": "Unresolved until agency identity is established",
+      "next_action": "Metadata-only agency/series/title resolution."
+    },
+    {
+      "action_id": "P3-A17",
+      "identifier": "Operation Forest",
+      "source_url": "",
+      "repository": "Victoria Police / PROV / NAA",
+      "status": "NO_REGISTERED_SOURCE_URL",
+      "reason": "Phase 2 PROV search returned unrelated Forest/tramways records; no stable target-specific file identifier.",
+      "responsible_institution": "Victoria Police / PROV / National Archives of Australia",
+      "next_action": "Search exact target variants only after a stable series/item route is identified."
+    },
+    {
+      "action_id": "P3-A07",
+      "identifier": "VPRS 24 item 71 827A",
+      "source_url": "",
+      "repository": "Coroners Court of Victoria / PROV",
+      "status": "IDENTIFIER_NOT_CONFIRMED",
+      "reason": "Item number is reported by secondary material; the item-level match to the Newhaven inquest is unverified.",
+      "responsible_institution": "Coroners Court of Victoria / PROV",
+      "next_action": "Resolve deceased identity, case number, item custody and access status."
+    },
+    {
+      "action_id": "P3-A11",
+      "identifier": "VPRS 18069/P0002 exact VH items",
+      "source_url": "",
+      "repository": "PROV / DFFH / Anglicare Victoria",
+      "status": "RESTRICTED_OR_NOT_ITEMISED",
+      "reason": "Finding-aid guides identify restricted physical files; exact item paths and contents are not publicly resolved.",
+      "responsible_institution": "PROV / DFFH / Anglicare Victoria",
+      "next_action": "Resolve exact item/consignment and lawful access route; do not bypass restrictions."
+    },
+    {
+      "action_id": "P3-A24",
+      "identifier": "10.1080/14443058.2026.2655773 full text",
+      "source_url": "https://researchoutput.csu.edu.au/files/629006440/624713097_Published_article.pdf",
+      "repository": "Charles Sturt University / Taylor & Francis",
+      "status": "ACCESS_BLOCKED",
+      "reason": "Phase 2 recorded HTTP 403 and a Cloudflare challenge; no bypass permitted.",
+      "responsible_institution": "Charles Sturt University / publisher",
+      "next_action": "Use lawful library or repository access; retain metadata-only status until then."
+    },
+    {
+      "action_id": "P3-A25",
+      "identifier": "10.1525/nr.2020.24.1.31 full text",
+      "source_url": "https://online.ucpress.edu/nr/article/24/1/31/111017/Anne-Hamilton-Byrne-and-the-FamilyCharisma",
+      "repository": "University of California Press / Nova Religio",
+      "status": "ACCESS_BLOCKED",
+      "reason": "Phase 2 recorded HTTP 403/paywall behavior; no bypass permitted.",
+      "responsible_institution": "University of California Press / Project MUSE / lawful library route",
+      "next_action": "Seek lawful library/interlibrary access and extract bibliography only if permitted."
+    }
+  ]
+}

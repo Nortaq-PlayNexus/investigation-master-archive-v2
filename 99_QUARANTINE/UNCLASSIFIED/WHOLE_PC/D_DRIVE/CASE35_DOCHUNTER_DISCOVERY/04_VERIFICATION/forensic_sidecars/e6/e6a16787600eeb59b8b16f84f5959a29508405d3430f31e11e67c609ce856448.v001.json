@@ -1,0 +1,137 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144427.1215281,
+  "sha256": "e6a16787600eeb59b8b16f84f5959a29508405d3430f31e11e67c609ce856448",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0099.pdf",
+    "name": "COM.0078.0001.0099.pdf",
+    "size": 10580,
+    "mtime": 1795421658.4065793,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0099.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0099.pdf",
+      "retrieved_at": "2026-12-01T17:00:27Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0099.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0099"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 10580,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815150229+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:16 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 874,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1d5a8b344960eaa2c762faa4efb5b2a394db9ba14e356f67e264d49d7ee9d5a7",
+    "text_chars": 874,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e6\\e6a16787600eeb59b8b16f84f5959a29508405d3430f31e11e67c609ce856448.v001.txt",
+    "text": "Rev P Searson PP\nHoly Family Presbytery\nP 0 Box 34\nDOVETONVIC3177\nDear Fr. Searson,\nVICAR GENERAL\nCatholic Diocesan Centre\n383 Albert Street,\nEast Melbourne, Vic. 3002\nCorrespondence to:\nP.O. Box 146, East Melbourne, 3002\nTelephone: (03) 667 0377\nFacsimile: (03) 667 0317\n17 September 1993\nI write this letter to place formally on record the warning I delivered\nto you in the presence of Father Thomas Doyle on 25 June 1993 at the\nDiocesan Centre.This warning resulted from an investigation under my\ndirection in response to allegations of improper and intimidatory\nconduct by you against children.\nShould there be any further allegation of such conduct, the canonical\nprocess to remove you from the office of parish priest will be commenced\nimmediately and without any further warning.\nYours sincerely in Christ,\nRev. Monsignor G.A. Cudmore\nVICAR GENERAL\nCOM.0078.0001.0099",
+    "text_excerpt": "Rev P Searson PP\nHoly Family Presbytery\nP 0 Box 34\nDOVETONVIC3177\nDear Fr. Searson,\nVICAR GENERAL\nCatholic Diocesan Centre\n383 Albert Street,\nEast Melbourne, Vic. 3002\nCorrespondence to:\nP.O. Box 146, East Melbourne, 3002\nTelephone: (03) 667 0377\nFacsimile: (03) 667 0317\n17 September 1993\nI write this letter to place formally on record the warning I delivered\nto you in the presence of Father Thomas Doyle on 25 June 1993 at the\nDiocesan Centre.This warning resulted from an investigation under my\ndirection in response to allegations of improper and intimidatory\nconduct by you against children.\nShould there be any further allegation of such conduct, the canonical\nprocess to remove you from the office of parish priest will be commenced\nimmediately and without any further warning.\nYours sincerely in Christ,\nRev. Monsignor G.A. Cudmore\nVICAR GENERAL\nCOM.0078.0001.0099"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0099"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "17 September 1993",
+        "25 June 1993"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "VICAR GENERAL"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Rev P Searson PP Holy Family Presbytery"
+    ]
+  },
+  "analysis_fingerprint": "0b8af28e3d39d21d6ef88c2ec773a4c814e6d43a351fcd6a63c575d4b08ee334",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e6\\e6a16787600eeb59b8b16f84f5959a29508405d3430f31e11e67c609ce856448.v001.json"
+}

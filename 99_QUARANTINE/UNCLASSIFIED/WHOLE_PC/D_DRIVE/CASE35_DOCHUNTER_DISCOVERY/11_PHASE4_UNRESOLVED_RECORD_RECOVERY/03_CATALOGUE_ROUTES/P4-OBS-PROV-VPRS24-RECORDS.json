@@ -1,0 +1,33 @@
+{
+  "schema": "case35.phase4.catalogue_route_observation",
+  "schema_version": 1,
+  "observation_id": "P4-OBS-PROV-VPRS24-RECORDS",
+  "observed_at_utc": "2026-12-02T14:05:46.482343+00:00",
+  "target": "VPRS 24 item 71 827A reported Newhaven inquest lead",
+  "route": "https://prov.vic.gov.au/archive/VPRS24/records",
+  "v7_gate": "P4-GATE-PROV-VPRS-24-71-827A",
+  "ordinary_get_capture": {
+    "document_id": "P4-DOC-prov-vprs24-records",
+    "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\03_CATALOGUE_ROUTES\\P4-DOC-prov-vprs24-records.html",
+    "metadata_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\03_CATALOGUE_ROUTES\\P4-DOC-prov-vprs24-records.html.meta.json",
+    "http_status": 202,
+    "body_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "waf_header": "x-amzn-waf-action: challenge",
+    "classification": "UNAVAILABLE_WAF_SHELL",
+    "evidentiary_use": "Transport/access observation only; not catalogue metadata."
+  },
+  "separate_renderer_observation": {
+    "method": "ordinary public GET through a public rendering fetch interface",
+    "raw_response_local_hash": null,
+    "visible_route_structure": [
+      "canonical URL points to /archive/VPRS24/records",
+      "data-entity-type is Series; entity id is 24; entity identifier is VPRS; data-tab is records",
+      "public links expose /about, /records, /record_groupings, /related_record_series and /related_functions",
+      "record table is client-rendered through docs/pager variables and the visible page shows loading/placeholder state rather than item rows"
+    ],
+    "classification": "INTERFACE_STRUCTURE_ONLY",
+    "evidentiary_use": "Documents a lawful route and series-level interface shape only; no item title, PID, custody, date or relevance finding was obtained."
+  },
+  "conclusion": "The alternative /records route is legitimate and target-relevant but transport-dependent. Because the ordinary preserved response is an AWS WAF challenge with no body, no item-level catalogue evidence is admitted. No challenge token, cookie, browser automation, or access-control bypass was attempted."
+}

@@ -1,0 +1,174 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143511.294033,
+  "sha256": "acc10f88f7acc8d0763a96582bd531d34352f96e3fbc8bd311b2e3f250ee7a51",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0033_R.pdf",
+    "name": "COM.0007.0002.0033_R.pdf",
+    "size": 832493,
+    "mtime": 1795421522.7851443,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0033_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0033_R.pdf",
+      "retrieved_at": "2026-12-01T16:45:11Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0033_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0007.0002.0033_R",
+      "COM.0007.0002.0034_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 832493,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "¾µz¶<Ç,DłæØ⁄á1¿a",
+      "Ê¾»rX<ïFłø…€|‡·ł"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123134546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123134546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:45:46",
+      "xmp_modify_date": "2015-11-23T02:45:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:45:46",
+      "xmpmm_document_id": "uuid:a0324397-f3bc-45ee-90a2-d5dd7f62b45d",
+      "xmpmm_instance_id": "uuid:6916795c-83ce-4f10-8e91-1bcf833907bf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 88,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 74,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ae7f58f1f332a730e72b87a03698967a6277d29e4f34bfbaaa3490f9f75d70d7",
+    "text_chars": 163,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ac\\acc10f88f7acc8d0763a96582bd531d34352f96e3fbc8bd311b2e3f250ee7a51.v001.txt",
+    "text": "REDACTED \n__,,.....__,,.__ \n/7 \n:/{,? c/_~/v~&-t>- u-? V\n7 \n/ d _/ \nCOM.0007.0002.0033_R\n-------· -~--------- ------------------------------ -\nCOM.0007.0002.0034_R",
+    "text_excerpt": "REDACTED \n__,,.....__,,.__ \n/7 \n:/{,? c/_~/v~&-t>- u-? V\n7 \n/ d _/ \nCOM.0007.0002.0033_R\n-------· -~--------- ------------------------------ -\nCOM.0007.0002.0034_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0007.0002.0033_R",
+        "COM.0007.0002.0034_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "REDACTED __,,.....__,,.__"
+    ]
+  },
+  "analysis_fingerprint": "66c5799dac31593bbe1e8f443f009619d8dabc7d5f8774d363aeafae2e037490",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ac\\acc10f88f7acc8d0763a96582bd531d34352f96e3fbc8bd311b2e3f250ee7a51.v001.json"
+}

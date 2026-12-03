@@ -1,0 +1,36 @@
+{
+  "schema": "case35.phase4.lawful_enquiry_brief",
+  "schema_version": 1,
+  "created_at_utc": "2026-12-02T14:59:01.522564+00:00",
+  "status": "DRAFT_NOT_SENT",
+  "request_scope": "Metadata/custody/access-status enquiry only; no document bytes, personal records or restricted contents requested.",
+  "controls": [
+    "No WAF bypass",
+    "No access-control workaround",
+    "Kew/East Kew Newhaven remains separate from St Pauls/Newhaven, Phillip Island",
+    "No Phase 2 or Phase 3 register modification"
+  ],
+  "brief_id": "P4-REQ-003",
+  "target": "FOI-00071607; originating agency, title, series and relation to F12/0316 unresolved",
+  "suggested_recipient": "Victorian Government FOI metadata/disclosure-log contact; route to Department of Health only if agency linkage is confirmed",
+  "target_identifiers": [
+    "FOI-00071607",
+    "F12/0316 (unconfirmed related identifier)",
+    "Hallucinogens (unconfirmed title)"
+  ],
+  "existing_source_anchors": [],
+  "documentary_anchors": [
+    "The identifier is retained in the Phase 2 target registry as a specified FOI lead, but no independent agency, title, series or item result was recovered.",
+    "The exact PROV search route returned a WAF shell and cannot establish that the identifier belongs to PROV or to Department of Health."
+  ],
+  "requested_metadata": [
+    "Identify the originating agency and FOI disclosure-log entry, if any.",
+    "Provide request date, subject/title, responsible agency, related file/series/PID and disposition or access-status metadata.",
+    "Confirm or refute any relation to F12/0316 or the Hallucinogens record.",
+    "Provide the lawful public metadata or records-custody contact for follow-up."
+  ],
+  "boundary": "The identifier alone is not evidence of agency, subject, record contents or Newhaven relevance.",
+  "do_not_request": [
+    "Do not request document contents until agency and custody are identified and a separate lawful access decision is made."
+  ]
+}

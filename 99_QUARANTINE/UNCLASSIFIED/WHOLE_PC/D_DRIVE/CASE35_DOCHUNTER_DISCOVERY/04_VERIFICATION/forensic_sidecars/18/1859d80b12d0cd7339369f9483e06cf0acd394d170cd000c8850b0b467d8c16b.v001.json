@@ -1,0 +1,208 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156575.76249,
+  "sha256": "1859d80b12d0cd7339369f9483e06cf0acd394d170cd000c8850b0b467d8c16b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14003.0164.pdf",
+    "name": "CTJH.221.14003.0164.pdf",
+    "size": 912097,
+    "mtime": 1795423868.361823,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14003.0164.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14003.0164.pdf",
+      "retrieved_at": "2026-12-01T20:22:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14003.0164.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14003.0164",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14003.0164.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14003.0164.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 912097,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "A\u0003aJeDŒõ−sà˝¹×¬z",
+      {
+        "hex": "b4d8163bf6e2124eba0462c76cc514b3",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151127164642+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151127164704+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.14003.0164.riv"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.14003.0164.riv"
+      },
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-27T05:46:42",
+      "xmp_modify_date": "2015-11-27T05:47:04",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-27T05:47:04",
+      "xmpmm_document_id": "uuid:93346c4b-46e1-4520-8a74-615014dc84ad",
+      "xmpmm_instance_id": "uuid:057c6898-9d94-4d86-a646-6f0667137a6e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2584,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3803,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2096,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.22,
+            "top": 842.0,
+            "width": 595.22,
+            "height": 842.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "f58fc5b16ad7e77b0362663428c32bf3c06b9593d47d01d4041a02bcc9e62cc8",
+    "text_chars": 8485,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\18\\1859d80b12d0cd7339369f9483e06cf0acd394d170cd000c8850b0b467d8c16b.v001.txt",
+    "text": "_ _ 2_11_0_1_ 2_0_0_4 _1_5_: l_l_FA_X__;6 1;;__::_3 _.:9:....:2~2 =-5 7:....:1:..:.1.;:...4 _ _ ----2..JPETER OCALLAGHAN \n::>UU ! n l.JU\\.llf'I \nSouthdown \n1335 St. John'• Slderoad East \nR.R. #2 . \nAurora, Ontario L4G 3G8 \nCanada . \nTelephone/FBJ< (905) 727-4214 \nApril 30, 1995 \nMonsignor Ocrald Cudmore \n( Vfoar General \nDiocesan Centre \nP.0 .Box 146 \nEast Melbourne, Victoria \nAustralia 3002 \n(f:} Dear Monsignor Cudmore: \nRe: Father Barry Robinson \nCTJH.221 .1 4003.0164 \n1gJ021 \nI hope that by the time you read this, your tecuperation from surgery wiJI have been rapid \nand complete. While I was sorry not to have the opporturuty to meet with you directly, it \nwas a pleasure to once again see and talk with Father Brian Cosgriff. I appreciate the \ninterest and efforts by you both to actively participate in this review of treatment, and I \ntrust that by this time Father Cosgriff has shared with you some of his impressions \nregarding Father Ba.ny RobinsOt\\'s stay here at Southdown. A$ you know, Barry has just \ncompleted a six-mon~ treatment program, the various components of which I have \ndescribed previously. I will focus here on the progress observed, issu~ that remain to be \npursued in.future, and recommendations as supported by the full treatment team. \nBarry arrived at Southdown still suffering a marked degree of depression. Though not as \nprofound as six months earlier, he continued to feel quite guilt--ridden, pessimistic and \nruminative. Under the supervision of our consulting psychiatrist, his medications were \ngradually modified to a regime of20 mg. daily of the anti-depressant Paxil, resulting in \nsignilk.ant remissio.n of symptoms by the time of discharge. At this time. Barry's mood is \nmuch improved, he is less preoccupied with events and decisions that he cannot influence \nor change, he has maintained a clear perception of his own level of respon51'\"bility in what \nhu happened pre\\liously, and has an appropriately realistic, yet hopeful. future-orientation. \nBarry bas been consistently active in all treatment modalities, both individual and group, \nand has been particularly responsive to the expressive therapies such as bioenergetics and \npsychodrama, which appeal to his creativity. In daily group psychotherapy he has \nremained a challenging group member, willing to solf·disctose and often the first to tackle \ndifficult issues with regard to himself and others alike. Notably, over the course of the \nmonths, his verbal participation became less strident, with a greater measure of calmness \n• \n't' Emmanuel ConYalt$C81lt Foundation \nCT JH.221.14003.0165 \n21101 2004 15 :11 FAX 61 3 92257114 PETER OCALLAGHAN \n::;,uu 1MJ.!UWl'I \nIll 022 \nRev. Barry Robinson I Treatment Update - Page 2 \nand capacity to allow others their own perspective and limitations. Paralleling this shift \nwas greatcr,access to his own feelings of vulnerability, sadness and fear, and a recognition \nthat these aftects had often been disguised behind anger and his provocative challenges to \nothers. While still confrontive, his interventions became gentler, more invitational than \ndemanding. \nAmong the issues that Ban)' explored were: his tendency to identify with the pain of \nothers, together with an inclination to become overinvolved in the solving of their \nproblems; his disappointments in, and acceptance o( others with whom he developed \nmeaningful relationships~ conflicts regarding sexuality and greater self-acceptance of his \nown sexual orientation; the potential for, and experience of, a broader range of non­\nsexuali.zed, intimate and satisfying relationships in his life; and factors contributing to his \npast acting~ut b~viors . With respect to the latter, Barry made very good use of a \nweekly, in-house relapse prevention program, through which he developed much sharper \nawareness of the cycle of' feelings and assumptions leading to negative behaviors and to an \neven more negative self-view. This a1so allowed him to develop a more active problcm-\n~1}9 solving approach to difficult situations and circumstances. He made good use of both an \ninformal support group in the house and regular attendance at an SLAA 12-Step program. \nPrior to his arrival at Southdown, Barry had already developed considerable insight into \nthe dynamics of his problems, a function of his previous treatment as well as his native \nintelligence and capacity for self-reflection. This intellectual understanding was not, \nhowever, accompanied by an emotionAlly positive experien~ of himself vis-a-vis others. \nThis is an important aspect ofwha~ he gained.during his stay at Southdown. '.fhrough a \nC()mbination of painful self-disclosure, hum.our and a tenacity in working through some \ndifficult relationships with fellow residents, he came to more genuinely accept as part of \nhimself those qualities and gifts so quickly recognized by others, yet so readily discounted \nin his own self-appraisal. Barry not only made significant personal progress, but \ncontributed bandsom~ly to the experience of others in whose groups he participated, and \nwhose respect and friendship he earned. In his recent celebrations of liturgy with them, he \nproved a lucid teacher as well. He will be missed by many among staff and residents alike. \n@ In the overall perspeetive, Barry has made excellent use of his treatment program. A1 this \ntime his depression appears to have largely resolved, he has a more balanced perspective \non the future, and a clearer sense of bis commitment to the church and desire to serve. He \ncontinues to work through issues relating to his family-of-origin. to sexuality, and to the \nproblems of celibate intimacy in general, but is persuasively finn in his resolve to maintain \nappropriate boundaries and limits in all areas of his functioning. \nittbci:tr'Catm~;tea:m!feels:;c0rifidei:t :fo: recommeDaing-<thaU~any,becpermitted ·to:r.etum to \n~me·'fo:rm( of-active ·miniStry. In a man whose internal voice of conscience led him to self­\nreport bis transgression, 'Whose remorse plunged him into a severe depressive episode. and \nwho bas demonstrated honesty in bis interpersonal dealings throughout treatment, ·the' risk \nfo'r·mtift.tHactilig:oUt.:bChaVib\"rS iSilldgecHo'·~\\r~rflo'w, In the interests of the most \nsecure and stable situation possible, however, it is suggested that Barry not be assigned \n. . \n't' Emmanuel Convalesc~t Foundation \nCT JH.221 .14003.0166 \n21101 2004 15:12 FAX 61 3 92257114 PETER OCALL~GHAN 1•1,.., 1 ~=' :;,....; ~C.1· ·...1 • -\"'-A.J 1 n&.1-..;w1't :nu r r CJ ... @023 \nRev. Barry Robinson I Treatment Update - Page 3 \nl can appreciate the concerns and apprehensiveness of administrative responsibility in \nsituations such as this, and know of no way to absolutely guarantee the best outcome for \nall concerned. Nonetheless, there are several factors that speak to a good outlook for \nBany. He has developed a clearly stronger sense ofidentity and self- est~m ; with a \ngreater self·acceptance, he is able (and has begun) to make use of supportive individuals \nand groups that address not only the question of compulsive behaviors. but the dilemmas \nposed by issues of sexual orientation in general, and in the context of ministry in \nparticular; he recognizes circumstances that are negative influences for him, e.g. isolation \nfrom familiar community and relationships; he has demonstrated a willingness to be direct \nand honest about himself in a way that has moderated his fears and strengthened his \npositive interactions with others; he is a gifted and creative man who finds gratification in \napplying his talents in a lively and thoughtful way to his work; and, i.mportantlyt he is \npowerfully motivated to maintain a properly active and well.defined participation in the \nchurch and in ministry. \nI hope what I have described provides you with sufficient information to assist in your \nown decision-making process. If I have not addressed anything of concern to you, or if \nsome elaboration is needed, T would be pleased to speak with you by telephone at your \nconvenience. As may be evident, the staff and residents alike at Southdown regard Barry \nwith respect and a.ffe~on. T hope that he will have the opportunity at home to regain the \ntrust we believe can be placed in him. \nSincerely, \n~~~ r \nShauna Corbin, PhD \nPrimary Therapist \nThe contents of this letter have been reviewed artd approved by the Executive Director. \n~~~ \nDonna J. Mark.ham. OP, PhD \n• \n't' Emmanuel Convalescent Foundation ",
+    "text_excerpt": "_ _ 2_11_0_1_ 2_0_0_4 _1_5_: l_l_FA_X__;6 1;;__::_3 _.:9:....:2~2 =-5 7:....:1:..:.1.;:...4 _ _ ----2..JPETER OCALLAGHAN \n::>UU ! n l.JU\\.llf'I \nSouthdown \n1335 St. John'• Slderoad East \nR.R. #2 . \nAurora, Ontario L4G 3G8 \nCanada . \nTelephone/FBJ< (905) 727-4214 \nApril 30, 1995 \nMonsignor Ocrald Cudmore \n( Vfoar General \nDiocesan Centre \nP.0 .Box 146 \nEast Melbourne, Victoria \nAustralia 3002 \n(f:} Dear Monsignor Cudmore: \nRe: Father Barry Robinson \nCTJH.221 .1 4003.0164 \n1gJ021 \nI hope that by the time you read this, your tecuperation from surgery wiJI have been rapid \nand complete. While I was sorry not to have the opporturuty to meet with you directly, it \nwas a pleasure to once again see and talk with Father Brian Cosgriff. I appreciate the \ninterest and efforts by you both to actively participate in this review of treatment, and I \ntrust that by this time Father Cosgriff has shared with you some of his impressions \nregarding Father Ba.ny RobinsOt\\'s stay here at Southdown. A$ you know, Barry has just \ncompleted a six-mon~ treatment program, the various components of which I have \ndescribed previously. I will focus here on the progress observed, issu~ that remain to be \npursued in.future, and recommendations as supported by the full treatment team. \nBarry arrived at Southdown still suffering a marked degree of depression. Though not as \nprofound as six months earlier, he continued to feel quite guilt--ridden, pessimistic and \nruminative. Under the supervision of our consulting psychiatrist, his medications were \ngradually modified to a regime of20 mg. daily of the anti-depressant Paxil, resulting in \nsignilk.ant remissio.n of symptoms by the time of discharge. At this time. Barry's mood is \nmuch improved, he is less preoccupied with events and decisions that he cannot influence \nor change, he has maintained a clear perception of his own level of respon51'\"bility in what \nhu happened pre\\liously, and has an appropriately realistic, yet hopeful. future-orientation. \nBarry bas been consistently active in all treatment modalities, both individual and group, \nand has been particularly responsive to the expressive therapies such as bioenergetics and \npsychodrama, which appeal to his creativity. In daily group psychotherapy he has \nremained a challenging group member, willing to solf·disctose and often the first to tackle \ndifficult issues with regard to himself and others alike. Notably, over the course of the \nmonths, his verbal participation became less strident, with a greater measure of calmness \n• \n't' Emmanuel ConYalt$C81lt Foundation \nCT JH.221.14003.0165 \n21101 2004 15 :11 FAX 61 3 92257114 PETER OCALLAGHAN \n::;,uu 1MJ.!UWl'I \nIll 022 \nRev. Barry Robinson I Treatment Update - Page 2 \nand capacity to allow others their own perspective and limitations. Paralleling this shift \nwas greatcr,access to his own feelings of vulnerability, sadness and fear, and a recognition \nthat these aftects had often been disguised behind anger and his provocative challenges to \nothers. While still confrontive, his interventions became gentler, more invitational than \ndemanding. \nAmong the issues that Ban)' explored were: his tendency to identify with the pain of \nothers, together with an inclination to become overinvolved in the solving of their \nproblems; his disappointments in, and acceptance o( others with whom he developed \nmeaningful relationships~ conflicts regarding sexuality and greater self-acceptance of his \nown sexual orientation; the potential for, and experience of, a broader range of non­\nsexuali.zed, intimate and satisfying relationships in his life; and factors contributing to his \npast acting~ut b~viors . With respect to the latter, Barry made very good use of a \nweekly, in-house relapse prevention program, through which he developed much sharper \nawareness of the cycle of' feelings and assumptions leading to negative behaviors and to an \neven more negative self-view. This a1so allowed him to develop a more active problcm-\n~1}9 solving approach to difficult situations and circumstances. He made good use of both an \ninformal support group in the house and regular attendance at an SLAA 12-Step program. \nPrior to his arrival at Southdown, Barry had already developed considerable insight into \nthe dynamics of his problems, a function of his previous treatment as well as his native \nintelligence and capacity for self-reflection. This intellectual understanding was not, \nhowever, accompanied by an emotionAlly positive experien~ of himself vis-a-vis others. \nThis is an important aspect ofwha~ he gained.during his stay at Southdown. '.fhrough a \nC()mbination of painful self-disclosure, hum.our and a tenacity in working through some \ndifficult relationships with fellow residents, he came to more genuinely accept as part of \nhimself those qualities and gifts so quickly recognized by others, yet so readily discounted \nin his own self-appraisal. Barry not only made significant personal progress, but \ncontributed bandsom~ly to the experience of others in whose groups he participated, and \nwhose respect and friendship he earned. In his recent celebrations of liturgy with them, he \nproved a lucid teacher as well. He will be missed by many among staff and residents alike. \n@ In the overall perspeetive, Barry has made excellent use of his treatment program. A1 this \ntime his depression appears to have largely resolved, he has a more balanced perspective \non the future, and a clearer sense of bis commitment to the church and desire to serve. He \ncontinues to work through issues relating to his family-of-origin. to sexuality, and to the \nproblems of celibate intimacy in general, but is persuasively finn in his resolve to maintain \nappropriate boundaries and limits in all areas of his functioning. \nittbci:tr'Catm~;tea:m!feels:;c0rifidei:t :fo: recommeDaing-<thaU~any,becpermitted ·to:r.etum to \n~me·'fo:rm( of-active ·miniStry. In a man whose internal voice of conscience led him to self­\nreport bis transgression, 'Whose remorse plunged him into a severe depressive episode. and \nwho bas demonstrated honesty in bis interpersonal dealings throughout treatment, ·the' risk \nfo'r·mtift.tHactilig:oUt.:bChaVib\"rS iSilldgecHo'·~\\r~rflo'w, In the interests of the most \nsecure and stable situation possible, however, it is suggested that Barry not be assigned \n. . \n't' Emmanuel Convalesc~t Foundation \nCT JH.221 .14003.0166 \n21101 2004 15:12 FAX 61 3 92257114 PETER OCALL~GHAN 1•1,.., 1 ~=' :;,....; ~C.1· ·...1 • -\"'-A.J 1 n&.1-..;w1't :nu r r CJ ... @023 \nRev. Barry Robinson I Treatment Update - Page 3 \nl can appreciate the concerns and apprehensiveness of administrative responsibility in \nsituations such as this, and know of no way to absolutely guarantee the best outcome for \nall concerned. Nonetheless, there are several factors that speak to a good outlook for \nBany. He has developed a clearly stronger sense ofidentity and self- est~m ; with a \ngreater self·acceptance, he is able (and has begun) to make use of supportive individuals \nand groups that address not only the question of compulsive behaviors. but the dilemmas \nposed by issues of sexual orientation in general, and in the context of ministry in \nparticular; he recognizes circumstances that are negative influences for him, e.g. isolation \nfrom familiar community and relationships; he has demonstrated a willingness to be direct \nand honest about himself in a way that has moderated his fears and strengthened his \npositive interactions with others; he is a gifted and creative man who finds gratification in \napplying his talents in a lively and thoughtful way to his work; and, i.mportantlyt he is \npowerfully motivated to maintain a properly active and well.defined participation in the \nchurch and in ministry. \nI hope what I have described provides you with sufficient information to assist in your \nown decision-making process. If I have not addressed anything of concern to you, or if \nsome elaboration is needed, T would be pleased to speak with you by telephone at your \nconvenience. As may be evident, the staff and residents alike at Southdown regard Barry \nwith respect and a.ffe~on. T hope that he will have the opportunity at home to regain the \ntrust we believe can be placed in him. \nSincerely, \n~~~ r \nShauna Corbin, PhD \nPrimary Therapist \nThe contents of this letter have been reviewed artd approved by the Executive Director. \n~~~ \nDonna J. Mark.ham. OP, PhD \n• \n't' Emmanuel Convalescent Foundation "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "April 30, 1995"
+      ],
+      "bates_or_control": [
+        "reflection"
+      ],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<4103614A654496F58A73E01CB9D7AC7A><B4D8163BF6E2124EBA0462C76CC514B3>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.14003.0164.riv",
+      "{'x-default': 'CTJH.221.14003.0164.riv'}",
+      "_ _ 2_11_0_1_ 2_0_0_4 _1_5_: l_l_FA_X__;6 1;;__::_3 _.:9:....:2~2 =-5 7:....:1:..:.1.;:...4 _ _ ----2..JPETER OCALLAGHAN ::>UU ! n l.JU\\.llf'I"
+    ]
+  },
+  "analysis_fingerprint": "f52e313cf286760c7e61474c291293f44a5f22d16e4eb4cb6de658c7ab237032",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\18\\1859d80b12d0cd7339369f9483e06cf0acd394d170cd000c8850b0b467d8c16b.v001.json"
+}

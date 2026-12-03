@@ -1,0 +1,65 @@
+{
+  "boundary": "UNRESOLVED_RELEVANCE controls are retained as ambiguity boundaries, not treated as irrelevant facts.",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "controls": [
+    {
+      "control_id": "P2-NEG-001",
+      "control_kind": "independent_generic_name_collision",
+      "doc_url": "https://doi.org/10.1086/630826",
+      "expected_gate": "IRRELEVANT",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "page",
+      "independence_status": "independent generic negative control",
+      "result_url": "https://doi.org/10.1086/630826",
+      "snippet": "Report of the Royal Commission on Child Endowment or Family Allowances.",
+      "source": "crossref",
+      "source_basis": "P1-ZERO-FETCH",
+      "title": "Memorandum on Family Allowances"
+    },
+    {
+      "control_id": "P2-NEG-002",
+      "control_kind": "independent_generic_institution",
+      "doc_url": "https://example.edu/corpus-christi-annual-report.pdf",
+      "expected_gate": "IRRELEVANT",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "pdf",
+      "independence_status": "independent generic negative control",
+      "result_url": "https://example.edu/corpus-christi-annual-report.pdf",
+      "snippet": "Seminary staffing and parish administration; no Family-network entity or target property.",
+      "source": "example repository",
+      "source_basis": "P1-V7-CONTROLS; local Case Study 35 review registers",
+      "title": "Corpus Christi College annual administration report"
+    },
+    {
+      "control_id": "P2-NEG-003",
+      "control_kind": "independent_scope_boundary",
+      "doc_url": "https://example.edu/CTJH.0001.001.0295_2.pdf",
+      "expected_gate": "UNRESOLVED_RELEVANCE",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "pdf",
+      "independence_status": "independent negative/scope-boundary control",
+      "result_url": "https://example.edu/CTJH.0001.001.0295_2.pdf",
+      "snippet": "CTJH.0001.001.0295_2; the family is to be contacted in a clerical-abuse administrative context.",
+      "source": "local excerpt control",
+      "source_basis": "P2-COURT-009; P1-V7-CONTROLS",
+      "title": "The family of a complainant in an Archdiocese administrative record"
+    },
+    {
+      "control_id": "P2-NEG-004",
+      "control_kind": "ambiguous_newhaven_boundary",
+      "doc_url": "https://www.gov.uk/newhaven-annual-report.pdf",
+      "expected_gate": "UNRESOLVED_RELEVANCE",
+      "fetch_policy": "mock classification only; no fetch",
+      "filetype": "pdf",
+      "independence_status": "independent ambiguity control; not a false-positive Family match",
+      "result_url": "https://www.gov.uk/newhaven-annual-report.pdf",
+      "snippet": "Newhaven local meeting and fundraising report; no hospital, Family, court or property connection.",
+      "source": "government-hosted unrelated record",
+      "source_basis": "P1-GATE-QA; Newhaven identity-separation rule",
+      "title": "Newhaven local fundraising annual report"
+    }
+  ],
+  "generated_at": "2026-12-02T12:00:00Z",
+  "schema": "govdoc.case35.phase2.negative_controls",
+  "schema_version": 1
+}

@@ -1,0 +1,186 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149362.2929966,
+  "sha256": "a296dfd94b2cdc19f2ddbf625f0808d6d28cdd29e380fe9badbb202cd7bf68b9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0253_R.pdf",
+    "name": "CTJH.221.06045.0253_R.pdf",
+    "size": 3136262,
+    "mtime": 1795422754.8958094,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0253_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0253_R.pdf",
+      "retrieved_at": "2026-12-01T18:22:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0253_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06045.0253_R",
+      "CTJH.221.06045.0254_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06045.0253_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06045.0253_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 3136262,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "3879ef592871ab409f2b4a2dff165d81",
+        "truncated": false
+      },
+      "ñ‘ÓA−†ìE–Wƒ‘ÂãÎÔ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130134446+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130134446+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "30/11/2015",
+      "/iCourts.Stamper.Time": "1:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T02:44:46",
+      "xmp_modify_date": "2015-11-30T02:44:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T02:44:46",
+      "xmpmm_document_id": "uuid:7a3d3607-496e-46f4-ba0d-f1bb7766cabf",
+      "xmpmm_instance_id": "uuid:3a7eccd2-0f4e-4d39-8c1c-27341e53724f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2119,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.92,
+            "top": 856.6,
+            "width": 621.92,
+            "height": 869.6
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.92,
+            "top": 856.6,
+            "width": 621.92,
+            "height": 869.6
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1798,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.6,
+            "top": 855.4,
+            "width": 617.6,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.6,
+            "top": 855.4,
+            "width": 617.6,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9262ff4bec17234e2627ba4bdc5ff10ec88b529603f924a54da0b4c4e5f5faee",
+    "text_chars": 3918,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a2\\a296dfd94b2cdc19f2ddbf625f0808d6d28cdd29e380fe9badbb202cd7bf68b9.v001.txt",
+    "text": "• \n•• \n~TH \nREDACTED \nMonday 27th may 1991 \nMy Lord Bishop Perkins, \nCC His Grace Archbishop F. Little. \nI first met Fr. Daniel at Our Lady of Victories when he was moved there as \nthe Assistant Priest, approximately four years ago. In that time I developed a large amount \nof trust, as I often sought advice and Confession from him. With his move to Healesville, I \nknew I would not be able to see him very often, however I still drove up to visit him from \ntime to time, even staying the night sometimes at his invitation. In January I visited him \nagain shortly before going to the ACT for a month's trip, on approximately the 23rd of that \nmonth. As I was staying the night and need not worry about my Blood Alcohol Content for \ndriving, I felt free to drink a large amount of alcohol which we both did. Upon retiring I \nsuddenly found myself being slowly coerced into impure activities. Still having some self \ncontrol left, I managed to get D. Daniel to leave the room before any act of complete \nsodomy took place. \nAlthough being very busy preparing for my trip to the ACT, D. Daniel called \nmy home asking if I could come up again and say goodbye on the Sunday afternoon before \nleaving on Monday. That was a nice enough 'official reason' for the visit, but he wanted to \napologise for the previous events and encourage my silence, outside of my Confession . \nThis completely unnecessary trip, I didn't have the time with my preparations, is a very \nverifiable one as REDACTED Not to mention that my parents \nwondered why I had to go up again when I had only seen him a few days beforehand -\nwhat is wrong with the telephone? To talk we took his dog for a short walk. \nSo I decided that this event was just a very serious but isolated event and \nlife should continue as quickly as possible. My silence was assured. \nLast Saturday night, the 25th of May, I visited him again to talk over some \nmatters of Confession - although I did not go there for, or receive absolution on either trip. \nBeing a very proud person, this was also to test the waters and see if the first event was \nPage 1 \nCTJH.221.06045.0253_R\nl . I \njust an accident. I was well resolved to let nothing similar happen again. The resolve was \nthere, but still he had started impure actions and I quickly found myself pushing him away. \nOn this occasion I brought with me one drink for the evening. He asked me to drive down \nand buy a large bottle of what I was drinking and a slab for him. This time I ensured I did \nnot loose all judgment, evidently he did not. \nLast night I made the decision to tell my girl friend about this, and later in the \nevening I broke down again and told my parents. After finally talking about it openly I \nrealised the pattern of what I was saying was very frightening not just for myself, but for \nanyone else who trusts him. In the first instance I felt it was just me, and just that once. \nLast night I felt it was just me. When my girlfriend said he could be doing the same to \nother younger boys, or girls, I suddenly realised that I was giving the classic lines of many \nother victims. \nOn both occasions my silence was encouraged under the banner of 'the \nseal of confession'. I left Healesville at 7:30am yesterday morning and when I was back at \nhome, I was convinced that first occurrence was not as unplanned as I had thought - given \nthe outcome of the second. (Although incredibly foolish, it did in the end seNe its purpose \nof a test). I realised that I was under no way obliged to remain silent, only for my own \nanonymity. Although incredibly painful ta release that anonymity, I have realised that I must \nin case there are others who need protection. \nSo although nothing may came of this letter, if there are others, then there is \ndefinitely a major problem. \nBTH \n-REDACTED \nREDACTED \nPage 2 \nij ). IBTH I ,hv~ '2. o ,~ rJ,i,~)__ , c7 I . \nJ~ -~~ .~, / ~~ - ~ ;/A~~-\nCTJH.221.06045.0254_R",
+    "text_excerpt": "• \n•• \n~TH \nREDACTED \nMonday 27th may 1991 \nMy Lord Bishop Perkins, \nCC His Grace Archbishop F. Little. \nI first met Fr. Daniel at Our Lady of Victories when he was moved there as \nthe Assistant Priest, approximately four years ago. In that time I developed a large amount \nof trust, as I often sought advice and Confession from him. With his move to Healesville, I \nknew I would not be able to see him very often, however I still drove up to visit him from \ntime to time, even staying the night sometimes at his invitation. In January I visited him \nagain shortly before going to the ACT for a month's trip, on approximately the 23rd of that \nmonth. As I was staying the night and need not worry about my Blood Alcohol Content for \ndriving, I felt free to drink a large amount of alcohol which we both did. Upon retiring I \nsuddenly found myself being slowly coerced into impure activities. Still having some self \ncontrol left, I managed to get D. Daniel to leave the room before any act of complete \nsodomy took place. \nAlthough being very busy preparing for my trip to the ACT, D. Daniel called \nmy home asking if I could come up again and say goodbye on the Sunday afternoon before \nleaving on Monday. That was a nice enough 'official reason' for the visit, but he wanted to \napologise for the previous events and encourage my silence, outside of my Confession . \nThis completely unnecessary trip, I didn't have the time with my preparations, is a very \nverifiable one as REDACTED Not to mention that my parents \nwondered why I had to go up again when I had only seen him a few days beforehand -\nwhat is wrong with the telephone? To talk we took his dog for a short walk. \nSo I decided that this event was just a very serious but isolated event and \nlife should continue as quickly as possible. My silence was assured. \nLast Saturday night, the 25th of May, I visited him again to talk over some \nmatters of Confession - although I did not go there for, or receive absolution on either trip. \nBeing a very proud person, this was also to test the waters and see if the first event was \nPage 1 \nCTJH.221.06045.0253_R\nl . I \njust an accident. I was well resolved to let nothing similar happen again. The resolve was \nthere, but still he had started impure actions and I quickly found myself pushing him away. \nOn this occasion I brought with me one drink for the evening. He asked me to drive down \nand buy a large bottle of what I was drinking and a slab for him. This time I ensured I did \nnot loose all judgment, evidently he did not. \nLast night I made the decision to tell my girl friend about this, and later in the \nevening I broke down again and told my parents. After finally talking about it openly I \nrealised the pattern of what I was saying was very frightening not just for myself, but for \nanyone else who trusts him. In the first instance I felt it was just me, and just that once. \nLast night I felt it was just me. When my girlfriend said he could be doing the same to \nother younger boys, or girls, I suddenly realised that I was giving the classic lines of many \nother victims. \nOn both occasions my silence was encouraged under the banner of 'the \nseal of confession'. I left Healesville at 7:30am yesterday morning and when I was back at \nhome, I was convinced that first occurrence was not as unplanned as I had thought - given \nthe outcome of the second. (Although incredibly foolish, it did in the end seNe its purpose \nof a test). I realised that I was under no way obliged to remain silent, only for my own \nanonymity. Although incredibly painful ta release that anonymity, I have realised that I must \nin case there are others who need protection. \nSo although nothing may came of this letter, if there are others, then there is \ndefinitely a major problem. \nBTH \n-REDACTED \nREDACTED \nPage 2 \nij ). IBTH I ,hv~ '2. o ,~ rJ,i,~)__ , c7 I . \nJ~ -~~ .~, / ~~ - ~ ;/A~~-\nCTJH.221.06045.0254_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06045.0253_R",
+        "CTJH.221.06045.0254_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06045.0253_R",
+        "CTJH.221.06045.0254_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "control left"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "• ••"
+    ]
+  },
+  "analysis_fingerprint": "206b03c0c01360fa824d5aabb4ef3204f223e27908dd9156c73e0238cd70213e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a2\\a296dfd94b2cdc19f2ddbf625f0808d6d28cdd29e380fe9badbb202cd7bf68b9.v001.json"
+}

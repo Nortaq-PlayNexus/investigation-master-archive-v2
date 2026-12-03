@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147916.8419352,
+  "sha256": "320da56f4f63b1d26be11ebf3bea0fe520f744bbf1432e1bb8abe9307ac8f727",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0097_R.pdf",
+    "name": "CTJH.221.06039.0097_R.pdf",
+    "size": 153155,
+    "mtime": 1795422304.0349598,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0097_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0097_R.pdf",
+      "retrieved_at": "2026-12-01T17:58:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0097_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0097_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0097_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0097_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 153155,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "‚*ìáGÉÄL⁄NiU\u0014P+Ì",
+      {
+        "hex": "ee2a5d64dba6204c9077f7048a55ce16",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184353+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184353+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:53",
+      "xmp_modify_date": "2015-11-11T07:43:53",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:53",
+      "xmpmm_document_id": "uuid:3d26cf7c-7474-4441-9e45-293eb6104e58",
+      "xmpmm_instance_id": "uuid:b6ad7eaa-7e94-42cc-ac6a-e69945af8cd5",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 269,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 591.0,
+            "top": 571.0,
+            "width": 604.0,
+            "height": 584.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 591.0,
+            "top": 571.0,
+            "width": 604.0,
+            "height": 584.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "dd9d733c0dcb8723324e211ce74f9a595c0a0a4b18eebca8d6d07f22e7647050",
+    "text_chars": 269,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\32\\320da56f4f63b1d26be11ebf3bea0fe520f744bbf1432e1bb8abe9307ac8f727.v001.txt",
+    "text": "/..A. . ~ :- 7?' : /3 gfu .----. \n~ \nREDACTED \nTELEPf-IONE: 662 1977 \n·v1CAR GENERAL \nCATHOLIC DIOCESAN . CENTRE \n393 Al.BERT STREET \nEAST MEI.BOURNE 3002 \nCORRESPONDENCE TO: \nBOX 146 ·i>.o . . EAST MEI.BOURNE ·soo2 \n, : • ,, 1 \nREDACTED REDACTED \nCTJH.221.06039.0097_R",
+    "text_excerpt": "/..A. . ~ :- 7?' : /3 gfu .----. \n~ \nREDACTED \nTELEPf-IONE: 662 1977 \n·v1CAR GENERAL \nCATHOLIC DIOCESAN . CENTRE \n393 Al.BERT STREET \nEAST MEI.BOURNE 3002 \nCORRESPONDENCE TO: \nBOX 146 ·i>.o . . EAST MEI.BOURNE ·soo2 \n, : • ,, 1 \nREDACTED REDACTED \nCTJH.221.06039.0097_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0097_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0097_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "/..A. . ~ :- 7?' : /3 gfu .----. ~"
+    ]
+  },
+  "analysis_fingerprint": "993e8b8143a308771bfe9aa07b4b428d7370828f97feb2430f1a7ed8b45afabd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\32\\320da56f4f63b1d26be11ebf3bea0fe520f744bbf1432e1bb8abe9307ac8f727.v001.json"
+}

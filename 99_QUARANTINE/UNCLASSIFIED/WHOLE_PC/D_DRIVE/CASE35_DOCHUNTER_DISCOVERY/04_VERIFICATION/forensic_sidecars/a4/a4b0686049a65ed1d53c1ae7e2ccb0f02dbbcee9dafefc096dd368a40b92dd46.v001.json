@@ -1,0 +1,208 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147257.160131,
+  "sha256": "a4b0686049a65ed1d53c1ae7e2ccb0f02dbbcee9dafefc096dd368a40b92dd46",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0091_R.pdf",
+    "name": "CTJH.221.06008.0091_R.pdf",
+    "size": 310372,
+    "mtime": 1795422220.2730875,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0091_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0091_R.pdf",
+      "retrieved_at": "2026-12-01T17:47:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0091_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06008.0091_R",
+      "CTJH.221.06008.0092_R",
+      "CTJH.221.06008.0093_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06008.0091_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06008.0091_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 310372,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Ë²ê¦_KËMŸ)W¤6‘þÒ",
+      {
+        "hex": "ddf49ea8963d404b90eb138703168052",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123134547+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123134547+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:45:47",
+      "xmp_modify_date": "2015-11-23T02:45:47",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:45:47",
+      "xmpmm_document_id": "uuid:5d801615-5c95-402b-b195-e8c59532c332",
+      "xmpmm_instance_id": "uuid:ef37900e-97ae-430e-8eb4-87c23e7cd98a",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1681,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 860.0,
+            "width": 618.0,
+            "height": 873.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 860.0,
+            "width": 618.0,
+            "height": 873.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2800,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 860.2,
+            "width": 615.44,
+            "height": 873.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 860.2,
+            "width": 615.44,
+            "height": 873.2
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1964,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 860.2,
+            "width": 615.44,
+            "height": 873.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 860.2,
+            "width": 615.44,
+            "height": 873.2
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d51092e4f8b435123398f4c222cf243fd76f0f5c778b1494162a37a547015de8",
+    "text_chars": 6447,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a4\\a4b0686049a65ed1d53c1ae7e2ccb0f02dbbcee9dafefc096dd368a40b92dd46.v001.txt",
+    "text": "·. \nRev. T. M. Doyle, \nDirector, \nCatholic \nEducation Office, \nP.O. Box 146, \nEAST MEI .BOURNE, VIC. 3002. \nDear Sir, \nREDACTED \nNORTH RICHMOND, VIC. 3121. \n15th December, 1993. \nRE:- FAJHER BIT.I. BAKER., PAR!SH PRIEST, \nST JAMF,S SCHQOL, DAVISON STR EITT, \nNORTH RICHMOND \nWe are writing to you on behalf of the Parents' Association of St James School, North \nRichmond on a matter of grave cone em \nOn the evening ofTuesday, 7tb December, 1993 our Parents' Association held its final \nmeeting for the year - an infonnal get together to farewell Mrs. Patricia Taylor, our \nPrincipal, who is leaving the School after nine years. It was meant to be a celebration -\nour opportunity to thank Mrs. Taylor for looking after our children. \nFather Bill Baker arrived at this meeting at 7.00 p.m He was obviously highly \nintoxicated and smelled very strongly of alcohol. \nThere were ten women present during the initial stages of the meeting. Mrs. Taylor \ntook the opportunity to thank the Parents' Association for all of the assistance we have \ngiven to the School. She complemented us, saying what a fine group we had been and \nbow much the support given had meant to the School. \nFather Baker then took \"control\"ofthe meeting. We were shocked and upset at the way \nin which he rebuked what Mrs. Taylor had said and proceeded to humiliate all who \nwere there. \nFather Baker made very strong and derogatory statements which related to the path he \nbelieved our School would take in the future and how he believed our Parents' \nAssociation should fimction in the future. We took great offence to the statements \nFather Baker made relating to the following:-\n..... 21 \nCTJH.221.06008.0091_R\n-2-\n1. The nature of our School in terms of non-Catholic enrolments and the fact the \nhe could not see the School being able to exist for much longer in its present \nform. We believe that our School plays a very active role in the mission of \nthe Catholic Church in Australia \n2. The composition of our Parents' Association. Father Baker kept insisting \nthat the group of people who came to the meeting were not a \"representative\" \ngroup of School parents. He claimed this on what appeared to be two grooods:-\n(a) There were no men present He proceeded to ask where all the \nmen were. His tone of voice and body language suggested very \nstrongly that because we were women, we were insignificant. \n(b) \nThe women present folt that the remarks made were directed to \nthem personally. We replied to Father Baker explaining where \n\"the men\" were - one woman's husband was interstate working and \nanother woman's husband died recently. Both these men, \nincidentally, still are and, in the latter case, were extremely hard \nworkers for the Parish when circumstances called for it. In fact, \nmost men of the Parish contribute when the occasion is appropriate. \nSeveral of the other women were single parents who were offended \nby his remarks. \nAs for Asian representation, we had two Asian ladies present, one \nwho works as a Teacher's Aide at the School for two hours per week \nand who has children attending the school and one Chinese lady who \nhad not previously attended a Parents' meeting. This lady brought \nher 10 year old daughter along to interpret for her. The child left \nthe room to join the other children in the adjacent hall when the \nmeeting became too unpleasant for her to deal with. We can only \nassume that the mother's impression of the Parents' Group meetings \nis one of unpleasantness and we do not expect that she will attend \nagain. We fear the impressions which will circulate among our School's \nAsian and Chinese population. \nFather Baker continued to berate us for a period of armmd 45 minutes, even objecting \nto one of us who tried to interrupt politely to make a comment Father Baker quashed \nher remarks stating that she should let him finish first. For fear of saying something she \nmight regret, this mother retreated from the meeting. \nThis meeting was the first of our meetings to which Father Baker has come. When he \narrived in our Parish eighteen months ago, he made it very clear that he had enough of \nmeetings and groups and did not wish to be involved with us or any other Parish group. \nDespite this, he complained on more than one occasion during the meeting that he had \nnot been invited to our meetings, implying that we had excluded him. He was corrected \non each occasion and reminded of his initial response to our group. \n.. ... 31 \nCTJH.221.06008.0092_R\n-3-\nWe have decided to put this complaint in writing to you as it is the last straw. For \neighteen months we have put up with Father Baker's unwillingness to participate or co­\noperate in the affairs of the School, his condescending manner, his bigoby, his \ndrunkenness, his apparently vindictive nature and his general behaviour, most \nwibefitting his position as Parish Priest \nWe are very worried about the image being portrayed to our children and to the Parish \nand School community. There were a large number of children present on the evening \nconcerned and they have now spread the word about the School that \"Father Baker is a \ndrunk\". \nPlease treat this as a matter of extreme seriousness. We feel that irmnediate action is \nrequired to prevent Father Baker from further banning the School commwiity which we \nhave worked so hard to build over the past several years. We demand the immediate \nreplacement ofFather Baker as Parish Priest and bis complete removal from the Parish. \nWhilst he may have the pity of most and the r.-ympathy of some, he does not have the \nrespect of any within the Parents' Association. \nAs to his future within the wider Christian connnwiity, the decision is obviously yours. \nFather Baker clearly has a problem with alcohol. As such, he should not be placed in a \nposition of authority or where he can influence young people. He does need and should \nreceive help and support. Our Parish is not equipped to provide that help and support, \nnor should any Parish be burdened with such a responsibility. \nOur new Principal for 1994 will need the support of a Parents' Association with a high \nmorale and desire to work for the School. Such a group cannot be guarnntied whilst \nFather Baker remains in charge of the Parish. \nYours sincerely, \nFORAND ON BEHALF OF ST. JAMES \nP'AlmN'fS' ASSOCIATION, \nL rI., . '-/ ;-,. .. :> \n. - ~ . \n(Mrs.) PAM PLANT. \nPresident. \n(Mrs,) MARGAREr PJilJAJl, \nVice-President. \nCTJH.221.06008.0093_R",
+    "text_excerpt": "·. \nRev. T. M. Doyle, \nDirector, \nCatholic \nEducation Office, \nP.O. Box 146, \nEAST MEI .BOURNE, VIC. 3002. \nDear Sir, \nREDACTED \nNORTH RICHMOND, VIC. 3121. \n15th December, 1993. \nRE:- FAJHER BIT.I. BAKER., PAR!SH PRIEST, \nST JAMF,S SCHQOL, DAVISON STR EITT, \nNORTH RICHMOND \nWe are writing to you on behalf of the Parents' Association of St James School, North \nRichmond on a matter of grave cone em \nOn the evening ofTuesday, 7tb December, 1993 our Parents' Association held its final \nmeeting for the year - an infonnal get together to farewell Mrs. Patricia Taylor, our \nPrincipal, who is leaving the School after nine years. It was meant to be a celebration -\nour opportunity to thank Mrs. Taylor for looking after our children. \nFather Bill Baker arrived at this meeting at 7.00 p.m He was obviously highly \nintoxicated and smelled very strongly of alcohol. \nThere were ten women present during the initial stages of the meeting. Mrs. Taylor \ntook the opportunity to thank the Parents' Association for all of the assistance we have \ngiven to the School. She complemented us, saying what a fine group we had been and \nbow much the support given had meant to the School. \nFather Baker then took \"control\"ofthe meeting. We were shocked and upset at the way \nin which he rebuked what Mrs. Taylor had said and proceeded to humiliate all who \nwere there. \nFather Baker made very strong and derogatory statements which related to the path he \nbelieved our School would take in the future and how he believed our Parents' \nAssociation should fimction in the future. We took great offence to the statements \nFather Baker made relating to the following:-\n..... 21 \nCTJH.221.06008.0091_R\n-2-\n1. The nature of our School in terms of non-Catholic enrolments and the fact the \nhe could not see the School being able to exist for much longer in its present \nform. We believe that our School plays a very active role in the mission of \nthe Catholic Church in Australia \n2. The composition of our Parents' Association. Father Baker kept insisting \nthat the group of people who came to the meeting were not a \"representative\" \ngroup of School parents. He claimed this on what appeared to be two grooods:-\n(a) There were no men present He proceeded to ask where all the \nmen were. His tone of voice and body language suggested very \nstrongly that because we were women, we were insignificant. \n(b) \nThe women present folt that the remarks made were directed to \nthem personally. We replied to Father Baker explaining where \n\"the men\" were - one woman's husband was interstate working and \nanother woman's husband died recently. Both these men, \nincidentally, still are and, in the latter case, were extremely hard \nworkers for the Parish when circumstances called for it. In fact, \nmost men of the Parish contribute when the occasion is appropriate. \nSeveral of the other women were single parents who were offended \nby his remarks. \nAs for Asian representation, we had two Asian ladies present, one \nwho works as a Teacher's Aide at the School for two hours per week \nand who has children attending the school and one Chinese lady who \nhad not previously attended a Parents' meeting. This lady brought \nher 10 year old daughter along to interpret for her. The child left \nthe room to join the other children in the adjacent hall when the \nmeeting became too unpleasant for her to deal with. We can only \nassume that the mother's impression of the Parents' Group meetings \nis one of unpleasantness and we do not expect that she will attend \nagain. We fear the impressions which will circulate among our School's \nAsian and Chinese population. \nFather Baker continued to berate us for a period of armmd 45 minutes, even objecting \nto one of us who tried to interrupt politely to make a comment Father Baker quashed \nher remarks stating that she should let him finish first. For fear of saying something she \nmight regret, this mother retreated from the meeting. \nThis meeting was the first of our meetings to which Father Baker has come. When he \narrived in our Parish eighteen months ago, he made it very clear that he had enough of \nmeetings and groups and did not wish to be involved with us or any other Parish group. \nDespite this, he complained on more than one occasion during the meeting that he had \nnot been invited to our meetings, implying that we had excluded him. He was corrected \non each occasion and reminded of his initial response to our group. \n.. ... 31 \nCTJH.221.06008.0092_R\n-3-\nWe have decided to put this complaint in writing to you as it is the last straw. For \neighteen months we have put up with Father Baker's unwillingness to participate or co­\noperate in the affairs of the School, his condescending manner, his bigoby, his \ndrunkenness, his apparently vindictive nature and his general behaviour, most \nwibefitting his position as Parish Priest \nWe are very worried about the image being portrayed to our children and to the Parish \nand School community. There were a large number of children present on the evening \nconcerned and they have now spread the word about the School that \"Father Baker is a \ndrunk\". \nPlease treat this as a matter of extreme seriousness. We feel that irmnediate action is \nrequired to prevent Father Baker from further banning the School commwiity which we \nhave worked so hard to build over the past several years. We demand the immediate \nreplacement ofFather Baker as Parish Priest and bis complete removal from the Parish. \nWhilst he may have the pity of most and the r.-ympathy of some, he does not have the \nrespect of any within the Parents' Association. \nAs to his future within the wider Christian connnwiity, the decision is obviously yours. \nFather Baker clearly has a problem with alcohol. As such, he should not be placed in a \nposition of authority or where he can influence young people. He does need and should \nreceive help and support. Our Parish is not equipped to provide that help and support, \nnor should any Parish be burdened with such a responsibility. \nOur new Principal for 1994 will need the support of a Parents' Association with a high \nmorale and desire to work for the School. Such a group cannot be guarnntied whilst \nFather Baker remains in charge of the Parish. \nYours sincerely, \nFORAND ON BEHALF OF ST. JAMES \nP'AlmN'fS' ASSOCIATION, \nL rI., . '-/ ;-,. .. :> \n. - ~ . \n(Mrs.) PAM PLANT. \nPresident. \n(Mrs,) MARGAREr PJilJAJl, \nVice-President. \nCTJH.221.06008.0093_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06008.0091_R",
+        "CTJH.221.06008.0092_R",
+        "CTJH.221.06008.0093_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06008.0091_R",
+        "CTJH.221.06008.0092_R",
+        "CTJH.221.06008.0093_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "·. Rev. T. M. Doyle"
+    ]
+  },
+  "analysis_fingerprint": "86d6ebb8f3b8166bfd41742b572c2ea92c545dc25b2ac4ebd533c2739cedeb48",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a4\\a4b0686049a65ed1d53c1ae7e2ccb0f02dbbcee9dafefc096dd368a40b92dd46.v001.json"
+}

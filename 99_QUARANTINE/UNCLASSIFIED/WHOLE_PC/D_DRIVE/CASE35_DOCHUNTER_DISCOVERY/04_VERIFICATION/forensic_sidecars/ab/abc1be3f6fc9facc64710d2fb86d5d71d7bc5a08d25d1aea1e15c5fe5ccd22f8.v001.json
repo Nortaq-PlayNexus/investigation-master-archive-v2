@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144254.0248308,
+  "sha256": "abc1be3f6fc9facc64710d2fb86d5d71d7bc5a08d25d1aea1e15c5fe5ccd22f8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0073.0001.0031_R.pdf",
+    "name": "COM.0073.0001.0031_R.pdf",
+    "size": 483386,
+    "mtime": 1795421641.5253427,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0073.0001.0031_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0073.0001.0031_R.pdf",
+      "retrieved_at": "2026-12-01T16:57:33Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0073.0001.0031_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "COM.0073.0001.0031_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 483386,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "æ¼Æ‹Íql@ª\u0010óý¼žÌö",
+      "›(:×\n(ÅEﬂ*)éym_Ú"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110161015+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151110161015+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:10 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:10:15",
+      "xmp_modify_date": "2015-11-10T05:10:15",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-10T05:10:15",
+      "xmpmm_document_id": "uuid:b1f8eca7-6bae-4891-b257-5de957ebced0",
+      "xmpmm_instance_id": "uuid:1c0a8555-eef4-420f-b21e-ce9ad3b3c5a2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2527,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1514abe764c5b6188ebd560bafa30ee5186504a04f583b7d4357e769f1c09944",
+    "text_chars": 2527,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ab\\abc1be3f6fc9facc64710d2fb86d5d71d7bc5a08d25d1aea1e15c5fe5ccd22f8.v001.txt",
+    "text": "PS.1428.001.0001\n0 \n0 \nFebruary 4, 1998 \nMr. Peter O'Callaghan QC, Independent Conunissioner, \nSuite 36, Level 25, Optus House, \n367 Collins Street, \nMelbourne, 3000 \nDear Sir, \nNazareno F ASCIALE, Catholic priest \nREDACTED \nCarlton North, 3054 \nI hereby apply for compensation from the Melbourne Catholic Archdiocese for indecent assaults \ncommitted on me by Nazareno Fasciale, Catholic priest, in St.Brigid's parish, North Fitzroy, in the 1960s, \nand, also, consequent damage to my personal development which has impacted on my life and which I am \nstill suffering from to this day. \nI reported this matter to the police in 1995 (see enclosed police statement, dated July 19, 1995). My sister, \nliij•fitilll, \"'.ho was also indecently assaulted by Fasciale, lodged a similar complaint to the police about \nthe same time \nm 1995. \nOn October 27,1995, Senior Detective Gary Carson conducted an interview on audio tape with Fasciale \nconcerning the assaults of myself and my sister and also concerning assaults conunitted by Fasciale on \nsome male victims. \nIn the tape, Fasciale makes admissions concerning my sister and I. Fasciale says on the tape that he \nremembers us and he does not dispute our account (in our police statements) of what he did to us; he says \nhe is sorry to hear that we are still suffering from the effects, and he says he wants to apologize. \nWhen I made my police statement, I was not surprised to learn that other victims had already signed \npolice statements about Fasciale. I also learned that the other victims included two women at Geelong \nand one woman at Fitzroy North whose families had reported Fasciale to the church authorities in 1954 \nand 1960 respectively. Despite these \ncomplaints in 1954 and 1960, the church authorities had permitted \nFasciale to continue ministering to children . This makes me very angry at the church seeing as how my \nsister and I could have been spared the anguish we have been through if the church had acted \nappropriately. I now seek restitution from the church. \nThis experience with Fr.Fasciale I feel has ruined my life in a lot of ways. I, also, suffered vaginismus \nand fear of sex as my sister did, and fear of relationships in general. I felt unable to continue my \neducation due to my claustrophobic tendencies; suicidal episodes, deep depressions, lack of self-esteem \netc. I discussed the topic ofFr.Fasciale with a psychiatrist many years later as I couldn't understand why I \nwas the way I was. \nSIGNED: \nREDACTED \nREDACTED \nCOM.0073.0001.0031_R",
+    "text_excerpt": "PS.1428.001.0001\n0 \n0 \nFebruary 4, 1998 \nMr. Peter O'Callaghan QC, Independent Conunissioner, \nSuite 36, Level 25, Optus House, \n367 Collins Street, \nMelbourne, 3000 \nDear Sir, \nNazareno F ASCIALE, Catholic priest \nREDACTED \nCarlton North, 3054 \nI hereby apply for compensation from the Melbourne Catholic Archdiocese for indecent assaults \ncommitted on me by Nazareno Fasciale, Catholic priest, in St.Brigid's parish, North Fitzroy, in the 1960s, \nand, also, consequent damage to my personal development which has impacted on my life and which I am \nstill suffering from to this day. \nI reported this matter to the police in 1995 (see enclosed police statement, dated July 19, 1995). My sister, \nliij•fitilll, \"'.ho was also indecently assaulted by Fasciale, lodged a similar complaint to the police about \nthe same time \nm 1995. \nOn October 27,1995, Senior Detective Gary Carson conducted an interview on audio tape with Fasciale \nconcerning the assaults of myself and my sister and also concerning assaults conunitted by Fasciale on \nsome male victims. \nIn the tape, Fasciale makes admissions concerning my sister and I. Fasciale says on the tape that he \nremembers us and he does not dispute our account (in our police statements) of what he did to us; he says \nhe is sorry to hear that we are still suffering from the effects, and he says he wants to apologize. \nWhen I made my police statement, I was not surprised to learn that other victims had already signed \npolice statements about Fasciale. I also learned that the other victims included two women at Geelong \nand one woman at Fitzroy North whose families had reported Fasciale to the church authorities in 1954 \nand 1960 respectively. Despite these \ncomplaints in 1954 and 1960, the church authorities had permitted \nFasciale to continue ministering to children . This makes me very angry at the church seeing as how my \nsister and I could have been spared the anguish we have been through if the church had acted \nappropriately. I now seek restitution from the church. \nThis experience with Fr.Fasciale I feel has ruined my life in a lot of ways. I, also, suffered vaginismus \nand fear of sex as my sister did, and fear of relationships in general. I felt unable to continue my \neducation due to my claustrophobic tendencies; suicidal episodes, deep depressions, lack of self-esteem \netc. I discussed the topic ofFr.Fasciale with a psychiatrist many years later as I couldn't understand why I \nwas the way I was. \nSIGNED: \nREDACTED \nREDACTED \nCOM.0073.0001.0031_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "COM.0073.0001.0031_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "February 4, 1998",
+        "July 19, 1995"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "PS.1428.001.0001 0"
+    ]
+  },
+  "analysis_fingerprint": "bd02cc448ba21be0cedbffb8dd161d3a923bbfb0eb8edc67bfab810315922bcd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ab\\abc1be3f6fc9facc64710d2fb86d5d71d7bc5a08d25d1aea1e15c5fe5ccd22f8.v001.json"
+}

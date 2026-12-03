@@ -1,0 +1,42 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "created_at": "2026-12-02T13:42:27+00:00",
+  "classification": "UNAVAILABLE_OR_UNRESOLVED; not evidence of absence",
+  "relationship_to_preserved_register": "Append-only Phase 3 observation; known_phase2_unavailable.json was not modified.",
+  "records": [
+    {
+      "action_id": "P3-A07",
+      "candidate_id": "P3-A34-7ff2296ff65e",
+      "identifier": "VPRS 24 item 71 827A",
+      "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2024%2071%20827A",
+      "status": "ACCESS_BLOCKED_WAF_CHALLENGE",
+      "observed_http_status": 202,
+      "captured_document_id": "P3-DOC-f110c818cd53313a",
+      "reason": "Exact PROV search route returned a 2,424-byte AWS WAF verification shell; no item-level catalogue result or Newhaven inquest match was returned.",
+      "next_action": "Use a lawful official/manual route or custodian inquiry to resolve deceased identity, case number, item custody and access status."
+    },
+    {
+      "action_id": "P3-A08",
+      "candidate_id": "P3-A35-5afa43ede1ed",
+      "identifier": "F12/0316",
+      "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316",
+      "status": "ACCESS_BLOCKED_WAF_CHALLENGE",
+      "observed_http_status": 202,
+      "captured_document_id": "P3-DOC-ccce92a7d159b191",
+      "reason": "Exact PROV search route returned a 2,424-byte AWS WAF verification shell; no Department of Health series/item metadata or file contents were returned.",
+      "next_action": "Resolve custodian and series/item through a lawful official/manual route; do not request or infer file contents from the shell."
+    },
+    {
+      "action_id": "P3-A08",
+      "candidate_id": "P3-A36-cf947fb8f785",
+      "identifier": "FOI-00071607",
+      "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=FOI-00071607",
+      "status": "ACCESS_BLOCKED_WAF_CHALLENGE",
+      "observed_http_status": 202,
+      "captured_document_id": "P3-DOC-e007cf77e437f8b7",
+      "reason": "Exact identifier search route returned a 2,424-byte AWS WAF verification shell; agency, series, title and relation to F12/0316 remain unresolved.",
+      "next_action": "Resolve agency and record identity through a lawful official/manual route; no bypass."
+    }
+  ],
+  "boundary": "Challenge-shell captures are transport evidence only and are not evidence that the records exist, do not exist, or are inaccessible in custody."
+}

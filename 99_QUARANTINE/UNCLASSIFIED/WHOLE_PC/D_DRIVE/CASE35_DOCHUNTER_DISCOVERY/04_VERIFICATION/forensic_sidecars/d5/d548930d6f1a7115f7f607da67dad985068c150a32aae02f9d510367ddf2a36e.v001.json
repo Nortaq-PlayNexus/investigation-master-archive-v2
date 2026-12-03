@@ -1,0 +1,182 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142824.5043964,
+  "sha256": "d548930d6f1a7115f7f607da67dad985068c150a32aae02f9d510367ddf2a36e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0242.pdf",
+    "name": "CCI.0247.00002.0242.pdf",
+    "size": 50038,
+    "mtime": 1795421440.3598144,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0242.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0242.pdf",
+      "retrieved_at": "2026-12-01T16:33:44Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0242.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0009",
+      "VIC.0026.0001.001",
+      "CCI.0247.00002.0242"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 50038,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "N[FÜ\u0012d%ÞaÒ›uÆ3›m",
+      {
+        "hex": "52d41e97f5a1ba41811804d3a2adaa63",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201313-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172724+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:13",
+      "xmp_modify_date": "2015-06-30T07:27:24",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:27:24",
+      "xmpmm_document_id": "uuid:390cb015-4c13-48a6-9acc-4030897152bd",
+      "xmpmm_instance_id": "uuid:e834829d-b63f-43be-9ce2-38564c99f3e9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1467,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 617.52,
+            "top": 870.0,
+            "width": 617.52,
+            "height": 870.0
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.92,
+            "right": 614.88,
+            "top": 868.32,
+            "width": 612.48001,
+            "height": 866.4000000000001
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 329,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e6323b1f3231f386e45032385c3dce221893d5e7d92e2a1244a2fa89d537537a",
+    "text_chars": 1797,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d5\\d548930d6f1a7115f7f607da67dad985068c150a32aae02f9d510367ddf2a36e.v001.txt",
+    "text": "CCI.024 7.00002.0242 \nLes \nChris Prowse/RCTCAM \n12/06/2009 03:28PM \nI returned safely this morning. \nI forward the following to you \nTo Les Tomlinson/RCTCAM@MelbourneCatholic \ncc \nbee \nSubject Fw: Fr Ronald Pickering \nRegards and hope the preparations for the BIG day are progressing well \n+Bishop Prowse \n----Forwarded by Chris Prowse/RCTCAM on 12/06/2009 03:32PM---\n\"john creedon\" \n<john.creedon@familycare­\nnottingham.org.uk> \n09/06/2009 06:29 PM \nDear Bishop Christopher, \nTo <cprowse@melbourne.catholic.org.au> \ncc \nSubject Fr Ronald Pickering \nVIC.0026.0001.0009 \nI am the Safeguarding Co-ordinator for Nottingham Diocese,England.Our \nBishop's Chaplain has forwarded to me the following e-mail, sent to him by \nFr John Kyne, Parish Priest of St Hugh's Lincoln. It concerns Ronald \nPickering who died in the hospital there last Saturday. I said I would let \nthe Child Protection Office in Melbourne Archdiocese know, but after \nlooking at your website I couldn't locate it. \nPerhaps you have received this news already? \n\"Dear Colleagues \nOn Saturday I was called to attend Father Ronald Pickering in the County \nHospital, to my surprise I found that he had resided at Branston Booths, \nin my parish, for the past 16 years. Further investigations have \nproved that he was unknown to previous parish priests. I am concerned \nthat his passing might create some press interest, please be aware of \nall of the information that can be found on the internet regarding \n• \n• \nFather Ronald. Should we be contacted by the press it should be \nimportant to emphasise that we had no knowledge of his past history. \nYours sincerely \nJohn\" \nBest wishes \nJohn Creedon \nSafeguarding Co-Ordinator \nNottingham RC Diocese \nFamily Care \nTelephone: 0115 960 3010 \nCCI.024 7.00002.0243 \nVIC.0026.0001.001 0 \n) \n) ",
+    "text_excerpt": "CCI.024 7.00002.0242 \nLes \nChris Prowse/RCTCAM \n12/06/2009 03:28PM \nI returned safely this morning. \nI forward the following to you \nTo Les Tomlinson/RCTCAM@MelbourneCatholic \ncc \nbee \nSubject Fw: Fr Ronald Pickering \nRegards and hope the preparations for the BIG day are progressing well \n+Bishop Prowse \n----Forwarded by Chris Prowse/RCTCAM on 12/06/2009 03:32PM---\n\"john creedon\" \n<john.creedon@familycare­\nnottingham.org.uk> \n09/06/2009 06:29 PM \nDear Bishop Christopher, \nTo <cprowse@melbourne.catholic.org.au> \ncc \nSubject Fr Ronald Pickering \nVIC.0026.0001.0009 \nI am the Safeguarding Co-ordinator for Nottingham Diocese,England.Our \nBishop's Chaplain has forwarded to me the following e-mail, sent to him by \nFr John Kyne, Parish Priest of St Hugh's Lincoln. It concerns Ronald \nPickering who died in the hospital there last Saturday. I said I would let \nthe Child Protection Office in Melbourne Archdiocese know, but after \nlooking at your website I couldn't locate it. \nPerhaps you have received this news already? \n\"Dear Colleagues \nOn Saturday I was called to attend Father Ronald Pickering in the County \nHospital, to my surprise I found that he had resided at Branston Booths, \nin my parish, for the past 16 years. Further investigations have \nproved that he was unknown to previous parish priests. I am concerned \nthat his passing might create some press interest, please be aware of \nall of the information that can be found on the internet regarding \n• \n• \nFather Ronald. Should we be contacted by the press it should be \nimportant to emphasise that we had no knowledge of his past history. \nYours sincerely \nJohn\" \nBest wishes \nJohn Creedon \nSafeguarding Co-Ordinator \nNottingham RC Diocese \nFamily Care \nTelephone: 0115 960 3010 \nCCI.024 7.00002.0243 \nVIC.0026.0001.001 0 \n) \n) "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0009"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0009",
+        "VIC.0026.0001.001"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12/06/2009",
+        "09/06/2009"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "cc"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<4E5B46DC126425DE61D28975C633896D><52D41E97F5A1BA41811804D3A2ADAA63>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CCI.024 7.00002.0242 Les"
+    ]
+  },
+  "analysis_fingerprint": "5153c65fb5f79602e1d9c54399dd58f22cdfc55adb50e864a36434b6664db0e6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d5\\d548930d6f1a7115f7f607da67dad985068c150a32aae02f9d510367ddf2a36e.v001.json"
+}

@@ -1,0 +1,203 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153366.503227,
+  "sha256": "caf70d5d816202a281dfce536065977ebc57ce2bf8268daab9bcad4a1ea8fafc",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0751.pdf",
+    "name": "CTJH.221.06059.0751.pdf",
+    "size": 123716,
+    "mtime": 1795423550.0439405,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0751.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0751.pdf",
+      "retrieved_at": "2026-12-01T19:29:26Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0751.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0751",
+      "CTJH.221.06059.0752",
+      "CTJH.221.06059.0753",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0751.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0751.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 123716,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "<\r_²ˇQ˜BªÃ~˚“9ül",
+      "hM¿ÌR\u0001+N§-^\r:í\u0015Ú"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155452+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155452+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:52",
+      "xmp_modify_date": "2015-11-10T04:54:52",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:52",
+      "xmpmm_document_id": "uuid:78859822-90ef-4477-9317-79c7f3c9504c",
+      "xmpmm_instance_id": "uuid:0c1308b2-278b-4c02-beb7-6213c8a42e9f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1351,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 839.04,
+            "width": 589.44,
+            "height": 839.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 839.04,
+            "width": 589.44,
+            "height": 839.04
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1906,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 839.52,
+            "width": 589.92,
+            "height": 839.52
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 839.52,
+            "width": 589.92,
+            "height": 839.52
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1071,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 839.52,
+            "width": 589.92,
+            "height": 839.52
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 839.52,
+            "width": 589.92,
+            "height": 839.52
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "69540b30590e5f37bffd2d67fef5babab5ee5143122615f462ddf0b83df3a9d0",
+    "text_chars": 4330,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ca\\caf70d5d816202a281dfce536065977ebc57ce2bf8268daab9bcad4a1ea8fafc.v001.txt",
+    "text": "CTJH.221.06059.0751\nSECTION A \nMINUTES OF CURIA MEETING \nTHURSDAY, 13TH MARCH 1996 \n1 . PROPERTY UPDATE \nSales and Purchases - as tabled. \nMr Exell expanded on details regarding processes involved in \npurchase of land in the Hoppers Crossing area. \n2. PARISHES \nReservoir \nMr. Exell commented that this purchase is under way. \nHeidelberg West \nMr. Exell noted that the sale of the Convent at \nHeidelberg West Parish needs to be handled \nsensitively. \nBishop Deakin noted his concern about sale of \npatrimony. \nMr. Exell commented on the total assets of the parish. \nGlenhuntly \nMr. Exell reported that this request for a loan to \nredevelop the parish hall is being assessed. \nDiamond Creek \nThe Vicar General queried the size of the loan to be \ngiven to the parish. \n3. ESTATES \nCallanan \nMr. Exell reported on a letter that he had sent to \nCorrs on this matter. \n4. WEEK-END SUPPLY AND PAYMENT BY PRF \nBishop Connors asked whether other cases could be sighted by \nFather Beasley. Should the supply stipends come only from \nChurch accounts it was asked. ~he Archbishop would need to \ntake advice on Father Beasley's letter. \nMr. Exell requested a copy of Father Beasley's letter. \n5. 6. CATHOLIC THEOLOGICAL COLLEGE, CORPUS CHRISTI COLLEGE \nMr. Exell reported that the recent meeting of the Provincial \nBishops and the Senate of CTC were most useful. \nCTJH.221.06059.0752\n7. \n8. \n9. \n1 0. \n11 . \n1 2. \n2 \nST. PATRICK'S CATHEDRAL - Stage 4 \nMr. Exell reported that Stage 4 was well under way. He also \nresponded to Bishop Deakin by saying that plans for the altar \nand a model of the altar could be available for the next Curia \nmeeting. \nSCHOOLS PROVIDENT FUND - Loans to Religious Orders \nMr. Exell shared with the Curia his thoughts on the vexed \nissues of loans from the Schools Provident Fund to religious \norders usually given with a mortgage over property. He \nreported that a compromise has been worked out that will be \npresented for consideration at the next Finance Council \nMeeting. \nMASTER PLAN \nMr. Exell shared with Curia progress on master planning for \nthe Diocesan Centre and the recent saga of No.228 Victoria \nParade. He responded to Bishop Deakin on the advantage of \npurchasing existing buildings rather than constructing new \nones. Mr. Exell called for opinions on the future use of \npresent Archdiocesan office buildings. He is seeking further \nopinions and advice on further options. \nDIOCESAN BUILDING ARRANGEMENTS \nMr. Exell explained that a review of the Diocesan Building \nCommittee will soon be due. \nSALES TAX MEETING WITH ATO ON CAR POOL \nMr. Exell reported on a recent meeting with the Tax Office \nregarding sales tax arrangements and the new car pool. A \ndecision from this meeting should be ready within a month he \nreported. \nCATHOLIC FAMILY WELFARE BUREAU \nMr. Exell reported on the recent difficulties \n\"Seasons Programme\" and its copyright ownership. \nis to continue following this issue. \nover the \nMr. Exell \nSECTION B \n1. PRAHRAN \nThe Vicar General reported on the pre~ent situation in the \nPrahran Parish. \nCuria members canvassed suggestions to cover the pastoral \nsituation in the coming weeks. \nVicar General to contact the Passionists regarding Father \nHennessey CP, in connection. with the position of Prahran. \nCTJH.221.06059.0753\n2. \n3 \nFATHER N. FASCIALE \nVicar General shared details and funeral arrangements for \nFather Fasciale and his request for Masses to be said. \nBishop Connors noted that Father Barry Hughes should be \napproached first of all to offer these Masses. \n3. MIDDLE PARK/PORT MELBOURNE \nThe Vicar General discussed the partnership model that could \nbe used at Middle Park/Port Melbourne. This needs to be \nclarified further especially regarding any funding that might \nbe incurred for this model. \nThe consensus of the Curia was that the partnership model does \nnot accurately fit the situation at Middle Park/Port \nMelbourne. \nBishop Connors to send a letter to Father Denis Andrews on \nthis matter. \nBishop Deakin commented that he too would like a copy of any \ncorrespondence. \n4. FATHER R. PITTS \nBishop Connors reported on the present situation regarding \nFather Pitts. \n5. FATHER B. CLEARY \nThe Vicar General reported on the possibilities of the \nplacement of Father Cleary in the Archdiocese. \nNext Curia meeting, Thursday, 28th March 1996, at 2.00 pm. ",
+    "text_excerpt": "CTJH.221.06059.0751\nSECTION A \nMINUTES OF CURIA MEETING \nTHURSDAY, 13TH MARCH 1996 \n1 . PROPERTY UPDATE \nSales and Purchases - as tabled. \nMr Exell expanded on details regarding processes involved in \npurchase of land in the Hoppers Crossing area. \n2. PARISHES \nReservoir \nMr. Exell commented that this purchase is under way. \nHeidelberg West \nMr. Exell noted that the sale of the Convent at \nHeidelberg West Parish needs to be handled \nsensitively. \nBishop Deakin noted his concern about sale of \npatrimony. \nMr. Exell commented on the total assets of the parish. \nGlenhuntly \nMr. Exell reported that this request for a loan to \nredevelop the parish hall is being assessed. \nDiamond Creek \nThe Vicar General queried the size of the loan to be \ngiven to the parish. \n3. ESTATES \nCallanan \nMr. Exell reported on a letter that he had sent to \nCorrs on this matter. \n4. WEEK-END SUPPLY AND PAYMENT BY PRF \nBishop Connors asked whether other cases could be sighted by \nFather Beasley. Should the supply stipends come only from \nChurch accounts it was asked. ~he Archbishop would need to \ntake advice on Father Beasley's letter. \nMr. Exell requested a copy of Father Beasley's letter. \n5. 6. CATHOLIC THEOLOGICAL COLLEGE, CORPUS CHRISTI COLLEGE \nMr. Exell reported that the recent meeting of the Provincial \nBishops and the Senate of CTC were most useful. \nCTJH.221.06059.0752\n7. \n8. \n9. \n1 0. \n11 . \n1 2. \n2 \nST. PATRICK'S CATHEDRAL - Stage 4 \nMr. Exell reported that Stage 4 was well under way. He also \nresponded to Bishop Deakin by saying that plans for the altar \nand a model of the altar could be available for the next Curia \nmeeting. \nSCHOOLS PROVIDENT FUND - Loans to Religious Orders \nMr. Exell shared with the Curia his thoughts on the vexed \nissues of loans from the Schools Provident Fund to religious \norders usually given with a mortgage over property. He \nreported that a compromise has been worked out that will be \npresented for consideration at the next Finance Council \nMeeting. \nMASTER PLAN \nMr. Exell shared with Curia progress on master planning for \nthe Diocesan Centre and the recent saga of No.228 Victoria \nParade. He responded to Bishop Deakin on the advantage of \npurchasing existing buildings rather than constructing new \nones. Mr. Exell called for opinions on the future use of \npresent Archdiocesan office buildings. He is seeking further \nopinions and advice on further options. \nDIOCESAN BUILDING ARRANGEMENTS \nMr. Exell explained that a review of the Diocesan Building \nCommittee will soon be due. \nSALES TAX MEETING WITH ATO ON CAR POOL \nMr. Exell reported on a recent meeting with the Tax Office \nregarding sales tax arrangements and the new car pool. A \ndecision from this meeting should be ready within a month he \nreported. \nCATHOLIC FAMILY WELFARE BUREAU \nMr. Exell reported on the recent difficulties \n\"Seasons Programme\" and its copyright ownership. \nis to continue following this issue. \nover the \nMr. Exell \nSECTION B \n1. PRAHRAN \nThe Vicar General reported on the pre~ent situation in the \nPrahran Parish. \nCuria members canvassed suggestions to cover the pastoral \nsituation in the coming weeks. \nVicar General to contact the Passionists regarding Father \nHennessey CP, in connection. with the position of Prahran. \nCTJH.221.06059.0753\n2. \n3 \nFATHER N. FASCIALE \nVicar General shared details and funeral arrangements for \nFather Fasciale and his request for Masses to be said. \nBishop Connors noted that Father Barry Hughes should be \napproached first of all to offer these Masses. \n3. MIDDLE PARK/PORT MELBOURNE \nThe Vicar General discussed the partnership model that could \nbe used at Middle Park/Port Melbourne. This needs to be \nclarified further especially regarding any funding that might \nbe incurred for this model. \nThe consensus of the Curia was that the partnership model does \nnot accurately fit the situation at Middle Park/Port \nMelbourne. \nBishop Connors to send a letter to Father Denis Andrews on \nthis matter. \nBishop Deakin commented that he too would like a copy of any \ncorrespondence. \n4. FATHER R. PITTS \nBishop Connors reported on the present situation regarding \nFather Pitts. \n5. FATHER B. CLEARY \nThe Vicar General reported on the possibilities of the \nplacement of Father Cleary in the Archdiocese. \nNext Curia meeting, Thursday, 28th March 1996, at 2.00 pm. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0751",
+        "CTJH.221.06059.0752",
+        "CTJH.221.06059.0753"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0751",
+        "CTJH.221.06059.0752",
+        "CTJH.221.06059.0753"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<3C0D5FB219511F42AAC37E1E8D39FC6C><684DBFCC52012B4EA72D5E0D3AED15DA>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0751 SECTION A"
+    ]
+  },
+  "analysis_fingerprint": "074aa73b280ea1e9c33bced81350e4bb291ce6be210d255a4cbf1c96757fa685",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ca\\caf70d5d816202a281dfce536065977ebc57ce2bf8268daab9bcad4a1ea8fafc.v001.json"
+}

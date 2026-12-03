@@ -1,0 +1,151 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145391.5684223,
+  "sha256": "4a714d55a3de83954f026507b98da350f6533a8e1b0013c784cd8b10f9e39384",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0175_R.pdf",
+    "name": "COM.0172.0001.0175_R.pdf",
+    "size": 139197,
+    "mtime": 1795421785.9529512,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0175_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0175_R.pdf",
+      "retrieved_at": "2026-12-01T17:16:31Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0175_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0175_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 139197,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0001\u000f7Õº{\fEł\u0011—òÖ©E•",
+      "ÿøì¥I¬-NŽ×éH˙>tQ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184351+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184351+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:51",
+      "xmp_modify_date": "2015-11-11T07:43:51",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:51",
+      "xmpmm_document_id": "uuid:0e26120f-ee54-4614-b3f7-883c7381fca1",
+      "xmpmm_instance_id": "uuid:cee85901-48e1-4c62-b53d-b5476e4443eb",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 820,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "74d1f10b077805c3bcfa18103332ce15d60cd48ac37b696e59ca3d8dc7f92bc0",
+    "text_chars": 820,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4a\\4a714d55a3de83954f026507b98da350f6533a8e1b0013c784cd8b10f9e39384.v001.txt",
+    "text": "REDACTED \nOOVETON. 3177. \n14th October, 1986. \nTO WHOH IT HAY CONCERN \nI am writing th.is letter as a concerned parent of \nHoly Family School, Ooveton. Foremost, I would like to \nvoice my support for Hr. Graeme Sleeman, who I would \nconsider to be the backbone of our school. Unfortunately, \nas Graeme is resigning, I am forced to transfer my daughter \nfrom Holy Family School as I consider It would be detrimental \nfor her to remain there with Fat~er Peter Searson as leader. \nHy views on Father Searson are such because of his \ninhumane attitude towards others (I have voiced this opinion \nin previous letters and visits to the Archdiocese). I believe \nthat he is not fit to be a leader of any Parish and especially \nof any institution involving youth. \nYours sincerely, \nREDACTED \n(Hrs) REDACTED \nCOM.0172.0001.0175_R",
+    "text_excerpt": "REDACTED \nOOVETON. 3177. \n14th October, 1986. \nTO WHOH IT HAY CONCERN \nI am writing th.is letter as a concerned parent of \nHoly Family School, Ooveton. Foremost, I would like to \nvoice my support for Hr. Graeme Sleeman, who I would \nconsider to be the backbone of our school. Unfortunately, \nas Graeme is resigning, I am forced to transfer my daughter \nfrom Holy Family School as I consider It would be detrimental \nfor her to remain there with Fat~er Peter Searson as leader. \nHy views on Father Searson are such because of his \ninhumane attitude towards others (I have voiced this opinion \nin previous letters and visits to the Archdiocese). I believe \nthat he is not fit to be a leader of any Parish and especially \nof any institution involving youth. \nYours sincerely, \nREDACTED \n(Hrs) REDACTED \nCOM.0172.0001.0175_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0175_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "REDACTED OOVETON. 3177"
+    ]
+  },
+  "analysis_fingerprint": "7891064a9189d1d53caa7e7ead6b74c2731712c946c2912a208bd9d55fd2056c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4a\\4a714d55a3de83954f026507b98da350f6533a8e1b0013c784cd8b10f9e39384.v001.json"
+}

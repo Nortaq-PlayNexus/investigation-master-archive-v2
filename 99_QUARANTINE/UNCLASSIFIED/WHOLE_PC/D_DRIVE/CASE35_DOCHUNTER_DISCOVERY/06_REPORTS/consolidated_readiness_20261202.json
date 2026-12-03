@@ -1,0 +1,226 @@
+{
+  "schema": "govdoc.case35.consolidated_readiness",
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T10:25:06Z",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "readiness_status": "BLOCKED",
+  "resume_authorized": false,
+  "acquisition_state": {
+    "worker_stopped": true,
+    "relevance_monitor_stopped": true,
+    "checkpoint_id": 100,
+    "checkpoint_sequence": 100,
+    "run_status": "paused",
+    "stop_reason": "operator paused for critical relevance-gate repair",
+    "live_queue_modified_by_this_audit": false,
+    "production_acquisition_resumed": false,
+    "mass_acquisition_authorized": false
+  },
+  "control_results": {
+    "register": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\v7_control_register_20261202.json",
+    "total_controls": 19,
+    "expected_v7_matches": 19,
+    "expected_v7_mismatches": 0,
+    "official_archdiocese_or_searson_negative_controls": 4,
+    "independent_target_positive_controls": 2,
+    "no_verified_family_linked_structured_official_positive": true
+  },
+  "zero_fetch_validation": {
+    "source": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\final_non_destructive_gate_validation_20261202.json",
+    "candidate_results_evaluated": 590,
+    "candidate_document_fetch_performed": false,
+    "raw_document_fetch_api_invocations": 0,
+    "accepted_count": 8,
+    "manual_review_required": true,
+    "mixed_batch_excluded": true
+  },
+  "prior_mixed_batch": {
+    "source": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\mixed_validation_batch_classification_20261202.json",
+    "attempts": 5,
+    "retained_html": 3,
+    "http_403_no_file": 2,
+    "per_file_acquisition_records_consolidated": false
+  },
+  "sidecar_control": {
+    "source": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\sidecar_quarantine_disposition_20261202.json",
+    "missing_sidecars": 75,
+    "present_sidecars": 21,
+    "present_text_bearing_records": 17,
+    "present_json_only_records": 4,
+    "all_missing_dispositioned_unavailable_quarantined": true,
+    "content_fabricated": false,
+    "deletion_performed": false,
+    "reacquisition_performed": false
+  },
+  "mocked_production_path": {
+    "source": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\expanded_relevance_gate_interception_test_20261202.json",
+    "case_count": 8,
+    "all_assertions_pass": true,
+    "live_database_unchanged": true,
+    "real_http_calls": false
+  },
+  "tests": {
+    "local_pytest": {
+      "command": "python -m pytest -q",
+      "returncode": 0,
+      "pass": true,
+      "stdout": ".....................                                                    [100%]\n21 passed in 1.09s\n",
+      "stderr": "C:\\Users\\PlayNexus\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pytest_asyncio\\plugin.py:300: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the \"fixture\" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    "prior_doc_hunter_regression_result": "19 passed (recorded in prior audit context; not rerun here)"
+  },
+  "integrity": {
+    "inputs": {
+      "manifest": {
+        "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv",
+        "rows": 939,
+        "sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0",
+        "expected_sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0",
+        "matches_expected": true,
+        "snapshot_byte_equal": true
+      },
+      "master_register": {
+        "path": "D:\\INVESTIGATION_MASTER\\11_MASTER_REGISTERS_AND_DATABASES\\MASTER_SOURCE_REGISTER.csv",
+        "sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56",
+        "expected_sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56",
+        "matches_expected": true
+      },
+      "baseline_record": {
+        "corpus_root": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs",
+        "created_at": "2026-12-01T16:24:10Z",
+        "disk": {
+          "free_bytes": 1562586324992,
+          "root": "D:\\",
+          "total_bytes": 2000171298816,
+          "used_bytes": 437584973824
+        },
+        "dochunter_source_inventory": {
+          "bytes": 1178310989,
+          "file_count": 306,
+          "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\source_inventory.json"
+        },
+        "manifest": {
+          "bytes": 198643,
+          "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv",
+          "rows": 939,
+          "sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0"
+        },
+        "master_register": {
+          "bytes": 2321416,
+          "path": "D:\\INVESTIGATION_MASTER\\11_MASTER_REGISTERS_AND_DATABASES\\MASTER_SOURCE_REGISTER.csv",
+          "sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56"
+        },
+        "seed_check": {
+          "hash_mismatches": [],
+          "missing": [],
+          "pass": true,
+          "rows": 939
+        }
+      }
+    },
+    "audit_chain": {
+      "pass": true,
+      "rows_checked": 76647,
+      "error": null,
+      "last_hash": "37b905adcc785274ecc0bf1867be056282aa7242330e8f4b79dd78a91882047b"
+    },
+    "relevance_chain": {
+      "pass": true,
+      "history_rows_checked": 265642,
+      "decision_rows": 265642,
+      "error": null,
+      "last_hash": "ef204ebd01b9f6bebc5bc80b6a58d8c73fd8380ce8801e729a9a45b8aec9b4e4"
+    },
+    "checkpoint_chain": {
+      "pass": true,
+      "rows_checked": 100,
+      "error": null,
+      "latest_matches_checkpoint_file": true,
+      "latest_id": 100
+    },
+    "live_database_before": {
+      "database_sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+      "documents": 1014,
+      "acquisition_attempts": 269,
+      "audit_events": 76647,
+      "checkpoints": 100,
+      "search_queue": 193793,
+      "search_results": 9603,
+      "documents_status": {
+        "processed": 1014
+      },
+      "acquisition_status": {
+        "downloaded": 93,
+        "duplicate": 3,
+        "failed": 173
+      },
+      "latest_run": {
+        "run_id": "case35-discovery-20261202",
+        "status": "paused",
+        "finished_at": 1796199668.8552456,
+        "stop_reason": "operator paused for critical relevance-gate repair; acquired outputs preserved until explicit deletion audit"
+      }
+    },
+    "live_database_after": {
+      "database_sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+      "documents": 1014,
+      "acquisition_attempts": 269,
+      "audit_events": 76647,
+      "checkpoints": 100,
+      "search_queue": 193793,
+      "search_results": 9603,
+      "documents_status": {
+        "processed": 1014
+      },
+      "acquisition_status": {
+        "downloaded": 93,
+        "duplicate": 3,
+        "failed": 173
+      },
+      "latest_run": {
+        "run_id": "case35-discovery-20261202",
+        "status": "paused",
+        "finished_at": 1796199668.8552456,
+        "stop_reason": "operator paused for critical relevance-gate repair; acquired outputs preserved until explicit deletion audit"
+      }
+    },
+    "live_database_unchanged": true,
+    "proposal_targets_all_absent_and_inside_root": true,
+    "proposal_all_targets_audit_irrelevant": true
+  },
+  "code_hashes": {
+    "production_discovery_py": {
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\discovery.py",
+      "sha256": "da3fd0cb41c48e858a52e3b56fcc9d06abc40b62eac8bae581aaf2d40bc5c622"
+    },
+    "production_relevance_py": {
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\relevance.py",
+      "sha256": "055c3c9867aacdc5e86f523a1b3c74d9aac698736b27190dd3e18452e7f6f041"
+    },
+    "local_test_relevance_py": {
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\tests\\test_relevance.py",
+      "sha256": "45cb047d23c264fa87bd2b8e7ce66f164128f30c75e052bd10559cf9311fe359"
+    }
+  },
+  "artifact_hashes_excluding_this_report": {
+    "v7_control_register_20261202.json": "05cc1ac2a24ad893c79d956b099e16b7ad77509b83abb4a77ad6d03623e08c1c",
+    "v7_control_register_20261202.csv": "75f8854d869f9b78ebf7f7d91be299decf6f1d4362e79e6048f9e10be477b3cd",
+    "mixed_validation_batch_classification_20261202.json": "a154721b6d9306626fe8106fa305865170d53937e12564ab1f50a0ea00d1ce54",
+    "sidecar_quarantine_disposition_20261202.json": "8d1cec0e98833a4fe35d48e8a3e58f59b534fca560c65a701a9cad998b2bfb64",
+    "sidecar_quarantine_disposition_20261202.csv": "2782fb7a24a55e6ff471bb242ce5e6fda1f76e7699d0d20347025abd6d12bc64",
+    "expanded_relevance_gate_interception_test_20261202.json": "793de7459dffdca3d070354c3e6fe3426e49fff18ef3be450f1febebd5cbbd85"
+  },
+  "blockers": [
+    "No independently verified Family-linked CCI, CTJH, VPOL, VPRS, police-exhibit, or Royal Commission-exhibit positive control is established.",
+    "F12/0316, Kedesh, Santiniketan, St Gabriel's/St Paul's/Phillip Island, and Newhaven institutional leads remain unverified or require identity disambiguation; official catalogue/municipal context is not a target-group finding.",
+    "The five-attempt mixed batch has retained pages and two HTTP 403 no-file failures, but per-file acquisition timestamps and independent acquisition records remain unconsolidated.",
+    "Seventy-five missing sidecars are unavailable/quarantined; no content can be reconstructed without the original file or an independently verified sidecar.",
+    "The 590-candidate zero-fetch validation is metadata-only and does not cure the missing independent institutional positive-control gap."
+  ],
+  "required_before_resume": [
+    "Obtain and independently verify the missing institutional, archival, FOI, police-exhibit, and Royal Commission-exhibit controls in original context.",
+    "Consolidate per-file acquisition records and timestamps for the mixed batch without altering the 939-document baseline/register.",
+    "Resolve or formally preserve the 75 missing-sidecar dispositions; do not fabricate sidecars.",
+    "Re-run the full gate audit after those controls are independently verified, then obtain explicit operator authorization before any acquisition."
+  ]
+}

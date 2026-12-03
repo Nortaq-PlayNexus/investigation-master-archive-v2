@@ -1,0 +1,138 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144434.2228267,
+  "sha256": "2e58a16a328e00d44f4b02886e8d95999b7bf57a25ac9bb94386f86fec8c868c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0102.pdf",
+    "name": "COM.0078.0001.0102.pdf",
+    "size": 9737,
+    "mtime": 1795421658.9202049,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0102.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0102.pdf",
+      "retrieved_at": "2026-12-01T17:00:34Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0102.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0102"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 9737,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815150241+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:16 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1401,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "48465f47ebd201c07400e9b1d1ea01a86f433dc8b318248f5a91b018ada3ec32",
+    "text_chars": 1401,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2e\\2e58a16a328e00d44f4b02886e8d95999b7bf57a25ac9bb94386f86fec8c868c.v001.txt",
+    "text": "Dear Father,\nI write this Better to place on formal record the\nadmonition I perso ally imposed on you in the presence of Father\nTom Doyle, on [d te] 1993 at the Diocesan Centre. This\n,q,3\nadmonition followed an investigation under my direction in\n4utLwL W-f-fA7\nresponse to allegations ofconductn\nr.\nUpon completion of this investigation, I concluded\nthat the conduct has occurred [and has subsequently been admitted\nby you]. I therefore formally warned you to refrain from the\nbehaviour which brought about these allegations. In virtue of the\n/339authority specified in Canon1and in accord with the\nprovisions of Canon 49, I hereby specifically bind you to the\nfollowing:\n1.[particular conduct to be avoided, or to be mandated]\nShould the violation of these directives be verified at some\nfuture time, there exists the possibility of a formal examination\nof your conduct which could result in the imposition of a\ncensure, not excluding suspension; or your removal from the\nparish.\nThe reasons motivating these provisions are serious.\n[Whatever the full truth of the allegations,] in fact scandal has\narisen among members of the parish community of KKK.\nIn accord with Canon 1339, #3,I have directed that a copy\nof this attestation be placed in the secret archive of the curia\nand maintained there in accord with the norm of law.\nMgr. G. Cudmore, V.G.\nRev. T. Doyle\nNotaryDate /Seal\nCOM.0078.0001.0102",
+    "text_excerpt": "Dear Father,\nI write this Better to place on formal record the\nadmonition I perso ally imposed on you in the presence of Father\nTom Doyle, on [d te] 1993 at the Diocesan Centre. This\n,q,3\nadmonition followed an investigation under my direction in\n4utLwL W-f-fA7\nresponse to allegations ofconductn\nr.\nUpon completion of this investigation, I concluded\nthat the conduct has occurred [and has subsequently been admitted\nby you]. I therefore formally warned you to refrain from the\nbehaviour which brought about these allegations. In virtue of the\n/339authority specified in Canon1and in accord with the\nprovisions of Canon 49, I hereby specifically bind you to the\nfollowing:\n1.[particular conduct to be avoided, or to be mandated]\nShould the violation of these directives be verified at some\nfuture time, there exists the possibility of a formal examination\nof your conduct which could result in the imposition of a\ncensure, not excluding suspension; or your removal from the\nparish.\nThe reasons motivating these provisions are serious.\n[Whatever the full truth of the allegations,] in fact scandal has\narisen among members of the parish community of KKK.\nIn accord with Canon 1339, #3,I have directed that a copy\nof this attestation be placed in the secret archive of the curia\nand maintained there in accord with the norm of law.\nMgr. G. Cudmore, V.G.\nRev. T. Doyle\nNotaryDate /Seal\nCOM.0078.0001.0102"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0102"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refrain"
+      ],
+      "agency_names": [
+        "Curia"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "classified"
+      ]
+    },
+    "markers": [
+      "classified"
+    ],
+    "title_candidates": [
+      "Dear Father, I write this Better to place on formal record the"
+    ]
+  },
+  "analysis_fingerprint": "7c88fd0fbd28cddb0891e4f5eb9a0578588599094f8f76bc5100ff43ff0d4bd9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2e\\2e58a16a328e00d44f4b02886e8d95999b7bf57a25ac9bb94386f86fec8c868c.v001.json"
+}

@@ -1,0 +1,134 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144293.95043,
+  "sha256": "1bb46c55663c9b537388df9bf1b3a4b11c5a3b616755639585df1c770f817dc0",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0004.pdf",
+    "name": "COM.0078.0001.0004.pdf",
+    "size": 8856,
+    "mtime": 1795421647.995778,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0004.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0004.pdf",
+      "retrieved_at": "2026-12-01T16:58:13Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0004.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0004"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 8856,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815145017+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:13 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1026,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "21cb46b4b68f499ee7cd9c73ee4e041996da30cbe6ab72a025163be0bdc13fb1",
+    "text_chars": 1026,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1b\\1bb46c55663c9b537388df9bf1b3a4b11c5a3b616755639585df1c770f817dc0.v001.txt",
+    "text": "Commission into Sexual Abuse\nPeter O'Callaghan Q.C.\nMr. Alan Dooley\nFax No.ó$23G\\ (0\"\nDear Alan,\nOptus House\nLevel 25 Suite 36\n367 Collins Street\nMelbourne 3000\n13 May 1997\nTel:9221 6190\nFax9221 6191\nI refer to our meeting at the Catholic Education Office, and our discussion with\nrelation to the Searson matter.\nMy enquiry at this point, I suspect there may be more later, is whether you can\nrecall interviewing Marie Brasher together with a priest from the CEO.I have\ninterviewed Marie Brasher and she stated to me as follows:\n\"MBTwo people from the CEO came and saw me. Alan Dooley who's....\nour CEO rep ....... and a priest whose name...I never ever\nremembered and I don't who it was to this day.It might be in the\nrecords there.\nPOC: A priest.\nMB:Yes a priest.I don't know who it was, Alan Dooley will remember,\nhe's now CEO with South Australia.\"\nI would be grateful if you could tell me whether you do recollect that priest.\nMy kind regards.\nYours sincerely,\n)¡uÿgan\nIndependent Commissioner\n--kw126.\nCOM.0078.0001.0004",
+    "text_excerpt": "Commission into Sexual Abuse\nPeter O'Callaghan Q.C.\nMr. Alan Dooley\nFax No.ó$23G\\ (0\"\nDear Alan,\nOptus House\nLevel 25 Suite 36\n367 Collins Street\nMelbourne 3000\n13 May 1997\nTel:9221 6190\nFax9221 6191\nI refer to our meeting at the Catholic Education Office, and our discussion with\nrelation to the Searson matter.\nMy enquiry at this point, I suspect there may be more later, is whether you can\nrecall interviewing Marie Brasher together with a priest from the CEO.I have\ninterviewed Marie Brasher and she stated to me as follows:\n\"MBTwo people from the CEO came and saw me. Alan Dooley who's....\nour CEO rep ....... and a priest whose name...I never ever\nremembered and I don't who it was to this day.It might be in the\nrecords there.\nPOC: A priest.\nMB:Yes a priest.I don't know who it was, Alan Dooley will remember,\nhe's now CEO with South Australia.\"\nI would be grateful if you could tell me whether you do recollect that priest.\nMy kind regards.\nYours sincerely,\n)¡uÿgan\nIndependent Commissioner\n--kw126.\nCOM.0078.0001.0004"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0004"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "13 May 1997"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Commission into Sexual Abuse Peter O'Callaghan Q.C"
+    ]
+  },
+  "analysis_fingerprint": "81a91dda918af0f9e41b7cdbf585d7ca3d1e8eff8aef3d5919e1d085020303cd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1b\\1bb46c55663c9b537388df9bf1b3a4b11c5a3b616755639585df1c770f817dc0.v001.json"
+}

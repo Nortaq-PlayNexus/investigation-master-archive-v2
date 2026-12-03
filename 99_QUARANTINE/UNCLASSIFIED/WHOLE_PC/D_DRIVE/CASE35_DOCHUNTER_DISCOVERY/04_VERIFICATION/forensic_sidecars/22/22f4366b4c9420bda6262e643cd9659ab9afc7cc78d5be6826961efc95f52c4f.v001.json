@@ -1,0 +1,191 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146827.5632448,
+  "sha256": "22f4366b4c9420bda6262e643cd9659ab9afc7cc78d5be6826961efc95f52c4f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0040_R.pdf",
+    "name": "CTJH.221.06003.0040_R.pdf",
+    "size": 272810,
+    "mtime": 1795422168.9635687,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0040_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0040_R.pdf",
+      "retrieved_at": "2026-12-01T17:40:27Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0040_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06003.0040_R",
+      "CTJH.221.06003.0041_R",
+      "VIC.0026.0002 .0040",
+      "VIC.0026.0002.0041",
+      "VIC.0026.0002",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0040_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0040_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 272810,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "í+[ž\u0014xAK†*e⁄^Ž£Š",
+      "l[t\\ õ−@¿ß˚æ−2Sı"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151112123336+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151112123336+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/11/2015",
+      "/iCourts.Stamper.Time": "12:34 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T01:33:36",
+      "xmp_modify_date": "2015-11-12T01:33:36",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-12T01:33:36",
+      "xmpmm_document_id": "uuid:29e99faa-1813-498c-9079-b0e306ad4394",
+      "xmpmm_instance_id": "uuid:a2fb8970-3b27-4680-a834-1153b4eeb5b8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3025,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 853.0,
+            "width": 615.0,
+            "height": 866.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 853.0,
+            "width": 615.0,
+            "height": 866.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 598,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.36,
+            "top": 853.48,
+            "width": 617.36,
+            "height": 866.48
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.36,
+            "top": 853.48,
+            "width": 617.36,
+            "height": 866.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b1fb3d6657d6da81f39d533c668b087bf295ac171bffa6a46972bc877938cda3",
+    "text_chars": 3624,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\22\\22f4366b4c9420bda6262e643cd9659ab9afc7cc78d5be6826961efc95f52c4f.v001.txt",
+    "text": "VIC.0026.0002 .0040 \n, ___ ,, \nR. PICKERING. \nOn 16th January, 1986, I called at G<irdenvale presbytery, but noone \nanswered the door. \nFR. Ray Deal rang R. Pickering today to ask him to OW:l!OW!fJIEZl1UJXlllf!1PttJ:in:J:lDJE1JJ:tx \ncome here for an appolintment. Fr. Pickering indicated that he would not come unless \nhe knew the subject matter of oUPmeeting. Fr. Deal had indicated that the main issue · \nwas a personal matter which I would prefer to discuss at his presbytery; however, I \ncalled there to discover noone at home. I did Dvt Zll:IE fo183ee the possibility of \nrepeating the call~ \nFr. Deal then rang back to indicate that the matter was a personal one. \nIt was a matter of deep concern to me; I did not wish to discuss it with any~ne else \nbut Fr. Pickering. In view of the friendship which I had constantly extended and \nwhich,had always been directed towards Fr. Pickering's best interests, I had asked him \nto come. He was assured that it was entirely in Fr. Pickering's best interests that \nI was so acting, not in my own. \nFr. Pickering arrived, vested in caped soutane. He imrnediately comrnenced \nspeaking of the situation of Fr. Mark Reynolds whose present situation he presumed \nneeded explaining. regarding \nI told him the story which I had invited him to come. (It had come from \nDr. Peter Barker REDACTED but I did not advise Fr. P. of that fact.) He indicated \nthat he had given drink tothose whom he knew were offered it in their own homes. As \nreagrds any further activities, he completely denied them. \nHe told me that Bishop Kelly had always warned him that someone would \nmisinterpret the open house which he has conducted to this stage. \nHe also advised that on occasions he was imprudent, but that there were \nno improprieties about which any legal action could be taken and which could do harm tO \nthe Chruch. Again and again he assured me that he would ask to be removed from his \nparish should be believe that he had ever acted in a way which could harm the church. \nHis two worst and common dreams are that he could have murdered someone or that he was \naway fromthe parish of Gardenvale. I told him of the possibility of legal action and \nasked that he take such action that would do least harm to the Church should that \npossibility take place. Finally he promised that he would not admit anyone to the \nhouse unless specifically for an appointment. \nWe also spoke of the D.E.M.F. I told him that the was the catalyst who \nhad changed the free giving aspect to tax. I also told him nthat I believed that it \nwas quite dishonest to refuse to pa~ ~t~nd then advertise in his weekly buU~tin \nadviising that he needed money to pay the quota. We spoke in terms ff diocesan and \nparochial interst. He volunteered to write an apology to me, but I advised him to \nwrite to the D.EM.MF. and send me a copy. \nI indicated my profound sorrow that he was the one responsiblefor changing \nthe procedure from quota to tax, and I gave him my assurance that I would use all in \nCTJH.221.06003.0040_R\nVIC.0026.0002.0041\n• \nmy ppwer to ensure that Gardenvale paid that ta.x. \nHe spoke considraably of the hurt that he had suffered at Clayton, both over \nthe two schools and particularly of the fact that he did not receive insurance repayment in \nthe terms in which he had beenpromised. He-reckoned that such a procedure could have \nwarranted going to court, but he Loved the church too mucy to act in such a way. \nThere was considerable discussion on his part indicating how he had kept \nword according to Letters previously written to me, etc. etc. etc. \n14th February, 1986. \nCTJH.221.06003.0041_R",
+    "text_excerpt": "VIC.0026.0002 .0040 \n, ___ ,, \nR. PICKERING. \nOn 16th January, 1986, I called at G<irdenvale presbytery, but noone \nanswered the door. \nFR. Ray Deal rang R. Pickering today to ask him to OW:l!OW!fJIEZl1UJXlllf!1PttJ:in:J:lDJE1JJ:tx \ncome here for an appolintment. Fr. Pickering indicated that he would not come unless \nhe knew the subject matter of oUPmeeting. Fr. Deal had indicated that the main issue · \nwas a personal matter which I would prefer to discuss at his presbytery; however, I \ncalled there to discover noone at home. I did Dvt Zll:IE fo183ee the possibility of \nrepeating the call~ \nFr. Deal then rang back to indicate that the matter was a personal one. \nIt was a matter of deep concern to me; I did not wish to discuss it with any~ne else \nbut Fr. Pickering. In view of the friendship which I had constantly extended and \nwhich,had always been directed towards Fr. Pickering's best interests, I had asked him \nto come. He was assured that it was entirely in Fr. Pickering's best interests that \nI was so acting, not in my own. \nFr. Pickering arrived, vested in caped soutane. He imrnediately comrnenced \nspeaking of the situation of Fr. Mark Reynolds whose present situation he presumed \nneeded explaining. regarding \nI told him the story which I had invited him to come. (It had come from \nDr. Peter Barker REDACTED but I did not advise Fr. P. of that fact.) He indicated \nthat he had given drink tothose whom he knew were offered it in their own homes. As \nreagrds any further activities, he completely denied them. \nHe told me that Bishop Kelly had always warned him that someone would \nmisinterpret the open house which he has conducted to this stage. \nHe also advised that on occasions he was imprudent, but that there were \nno improprieties about which any legal action could be taken and which could do harm tO \nthe Chruch. Again and again he assured me that he would ask to be removed from his \nparish should be believe that he had ever acted in a way which could harm the church. \nHis two worst and common dreams are that he could have murdered someone or that he was \naway fromthe parish of Gardenvale. I told him of the possibility of legal action and \nasked that he take such action that would do least harm to the Church should that \npossibility take place. Finally he promised that he would not admit anyone to the \nhouse unless specifically for an appointment. \nWe also spoke of the D.E.M.F. I told him that the was the catalyst who \nhad changed the free giving aspect to tax. I also told him nthat I believed that it \nwas quite dishonest to refuse to pa~ ~t~nd then advertise in his weekly buU~tin \nadviising that he needed money to pay the quota. We spoke in terms ff diocesan and \nparochial interst. He volunteered to write an apology to me, but I advised him to \nwrite to the D.EM.MF. and send me a copy. \nI indicated my profound sorrow that he was the one responsiblefor changing \nthe procedure from quota to tax, and I gave him my assurance that I would use all in \nCTJH.221.06003.0040_R\nVIC.0026.0002.0041\n• \nmy ppwer to ensure that Gardenvale paid that ta.x. \nHe spoke considraably of the hurt that he had suffered at Clayton, both over \nthe two schools and particularly of the fact that he did not receive insurance repayment in \nthe terms in which he had beenpromised. He-reckoned that such a procedure could have \nwarranted going to court, but he Loved the church too mucy to act in such a way. \nThere was considerable discussion on his part indicating how he had kept \nword according to Letters previously written to me, etc. etc. etc. \n14th February, 1986. \nCTJH.221.06003.0041_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06003.0040_R",
+        "CTJH.221.06003.0041_R"
+      ],
+      "vic_refs": [
+        "VIC.0026.0002 .0040",
+        "VIC.0026.0002.0041"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06003.0040_R",
+        "CTJH.221.06003.0041_R",
+        "VIC.0026.0002 .0040",
+        "VIC.0026.0002.0041",
+        "VIC.0026.0002"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "VIC.0026.0002 .0040 , ___"
+    ]
+  },
+  "analysis_fingerprint": "b89945458cb3a2ed878f0462cc8300bd06ae96ec952fc9d95556cf995bba826b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\22\\22f4366b4c9420bda6262e643cd9659ab9afc7cc78d5be6826961efc95f52c4f.v001.json"
+}

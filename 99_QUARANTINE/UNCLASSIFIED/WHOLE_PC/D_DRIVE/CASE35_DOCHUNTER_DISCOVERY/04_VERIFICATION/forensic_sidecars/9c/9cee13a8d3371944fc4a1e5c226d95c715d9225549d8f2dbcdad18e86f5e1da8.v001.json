@@ -1,0 +1,236 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154839.042678,
+  "sha256": "9cee13a8d3371944fc4a1e5c226d95c715d9225549d8f2dbcdad18e86f5e1da8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06061.0029.pdf",
+    "name": "CTJH.221.06061.0029.pdf",
+    "size": 365818,
+    "mtime": 1795423660.742958,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06061.0029.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06061.0029.pdf",
+      "retrieved_at": "2026-12-01T19:53:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06061.0029.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06061.0029",
+      "CTJH.221.06061.0030",
+      "CTJH.221.06061.0031",
+      "CTJH.221.06061.0032",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06061.0029.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06061.0029.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 365818,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ﬂ¨U´,[AÜ'˘-Þñ%Êl",
+      {
+        "hex": "a28a2b5f42e8f44fb647bcfeade3690c",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150717232700+10'00'",
+      "/ModDate": "D:20151119095514+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0029",
+      "/csft_bates_NumEnd": "0032",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-17T13:27:00",
+      "xmp_modify_date": "2015-11-18T22:55:14",
+      "xmp_metadata_date": "2015-11-18T22:55:14",
+      "xmpmm_document_id": "uuid:081ec290-1a3d-414e-98ea-3a980ff5fb34",
+      "xmpmm_instance_id": "uuid:40134609-02e7-44ec-9737-80431e1c3718",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3056,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3018,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2944,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 887,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fc9dd5a7bc98d8ca56790246f318850b7b9726a11bc5a8d37a3d81262d1c6b31",
+    "text_chars": 9908,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9c\\9cee13a8d3371944fc4a1e5c226d95c715d9225549d8f2dbcdad18e86f5e1da8.v001.txt",
+    "text": "CTJH.221.06061.0029\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD HELD \nIN THE BOARDROOM ON WEDNESDAY, 18TH MAY, 1994 AT 2.00PM. \nPRESENT: Most Rev. T.F. Little, D.O. (Chair) \nMost Rev. J. O'Connell, D.O. \nMost Rev. P. Connors, D.O. \nMost Rev. H. Deakin, D.O. \nRev. Mons. G. Cudmore, V.G., P.P. \nRev. Mons. J. Murray, E. V., P.P. \nRev. J. Mullally, P.P. \nRev. J. McMahon, P.P. \nRev. P. Rogers \nRev. B. Cosgriff (Ministry to Priests) \nAPOLOGIES: Most Rev. G. Pell, D.D. \nRev. P. Dalton, P.P. \nMinutes of the meeting held on 27th April were read and confirmed. \n1. HADFIELD \nThe Vicar General reported on latest developments with regard to \nparishioners involved, and the need for mediation and reconciliation. \nBishop O'Connell spoke re. pastoral associate, school principal and \nthe Italians in the parish community and the need for contact with \nthese people. P.A.B. recommended that any appointment to succeed Fr. \nO'Connor be delayed until the June meeting of the P.A.B .. The parish \nis not to be advertised. \n2 • HEIDELBERG \nBishop Deakin reported on his discussions with Fr. A. Girolami and \nexpressed a concern for his health and the pressure of being \nresponsible for parish and hospital. The Vicar General reported that \nthe legal implications had been resolved and that Fr. Whelan had \ncommenced leave. Bishop Deakin is to report after further \nconsultation with Fr. Whelan. \nThe Vicar General reported that he had received from Corrs the \noriginal Deed of Release; Corrs had recommended that this deed be \nretained in Fr. Whelan's file. \n3. FR. B. ROBINSON \nThe Vicar General reported that Fr. Barry Robinson, after his visit \nto St. John of God Hospital, Brighton, was now resident at Dunstan \nStreet, North Balwyn at the Ministry to Priests residence. He had \nconsultation with Fr. Robinson on Friday, 13th May at which the \nfollowing matters were discussed: (a) accommodation and living \nallowance for the period until the end of December, 1994; (b) the \nmonitoring of his situation by a team that could be helpful to Fr. \nRobinson; (c) the cost for therapy to be covered by IOOF membership \nand the Sick Priests' Fund and (d) personal support that would help \nhim to return to an independent lifestyle. Other matters discussed \nwith him concerned work in the AIDS Hospice at Northcote and \nmembership of Sexaholics Anonymous. \nThe Vicar General reported that the return of faculties would be \ndependent upon his own situation and the advice given by Dr. \nGrainger-Smith. \nThe meeting expressed concern at any involvement by Fr. Robinson in \none to one counselling and felt that there was a need to investigate \nfurther the incidents that took place in Boston, USA. The Board \nrecommended that he should not be appointed for the time being but \nshould continue therapy and regular visits to consult with the Vicar \nGeneral. The Board also recommended that Fr. P. Wood MSC be informed \nthat Fr. Robinson should not be involved in private or group \ncounselling. Fr. B. Cosgriff is to maintain contact with Fr. \nRobinson. \n\nCTJH.221.06061.0030\n4. MOORABBIN \nThe Vicar General reported that he had been in contact with Fr. \nO'Neill who had indicated that the anti-Italian attitude had \nsupported the problem within the parish concerning the hall occupancy \nand that the matter had got completely out of hand. Fr. O'Neill also \nindicated that he was thinking retirement as he turns 75 in January \n'95 and was keen to know the procedures involved. The Vicar General \ninformed him that he should reflect on the matter and about September \nmake contact with the Archbishop indicating his intentions. \n5. FR. M. MOODY \nThe Vicar General reported that Fr. Moody had just completed \nattendance at a Direct Entry Officers' Course held at Puckapunyal. \nHe awaited an appointment and in the meantime was residing with his \nmother in Newtown. Mons. Murray indicated that he would be happy to \ninvestigate the possibility of Fr. Moody supporting priests in the \nGee long area in the coming months. Bishop 0' Connell suggested the \npossibility of working at Airport West. The Vicar General to liaise. \n6. FR. M. CARUANA \nFr. Cosgriff reported that Fr. Caruana was doing a marvellous job, \nthat he had brought new life to the parish of Trentham and was \ninvolved in the school at Kyneton. \n7. FR. R. LOWE \nThe Vicar General read to the Board a letter from Fr. R. Lowe dated \nlOth May in which he sought permission for leave for three months, \nHis time of leave was from 6th June to on or about 2nd September. \nP.A.B. recommended that Fr. Lowe be granted this leave. V.G. is to \nliaise with parish priest to arrange the manner of his remuneration \nduring this time. \n8 • FR. J. BARRY C. M. \nThe Vicar General read to the meeting a letter from Fr. John Barry CM \nof Rockhampton who made application to seek service in the \nArchdiocese of Melbourne for a three year period from lst January, \n1995. The Board strongly recommended that Fr. Barry's offer be \naccepted and that he be invited to come to Melbourne to discuss \nfurther details. \n9. FR. A. CALLINAN \nFr. Cosgriff reported that Fr. Callinan was still at the Columban \nresidence at Strathmore. Bishop Peter Connors is to check with the \nparish of Bacchus March to see if Fr. Callinan would be accepted for \nresidence there. \nThe Board was informed that Fr. Callinan had not responded to the \ninvitation of Dr. Grainger-Smith to visit and it was clear that \nfurther consultation was needed. Fr. Brian Cosgriff is to contact \nDr. Grainger-Smith. \n10. FR. B SAN \nThe Archbishop again asked for procedures for the return of Fr. San \nto a diocesan appointment. Fr. B. Cosgriff to liaise with Fr. San. \n11. FR. J. PETRULIS \nThe Vicar General reported that he had received a letter on 17th May \nfrom Fr. Petrulis indicating that he would be returning to Melbourne \non 16th July, leaving Chicago on 16th June and would be available for \nappointment on 1st August. The Board proposed that consideration be \ngiven to a temporary appointment for Fr. Petrulis to the parish of \nHeidelberg. Bishop Deakin to liase. \n\nCTJH.221.06061.0031\n12. FR. M. ASHE \nThe Vicar General reported that a letter had been received from Fr. \nAshe indicating a change of address with effect 1st May, 1994. Fr. \nAshe is to live at the parish of Our Lady of Mt. Carmel, 690 West \nBelmont Avenue, Chicago, Illinois, for the next six months and his \nboard and lodging will be provided in return for his assistance in \nSunday liturgies and other pastoral situations. New phone number is \n312 281 2014. \n13. FR. A. YOGARAJAH \nThe Archbishop reported that he had received a letter from the Bishop \nof Jaffna who had agreed to Fr. Yogarajah working in the Archdiocese \nof Melbourne. The Board recommended that consideration be given to \nmove Fr. Yogarajah to another parish in the near future. \n14. FR. G. REYNOLDS \nThe Archbishop reported Fr. Reynolds had asked for permission to go \nto work in Franklin, Tasmania. Permission was recommended. \n15. PROFESSIONAL STANDARDS \nThe Vicar General reported that work was proceeding on the principles \nand procedures related to allegations of sexual abuse against priests \nhopefully would be ready for presentation to the Senate at its next \nmeeting in June. \nBishop Connors spoke on the document \"The Church's Principles\" which \nhad been presented in draft form to the last Bishops' Conference. \nSome minor amendments had been made and after ratification by the \nmajor religious superiors it was expected that the bishops would \napprove this list of principles for distribution to all priests. \n16. THE DAMASCUS CENTRE \nThe Archbishop reported that he had received a letter from The \nDamascus Centre connected to the Holy Spirit Hospital in Brisbane. \nThe staff of the Damascus Unit continues to offer its services to any \npriests who may need assistance. Phone number of the Unit is (07) \n834.6475. \n17. DIRECTORY ON THE MINISTRY AND LIFE OF PRIESTS \nThe Archbishop referred to this directory which had been issued to \nevery priest. \n18. FR. GERALD BLOM \nThe Archbishop reported that Fr. Blom of Sri Lanka had again offered \nhis services for the Archdiocese. The Board recommended that Fr. \nBlom be accepted for work in the Archdiocese of Melbourne. \n19. FR. R WHITEHOUSE \nBishop Deakin reported that Fr. Whitehouse had suffered some heart \npain and was presently a patient in St. George's Hospital, Kew and \nthat he would visit him following the P.A.B. meeting. \nBishop Deakin also reported that efforts had been made to get Fr. \nWhitehouse to enrol in the Damascus Program without success. \n20. PASTORAL LEADERSHIP BOARD \nBishop O'Connell reported that the first meeting of the P.L.B. had \nbeen held on Friday, 13th May and of the necessity for co-operation \nto exist between the P.L.B. and the Personnel Advisory Board and the \nMinistry to Priests Program. Bishop 0' connell requested that Fr. \nCosgriff be responsible for that contact. \nBishop O'Connell reported that he would be unavailable, due to \nhospitalisation, from 20th July, 1994. \n\nCTJH.221.06061.0032\n21. FR. T. HIRD \nBishop O'Connell reported on the settling in of the new parish \npriest, Fr. Greg Bourke, and that a successful prayer service had \nbeen held, and that Fr. Bourke was due to commence with effect 27th \nMay. On 3Oth May Fr. Bird would be away for six months and \nanticipated that he would finish his appointment at Sunbury. The \nVicar General was asked to enquire of Fr. Bird as to his financial \nposition during this period. \n22. FR. D. GANNON \nThe Vicar General reported that he had written to Fr. Gannon but no \nreply had been received. Bishop O'Connell indicated the need for \nsupport for priests who had their faculties suspended. The meeting \nwas told that Fr. Gannon had made contact with Fr. J. Brosnan and Fr. \nP. Ryan. \nThe meeting closed at S.OOp.m. \nNEXT MEETING: The next meeting of the P.A.B. will be held on Wednesday, \n15th June, 1994. \n",
+    "text_excerpt": "CTJH.221.06061.0029\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD HELD \nIN THE BOARDROOM ON WEDNESDAY, 18TH MAY, 1994 AT 2.00PM. \nPRESENT: Most Rev. T.F. Little, D.O. (Chair) \nMost Rev. J. O'Connell, D.O. \nMost Rev. P. Connors, D.O. \nMost Rev. H. Deakin, D.O. \nRev. Mons. G. Cudmore, V.G., P.P. \nRev. Mons. J. Murray, E. V., P.P. \nRev. J. Mullally, P.P. \nRev. J. McMahon, P.P. \nRev. P. Rogers \nRev. B. Cosgriff (Ministry to Priests) \nAPOLOGIES: Most Rev. G. Pell, D.D. \nRev. P. Dalton, P.P. \nMinutes of the meeting held on 27th April were read and confirmed. \n1. HADFIELD \nThe Vicar General reported on latest developments with regard to \nparishioners involved, and the need for mediation and reconciliation. \nBishop O'Connell spoke re. pastoral associate, school principal and \nthe Italians in the parish community and the need for contact with \nthese people. P.A.B. recommended that any appointment to succeed Fr. \nO'Connor be delayed until the June meeting of the P.A.B .. The parish \nis not to be advertised. \n2 • HEIDELBERG \nBishop Deakin reported on his discussions with Fr. A. Girolami and \nexpressed a concern for his health and the pressure of being \nresponsible for parish and hospital. The Vicar General reported that \nthe legal implications had been resolved and that Fr. Whelan had \ncommenced leave. Bishop Deakin is to report after further \nconsultation with Fr. Whelan. \nThe Vicar General reported that he had received from Corrs the \noriginal Deed of Release; Corrs had recommended that this deed be \nretained in Fr. Whelan's file. \n3. FR. B. ROBINSON \nThe Vicar General reported that Fr. Barry Robinson, after his visit \nto St. John of God Hospital, Brighton, was now resident at Dunstan \nStreet, North Balwyn at the Ministry to Priests residence. He had \nconsultation with Fr. Robinson on Friday, 13th May at which the \nfollowing matters were discussed: (a) accommodation and living \nallowance for the period until the end of December, 1994; (b) the \nmonitoring of his situation by a team that could be helpful to Fr. \nRobinson; (c) the cost for therapy to be covered by IOOF membership \nand the Sick Priests' Fund and (d) personal support that would help \nhim to return to an independent lifestyle. Other matters discussed \nwith him concerned work in the AIDS Hospice at Northcote and \nmembership of Sexaholics Anonymous. \nThe Vicar General reported that the return of faculties would be \ndependent upon his own situation and the advice given by Dr. \nGrainger-Smith. \nThe meeting expressed concern at any involvement by Fr. Robinson in \none to one counselling and felt that there was a need to investigate \nfurther the incidents that took place in Boston, USA. The Board \nrecommended that he should not be appointed for the time being but \nshould continue therapy and regular visits to consult with the Vicar \nGeneral. The Board also recommended that Fr. P. Wood MSC be informed \nthat Fr. Robinson should not be involved in private or group \ncounselling. Fr. B. Cosgriff is to maintain contact with Fr. \nRobinson. \n\nCTJH.221.06061.0030\n4. MOORABBIN \nThe Vicar General reported that he had been in contact with Fr. \nO'Neill who had indicated that the anti-Italian attitude had \nsupported the problem within the parish concerning the hall occupancy \nand that the matter had got completely out of hand. Fr. O'Neill also \nindicated that he was thinking retirement as he turns 75 in January \n'95 and was keen to know the procedures involved. The Vicar General \ninformed him that he should reflect on the matter and about September \nmake contact with the Archbishop indicating his intentions. \n5. FR. M. MOODY \nThe Vicar General reported that Fr. Moody had just completed \nattendance at a Direct Entry Officers' Course held at Puckapunyal. \nHe awaited an appointment and in the meantime was residing with his \nmother in Newtown. Mons. Murray indicated that he would be happy to \ninvestigate the possibility of Fr. Moody supporting priests in the \nGee long area in the coming months. Bishop 0' Connell suggested the \npossibility of working at Airport West. The Vicar General to liaise. \n6. FR. M. CARUANA \nFr. Cosgriff reported that Fr. Caruana was doing a marvellous job, \nthat he had brought new life to the parish of Trentham and was \ninvolved in the school at Kyneton. \n7. FR. R. LOWE \nThe Vicar General read to the Board a letter from Fr. R. Lowe dated \nlOth May in which he sought permission for leave for three months, \nHis time of leave was from 6th June to on or about 2nd September. \nP.A.B. recommended that Fr. Lowe be granted this leave. V.G. is to \nliaise with parish priest to arrange the manner of his remuneration \nduring this time. \n8 • FR. J. BARRY C. M. \nThe Vicar General read to the meeting a letter from Fr. John Barry CM \nof Rockhampton who made application to seek service in the \nArchdiocese of Melbourne for a three year period from lst January, \n1995. The Board strongly recommended that Fr. Barry's offer be \naccepted and that he be invited to come to Melbourne to discuss \nfurther details. \n9. FR. A. CALLINAN \nFr. Cosgriff reported that Fr. Callinan was still at the Columban \nresidence at Strathmore. Bishop Peter Connors is to check with the \nparish of Bacchus March to see if Fr. Callinan would be accepted for \nresidence there. \nThe Board was informed that Fr. Callinan had not responded to the \ninvitation of Dr. Grainger-Smith to visit and it was clear that \nfurther consultation was needed. Fr. Brian Cosgriff is to contact \nDr. Grainger-Smith. \n10. FR. B SAN \nThe Archbishop again asked for procedures for the return of Fr. San \nto a diocesan appointment. Fr. B. Cosgriff to liaise with Fr. San. \n11. FR. J. PETRULIS \nThe Vicar General reported that he had received a letter on 17th May \nfrom Fr. Petrulis indicating that he would be returning to Melbourne \non 16th July, leaving Chicago on 16th June and would be available for \nappointment on 1st August. The Board proposed that consideration be \ngiven to a temporary appointment for Fr. Petrulis to the parish of \nHeidelberg. Bishop Deakin to liase. \n\nCTJH.221.06061.0031\n12. FR. M. ASHE \nThe Vicar General reported that a letter had been received from Fr. \nAshe indicating a change of address with effect 1st May, 1994. Fr. \nAshe is to live at the parish of Our Lady of Mt. Carmel, 690 West \nBelmont Avenue, Chicago, Illinois, for the next six months and his \nboard and lodging will be provided in return for his assistance in \nSunday liturgies and other pastoral situations. New phone number is \n312 281 2014. \n13. FR. A. YOGARAJAH \nThe Archbishop reported that he had received a letter from the Bishop \nof Jaffna who had agreed to Fr. Yogarajah working in the Archdiocese \nof Melbourne. The Board recommended that consideration be given to \nmove Fr. Yogarajah to another parish in the near future. \n14. FR. G. REYNOLDS \nThe Archbishop reported Fr. Reynolds had asked for permission to go \nto work in Franklin, Tasmania. Permission was recommended. \n15. PROFESSIONAL STANDARDS \nThe Vicar General reported that work was proceeding on the principles \nand procedures related to allegations of sexual abuse against priests \nhopefully would be ready for presentation to the Senate at its next \nmeeting in June. \nBishop Connors spoke on the document \"The Church's Principles\" which \nhad been presented in draft form to the last Bishops' Conference. \nSome minor amendments had been made and after ratification by the \nmajor religious superiors it was expected that the bishops would \napprove this list of principles for distribution to all priests. \n16. THE DAMASCUS CENTRE \nThe Archbishop reported that he had received a letter from The \nDamascus Centre connected to the Holy Spirit Hospital in Brisbane. \nThe staff of the Damascus Unit continues to offer its services to any \npriests who may need assistance. Phone number of the Unit is (07) \n834.6475. \n17. DIRECTORY ON THE MINISTRY AND LIFE OF PRIESTS \nThe Archbishop referred to this directory which had been issued to \nevery priest. \n18. FR. GERALD BLOM \nThe Archbishop reported that Fr. Blom of Sri Lanka had again offered \nhis services for the Archdiocese. The Board recommended that Fr. \nBlom be accepted for work in the Archdiocese of Melbourne. \n19. FR. R WHITEHOUSE \nBishop Deakin reported that Fr. Whitehouse had suffered some heart \npain and was presently a patient in St. George's Hospital, Kew and \nthat he would visit him following the P.A.B. meeting. \nBishop Deakin also reported that efforts had been made to get Fr. \nWhitehouse to enrol in the Damascus Program without success. \n20. PASTORAL LEADERSHIP BOARD \nBishop O'Connell reported that the first meeting of the P.L.B. had \nbeen held on Friday, 13th May and of the necessity for co-operation \nto exist between the P.L.B. and the Personnel Advisory Board and the \nMinistry to Priests Program. Bishop 0' connell requested that Fr. \nCosgriff be responsible for that contact. \nBishop O'Connell reported that he would be unavailable, due to \nhospitalisation, from 20th July, 1994. \n\nCTJH.221.06061.0032\n21. FR. T. HIRD \nBishop O'Connell reported on the settling in of the new parish \npriest, Fr. Greg Bourke, and that a successful prayer service had \nbeen held, and that Fr. Bourke was due to commence with effect 27th \nMay. On 3Oth May Fr. Bird would be away for six months and \nanticipated that he would finish his appointment at Sunbury. The \nVicar General was asked to enquire of Fr. Bird as to his financial \nposition during this period. \n22. FR. D. GANNON \nThe Vicar General reported that he had written to Fr. Gannon but no \nreply had been received. Bishop O'Connell indicated the need for \nsupport for priests who had their faculties suspended. The meeting \nwas told that Fr. Gannon had made contact with Fr. J. Brosnan and Fr. \nP. Ryan. \nThe meeting closed at S.OOp.m. \nNEXT MEETING: The next meeting of the P.A.B. will be held on Wednesday, \n15th June, 1994. \n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06061.0029",
+        "CTJH.221.06061.0030",
+        "CTJH.221.06061.0031",
+        "CTJH.221.06061.0032"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06061.0029",
+        "CTJH.221.06061.0030",
+        "CTJH.221.06061.0031",
+        "CTJH.221.06061.0032"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reflect",
+        "document",
+        "referred"
+      ],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<94A855B42C5B41DC27182DDEF125CA6C><A28A2B5F42E8F44FB647BCFEADE3690C>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06061.0029 MINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD HELD"
+    ]
+  },
+  "analysis_fingerprint": "e3a7923c3756389458c0fd4a1188144c6e698ecbd2d473cee4b55fa55d24da08",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9c\\9cee13a8d3371944fc4a1e5c226d95c715d9225549d8f2dbcdad18e86f5e1da8.v001.json"
+}

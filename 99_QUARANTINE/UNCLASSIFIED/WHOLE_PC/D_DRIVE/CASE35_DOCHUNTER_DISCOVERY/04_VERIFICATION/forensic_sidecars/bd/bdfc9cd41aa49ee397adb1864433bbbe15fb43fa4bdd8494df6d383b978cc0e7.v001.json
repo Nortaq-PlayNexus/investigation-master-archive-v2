@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157775.268504,
+  "sha256": "bdfc9cd41aa49ee397adb1864433bbbe15fb43fa4bdd8494df6d383b978cc0e7",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0016.pdf",
+    "name": "CTJH.222.01010.0016.pdf",
+    "size": 379908,
+    "mtime": 1795424280.3323064,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0016.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0016.pdf",
+      "retrieved_at": "2026-12-01T20:42:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0016.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0016",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0016.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0016.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 379908,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "˙TÖ\u0005DxÀ;<˘|HÖp\u0002·",
+      {
+        "hex": "2a11c3a83538b54dae3b41ed2a1679d8",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715122911+10'00'",
+      "/ModDate": "D:20150720200551+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0016",
+      "/csft_bates_NumEnd": "0016"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:29:11",
+      "xmp_modify_date": "2015-07-20T10:05:51",
+      "xmp_metadata_date": "2015-07-20T10:05:51",
+      "xmpmm_document_id": "uuid:cee57eca-5ad1-49ef-b4f6-fc2adbe3508a",
+      "xmpmm_instance_id": "uuid:cef8689c-460a-451b-a36f-ed6fe2201cd8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1452,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "84e8efbe66bfeff6cbd71d46d7f2f652395da9a63343d92fa62680804627c096",
+    "text_chars": 1452,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\bd\\bdfc9cd41aa49ee397adb1864433bbbe15fb43fa4bdd8494df6d383b978cc0e7.v001.txt",
+    "text": "CATHOLIC EDUCATION OFFICE DATE: 8th April, 1986. \nINTRA - OFFICE MEMO \nREF. NO.: \nMEMO TO: Father Doyle \nFROM: \nRE: \nSr. Joan Power \nDoveton \nTom, \nAlan Dooley asked me to pass on the following information to you. \nDuring the past week Graham Sleeman and some teachers \\qere planning a parent \nnight for the school and decided to ask Maurie Cooney to attend. However, when they \nsought Father Searson's approval, he refused to grant it because Maurie is \n\"unorthodox\". \nGraham became very upset and rang Monsignor Connors immediately. He told \nGraham to report the matter to you. \nIn reporting this Alan raised a couple of concerns related to Graham. \n(i) Graham is quite obsessed about Fr. Searson and is constantly looking for a \nreason to confront him. \nI believe that Alan has to spend an inordinate amount of time with Graham \ntrying to calm him down and focusing his attention on his real respons­\nibility viz, the children, teachers and the school. \n(ii) Peter Connors seems to bolster up Graham's ego by listening to him and \nencouraging him etc. This has the effect of making Graham feel that he \ncan take liberties in attacking Searson because he (Graham) has so much \nofficial backing. \nAlan is concerned again that Graham gets too caught up in issues and allows \nhimself- I:-o - be- d-i-s-I:-r-ae-ted- f-l'om hi-s- job- as-P-r-i-ne--i-pal-•. ----\nI mention this for your further information. \nMany thanks, \n~~ \nSIGNED: \nCTJH.222.01010.0016\n",
+    "text_excerpt": "CATHOLIC EDUCATION OFFICE DATE: 8th April, 1986. \nINTRA - OFFICE MEMO \nREF. NO.: \nMEMO TO: Father Doyle \nFROM: \nRE: \nSr. Joan Power \nDoveton \nTom, \nAlan Dooley asked me to pass on the following information to you. \nDuring the past week Graham Sleeman and some teachers \\qere planning a parent \nnight for the school and decided to ask Maurie Cooney to attend. However, when they \nsought Father Searson's approval, he refused to grant it because Maurie is \n\"unorthodox\". \nGraham became very upset and rang Monsignor Connors immediately. He told \nGraham to report the matter to you. \nIn reporting this Alan raised a couple of concerns related to Graham. \n(i) Graham is quite obsessed about Fr. Searson and is constantly looking for a \nreason to confront him. \nI believe that Alan has to spend an inordinate amount of time with Graham \ntrying to calm him down and focusing his attention on his real respons­\nibility viz, the children, teachers and the school. \n(ii) Peter Connors seems to bolster up Graham's ego by listening to him and \nencouraging him etc. This has the effect of making Graham feel that he \ncan take liberties in attacking Searson because he (Graham) has so much \nofficial backing. \nAlan is concerned again that Graham gets too caught up in issues and allows \nhimself- I:-o - be- d-i-s-I:-r-ae-ted- f-l'om hi-s- job- as-P-r-i-ne--i-pal-•. ----\nI mention this for your further information. \nMany thanks, \n~~ \nSIGNED: \nCTJH.222.01010.0016\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0016"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01010.0016"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<1B54D6054478C03B3C187C48D67002B7><2A11C3A83538B54DAE3B41ED2A1679D8>",
+        "/ID [<1B54D6054478C03B3C187C48D67002B7> <2A11C3A83538B54DAE3B41ED2A1679D8>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CATHOLIC EDUCATION OFFICE DATE: 8th April, 1986. INTRA - OFFICE MEMO"
+    ]
+  },
+  "analysis_fingerprint": "4b7445b3ca5bb8bc06f3a8747c2af0c5abd9d0eb8824f5eca28d6afca34826f9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\bd\\bdfc9cd41aa49ee397adb1864433bbbe15fb43fa4bdd8494df6d383b978cc0e7.v001.json"
+}

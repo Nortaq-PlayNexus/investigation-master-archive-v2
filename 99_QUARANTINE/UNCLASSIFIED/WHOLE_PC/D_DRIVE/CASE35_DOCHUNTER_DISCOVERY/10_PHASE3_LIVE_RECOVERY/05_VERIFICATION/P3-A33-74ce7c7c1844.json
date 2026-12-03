@@ -1,0 +1,32 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A33-74ce7c7c1844",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne"
+    ],
+    "hosts": [
+      "victorianreports.com.au"
+    ],
+    "trusted_domain": false,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Re ANNE HAMILTON-BYRNE and Others ? Victorian Reports litigation-history metadata endpoint Related-case metadata endpoint explicitly referenced by the acquired exact [1995] 1 VR 129 legal-record page; GET only, no access-control bypass. Victorian Reports Victorian Reports https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129 https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129 html 1995"
+  },
+  "phase3_classification": "DIRECT",
+  "source_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+  "final_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+  "http_status": 400,
+  "content_type": "",
+  "response_sha256": "",
+  "verification_status": "SEARCH_PROVIDER_ERROR",
+  "downloaded": false,
+  "limitation": "HTTP status 400"
+}

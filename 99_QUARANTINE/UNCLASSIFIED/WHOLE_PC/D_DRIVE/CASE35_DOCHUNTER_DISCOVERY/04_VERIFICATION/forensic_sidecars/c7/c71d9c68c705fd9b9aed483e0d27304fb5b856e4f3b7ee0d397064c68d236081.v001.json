@@ -1,0 +1,207 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156536.3001819,
+  "sha256": "c71d9c68c705fd9b9aed483e0d27304fb5b856e4f3b7ee0d397064c68d236081",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0302.pdf",
+    "name": "CTJH.221.14002.0302.pdf",
+    "size": 430893,
+    "mtime": 1795423860.132788,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0302.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0302.pdf",
+      "retrieved_at": "2026-12-01T20:22:16Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0302.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0302",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0302.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0302.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 430893,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Úc;ØZıÆ@‰o\u0006*Nâ±4",
+      {
+        "hex": "138d30504bf47f48947d9497d808bddf",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120123759+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120123759+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T01:37:59",
+      "xmp_modify_date": "2015-11-20T01:37:59",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T01:37:59",
+      "xmpmm_document_id": "uuid:90dd8716-8081-4dea-8737-448b60c6f882",
+      "xmpmm_instance_id": "uuid:2b56d6d7-ad69-4f1c-b8ad-d273be2d9254",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 223,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 617.28,
+            "top": 857.76,
+            "width": 617.28,
+            "height": 857.76
+          },
+          "crop_box": {
+            "left": 10.56,
+            "bottom": 7.67999,
+            "right": 606.24,
+            "top": 850.08,
+            "width": 595.6800000000001,
+            "height": 842.4000100000001
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 170,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 610.56,
+            "top": 852.96,
+            "width": 610.56,
+            "height": 852.96
+          },
+          "crop_box": {
+            "left": 7.2,
+            "bottom": 5.28,
+            "right": 602.88,
+            "top": 847.68,
+            "width": 595.68,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 21,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "7ba4dfda1f6ebed8ad6fcf8125e4a069af1d2321627fd91c30de92605803c2c6",
+    "text_chars": 416,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c7\\c71d9c68c705fd9b9aed483e0d27304fb5b856e4f3b7ee0d397064c68d236081.v001.txt",
+    "text": "That they m~y be one in Christ -\nPriest. Prophet, Kinq. \nCTJH.221.14002.0302 \nMINISTRY TO PRIESTS \nARCHDIOCESE OF MELBOURNE \n6 Dunstan Street, \nNORTH BALWYN, VIC. 3104 \nTelephone9816 3065 \nFaxt857 7817 \nJ fl ' ;;,- . <( fJ-\nThal lhey may be one in Chris! -\nPriest. Prophe1. Xino. \nMINISTRY TO PRIESTS \nARCHDIOCESE OF MELBOURNE \nCT JH.221 .14002.0303 \n6 Dunstan Street, \nNORTH BALWYN, VIC. 3104 \nCT JH.221.14002.0304 ",
+    "text_excerpt": "That they m~y be one in Christ -\nPriest. Prophet, Kinq. \nCTJH.221.14002.0302 \nMINISTRY TO PRIESTS \nARCHDIOCESE OF MELBOURNE \n6 Dunstan Street, \nNORTH BALWYN, VIC. 3104 \nTelephone9816 3065 \nFaxt857 7817 \nJ fl ' ;;,- . <( fJ-\nThal lhey may be one in Chris! -\nPriest. Prophe1. Xino. \nMINISTRY TO PRIESTS \nARCHDIOCESE OF MELBOURNE \nCT JH.221 .14002.0303 \n6 Dunstan Street, \nNORTH BALWYN, VIC. 3104 \nCT JH.221.14002.0304 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.14002.0302"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.14002.0302"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "MINISTRY TO PRIESTS",
+        "ARCHDIOCESE OF MELBOURNE",
+        "6 Dunstan Street",
+        "NORTH BALWYN, VIC. 3104"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<DA633BD85A9AC6408B6F062A4EE2B134><138D30504BF47F48947D9497D808BDDF>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "That they m~y be one in Christ - Priest. Prophet, Kinq"
+    ]
+  },
+  "analysis_fingerprint": "2cf61d35ff06391d6561f3bd4fe9697a4fa8f8686f4f4da25305909e2a81bdc7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c7\\c71d9c68c705fd9b9aed483e0d27304fb5b856e4f3b7ee0d397064c68d236081.v001.json"
+}

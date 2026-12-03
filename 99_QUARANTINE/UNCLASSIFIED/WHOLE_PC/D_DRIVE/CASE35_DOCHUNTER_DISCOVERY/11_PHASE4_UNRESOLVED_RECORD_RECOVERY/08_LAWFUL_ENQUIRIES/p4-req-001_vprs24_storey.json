@@ -1,0 +1,46 @@
+{
+  "schema": "case35.phase4.lawful_enquiry_brief",
+  "schema_version": 1,
+  "created_at_utc": "2026-12-02T14:59:01.522564+00:00",
+  "status": "DRAFT_NOT_SENT",
+  "request_scope": "Metadata/custody/access-status enquiry only; no document bytes, personal records or restricted contents requested.",
+  "controls": [
+    "No WAF bypass",
+    "No access-control workaround",
+    "Kew/East Kew Newhaven remains separate from St Pauls/Newhaven, Phillip Island",
+    "No Phase 2 or Phase 3 register modification"
+  ],
+  "brief_id": "P4-REQ-001",
+  "target": "VPRS 24/71/827A reported Newhaven inquest lead; Kevin Joseph Storey/Story identity conflict",
+  "suggested_recipient": "PROV collection-access/custody team and, if necessary, Coroners Court of Victoria records-access team",
+  "target_identifiers": [
+    "VPRS 24/71/827A",
+    "Kevin Joseph Storey",
+    "Kevin Story (variant retained, not normalised)",
+    "Melbourne Coroners Court",
+    "Deputy State Coroner Wendy Wilmoth"
+  ],
+  "existing_source_anchors": [
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-f8aa5ffc6a5b17ab.html",
+      "bytes": 89003,
+      "sha256": "f8aa5ffc6a5b17abe8353c6e4d39200793a65bed5ed0d50ca368b2168eabfca0"
+    }
+  ],
+  "documentary_anchors": [
+    "The 11 August 1992 Canberra Times article identifies Kevin Joseph Storey, age 49, as having died on 25 February 1975 in a private hospital after a month-long drug treatment.",
+    "The article places the hearing in the Melbourne Coroners Court, identifies Deputy State Coroner Wendy Wilmoth, and says the hearing was continuing with about 20 witnesses.",
+    "The article says he was admitted to Newhaven Private Hospital in the eastern suburb of Kew in January 1975 for four or five weeks of drug therapy."
+  ],
+  "requested_metadata": [
+    "Confirm whether VPRS 24/71/827A is an item matching this inquest.",
+    "Provide the stable PROV PID/entity identifier, series/grouping/unit and item title if held.",
+    "Confirm inquest/case number, hearing or finding dates, custody and public/restricted access status.",
+    "If no match exists, identify the correct series/item or state that the identifier cannot be matched."
+  ],
+  "boundary": "These anchors support a precise custodian enquiry, not a finding that the reported item is the same inquest or that the article allegations are true.",
+  "do_not_request": [
+    "No medical records, coronial depositions, transcript or finding contents in this metadata-only enquiry.",
+    "Do not merge this Kew hospital lead with St Pauls/Newhaven, Phillip Island."
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156084.0186954,
+  "sha256": "1bb1b2d80412b6f016962b9657e0d67eb8cdb77de293d1e93e06e47babfce981",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10021.0012.pdf",
+    "name": "CTJH.221.10021.0012.pdf",
+    "size": 127269,
+    "mtime": 1795423795.776863,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10021.0012.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10021.0012.pdf",
+      "retrieved_at": "2026-12-01T20:14:43Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10021.0012.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10021.0012",
+      "CTJH.221.10021.0013",
+      "CTJH.221.10021.0014",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10021.0012.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10021.0012.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 127269,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      ".§\"cíÚ˛I‡g\u000bA>RóÂ",
+      {
+        "hex": "405f00608d9e99448e8e4c5df2770ce2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "jsalvano",
+      "/CreationDate": "D:20151115174523+11'00'",
+      "/Creator": "ApeosPort-V C4475 T2",
+      "/ModDate": "D:20151124145120+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0012",
+      "/csft_bates_NumEnd": "0014",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "jsalvano"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-15T06:45:23",
+      "xmp_modify_date": "2015-11-24T03:51:20",
+      "xmp_creator_tool": "ApeosPort-V C4475 T2",
+      "xmp_metadata_date": "2015-11-24T03:51:20",
+      "xmpmm_document_id": "uuid:79606072-d899-4026-b9cc-3bcd5e098727",
+      "xmpmm_instance_id": "uuid:42338612-93d5-4932-aa0d-86640ab62323",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1704,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2343,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1917,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "49ef2059d6b26f5410073b287de613178fd90b7f8c143dbff2d5ef5bdf70bb3b",
+    "text_chars": 5966,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1b\\1bb1b2d80412b6f016962b9657e0d67eb8cdb77de293d1e93e06e47babfce981.v001.txt",
+    "text": "CTJH.221.10021.0012\nVICAR GENERAL'S LETTER \nAUGUST, 1995 \n·-----------------\nCONTENTS: \n!. APPOINTMENTS OF CLERGY \n2. CHANGE OF FAX NO. \n3. R. I. P. \n4. RUMOURS \n5. FOCOLARE MOVEMENT \n6. CCI \n7. BEQUESTS \n8. NATIONAL CONSULTATION ON MISSION \n9. CRESTONBY FELLOWSHIP 1996 \n10. PARISH PASTORAL ASSOCIATES & PASTORAL COUNCILS IN 1995 \n11. CATECHISM OF THE CATHOLIC CHURCH \n12. EUCHARISTIC CONGRESSES \n13. SISTER SUE SMITH FMM \n14. SISTER ISHPRIY A \n15. RETROUVAILLE \n16. CATHOLIC COMMUNICATIONS FAX SERVICE TO PARISHES \n17. NATIONAL COMMUNITIES MASS \n18. MAJELLAN PUBLICATIONS \n19. STATIONS OF THE CROSS NEEDED \n20. THE PRIESTHOOD HERE AND NOW \n21. NATIONAL LOSS & GRIEF AWARENESS WEEK - OCT 15-22 \n22. DIOCESAN CONFERENCE FOR ALTAR SERVERS - SEPTEMBER 1995 \n23. MELBOURNE DIOCESAN HISTORICAL COMMISSION \n24. AFTER HOURS CHILD CARE CENTRES \n25. THE CARDINAL KNOX LECTURE 1995 \nENCLOSURES: \nTHE VENERABLE JOHN HENRY CARDINAL NEWMAN THANKSGIVING MASS. \nEUCHARISTIC PRAYER BOOKLET \nOFFICE FOR WORSHIP BULLETIN \nLETTER TO ARCHBISHOP FROM CONGREGATION FOR THE CLERGY \nCODE OF ETHICS FOR CLERGY \nTO THE HEART THROUGH MEDITATION WITH FR LAURENCE FREEMAN \nINFORMATION ON POCKET EDITION CATECHISM - ST PAULS \nPROGRAM ST FRANCIS' CHOIR \nPRF PROPOSALS \nMELBOURNE DIOCESAN HISTORICAL COMMISSION NEWSLETTER \n\"VIEWS ON LITURGY\" - AN HISTORICAL EXHIBITION \nCPFC - POSTER MINISTRY EDUCATION - TERM 4 \nAFTER HOURS CHILD CARE CENTRES \nWORLD ASSEMBLY OF CATHOLIC WOMEN'S ORGANISATIONS \nSEPTEMBER RETREAT DAYS \nEASTERN INSIGHT INTO WESTERN RELIGIOUS TRADITION \nV,_; '·iTc,\".'.'.~L- ('.2e.:...-)6' 'J,rSt: J_btrl rl-~ \nRegistered by Australia Post - Print Post No.305314/0100 \nP.P.'s ONLY \nP.P.'s ONLY \nP.P.'s ONLY \nP.P.'s ONLY \nCTJH.221.10021.0013\nARCHDIOCESE OF MELBOURNE \nCODE OF ETHICS FOR CLERGY \nPreamble \nBishops, Priests and Deacons are aware of their sacred calling as servants of \nGod, and accept pastoral responsibility and accountability for the people \nentrusted to their care. \nBecause responsible clergy are \"cooperators in carrying out God's saving plan\" \n[Presbyterorum Ordinis para.22], they are agents of healing and redemption. \nIt is expected they will exercise their public ministry in accord with a \nprofessional code of ethics intended to free them for apostolic service. Acting \nin such a way will enable the public to have faith and confidence in their \nvocation and in the ministry of the Church. \n1. Responsible clergy maintain prayer, sacramental life, spiritual direction, \nretreats, adequate support, peer supervision, healthy friendships, study, \nrecreation, and appropriate behaviours and boundaries, which foster spiritual \ngrowth and psychosexual health. \n2. Responsible clergy use some form of regular supervision, like a support or \nreview group, pastoral team, competent colleague, spiritual guide, or paid \nprofessional, in order to maintain objectivity and accountability in their \npastoral practice. \n3. Responsible clergy accept responsibility for acqmnng the competence \nnecessary for effective pastoral practice, and maintain their ongoing personal \ndevelopment and spiritual growth. \n4. Responsible clergy are aware of their obligation to adhere to the Seal in \nconfessional matters. \n5. Responsible clergy are aware that the sexual exploitation of family, colleagues, \ndirectees, parishioners, employees, or counselees abuses the trust, and \nauthority of their pastoral position. \n6. Responsible clergy are aware of the long-term effects of all forms of \nmanipulation, sexual exploitation or emotional domination. They also seek to \nhelp victims cope with such damage through every available means. \n7. Responsible clergy are aware that repeated comments, gestures, or physical \ncontacts of an overt/covert sexual nature are culpable under state and church \nlaw, and that they themselves always bear final responsibility for their actions. \n8. Responsible clergy are aware of and willing to abide by the disciplines and \npolicies outlined in the Interim Procedures to be Followed When a Priest is \nAccused of Sexual Abuse. \n1 \nCTJH.221.10021.0014\n9. Responsible clergy who receive allegations of the sexually exploiting behaviour \nof another priest or person in a position of pastoral leadership have an ethical \nresponsibility to report their knowledge of this behaviour to the appropriate \nchurch authorities. Such allegations should be specific and received from \npeople prepared to reveal their identity to the appropriate authority. \n10. Responsible clergy when approached by a colleague expressing concerns about \nhis ethical behaviour will ensure he seeks appropriate professional help. \n11. Responsible clergy seek the advice and counsel of other professionals [such as \nthe Vicar General, a canon lawyer, therapist or counsellor] when issues of \nsexual ethics arise in their own ministry. \n12. Responsible clergy subscribe to Archdiocesan policies, canonical norms, \nprofessional standards, and State Government legislation regarding \n\"Mandatory Reporting\". \n13. Responsible clergy are prudent, alert to potential risks and ambiguous \nphysical contact, and observe appropriate policies regarding the supervision of \nthe disabled, children and youth, etc. \n14. Responsible clergy accept and implement this code in their recruitment and \nselection of those employed by the Church (e.g. youth/pastoral ministers and \nvolunteers) in positions of pastoral leadership as they also are expected to \nabide by this code. \nIn preparing this code we have referred to the CUrTent professional statements or ethical principles and the \nfollowing pnblicatioas: \nA Code or Ethics for Spiritual Dindors \nAmerican Association or Pastoral Connselors \nClergy Semal Ethics [JPCP: United Methodists, USA, 1993) \nAmerican Psychiatric Association \nAnstnlian Nnrsing Incorporated Draft Code or Condud for Nnrses \nThe International Code or Ethics for Medical Practitioners \n\"From Pain to Hope\" [Canadian Conference of Catholic Bishops) \n(Draft August 1995) \n2 ",
+    "text_excerpt": "CTJH.221.10021.0012\nVICAR GENERAL'S LETTER \nAUGUST, 1995 \n·-----------------\nCONTENTS: \n!. APPOINTMENTS OF CLERGY \n2. CHANGE OF FAX NO. \n3. R. I. P. \n4. RUMOURS \n5. FOCOLARE MOVEMENT \n6. CCI \n7. BEQUESTS \n8. NATIONAL CONSULTATION ON MISSION \n9. CRESTONBY FELLOWSHIP 1996 \n10. PARISH PASTORAL ASSOCIATES & PASTORAL COUNCILS IN 1995 \n11. CATECHISM OF THE CATHOLIC CHURCH \n12. EUCHARISTIC CONGRESSES \n13. SISTER SUE SMITH FMM \n14. SISTER ISHPRIY A \n15. RETROUVAILLE \n16. CATHOLIC COMMUNICATIONS FAX SERVICE TO PARISHES \n17. NATIONAL COMMUNITIES MASS \n18. MAJELLAN PUBLICATIONS \n19. STATIONS OF THE CROSS NEEDED \n20. THE PRIESTHOOD HERE AND NOW \n21. NATIONAL LOSS & GRIEF AWARENESS WEEK - OCT 15-22 \n22. DIOCESAN CONFERENCE FOR ALTAR SERVERS - SEPTEMBER 1995 \n23. MELBOURNE DIOCESAN HISTORICAL COMMISSION \n24. AFTER HOURS CHILD CARE CENTRES \n25. THE CARDINAL KNOX LECTURE 1995 \nENCLOSURES: \nTHE VENERABLE JOHN HENRY CARDINAL NEWMAN THANKSGIVING MASS. \nEUCHARISTIC PRAYER BOOKLET \nOFFICE FOR WORSHIP BULLETIN \nLETTER TO ARCHBISHOP FROM CONGREGATION FOR THE CLERGY \nCODE OF ETHICS FOR CLERGY \nTO THE HEART THROUGH MEDITATION WITH FR LAURENCE FREEMAN \nINFORMATION ON POCKET EDITION CATECHISM - ST PAULS \nPROGRAM ST FRANCIS' CHOIR \nPRF PROPOSALS \nMELBOURNE DIOCESAN HISTORICAL COMMISSION NEWSLETTER \n\"VIEWS ON LITURGY\" - AN HISTORICAL EXHIBITION \nCPFC - POSTER MINISTRY EDUCATION - TERM 4 \nAFTER HOURS CHILD CARE CENTRES \nWORLD ASSEMBLY OF CATHOLIC WOMEN'S ORGANISATIONS \nSEPTEMBER RETREAT DAYS \nEASTERN INSIGHT INTO WESTERN RELIGIOUS TRADITION \nV,_; '·iTc,\".'.'.~L- ('.2e.:...-)6' 'J,rSt: J_btrl rl-~ \nRegistered by Australia Post - Print Post No.305314/0100 \nP.P.'s ONLY \nP.P.'s ONLY \nP.P.'s ONLY \nP.P.'s ONLY \nCTJH.221.10021.0013\nARCHDIOCESE OF MELBOURNE \nCODE OF ETHICS FOR CLERGY \nPreamble \nBishops, Priests and Deacons are aware of their sacred calling as servants of \nGod, and accept pastoral responsibility and accountability for the people \nentrusted to their care. \nBecause responsible clergy are \"cooperators in carrying out God's saving plan\" \n[Presbyterorum Ordinis para.22], they are agents of healing and redemption. \nIt is expected they will exercise their public ministry in accord with a \nprofessional code of ethics intended to free them for apostolic service. Acting \nin such a way will enable the public to have faith and confidence in their \nvocation and in the ministry of the Church. \n1. Responsible clergy maintain prayer, sacramental life, spiritual direction, \nretreats, adequate support, peer supervision, healthy friendships, study, \nrecreation, and appropriate behaviours and boundaries, which foster spiritual \ngrowth and psychosexual health. \n2. Responsible clergy use some form of regular supervision, like a support or \nreview group, pastoral team, competent colleague, spiritual guide, or paid \nprofessional, in order to maintain objectivity and accountability in their \npastoral practice. \n3. Responsible clergy accept responsibility for acqmnng the competence \nnecessary for effective pastoral practice, and maintain their ongoing personal \ndevelopment and spiritual growth. \n4. Responsible clergy are aware of their obligation to adhere to the Seal in \nconfessional matters. \n5. Responsible clergy are aware that the sexual exploitation of family, colleagues, \ndirectees, parishioners, employees, or counselees abuses the trust, and \nauthority of their pastoral position. \n6. Responsible clergy are aware of the long-term effects of all forms of \nmanipulation, sexual exploitation or emotional domination. They also seek to \nhelp victims cope with such damage through every available means. \n7. Responsible clergy are aware that repeated comments, gestures, or physical \ncontacts of an overt/covert sexual nature are culpable under state and church \nlaw, and that they themselves always bear final responsibility for their actions. \n8. Responsible clergy are aware of and willing to abide by the disciplines and \npolicies outlined in the Interim Procedures to be Followed When a Priest is \nAccused of Sexual Abuse. \n1 \nCTJH.221.10021.0014\n9. Responsible clergy who receive allegations of the sexually exploiting behaviour \nof another priest or person in a position of pastoral leadership have an ethical \nresponsibility to report their knowledge of this behaviour to the appropriate \nchurch authorities. Such allegations should be specific and received from \npeople prepared to reveal their identity to the appropriate authority. \n10. Responsible clergy when approached by a colleague expressing concerns about \nhis ethical behaviour will ensure he seeks appropriate professional help. \n11. Responsible clergy seek the advice and counsel of other professionals [such as \nthe Vicar General, a canon lawyer, therapist or counsellor] when issues of \nsexual ethics arise in their own ministry. \n12. Responsible clergy subscribe to Archdiocesan policies, canonical norms, \nprofessional standards, and State Government legislation regarding \n\"Mandatory Reporting\". \n13. Responsible clergy are prudent, alert to potential risks and ambiguous \nphysical contact, and observe appropriate policies regarding the supervision of \nthe disabled, children and youth, etc. \n14. Responsible clergy accept and implement this code in their recruitment and \nselection of those employed by the Church (e.g. youth/pastoral ministers and \nvolunteers) in positions of pastoral leadership as they also are expected to \nabide by this code. \nIn preparing this code we have referred to the CUrTent professional statements or ethical principles and the \nfollowing pnblicatioas: \nA Code or Ethics for Spiritual Dindors \nAmerican Association or Pastoral Connselors \nClergy Semal Ethics [JPCP: United Methodists, USA, 1993) \nAmerican Psychiatric Association \nAnstnlian Nnrsing Incorporated Draft Code or Condud for Nnrses \nThe International Code or Ethics for Medical Practitioners \n\"From Pain to Hope\" [Canadian Conference of Catholic Bishops) \n(Draft August 1995) \n2 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10021.0012",
+        "CTJH.221.10021.0013",
+        "CTJH.221.10021.0014"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10021.0012",
+        "CTJH.221.10021.0013",
+        "CTJH.221.10021.0014"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "P.P.'s ONLY",
+        "CODE OF ETHICS FOR CLERGY"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<2EA72263EDDA1D4982670B413E52F3C2><405F00608D9E99448E8E4C5DF2770CE2>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10021.0012 VICAR GENERAL'S LETTER"
+    ]
+  },
+  "analysis_fingerprint": "05eeba94a0ef00e366e5ce87c4e2f7b585895b63a5ce04dca1a97af5ee0d7a28",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1b\\1bb1b2d80412b6f016962b9657e0d67eb8cdb77de293d1e93e06e47babfce981.v001.json"
+}

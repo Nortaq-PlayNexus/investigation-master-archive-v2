@@ -1,0 +1,132 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144714.087852,
+  "sha256": "fbf7b940980bc36065f73e751fab2e95bc43c7c885e2f40cfe014be378bc525b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0127.0005.0054.pdf",
+    "name": "COM.0127.0005.0054.pdf",
+    "size": 12309,
+    "mtime": 1795421707.2966049,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0127.0005.0054.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0127.0005.0054.pdf",
+      "retrieved_at": "2026-12-01T17:05:14Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0127.0005.0054.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0127.0005.0054"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 12309,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120820163808+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Fri Aug 17 20:46:44 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1300,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "04c3b33d356810b6ce006fca37c17dbed25900314a0eb75fa2bf40a081f512d3",
+    "text_chars": 1300,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fb\\fbf7b940980bc36065f73e751fab2e95bc43c7c885e2f40cfe014be378bc525b.v001.txt",
+    "text": "Rev Fr G Beasley\nPriests' Retirement Foundation\nPO Box 239\nFOOTSCRAY VIC3011\nDear Gerry,\nVICAR GENERAL\nCatholic Diocesan Centre\n383 Albert Street,\nEast Melbourne, Vic. 3002\nCorrespondence to:\nP.O. Box 146, East Melbourne, 3002\nTelephone: (03) 667 0377\nFacsimile:. (03) 667 0398\n7 April, 1995\nThe Archbishop has requested that the following points should be kept\nin mind when considering any PRF assistance to Desmond Gannon.\n1.The general bodyofpriestssee Desmond Gannon innecessitous\ncircumstances.\n2. Does he fall into the category of those listed in the charter of the Priests'\nRetirement Foundation?\n3. In the annual report of the PRF should his name appear amongst those\nlisted in the expenditure columns? (The Archbishop thinks it should not).\n4. Any advice the Archbishop gives or receives should be without prejudice.\n5. Should the Archbishop, who has given his approval to the charter of the\nPriests' Retirement Foundation, appear to provide income for someone found\nguilty of such misdemeanours.This could conflict with his obligations to\ndisclaim all responsibility.\n6. Desmond Gannon's pension should provide all the pocket money he needs\nin gaol.\nWith kind regards and every best wish,\nYours sincerely,\nVery Rev Ian B. Waters\nfor Rev. Mons. G. A. Cudmore\nVicar General\nCOM.0127.0005.0054",
+    "text_excerpt": "Rev Fr G Beasley\nPriests' Retirement Foundation\nPO Box 239\nFOOTSCRAY VIC3011\nDear Gerry,\nVICAR GENERAL\nCatholic Diocesan Centre\n383 Albert Street,\nEast Melbourne, Vic. 3002\nCorrespondence to:\nP.O. Box 146, East Melbourne, 3002\nTelephone: (03) 667 0377\nFacsimile:. (03) 667 0398\n7 April, 1995\nThe Archbishop has requested that the following points should be kept\nin mind when considering any PRF assistance to Desmond Gannon.\n1.The general bodyofpriestssee Desmond Gannon innecessitous\ncircumstances.\n2. Does he fall into the category of those listed in the charter of the Priests'\nRetirement Foundation?\n3. In the annual report of the PRF should his name appear amongst those\nlisted in the expenditure columns? (The Archbishop thinks it should not).\n4. Any advice the Archbishop gives or receives should be without prejudice.\n5. Should the Archbishop, who has given his approval to the charter of the\nPriests' Retirement Foundation, appear to provide income for someone found\nguilty of such misdemeanours.This could conflict with his obligations to\ndisclaim all responsibility.\n6. Desmond Gannon's pension should provide all the pocket money he needs\nin gaol.\nWith kind regards and every best wish,\nYours sincerely,\nVery Rev Ian B. Waters\nfor Rev. Mons. G. A. Cudmore\nVicar General\nCOM.0127.0005.0054"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0127.0005.0054"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Rev Fr G Beasley Priests' Retirement Foundation"
+    ]
+  },
+  "analysis_fingerprint": "5c6141b632d36a09e8ed7b53296df87a56e96c6cc182dca48352d4660d71d049",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fb\\fbf7b940980bc36065f73e751fab2e95bc43c7c885e2f40cfe014be378bc525b.v001.json"
+}

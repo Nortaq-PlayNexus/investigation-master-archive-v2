@@ -1,0 +1,166 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160141.546424,
+  "sha256": "0a3b8aba17177b1ce1347f7d11c078ec15415fe075b48a2f161a585d1e6d1ba6",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\IND.0316.002.0001_R.pdf",
+    "name": "IND.0316.002.0001_R.pdf",
+    "size": 172833,
+    "mtime": 1795424857.727845,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/IND.0316.002.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\IND.0316.002.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:22:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/IND.0316.002.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "IND.0316.002.0001_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 172833,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "!2n1§õÁk\u0017UÁîçâQÉ",
+      {
+        "hex": "5f5250dba505564ebcc9f5b5fa000e7c",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151116183346+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151116183624+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "IND.0316.002.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "16/11/2015",
+      "/iCourts.Stamper.Time": "6:36 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "IND.0316.002.0001.riv"
+      },
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T07:33:46",
+      "xmp_modify_date": "2015-11-16T07:36:24",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-16T07:36:24",
+      "xmpmm_document_id": "uuid:fc40a3a8-40e4-423c-af01-80eb47f539a3",
+      "xmpmm_instance_id": "uuid:298e32fe-a8c1-464b-9f52-11aeb991f09a",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2012,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e3ec41486eb0496ee7f5022a47ff40f444ae1fb5b5f59bcf810679bab09d1bce",
+    "text_chars": 2012,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0a\\0a3b8aba17177b1ce1347f7d11c078ec15415fe075b48a2f161a585d1e6d1ba6.v001.txt",
+    "text": "26 August 1998 \nREDACTED \nDear Ms Stewart, \nSI. Patrick's Cathedral \nMelbourne Vic 3002 \nYou will be aware that in October 1996 I announced a range of initiatives to \nrespond to allegations of sexual abuse concerning the Archdiocese of MeJ~ourne. At that \ntime, I apologised sincerely and unreservedly, on behalf of the Catholic Church, to both \nthe victims and more generally to the people of the Melbourne Archdiocese, for the \nbetrayal of trust perpetrated upon them. I also expressed my regret that it had taken the \nChurch a long time to come to grips successfully with these issues. \nI understand that, based on findings made by the Independent Commissioner, your \nclaims have been considered by the Compensation Panel. The Panel has provided me with \na recommendation, which I accept, and this Jetter is accompanied by a formal offer made \non my behalf. \nThe Archdiocese seeks to address the issues of sexual abuse of minors and adults in \na professional, caring and appropriate manner. In addition, the Church has implemented \npro'cedures aimed at preventing any recurrence of sexual abuse, and is confident that these \ninitiatives will go a long way towards addressing this issue, which has shocked all in our \ncommunity. \nUnfortunately we cannot change what has happened in the past. You may never be \nrid of the memories or the hurt. Services such as those provided through Carelink can \nassist you in your recovery. The payment of compensation raises difficult and complex \nissues. It is my hope that my offer, based on the Panel's recommendation, will be accepted \nby you as a preferable alternative to legal proceedings and that it too will assist you with \nyour future. \nOn behalf of the Catholic Church and personally, I apologise to you and to those \naround you for the wrongs and hurt you have suffered at the hands of Father Searson. \nWhether or not you choose to accept the enclosed offer, I offer you my prayers. \nYours sincerely in Christ, \n+~~ \nARCHBISHOP OF MELBOURNE \nIND.0316.002.0001_R",
+    "text_excerpt": "26 August 1998 \nREDACTED \nDear Ms Stewart, \nSI. Patrick's Cathedral \nMelbourne Vic 3002 \nYou will be aware that in October 1996 I announced a range of initiatives to \nrespond to allegations of sexual abuse concerning the Archdiocese of MeJ~ourne. At that \ntime, I apologised sincerely and unreservedly, on behalf of the Catholic Church, to both \nthe victims and more generally to the people of the Melbourne Archdiocese, for the \nbetrayal of trust perpetrated upon them. I also expressed my regret that it had taken the \nChurch a long time to come to grips successfully with these issues. \nI understand that, based on findings made by the Independent Commissioner, your \nclaims have been considered by the Compensation Panel. The Panel has provided me with \na recommendation, which I accept, and this Jetter is accompanied by a formal offer made \non my behalf. \nThe Archdiocese seeks to address the issues of sexual abuse of minors and adults in \na professional, caring and appropriate manner. In addition, the Church has implemented \npro'cedures aimed at preventing any recurrence of sexual abuse, and is confident that these \ninitiatives will go a long way towards addressing this issue, which has shocked all in our \ncommunity. \nUnfortunately we cannot change what has happened in the past. You may never be \nrid of the memories or the hurt. Services such as those provided through Carelink can \nassist you in your recovery. The payment of compensation raises difficult and complex \nissues. It is my hope that my offer, based on the Panel's recommendation, will be accepted \nby you as a preferable alternative to legal proceedings and that it too will assist you with \nyour future. \nOn behalf of the Catholic Church and personally, I apologise to you and to those \naround you for the wrongs and hurt you have suffered at the hands of Father Searson. \nWhether or not you choose to accept the enclosed offer, I offer you my prayers. \nYours sincerely in Christ, \n+~~ \nARCHBISHOP OF MELBOURNE \nIND.0316.002.0001_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "IND.0316.002.0001_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "26 August 1998"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "IND.0316.002.0001.riv",
+      "{'x-default': 'IND.0316.002.0001.riv'}",
+      "26 August 1998 REDACTED"
+    ]
+  },
+  "analysis_fingerprint": "c99b31786838f6274ff76eb261533f851eed685eeb8333f6e5eabd1b554f8654",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0a\\0a3b8aba17177b1ce1347f7d11c078ec15415fe075b48a2f161a585d1e6d1ba6.v001.json"
+}

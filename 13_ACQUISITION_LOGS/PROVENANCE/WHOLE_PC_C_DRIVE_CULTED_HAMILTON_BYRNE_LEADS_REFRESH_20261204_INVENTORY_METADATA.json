@@ -1,0 +1,26 @@
+{
+  "batch": "BATCH_N_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204",
+  "source_scope_id": "c_drive_culted_hamilton_byrne_leads_refresh_20261204",
+  "source_root": "C:/Users/PlayNexus/inv/culted",
+  "generated_utc": "2026-12-03T13:40:34.592587+00:00",
+  "inventory_path": "13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_INVENTORY.csv",
+  "inventory_sha256": "41a70566d51b57c9e26d7cfc003086cb62e80c2d9ac9be5122d701570578faf5",
+  "inventory_rows": 18,
+  "total_bytes": 4384445,
+  "capture_status_counts": {
+    "captured-page": 8,
+    "404-capture": 1,
+    "structured-source-record": 2,
+    "http-403-capture": 2,
+    "local-manifest": 1,
+    "blocked-challenge-capture": 1,
+    "captured-pdf": 3
+  },
+  "policy": {
+    "source_handling": "read and hashed only; source files were not modified, moved, renamed, or deleted",
+    "versioning": "new retrieval state preserved separately from earlier BATCH_M copies; no destination overwrite",
+    "claims": "article and structured EFTA content are retained as leads only; no claim or identity is promoted to a verified finding",
+    "negative_retrievals": "404, Cloudflare challenge, and HTTP 403 captures are retained as retrieval provenance, not evidence.",
+    "pdfs": "Three relevant EFTA PDFs in the current folder are included even though their exact hashes already exist elsewhere in the archive; source-path provenance remains separate."
+  }
+}

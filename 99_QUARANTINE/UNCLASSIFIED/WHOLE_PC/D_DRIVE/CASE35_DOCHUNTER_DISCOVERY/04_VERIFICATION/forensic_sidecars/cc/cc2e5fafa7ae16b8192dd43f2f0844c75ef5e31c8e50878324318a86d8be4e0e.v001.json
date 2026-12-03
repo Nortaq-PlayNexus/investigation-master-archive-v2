@@ -1,0 +1,192 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155694.8214047,
+  "sha256": "cc2e5fafa7ae16b8192dd43f2f0844c75ef5e31c8e50878324318a86d8be4e0e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0202_R.pdf",
+    "name": "CTJH.221.10008.0202_R.pdf",
+    "size": 1754084,
+    "mtime": 1795423776.5645323,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0202_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0202_R.pdf",
+      "retrieved_at": "2026-12-01T20:08:14Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0202_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0202_R",
+      "CTJH.221.10008.0203_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0202_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0202_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1754084,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "·(™IÐˆ«ˆëﬂj\u0015\nO4M",
+      "Ë\\³6`P˙Eµ3ä‹í−¬ò"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151124141018+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151124141732+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.10008.0202.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "2:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.10008.0202.riv"
+      },
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T03:10:18",
+      "xmp_modify_date": "2015-11-24T03:17:32",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T03:17:32",
+      "xmpmm_document_id": "uuid:7f017ce0-5e4e-4ed5-9967-80f85ec2f0a6",
+      "xmpmm_instance_id": "uuid:a681be9e-f15b-4aa4-9e02-e1ac6621a196",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2077,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2130,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 619.72,
+            "top": 864.04,
+            "width": 632.72,
+            "height": 877.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 619.72,
+            "top": 864.04,
+            "width": 632.72,
+            "height": 877.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "555c9bdac8c7a59a08520f488f76b9dfa316a699bb5939fddcebc7c7c813443c",
+    "text_chars": 4208,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cc2e5fafa7ae16b8192dd43f2f0844c75ef5e31c8e50878324318a86d8be4e0e.v001.txt",
+    "text": "( \n(_ \nMINUTES \nMeeting of the Curia to be held 5th floor, James Goold House \n228 Victoria Parade, East Melbourne on Wednesday, \n1 oth March, 2004 at 12.30pm \n1. Opening Prayer \n \n2. Present: Archbishop Hart, Bishops O'Connell, Deakin & Prowse and \nMonsignor Tomlinson \n3. Apologies : Bishop Coleridge \n4. Minutes of Previous Meeting - 25th February, 2004 \nMoved H Deakin, seconded J O'Connell that the Minutes of the \nPrevious Meeting be accepted CARRIED \n5. Matters Arising from the Minutes \n5.1 Office of Mediation The Archbishop has appointed Mr Tony \nDarvall who is semi retired, to be responsible for the office of \nMediation. \n5.2 Father -he Vicar General reported that he had \nwritten ~hone conversation with Professor R Ball \nconcerning Father The physical concerns that the \nmedical examinati ave confirmed, were being addressed. \nThe psychological matters could be addressed and Professor Ball \nis prepared to do that if Father ~agrees. Professor \nBall's verbal comments would in~ reservations about \nFather -managing the Parish in the long term. The \nArchbis~sed the Curia on, given these circumstances, \nwhether the twelve month's contract should be extended. The \nunanimous advice was not to extend the contract beyond the \ntwelve months, which concludes on the 301h April, 2004. The \nArchbishop will write to Father advising him of this \ndecision. \nREDACTED \n5.3 E.V. for Migrants After considerable discussion advice was \noffered to the Archbishop that he appoints an Espicopal Vicar for \nMigrants. Father A Slowik S J was recommended for this \nappointment. The Archbishop will take the matter up with Father \nSlowik's superiors with a view to making an appointment. \n6. Priests: \n6.1 Father B Robinson The Vicar General gave an update on \ndevelopments in Boston, concerning the writ suing the \nArchdiocese of Boston, Cardinal Law, Bishop McCormack, the \nArchdiocese of Melbourne, Archbishop Little and Bishop \nO'Connell. It is alleged that these dioceses and bishops knew or \nshould have known of Father Robinson's past offences of child \nCTJH.221.10008.0202_R\n( \n \nmolestation in Chile and England. Father Robinson denies the \nallegation. \n6.2 Father A Szewczyk - He is to conclude his appointment at \nMaidstone/Braybrook after Easter and will be required at the \nCathedral June/July, 2004. Geelong is seeking some assistance \nduring the absence of Father Wojtek Chuchala on sabbatical in \nthe period from Easter to the end of August, 2004. It is proposed \nthat apart from the period when he is required at the Cathedral, \nFather Toni Szewczyk be appointed Assistant Priest at St Mary's \nGeelong until at least the end of August, 2004. \n6.3 Father J O'Connor, Mansfield - Bishop Deakin has received a \ndelegation of a group of parishioners from Mansfield. Since then \nboth he and the Vicar General have received a letter of complaint \nfrom a lady in the Parish. Both have acknowledged their letters. \nBishop Deakin will visit the Parish after his return from Rome and \nwill report back to the Curia. \n6.4 Father C Xavier lncardlnation or extension of \nExclaustration - The Vicar General's report on Father Xavier's \nparish priests was presented. Following discussion the \nArchbishop took advice from each present. All supported \nincardination. \n7. Korean Community Bishop Deakin reported on his recent visit for \nSunday Mass and that he will return there in six weeks. The division is \nreal and he will gain a clear picture on the prospects of resolution after a \nfurther visit. \n8. General Business \n8.1 Caulfield - Concern was expressed that the Society of St Peter \nwas smothering the Parish Church with their liturgy and \ndevotions. \n8.2 Lilydale - Father Julian Langridge is feeling the pressure of one \ncritical parishioner who attends every Mass and criticises him for \nthe minutest liturgical variations. Bishop Deakin will be in contact \nwith him and assure him of the Archbishop's support and this will \nbe addressed to the man concerned on the Archbishop's return \nfrom Rome. Meanwhile Father Julian has access to Bishop \nO'Connell, if need be. \n9. Matters brought forward by the Business Manager (1.15pm) \nNext Meeting: WEDNESDAY 19th May, 2004 at 12:30pm \nCTJH.221.10008.0203_R",
+    "text_excerpt": "( \n(_ \nMINUTES \nMeeting of the Curia to be held 5th floor, James Goold House \n228 Victoria Parade, East Melbourne on Wednesday, \n1 oth March, 2004 at 12.30pm \n1. Opening Prayer \n \n2. Present: Archbishop Hart, Bishops O'Connell, Deakin & Prowse and \nMonsignor Tomlinson \n3. Apologies : Bishop Coleridge \n4. Minutes of Previous Meeting - 25th February, 2004 \nMoved H Deakin, seconded J O'Connell that the Minutes of the \nPrevious Meeting be accepted CARRIED \n5. Matters Arising from the Minutes \n5.1 Office of Mediation The Archbishop has appointed Mr Tony \nDarvall who is semi retired, to be responsible for the office of \nMediation. \n5.2 Father -he Vicar General reported that he had \nwritten ~hone conversation with Professor R Ball \nconcerning Father The physical concerns that the \nmedical examinati ave confirmed, were being addressed. \nThe psychological matters could be addressed and Professor Ball \nis prepared to do that if Father ~agrees. Professor \nBall's verbal comments would in~ reservations about \nFather -managing the Parish in the long term. The \nArchbis~sed the Curia on, given these circumstances, \nwhether the twelve month's contract should be extended. The \nunanimous advice was not to extend the contract beyond the \ntwelve months, which concludes on the 301h April, 2004. The \nArchbishop will write to Father advising him of this \ndecision. \nREDACTED \n5.3 E.V. for Migrants After considerable discussion advice was \noffered to the Archbishop that he appoints an Espicopal Vicar for \nMigrants. Father A Slowik S J was recommended for this \nappointment. The Archbishop will take the matter up with Father \nSlowik's superiors with a view to making an appointment. \n6. Priests: \n6.1 Father B Robinson The Vicar General gave an update on \ndevelopments in Boston, concerning the writ suing the \nArchdiocese of Boston, Cardinal Law, Bishop McCormack, the \nArchdiocese of Melbourne, Archbishop Little and Bishop \nO'Connell. It is alleged that these dioceses and bishops knew or \nshould have known of Father Robinson's past offences of child \nCTJH.221.10008.0202_R\n( \n \nmolestation in Chile and England. Father Robinson denies the \nallegation. \n6.2 Father A Szewczyk - He is to conclude his appointment at \nMaidstone/Braybrook after Easter and will be required at the \nCathedral June/July, 2004. Geelong is seeking some assistance \nduring the absence of Father Wojtek Chuchala on sabbatical in \nthe period from Easter to the end of August, 2004. It is proposed \nthat apart from the period when he is required at the Cathedral, \nFather Toni Szewczyk be appointed Assistant Priest at St Mary's \nGeelong until at least the end of August, 2004. \n6.3 Father J O'Connor, Mansfield - Bishop Deakin has received a \ndelegation of a group of parishioners from Mansfield. Since then \nboth he and the Vicar General have received a letter of complaint \nfrom a lady in the Parish. Both have acknowledged their letters. \nBishop Deakin will visit the Parish after his return from Rome and \nwill report back to the Curia. \n6.4 Father C Xavier lncardlnation or extension of \nExclaustration - The Vicar General's report on Father Xavier's \nparish priests was presented. Following discussion the \nArchbishop took advice from each present. All supported \nincardination. \n7. Korean Community Bishop Deakin reported on his recent visit for \nSunday Mass and that he will return there in six weeks. The division is \nreal and he will gain a clear picture on the prospects of resolution after a \nfurther visit. \n8. General Business \n8.1 Caulfield - Concern was expressed that the Society of St Peter \nwas smothering the Parish Church with their liturgy and \ndevotions. \n8.2 Lilydale - Father Julian Langridge is feeling the pressure of one \ncritical parishioner who attends every Mass and criticises him for \nthe minutest liturgical variations. Bishop Deakin will be in contact \nwith him and assure him of the Archbishop's support and this will \nbe addressed to the man concerned on the Archbishop's return \nfrom Rome. Meanwhile Father Julian has access to Bishop \nO'Connell, if need be. \n9. Matters brought forward by the Business Manager (1.15pm) \nNext Meeting: WEDNESDAY 19th May, 2004 at 12:30pm \nCTJH.221.10008.0203_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0202_R",
+        "CTJH.221.10008.0203_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0202_R",
+        "CTJH.221.10008.0203_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "CTJH.221.10008.0202.riv",
+      "{'x-default': 'CTJH.221.10008.0202.riv'}",
+      "( (_"
+    ]
+  },
+  "analysis_fingerprint": "fa422e4d19703b2924b37c0ec5a000e0413afcecda88b572ee8c547b0adf27f3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cc2e5fafa7ae16b8192dd43f2f0844c75ef5e31c8e50878324318a86d8be4e0e.v001.json"
+}

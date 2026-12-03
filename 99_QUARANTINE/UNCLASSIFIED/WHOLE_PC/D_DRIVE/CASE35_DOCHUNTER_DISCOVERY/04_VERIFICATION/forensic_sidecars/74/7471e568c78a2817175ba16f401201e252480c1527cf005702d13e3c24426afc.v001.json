@@ -1,0 +1,221 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156674.988166,
+  "sha256": "7471e568c78a2817175ba16f401201e252480c1527cf005702d13e3c24426afc",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14004.0195.pdf",
+    "name": "CTJH.221.14004.0195.pdf",
+    "size": 835609,
+    "mtime": 1795423878.9283962,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14004.0195.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14004.0195.pdf",
+      "retrieved_at": "2026-12-01T20:24:34Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "http://www",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14004.0195.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14004.0195",
+      "CTJH.221.14004.0196",
+      "CTJH.221.14004.0197",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14004.0195.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14004.0195.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 835609,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "àáßŸ¹ƒ#\n Tà¥5Ôùž",
+      "łùcB‡‚¥J›+9ùïE¶T"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121212082758+11'00'",
+      "/ModDate": "D:20151119092849+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0195",
+      "/csft_bates_NumEnd": "0197",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2012-12-11T21:27:58",
+      "xmp_modify_date": "2015-11-18T22:28:49",
+      "xmp_metadata_date": "2015-11-18T22:28:49",
+      "xmpmm_document_id": "uuid:586083a5-1001-4c9a-afe4-def57c767a70",
+      "xmpmm_instance_id": "uuid:693c18e4-066a-4c6b-9b3a-e6f06304c643",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2526,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 837.6,
+            "width": 591.36,
+            "height": 837.6
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 837.6,
+            "width": 591.36,
+            "height": 837.6
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3974,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 838.08,
+            "width": 591.36,
+            "height": 838.08
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 838.08,
+            "width": 591.36,
+            "height": 838.08
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1889,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 837.6,
+            "width": 590.4,
+            "height": 837.6
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 837.6,
+            "width": 590.4,
+            "height": 837.6
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b084c4bd661a454e62ad9369e60a912373f90e7e6f7d4fe36f07d7b3de6a612e",
+    "text_chars": 8391,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\7471e568c78a2817175ba16f401201e252480c1527cf005702d13e3c24426afc.v001.txt",
+    "text": "CTJH.221.14004.0195\nBoston. com I News I Local I Priest left US after admission in sex case \nPriest left US after admission in sex case \nBy Stephen Kurkjian and John Ellement, Globe Staff, 1/14/2004 \nA year after the Archdiocese of Boston adopted a new policy on handling allegations of clergy \nsexual abuse in the 1990s, an Australian priest who had admitted having sex with a teenager \nabruptly left the archdiocese and the country, short-circuiting a potential investigation by police \nand child welfare authorities , according to documents filed yesterday in Suffolk Superior Court. \nADVERTISEMENT \nAmericanAirlines \nDocuments from the archdiocese's \nown files show that th e Rev. Barry \nRobinson returned to Australia in \nApril 1994 without being questioned \nby civil authorities even though \nRobinson had acknowledged to his \ntherapist in March that he had had \nsexual re lations with a teenage boy \non three occasions in the rectory of \nBlessed Sacrament Church in \nJamaica Plain. \nAlthough he believed that Robinson's \ntherapist had notified the state of the \nsexual relationship, the Rev. John B. \nMcCormack, then the archdiocese's \nprincipal officer dealing with cl ergy \nsexual-abuse allegations, made no \nattempt to stop Robinson from \nmaking a quick depari!J re from \nBoston , according to the Rev. \nChristopher J. Coyne, spokesman for \nthe Boston Archdiocese. \nMcCormack later advised church \nofficials in Australia that the case \nagainst Robinson was dead, \naccording to the court documents. \n\"Assure Barry that no further steps \nhave been taken regard ing any civil \ncomplaint,\" McCormack \nwrote to a \nMelbourne church official in July \n1994, three months after Robinson \nleft Boston. And later that year, \nMcCormack assured the same \nofficial in a second letter: \"There \nhave been no repercussions sin ce \nBarry left. At one time, the civil \nauthorities were looking for further \ninformation about him, but were \nunsuccessful, to my knowledge.\" \nPage 1 of3 \nTOOLS \n~ PRINTEI \nIS2I E-MAIL . \n@TOPE-~ \nSEARCH \nCi Today \n(\" Yestefi \n(\" Past 31 \n(\" Last 1; \n~ Advancec \n~SubscribE \narchives \n.SPON \nMcCormack, now bishop of the ~ ~J \nManchester, N.H., Diocese, declined ~ ~ \nthrough his attorney to comment on \nthe church records. \nAlthough church records quote \nRobinson as saying that the youth \nwas 16 years old at the time of the \nencounters, investigators wanted to \nquestion the teenager to verify his \nhttp://www .boston.corn/news/local/articles/2004/0 1114/priest_left _us_ after_ admission... 14/0112004 \nCTJH.221.14004.0196\nBoston. com I News I Local/ Priest left US after admission in sex case \nage as well as determine whether \nRobinson may have coerced him into having sex. If the boy was 16, he would have been of the \nthen-legal age of consent. \nPage 2 of3 \n1 \nHowever, according to a spokesman for Suffolk District Attorney Daniel F. Conley, the ~~~~ \narchdiocese refused at the time to provide information on the youth's identity. The name of the t; ~~~ \nyouth was redacted from the papers filed in court yesterday. ~ ~ \nIn addition to admitting to a therapist and church officials to having been sexually involved with l A-?4-'1 ~ # \nthe teenager, Robinson also acknowledged that he had engaged in sexual \"misconduct\" when ~ · \nassigned as a priest in Chile from 1979 to 1985, a church official in Australia said in a r:.'.~~· ~ \nstatement. u-- _ tJo \nCoyne defended McCormack's handling of the Robinson case yesterday. He said that as soon f~ ~p \nas archdiocese officials learned of the relationship, they barred Robinson from celebrating Mass ~ ·~ \nin any Boston church. When the teenager's parents were informed of Robinson's admission by \nthe church, they declined offers of counseling or assistance, saying they wanted the matter to \nremain confidential, Coyne said, quoting from church documents. \nAs for the decision by McCormack and other church officials not to relay Robinson's admission \nto authorities, Coyne said the archdiocese believed that Robinson's therapist had referred the \ncase, pointing out that Massachusetts law did not mandate until 2002 that clergy report \nallegations of sexual abuse of minors to authorities. \nMcCormack had no control over Robinson to prevent his return to Australia, Coyne \nsaid. \"That · · -~~~ \nwas a decision made by Robinson and his archbisho \"in Melbourne, Coyne said. ~~-\nA year before the Robinson case, Cardinal Bernard F. Law, with McCormack as his deputy, \ninitiated a policy for the Boston Archdiocese for dealing with allegations of sexual abuse by \npriests. \nLaw disregarded requests from victims that the new policy mandate that such allegations be \nforwarded to law enforcement, but he said the church would not oppose such reporting if it \nassisted the alleged victim. \"We certainly will not be averse to reporting ... if it were indicated ~ _ _J \nthat this would be a helpful thing,\" Law said. ~ '/' p: \nConley chided archdiocesan officials this week for not reporting Robinson's admission in 1994, ~ \"AJ \nsaying the church had a \"moral obligation\" to make certain that the case was investigated. \"This ~r ~, \ndoes appear to be an example of how poorly these things were handled a decade ago,\" Conley ~ \nSaid. ....- r • -A~ \nEven though the archdiocese never informed the district attorney's office of Robinson's conduct, { ~~ \nConley said, the state Department of Social Services did. But the probe was stymied when \ninvestigators sought to interview Robinson and were told that he had left the country. \nThe church did not provide the alleged victim's name, according to David Procopio, Conley's \nspokesman. ~ \nMonsignor Les Tomlinson, vicar general for the Melbourne Archdiocese, said in response to I~ ~ \nwritten questions yesterday that Robinson had not been contacted by law enforcement t \nauthorities once he arrived back in Australia. \nAlthough Robinson's departure halted the statute of limitations on any crime he may have ~ \ncommitted, Conley said prosecuting him now is unlikely. ~ - If \nConley said that when authorities eventually did interview the youth -- in 2002, after the parish q?V\"\"' P \npriest to whom Robinson had admitted the relationship contacted them-- the youth refused to 4.v\" \ncooperate. \"Y \nLawyer Roderick MacLeish Jr., whose law firm, Greenberg Traurig, filed the records in court \nyesterday in connection with ongoing civil cases against the Rev. Paul Shanley and other \nhttp://www. boston.com/news/local/articles/2004/0 1/14/priest_left _us_ after_ admission... 14/01/2004 \nCTJH.221.14004.0197\nBoston. com I News I Local I Priest left US after admission in sex case \npriests, criticized the handling of the Robinson case by church officials. \nMacleish said late yesterday that he intended to ask a Superior Court judge to allow him to \ndepose McCormack and other church officials on their handling of the Robinson case. \nMacleish said he was particularly interested in determining whether church officials in Boston \nand Melbourne obstructed justice by facilitating Robinson's sudden departure. \nMacleish said McCormack's notes show that a private lawyer in Boston was going to be \nconsulted on Robinson's behalf to determine his \"freedom and propriety to return to Australia.\" \nMcCormack wrote that Robinson's admissions to a confidante at St. Elizabeth's Medical Center \nin Brighton, where he had been taken due to mental distress, might be \"legally discoverable.\" \nPage 3 of3 \nIn the same memorandum, which he wrote after visiting Robinson in the hospital in mid-March, ~-\nMcCormack said Robinson planned to remain in the Boston area-- and housing would have to • J-'. ~ \nbe found for him -- until there was a \"pastoral resolve\" to the case. ~:r~ \nRobinson arrived back in Melbourne by April 1 o. however, abandoning tentative plans to seek I ~r \ntreatment at a mental health facility for clergy in Maryland. /&pv . \nHe is now an assistant pastor at a parish in the Melbourne Archdiocese. Following examination \nand treatment, Robinson was allowed to return to ministry in 1997 and now operates under \nsupervision and \"safeguards\" recommended by several psychiatrists and the head of an \nindependent commission appointed to handle allegations against priests. \n©Copyright 2004 Globe Newspaper Company. \ng PRINTER FRIENDLY VERSION l2l E-MAIL TO A FRIEND \nhttp :I lwww. boston.com/newsllocallarticlesl200410 1 1141priest_left_ us_ after_ admission... 1410112004 ",
+    "text_excerpt": "CTJH.221.14004.0195\nBoston. com I News I Local I Priest left US after admission in sex case \nPriest left US after admission in sex case \nBy Stephen Kurkjian and John Ellement, Globe Staff, 1/14/2004 \nA year after the Archdiocese of Boston adopted a new policy on handling allegations of clergy \nsexual abuse in the 1990s, an Australian priest who had admitted having sex with a teenager \nabruptly left the archdiocese and the country, short-circuiting a potential investigation by police \nand child welfare authorities , according to documents filed yesterday in Suffolk Superior Court. \nADVERTISEMENT \nAmericanAirlines \nDocuments from the archdiocese's \nown files show that th e Rev. Barry \nRobinson returned to Australia in \nApril 1994 without being questioned \nby civil authorities even though \nRobinson had acknowledged to his \ntherapist in March that he had had \nsexual re lations with a teenage boy \non three occasions in the rectory of \nBlessed Sacrament Church in \nJamaica Plain. \nAlthough he believed that Robinson's \ntherapist had notified the state of the \nsexual relationship, the Rev. John B. \nMcCormack, then the archdiocese's \nprincipal officer dealing with cl ergy \nsexual-abuse allegations, made no \nattempt to stop Robinson from \nmaking a quick depari!J re from \nBoston , according to the Rev. \nChristopher J. Coyne, spokesman for \nthe Boston Archdiocese. \nMcCormack later advised church \nofficials in Australia that the case \nagainst Robinson was dead, \naccording to the court documents. \n\"Assure Barry that no further steps \nhave been taken regard ing any civil \ncomplaint,\" McCormack \nwrote to a \nMelbourne church official in July \n1994, three months after Robinson \nleft Boston. And later that year, \nMcCormack assured the same \nofficial in a second letter: \"There \nhave been no repercussions sin ce \nBarry left. At one time, the civil \nauthorities were looking for further \ninformation about him, but were \nunsuccessful, to my knowledge.\" \nPage 1 of3 \nTOOLS \n~ PRINTEI \nIS2I E-MAIL . \n@TOPE-~ \nSEARCH \nCi Today \n(\" Yestefi \n(\" Past 31 \n(\" Last 1; \n~ Advancec \n~SubscribE \narchives \n.SPON \nMcCormack, now bishop of the ~ ~J \nManchester, N.H., Diocese, declined ~ ~ \nthrough his attorney to comment on \nthe church records. \nAlthough church records quote \nRobinson as saying that the youth \nwas 16 years old at the time of the \nencounters, investigators wanted to \nquestion the teenager to verify his \nhttp://www .boston.corn/news/local/articles/2004/0 1114/priest_left _us_ after_ admission... 14/0112004 \nCTJH.221.14004.0196\nBoston. com I News I Local/ Priest left US after admission in sex case \nage as well as determine whether \nRobinson may have coerced him into having sex. If the boy was 16, he would have been of the \nthen-legal age of consent. \nPage 2 of3 \n1 \nHowever, according to a spokesman for Suffolk District Attorney Daniel F. Conley, the ~~~~ \narchdiocese refused at the time to provide information on the youth's identity. The name of the t; ~~~ \nyouth was redacted from the papers filed in court yesterday. ~ ~ \nIn addition to admitting to a therapist and church officials to having been sexually involved with l A-?4-'1 ~ # \nthe teenager, Robinson also acknowledged that he had engaged in sexual \"misconduct\" when ~ · \nassigned as a priest in Chile from 1979 to 1985, a church official in Australia said in a r:.'.~~· ~ \nstatement. u-- _ tJo \nCoyne defended McCormack's handling of the Robinson case yesterday. He said that as soon f~ ~p \nas archdiocese officials learned of the relationship, they barred Robinson from celebrating Mass ~ ·~ \nin any Boston church. When the teenager's parents were informed of Robinson's admission by \nthe church, they declined offers of counseling or assistance, saying they wanted the matter to \nremain confidential, Coyne said, quoting from church documents. \nAs for the decision by McCormack and other church officials not to relay Robinson's admission \nto authorities, Coyne said the archdiocese believed that Robinson's therapist had referred the \ncase, pointing out that Massachusetts law did not mandate until 2002 that clergy report \nallegations of sexual abuse of minors to authorities. \nMcCormack had no control over Robinson to prevent his return to Australia, Coyne \nsaid. \"That · · -~~~ \nwas a decision made by Robinson and his archbisho \"in Melbourne, Coyne said. ~~-\nA year before the Robinson case, Cardinal Bernard F. Law, with McCormack as his deputy, \ninitiated a policy for the Boston Archdiocese for dealing with allegations of sexual abuse by \npriests. \nLaw disregarded requests from victims that the new policy mandate that such allegations be \nforwarded to law enforcement, but he said the church would not oppose such reporting if it \nassisted the alleged victim. \"We certainly will not be averse to reporting ... if it were indicated ~ _ _J \nthat this would be a helpful thing,\" Law said. ~ '/' p: \nConley chided archdiocesan officials this week for not reporting Robinson's admission in 1994, ~ \"AJ \nsaying the church had a \"moral obligation\" to make certain that the case was investigated. \"This ~r ~, \ndoes appear to be an example of how poorly these things were handled a decade ago,\" Conley ~ \nSaid. ....- r • -A~ \nEven though the archdiocese never informed the district attorney's office of Robinson's conduct, { ~~ \nConley said, the state Department of Social Services did. But the probe was stymied when \ninvestigators sought to interview Robinson and were told that he had left the country. \nThe church did not provide the alleged victim's name, according to David Procopio, Conley's \nspokesman. ~ \nMonsignor Les Tomlinson, vicar general for the Melbourne Archdiocese, said in response to I~ ~ \nwritten questions yesterday that Robinson had not been contacted by law enforcement t \nauthorities once he arrived back in Australia. \nAlthough Robinson's departure halted the statute of limitations on any crime he may have ~ \ncommitted, Conley said prosecuting him now is unlikely. ~ - If \nConley said that when authorities eventually did interview the youth -- in 2002, after the parish q?V\"\"' P \npriest to whom Robinson had admitted the relationship contacted them-- the youth refused to 4.v\" \ncooperate. \"Y \nLawyer Roderick MacLeish Jr., whose law firm, Greenberg Traurig, filed the records in court \nyesterday in connection with ongoing civil cases against the Rev. Paul Shanley and other \nhttp://www. boston.com/news/local/articles/2004/0 1/14/priest_left _us_ after_ admission... 14/01/2004 \nCTJH.221.14004.0197\nBoston. com I News I Local I Priest left US after admission in sex case \npriests, criticized the handling of the Robinson case by church officials. \nMacleish said late yesterday that he intended to ask a Superior Court judge to allow him to \ndepose McCormack and other church officials on their handling of the Robinson case. \nMacleish said he was particularly interested in determining whether church officials in Boston \nand Melbourne obstructed justice by facilitating Robinson's sudden departure. \nMacleish said McCormack's notes show that a private lawyer in Boston was going to be \nconsulted on Robinson's behalf to determine his \"freedom and propriety to return to Australia.\" \nMcCormack wrote that Robinson's admissions to a confidante at St. Elizabeth's Medical Center \nin Brighton, where he had been taken due to mental distress, might be \"legally discoverable.\" \nPage 3 of3 \nIn the same memorandum, which he wrote after visiting Robinson in the hospital in mid-March, ~-\nMcCormack said Robinson planned to remain in the Boston area-- and housing would have to • J-'. ~ \nbe found for him -- until there was a \"pastoral resolve\" to the case. ~:r~ \nRobinson arrived back in Melbourne by April 1 o. however, abandoning tentative plans to seek I ~r \ntreatment at a mental health facility for clergy in Maryland. /&pv . \nHe is now an assistant pastor at a parish in the Melbourne Archdiocese. Following examination \nand treatment, Robinson was allowed to return to ministry in 1997 and now operates under \nsupervision and \"safeguards\" recommended by several psychiatrists and the head of an \nindependent commission appointed to handle allegations against priests. \n©Copyright 2004 Globe Newspaper Company. \ng PRINTER FRIENDLY VERSION l2l E-MAIL TO A FRIEND \nhttp :I lwww. boston.com/newsllocallarticlesl200410 1 1141priest_left_ us_ after_ admission... 1410112004 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.14004.0195",
+        "CTJH.221.14004.0196",
+        "CTJH.221.14004.0197"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.14004.0195",
+        "CTJH.221.14004.0196",
+        "CTJH.221.14004.0197"
+      ],
+      "uuid_values": [],
+      "urls": [
+        "http://www"
+      ],
+      "dates": [
+        "1/14/2004",
+        "14/01/2004"
+      ],
+      "bates_or_control": [
+        "documents",
+        "refused",
+        "referred",
+        "control over"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Boston. com I News I Local I Priest left US after admission in sex case"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<E0E1DF98B986230A2054E0A535D4F99E><9BF963428291A54A892B39F9EF45B654>"
+      ],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "CTJH.221.14004.0195 Boston. com I News I Local I Priest left US after admission in sex case"
+    ]
+  },
+  "analysis_fingerprint": "95b0d312062c211ca84947ee8c9615a972570fef5a0ddf31ec7c717c873b9150",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\7471e568c78a2817175ba16f401201e252480c1527cf005702d13e3c24426afc.v001.json"
+}

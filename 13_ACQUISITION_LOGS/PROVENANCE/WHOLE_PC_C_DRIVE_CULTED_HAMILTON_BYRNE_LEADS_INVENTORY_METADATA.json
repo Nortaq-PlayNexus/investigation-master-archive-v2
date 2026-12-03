@@ -1,0 +1,20 @@
+{
+  "batch": "BATCH_M_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS",
+  "source_scope_id": "c_drive_culted_hamilton_byrne_leads",
+  "source_root": "C:/Users/PlayNexus/inv/culted",
+  "generated_utc": "2026-12-03T13:26:47.454977+00:00",
+  "inventory_path": "13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_INVENTORY.csv",
+  "inventory_sha256": "ac3119009511af43fa7c73cee467337e2584b590e02e1e623417780b365ec312",
+  "inventory_rows": 9,
+  "total_bytes": 221713,
+  "capture_status_counts": {
+    "captured-page": 8,
+    "404-capture": 1
+  },
+  "source_domain": "culteducation.com",
+  "policy": {
+    "source_handling": "read and hashed only; source files were not modified, moved, renamed, or deleted",
+    "claims": "captured article content is retained as public-source lead material; no claims are promoted to verified findings",
+    "negative_capture": "29809 is retained as a 404 page because the failed retrieval is itself useful provenance for the lead search."
+  }
+}

@@ -1,7 +1,7 @@
 # Canonical source and document register validation
 
 - **Status:** **PASS**
-- **Generated UTC:** `2026-12-03T13:00:10.935691+00:00`
+- **Generated UTC:** `2026-12-03T13:41:28.517086+00:00`
 - **Full destination rehash:** `true`
 - **Scope:** mechanical source/document registers only; no substantive
   identity, claim, case, or evidence classification was inferred.
@@ -15,11 +15,11 @@
 | `file:01_MASTER_INDEX\REGISTERS\documents.csv` | **PASS** | present |
 | `file:01_MASTER_INDEX\REGISTERS\identifier_allocation_register.csv` | **PASS** | present |
 | `file:12_EVIDENCE_CROSS_REFERENCES\document_source_crosswalk.csv` | **PASS** | present |
-| `count:sources` | **PASS** | 5734 / 5734 |
-| `count:documents` | **PASS** | 5244 / 5244 |
-| `count:crosswalk` | **PASS** | 5244 / 5244 |
-| `count:allocations` | **PASS** | 10978 / 10978 |
-| `unique:coverage-inventory` | **PASS** | 5734 unique / 5734 rows |
+| `count:sources` | **PASS** | 13383 / 13383 |
+| `count:documents` | **PASS** | 12862 / 12862 |
+| `count:crosswalk` | **PASS** | 12862 / 12862 |
+| `count:allocations` | **PASS** | 26245 / 26245 |
+| `unique:coverage-inventory` | **PASS** | 13383 unique / 13383 rows |
 | `unique:source-ids` | **PASS** | no duplicate source IDs |
 | `unique:document-ids` | **PASS** | no duplicate document IDs |
 | `unique:allocation-ids` | **PASS** | no duplicate allocation IDs |
@@ -46,15 +46,15 @@
 
 | Measure | Count |
 |---|---:|
-| Coverage rows | 5,734 |
-| Source rows | 5,734 |
-| Document rows | 5,244 |
-| Crosswalk rows | 5,244 |
-| Allocation rows | 10,978 |
-| Exact-hash duplicate groups | 459 |
-| Destination files checked | 5,244 |
-| Destination sizes checked | 5,244 |
-| Destinations rehashed | 5,244 |
+| Coverage rows | 13,383 |
+| Source rows | 13,383 |
+| Document rows | 12,862 |
+| Crosswalk rows | 12,862 |
+| Allocation rows | 26,245 |
+| Exact-hash duplicate groups | 1,148 |
+| Destination files checked | 12,862 |
+| Destination sizes checked | 12,862 |
+| Destinations rehashed | 12,862 |
 
 Existing source evidence, legacy registers, classifications, and Git
 history were not modified by validation.

@@ -1,0 +1,447 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796169710.354396,
+  "sha256": "c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\royal_commission\\c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf__content.bin",
+    "name": "c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf__content.bin",
+    "size": 2042632,
+    "mtime": 1796169709.3349905,
+    "is_pdf_extension": false,
+    "magic": "255044462d312e370d0a25b5b5b5b50d"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://zenodo.org/api/records/7259054/files/S2-44-OwenEmbury.pdf/content",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\royal_commission\\c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf__content.bin",
+      "retrieved_at": "2026-12-02T00:01:49Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "https://www.metoffice.gov.uk/hadobs/hadiod/sirds.html",
+      "https://climate.esa.int/en/odp/",
+      "https://zenodo.org/api/records/7259054/files/S2-44-OwenEmbury.pdf/content"
+    ],
+    "archival_identifiers": [
+      "c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf__content"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 2042632,
+    "encrypted": false,
+    "page_count": 13,
+    "pages_examined": 13,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "»˚r,\u000emMAﬂ¦\u0010Öldôd",
+      "»˚r,\u000emMAﬂ¦\u0010Öldôd"
+    ],
+    "metadata": {
+      "/Title": "SST CCI Phase 2 Outcomes",
+      "/Author": "Christopher Merchant",
+      "/Subject": "TITLE OF PRESENTATION",
+      "/CreationDate": "D:20220606175014+01'00'",
+      "/ModDate": "D:20220606175014+01'00'",
+      "/Producer": "Microsoft® PowerPoint® for Microsoft 365",
+      "/Creator": "Microsoft® PowerPoint® for Microsoft 365"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "SST CCI Phase 2 Outcomes"
+      },
+      "dc_creator": [
+        "Christopher Merchant"
+      ],
+      "dc_description": {
+        "x-default": "TITLE OF PRESENTATION"
+      },
+      "pdf_producer": "Microsoft® PowerPoint® for Microsoft 365",
+      "xmp_create_date": "2022-06-06T16:50:14",
+      "xmp_modify_date": "2022-06-06T16:50:14",
+      "xmp_creator_tool": "Microsoft® PowerPoint® for Microsoft 365",
+      "xmpmm_document_id": "uuid:2C721EBB-6D0E-414D-94A6-10D66C64F464",
+      "xmpmm_instance_id": "uuid:2C721EBB-6D0E-414D-94A6-10D66C64F464",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 57,
+      "text_pages": 13,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 185,
+          "has_text": true,
+          "image_count": 6,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 701,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 395,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 401,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 354,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 209,
+          "has_text": true,
+          "image_count": 8,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 420,
+          "has_text": true,
+          "image_count": 6,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 382,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 666,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 314,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 571,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 345,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 637,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 720.0,
+            "top": 405.0,
+            "width": 720.0,
+            "height": 405.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ff39e232d2d5c434b8c1521c1a774e49663e95a4af810de756b78eb736d103b5",
+    "text_chars": 5592,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c0\\c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf.v001.txt",
+    "text": "Owen Embury, Chris Merchant, Simon Good, Jacob Høyer,\nNick Rayner, Tom Block, Craig Donlon\nA 42-year Sea Surface Temperature \nClimate Data Record from the\nESA Climate Change Initiative\n\nGHRSST-23 | Online | June 2023 | Slide  2\nSST-CCI Climate Data Record v3\n• ESA Climate Change Initiative (CCI) has produced two previous SST \nClimate Data Records (CDR):\n• Version 1: September 1991 – December 2010 (19 years)\n• Version 2: September 1981 – December 2016 (35 years)\n• Currently working towards version 3 to be released this year\n• January 1980 – December 2021 (42 years)\n• Improved AVHRR SST especially 1980s:\n• Addition of AVHRR/1 from NOAA-6, -8, and -10\n• Reduce 1980s data gaps\n• Reduce desert-dust related biases\n• New bias-aware optimal estimation retrieval\n• Switch to full resolution MetOp AVHRR data\n• Addition of SLSTR\n• Addition of Passive Microwave SST from AMSR-E and AMSR2\n\nGHRSST-23 | Online | June 2023 | Slide  3\nSST-CCI Climate Data Record v3\n• Includes products at L2P, L3U, L3C, and L4\n• SSTskin at satellite overpass; SST20cm at 10:30 local time\n• Multi-sensor L4 Analysis generated using Met Office OSTIA system\n1980 1990 2000 2010 2020\nATSR SLSTR\nAVHRR/2\nAVHRR/1 AVHRR/3\nMetOp AVHRR\nAMSR-E AMSR2\nAnalysis L4\nDual-view\nIR sensor\nSingle-view\nIR sensor\nMicrowave\n\nGHRSST-23 | Online | June 2023 | Slide  4\nAVHRR/1 instruments\n• AVHRR/1 instruments had four channels: 0.6, 0.8, 3.8, 11 μm\n• Solar signal affects SWIR, so two channel retrieval only possible at night\n• AVHRR/1 used on NOAA-6, -8, and -10 platforms\n• Only sensor available before August 1981\nRight: Satellite equator crossing times\nAVHRR/1 instruments were used for the AM \norbit until September 1991\n\nGHRSST-23 | Online | June 2023 | Slide  5\nRecovered AVHRR orbits\n• CDRv2 was affected by AVHRR processing failures in 1980s\n• Due to QC checks falsely flagging data received via Wallops Island\n• Resulted in some intermittent coverage gaps during 1980s\nAVHRR11_G from 1989-06-20\nTop: CDR v2 orbits from WI are \nmissing\nBottom: CDR v3 all orbits processed\n\nGHRSST-23 | Online | June 2023 | Slide  6\nImproved AVHRR-12 coverage\nIn CDR v2 limits on the \nICT temperature severely \nlimited the amount of \nNOAA-12 night-time data\nCDR v3 improves \ncoverage\nCDR 2.1 CDR 3.0\n\nGHRSST-23 | Online | June 2023 | Slide  7\nReduced desert-dust biases\n• CDR v2 AVHRR data was affected by cold-biases in due to desert-dust aerosol\n• Strong seasonal cycle with biases in Atlantic Ocean and Arabian Sea\n• Previous retrieval assumed “clear-sky” with no aerosol present\n• CDR v3 adds aerosol data from CAMS reanalysis\n• Includes dust component\n• Greatly reduced dust biases in AVHRR SST data\nCDR 2.1 CDR 3.0\n\nGHRSST-23 | Online | June 2023 | Slide  8\nMetOp AVHRR\n• CDRv2 used MetOp AVHRR at GAC resolution\n• CDRv3 uses MetOp at full resolution\n• 15x as many pixels at L1/L2\n• Over double number of L3 cells\nLeft: L3C night-time data for 2019-05-05\nTop: GAC resolution\nBottom: Full resolution\nGAC pixels (blue) are \naverage of 4 full \nresolution pixels. \nWhite pixels are \nunused in GAC data\n\nGHRSST-23 | Online | June 2023 | Slide  9\nValidation against in situ\n• SST CCI Independent Reference Data Set (SIRDS)\n• Based on Met Office Hadley Centre Integrated Ocean Dataset (HadIOD)\n• https://www.metoffice.gov.uk/hadobs/hadiod/sirds.html\n• Includes: drifters, gtmba, moorings, ships, argo, bottle, ctd, mbt, xbt, …\n• Variable coverage over CDR period\n• Ships provide best coverage in 1980s, but highest \nuncertainty – typically larger than satellite uncertainty\n• Drifters provide majority of obs. since early 2000s, \nbut very limited spatial coverage in 1980s\n• Main validation results use:\n• All non-ship in situ up to 1995\n• Drifters-only from 1995 onwards\n\nGHRSST-23 | Online | June 2023 | Slide  10\nTime series of IR validation against in situ\nLeft: SST0.2m@10:30 to in situ\nIn situ includes all non-ship data up \nto NOAA-12; drifters-only used for \nNOAA-14 onwards.\nVertical dashed lines show time of El \nChichón (April 1982) and Mount \nPinatubo (June 1991) eruptions.\n\nGHRSST-23 | Online | June 2023 | Slide  11\nSummary of IR validation against in situ\nDay Night\nMedian RSD Median RSD\nNOAA-06 +0.02 0.55\nNOAA-07 +0.00 0.53 +0.07 0.53\nNOAA-08 +0.02 0.57\nNOAA-09 +0.02 0.49 +0.02 0.51\nNOAA-10 -0.04 0.52\nNOAA-11 +0.07 0.43 +0.05 0.41\nNOAA-12 +0.02 0.40 -0.00 0.41\nNOAA-14 +0.04 0.37 +0.02 0.38\nNOAA-15 +0.03 0.32 +0.03 0.34\nNOAA-16 +0.05 0.30 -0.03 0.29\nNOAA-17 +0.07 0.25 +0.06 0.26\nNOAA-18 +0.03 0.28 -0.02 0.27\nNOAA-19 +0.05 0.28 -0.03 0.25\nReference in situ includes all non-ship data up to NOAA-12\nDrifters-only used for NOAA-14 onwards\n\nGHRSST-23 | Online | June 2023 | Slide  12\nSummary of IR validation against in situ\nDay Night\nMedian RSD Median RSD\nMetOp-A -0.01 0.25 -0.01 0.24\nMetOp-B +0.01 0.25 +0.02 0.24\nATSR-1 +0.04 0.45 +0.01 0.45\nATSR-1 (d3) +0.00 0.26\nATSR-2 -0.00 0.28 +0.02 0.21\nAATSR +0.01 0.21 +0.01 0.18\nSLSTR-A +0.02 0.25 +0.00 0.19\nSLSTR-B -0.03 0.24 -0.01 0.19\n\nGHRSST-23 | Online | June 2023 | Slide  13\nSummary\n• 42-year CDR from 1980 to end-2021\n• Adds AVHRR/1, Passive Microwave, full-resolution MetOp, and SLSTR\n• New bias-aware OE retrieval and reduced desert-dust related biases\n• C3S Interim CDR will be updated to version 3 on release of CCI CDR v3\n• Data is currently being prepared for release to “trail-blazer” users in June/July\n• Users willing to provide feedback and contribute to the Climate Assessment \nReport can contact Nick Rayner for details at: nick.rayner@metoffice.gov.uk\n• Public data release will be late 2022 via the CCI Open Data Portal\n• https://climate.esa.int/en/odp/\n",
+    "text_excerpt": "Owen Embury, Chris Merchant, Simon Good, Jacob Høyer,\nNick Rayner, Tom Block, Craig Donlon\nA 42-year Sea Surface Temperature \nClimate Data Record from the\nESA Climate Change Initiative\n\nGHRSST-23 | Online | June 2023 | Slide  2\nSST-CCI Climate Data Record v3\n• ESA Climate Change Initiative (CCI) has produced two previous SST \nClimate Data Records (CDR):\n• Version 1: September 1991 – December 2010 (19 years)\n• Version 2: September 1981 – December 2016 (35 years)\n• Currently working towards version 3 to be released this year\n• January 1980 – December 2021 (42 years)\n• Improved AVHRR SST especially 1980s:\n• Addition of AVHRR/1 from NOAA-6, -8, and -10\n• Reduce 1980s data gaps\n• Reduce desert-dust related biases\n• New bias-aware optimal estimation retrieval\n• Switch to full resolution MetOp AVHRR data\n• Addition of SLSTR\n• Addition of Passive Microwave SST from AMSR-E and AMSR2\n\nGHRSST-23 | Online | June 2023 | Slide  3\nSST-CCI Climate Data Record v3\n• Includes products at L2P, L3U, L3C, and L4\n• SSTskin at satellite overpass; SST20cm at 10:30 local time\n• Multi-sensor L4 Analysis generated using Met Office OSTIA system\n1980 1990 2000 2010 2020\nATSR SLSTR\nAVHRR/2\nAVHRR/1 AVHRR/3\nMetOp AVHRR\nAMSR-E AMSR2\nAnalysis L4\nDual-view\nIR sensor\nSingle-view\nIR sensor\nMicrowave\n\nGHRSST-23 | Online | June 2023 | Slide  4\nAVHRR/1 instruments\n• AVHRR/1 instruments had four channels: 0.6, 0.8, 3.8, 11 μm\n• Solar signal affects SWIR, so two channel retrieval only possible at night\n• AVHRR/1 used on NOAA-6, -8, and -10 platforms\n• Only sensor available before August 1981\nRight: Satellite equator crossing times\nAVHRR/1 instruments were used for the AM \norbit until September 1991\n\nGHRSST-23 | Online | June 2023 | Slide  5\nRecovered AVHRR orbits\n• CDRv2 was affected by AVHRR processing failures in 1980s\n• Due to QC checks falsely flagging data received via Wallops Island\n• Resulted in some intermittent coverage gaps during 1980s\nAVHRR11_G from 1989-06-20\nTop: CDR v2 orbits from WI are \nmissing\nBottom: CDR v3 all orbits processed\n\nGHRSST-23 | Online | June 2023 | Slide  6\nImproved AVHRR-12 coverage\nIn CDR v2 limits on the \nICT temperature severely \nlimited the amount of \nNOAA-12 night-time data\nCDR v3 improves \ncoverage\nCDR 2.1 CDR 3.0\n\nGHRSST-23 | Online | June 2023 | Slide  7\nReduced desert-dust biases\n• CDR v2 AVHRR data was affected by cold-biases in due to desert-dust aerosol\n• Strong seasonal cycle with biases in Atlantic Ocean and Arabian Sea\n• Previous retrieval assumed “clear-sky” with no aerosol present\n• CDR v3 adds aerosol data from CAMS reanalysis\n• Includes dust component\n• Greatly reduced dust biases in AVHRR SST data\nCDR 2.1 CDR 3.0\n\nGHRSST-23 | Online | June 2023 | Slide  8\nMetOp AVHRR\n• CDRv2 used MetOp AVHRR at GAC resolution\n• CDRv3 uses MetOp at full resolution\n• 15x as many pixels at L1/L2\n• Over double number of L3 cells\nLeft: L3C night-time data for 2019-05-05\nTop: GAC resolution\nBottom: Full resolution\nGAC pixels (blue) are \naverage of 4 full \nresolution pixels. \nWhite pixels are \nunused in GAC data\n\nGHRSST-23 | Online | June 2023 | Slide  9\nValidation against in situ\n• SST CCI Independent Reference Data Set (SIRDS)\n• Based on Met Office Hadley Centre Integrated Ocean Dataset (HadIOD)\n• https://www.metoffice.gov.uk/hadobs/hadiod/sirds.html\n• Includes: drifters, gtmba, moorings, ships, argo, bottle, ctd, mbt, xbt, …\n• Variable coverage over CDR period\n• Ships provide best coverage in 1980s, but highest \nuncertainty – typically larger than satellite uncertainty\n• Drifters provide majority of obs. since early 2000s, \nbut very limited spatial coverage in 1980s\n• Main validation results use:\n• All non-ship in situ up to 1995\n• Drifters-only from 1995 onwards\n\nGHRSST-23 | Online | June 2023 | Slide  10\nTime series of IR validation against in situ\nLeft: SST0.2m@10:30 to in situ\nIn situ includes all non-ship data up \nto NOAA-12; drifters-only used for \nNOAA-14 onwards.\nVertical dashed lines show time of El \nChichón (April 1982) and Mount \nPinatubo (June 1991) eruptions.\n\nGHRSST-23 | Online | June 2023 | Slide  11\nSummary of IR validation against in situ\nDay Night\nMedian RSD Median RSD\nNOAA-06 +0.02 0.55\nNOAA-07 +0.00 0.53 +0.07 0.53\nNOAA-08 +0.02 0.57\nNOAA-09 +0.02 0.49 +0.02 0.51\nNOAA-10 -0.04 0.52\nNOAA-11 +0.07 0.43 +0.05 0.41\nNOAA-12 +0.02 0.40 -0.00 0.41\nNOAA-14 +0.04 0.37 +0.02 0.38\nNOAA-15 +0.03 0.32 +0.03 0.34\nNOAA-16 +0.05 0.30 -0.03 0.29\nNOAA-17 +0.07 0.25 +0.06 0.26\nNOAA-18 +0.03 0.28 -0.02 0.27\nNOAA-19 +0.05 0.28 -0.03 0.25\nReference in situ includes all non-ship data up to NOAA-12\nDrifters-only used for NOAA-14 onwards\n\nGHRSST-23 | Online | June 2023 | Slide  12\nSummary of IR validation against in situ\nDay Night\nMedian RSD Median RSD\nMetOp-A -0.01 0.25 -0.01 0.24\nMetOp-B +0.01 0.25 +0.02 0.24\nATSR-1 +0.04 0.45 +0.01 0.45\nATSR-1 (d3) +0.00 0.26\nATSR-2 -0.00 0.28 +0.02 0.21\nAATSR +0.01 0.21 +0.01 0.18\nSLSTR-A +0.02 0.25 +0.00 0.19\nSLSTR-B -0.03 0.24 -0.01 0.19\n\nGHRSST-23 | Online | June 2023 | Slide  13\nSummary\n• 42-year CDR from 1980 to end-2021\n• Adds AVHRR/1, Passive Microwave, full-resolution MetOp, and SLSTR\n• New bias-aware OE retrieval and reduced desert-dust related biases\n• C3S Interim CDR will be updated to version 3 on release of CCI CDR v3\n• Data is currently being prepared for release to “trail-blazer” users in June/July\n• Users willing to provide feedback and contribute to the Climate Assessment \nReport can contact Nick Rayner for details at: nick.rayner@metoffice.gov.uk\n• Public data release will be late 2022 via the CCI Open Data Portal\n• https://climate.esa.int/en/odp/\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [
+        "https://www.metoffice.gov.uk/hadobs/hadiod/sirds.html",
+        "https://climate.esa.int/en/odp/"
+      ],
+      "dates": [
+        "1989-06-20",
+        "2019-05-05"
+      ],
+      "bates_or_control": [
+        "Record from",
+        "Reference Data",
+        "Reference"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "SST-CCI Climate Data Record v3",
+        "MetOp AVHRR",
+        "IR sensor",
+        "CDR 2.1 CDR 3.0",
+        "Summary of IR validation against in situ",
+        "Day Night",
+        "Median RSD Median RSD"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<BB1E722C0E6D4D4194A610D66C64F464><BB1E722C0E6D4D4194A610D66C64F464>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "SST CCI Phase 2 Outcomes",
+      "{'x-default': 'SST CCI Phase 2 Outcomes'}",
+      "Owen Embury, Chris Merchant, Simon Good, Jacob Høyer, Nick Rayner, Tom Block, Craig Donlon"
+    ]
+  },
+  "analysis_fingerprint": "97286914eb51ef7bae43ad92e00870b7961c240a7eaed3ec7784e41de7eb5d55",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c0\\c0e3460e102898e6f7f1929f48afa8cbbc7e6a7c5f237ea81ef96fae174dc8bf.v001.json"
+}

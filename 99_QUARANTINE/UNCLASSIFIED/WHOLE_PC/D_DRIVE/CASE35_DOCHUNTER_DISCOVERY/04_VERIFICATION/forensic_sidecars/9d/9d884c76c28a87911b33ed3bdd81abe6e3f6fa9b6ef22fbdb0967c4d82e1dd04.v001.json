@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155785.6599646,
+  "sha256": "9d884c76c28a87911b33ed3bdd81abe6e3f6fa9b6ef22fbdb0967c4d82e1dd04",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0211.pdf",
+    "name": "CTJH.221.10008.0211.pdf",
+    "size": 97186,
+    "mtime": 1795423781.508791,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0211.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0211.pdf",
+      "retrieved_at": "2026-12-01T20:09:45Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0211.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0211",
+      "CTJH.221.10008.0212",
+      "CTJH.221.10008.0213",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0211.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0211.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 97186,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "»E]„¨ŠRÖ\n\u0015BÛïk\u0001j",
+      "‹7\u0005ÊnÒÑD¨XÉötùI\u0011"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114102+11'00'",
+      "/ModDate": "D:20151119092025+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:41:02",
+      "xmp_modify_date": "2015-11-18T22:20:25",
+      "xmp_metadata_date": "2015-11-18T22:20:25",
+      "xmpmm_document_id": "uuid:6d7b7683-40c5-47f2-a1b6-afb28735caf5",
+      "xmpmm_instance_id": "uuid:a08d2564-4334-4258-aeb9-f3172ada898c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2035,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2528,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 687,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ef50091357bcf238939ef3d1ff884060b98a24046457525818f389d0f591ac26",
+    "text_chars": 5252,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9d\\9d884c76c28a87911b33ed3bdd81abe6e3f6fa9b6ef22fbdb0967c4d82e1dd04.v001.txt",
+    "text": "CTJH.221.10008.0211\n( \nCOflfiDfflTU\\ \nMINUTES \nMeeting of the Curia to be held 81h floor. James Goold House \n228 Victoria Parade. East Melbourne on Wednesday, \n191h May. 2004 at 12.30pm \n1. Opening Prayer \n2. \n2. Present : Archbishop Hart, Bishops O'Connell, Prowse, Coleridge and \nMonsignor Tomlinson \n3. Apologies : Bishop Deakin \n4. Minutes of Previous Meeting- 21 51 April, 2004 \nMoved Bishop Prowse, seconded Bishop O'Connell that the Minutes \nof the previous Meeting be accepted CARRIED \n5. Matters Arising from the Minutes \n5.1 Sri Lankan Community- Vicar General advised Sister Anestine \nPerera that Father Marcus Anandanpulle OMI at North Springvale \nis available to assist and speaks Singhalese and Tamil. Vicar \nGeneral has discussed the situation with Father Yogarajah who \nwas the source of the information about Father Marcus' \navailability. \n5.2 Father Greg Bennet - Assistance of Social Worker? The \nArchbishop will talk with Father Bennet and then to the Retired \nPriests' Foundation in order to facilitate progress. \n5.3 Capital Projects - Mr Steve Elder is to come back to Vicar \nGeneral with a proposal of steps to include advice to Regional \nBishop of Capital Works proposed. - revised procedure is under \ndiscussion at the DPBFCC. \n5.4 Belgrave Parish -The Salesians will withdraw from supplying in \nthe Parish from the end of Term 2. Mount Dandenong Sunday \nMass will be discontinued from that time. Gembrook is only ten \nminutes away. \n6. Priests: \n6.1 Father B Robinson - now on Administrative Leave. Mr Peter \nGreen has contacted him regarding living arrangements and \nfinancial support. Mr Green has discussed possible residences \nand there is a flat available in Park Street West Brunswick which \nis being followed up. He also suggested Mr Tim Mulvany as a \nsuitable solicitor for him to consult. \n6.2 Father A Szewczyk - appointment to Cathedral 7.06.2004. \nBetween leaving Maidstone and the appointment at the \nCathedral, he has been appointed to St Mary's, Geelong. He \nhopes to take holidays in August. \nCTJH.221.10008.0212\n( \n( \n7. \n6.3 Father J O'Connor, Mansfield. Following parishioners' \nrepresentation to the Vicar General by mail and visit, the \nArchbishop contacted Mr Anthony Teenan by 'phone. All \nrepresentations were consistent with those made to Bishop \nDeakin. The concerns expressed were to do with lack of pastoral \ncontact, absence of community building initiatives and talk about \nhis friendship with one lady parishioner. The Curia judged that \nimprovement in the situation was unlikely and given the \nremoteness of the parish, it was difficulty to offer support to \nFather O'Connor. Alternative arrangements for the pastoral care \nof the parish will be sought and a new appointment for Father \nO'Connor will be offered. Possibilities for Mansfield: Father T \nBrophy, Father Michael Misfud. \n6.4 Father Julian Langridge- has returned to the Parish and apart \nfrom the first weekend the Sunday Masses have passed without \nincident. \nKorean Community - The two groups into which the community has \ndivided appear to have irreconcilable differences and the best action \nmight be to give both parties time to settle down. Meanwhile the \ninvestment account should remain frozen until some formula could be \nagreed upon to the dispersal of the funds. \n8. Permanent Diaconate - This item is also in the Agenda for the \nConsultors' Meeting and then should be considered for discussion in the \nSenate of Priests. \n9. Candidates for Further Study \nFather M Withoos has applied to Durham and is awaiting a response. \nHe is to undertake Greek studies shortly. \n10. Chaplaincy at Universities - Bishop Coleridge advised that Mr Paul \nMeese has a proposal of what needs to happen at Melbourne \nUniversity. The Bishop will forward a copy to the Archbishop. \n11. General Business \n11.1 Monsignor T M Doyle - indications are that he may be asked to \ncontinue as Chairman of the NCCEO. \n11.2 Chaplains to the Military - The Archbishop received a letter \nfrom Father Stuart Hall requesting the services of some reserve \nchaplains and suggested Fathers J Healy, D Cartwright and A \nJekot. It was felt that Father Cartwright should be left to complete \nthree years in his present appointment without added duties. The \nothers could make decisions in light of their pastoral \nresponsibilities. \n11.3 150\n1\nh Anniversary of the proclamation of the doctrine of the \nImmaculate Conception - Father G Pritchard had written \nsuggestion some diocesan celebration of this anniversary - Mass \nin the Cathedral, ACU focus, Parish celebrations. \nCTJH.221.10008.0213\n( \n( \n11 .4 Canon Law Studies - reference in the last Minutes to Stefan \nGigacsz should be Mr not Fr. \n11.5 Youth Apostolate - Paris Bishop Coleridge advised that there \nis a short list of four candidates for consideration to go to Paris. \nHe will explore the possibility of the Melbourne group linking with \nthe Sydney group, if he is unable to accompany them for the \nwhole of the trip. \n12. Father Stephen Kandarapally - Diocese of Kottayam The Curia \nagreed that Father Kandarapally be invited to work in the Archdiocese \nunder the usual conditions. \n13. Matters brought forward by the Business Manager (1.45pm) \nNext Meeting: WEDNESDAY 2\"d June, 2004 at 12:30pm ",
+    "text_excerpt": "CTJH.221.10008.0211\n( \nCOflfiDfflTU\\ \nMINUTES \nMeeting of the Curia to be held 81h floor. James Goold House \n228 Victoria Parade. East Melbourne on Wednesday, \n191h May. 2004 at 12.30pm \n1. Opening Prayer \n2. \n2. Present : Archbishop Hart, Bishops O'Connell, Prowse, Coleridge and \nMonsignor Tomlinson \n3. Apologies : Bishop Deakin \n4. Minutes of Previous Meeting- 21 51 April, 2004 \nMoved Bishop Prowse, seconded Bishop O'Connell that the Minutes \nof the previous Meeting be accepted CARRIED \n5. Matters Arising from the Minutes \n5.1 Sri Lankan Community- Vicar General advised Sister Anestine \nPerera that Father Marcus Anandanpulle OMI at North Springvale \nis available to assist and speaks Singhalese and Tamil. Vicar \nGeneral has discussed the situation with Father Yogarajah who \nwas the source of the information about Father Marcus' \navailability. \n5.2 Father Greg Bennet - Assistance of Social Worker? The \nArchbishop will talk with Father Bennet and then to the Retired \nPriests' Foundation in order to facilitate progress. \n5.3 Capital Projects - Mr Steve Elder is to come back to Vicar \nGeneral with a proposal of steps to include advice to Regional \nBishop of Capital Works proposed. - revised procedure is under \ndiscussion at the DPBFCC. \n5.4 Belgrave Parish -The Salesians will withdraw from supplying in \nthe Parish from the end of Term 2. Mount Dandenong Sunday \nMass will be discontinued from that time. Gembrook is only ten \nminutes away. \n6. Priests: \n6.1 Father B Robinson - now on Administrative Leave. Mr Peter \nGreen has contacted him regarding living arrangements and \nfinancial support. Mr Green has discussed possible residences \nand there is a flat available in Park Street West Brunswick which \nis being followed up. He also suggested Mr Tim Mulvany as a \nsuitable solicitor for him to consult. \n6.2 Father A Szewczyk - appointment to Cathedral 7.06.2004. \nBetween leaving Maidstone and the appointment at the \nCathedral, he has been appointed to St Mary's, Geelong. He \nhopes to take holidays in August. \nCTJH.221.10008.0212\n( \n( \n7. \n6.3 Father J O'Connor, Mansfield. Following parishioners' \nrepresentation to the Vicar General by mail and visit, the \nArchbishop contacted Mr Anthony Teenan by 'phone. All \nrepresentations were consistent with those made to Bishop \nDeakin. The concerns expressed were to do with lack of pastoral \ncontact, absence of community building initiatives and talk about \nhis friendship with one lady parishioner. The Curia judged that \nimprovement in the situation was unlikely and given the \nremoteness of the parish, it was difficulty to offer support to \nFather O'Connor. Alternative arrangements for the pastoral care \nof the parish will be sought and a new appointment for Father \nO'Connor will be offered. Possibilities for Mansfield: Father T \nBrophy, Father Michael Misfud. \n6.4 Father Julian Langridge- has returned to the Parish and apart \nfrom the first weekend the Sunday Masses have passed without \nincident. \nKorean Community - The two groups into which the community has \ndivided appear to have irreconcilable differences and the best action \nmight be to give both parties time to settle down. Meanwhile the \ninvestment account should remain frozen until some formula could be \nagreed upon to the dispersal of the funds. \n8. Permanent Diaconate - This item is also in the Agenda for the \nConsultors' Meeting and then should be considered for discussion in the \nSenate of Priests. \n9. Candidates for Further Study \nFather M Withoos has applied to Durham and is awaiting a response. \nHe is to undertake Greek studies shortly. \n10. Chaplaincy at Universities - Bishop Coleridge advised that Mr Paul \nMeese has a proposal of what needs to happen at Melbourne \nUniversity. The Bishop will forward a copy to the Archbishop. \n11. General Business \n11.1 Monsignor T M Doyle - indications are that he may be asked to \ncontinue as Chairman of the NCCEO. \n11.2 Chaplains to the Military - The Archbishop received a letter \nfrom Father Stuart Hall requesting the services of some reserve \nchaplains and suggested Fathers J Healy, D Cartwright and A \nJekot. It was felt that Father Cartwright should be left to complete \nthree years in his present appointment without added duties. The \nothers could make decisions in light of their pastoral \nresponsibilities. \n11.3 150\n1\nh Anniversary of the proclamation of the doctrine of the \nImmaculate Conception - Father G Pritchard had written \nsuggestion some diocesan celebration of this anniversary - Mass \nin the Cathedral, ACU focus, Parish celebrations. \nCTJH.221.10008.0213\n( \n( \n11 .4 Canon Law Studies - reference in the last Minutes to Stefan \nGigacsz should be Mr not Fr. \n11.5 Youth Apostolate - Paris Bishop Coleridge advised that there \nis a short list of four candidates for consideration to go to Paris. \nHe will explore the possibility of the Melbourne group linking with \nthe Sydney group, if he is unable to accompany them for the \nwhole of the trip. \n12. Father Stephen Kandarapally - Diocese of Kottayam The Curia \nagreed that Father Kandarapally be invited to work in the Archdiocese \nunder the usual conditions. \n13. Matters brought forward by the Business Manager (1.45pm) \nNext Meeting: WEDNESDAY 2\"d June, 2004 at 12:30pm "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0211",
+        "CTJH.221.10008.0212",
+        "CTJH.221.10008.0213"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0211",
+        "CTJH.221.10008.0212",
+        "CTJH.221.10008.0213"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "doctrine",
+        "reference"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<BB455D8CA89752D60A1542DBEF6B016A><883705CA6ED2D144A858C9F674F94911>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0211 ("
+    ]
+  },
+  "analysis_fingerprint": "0c727ba18978e07c8ba60d6450e3ad3edaaba3e97b9e963acdecb31ddbe54e69",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9d\\9d884c76c28a87911b33ed3bdd81abe6e3f6fa9b6ef22fbdb0967c4d82e1dd04.v001.json"
+}

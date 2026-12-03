@@ -1,0 +1,172 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144404.116261,
+  "sha256": "3de98e30b26c484d10c4924a60190b02f4be041344aa87acdea9983d8863a45e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0092.pdf",
+    "name": "COM.0078.0001.0092.pdf",
+    "size": 28297,
+    "mtime": 1795421657.3290048,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0092.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0092.pdf",
+      "retrieved_at": "2026-12-01T17:00:04Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0092.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0092",
+      "COM.0078.0001.0093"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 28297,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815150207+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:16 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3436,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 603,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b216c2e48a3bb17c17718282cd88c9e32350d5711d487e762b30b92cf17353fc",
+    "text_chars": 4040,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3d\\3de98e30b26c484d10c4924a60190b02f4be041344aa87acdea9983d8863a45e.v001.txt",
+    "text": "..\nSOLI CI TORS\n11 November 1996\nRev Monsignor D J Hart\nVicar General\nCatholic Archdiocese of Melbourne\nPO Box 146\nEAST MELBOURNE WC 3002\nDear Monsignor\nMelbourne Office\nWriter: Richard Leder\nDirect Line (03) 9672 3424\nOur Ref: ROMA5455 001\nFr Searson\nWe refer to your memorandum of 25 October 1996.Our apologies for the delay in\nresponding.\nYour interim action in requesting that boys not be sent across during the week seems to\nus to be appropriate. However a longer term solution will need to be found. If it is true\nthat boys are being hit, this may constitute a criminal offence, and may also be conduct\nthe subject of mandatory reporting requirements. The difficulties are increased because\nas appears from your files,there have been similar complaints about Fr Searson\npreviously and indeed, a formal warning from Monsignor Cudmore on 17 September 1993.\nWithout seeing your entire file, it is difficult to determine the relevance of all of the\nevents referred to in the summary. A number of the entries are of concern, although it is\nnot possible to tell whether they represent additional complaints of physical assaults or\nsomething more serious.\nWe are particularly concerned about the entry for 13 March 1991, which suggests\ninvolvement of Fr Searson in minor sexual offences.In addition, we refer to the letter\nfrom Minter Ellison of 3 May 1993 which notes at paragraphs 7, 8 and 9 that there are\ninferences, at least, of improper behaviour of a sexual nature.It may be that this\nbehaviour is only a secondary problem, or it may be that the complaints of physical abuse\nare a symptom of more serious sexual assaults.In any event, we respecfully agree with\nthe conclusion that Minter Ellison reached that \"the fact that over the years a number of\nsuggestions have been made from a number of different people that there is something\nuntoward about Father Searson's behaviour with children is...sufficient to warrant some\ninvestigation of his conduct \".\nIn the first instance, that investigation should be conducted by Peter O'Callaghan QC,\nand we are referring this matter to him. We expect that he will want to see your\ncomplete files on the school and on the Father so that he can determine how to proceed\nwith his enquiries. Although Mr O'Callaghan's appointment only relates to allegations of\nsexual assault we suggest that in this instance, it is sensible to confirm that he should\ninvestigate allegations of any criminal behaviour.\nSYDNEYMELBOURNEBRISBANEPERTHCANBERRAGOLD COASTLONDON\nGovernor PM.p Ton,Boake PkxeCanto PlaceCommamealthAdvance Bank CentreCapaate Centre One2nd Fbor\n1 Fairer PlaceS03 Bourke Street12 Creek StreetBank Br!dtrg60 Marcus Clarke Street2 Caporale Covet103 Cannon Street\nSydney NSW 2000Melbaarru VD 3000Berebale OLD 403)150 SIGea92s!ounceCaMZira ACT 2501Shall OLD 4217Ladon ECAN5AD\nGPO Box 9925 NSW 2901GPO Bor 9925 VIC 300tGPO Bur 9025 OLD 4031Perth WA 6W3GPO Box 9925 ACT 2601PD Box 8160Engkurd\nTel(02) 210 6503Tel (03196723000Tel (07)32289333GPO Be9c9925 WA 6001Tel (06) 2577566Gold Coast Val CentreTel (0171)929 4955\nIn1 +612 210 6500tel +61396723(00Inl ,617 3228 9333Tel (09)3218531Int .616 257 7566OLD 4217let .441719294955\nFax (02)2106611Fax(03)9ä125544Fax (07)32292844In' +6193216531Fax (C6)257 7563Tat(07) 5577 7777Fax (0171)929 4164\nDX 133 SydneyDX336 MertrurreDX 135 BasaltFax (09)3226953DX 5746 CanberraInt '61755777777\nDX 126 PerthFax 107155740478\nDX 42160 Buida'I\nCOM.0078.0001.0092\n2\n11 November 1996\nRev Monsignor D J Hart\nFr Searson\nCHAMBERS\nWESTGARTH\nSOLICITORS\nWe note that allegations against Fr Searson have been made for several years and in the\ncircumstances, Mr O'Callaghan may consideritappropriate that he be placed on\nadministrative leave while the investigation is conducted.\nIn any event we will contact you again once we have heard from Mr O'Callaghan. Mr\nO'Callaghan may also find it convenient to contact you directly.\nPlease do not hesitate to contact Richard Leder if you have any queries.\nWith kind regards\nA W LeP Darvall\nWPLITIL/486/RAL/222-223\nCOM.0078.0001.0093",
+    "text_excerpt": "..\nSOLI CI TORS\n11 November 1996\nRev Monsignor D J Hart\nVicar General\nCatholic Archdiocese of Melbourne\nPO Box 146\nEAST MELBOURNE WC 3002\nDear Monsignor\nMelbourne Office\nWriter: Richard Leder\nDirect Line (03) 9672 3424\nOur Ref: ROMA5455 001\nFr Searson\nWe refer to your memorandum of 25 October 1996.Our apologies for the delay in\nresponding.\nYour interim action in requesting that boys not be sent across during the week seems to\nus to be appropriate. However a longer term solution will need to be found. If it is true\nthat boys are being hit, this may constitute a criminal offence, and may also be conduct\nthe subject of mandatory reporting requirements. The difficulties are increased because\nas appears from your files,there have been similar complaints about Fr Searson\npreviously and indeed, a formal warning from Monsignor Cudmore on 17 September 1993.\nWithout seeing your entire file, it is difficult to determine the relevance of all of the\nevents referred to in the summary. A number of the entries are of concern, although it is\nnot possible to tell whether they represent additional complaints of physical assaults or\nsomething more serious.\nWe are particularly concerned about the entry for 13 March 1991, which suggests\ninvolvement of Fr Searson in minor sexual offences.In addition, we refer to the letter\nfrom Minter Ellison of 3 May 1993 which notes at paragraphs 7, 8 and 9 that there are\ninferences, at least, of improper behaviour of a sexual nature.It may be that this\nbehaviour is only a secondary problem, or it may be that the complaints of physical abuse\nare a symptom of more serious sexual assaults.In any event, we respecfully agree with\nthe conclusion that Minter Ellison reached that \"the fact that over the years a number of\nsuggestions have been made from a number of different people that there is something\nuntoward about Father Searson's behaviour with children is...sufficient to warrant some\ninvestigation of his conduct \".\nIn the first instance, that investigation should be conducted by Peter O'Callaghan QC,\nand we are referring this matter to him. We expect that he will want to see your\ncomplete files on the school and on the Father so that he can determine how to proceed\nwith his enquiries. Although Mr O'Callaghan's appointment only relates to allegations of\nsexual assault we suggest that in this instance, it is sensible to confirm that he should\ninvestigate allegations of any criminal behaviour.\nSYDNEYMELBOURNEBRISBANEPERTHCANBERRAGOLD COASTLONDON\nGovernor PM.p Ton,Boake PkxeCanto PlaceCommamealthAdvance Bank CentreCapaate Centre One2nd Fbor\n1 Fairer PlaceS03 Bourke Street12 Creek StreetBank Br!dtrg60 Marcus Clarke Street2 Caporale Covet103 Cannon Street\nSydney NSW 2000Melbaarru VD 3000Berebale OLD 403)150 SIGea92s!ounceCaMZira ACT 2501Shall OLD 4217Ladon ECAN5AD\nGPO Box 9925 NSW 2901GPO Bor 9925 VIC 300tGPO Bur 9025 OLD 4031Perth WA 6W3GPO Box 9925 ACT 2601PD Box 8160Engkurd\nTel(02) 210 6503Tel (03196723000Tel (07)32289333GPO Be9c9925 WA 6001Tel (06) 2577566Gold Coast Val CentreTel (0171)929 4955\nIn1 +612 210 6500tel +61396723(00Inl ,617 3228 9333Tel (09)3218531Int .616 257 7566OLD 4217let .441719294955\nFax (02)2106611Fax(03)9ä125544Fax (07)32292844In' +6193216531Fax (C6)257 7563Tat(07) 5577 7777Fax (0171)929 4164\nDX 133 SydneyDX336 MertrurreDX 135 BasaltFax (09)3226953DX 5746 CanberraInt '61755777777\nDX 126 PerthFax 107155740478\nDX 42160 Buida'I\nCOM.0078.0001.0092\n2\n11 November 1996\nRev Monsignor D J Hart\nFr Searson\nCHAMBERS\nWESTGARTH\nSOLICITORS\nWe note that allegations against Fr Searson have been made for several years and in the\ncircumstances, Mr O'Callaghan may consideritappropriate that he be placed on\nadministrative leave while the investigation is conducted.\nIn any event we will contact you again once we have heard from Mr O'Callaghan. Mr\nO'Callaghan may also find it convenient to contact you directly.\nPlease do not hesitate to contact Richard Leder if you have any queries.\nWith kind regards\nA W LeP Darvall\nWPLITIL/486/RAL/222-223\nCOM.0078.0001.0093"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0092",
+        "COM.0078.0001.0093"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "11 November 1996",
+        "25 October 1996",
+        "17 September 1993",
+        "13 March 1991",
+        "3 May 1993"
+      ],
+      "bates_or_control": [
+        "Ref: ROMA5455",
+        "referred",
+        "referring"
+      ],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "11 November 1996",
+        "Rev Monsignor D J Hart",
+        "Fr Searson"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "SOLI CI TORS"
+    ]
+  },
+  "analysis_fingerprint": "63553d6944b756bfef0f1d05b94fd191a387631319dd570588c77b456edac9c2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3d\\3de98e30b26c484d10c4924a60190b02f4be041344aa87acdea9983d8863a45e.v001.json"
+}

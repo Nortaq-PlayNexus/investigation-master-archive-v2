@@ -1,0 +1,173 @@
+{
+  "checkpoint_id": "checkpoint_006",
+  "created_utc": "2026-12-02T19:25:19.771346+00:00",
+  "parent_checkpoint": "checkpoint_004",
+  "phase": "P0 Phase 2 - Australian EFTA cluster comparison and master integration",
+  "preservation": {
+    "prior_checkpoint_files_preserved": [
+      "00_CONTROL/checkpoint_001.json",
+      "00_CONTROL/checkpoint_002.json",
+      "00_CONTROL/checkpoint_003.json",
+      "00_CONTROL/checkpoint_004.json"
+    ],
+    "append_only": true,
+    "pre_qc_backups": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/06_LOGS/checkpoint006_pre_qc/"
+  },
+  "completed": [
+    "Preserved and inventoried eight Australian EFTA working PDFs.",
+    "Compared the three Saffin letter displays field by field and published exact text/image metrics.",
+    "Reconstructed the 2020 MADEC, NEIS, research and investor email chains.",
+    "Corrected the NEIS/Angel Investment Network page mapping.",
+    "Appended entities and analysis registers without changing prior classifications.",
+    "Integrated Australian people, organizations, institutions, events, relationships and documents into the SQLite database.",
+    "Recorded public-source corroboration and access limitations.",
+    "Published completeness audit, consolidated report and validation report."
+  ],
+  "not_completed": [
+    "DOJ-original authentication and upstream chain-of-custody verification.",
+    "Recovery/authentication of listed email attachments and native MIME exports.",
+    "Independent verification of underlying 2009/2013 letters and meeting records.",
+    "Independent corroboration of claimant allegations.",
+    "Establishment of a Hamilton-Byrne, Newhaven or relevant Kew connection in the reviewed corpus."
+  ],
+  "metrics": {
+    "working_pdfs": 8,
+    "derived_page_texts": 325,
+    "saffin_variants_compared": 3,
+    "email_chain_records": 11,
+    "attachment_chain_records": 6,
+    "duplicate_records": 10,
+    "entity_records": 50,
+    "new_master_people_added": 10
+  },
+  "classifications_preserved": [
+    "FACT",
+    "STRONGLY SUPPORTED",
+    "REPORTED",
+    "INVESTIGATIVE LEAD",
+    "NOT ESTABLISHED"
+  ],
+  "control_conclusion": "PASS WITH DOCUMENTED LIMITATIONS",
+  "artifact_manifest": [
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/01_EVIDENCE_REGISTER_checkpoint006.csv",
+      "bytes": 6902,
+      "sha256": "76c6e98e5776df6fe8c54d7e1454d6de76b4e0b54ed83cff7f9d6a1cb1e8dbc5"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/08_PROVENANCE_REGISTER_checkpoint006.csv",
+      "bytes": 5216,
+      "sha256": "50ed7f5bddbf97becc528530508d9d0d30c0d502b1abcfcb895ec3df2e626d5f"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/10_ATTACHMENT_AND_EMAIL_CHAIN_REGISTER_checkpoint006.csv",
+      "bytes": 3044,
+      "sha256": "a77a94c3a66acbee45eebe206a4a69769365090626833a26c6451f89b5f0ab7b"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/11_DUPLICATE_REGISTER_checkpoint006.csv",
+      "bytes": 4190,
+      "sha256": "f77c9384a1bfdab1d7713fc6a55102cd30a7f1571aba9155d45cad4182012c4a"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/12_SAFFIN_FIELD_DIFFERENCE_ANALYSIS_checkpoint006.csv",
+      "bytes": 5113,
+      "sha256": "35f2ec0fdcb84793477220fa4d6bdc43b3a4a5cb84996658dff60b9d1e865019"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/13_EMAIL_CHAIN_RECONSTRUCTION_checkpoint006.csv",
+      "bytes": 6134,
+      "sha256": "f8305ade644d5efa08c35c16c494683c4b4912963f1e328bbf36582fe9f5fd10"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/14_ENTITY_EXTRACTION_REGISTER_checkpoint006.csv",
+      "bytes": 14537,
+      "sha256": "1df1ab0d9e01ca3df23e71f6b30135daeb0c0e849c246093bbd07e31860115d4"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/15_ORGANIZATION_REGISTER_append_checkpoint006.csv",
+      "bytes": 6769,
+      "sha256": "7c9ffebcc019b183cc2f456bd48691b04cc9cc2ea9253c81797ee267981a517b"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/16_INSTITUTION_REGISTER_append_checkpoint006.csv",
+      "bytes": 4023,
+      "sha256": "3fda426a4a7aee4ab6a8f824f22a4015384e2dc282ba2bcc48b77eee423d07d0"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/17_CHRONOLOGY_REGISTER_append_checkpoint006.csv",
+      "bytes": 3712,
+      "sha256": "9a63c49ceb7277bbf17db5bf2a83771c3d92daad409bd13b54aa6deb67c735e5"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/18_RELATIONSHIP_REGISTER_append_checkpoint006.csv",
+      "bytes": 4315,
+      "sha256": "16c750d56d3b04eb23d8682fd92352fd7b5efe6a3e7d1745410e2f4195489c2f"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/19_CONTRADICTION_REGISTER_append_checkpoint006.csv",
+      "bytes": 2712,
+      "sha256": "50fb7b32f0f02aa41b4ed8ab835dd1a75d54fcec284a26f261d8ee509be87599"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/20_RESEARCH_GAP_REGISTER_append_checkpoint006.csv",
+      "bytes": 3775,
+      "sha256": "75186438e78d06db1a5fb66c990542e429a0d0a7f82fac79c80480c9406d147d"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/21_SOURCE_DEPENDENCY_REGISTER_append_checkpoint006.csv",
+      "bytes": 2846,
+      "sha256": "fa2beed518645b9534a94d624d1f15acf9fffd0372add81683830f63b8a8479f"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/06_LOGS/initial_structural_inventory.json",
+      "bytes": 103134,
+      "sha256": "0f156d1cc7a520f670f8b925c6850530854302364745596eb10da650b5540966"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/06_LOGS/render_manifest.csv",
+      "bytes": 28998,
+      "sha256": "75e9390fe69b70cfb9f41f022615fc509ba08c2913ad87126a3eadfe76946450"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/06_LOGS/page_comparison_metrics.json",
+      "bytes": 11807,
+      "sha256": "15cbe94c117ed0ef881112fdfec87483f62133926bbee1070a63458f8d20c25b"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/06_LOGS/external_source_search_log.md",
+      "bytes": 9337,
+      "sha256": "b075b3dd4b474d59302de8aa0dec18a32cd6324ee826ae4712e9f8f58a762c70"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/22_INVESTIGATIVE_COMPLETENESS_AUDIT_checkpoint006.md",
+      "bytes": 2731,
+      "sha256": "c9b8f12a6c715c1c96aebe2739ca8221d9da734a5437721d374066bd943e353f"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/23_CONSOLIDATED_INVESTIGATIVE_REPORT_checkpoint006.md",
+      "bytes": 3104,
+      "sha256": "5d5b7d53397734a879c6c1f027c49d26148f7e9ee08ac5c0f68308fc5bf08ffa"
+    },
+    {
+      "path": "14_AUSTRALIAN_EFTA_MASTER_COMPARISON/05_OUTPUTS/24_VALIDATION_REPORT_checkpoint006.md",
+      "bytes": 1151,
+      "sha256": "d034cfec8db23d2258685b89cf294232cc34fccb3855c882f6a3fa78bf7b40cb"
+    },
+    {
+      "path": "05_REGISTERS/02_EFTA_DOCUMENT_REGISTER.csv",
+      "bytes": 6292,
+      "sha256": "3ea8502118cd6e3f956a57fe52ec031e07d2a50308a80dc2dd373708ec627f2e"
+    },
+    {
+      "path": "05_REGISTERS/05_NAMED_INDIVIDUALS_REGISTER.csv",
+      "bytes": 17286,
+      "sha256": "5795b0f5f9c2960ac63a6b13a7bf95a8953ffae233f42cdffc3c1d0408df9746"
+    },
+    {
+      "path": "08_DATABASE/p0_investigation.sqlite",
+      "bytes": 106496,
+      "sha256": "2d00d4f9e1377b8bec7c6f1dd1e70f1924b40d837325f996d343ddce217a823f"
+    }
+  ]
+}

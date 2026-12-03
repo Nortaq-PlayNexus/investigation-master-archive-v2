@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152085.1063278,
+  "sha256": "1dbd4a36e23a2207096577013f26aa7988db710b2ce3083621f65ce55ea145bf",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0102.pdf",
+    "name": "CTJH.221.06054.0102.pdf",
+    "size": 35142,
+    "mtime": 1795423469.343885,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0102.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0102.pdf",
+      "retrieved_at": "2026-12-01T19:08:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0102.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06054.0102",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0102.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0102.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 35142,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "šškŒ(‡QH¥ iáüÀ\u0002t",
+      "ŁŸ¹J»mØIŽ?‰Í\b\u0006e\r"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095522+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124154315+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0102",
+      "/csft_bates_NumEnd": "0102",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2012-11-22T22:55:22",
+      "xmp_modify_date": "2015-11-24T04:43:15",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:43:15",
+      "xmpmm_document_id": "uuid:0654b471-4cdd-4608-b780-fcd714fdde26",
+      "xmpmm_instance_id": "uuid:899264d2-a294-4c7f-928d-4abdb3aed84f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 872,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.72,
+            "top": 847.44,
+            "width": 600.72,
+            "height": 847.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.72,
+            "top": 847.44,
+            "width": 600.72,
+            "height": 847.44
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "10b114dd8933c542867e57edd8482cb119727d18d52f8a4caaea419165821142",
+    "text_chars": 872,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1d\\1dbd4a36e23a2207096577013f26aa7988db710b2ce3083621f65ce55ea145bf.v001.txt",
+    "text": "CTJH.221.06054.0102\n• \n• \nFILE NOTE \nJames Goold House \nP.O. Box 146 \nEast Melbourne Vic 3002 \nAustralia \nToday Father Paul Pavlou telephoned the Vicar General's Office and I \neventually spoke to him, indicating that while the parish is going very \nwell and he loves the people of Healesville, he is battling with the \nisolation up there. He is seeking advice of friends and talking to Father \nMartin Ashe. He asked what my intentions were. I indicated that most \nappointments were normally for six years, but if there was a reason for a \nshorter time I was certainly open to that. He asked whether he might seek \nto be appointed to Boronia. I indicated to him that, while I was open to a \nlonger time in Healesville, if he genuinely wished to apply for Boronia \nhis application would be considered on a level playing field . \n11th October, 2006. ARCHBISHOP OF MELBOURNE. ",
+    "text_excerpt": "CTJH.221.06054.0102\n• \n• \nFILE NOTE \nJames Goold House \nP.O. Box 146 \nEast Melbourne Vic 3002 \nAustralia \nToday Father Paul Pavlou telephoned the Vicar General's Office and I \neventually spoke to him, indicating that while the parish is going very \nwell and he loves the people of Healesville, he is battling with the \nisolation up there. He is seeking advice of friends and talking to Father \nMartin Ashe. He asked what my intentions were. I indicated that most \nappointments were normally for six years, but if there was a reason for a \nshorter time I was certainly open to that. He asked whether he might seek \nto be appointed to Boronia. I indicated to him that, while I was open to a \nlonger time in Healesville, if he genuinely wished to apply for Boronia \nhis application would be considered on a level playing field . \n11th October, 2006. ARCHBISHOP OF MELBOURNE. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06054.0102"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06054.0102"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<9D9D6B9628825148A52069E1FCC00274><9598B94ABB6DD849993F8BCD0806650D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06054.0102 •"
+    ]
+  },
+  "analysis_fingerprint": "d06d29497bf5ea9cb90e3f37e58b182fda04fcc7e94cfd5683bd839766289901",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1d\\1dbd4a36e23a2207096577013f26aa7988db710b2ce3083621f65ce55ea145bf.v001.json"
+}

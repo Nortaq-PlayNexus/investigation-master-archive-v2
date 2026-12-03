@@ -1,0 +1,27 @@
+{
+  "batch": "BATCH_L_D_DRIVE_CASE35_DOCHUNTER_DISCOVERY",
+  "source_scope_id": "d_drive_case35_dochunter_discovery",
+  "source_root": "D:/INVESTIGATION_MASTER/CASE35_DOCHUNTER_DISCOVERY",
+  "generated_utc": "2026-12-03T13:23:00.072147+00:00",
+  "inventory_path": "13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_D_DRIVE_CASE35_DOCHUNTER_DISCOVERY_INVENTORY.csv",
+  "inventory_sha256": "464373cdadd75350523959d65b81881789e7975e834559a46af8b8a3ccfcf6dd",
+  "inventory_rows": 7622,
+  "selection_counts": {
+    "deferred-review": 4,
+    "excluded-generated-or-backup": 27,
+    "selected-for-copy": 7591
+  },
+  "selection_bytes": {
+    "deferred-review": 329193,
+    "excluded-generated-or-backup": 2635950025,
+    "selected-for-copy": 339330196
+  },
+  "unique_hashed_files": 6865,
+  "duplicate_groups": 689,
+  "policy": {
+    "source_handling": "read and hashed only; no D-drive source file modified, moved, renamed, or deleted",
+    "selected_scope": "relevant Case Study 35 source files, lead records, reports, registers, controls, audits, and raw derivatives",
+    "excluded_scope": "runtime databases, caches, backups, bytecode, and project tools/scripts",
+    "raw_derivatives": "retained under quarantine/unclassified for local lead review; not treated as canonical proof"
+  }
+}

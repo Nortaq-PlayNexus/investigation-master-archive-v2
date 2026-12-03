@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156371.7155635,
+  "sha256": "d36e6b3cd78e0651259ad587d649eb3238b3f865e5f9493b777fe6aeb100556d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0228_R.pdf",
+    "name": "CTJH.221.14002.0228_R.pdf",
+    "size": 950421,
+    "mtime": 1795423833.098783,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0228_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0228_R.pdf",
+      "retrieved_at": "2026-12-01T20:19:31Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0228_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0228_R",
+      "CTJH.221.14002.0229_R",
+      "CTJH.221.14002.0230_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0228_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0228_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 950421,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "8çäLS2ˆG„J…\u0015x‹Ør",
+      "Æˇ[%<ÒyJ…êÏ\u0015®“ô&"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151119093723+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.0",
+      "/ModDate": "D:20151119093723+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "19/11/2015",
+      "/iCourts.Stamper.Time": "9:44 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0",
+      "xmp_create_date": "2015-11-18T22:37:23",
+      "xmp_modify_date": "2015-11-18T22:37:23",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.0",
+      "xmp_metadata_date": "2015-11-18T22:37:23",
+      "xmpmm_document_id": "uuid:130a6e26-cd99-4903-bee8-a3988e5a723f",
+      "xmpmm_instance_id": "uuid:9edbac3e-fdee-4c75-af00-570ffc63c156",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 21,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 852.0,
+            "width": 615.0,
+            "height": 865.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 852.0,
+            "width": 615.0,
+            "height": 865.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2596,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.88,
+            "top": 851.56,
+            "width": 616.88,
+            "height": 864.56
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.88,
+            "top": 851.56,
+            "width": 616.88,
+            "height": 864.56
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 26,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.88,
+            "top": 855.88,
+            "width": 616.88,
+            "height": 868.88
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.88,
+            "top": 855.88,
+            "width": 616.88,
+            "height": 868.88
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8f087beddd640489ebd618e7d5961f51132bad9ecb2e60ced988d3ca8236cbae",
+    "text_chars": 2645,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d3\\d36e6b3cd78e0651259ad587d649eb3238b3f865e5f9493b777fe6aeb100556d.v001.txt",
+    "text": "CTJH.221.14002.0228_R\n,. 2 \nsexual problems, there are no other major indicators of personality disturbance or \nabnormality. \nThe problem here is that the onus of proof is on anyone who claims to cure, as such, \nsexually abnormal behaviour or deviant behaviour. The best that one might hope for \nis to contain it and control it, which may be the case in this man, although the \ndepressive component may have contributed to that current degree of control. No­\none can give a guarantee that he will not offend again. Hopefully the probability is \nlow but one can never be absolutely certain. However it may well be that essentially \nhe is field-dependent and the prospect of further offending may be minimised by \nensuring that he is not exposed to such temptation, in so far as this can be \ncontrolled with regard to his role and function. \nTherefore, I would suggest the following: \n1. That under very strict supervision he could retain the priestly role, providing \nthat he is not in a parish context and has some role where his contacts may be \nmore limited in time and restricted essentially to an adult nature. He told me \nthat he has a mind to try to be a chaplain at Peter MacCallum Cancer Institute \nand that might be a suitable position. \n2. That he should remain under supervision by your own delegate authorities and \nalso be required to continue attendance with his present pSYChiatrist until \nsuch time as it is clear that he is no longer depressed and for any further \nperiod that the psychiatrist feels that he can be helpful to him. If it is clear \nthat. he needs further counselling in relation to sexual problems, then it would \nbe better for him to see someone with more particular expertise in that field for \nongoing help. \n3. That an additional consideration might well want attention, particularly if \nthere is any question of return of his libido, which could enhance any \npossibility of offending, and that is the question of chemical control. This at a \nminor level could be by the use of phenothiazine type preparations or \nantiandrogen preparations. They do not, of course, guarantee non-offending \nbut can further help to decrease the possibility. In some instances they \ncompletely remove libido, in others they reduce it to a level at which better \ncontrol can be exerted. \nI would be happy to discuss these matters with you in more detail if you wish me to \ne do so. ' \nKindest regards and best wishes. \nyou.~. ~/ ncerely, \n<,I ~ \n\" i' \n\" ,/ \nI \n~-----:? \nRICHARD BALL \nPS: I append another letter addressed to more general issues with reference to \nsuch problems. \nCTJH.221.14002.0229_R\ne·' \nCTJH.221.14002.0230_R",
+    "text_excerpt": "CTJH.221.14002.0228_R\n,. 2 \nsexual problems, there are no other major indicators of personality disturbance or \nabnormality. \nThe problem here is that the onus of proof is on anyone who claims to cure, as such, \nsexually abnormal behaviour or deviant behaviour. The best that one might hope for \nis to contain it and control it, which may be the case in this man, although the \ndepressive component may have contributed to that current degree of control. No­\none can give a guarantee that he will not offend again. Hopefully the probability is \nlow but one can never be absolutely certain. However it may well be that essentially \nhe is field-dependent and the prospect of further offending may be minimised by \nensuring that he is not exposed to such temptation, in so far as this can be \ncontrolled with regard to his role and function. \nTherefore, I would suggest the following: \n1. That under very strict supervision he could retain the priestly role, providing \nthat he is not in a parish context and has some role where his contacts may be \nmore limited in time and restricted essentially to an adult nature. He told me \nthat he has a mind to try to be a chaplain at Peter MacCallum Cancer Institute \nand that might be a suitable position. \n2. That he should remain under supervision by your own delegate authorities and \nalso be required to continue attendance with his present pSYChiatrist until \nsuch time as it is clear that he is no longer depressed and for any further \nperiod that the psychiatrist feels that he can be helpful to him. If it is clear \nthat. he needs further counselling in relation to sexual problems, then it would \nbe better for him to see someone with more particular expertise in that field for \nongoing help. \n3. That an additional consideration might well want attention, particularly if \nthere is any question of return of his libido, which could enhance any \npossibility of offending, and that is the question of chemical control. This at a \nminor level could be by the use of phenothiazine type preparations or \nantiandrogen preparations. They do not, of course, guarantee non-offending \nbut can further help to decrease the possibility. In some instances they \ncompletely remove libido, in others they reduce it to a level at which better \ncontrol can be exerted. \nI would be happy to discuss these matters with you in more detail if you wish me to \ne do so. ' \nKindest regards and best wishes. \nyou.~. ~/ ncerely, \n<,I ~ \n\" i' \n\" ,/ \nI \n~-----:? \nRICHARD BALL \nPS: I append another letter addressed to more general issues with reference to \nsuch problems. \nCTJH.221.14002.0229_R\ne·' \nCTJH.221.14002.0230_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.14002.0228_R",
+        "CTJH.221.14002.0229_R",
+        "CTJH.221.14002.0230_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.14002.0228_R",
+        "CTJH.221.14002.0229_R",
+        "CTJH.221.14002.0230_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "control. This",
+        "reference"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.14002.0228_R ,. 2"
+    ]
+  },
+  "analysis_fingerprint": "d4217c886b7c898cc671d6861afd8f73b7a5f56ed7dbc61c70074ed825424715",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d3\\d36e6b3cd78e0651259ad587d649eb3238b3f865e5f9493b777fe6aeb100556d.v001.json"
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147839.3341672,
+  "sha256": "5c6c776b8cffaee81e911802f801ef674d54152d37921503dcf8ff3bb6dc65eb",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0068.pdf",
+    "name": "CTJH.221.06039.0068.pdf",
+    "size": 32843,
+    "mtime": 1795422289.5808644,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0068.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0068.pdf",
+      "retrieved_at": "2026-12-01T17:57:19Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0068.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0068",
+      "CTJH.221.06039.0069",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0068.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0068.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 32843,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "_Ûï4!\u0015(M„˙,äZ«\u0017\\",
+      {
+        "hex": "6f8f10c983c6b742875f16feeac71fc6",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095654+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721102133+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0068",
+      "/csft_bates_NumEnd": "0069"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-22T22:56:54",
+      "xmp_modify_date": "2015-07-21T00:21:33",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-21T00:21:33",
+      "xmpmm_document_id": "uuid:c286d4ca-f301-444d-89ec-7d594176a7f4",
+      "xmpmm_instance_id": "uuid:a1e65a95-fd19-4016-ac34-c9aeaa4a1742",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2018,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 632.64,
+            "width": 589.44,
+            "height": 632.64
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 632.64,
+            "width": 589.44,
+            "height": 632.64
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 50,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 586.56,
+            "top": 636.48,
+            "width": 586.56,
+            "height": 636.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 586.56,
+            "top": 636.48,
+            "width": 586.56,
+            "height": 636.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c47e41399ec98c47dcedd02b220ff284c1886854445feb9b0a65fe077b1609e5",
+    "text_chars": 2069,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5c\\5c6c776b8cffaee81e911802f801ef674d54152d37921503dcf8ff3bb6dc65eb.v001.txt",
+    "text": "Holy Family Pash\nDOVETON\nThe Catholic Archbishop of Melbourne,\nCatholic Diocesan Centre.\nYour Grace,\nParish Centre\n100 Power Road\nP.O. Box 34,\nDoveton, 3177\nPhone : (03) 792 4317\n7/7/1993.\nFor sane years I have given serious thought to some Pastoral Renewal or\nEnrichment Course, but have not found a suitable time or Course coinciding with the\navailabilty of Priestly supply. Recent perusal of the Apostolic Exhortation \"Pastores\nD,abo Vobis \", stimulated me to seek again.\nIn October- November this year there is a Sabbatical Pastoral Renewal for\nDiocesan Priests being given at the Venerabile Collegio Inglese, for which I have\napplied and been accepted. Definite supply for this Parish has been guaranteed by\nFather Kevin O'Donnell P.E..The Course authorities request an authorisation and\nauthenticisation of my position in the Archdiocese. I would appreciate this at your\nconvenience.\nWith every Blessing and best wish for your health,\nSincerely in Christ,\nPeter L Searson.\nHoo/ fam~ Parish \nDomON \nParish Centre \n100 Power Road \nP.O. Box 34, \nDoveton, 3177 \nPhone: (03) 7924317 \n7/7/1993. \nThe Gatholic Archbishop of Melbourne, \nGatholic Diocesan Centre. \nYour Grace, \nFor same years I have given serious thought to same Pastoral Renewal or \nEnrichment Course, but have not found a suitable time or Co~se coinciding with the \navailabilty of Priestly supply. Recent perusal of the Apostolic Exhortation \"Past ores \nD.,fibo Vobis\", stimulated me to seek again. \nIn October-November this year there is a Sabbatical Pastoral Renewal for \nDiocesan Priests being given at the Venerabile Collegio Inglese, for which I have \napplied and been accepted. Definite supply for this Parish has been guaranteed by \nFather Kevin O'Donnell P.E .. The Course authorities request an authorisation and \nauthenticisation of my position in the Archdiocese. I would appreciate this at your \nconvenience. \nWith every Blessing and best wish for your health, \nSincerely in Christ, \n/f (,. r4~ 4.0-/ \nPeter L Searson. \nCTJH.221.06039.0068\n\n4 JUL 1593\n· . \n1 4 JUl 1993 \nCTJH.221.06039.0069\n",
+    "text_excerpt": "Holy Family Pash\nDOVETON\nThe Catholic Archbishop of Melbourne,\nCatholic Diocesan Centre.\nYour Grace,\nParish Centre\n100 Power Road\nP.O. Box 34,\nDoveton, 3177\nPhone : (03) 792 4317\n7/7/1993.\nFor sane years I have given serious thought to some Pastoral Renewal or\nEnrichment Course, but have not found a suitable time or Course coinciding with the\navailabilty of Priestly supply. Recent perusal of the Apostolic Exhortation \"Pastores\nD,abo Vobis \", stimulated me to seek again.\nIn October- November this year there is a Sabbatical Pastoral Renewal for\nDiocesan Priests being given at the Venerabile Collegio Inglese, for which I have\napplied and been accepted. Definite supply for this Parish has been guaranteed by\nFather Kevin O'Donnell P.E..The Course authorities request an authorisation and\nauthenticisation of my position in the Archdiocese. I would appreciate this at your\nconvenience.\nWith every Blessing and best wish for your health,\nSincerely in Christ,\nPeter L Searson.\nHoo/ fam~ Parish \nDomON \nParish Centre \n100 Power Road \nP.O. Box 34, \nDoveton, 3177 \nPhone: (03) 7924317 \n7/7/1993. \nThe Gatholic Archbishop of Melbourne, \nGatholic Diocesan Centre. \nYour Grace, \nFor same years I have given serious thought to same Pastoral Renewal or \nEnrichment Course, but have not found a suitable time or Co~se coinciding with the \navailabilty of Priestly supply. Recent perusal of the Apostolic Exhortation \"Past ores \nD.,fibo Vobis\", stimulated me to seek again. \nIn October-November this year there is a Sabbatical Pastoral Renewal for \nDiocesan Priests being given at the Venerabile Collegio Inglese, for which I have \napplied and been accepted. Definite supply for this Parish has been guaranteed by \nFather Kevin O'Donnell P.E .. The Course authorities request an authorisation and \nauthenticisation of my position in the Archdiocese. I would appreciate this at your \nconvenience. \nWith every Blessing and best wish for your health, \nSincerely in Christ, \n/f (,. r4~ 4.0-/ \nPeter L Searson. \nCTJH.221.06039.0068\n\n4 JUL 1593\n· . \n1 4 JUl 1993 \nCTJH.221.06039.0069\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0068",
+        "CTJH.221.06039.0069"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0068",
+        "CTJH.221.06039.0069"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "7/7/1993"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Your Grace",
+        "Parish Centre",
+        "100 Power Road",
+        "P.O. Box 34",
+        "Doveton, 3177",
+        "7/7/1993",
+        "Diocesan Priests being given at the Venerabile Collegio Inglese, for which I have",
+        "applied and been accepted. Definite supply for this Parish has been guaranteed by",
+        "authenticisation of my position in the Archdiocese. I would appreciate this at your",
+        "convenience",
+        "With every Blessing and best wish for your health",
+        "Sincerely in Christ",
+        "Peter L Searson"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<5FDBEF342115284D8C1B2CE45AAB175C><6F8F10C983C6B742875F16FEEAC71FC6>",
+        "/ID [<5FDBEF342115284D8C1B2CE45AAB175C> <6F8F10C983C6B742875F16FEEAC71FC6>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Holy Family Pash DOVETON"
+    ]
+  },
+  "analysis_fingerprint": "f4ecc88ef445f8d87c9652a7f3e6871c90430c4587be0b1ab22e308fb08b0bf8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5c\\5c6c776b8cffaee81e911802f801ef674d54152d37921503dcf8ff3bb6dc65eb.v001.json"
+}

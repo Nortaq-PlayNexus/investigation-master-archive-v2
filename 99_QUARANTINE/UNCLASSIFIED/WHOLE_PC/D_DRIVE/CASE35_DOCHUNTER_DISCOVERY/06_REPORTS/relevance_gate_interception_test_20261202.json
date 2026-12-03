@@ -1,0 +1,802 @@
+{
+  "schema": "govdoc.case35.relevance_gate_interception_test",
+  "schema_version": 3,
+  "generated_at": 1796204175.679318,
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "production_method": "RecursiveDiscovery._acquire_candidate",
+  "production_source": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\discovery.py",
+  "mocked_network_only": true,
+  "real_http_calls": false,
+  "temporary_workspace": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-interception-v7-20261202",
+  "cases": [
+    {
+      "label": "direct",
+      "result_key": "result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae",
+        "reference_key": null,
+        "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+        "status": "downloaded",
+        "http_status": 200,
+        "final_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+        "content_type": "text/html",
+        "filetype": "html",
+        "sha256": "bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7",
+        "size": 89,
+        "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-interception-v7-20261202\\03_ACQUIRED_DOCUMENTS\\court_records\\bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7__129.html",
+        "classification": "SECONDARY_SOURCE",
+        "reason": "A public landing or catalogue page was retrieved; it is not the referenced binary record.",
+        "started_at": 1796204175.3170938,
+        "finished_at": 1796204175.6611426,
+        "payload": {
+          "result": {
+            "title": "Re Anne Hamilton-Byrne [1995] 1 VR 129",
+            "snippet": "Judgment and court exhibits.",
+            "doc_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+            "filetype": "record",
+            "result_key": "result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae"
+          },
+          "title_match": 0.0,
+          "text_match": false,
+          "identity_match": false,
+          "invalid": false,
+          "html_restricted": false
+        }
+      }
+    },
+    {
+      "label": "indirect",
+      "result_key": "result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3",
+        "reference_key": null,
+        "url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+        "status": "duplicate",
+        "http_status": 200,
+        "final_url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+        "content_type": "text/html",
+        "filetype": "html",
+        "sha256": "bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7",
+        "size": 89,
+        "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-interception-v7-20261202\\03_ACQUIRED_DOCUMENTS\\historical_archives\\bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7__newhaven-eildon-records.pdf",
+        "classification": "SECONDARY_SOURCE",
+        "reason": "Exact byte duplicate of existing document sha256:bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7; this URL is retained as a separate manifestation.",
+        "started_at": 1796204175.662657,
+        "finished_at": 1796204175.6682694,
+        "payload": {
+          "result": {
+            "title": "Newhaven children placement records near Lake Eildon",
+            "snippet": "Victoria Police FOI records and placement history.",
+            "doc_url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+            "filetype": "pdf",
+            "result_key": "result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3"
+          },
+          "title_match": 0.0,
+          "text_match": false,
+          "identity_match": false,
+          "invalid": false,
+          "html_restricted": false
+        }
+      }
+    },
+    {
+      "label": "irrelevant",
+      "result_key": "result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504",
+        "reference_key": null,
+        "url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+        "status": "relevance_skipped",
+        "classification": "IRRELEVANT",
+        "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+        "started_at": 1796204175.6687813,
+        "finished_at": 1796204175.669295,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "IRRELEVANT",
+            "score": 0.0,
+            "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+            "anchors": [],
+            "hosts": [
+              "www.govinfo.gov"
+            ],
+            "trusted_domain": true,
+            "document_like": true,
+            "documentary_connection": false,
+            "exact_reference_identifier": false,
+            "visible_text": "Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf pdf"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504",
+            "classification": "IRRELEVANT",
+            "score": 0.0,
+            "auto_acquire": false,
+            "queue_for_review": false,
+            "investigate_further": false,
+            "connection_type": "none",
+            "investigation_categories": [
+              "children_and_alleged_abuse"
+            ],
+            "relevant_people_entities": [],
+            "matched_terms": [],
+            "exact_passage": "Government annual report Unrelated Royal Commission child-welfare administration. Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+            "page": "",
+            "title": "Government annual report",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "IRRELEVANT",
+              "score": 0.0,
+              "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+              "anchors": [],
+              "hosts": [
+                "www.govinfo.gov"
+              ],
+              "trusted_domain": true,
+              "document_like": true,
+              "documentary_connection": false,
+              "exact_reference_identifier": false,
+              "visible_text": "Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf pdf"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504",
+            "input_fingerprint": "aa5f517bdde85d70aad3309e2431be286219c3f14e3c449e259ddfcd230cc66e",
+            "revision": 1,
+            "observed_at": 1796204175.669295
+          },
+          "download_started": false
+        }
+      }
+    },
+    {
+      "label": "ambiguous_newhaven",
+      "result_key": "result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0",
+        "reference_key": null,
+        "url": "https://www.gov.uk/newhaven-annual-report.pdf",
+        "status": "relevance_skipped",
+        "classification": "UNRESOLVED_RELEVANCE",
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "started_at": 1796204175.670807,
+        "finished_at": 1796204175.670807,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "anchors": [
+              "Newhaven"
+            ],
+            "hosts": [
+              "www.gov.uk"
+            ],
+            "trusted_domain": true,
+            "document_like": true,
+            "documentary_connection": false,
+            "exact_reference_identifier": false,
+            "visible_text": "Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf pdf"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0",
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "auto_acquire": false,
+            "queue_for_review": true,
+            "investigate_further": true,
+            "connection_type": "none",
+            "investigation_categories": [
+              "institutions"
+            ],
+            "relevant_people_entities": [
+              "Newhaven"
+            ],
+            "matched_terms": [
+              "Newhaven"
+            ],
+            "exact_passage": "Newhaven annual meeting Local fundraising report. Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf",
+            "page": "",
+            "title": "Newhaven annual meeting",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://www.gov.uk/newhaven-annual-report.pdf",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "UNRESOLVED_RELEVANCE",
+              "score": 24.0,
+              "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+              "anchors": [
+                "Newhaven"
+              ],
+              "hosts": [
+                "www.gov.uk"
+              ],
+              "trusted_domain": true,
+              "document_like": true,
+              "documentary_connection": false,
+              "exact_reference_identifier": false,
+              "visible_text": "Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf pdf"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0",
+            "input_fingerprint": "79ca921f5d4a8b17cd5f19ed34630c2f8934c46b2ce6fc03c06789d0e57d1e8b",
+            "revision": 1,
+            "observed_at": 1796204175.670807
+          },
+          "download_started": false
+        }
+      }
+    },
+    {
+      "label": "unrelated_group",
+      "result_key": "result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf",
+        "reference_key": null,
+        "url": "https://doi.org/10.32420/1997.5.94",
+        "status": "relevance_skipped",
+        "classification": "UNRESOLVED_RELEVANCE",
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "started_at": 1796204175.672319,
+        "finished_at": 1796204175.6738305,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "anchors": [
+              "Great White Brotherhood"
+            ],
+            "hosts": [
+              "doi.org"
+            ],
+            "trusted_domain": true,
+            "document_like": true,
+            "documentary_connection": false,
+            "exact_reference_identifier": false,
+            "visible_text": "Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. https://doi.org/10.32420/1997.5.94 pdf"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf",
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "auto_acquire": false,
+            "queue_for_review": true,
+            "investigate_further": true,
+            "connection_type": "none",
+            "investigation_categories": [],
+            "relevant_people_entities": [
+              "Great White Brotherhood"
+            ],
+            "matched_terms": [],
+            "exact_passage": "Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. https://doi.org/10.32420/1997.5.94",
+            "page": "",
+            "title": "Theoretical sources of the Great White Brotherhood",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://doi.org/10.32420/1997.5.94",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "UNRESOLVED_RELEVANCE",
+              "score": 24.0,
+              "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+              "anchors": [
+                "Great White Brotherhood"
+              ],
+              "hosts": [
+                "doi.org"
+              ],
+              "trusted_domain": true,
+              "document_like": true,
+              "documentary_connection": false,
+              "exact_reference_identifier": false,
+              "visible_text": "Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. https://doi.org/10.32420/1997.5.94 pdf"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf",
+            "input_fingerprint": "b32ffff7743270ef48b25a4bb5710f5d07fbf34317dd95d892c24e4bda6afb10",
+            "revision": 1,
+            "observed_at": 1796204175.672319
+          },
+          "download_started": false
+        }
+      }
+    },
+    {
+      "label": "ambiguous_surname",
+      "result_key": "result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3",
+        "reference_key": null,
+        "url": "https://doi.org/10.1080/14443058.2026.2655773",
+        "status": "relevance_skipped",
+        "classification": "UNRESOLVED_RELEVANCE",
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "started_at": 1796204175.6738305,
+        "finished_at": 1796204175.6738305,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "anchors": [
+              "LSD/historical-scientific"
+            ],
+            "hosts": [
+              "doi.org"
+            ],
+            "trusted_domain": true,
+            "document_like": true,
+            "documentary_connection": true,
+            "exact_reference_identifier": false,
+            "visible_text": "Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. https://doi.org/10.1080/14443058.2026.2655773 pdf"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3",
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "auto_acquire": false,
+            "queue_for_review": true,
+            "investigate_further": true,
+            "connection_type": "none",
+            "investigation_categories": [
+              "lsd_and_scientific_connections"
+            ],
+            "relevant_people_entities": [
+              "LSD",
+              "LSD/historical-scientific"
+            ],
+            "matched_terms": [],
+            "exact_passage": "Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. https://doi.org/10.1080/14443058.2026.2655773",
+            "page": "",
+            "title": "Dr Howard Whitaker and LSD-Assisted Therapy",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://doi.org/10.1080/14443058.2026.2655773",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "UNRESOLVED_RELEVANCE",
+              "score": 24.0,
+              "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+              "anchors": [
+                "LSD/historical-scientific"
+              ],
+              "hosts": [
+                "doi.org"
+              ],
+              "trusted_domain": true,
+              "document_like": true,
+              "documentary_connection": true,
+              "exact_reference_identifier": false,
+              "visible_text": "Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. https://doi.org/10.1080/14443058.2026.2655773 pdf"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3",
+            "input_fingerprint": "c323c0d03abbdccbd5ea03f527250b409bb57dee9da1267a7678c0ebf05dbb13",
+            "revision": 1,
+            "observed_at": 1796204175.6738305
+          },
+          "download_started": false
+        }
+      }
+    },
+    {
+      "label": "generic_family_allowances",
+      "result_key": "result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a",
+      "outcome": {
+        "run_id": "gate-interception-v7-test",
+        "result_key": "result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a",
+        "reference_key": null,
+        "url": "https://doi.org/10.1086/630826",
+        "status": "relevance_skipped",
+        "classification": "IRRELEVANT",
+        "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+        "started_at": 1796204175.6762922,
+        "finished_at": 1796204175.6778073,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "IRRELEVANT",
+            "score": 0.0,
+            "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+            "anchors": [],
+            "hosts": [
+              "doi.org"
+            ],
+            "trusted_domain": true,
+            "document_like": false,
+            "documentary_connection": true,
+            "exact_reference_identifier": false,
+            "visible_text": "Memorandum on Family Allowances Presented to an unrelated Royal Commission. https://doi.org/10.1086/630826 page"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a",
+            "classification": "IRRELEVANT",
+            "score": 0.0,
+            "auto_acquire": false,
+            "queue_for_review": false,
+            "investigate_further": false,
+            "connection_type": "none",
+            "investigation_categories": [],
+            "relevant_people_entities": [],
+            "matched_terms": [],
+            "exact_passage": "Memorandum on Family Allowances Presented to an unrelated Royal Commission. Memorandum on Family Allowances Presented to an unrelated Royal Commission. https://doi.org/10.1086/630826",
+            "page": "",
+            "title": "Memorandum on Family Allowances",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://doi.org/10.1086/630826",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "IRRELEVANT",
+              "score": 0.0,
+              "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+              "anchors": [],
+              "hosts": [
+                "doi.org"
+              ],
+              "trusted_domain": true,
+              "document_like": false,
+              "documentary_connection": true,
+              "exact_reference_identifier": false,
+              "visible_text": "Memorandum on Family Allowances Presented to an unrelated Royal Commission. https://doi.org/10.1086/630826 page"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a",
+            "input_fingerprint": "8b8041856a35bea5bf7007484596ce765de70e453696b966773fd3cc042a5867",
+            "revision": 1,
+            "observed_at": 1796204175.6778073
+          },
+          "download_started": false
+        }
+      }
+    }
+  ],
+  "fetch_calls": [
+    {
+      "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+      "kwargs": {
+        "max_bytes": 100663296,
+        "timeout": 90.0
+      }
+    },
+    {
+      "url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+      "kwargs": {
+        "max_bytes": 100663296,
+        "timeout": 90.0
+      }
+    }
+  ],
+  "acquisition_rows": [
+    {
+      "attempt_id": 1,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae",
+      "reference_key": null,
+      "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "final_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+      "content_type": "text/html",
+      "filetype": "html",
+      "sha256": "bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7",
+      "size": 89,
+      "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-interception-v7-20261202\\03_ACQUIRED_DOCUMENTS\\court_records\\bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7__129.html",
+      "classification": "SECONDARY_SOURCE",
+      "reason": "A public landing or catalogue page was retrieved; it is not the referenced binary record.",
+      "error": null,
+      "started_at": 1796204175.3170938,
+      "finished_at": 1796204175.6611426,
+      "payload_json": "{\"html_restricted\": false, \"identity_match\": false, \"invalid\": false, \"result\": {\"doc_url\": \"https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html\", \"filetype\": \"record\", \"result_key\": \"result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae\", \"snippet\": \"Judgment and court exhibits.\", \"title\": \"Re Anne Hamilton-Byrne [1995] 1 VR 129\"}, \"text_match\": false, \"title_match\": 0.0}"
+    },
+    {
+      "attempt_id": 2,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3",
+      "reference_key": null,
+      "url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+      "status": "duplicate",
+      "http_status": 200,
+      "final_url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+      "content_type": "text/html",
+      "filetype": "html",
+      "sha256": "bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7",
+      "size": 89,
+      "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-interception-v7-20261202\\03_ACQUIRED_DOCUMENTS\\historical_archives\\bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7__newhaven-eildon-records.pdf",
+      "classification": "SECONDARY_SOURCE",
+      "reason": "Exact byte duplicate of existing document sha256:bd968ff6ee55455670ab4e532dc821d9f4d6cf94c064fb282db8f442723bdaf7; this URL is retained as a separate manifestation.",
+      "error": null,
+      "started_at": 1796204175.662657,
+      "finished_at": 1796204175.6682694,
+      "payload_json": "{\"html_restricted\": false, \"identity_match\": false, \"invalid\": false, \"result\": {\"doc_url\": \"https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf\", \"filetype\": \"pdf\", \"result_key\": \"result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3\", \"snippet\": \"Victoria Police FOI records and placement history.\", \"title\": \"Newhaven children placement records near Lake Eildon\"}, \"text_match\": false, \"title_match\": 0.0}"
+    },
+    {
+      "attempt_id": 3,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504",
+      "reference_key": null,
+      "url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+      "status": "relevance_skipped",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "filetype": null,
+      "sha256": null,
+      "size": null,
+      "local_path": null,
+      "classification": "IRRELEVANT",
+      "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+      "error": null,
+      "started_at": 1796204175.6687813,
+      "finished_at": 1796204175.669295,
+      "payload_json": "{\"classifier\": {\"author_or_originating_organisation\": \"\", \"auto_acquire\": false, \"classification\": \"IRRELEVANT\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"connection_type\": \"none\", \"document_date\": \"\", \"evidence_quality\": \"insufficient\", \"exact_passage\": \"Government annual report Unrelated Royal Commission child-welfare administration. Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf\", \"gate\": {\"accepted\": false, \"anchors\": [], \"classification\": \"IRRELEVANT\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": false, \"exact_reference_identifier\": false, \"hosts\": [\"www.govinfo.gov\"], \"reason\": \"The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.\", \"score\": 0.0, \"trusted_domain\": true, \"visible_text\": \"Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf pdf\"}, \"input_fingerprint\": \"aa5f517bdde85d70aad3309e2431be286219c3f14e3c449e259ddfcd230cc66e\", \"investigate_further\": false, \"investigation_categories\": [\"children_and_alleged_abuse\"], \"matched_terms\": [], \"observed_at\": 1796204175.669295, \"original_filename\": \"\", \"page\": \"\", \"queue_for_review\": false, \"rationale\": \"The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.\", \"relevant_people_entities\": [], \"repository\": \"\", \"revision\": 1, \"score\": 0.0, \"sha256\": \"\", \"source_doc_key\": \"\", \"source_lead\": {\"reference_identifier\": \"\", \"reference_raw_text\": \"\", \"reference_url\": \"\", \"source_doc_key\": \"\", \"source_document_title\": \"\", \"source_reference_key\": \"\"}, \"source_reference_key\": \"\", \"source_url\": \"https://www.govinfo.gov/content/pkg/UNRELATED.pdf\", \"subject_id\": \"result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504\", \"subject_key\": \"search_result:result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504\", \"subject_type\": \"search_result\", \"title\": \"Government annual report\"}, \"download_started\": false, \"gate\": {\"accepted\": false, \"anchors\": [], \"classification\": \"IRRELEVANT\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": false, \"exact_reference_identifier\": false, \"hosts\": [\"www.govinfo.gov\"], \"reason\": \"The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.\", \"score\": 0.0, \"trusted_domain\": true, \"visible_text\": \"Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf pdf\"}}"
+    },
+    {
+      "attempt_id": 4,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0",
+      "reference_key": null,
+      "url": "https://www.gov.uk/newhaven-annual-report.pdf",
+      "status": "relevance_skipped",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "filetype": null,
+      "sha256": null,
+      "size": null,
+      "local_path": null,
+      "classification": "UNRESOLVED_RELEVANCE",
+      "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+      "error": null,
+      "started_at": 1796204175.670807,
+      "finished_at": 1796204175.670807,
+      "payload_json": "{\"classifier\": {\"author_or_originating_organisation\": \"\", \"auto_acquire\": false, \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"connection_type\": \"none\", \"document_date\": \"\", \"evidence_quality\": \"insufficient\", \"exact_passage\": \"Newhaven annual meeting Local fundraising report. Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf\", \"gate\": {\"accepted\": false, \"anchors\": [\"Newhaven\"], \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": false, \"exact_reference_identifier\": false, \"hosts\": [\"www.gov.uk\"], \"reason\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"score\": 24.0, \"trusted_domain\": true, \"visible_text\": \"Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf pdf\"}, \"input_fingerprint\": \"79ca921f5d4a8b17cd5f19ed34630c2f8934c46b2ce6fc03c06789d0e57d1e8b\", \"investigate_further\": true, \"investigation_categories\": [\"institutions\"], \"matched_terms\": [\"Newhaven\"], \"observed_at\": 1796204175.670807, \"original_filename\": \"\", \"page\": \"\", \"queue_for_review\": true, \"rationale\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"relevant_people_entities\": [\"Newhaven\"], \"repository\": \"\", \"revision\": 1, \"score\": 24.0, \"sha256\": \"\", \"source_doc_key\": \"\", \"source_lead\": {\"reference_identifier\": \"\", \"reference_raw_text\": \"\", \"reference_url\": \"\", \"source_doc_key\": \"\", \"source_document_title\": \"\", \"source_reference_key\": \"\"}, \"source_reference_key\": \"\", \"source_url\": \"https://www.gov.uk/newhaven-annual-report.pdf\", \"subject_id\": \"result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0\", \"subject_key\": \"search_result:result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0\", \"subject_type\": \"search_result\", \"title\": \"Newhaven annual meeting\"}, \"download_started\": false, \"gate\": {\"accepted\": false, \"anchors\": [\"Newhaven\"], \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": false, \"exact_reference_identifier\": false, \"hosts\": [\"www.gov.uk\"], \"reason\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"score\": 24.0, \"trusted_domain\": true, \"visible_text\": \"Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf pdf\"}}"
+    },
+    {
+      "attempt_id": 5,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf",
+      "reference_key": null,
+      "url": "https://doi.org/10.32420/1997.5.94",
+      "status": "relevance_skipped",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "filetype": null,
+      "sha256": null,
+      "size": null,
+      "local_path": null,
+      "classification": "UNRESOLVED_RELEVANCE",
+      "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+      "error": null,
+      "started_at": 1796204175.672319,
+      "finished_at": 1796204175.6738305,
+      "payload_json": "{\"classifier\": {\"author_or_originating_organisation\": \"\", \"auto_acquire\": false, \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"connection_type\": \"none\", \"document_date\": \"\", \"evidence_quality\": \"insufficient\", \"exact_passage\": \"Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. https://doi.org/10.32420/1997.5.94\", \"gate\": {\"accepted\": false, \"anchors\": [\"Great White Brotherhood\"], \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": false, \"exact_reference_identifier\": false, \"hosts\": [\"doi.org\"], \"reason\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"score\": 24.0, \"trusted_domain\": true, \"visible_text\": \"Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. https://doi.org/10.32420/1997.5.94 pdf\"}, \"input_fingerprint\": \"b32ffff7743270ef48b25a4bb5710f5d07fbf34317dd95d892c24e4bda6afb10\", \"investigate_further\": true, \"investigation_categories\": [], \"matched_terms\": [], \"observed_at\": 1796204175.672319, \"original_filename\": \"\", \"page\": \"\", \"queue_for_review\": true, \"rationale\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"relevant_people_entities\": [\"Great White Brotherhood\"], \"repository\": \"\", \"revision\": 1, \"score\": 24.0, \"sha256\": \"\", \"source_doc_key\": \"\", \"source_lead\": {\"reference_identifier\": \"\", \"reference_raw_text\": \"\", \"reference_url\": \"\", \"source_doc_key\": \"\", \"source_document_title\": \"\", \"source_reference_key\": \"\"}, \"source_reference_key\": \"\", \"source_url\": \"https://doi.org/10.32420/1997.5.94\", \"subject_id\": \"result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf\", \"subject_key\": \"search_result:result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf\", \"subject_type\": \"search_result\", \"title\": \"Theoretical sources of the Great White Brotherhood\"}, \"download_started\": false, \"gate\": {\"accepted\": false, \"anchors\": [\"Great White Brotherhood\"], \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": false, \"exact_reference_identifier\": false, \"hosts\": [\"doi.org\"], \"reason\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"score\": 24.0, \"trusted_domain\": true, \"visible_text\": \"Theoretical sources of the Great White Brotherhood Unrelated Ukrainian religious movement. https://doi.org/10.32420/1997.5.94 pdf\"}}"
+    },
+    {
+      "attempt_id": 6,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3",
+      "reference_key": null,
+      "url": "https://doi.org/10.1080/14443058.2026.2655773",
+      "status": "relevance_skipped",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "filetype": null,
+      "sha256": null,
+      "size": null,
+      "local_path": null,
+      "classification": "UNRESOLVED_RELEVANCE",
+      "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+      "error": null,
+      "started_at": 1796204175.6738305,
+      "finished_at": 1796204175.6738305,
+      "payload_json": "{\"classifier\": {\"author_or_originating_organisation\": \"\", \"auto_acquire\": false, \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"connection_type\": \"none\", \"document_date\": \"\", \"evidence_quality\": \"insufficient\", \"exact_passage\": \"Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. https://doi.org/10.1080/14443058.2026.2655773\", \"gate\": {\"accepted\": false, \"anchors\": [\"LSD/historical-scientific\"], \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": true, \"exact_reference_identifier\": false, \"hosts\": [\"doi.org\"], \"reason\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"score\": 24.0, \"trusted_domain\": true, \"visible_text\": \"Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. https://doi.org/10.1080/14443058.2026.2655773 pdf\"}, \"input_fingerprint\": \"c323c0d03abbdccbd5ea03f527250b409bb57dee9da1267a7678c0ebf05dbb13\", \"investigate_further\": true, \"investigation_categories\": [\"lsd_and_scientific_connections\"], \"matched_terms\": [], \"observed_at\": 1796204175.6738305, \"original_filename\": \"\", \"page\": \"\", \"queue_for_review\": true, \"rationale\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"relevant_people_entities\": [\"LSD\", \"LSD/historical-scientific\"], \"repository\": \"\", \"revision\": 1, \"score\": 24.0, \"sha256\": \"\", \"source_doc_key\": \"\", \"source_lead\": {\"reference_identifier\": \"\", \"reference_raw_text\": \"\", \"reference_url\": \"\", \"source_doc_key\": \"\", \"source_document_title\": \"\", \"source_reference_key\": \"\"}, \"source_reference_key\": \"\", \"source_url\": \"https://doi.org/10.1080/14443058.2026.2655773\", \"subject_id\": \"result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3\", \"subject_key\": \"search_result:result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3\", \"subject_type\": \"search_result\", \"title\": \"Dr Howard Whitaker and LSD-Assisted Therapy\"}, \"download_started\": false, \"gate\": {\"accepted\": false, \"anchors\": [\"LSD/historical-scientific\"], \"classification\": \"UNRESOLVED_RELEVANCE\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": true, \"documentary_connection\": true, \"exact_reference_identifier\": false, \"hosts\": [\"doi.org\"], \"reason\": \"A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.\", \"score\": 24.0, \"trusted_domain\": true, \"visible_text\": \"Dr Howard Whitaker and LSD-Assisted Therapy A psychiatric history article. https://doi.org/10.1080/14443058.2026.2655773 pdf\"}}"
+    },
+    {
+      "attempt_id": 7,
+      "run_id": "gate-interception-v7-test",
+      "result_key": "result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a",
+      "reference_key": null,
+      "url": "https://doi.org/10.1086/630826",
+      "status": "relevance_skipped",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "filetype": null,
+      "sha256": null,
+      "size": null,
+      "local_path": null,
+      "classification": "IRRELEVANT",
+      "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+      "error": null,
+      "started_at": 1796204175.6762922,
+      "finished_at": 1796204175.6778073,
+      "payload_json": "{\"classifier\": {\"author_or_originating_organisation\": \"\", \"auto_acquire\": false, \"classification\": \"IRRELEVANT\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"connection_type\": \"none\", \"document_date\": \"\", \"evidence_quality\": \"insufficient\", \"exact_passage\": \"Memorandum on Family Allowances Presented to an unrelated Royal Commission. Memorandum on Family Allowances Presented to an unrelated Royal Commission. https://doi.org/10.1086/630826\", \"gate\": {\"accepted\": false, \"anchors\": [], \"classification\": \"IRRELEVANT\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": false, \"documentary_connection\": true, \"exact_reference_identifier\": false, \"hosts\": [\"doi.org\"], \"reason\": \"The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.\", \"score\": 0.0, \"trusted_domain\": true, \"visible_text\": \"Memorandum on Family Allowances Presented to an unrelated Royal Commission. https://doi.org/10.1086/630826 page\"}, \"input_fingerprint\": \"8b8041856a35bea5bf7007484596ce765de70e453696b966773fd3cc042a5867\", \"investigate_further\": false, \"investigation_categories\": [], \"matched_terms\": [], \"observed_at\": 1796204175.6778073, \"original_filename\": \"\", \"page\": \"\", \"queue_for_review\": false, \"rationale\": \"The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.\", \"relevant_people_entities\": [], \"repository\": \"\", \"revision\": 1, \"score\": 0.0, \"sha256\": \"\", \"source_doc_key\": \"\", \"source_lead\": {\"reference_identifier\": \"\", \"reference_raw_text\": \"\", \"reference_url\": \"\", \"source_doc_key\": \"\", \"source_document_title\": \"\", \"source_reference_key\": \"\"}, \"source_reference_key\": \"\", \"source_url\": \"https://doi.org/10.1086/630826\", \"subject_id\": \"result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a\", \"subject_key\": \"search_result:result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a\", \"subject_type\": \"search_result\", \"title\": \"Memorandum on Family Allowances\"}, \"download_started\": false, \"gate\": {\"accepted\": false, \"anchors\": [], \"classification\": \"IRRELEVANT\", \"classifier_version\": \"case35-relevance-gate-2026-12-02.v7\", \"document_like\": false, \"documentary_connection\": true, \"exact_reference_identifier\": false, \"hosts\": [\"doi.org\"], \"reason\": \"The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.\", \"score\": 0.0, \"trusted_domain\": true, \"visible_text\": \"Memorandum on Family Allowances Presented to an unrelated Royal Commission. https://doi.org/10.1086/630826 page\"}}"
+    }
+  ],
+  "result_statuses": [
+    {
+      "result_key": "result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae",
+      "status": "downloaded"
+    },
+    {
+      "result_key": "result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0",
+      "status": "relevance_review"
+    },
+    {
+      "result_key": "result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a",
+      "status": "relevance_rejected"
+    },
+    {
+      "result_key": "result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504",
+      "status": "relevance_rejected"
+    },
+    {
+      "result_key": "result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3",
+      "status": "relevance_review"
+    },
+    {
+      "result_key": "result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3",
+      "status": "duplicate"
+    },
+    {
+      "result_key": "result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf",
+      "status": "relevance_review"
+    }
+  ],
+  "audit_events": [
+    {
+      "event_type": "ACQUISITION_OBSERVED",
+      "entity_key": "result:4b0c63d125b74cb14de0ee53fec0e5bd46fd0694ad0323638a3780e135b3e7ae"
+    },
+    {
+      "event_type": "ACQUISITION_OBSERVED",
+      "entity_key": "result:e9b4be0f2cfe1da330de8d42a7ad4eb2a89f6fb4c5b849e3ad7524ec3f8888c3"
+    },
+    {
+      "event_type": "RELEVANCE_GATE_SKIPPED",
+      "entity_key": "result:a14fc435e5c79cc60ae506db56a1b7a67954233a1eb3c200dfbba749e8090504"
+    },
+    {
+      "event_type": "RELEVANCE_GATE_SKIPPED",
+      "entity_key": "result:59983c986399bcf11dd7b30e4157168a3521a983e8c8ffbb9dc516456fe8faf0"
+    },
+    {
+      "event_type": "RELEVANCE_GATE_SKIPPED",
+      "entity_key": "result:f2124ecb5870595dd6306b785b8e0755d8843fb6db2c8cf66ba6e96d521490bf"
+    },
+    {
+      "event_type": "RELEVANCE_GATE_SKIPPED",
+      "entity_key": "result:d87fdc58be26851ccf4e2cb76b80095c8e16fe12bc60949d50f5732611aa22c3"
+    },
+    {
+      "event_type": "RELEVANCE_GATE_SKIPPED",
+      "entity_key": "result:7155315066505c5fc7b86b3d5ee4259d3a36347235804dc6b96f7bc0d03a595a"
+    }
+  ],
+  "relevance_decisions": {
+    "decisions": 7,
+    "history_events": 7,
+    "classifications": {
+      "DIRECTLY_RELEVANT": 1,
+      "INVESTIGATIVE_LEAD": 1,
+      "IRRELEVANT": 2,
+      "UNRESOLVED_RELEVANCE": 3
+    }
+  },
+  "assertions": {
+    "direct_reached_fetch": true,
+    "indirect_reached_fetch": true,
+    "rejected_fetch_blocked": true,
+    "rejected_have_no_download_manifestation": true,
+    "rejected_have_no_local_file": true,
+    "skip_decisions_audited": true,
+    "audit_has_candidate_visible_evidence": true,
+    "audit_payload_field": "acquisition_attempts.payload_json"
+  }
+}

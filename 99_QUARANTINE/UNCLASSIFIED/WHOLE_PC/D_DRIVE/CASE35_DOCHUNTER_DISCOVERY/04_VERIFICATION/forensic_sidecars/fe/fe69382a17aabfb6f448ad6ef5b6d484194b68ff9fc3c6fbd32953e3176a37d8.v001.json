@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142817.6503117,
+  "sha256": "fe69382a17aabfb6f448ad6ef5b6d484194b68ff9fc3c6fbd32953e3176a37d8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0184.pdf",
+    "name": "CCI.0247.00002.0184.pdf",
+    "size": 33260,
+    "mtime": 1795421439.3306398,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0184.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0184.pdf",
+      "retrieved_at": "2026-12-01T16:33:37Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0184.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0183",
+      "CCI.0247.00002.0184"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 33260,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "{˝XÏí«\u0006÷\u0005e×´ãuÕà",
+      "™\u0017⁄ê¤\u0007ÔO©ë÷¶ÿêê\n"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201311-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172528+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:11",
+      "xmp_modify_date": "2015-06-30T07:25:28",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:25:28",
+      "xmpmm_document_id": "uuid:78f37226-66b1-48ca-93ba-bb4cc40acb50",
+      "xmpmm_instance_id": "uuid:d0c571bf-2d5e-4800-a80f-2d106356a723",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 976,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 620.88,
+            "top": 872.4,
+            "width": 620.88,
+            "height": 872.4
+          },
+          "crop_box": {
+            "left": 4.08,
+            "bottom": 3.12,
+            "right": 616.56,
+            "top": 869.52,
+            "width": 612.4799999999999,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b8bdee385bd52f88861fc1056512e5bcf47774e2cec789de56a7cd4730545d53",
+    "text_chars": 976,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\fe69382a17aabfb6f448ad6ef5b6d484194b68ff9fc3c6fbd32953e3176a37d8.v001.txt",
+    "text": ") \n) \nThe Secretary, . \nDiocesan Extension & Maintenance Fund, \nP.o.· s·ox 146, . \nEast Melbourne, 31112 \nVery Reverend & Dear Monsignor, \nCCI.0247 .00002.0184 \nVIC.0026.0002.0183 \nS. James' Catholic Rectory, \n73. North Road. \nGardenvale, Vie., 3185 \nTelephone 596 1334 \n27th February, 1986 \nHis Grace the Archbishop was saddened and dismayed by my note \nwritten ~n the 4th. quarter's account for the quota due to your fund. \nI apologied to my Archbishop and undertook to express apologies also· \nto you and the Commissieners. ·My note was by way of expressien \nof a certain frustration and resentment. · \nOut of obedience willi~q!Y given to the Ordinary and with a proper \nsense of responsibility\"' the local churches to the Church of Mel­\nbourne, I withdraw my angry and imprudent threat and assure you \nof generous co-operation within the limits imposed on me. · \nYours very sincerely, .. \n• ~. \nRonald D. Pickering, \nRector \n2 8 FEB 1986 \n__jl----------~----------------~ ",
+    "text_excerpt": ") \n) \nThe Secretary, . \nDiocesan Extension & Maintenance Fund, \nP.o.· s·ox 146, . \nEast Melbourne, 31112 \nVery Reverend & Dear Monsignor, \nCCI.0247 .00002.0184 \nVIC.0026.0002.0183 \nS. James' Catholic Rectory, \n73. North Road. \nGardenvale, Vie., 3185 \nTelephone 596 1334 \n27th February, 1986 \nHis Grace the Archbishop was saddened and dismayed by my note \nwritten ~n the 4th. quarter's account for the quota due to your fund. \nI apologied to my Archbishop and undertook to express apologies also· \nto you and the Commissieners. ·My note was by way of expressien \nof a certain frustration and resentment. · \nOut of obedience willi~q!Y given to the Ordinary and with a proper \nsense of responsibility\"' the local churches to the Church of Mel­\nbourne, I withdraw my angry and imprudent threat and assure you \nof generous co-operation within the limits imposed on me. · \nYours very sincerely, .. \n• ~. \nRonald D. Pickering, \nRector \n2 8 FEB 1986 \n__jl----------~----------------~ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0183"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0183"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<7B1C58CFEDAB06F70565D7B4E375D5E0><921787EAA407D44FA9EBF7B6FFEAEA0A>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") )"
+    ]
+  },
+  "analysis_fingerprint": "d9e9bf67f8974581749d07d04c3eb7b7c80a0948fe708325045c09b05c384336",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\fe69382a17aabfb6f448ad6ef5b6d484194b68ff9fc3c6fbd32953e3176a37d8.v001.json"
+}

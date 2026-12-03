@@ -1,0 +1,185 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796151922.8010437,
+  "sha256": "45298f14816bfd4881e96fa1334bd2850145c37a82c84bd2333be1b1c4dd6f9d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0313_R.pdf",
+    "name": "CTJH.221.06053.0313_R.pdf",
+    "size": 564777,
+    "mtime": 1795423436.1629982,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0313_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0313_R.pdf",
+      "retrieved_at": "2026-12-01T19:05:22Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0313_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06053.0313_R",
+      "CTJH.221.06053.0314_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06053.0313_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06053.0313_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 564777,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u000bp}\bÿBÓIŠÀPÞq-ËU",
+      "¤ÕÔ˘‹kìB⁄˝e\tíÄ\ræ"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151124164514+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151124164514+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "4:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T05:45:14",
+      "xmp_modify_date": "2015-11-24T05:45:14",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T05:45:14",
+      "xmpmm_document_id": "uuid:24c2a8da-d9b5-4e58-be61-646e6aeab67d",
+      "xmpmm_instance_id": "uuid:56c3106d-6b10-4576-9529-13de535d18dc",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1586,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 26,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "cf467ccf81206d0e0457171967c3bf42ee59cfbb0ba4137248aa415b53d0b2a8",
+    "text_chars": 1613,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\45\\45298f14816bfd4881e96fa1334bd2850145c37a82c84bd2333be1b1c4dd6f9d.v001.txt",
+    "text": "Maurice \nBlackburn \n& Co. \n550 Swanston St Telephone(03) 345 2700 \nCarlton 3053 Fax No. (03) 347 6284 \nPO Box 523J Melbourne 3001. Ausdoc 466 Offices also Traralgon and Ballarat \nIn Association With \nHALL UTHOMPSON \nRev. Sir Thomas Francis Little, \nPresbytery Cathedral Place, \nPO BOX 146, \nEAST MELBOURNE, VIC., 3002 \nDear Sir, \nRe: Dur Client -\n3181. \nREDACTED \nLW/218 30052 01 \nDinct. Dial Eb. 345. 2 72 1 \n26th November, 1993 \nindsor ~ Vic. , \nwe act for the abovenamed and are instructed by our client that he was \nsexually assaulted by Father Desmond Gannon whilst a student at St. \nMichael's Primary School in High Street, Ashburton in 1967. \nAs a result of the sexual abuse we are instructed by our client that he \nhas suffered considerable psychological injury. \nAs a result of those injuries our client has suffered loss and d~ge \nand looks to the church for compensation in respect of the injury. \nWe would be pleased if you or your representatives would contact our \noffice so we may discuss this matter further, faili ng whi ch we shall \nseek our client's instructions to issue court proceedings without delay. \nESTABLISHED 1921 \nPartners David Halstead , Tom Barrett, Michael Bren Young, Don O'Halloran, John Price, Michael Tie rnan (Accredited Small Business Sp~cial i st), Joh:i Cain, Rino Zuliaai \nStephen Walsh, Kathryn Booth, Eugene Arocca, Peter Koutsoukis, David Langmcad, John Voyage, Carol Andrades Consultant John L Thompson \nAssociates John Bcrrill, Linda White, Dan McGlade, Andrew Grech, Leanne Kelly ( Accredited Family law Specialist) \nCTJH.221.06053.0313_R\n\" I \nCTJH.221.06053.0314_R",
+    "text_excerpt": "Maurice \nBlackburn \n& Co. \n550 Swanston St Telephone(03) 345 2700 \nCarlton 3053 Fax No. (03) 347 6284 \nPO Box 523J Melbourne 3001. Ausdoc 466 Offices also Traralgon and Ballarat \nIn Association With \nHALL UTHOMPSON \nRev. Sir Thomas Francis Little, \nPresbytery Cathedral Place, \nPO BOX 146, \nEAST MELBOURNE, VIC., 3002 \nDear Sir, \nRe: Dur Client -\n3181. \nREDACTED \nLW/218 30052 01 \nDinct. Dial Eb. 345. 2 72 1 \n26th November, 1993 \nindsor ~ Vic. , \nwe act for the abovenamed and are instructed by our client that he was \nsexually assaulted by Father Desmond Gannon whilst a student at St. \nMichael's Primary School in High Street, Ashburton in 1967. \nAs a result of the sexual abuse we are instructed by our client that he \nhas suffered considerable psychological injury. \nAs a result of those injuries our client has suffered loss and d~ge \nand looks to the church for compensation in respect of the injury. \nWe would be pleased if you or your representatives would contact our \noffice so we may discuss this matter further, faili ng whi ch we shall \nseek our client's instructions to issue court proceedings without delay. \nESTABLISHED 1921 \nPartners David Halstead , Tom Barrett, Michael Bren Young, Don O'Halloran, John Price, Michael Tie rnan (Accredited Small Business Sp~cial i st), Joh:i Cain, Rino Zuliaai \nStephen Walsh, Kathryn Booth, Eugene Arocca, Peter Koutsoukis, David Langmcad, John Voyage, Carol Andrades Consultant John L Thompson \nAssociates John Bcrrill, Linda White, Dan McGlade, Andrew Grech, Leanne Kelly ( Accredited Family law Specialist) \nCTJH.221.06053.0313_R\n\" I \nCTJH.221.06053.0314_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06053.0313_R",
+        "CTJH.221.06053.0314_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06053.0313_R",
+        "CTJH.221.06053.0314_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "Maurice Blackburn"
+    ]
+  },
+  "analysis_fingerprint": "99ee97eb7be2c393af23af98f6ec238db77d5091ee41459b2df4a381b929a614",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\45\\45298f14816bfd4881e96fa1334bd2850145c37a82c84bd2333be1b1c4dd6f9d.v001.json"
+}

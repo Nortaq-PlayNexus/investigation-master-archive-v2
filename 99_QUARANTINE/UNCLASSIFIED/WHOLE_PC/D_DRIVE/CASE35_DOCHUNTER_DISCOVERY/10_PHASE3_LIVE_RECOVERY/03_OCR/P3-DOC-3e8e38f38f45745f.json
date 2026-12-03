@@ -1,0 +1,30 @@
+{
+  "document_id": "P3-DOC-3e8e38f38f45745f",
+  "required": true,
+  "status": "OCR_COMPLETED_LOW_CONFIDENCE",
+  "reason": "image-only or extraction produced no text",
+  "source_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-3e8e38f38f45745f.jpg",
+  "ocr_engine": "tesseract",
+  "ocr_language": "eng",
+  "ocr_psm_runs": [
+    "6",
+    "11"
+  ],
+  "ocr_completed_at": "2026-12-02T13:30:13+00:00",
+  "ocr_output_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\03_OCR\\P3-DOC-3e8e38f38f45745f.txt",
+  "ocr_output_sha256": "61b081b9d61459b43ee852c0f8e0f104f72f4f262856dabd66eba69cbb12ce39",
+  "ocr_output_bytes": 105,
+  "raw_run_status": {
+    "6": 0,
+    "11": 0
+  },
+  "note": "Local Tesseract runs completed; outputs are low-confidence visual noise and are not treated as documentary text. The original image remains unchanged.",
+  "confidence_summary": {
+    "psm_6_nonempty_tokens": 6,
+    "psm_6_max_confidence": 61,
+    "psm_11_nonempty_tokens": 7,
+    "psm_11_max_confidence": 66,
+    "usable_text": false
+  },
+  "ocr_reviewed_at": "2026-12-02T13:30:31+00:00"
+}

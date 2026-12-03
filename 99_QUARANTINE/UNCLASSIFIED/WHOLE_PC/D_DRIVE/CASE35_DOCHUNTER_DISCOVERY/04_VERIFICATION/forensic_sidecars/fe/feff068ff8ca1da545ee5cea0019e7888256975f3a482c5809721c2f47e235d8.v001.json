@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142802.9090438,
+  "sha256": "feff068ff8ca1da545ee5cea0019e7888256975f3a482c5809721c2f47e235d8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0176.pdf",
+    "name": "CCI.0247.00002.0176.pdf",
+    "size": 38586,
+    "mtime": 1795421437.2815912,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0176.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0176.pdf",
+      "retrieved_at": "2026-12-01T16:33:22Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0176.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0175",
+      "CCI.0247.00002.0176"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 38586,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "43fc6fe70c7fafd618562181032fc537",
+        "truncated": false
+      },
+      {
+        "hex": "cf1cba7adb202f4f839faed0834bb842",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201310-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172514+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:10",
+      "xmp_modify_date": "2015-06-30T07:25:14",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:25:14",
+      "xmpmm_document_id": "uuid:31214f78-53e1-472c-8ba7-bd7f12fb185e",
+      "xmpmm_instance_id": "uuid:86555587-1be8-4ce3-867e-503bedf80db9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1342,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 620.88,
+            "top": 872.4,
+            "width": 620.88,
+            "height": 872.4
+          },
+          "crop_box": {
+            "left": 4.08,
+            "bottom": 3.12,
+            "right": 616.56,
+            "top": 869.52,
+            "width": 612.4799999999999,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "eff42e8f209f55164905c79a34cf526e646a8e8364b28218428ab87d90462e6c",
+    "text_chars": 1342,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\feff068ff8ca1da545ee5cea0019e7888256975f3a482c5809721c2f47e235d8.v001.txt",
+    "text": ") \n) \nCCI.0247 .00002.0176 \nMEMORANDUM \nTo \nFrom \nRe \nThe Archbishop \nFather Deal \nGARDENVALE & FATHER P ICKERING \nA Mr .. 0 'Hally, cl!.aiming to be a parishioner of Gardenvale \nproceeded to make inquiry of Father Deal this afternoon on \nVIC.0026.0002.0175 \nthe telephone regarding wnether Father Pickering had resigned, \nabout the fact of an administrator in the Parish, about \nrumours that \"the Cathedral\" were not happy with Father \nPickering taking leave to the U.K., and other related \naspects of t.he same. \nMr. O'Hally was advised that he was not in a psotion to \ncomment on these matters, except that it was normal procedure \nfor an administrator to be appointed to administer the parish \nin the absence of a parish priest over a time. \nFather Deal said that communication/correspondence between t~e \nArchbishop and a priest was something that was kept between them. \nFather Deal suggested that if Mr .. o·•·.Hally .wished to check whether \na rumour was true or not, then he should check it with the source \nfrom which he heard it: what grounds they have for such a \nrumour. \nMr. O'Hally did get Father Deal on edge a bit, and so this memo \nis made in case Mr. O'Hally pursues the matter further. \nMr. \"Hally was aasked .to speak with the Archbishop. He was \nadvised regarding the normal procedures in such requests. \n28th May, 1986 ",
+    "text_excerpt": ") \n) \nCCI.0247 .00002.0176 \nMEMORANDUM \nTo \nFrom \nRe \nThe Archbishop \nFather Deal \nGARDENVALE & FATHER P ICKERING \nA Mr .. 0 'Hally, cl!.aiming to be a parishioner of Gardenvale \nproceeded to make inquiry of Father Deal this afternoon on \nVIC.0026.0002.0175 \nthe telephone regarding wnether Father Pickering had resigned, \nabout the fact of an administrator in the Parish, about \nrumours that \"the Cathedral\" were not happy with Father \nPickering taking leave to the U.K., and other related \naspects of t.he same. \nMr. O'Hally was advised that he was not in a psotion to \ncomment on these matters, except that it was normal procedure \nfor an administrator to be appointed to administer the parish \nin the absence of a parish priest over a time. \nFather Deal said that communication/correspondence between t~e \nArchbishop and a priest was something that was kept between them. \nFather Deal suggested that if Mr .. o·•·.Hally .wished to check whether \na rumour was true or not, then he should check it with the source \nfrom which he heard it: what grounds they have for such a \nrumour. \nMr. O'Hally did get Father Deal on edge a bit, and so this memo \nis made in case Mr. O'Hally pursues the matter further. \nMr. \"Hally was aasked .to speak with the Archbishop. He was \nadvised regarding the normal procedures in such requests. \n28th May, 1986 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0175"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0175"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<43FC6FE70C7FAFD618562181032FC537><CF1CBA7ADB202F4F839FAED0834BB842>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") )"
+    ]
+  },
+  "analysis_fingerprint": "f56e62c0f2eada774e4a2f6f4a4167edba0bab004e52dcd440815caf8458fe79",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\feff068ff8ca1da545ee5cea0019e7888256975f3a482c5809721c2f47e235d8.v001.json"
+}

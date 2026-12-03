@@ -1,0 +1,74 @@
+{
+  "schema": "case35.phase4.target_disposition",
+  "schema_version": 1,
+  "created_at_utc": "2026-12-02T14:07:10.554083+00:00",
+  "phase4_scope": "source-linked legal record, lawful public interface routes and unresolved catalogue targets",
+  "target_dispositions": [
+    {
+      "target": "P3-A21 / P2-COURT-001",
+      "question": "Australian legal disposition associated with [1995] 1 VR 129",
+      "status": "TRUNCATED_PROCEDURAL_SUMMARY_OUTCOME_UNRESOLVED",
+      "finding": "Official publisher response and independent Crossref metadata agree on title/citation/date/pages. The publisher response supplies a truncated summary of the two-count presentment, Crown case as reported, and reservation of jurisdiction questions to the Full Court; complete reasons, final orders and disposition were not acquired.",
+      "conflicts_preserved": [
+        "RC-011 entity continuity",
+        "RC-012 source-status distinction"
+      ],
+      "no_inference": "The summary records allegations and procedure, not their truth, conviction, liability, sentence, final disposition or Newhaven facts.",
+      "next_action": "Lawful full-text/court-registry route."
+    },
+    {
+      "target": "P3-A07 / P2-COURT-007",
+      "question": "Kevin Joseph Storey/Story Newhaven inquest and VPRS 24 item 71 827A",
+      "status": "PARTIAL_GROUPING_METADATA_TARGET_ITEM_UNRESOLVED",
+      "finding": "A user-supplied transcription of a rendered PROV page identifies the series as Inquest Deposition Files (VPRS 24), displays grouping 827A, and lists six rows. The two recent PDFs match the listed 1924 George Morris and 1924 John Buist Walker rows. No displayed row names Storey or Story, identifies Newhaven, or concerns 1975. The supplied page does not expose the reported 71 component, a stable PID/permalink, custody, inquest number or finding; the ordinary Phase 4 routes remain HTTP 202 AWS WAF observations.",
+      "conflicts_preserved": [
+        "RC-007 Storey/Story",
+        "RC-014 inquest chronology",
+        "RC-003 Kew versus Phillip Island separation"
+      ],
+      "no_inference": "The six displayed grouping rows explain the two downloaded PDFs but do not establish that any row is the Storey/Story inquest or link the target to Newhaven.",
+      "next_action": "Obtain the exact permalink/PID or lawful PROV/Coroners custodian confirmation for the reported 71 component; no bypass.",
+      "enquiry_brief": "08_LAWFUL_ENQUIRIES/p4-req-001_vprs24_storey.json"
+    },
+    {
+      "target": "P3-A08 / P2-ARCH-006",
+      "question": "F12/0316 Hallucinogens custody and 1966 letter route",
+      "status": "UNRESOLVED_WAF",
+      "finding": "Phase 3 exact route remains an HTTP 202 WAF shell; no Phase 4 repeat acquisition was made.",
+      "conflicts_preserved": [
+        "RC-008 statutory-rule chronology"
+      ],
+      "no_inference": "Thesis citation and Gazette notice do not establish file contents, custody or Newhaven implementation.",
+      "next_action": "Resolve agency/series/box through lawful metadata enquiry.",
+      "enquiry_brief": "08_LAWFUL_ENQUIRIES/p4-req-002_f12_0316.json"
+    },
+    {
+      "target": "P3-A08 / P2-ARCH-014",
+      "question": "FOI-00071607 agency and relation to F12/0316",
+      "status": "UNRESOLVED_WAF",
+      "finding": "Phase 3 exact route remains an HTTP 202 WAF shell; no Phase 4 repeat acquisition was made.",
+      "conflicts_preserved": [
+        "P2-ARCH-014 unresolved identifier lead"
+      ],
+      "no_inference": "Identifier alone does not establish agency, title, series or document contents.",
+      "next_action": "Lawful disclosure-log/records-custody enquiry.",
+      "enquiry_brief": "08_LAWFUL_ENQUIRIES/p4-req-003_foi_00071607.json"
+    },
+    {
+      "target": "P3-A01/P3-A02/P3-A03/P3-A04",
+      "question": "Newhaven Kew/East Kew hospital ownership, building, staffing and civil file",
+      "status": "CATALOGUE_METADATA_ONLY",
+      "finding": "Phase 4 did not request physical/restricted contents; Phase 3 catalogue captures remain unchanged.",
+      "conflicts_preserved": [
+        "RC-001 address 85/86",
+        "RC-002 Goldthorns/Wondong/Wodonga chain",
+        "RC-003 Kew versus St Paul's Phillip Island",
+        "RC-005 Whitaker identity"
+      ],
+      "no_inference": "Series/item titles do not establish contents, ownership, management or identity links.",
+      "next_action": "Separate lawful PROV handling/access approval for target-specific physical files."
+    }
+  ],
+  "separation_control": "All Kew/East Kew Newhaven Private Hospital findings remain separate from St Paul's/Newhaven, Phillip Island; no cross-site edge was added.",
+  "last_updated_scope": "Includes VPRS 24 route-family WAF follow-up, the user-supplied grouping 827A transcription, two non-target PDF observations, and three unsent metadata-only enquiry briefs; no external request was submitted and no Phase 2 register was edited."
+}

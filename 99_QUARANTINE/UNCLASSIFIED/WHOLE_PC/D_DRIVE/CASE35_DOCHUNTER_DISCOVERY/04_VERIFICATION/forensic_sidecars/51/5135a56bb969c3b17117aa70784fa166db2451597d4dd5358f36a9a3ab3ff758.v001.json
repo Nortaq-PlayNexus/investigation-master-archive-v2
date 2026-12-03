@@ -1,0 +1,149 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158096.918339,
+  "sha256": "5135a56bb969c3b17117aa70784fa166db2451597d4dd5358f36a9a3ab3ff758",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0024.pdf",
+    "name": "CTJH.222.01011.0024.pdf",
+    "size": 292904,
+    "mtime": 1795424378.3476741,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0024.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0024.pdf",
+      "retrieved_at": "2026-12-01T20:48:16Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0024.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01011.0024",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01011.0024.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01011.0024.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 292904,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Iò\u0011“ÊW`é\f’þÈƒ/Ö„",
+      "¥Vj_Û˝9M¥êiNˇëBž"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715123055+10'00'",
+      "/ModDate": "D:20150720201107+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0024",
+      "/csft_bates_NumEnd": "0024"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:30:55",
+      "xmp_modify_date": "2015-07-20T10:11:07",
+      "xmp_metadata_date": "2015-07-20T10:11:07",
+      "xmpmm_document_id": "uuid:09fd1b4d-261b-4023-bcd2-76d29a5d291a",
+      "xmpmm_instance_id": "uuid:a098adf4-b8e9-45dd-86f3-25b6f65f7198",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 582,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "14867e37c33c965d178d27f30a5831952e37c1568bdbeb643a1b5645a035ef0f",
+    "text_chars": 582,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\5135a56bb969c3b17117aa70784fa166db2451597d4dd5358f36a9a3ab3ff758.v001.txt",
+    "text": "/ CATHOLIC EDUCATION OFFICE DATE \nI \nINTRA - OFFICE MEMO \nTO FR DO \nFROM \nRE \nDear Tom, \nMARY - ANN BROOKS \nDOVETON PARENT COMPLAINT \n2 December, 1991 \nI \nREF. NO.: \nGraham and I have arranged to meet with two \nrepresentatives from Doveton. \nWe are very aware that these people have had much \nconsultation and no action, as they see it. \nWhere do we stand on giving them avenues such as \nC. S. V. and Community Police for them to take any further \naction? Other than these suggestions we will be merely \npacifying them again. \nCould you please advise. \nSIGNED: \nCTJH.222.01011.0024\n",
+    "text_excerpt": "/ CATHOLIC EDUCATION OFFICE DATE \nI \nINTRA - OFFICE MEMO \nTO FR DO \nFROM \nRE \nDear Tom, \nMARY - ANN BROOKS \nDOVETON PARENT COMPLAINT \n2 December, 1991 \nI \nREF. NO.: \nGraham and I have arranged to meet with two \nrepresentatives from Doveton. \nWe are very aware that these people have had much \nconsultation and no action, as they see it. \nWhere do we stand on giving them avenues such as \nC. S. V. and Community Police for them to take any further \naction? Other than these suggestions we will be merely \npacifying them again. \nCould you please advise. \nSIGNED: \nCTJH.222.01011.0024\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01011.0024"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01011.0024"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<49F2118DCA5760E90C90FEC8862FD68C><A5566A5FDB1C394DA5EA694E19EB429E>",
+        "/ID [<49F2118DCA5760E90C90FEC8862FD68C> <A5566A5FDB1C394DA5EA694E19EB429E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "/ CATHOLIC EDUCATION OFFICE DATE I"
+    ]
+  },
+  "analysis_fingerprint": "001002d9991a775af8fcd14e362a8e27bb9d8d486877f1103c75d17eb0cc5970",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\51\\5135a56bb969c3b17117aa70784fa166db2451597d4dd5358f36a9a3ab3ff758.v001.json"
+}

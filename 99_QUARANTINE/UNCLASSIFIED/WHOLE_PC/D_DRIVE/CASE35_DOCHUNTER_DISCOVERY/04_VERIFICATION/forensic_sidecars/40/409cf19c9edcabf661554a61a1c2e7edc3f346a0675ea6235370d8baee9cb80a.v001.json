@@ -1,0 +1,207 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158028.596504,
+  "sha256": "409cf19c9edcabf661554a61a1c2e7edc3f346a0675ea6235370d8baee9cb80a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0132_R.pdf",
+    "name": "CTJH.222.01010.0132_R.pdf",
+    "size": 1678758,
+    "mtime": 1795424368.4045691,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0132_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0132_R.pdf",
+      "retrieved_at": "2026-12-01T20:47:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0132_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0132_R",
+      "CTJH.222.01010.0133_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0132_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0132_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1678758,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "˚€ﬁˆ\u0001[\u000b+ŸÌD§\u00052VÂ",
+      "éÿovòÔH@ıV¡îß\b˘D"
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151126161207+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151126161443+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.222.01010.0132.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "26/11/2015",
+      "/iCourts.Stamper.Time": "4:15 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.222.01010.0132.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-26T05:12:07",
+      "xmp_modify_date": "2015-11-26T05:14:43",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-26T05:14:43",
+      "xmpmm_document_id": "uuid:5f76aef4-27c0-4153-9478-16237418a410",
+      "xmpmm_instance_id": "uuid:51126853-da55-4f92-b87d-c4a21fe3d37b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2531,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2538,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "02460da3de9c467075dde7019bc1020be14cb80d92ba13f0ddc7ae44c0e48b2c",
+    "text_chars": 5070,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\409cf19c9edcabf661554a61a1c2e7edc3f346a0675ea6235370d8baee9cb80a.v001.txt",
+    "text": " \nCHRONOLOGY \nREV. P. SEARSON \nHOLY FAMILY SCHOOL, DOVETON \n15/3/88 \n8/9/88 \n23/6/89 \n21/7/89 \n14/8/89 \n25/9/89 \n3/11/89 \n11/11/89 \n20/11/89 \n11/89 \nLetter from Allan j j1Mfelo Fr. Doyle setting out complailYi %if rds to Fr. \nSearson from Mrs. • ' · (re: alleged striking of her son, • ' · and from \nschool children (re: alleged maltreatment of a cat). • \nLetter to Mr. Exell, Business Manager, Archdiocese of Melbourne, in reply \nto his letter requesting comments on the finances of Holy Family School, \nDoveton and enclosing copies Auditor's Reports for 1985 and 1987. \nLetter from the staff of Holy Family School, Doveton attaching a list of \ngrievances and incidents for Fr. Doyle's consideration. The letter is signed by \nall staff members. They also advise that following legal advice they would \nprefer Mr. Gerry Palmer, V.C.P.S.A. to mediate in any discussions. \nMemorandum to Nom1 Lalor from Peter Annett attaching above letter (which \nhe states was handed to him by Gerry Palmer). He proposes that Norm Lalor \nand Graham Downes visit Fr. Searson to put complaints to him and that Cath \nBriant be asked to monitor the situation. \nMemorandum to Graham Downes from Peter Annett reporting on his visit to \nFr. Searson on 8/8/89 where he discussed the staff's complaints with him. He \nconcluded by saying that Father reluctantly agreed to work through the \nPrincipal in the futu re to avoid further problems with staff. \nMemorandum to Norm Lalor from Graham Downes recounting two incidents \nat Holy Family School, Doveton :- 1. Fr. Searson discovering children with \npornographic magazines they had apparently found in the dump master -\nFather allegedly hit or pushed one of the boys, 2. Father mistakenly accusing \na teacher, Simon Stack, of taking liquor from the Principal's office - he \napparently had permission. \nMemorandum to Fr. Doyle from Norm Lalor outlining a complaint by Mrs. \nIH•fiM'<a parishioner and parent from the school) of abuse by Fr. Searson. \nLetter to Monsignor Deakin from Mrs. lifi•Mflioutlining her complaint of Fr. \nSearson and events of 10/11/89 where Fr. Searson allegedly abused her both \nphysically and verbally. \nMemorandum to Fr. Doyle from Norm Lalor re meeting between himself, \nBishop Pell, Gerry Palmer and four staff representatives. \nLetter from Simon Stack to Archbishop Little complaining about an article \nin a newsletter \"Parents Role In Catholic Education\" and Fr. :Searson's · \nsubsequent remarks and opinion that the article voiced Bishop Pell's opinion; : \nCTJH.222.01010.0132_R\n \n24/11/89 Reply from Archbishop Little to Mr. Stack's letter. \n29/6/90 Letter to Fr. Doyle from Cath Briant, Educational Consultant Outer Eastern \nZone, reporting on her discoveries during the Co- operative Review Process \nat Holy Family, Doveton. \n6n/90 Memorandum to Fr. Doyle from Frank Rogan re above letter. \n17/7/90 Note to Frank Rogan from Nonn Lalor re Cath Briant's letter to Fr. Doyle. \n29/8/90 Memorandum to Nonn Lalor from Nancy Holmes setting out course of action \nto be taken by the Catholic Education Office to assist in the development \nprogram at Holy Family and to investigate any problem re maintenance at the \nschool. \n6/9/90 Memorandum to Fr. Doyle from Margaret McCarthy giving her impression \nof the situation at Holy Family. \n10/9/90 Memorandum to Nancy Holmes from Nonn Lalor stating he has discussed the \nmatters raised in Cath Briant's letter with Cath. He added real improvements \nmay have to wait until the end of 1991 - Mrs. McGrath, Principal, has not \nbeen well for a number of years - she is intending to take long service leave \nin 1991 and retire at the end of the year. \n13/3/91 A file note by Frank Rogan in regards to a lengthy \ndiscussion he had with Michael Quin, Principal of St. John's College, \nDandenong : \nApparently a number of girls had been questioned by police in regards to \nalleged sexual offences of a minor nature said to have occurred during the \ngirl,s days at the primary school. The local parish priest (Fr. Searson) was \ninvolved. One of the girls had approached the school counsellor after having \nbeen questioned by the police. Michael Quin interviewed the girl in the \npresence of the counsellor. \nFrank Rogan sought legal advice from Minter Ellison on \nMichael Quin's behalf. Minter Ellison pointed out that it was necessary to \nseparate Legal and moral responsibility. [fan illegal act has taken place it is \nthe responsibility of the police to act. The only thing required of Michael \nQuin is that he provide any information he has to the police. \nrt was thought appropriate that the CEO Pastoral Care \npeople provide support to the primary principal who could be in an awkward \nposition i.e. conflicting loyalties to her employer and her students. \nIt was decided that it would not be appropriate for \nMichael Quin to interview the other named girls at this stage and that the girl \nwho has already spoken with Michael Quin should be advised to assist the \npolice in whatever way she could, preferably in the presence of l~ \n~;'~i~A~ \n1·~fl Q,~J ~ ' \nCTJH.222.01010.0133_R",
+    "text_excerpt": " \nCHRONOLOGY \nREV. P. SEARSON \nHOLY FAMILY SCHOOL, DOVETON \n15/3/88 \n8/9/88 \n23/6/89 \n21/7/89 \n14/8/89 \n25/9/89 \n3/11/89 \n11/11/89 \n20/11/89 \n11/89 \nLetter from Allan j j1Mfelo Fr. Doyle setting out complailYi %if rds to Fr. \nSearson from Mrs. • ' · (re: alleged striking of her son, • ' · and from \nschool children (re: alleged maltreatment of a cat). • \nLetter to Mr. Exell, Business Manager, Archdiocese of Melbourne, in reply \nto his letter requesting comments on the finances of Holy Family School, \nDoveton and enclosing copies Auditor's Reports for 1985 and 1987. \nLetter from the staff of Holy Family School, Doveton attaching a list of \ngrievances and incidents for Fr. Doyle's consideration. The letter is signed by \nall staff members. They also advise that following legal advice they would \nprefer Mr. Gerry Palmer, V.C.P.S.A. to mediate in any discussions. \nMemorandum to Nom1 Lalor from Peter Annett attaching above letter (which \nhe states was handed to him by Gerry Palmer). He proposes that Norm Lalor \nand Graham Downes visit Fr. Searson to put complaints to him and that Cath \nBriant be asked to monitor the situation. \nMemorandum to Graham Downes from Peter Annett reporting on his visit to \nFr. Searson on 8/8/89 where he discussed the staff's complaints with him. He \nconcluded by saying that Father reluctantly agreed to work through the \nPrincipal in the futu re to avoid further problems with staff. \nMemorandum to Norm Lalor from Graham Downes recounting two incidents \nat Holy Family School, Doveton :- 1. Fr. Searson discovering children with \npornographic magazines they had apparently found in the dump master -\nFather allegedly hit or pushed one of the boys, 2. Father mistakenly accusing \na teacher, Simon Stack, of taking liquor from the Principal's office - he \napparently had permission. \nMemorandum to Fr. Doyle from Norm Lalor outlining a complaint by Mrs. \nIH•fiM'<a parishioner and parent from the school) of abuse by Fr. Searson. \nLetter to Monsignor Deakin from Mrs. lifi•Mflioutlining her complaint of Fr. \nSearson and events of 10/11/89 where Fr. Searson allegedly abused her both \nphysically and verbally. \nMemorandum to Fr. Doyle from Norm Lalor re meeting between himself, \nBishop Pell, Gerry Palmer and four staff representatives. \nLetter from Simon Stack to Archbishop Little complaining about an article \nin a newsletter \"Parents Role In Catholic Education\" and Fr. :Searson's · \nsubsequent remarks and opinion that the article voiced Bishop Pell's opinion; : \nCTJH.222.01010.0132_R\n \n24/11/89 Reply from Archbishop Little to Mr. Stack's letter. \n29/6/90 Letter to Fr. Doyle from Cath Briant, Educational Consultant Outer Eastern \nZone, reporting on her discoveries during the Co- operative Review Process \nat Holy Family, Doveton. \n6n/90 Memorandum to Fr. Doyle from Frank Rogan re above letter. \n17/7/90 Note to Frank Rogan from Nonn Lalor re Cath Briant's letter to Fr. Doyle. \n29/8/90 Memorandum to Nonn Lalor from Nancy Holmes setting out course of action \nto be taken by the Catholic Education Office to assist in the development \nprogram at Holy Family and to investigate any problem re maintenance at the \nschool. \n6/9/90 Memorandum to Fr. Doyle from Margaret McCarthy giving her impression \nof the situation at Holy Family. \n10/9/90 Memorandum to Nancy Holmes from Nonn Lalor stating he has discussed the \nmatters raised in Cath Briant's letter with Cath. He added real improvements \nmay have to wait until the end of 1991 - Mrs. McGrath, Principal, has not \nbeen well for a number of years - she is intending to take long service leave \nin 1991 and retire at the end of the year. \n13/3/91 A file note by Frank Rogan in regards to a lengthy \ndiscussion he had with Michael Quin, Principal of St. John's College, \nDandenong : \nApparently a number of girls had been questioned by police in regards to \nalleged sexual offences of a minor nature said to have occurred during the \ngirl,s days at the primary school. The local parish priest (Fr. Searson) was \ninvolved. One of the girls had approached the school counsellor after having \nbeen questioned by the police. Michael Quin interviewed the girl in the \npresence of the counsellor. \nFrank Rogan sought legal advice from Minter Ellison on \nMichael Quin's behalf. Minter Ellison pointed out that it was necessary to \nseparate Legal and moral responsibility. [fan illegal act has taken place it is \nthe responsibility of the police to act. The only thing required of Michael \nQuin is that he provide any information he has to the police. \nrt was thought appropriate that the CEO Pastoral Care \npeople provide support to the primary principal who could be in an awkward \nposition i.e. conflicting loyalties to her employer and her students. \nIt was decided that it would not be appropriate for \nMichael Quin to interview the other named girls at this stage and that the girl \nwho has already spoken with Michael Quin should be advised to assist the \npolice in whatever way she could, preferably in the presence of l~ \n~;'~i~A~ \n1·~fl Q,~J ~ ' \nCTJH.222.01010.0133_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0132_R",
+        "CTJH.222.01010.0133_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01010.0132_R",
+        "CTJH.222.01010.0133_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "15/3/88",
+        "8/9/88",
+        "23/6/89",
+        "21/7/89",
+        "14/8/89",
+        "25/9/89",
+        "3/11/89",
+        "11/11/89",
+        "20/11/89",
+        "8/8/89",
+        "10/11/89",
+        "24/11/89",
+        "29/6/90",
+        "17/7/90",
+        "29/8/90",
+        "6/9/90",
+        "10/9/90",
+        "13/3/91"
+      ],
+      "bates_or_control": [
+        "file note"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.222.01010.0132.riv",
+      "{'x-default': 'CTJH.222.01010.0132.riv'}",
+      "CHRONOLOGY REV. P. SEARSON"
+    ]
+  },
+  "analysis_fingerprint": "a4650761f7dcb41b4368a30fe3dadfbd9a86b1040caa65535b57324c5a20c362",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\409cf19c9edcabf661554a61a1c2e7edc3f346a0675ea6235370d8baee9cb80a.v001.json"
+}

@@ -1,0 +1,209 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155327.0327613,
+  "sha256": "4aa4c4f748ed76643765acd9bf11879f39dad9d20943697f46917e03088f4c3a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0218_E.pdf",
+    "name": "CTJH.221.10004.0218_E.pdf",
+    "size": 491470,
+    "mtime": 1795423747.4246566,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0218_E.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0218_E.pdf",
+      "retrieved_at": "2026-12-01T20:02:06Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0218_E.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10004.0218_E",
+      "CTJH.221.10004.0219_E",
+      "CTJH.221.10004.0220_E",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0218_E.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0218_E.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 491470,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Zñ¿¿QyÃF¥Øòˇ®×Ìn",
+      {
+        "hex": "7fda78621fba5041af909245eb320ca0",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133204+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133204+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:04",
+      "xmp_modify_date": "2015-11-23T02:32:04",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:04",
+      "xmpmm_document_id": "uuid:2200a5b7-c56d-4c82-8852-199950f17a26",
+      "xmpmm_instance_id": "uuid:0d6a83a3-9df3-4fcd-802f-eec3e989d563",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1431,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1868,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 486,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1e154628d1dfd5c03a32cfc1be0a3cea29f182e6020bc59a7928315cab94bb87",
+    "text_chars": 3787,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4a\\4aa4c4f748ed76643765acd9bf11879f39dad9d20943697f46917e03088f4c3a.v001.txt",
+    "text": "CTJH.221.10004.0218_E\nMINUTES OF MEETING HELD AT RAHEEN ON 18/12/70 \nand \nMINUTES OF MEETING HELD AT ST . PATRICK'S CATHEDRAL 30/12/70 \nAT RAHEEN All the Consultors were present. \nST . PATRICK'S CATHEDRAL All Consultors were present except \nBishop Cullinane and Father Rafter. \nThe minutes of the previous meeting were read and \nconfirmed. \nIt was decided to bring into existence two new parishes -\nTemplestowe and Aspendale. \n( The following appointments were made: \nEpiscopal Vicar for Ecumenical Affairs: \nPastor Emeritus: \nParish Priests: \nAlbion: \nAspendale: \nBraybrook: \nBrunswick: \nCarlton: \nMol:>ne-e Ponds : \nParkville: \nSandrin gham: \nTemplestowe: \n(~ ssistants: \nSt. Patrick's Cathedral: \nMelbourne Bourke St. West : \n(St. Augustine ' s) \nMelbourne East: \nMelbourne South: \nAirport West: \nAlphington: \nBalaclava: \nBelmont: \nBrighton East: \nCarlton: \nCaul:field South: \nClayton: \nDandenong: \nRev. Percy Jones . \nRt. Rev. Mgr. V. Willis. \nRev . J. Petrauskas (formerly \nRev. D. G. Briglia. \nRev. D. Gannon. \nVery Rev. T. F . Little, E.V. \nRev. P. Cull en. \nVery Rev. J . A. Kelly, E. V. \nRev . J . Lanigan. \nRev. J. Scarborough. \nRev. c. Mc Cann. \nRev. L. Gilf,edder. \nRev. P. Jeffery. \nRev. A. Bongiorno. \nRev. F. Sharkey. \nRev . M. Daly. \nRev. K. Burke . \nRev. B. Robinson. \nRev. B. Tobin \nRev. B. Moran .• \nRev. J. Elson . \nRev. J. Flynn. \nRev. c. Busser. \nRev. v. w. Burke. \nRev. P . McKelson. \nRev. P . Fulton \nAdm). \nCTJH.221.10004.0219_E\n2 . \nDoncaster East: Rev. M. Wi l son. \nDrysdale: Rev. T . Meri vale. \nEssendon: Rev. A. Hicks . \nFawkner: Rev . c . Cafarella. \nFrankston: Rev. B. Maxwell. \nGeelong: Rev. w. Round. \nGee long West: Rev . P . Casey. \nGlen Waverley: Rev. B. Mackin. \nGreensborough: Rev. M. McLindon. \nHeidelberg: Rev . M. Hehir. \nHighett: Rev. E. Burns. \nKilmore: Rev. R. Nink. \nMaidstone: Rev. A. Doolan. \nRev. I . Waters. \nMentone: Rev. J . Williams. \nMoo nee Ponds: Rev. B. Hughes. \nMoreland: Rev. F. x. Ell ul. \n( Mornington: Rev. J . s . Woodcock . Murrumbeena: Rev . R. Lowe \nOrmond: \nI .r ,,. Rev. K. Mcintosh. \nParkville: Rev. D. Burnard. \nPascoe Vale: Rev. M. Richardson. \nst. Albans: Rev. A. Guel en. and Rev. s . Sas. and \nSt. Kilda East: Rev. J, Abraham. J. O'Reilly. \nSouth Yarra: Rev . J . Quillinan. \nRev. P . Cross. \nSunshine: Rev. F . O'Connor. \nSurrey Hills: Rev. N. Mackay. \nThornbury: Rev. G. Mitchell. \nWattle Park: Rev. K. Cronan. \nHos:12ital ChaElains: \nSt. Vincent's Hospital: Rev. B. Cosgriff. \nMercy Hospital: Rev . J . B. Whelan. \nRoyal Melbourne and Royal Women's Hospitals: Rev. W. Baker, \nand Rev. W. Fox - to reside at Sacred Heart, Carlton. \n( ~irector of Vocations: Rev. B. McMahon(to reside at South \nCamberwell). \nRev. J . B. Gwillim and Rev. E. Jerram have been \n~ointed to special duties, Fr. Jerram to reside at Kensington, \n~ _ a Fr. Gwillim at North Box Hill. \nFather Gwillim to work on Liturgical Publications, music \nin the seminaries and ultimately work for the Pastoral Renewal \nProgram for the Congress . \nFather Jerram appointed to take charge of Superannuation \nFund - to work at Cathedral Presbytery and reside at Kensington \nPresbytery. \nRev . B. M. Fitzpatrick and Rev. T . Furey have been released \nfrom duties to undertake a course of studies overseas connected \nwith the training of students for the priesthood. \nCTJH.221.10004.0220_E\nJ . \nFortieth International Eucharistic Congress: \nRev. K. Toomey: Director of Pastoral Renewal. \nRev . B. Walsh: Executive Director - to organise the \nCongress celebrations as recommended by the Senate of Priests. \nReverend D. Conquest wished it be recorded in the \nminutes that he was opposed to the appointments of Fathers \nToomey and Walsh as Directors of the Eucharistic Congress. \n( · \n· .• \\. 'I / \n-7_ s-··I 77J_ . \n.. ~ ..... ~· · ···--···\"' •'' \n• ' . ~ ",
+    "text_excerpt": "CTJH.221.10004.0218_E\nMINUTES OF MEETING HELD AT RAHEEN ON 18/12/70 \nand \nMINUTES OF MEETING HELD AT ST . PATRICK'S CATHEDRAL 30/12/70 \nAT RAHEEN All the Consultors were present. \nST . PATRICK'S CATHEDRAL All Consultors were present except \nBishop Cullinane and Father Rafter. \nThe minutes of the previous meeting were read and \nconfirmed. \nIt was decided to bring into existence two new parishes -\nTemplestowe and Aspendale. \n( The following appointments were made: \nEpiscopal Vicar for Ecumenical Affairs: \nPastor Emeritus: \nParish Priests: \nAlbion: \nAspendale: \nBraybrook: \nBrunswick: \nCarlton: \nMol:>ne-e Ponds : \nParkville: \nSandrin gham: \nTemplestowe: \n(~ ssistants: \nSt. Patrick's Cathedral: \nMelbourne Bourke St. West : \n(St. Augustine ' s) \nMelbourne East: \nMelbourne South: \nAirport West: \nAlphington: \nBalaclava: \nBelmont: \nBrighton East: \nCarlton: \nCaul:field South: \nClayton: \nDandenong: \nRev. Percy Jones . \nRt. Rev. Mgr. V. Willis. \nRev . J. Petrauskas (formerly \nRev. D. G. Briglia. \nRev. D. Gannon. \nVery Rev. T. F . Little, E.V. \nRev. P. Cull en. \nVery Rev. J . A. Kelly, E. V. \nRev . J . Lanigan. \nRev. J. Scarborough. \nRev. c. Mc Cann. \nRev. L. Gilf,edder. \nRev. P. Jeffery. \nRev. A. Bongiorno. \nRev. F. Sharkey. \nRev . M. Daly. \nRev. K. Burke . \nRev. B. Robinson. \nRev. B. Tobin \nRev. B. Moran .• \nRev. J. Elson . \nRev. J. Flynn. \nRev. c. Busser. \nRev. v. w. Burke. \nRev. P . McKelson. \nRev. P . Fulton \nAdm). \nCTJH.221.10004.0219_E\n2 . \nDoncaster East: Rev. M. Wi l son. \nDrysdale: Rev. T . Meri vale. \nEssendon: Rev. A. Hicks . \nFawkner: Rev . c . Cafarella. \nFrankston: Rev. B. Maxwell. \nGeelong: Rev. w. Round. \nGee long West: Rev . P . Casey. \nGlen Waverley: Rev. B. Mackin. \nGreensborough: Rev. M. McLindon. \nHeidelberg: Rev . M. Hehir. \nHighett: Rev. E. Burns. \nKilmore: Rev. R. Nink. \nMaidstone: Rev. A. Doolan. \nRev. I . Waters. \nMentone: Rev. J . Williams. \nMoo nee Ponds: Rev. B. Hughes. \nMoreland: Rev. F. x. Ell ul. \n( Mornington: Rev. J . s . Woodcock . Murrumbeena: Rev . R. Lowe \nOrmond: \nI .r ,,. Rev. K. Mcintosh. \nParkville: Rev. D. Burnard. \nPascoe Vale: Rev. M. Richardson. \nst. Albans: Rev. A. Guel en. and Rev. s . Sas. and \nSt. Kilda East: Rev. J, Abraham. J. O'Reilly. \nSouth Yarra: Rev . J . Quillinan. \nRev. P . Cross. \nSunshine: Rev. F . O'Connor. \nSurrey Hills: Rev. N. Mackay. \nThornbury: Rev. G. Mitchell. \nWattle Park: Rev. K. Cronan. \nHos:12ital ChaElains: \nSt. Vincent's Hospital: Rev. B. Cosgriff. \nMercy Hospital: Rev . J . B. Whelan. \nRoyal Melbourne and Royal Women's Hospitals: Rev. W. Baker, \nand Rev. W. Fox - to reside at Sacred Heart, Carlton. \n( ~irector of Vocations: Rev. B. McMahon(to reside at South \nCamberwell). \nRev. J . B. Gwillim and Rev. E. Jerram have been \n~ointed to special duties, Fr. Jerram to reside at Kensington, \n~ _ a Fr. Gwillim at North Box Hill. \nFather Gwillim to work on Liturgical Publications, music \nin the seminaries and ultimately work for the Pastoral Renewal \nProgram for the Congress . \nFather Jerram appointed to take charge of Superannuation \nFund - to work at Cathedral Presbytery and reside at Kensington \nPresbytery. \nRev . B. M. Fitzpatrick and Rev. T . Furey have been released \nfrom duties to undertake a course of studies overseas connected \nwith the training of students for the priesthood. \nCTJH.221.10004.0220_E\nJ . \nFortieth International Eucharistic Congress: \nRev. K. Toomey: Director of Pastoral Renewal. \nRev . B. Walsh: Executive Director - to organise the \nCongress celebrations as recommended by the Senate of Priests. \nReverend D. Conquest wished it be recorded in the \nminutes that he was opposed to the appointments of Fathers \nToomey and Walsh as Directors of the Eucharistic Congress. \n( · \n· .• \\. 'I / \n-7_ s-··I 77J_ . \n.. ~ ..... ~· · ···--···\"' •'' \n• ' . ~ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10004.0218_E",
+        "CTJH.221.10004.0219_E",
+        "CTJH.221.10004.0220_E"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10004.0218_E",
+        "CTJH.221.10004.0219_E",
+        "CTJH.221.10004.0220_E"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "18/12/70",
+        "30/12/70"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Carlton:"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<5AF1BFBF5179C346A5D8F219AED7CC6E><7FDA78621FBA5041AF909245EB320CA0>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10004.0218_E MINUTES OF MEETING HELD AT RAHEEN ON 18/12/70"
+    ]
+  },
+  "analysis_fingerprint": "5d687b9ee7551ab3b1553444e825e6825e5e6f6bfece9def7977f734fd13ce36",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4a\\4aa4c4f748ed76643765acd9bf11879f39dad9d20943697f46917e03088f4c3a.v001.json"
+}

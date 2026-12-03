@@ -1,0 +1,42 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A26-ce1d6564f8cb",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "handle.slv.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Phillip Island Newhaven St Pauls chapel and buildings photograph collection ? State Library Victoria handle 10381/233024 Acquired Find & Connect record for Phillip Island Newhaven St Pauls Discovery Centre cites this SLV collection of three photographs showing the chapel and other buildings. State Library of Victoria State Library of Victoria https://handle.slv.vic.gov.au/10381/233024 https://handle.slv.vic.gov.au/10381/233024 html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://handle.slv.vic.gov.au/10381/233024",
+  "final_url": "https://viewer.slv.vic.gov.au/?entity=IE5599881",
+  "http_status": 200,
+  "content_type": "text/html",
+  "response_sha256": "c71da1bb48806ae132712ff318c360b15f25dbee163c900c8ca02a07b54b06c9",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-c71da1bb48806ae1",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-c71da1bb48806ae1.html",
+  "sha256": "c71da1bb48806ae132712ff318c360b15f25dbee163c900c8ca02a07b54b06c9",
+  "bytes": 8648,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-c71da1bb48806ae1.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

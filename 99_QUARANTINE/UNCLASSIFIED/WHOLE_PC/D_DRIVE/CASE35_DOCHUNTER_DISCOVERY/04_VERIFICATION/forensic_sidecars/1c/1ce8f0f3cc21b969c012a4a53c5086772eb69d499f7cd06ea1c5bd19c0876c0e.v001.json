@@ -1,0 +1,218 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796159904.6137154,
+  "sha256": "1ce8f0f3cc21b969c012a4a53c5086772eb69d499f7cd06ea1c5bd19c0876c0e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.74001.0001.pdf",
+    "name": "CTJH.500.74001.0001.pdf",
+    "size": 596814,
+    "mtime": 1795424682.287366,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.74001.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.74001.0001.pdf",
+      "retrieved_at": "2026-12-01T21:18:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.74001.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.500.74001.0001",
+      "CTJH.500.74001.0002",
+      "CTJH.500.74001.0003",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.74001.0001.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.74001.0001.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 596814,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "•0¬\u0014…ðAL¸x\u0013?ðTw8",
+      "•0¬\u0014…ðAL¸x\u0013?ðTw8"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20160405175006+10'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20160406092505+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0001",
+      "/csft_bates_NumEnd": "0003"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2016-04-05T07:50:06",
+      "xmp_modify_date": "2016-04-05T23:25:05",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2016-04-05T23:25:05",
+      "xmpmm_document_id": "uuid:0bb89945-ceb5-41ca-a006-82b42d1e5e16",
+      "xmpmm_instance_id": "uuid:f7e7d034-f338-4e8c-9295-4f920575cbaf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1954,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 596.88,
+            "height": 843.84
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2041,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 596.88,
+            "height": 843.84
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1946,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "14ef1ce7863d67ec9c56429bdd05f6e86b809419f6870aea108f86b6cd91f18d",
+    "text_chars": 5943,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1c\\1ce8f0f3cc21b969c012a4a53c5086772eb69d499f7cd06ea1c5bd19c0876c0e.v001.txt",
+    "text": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 I Witness Statement of All an David Dooley \nWitness Statement \nName Allan David Dooley \nAddress 228 Victori a Parade, East Melbourne, Victoria \nOccupation Consultant \nDate 5 April2016 \nMy name is Allan David Dooley. \n2 On 23 November 2015, I provided a statement to the Royal Commission for the purposes of Case \nStudy 35 (November Statement). I also provided oral evidence to the Royal Commission in Case \nStudy 35 on 27 November 2015. \n3 On 23 March 2016, the Royal Commission wrote to me and asked that I provide another statement in \nrespect of matters set out in the letter. The purpose of this statement is to provide my response to \nthose matters. \n4 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and counsel in \nresponse to and compliance with a Notice or Summons issued by the Royal Commission in \nconnection with a hearing into Case Study 35. lt is produced to the Royal Commission on the basis \nthat it will be tendered and treated as evidence pursuant to the Commonwealth or State legislation -\napplicable to this Royal Commission case study. \nBackground \n5 My education and work background are set out in my November Statement. As set out in that \nstatement, I was a Zone Educational Consultant for the Melbourne Catholic Education Office (CEO). \nFrom 1984 to the end of 1988 I worked in the zone which included the Holy Family School at \nDoveton. \nRequest from Royal Commission \n6 The Royal Commission has asked me to address the following matters: \n(a) Any discussion with then Bishop Pell regarding Father Searson and the content of the \ndiscussion. \n(b) Whether I became aware of any other discussion between Bishop Pell and any other officer of \nthe CEO in relation to Father Searson and, if so, the content of the discussion. \nS1gnature W1tness ~L A---1 L 703399_1_StatementofA Dool ey- 5416 DOCX 1 CTJH.500.74001.0001\n\nRoyal Commission into Institutional Responses to Ch1ld Sexual Abuse \nCase Study 35 I Witness Statement of Allan David Dooley \n(c) My response to the evidence given by Cardinal Pell at T16371-T16390 including specifically: \n(i) the evidence that representatives of the CEO failed to provide Bishop Pell with an \nadequate briefing in relation to problems with Father Searson, despite Bishop Pell \nasking for such a briefing; \n(ii) the evidence that in the circumstances the CEO deceived Bishop Pell; \n(iii) the explanation given in his evidence that representatives of the CEO were reluctant to \nbe frank with Bishop Pell because they were 'keen to keep the lid on the situation' and \nfearful of the line that Bishop Pell might take, including that he might take decisive \naction; \n(iv) the evidence that the CEO advised Bishop Pell that previous allegations of sexual \nmisconduct against Father Searson had already been satisfactorily investigated and \ndealt with appropriately, which resulted in Bishop Pell being deceived; and \n(v) the explanation given by Bishop Pell in his evidence that the CEO kept information from \nhim because the CEO was acting to protect the Archbishop. \nQuestion One \n7 I have no recollection of attending or being involved in any meeting or discussion with Bishop Pell \nabout Father Searson or issues in relation to the Holy Family School at Doveton, either during my \nperiod of employment at the CEO or subsequently. \nQuestion Two \n8 I have no recollection of being aware while I was a CEO employee, before my departure at the end of \n1993, of any discussions between Bishop Pell and any other person from the CEO in relation to \nFather Searson. \n9 I did not attend any November 1989 meeting or briefing with Bishop Pell about Doveton issues, nor \nto the best of my recollection did I hear anything from anyone else in the CEO about that meeting \nhaving occurred. I had changed role in the CEO at the end of 1988, and after that time I no longer \nhad any role in relation to Doveton. \nPage 2 CTJH.500.74001.0002\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 I Witness Statement of Allan David Dooley \nQuestion Three \n10 I have been asked to respond to evidence given by Cardinal Pell in a number of specific respects, \nand make the following comments to the best of my recollection: \n(a) I do not have any information about the content of any briefing given to Bishop Pell by anyone \nfrom the CEO about problems with Fr Searson, whether it was adequate or not, or why it may \nnot have been adequate; \n(b) While at the CEO I was never instructed or asked to withhold information from or deceive \nBishop Pell about any matter, nor did I ever intentionally do so, and I was not aware of anyone \nelse in the CEO withholding information or having an intention to deceive Bishop Pell in \nrelation to any CEO matter; \n(c) I was not aware of anyone in the CEO being reluctant to be frank with Bishop Pell, nor of \nanyone being under any instruction to \"keep a lid on\" the situation at Doveton. I received no \nsuch instruction. I also have no information about a fear of decisive action leading to any \ninformation being withheld from Bishop Pell; \n(d) I do not have any information about what may or may not have been said to Bishop Pell by \nanyone from the CEO with respect to allegations of sexual misconduct against Fr Searson, or \nhow they had been dealt with; and \n(e) None of my actions in relation to Father Searson were motivated by a concern to protect the \nArchbishop. I was never asked or instructed to withhold information from anyone or take any \nother steps in relation to any matter at the CEO to protect the Archbishop, nor did I understand \nor interpret any instruction I was ever given as having been given to me for that reason. \nSignature Witness 'if?_ ~;_L j____ \nName Allan David Dooley Name - .. ~.t1- ~L __ M A-r:rLl~ -}l~[JL __ _ \nDate 5 April 2016 Date 5 April2016 \nS1gnature Page 3 CTJH.500.74001.0003\n",
+    "text_excerpt": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 I Witness Statement of All an David Dooley \nWitness Statement \nName Allan David Dooley \nAddress 228 Victori a Parade, East Melbourne, Victoria \nOccupation Consultant \nDate 5 April2016 \nMy name is Allan David Dooley. \n2 On 23 November 2015, I provided a statement to the Royal Commission for the purposes of Case \nStudy 35 (November Statement). I also provided oral evidence to the Royal Commission in Case \nStudy 35 on 27 November 2015. \n3 On 23 March 2016, the Royal Commission wrote to me and asked that I provide another statement in \nrespect of matters set out in the letter. The purpose of this statement is to provide my response to \nthose matters. \n4 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and counsel in \nresponse to and compliance with a Notice or Summons issued by the Royal Commission in \nconnection with a hearing into Case Study 35. lt is produced to the Royal Commission on the basis \nthat it will be tendered and treated as evidence pursuant to the Commonwealth or State legislation -\napplicable to this Royal Commission case study. \nBackground \n5 My education and work background are set out in my November Statement. As set out in that \nstatement, I was a Zone Educational Consultant for the Melbourne Catholic Education Office (CEO). \nFrom 1984 to the end of 1988 I worked in the zone which included the Holy Family School at \nDoveton. \nRequest from Royal Commission \n6 The Royal Commission has asked me to address the following matters: \n(a) Any discussion with then Bishop Pell regarding Father Searson and the content of the \ndiscussion. \n(b) Whether I became aware of any other discussion between Bishop Pell and any other officer of \nthe CEO in relation to Father Searson and, if so, the content of the discussion. \nS1gnature W1tness ~L A---1 L 703399_1_StatementofA Dool ey- 5416 DOCX 1 CTJH.500.74001.0001\n\nRoyal Commission into Institutional Responses to Ch1ld Sexual Abuse \nCase Study 35 I Witness Statement of Allan David Dooley \n(c) My response to the evidence given by Cardinal Pell at T16371-T16390 including specifically: \n(i) the evidence that representatives of the CEO failed to provide Bishop Pell with an \nadequate briefing in relation to problems with Father Searson, despite Bishop Pell \nasking for such a briefing; \n(ii) the evidence that in the circumstances the CEO deceived Bishop Pell; \n(iii) the explanation given in his evidence that representatives of the CEO were reluctant to \nbe frank with Bishop Pell because they were 'keen to keep the lid on the situation' and \nfearful of the line that Bishop Pell might take, including that he might take decisive \naction; \n(iv) the evidence that the CEO advised Bishop Pell that previous allegations of sexual \nmisconduct against Father Searson had already been satisfactorily investigated and \ndealt with appropriately, which resulted in Bishop Pell being deceived; and \n(v) the explanation given by Bishop Pell in his evidence that the CEO kept information from \nhim because the CEO was acting to protect the Archbishop. \nQuestion One \n7 I have no recollection of attending or being involved in any meeting or discussion with Bishop Pell \nabout Father Searson or issues in relation to the Holy Family School at Doveton, either during my \nperiod of employment at the CEO or subsequently. \nQuestion Two \n8 I have no recollection of being aware while I was a CEO employee, before my departure at the end of \n1993, of any discussions between Bishop Pell and any other person from the CEO in relation to \nFather Searson. \n9 I did not attend any November 1989 meeting or briefing with Bishop Pell about Doveton issues, nor \nto the best of my recollection did I hear anything from anyone else in the CEO about that meeting \nhaving occurred. I had changed role in the CEO at the end of 1988, and after that time I no longer \nhad any role in relation to Doveton. \nPage 2 CTJH.500.74001.0002\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 I Witness Statement of Allan David Dooley \nQuestion Three \n10 I have been asked to respond to evidence given by Cardinal Pell in a number of specific respects, \nand make the following comments to the best of my recollection: \n(a) I do not have any information about the content of any briefing given to Bishop Pell by anyone \nfrom the CEO about problems with Fr Searson, whether it was adequate or not, or why it may \nnot have been adequate; \n(b) While at the CEO I was never instructed or asked to withhold information from or deceive \nBishop Pell about any matter, nor did I ever intentionally do so, and I was not aware of anyone \nelse in the CEO withholding information or having an intention to deceive Bishop Pell in \nrelation to any CEO matter; \n(c) I was not aware of anyone in the CEO being reluctant to be frank with Bishop Pell, nor of \nanyone being under any instruction to \"keep a lid on\" the situation at Doveton. I received no \nsuch instruction. I also have no information about a fear of decisive action leading to any \ninformation being withheld from Bishop Pell; \n(d) I do not have any information about what may or may not have been said to Bishop Pell by \nanyone from the CEO with respect to allegations of sexual misconduct against Fr Searson, or \nhow they had been dealt with; and \n(e) None of my actions in relation to Father Searson were motivated by a concern to protect the \nArchbishop. I was never asked or instructed to withhold information from anyone or take any \nother steps in relation to any matter at the CEO to protect the Archbishop, nor did I understand \nor interpret any instruction I was ever given as having been given to me for that reason. \nSignature Witness 'if?_ ~;_L j____ \nName Allan David Dooley Name - .. ~.t1- ~L __ M A-r:rLl~ -}l~[JL __ _ \nDate 5 April 2016 Date 5 April2016 \nS1gnature Page 3 CTJH.500.74001.0003\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.500.74001.0001",
+        "CTJH.500.74001.0002",
+        "CTJH.500.74001.0003"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.500.74001.0001",
+        "CTJH.500.74001.0002",
+        "CTJH.500.74001.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "23 November 2015",
+        "27 November 2015",
+        "23 March 2016",
+        "5 April 2016"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Case Study 35 I Witness Statement of Allan David Dooley"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<8030AC1483F0414CB878133FF0547738><8030AC1483F0414CB878133FF0547738>",
+        "/ID [<8030AC1483F0414CB878133FF0547738> <8030AC1483F0414CB878133FF0547738>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Royal Commission into Institutional Responses to Child Sexual Abuse Case Study 35 I Witness Statement of All an David Dooley"
+    ]
+  },
+  "analysis_fingerprint": "3a88cb2e7e086c909394fcd0b44f0da8458d2cd866d68ca94074e2a02e6b56a5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1c\\1ce8f0f3cc21b969c012a4a53c5086772eb69d499f7cd06ea1c5bd19c0876c0e.v001.json"
+}

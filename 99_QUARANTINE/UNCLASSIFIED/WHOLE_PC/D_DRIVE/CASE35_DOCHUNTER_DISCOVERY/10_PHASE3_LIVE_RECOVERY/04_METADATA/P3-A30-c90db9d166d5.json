@@ -1,0 +1,36 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A30-c90db9d166d5",
+  "action_id": "P3-A30",
+  "identifier": "SLV IE5599881",
+  "title": "Phillip Island Newhaven St Pauls photograph viewer record IE5599881 ? State Library Victoria",
+  "repository": "State Library of Victoria",
+  "originating_url": "https://viewer.slv.vic.gov.au/?entity=IE5599881",
+  "final_url": "https://viewer.slv.vic.gov.au/?entity=IE5599881",
+  "http_status": 200,
+  "content_type": "text/html",
+  "response_bytes": 8648,
+  "response_sha256": "988e9417c761d81bba00909a9bc4816deef4a1ae7e705cdef8eb8f8ce616154f",
+  "source_kind": "recursive_viewer_reference",
+  "parent_candidate_id": "P3-A26-ce1d6564f8cb",
+  "accessed_at": "2026-12-02T13:23:10+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "viewer.slv.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Phillip Island Newhaven St Pauls photograph viewer record IE5599881 ? State Library Victoria The acquired SLV handle resolved to this official viewer entity for the Newhaven St Pauls chapel and buildings photograph collection. State Library of Victoria State Library of Victoria https://viewer.slv.vic.gov.au/?entity=IE5599881 https://viewer.slv.vic.gov.au/?entity=IE5599881 html"
+  }
+}

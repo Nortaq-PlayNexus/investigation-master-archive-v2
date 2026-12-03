@@ -1,0 +1,31 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "updated_at": "2026-12-02T13:40:44+00:00",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "checkpoint": 75,
+  "counts": {
+    "queued_total": 75,
+    "processed": 75,
+    "downloaded": 38,
+    "verified_files": 38,
+    "direct": 7,
+    "indirect": 35,
+    "contextual": 0,
+    "ambiguous": 7,
+    "weak": 0,
+    "irrelevant": 26,
+    "duplicates": 0,
+    "failed": 4,
+    "held": 33,
+    "metadata_only": 0
+  },
+  "current_candidate": "P3-A37-c965366ab008",
+  "last_event": "AUTHENTICATED_OFFICIAL",
+  "authorization_state": {
+    "phase1_resume_authorized": false,
+    "phase2_mass_acquisition_authorized": false,
+    "phase3_user_instruction_recovery": true,
+    "pilot_executed": false
+  },
+  "workspace": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY"
+}

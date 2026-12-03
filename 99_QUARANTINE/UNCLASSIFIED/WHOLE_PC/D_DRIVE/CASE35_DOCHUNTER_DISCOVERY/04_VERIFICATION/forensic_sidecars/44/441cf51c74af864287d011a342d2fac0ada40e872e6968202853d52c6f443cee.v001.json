@@ -1,0 +1,195 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154165.9304068,
+  "sha256": "441cf51c74af864287d011a342d2fac0ada40e872e6968202853d52c6f443cee",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0066.pdf",
+    "name": "CTJH.221.06060.0066.pdf",
+    "size": 110262,
+    "mtime": 1795423585.4370763,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0066.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0066.pdf",
+      "retrieved_at": "2026-12-01T19:42:45Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0066.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0066",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0066.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0066.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 110262,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "á\u000beä·óŽQaû|Ò‹”qP",
+      "æ¾™QÒ¿\u0013J¿×?¨łjÂ’"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004405+10'00'",
+      "/ModDate": "D:20151002123458+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_NumBegin": "0066",
+      "/csft_bates_NumEnd": "0068",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T14:44:05",
+      "xmp_modify_date": "2015-10-02T02:34:58",
+      "xmp_metadata_date": "2015-10-02T02:34:58",
+      "xmpmm_document_id": "uuid:758e50ac-034c-4638-9255-342b3fc3e817",
+      "xmpmm_instance_id": "uuid:4e1681d3-c10e-43b1-ba53-2c6bedd7cdb2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1378,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1270,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 817,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d16be8c68d581f93588ddd2073ddea88f64325070271eb99a6234b72dfb91fbf",
+    "text_chars": 3467,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\44\\441cf51c74af864287d011a342d2fac0ada40e872e6968202853d52c6f443cee.v001.txt",
+    "text": "MINUTES OF THE MEETING OF THE ARCHBISHOP'S ADVISORY \nBOARD HELD AT THE DIOCESAN CENTRE ON 21ST DECEMBER, \n1983, AT 2.00 P.M., AND 4TH JANUARY, 1984, AT 10.00 A.M. \nPRESENT: Most Reverend T.F. Little, D.D., K.B.E. \nMost Reverend E.G. Perkins, D.D., V.G., P.P. \nMost Reverend J.P. O'Connell, D.D., V.G., P.P. \nReverend Mgr. P.J. Connors, D.C.L., V.G. \nReverend Mgr. J. Murray, E.V., P.P. \nVery Reverend T. Brophy, E.V., P.P. \nReverend W.A. O'Driscoll, P.P. \nReverend N. Coghlan, P.P. \nReverend J. Mullally, P.P. \nReverend P. Dalton. \nReverend M. Casey. \nReverend A. Feeney. \nReverend J. Grech. \nAPOLOGY: An apology was received from Bishop J.A. Kelly \nfrom both meetings and Fr. A. Feeney for the meeting on \n21st December, 1983. \nMinutes of the meeting held on Wednesday, 14th December, \n1983, were read and confirmed. \n1. The Archbishop informed the Consultors that \nFather Leo Gilfedder had tendered his resignation from \nthe active ministry. \n2. The following appoirit'llen:ts were recommended to \nthe Archbishop at these meetings: \nClayton \nCraigieburn \nDoveton \nFlemington \nGlen Iris \nGrey thorn \nHeidelberg \nPASTORES EMERITI \nRev. J.J. Brennan \nRev. F. McLaughlin \nRev. J. O'Shea \nPASTORS \nRev. \n(New Parish) Rev. \nRev. \nRev. \nRev. \nRev. \nRev. \nJ. O'Callaghan \nA. Spierings \nP. Searson \nJ. Scannell \nMgr. F. Lyons \nP. Ryan \nJ. Atkins \nEDA.0020.0001.0203CTJH.221.06060.0066\n\n- 2 -\nPASTORS \nKensington \nKeysborough \nMoreland \nNorthcote \nOrmond \nParkville \nSpotswood \nSunbury \nYea \n(Contd.) \nRev. N. McKie \nRev. L. Saleeba \nRev. G. Fitzpatrick \nRev. G. Baron \nRev. L. Long \nRev. T. Laidler \nRev. R. Coghlan \nRev. A.Doolan \nRev. V.W. Burke \nADMINISTRATORS \nClayton South \nIvanhoe \nRev. ~1. Dixon \nRev. K. Dillon \nTEAM MINISTRY \nCarlton: Rev. G. Spillane \nRev. L. Tomlinson (Moderator) \nASSISTANT PRIESTS \nCathedral \nAirport West \nAlbion \nAltona \nAscot Vale \nBalwyn North \nBennettswood \nBentleigh East \nBoronia \nCamberwell \nCheltenham \nDandenong \nEssendon \nFawkner \nFerntree Gully \nFrankston \nGeelong (Hospital \nChaplain) \nGeelong East \nGladstone Park \nGlenroy \nGreensborough \nHeidelberg \nKeilor East \nMaidstone \nMoonee Ponds \nNewport \nRev. J. Riordan \nRev. G. Trythall \nRev. M. Bogusz \nRev. J. Ruys \nRev. V. !1aglica \nRev. B. ~]allis \nRev. S. Sas \nRev. R. Whitehouse \nRev. V. Rubeo \nRev. V. Peile \nRev. P. Waters \nRev. W. VanKooy \nRev. P. Finn \nRev. P. !1olenaar \nRev. M. Leach \nRev. D. Peile \nRev. L. Bhillips \nRev. P. O'Donnell \nRev. P. Ray \nRev. S. Rigo \nRev. A. McMahon \nRev. J. Salvano \nRev. J. r.1icallef \nRev. M. Caruana \nRev. T. Bergin \nRev. E. Bonello \nRev. S. Hoctor \nRev. C. Prowse \nRev. J. Briffa \nEDA.0020.0001.0204CTJH.221.06060.0067\n\n- 3 -\nASSISTANT PRIESTS (Contd. ) \nRev. A. Feeney \nTo be announced \nRev. M. Quigley \nNoble Park \nNorlane \nOakleigh \nReservoir North \nSt. Albans \nRev. Mgr. A. Rebeschini \nRev. P. Murphy \nSt. Albans South \nSunbury \nSunshine \nRev. M. Fleming \nRev. M. Moody \nRev. L. De ~1arzi \nExtended Sick Leave: Rev. J. Welch \nFull-time Study: Rev. P. Howard \nRev. T. Wade \nCorpus Christi College, \nClayton: Rev. P. Cross \nColumbanus Community, \nNorthern Ireland: Rev. M. Crawford \n(Seaford) \n(Flemington) \nFor presentation to competent authority, I.C.E. \nOakleigh Campus: Rev. P. Slattery (Oakleigh East) \nMental Health Division of \nHealth Department: Rev. B. King \nPART-TIME MINISTRIES \nDutch Community: Rev. P. Molenaar \nCo-ordinators of Rev. A. Feeney \nVocations Apostolate: Rev. C. Prowse\" \nEDA.0020.0001.0205CTJH.221.06060.0068\n",
+    "text_excerpt": "MINUTES OF THE MEETING OF THE ARCHBISHOP'S ADVISORY \nBOARD HELD AT THE DIOCESAN CENTRE ON 21ST DECEMBER, \n1983, AT 2.00 P.M., AND 4TH JANUARY, 1984, AT 10.00 A.M. \nPRESENT: Most Reverend T.F. Little, D.D., K.B.E. \nMost Reverend E.G. Perkins, D.D., V.G., P.P. \nMost Reverend J.P. O'Connell, D.D., V.G., P.P. \nReverend Mgr. P.J. Connors, D.C.L., V.G. \nReverend Mgr. J. Murray, E.V., P.P. \nVery Reverend T. Brophy, E.V., P.P. \nReverend W.A. O'Driscoll, P.P. \nReverend N. Coghlan, P.P. \nReverend J. Mullally, P.P. \nReverend P. Dalton. \nReverend M. Casey. \nReverend A. Feeney. \nReverend J. Grech. \nAPOLOGY: An apology was received from Bishop J.A. Kelly \nfrom both meetings and Fr. A. Feeney for the meeting on \n21st December, 1983. \nMinutes of the meeting held on Wednesday, 14th December, \n1983, were read and confirmed. \n1. The Archbishop informed the Consultors that \nFather Leo Gilfedder had tendered his resignation from \nthe active ministry. \n2. The following appoirit'llen:ts were recommended to \nthe Archbishop at these meetings: \nClayton \nCraigieburn \nDoveton \nFlemington \nGlen Iris \nGrey thorn \nHeidelberg \nPASTORES EMERITI \nRev. J.J. Brennan \nRev. F. McLaughlin \nRev. J. O'Shea \nPASTORS \nRev. \n(New Parish) Rev. \nRev. \nRev. \nRev. \nRev. \nRev. \nJ. O'Callaghan \nA. Spierings \nP. Searson \nJ. Scannell \nMgr. F. Lyons \nP. Ryan \nJ. Atkins \nEDA.0020.0001.0203CTJH.221.06060.0066\n\n- 2 -\nPASTORS \nKensington \nKeysborough \nMoreland \nNorthcote \nOrmond \nParkville \nSpotswood \nSunbury \nYea \n(Contd.) \nRev. N. McKie \nRev. L. Saleeba \nRev. G. Fitzpatrick \nRev. G. Baron \nRev. L. Long \nRev. T. Laidler \nRev. R. Coghlan \nRev. A.Doolan \nRev. V.W. Burke \nADMINISTRATORS \nClayton South \nIvanhoe \nRev. ~1. Dixon \nRev. K. Dillon \nTEAM MINISTRY \nCarlton: Rev. G. Spillane \nRev. L. Tomlinson (Moderator) \nASSISTANT PRIESTS \nCathedral \nAirport West \nAlbion \nAltona \nAscot Vale \nBalwyn North \nBennettswood \nBentleigh East \nBoronia \nCamberwell \nCheltenham \nDandenong \nEssendon \nFawkner \nFerntree Gully \nFrankston \nGeelong (Hospital \nChaplain) \nGeelong East \nGladstone Park \nGlenroy \nGreensborough \nHeidelberg \nKeilor East \nMaidstone \nMoonee Ponds \nNewport \nRev. J. Riordan \nRev. G. Trythall \nRev. M. Bogusz \nRev. J. Ruys \nRev. V. !1aglica \nRev. B. ~]allis \nRev. S. Sas \nRev. R. Whitehouse \nRev. V. Rubeo \nRev. V. Peile \nRev. P. Waters \nRev. W. VanKooy \nRev. P. Finn \nRev. P. !1olenaar \nRev. M. Leach \nRev. D. Peile \nRev. L. Bhillips \nRev. P. O'Donnell \nRev. P. Ray \nRev. S. Rigo \nRev. A. McMahon \nRev. J. Salvano \nRev. J. r.1icallef \nRev. M. Caruana \nRev. T. Bergin \nRev. E. Bonello \nRev. S. Hoctor \nRev. C. Prowse \nRev. J. Briffa \nEDA.0020.0001.0204CTJH.221.06060.0067\n\n- 3 -\nASSISTANT PRIESTS (Contd. ) \nRev. A. Feeney \nTo be announced \nRev. M. Quigley \nNoble Park \nNorlane \nOakleigh \nReservoir North \nSt. Albans \nRev. Mgr. A. Rebeschini \nRev. P. Murphy \nSt. Albans South \nSunbury \nSunshine \nRev. M. Fleming \nRev. M. Moody \nRev. L. De ~1arzi \nExtended Sick Leave: Rev. J. Welch \nFull-time Study: Rev. P. Howard \nRev. T. Wade \nCorpus Christi College, \nClayton: Rev. P. Cross \nColumbanus Community, \nNorthern Ireland: Rev. M. Crawford \n(Seaford) \n(Flemington) \nFor presentation to competent authority, I.C.E. \nOakleigh Campus: Rev. P. Slattery (Oakleigh East) \nMental Health Division of \nHealth Department: Rev. B. King \nPART-TIME MINISTRIES \nDutch Community: Rev. P. Molenaar \nCo-ordinators of Rev. A. Feeney \nVocations Apostolate: Rev. C. Prowse\" \nEDA.0020.0001.0205CTJH.221.06060.0068\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "Rev",
+        "Heidelberg",
+        "PASTORS",
+        "Sunbury"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<E10B65E4B7F3995161FB7CD2888E7150><E6BE9251D2BF134ABFD73FA89B6AC290>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "MINUTES OF THE MEETING OF THE ARCHBISHOP'S ADVISORY BOARD HELD AT THE DIOCESAN CENTRE ON 21ST DECEMBER"
+    ]
+  },
+  "analysis_fingerprint": "abaa0565b78252df1afa6fe0c945a5bb5f19502247fc1caf081594c683071db9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\44\\441cf51c74af864287d011a342d2fac0ada40e872e6968202853d52c6f443cee.v001.json"
+}

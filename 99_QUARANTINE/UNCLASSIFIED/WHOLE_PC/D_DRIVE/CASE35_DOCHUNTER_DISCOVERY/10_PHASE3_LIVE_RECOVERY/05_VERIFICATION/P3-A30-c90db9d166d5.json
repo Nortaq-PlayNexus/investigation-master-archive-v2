@@ -1,0 +1,42 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A30-c90db9d166d5",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "viewer.slv.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Phillip Island Newhaven St Pauls photograph viewer record IE5599881 ? State Library Victoria The acquired SLV handle resolved to this official viewer entity for the Newhaven St Pauls chapel and buildings photograph collection. State Library of Victoria State Library of Victoria https://viewer.slv.vic.gov.au/?entity=IE5599881 https://viewer.slv.vic.gov.au/?entity=IE5599881 html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://viewer.slv.vic.gov.au/?entity=IE5599881",
+  "final_url": "https://viewer.slv.vic.gov.au/?entity=IE5599881",
+  "http_status": 200,
+  "content_type": "text/html",
+  "response_sha256": "988e9417c761d81bba00909a9bc4816deef4a1ae7e705cdef8eb8f8ce616154f",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-988e9417c761d81b",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-988e9417c761d81b.html",
+  "sha256": "988e9417c761d81bba00909a9bc4816deef4a1ae7e705cdef8eb8f8ce616154f",
+  "bytes": 8648,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-988e9417c761d81b.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

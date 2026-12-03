@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146778.0587451,
+  "sha256": "09ae3b95c1a00771368ac6f96ee9c1775f45bcba3b59c0081f864aaf876a1185",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0224_R.pdf",
+    "name": "CTJH.221.06002.0224_R.pdf",
+    "size": 263418,
+    "mtime": 1795422163.6407309,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0224_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0224_R.pdf",
+      "retrieved_at": "2026-12-01T17:39:37Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0224_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06002.0224_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0224_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0224_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 263418,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ü+þ˛~…5D¼uü\u000f\u0007Øjô",
+      "W´=ÿYﬂÉBﬂ±YÄ´)º("
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151120151126+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120151126+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "20/11/2015",
+      "/iCourts.Stamper.Time": "3:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T04:11:26",
+      "xmp_modify_date": "2015-11-20T04:11:26",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T04:11:26",
+      "xmpmm_document_id": "uuid:281bd77c-8c15-4127-aab4-97bcf9386e6e",
+      "xmpmm_instance_id": "uuid:649c8400-ac22-4a62-924f-4eba262ca9b0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 545,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "054e718d5655ab660ec10c7af85dbbcac7751d0dfa1b4140154349a0ba4637c7",
+    "text_chars": 545,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\09\\09ae3b95c1a00771368ac6f96ee9c1775f45bcba3b59c0081f864aaf876a1185.v001.txt",
+    "text": "!JvJ 1 \"\"R I r\\ .. .c..-~-\n23rd March, 1993. \n3187 \nDear Dr. Tiernan, \nI write to acknowledge receipt of your \nprivate and con£idential letter, dated 20th March, 1993, \nreceived by certified mail today, regarding Father R. \nPickering. \nThank you for the care you have shown \nFather Pickering over the years, and I note your \nrecommendation that his resignation as Parish Priest of \nSt. James Parish, Gardenvale, be accepted. \nWith cordial greetings and best wishes, I \nremain, \nYours sincerely, \n( \nARCHBISHOP OF MELBOURNE \nCTJH.221.06002.0224_R",
+    "text_excerpt": "!JvJ 1 \"\"R I r\\ .. .c..-~-\n23rd March, 1993. \n3187 \nDear Dr. Tiernan, \nI write to acknowledge receipt of your \nprivate and con£idential letter, dated 20th March, 1993, \nreceived by certified mail today, regarding Father R. \nPickering. \nThank you for the care you have shown \nFather Pickering over the years, and I note your \nrecommendation that his resignation as Parish Priest of \nSt. James Parish, Gardenvale, be accepted. \nWith cordial greetings and best wishes, I \nremain, \nYours sincerely, \n( \nARCHBISHOP OF MELBOURNE \nCTJH.221.06002.0224_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06002.0224_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06002.0224_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "!JvJ 1 \"\"R I r\\ .. .c..-~- 23rd March, 1993"
+    ]
+  },
+  "analysis_fingerprint": "f49e37b8a1411a377028fee4e1e8d763b0e47e530bec15d38f28b4c74493ee6a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\09\\09ae3b95c1a00771368ac6f96ee9c1775f45bcba3b59c0081f864aaf876a1185.v001.json"
+}

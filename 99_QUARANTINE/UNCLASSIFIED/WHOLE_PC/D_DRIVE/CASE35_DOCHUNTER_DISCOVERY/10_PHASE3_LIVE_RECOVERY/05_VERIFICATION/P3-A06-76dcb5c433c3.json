@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-76dcb5c433c3",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Daily Mirror 1 April 1954 — Newhaven Private Hospital, Kew Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article278054756 https://nla.gov.au/nla.news-article278054756 html 1954-04-01"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://nla.gov.au/nla.news-article278054756",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/278054756",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "1fb4f7bc207f8b9e097385ddb09877ebe66553d514c9c88b2605e8ffe0443ab6",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-1fb4f7bc207f8b9e",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-1fb4f7bc207f8b9e.html",
+  "sha256": "1fb4f7bc207f8b9e097385ddb09877ebe66553d514c9c88b2605e8ffe0443ab6",
+  "bytes": 73053,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-1fb4f7bc207f8b9e.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: , believed to be suffering from a ner- vous breakdown or am nesia, is being sought by police in Sydney. He is George Samuel Crossley (34), Little Col lins St., City. Crossley left Newhaven private hospital, Kew, where he was a ' patient, on February 14 and has not been seen, gince. j . Article identifier http://nla.gov.au/nla.news-article278054756 Page identifier http://nla.gov.au/nla.news-page31079257 APA citation ARTIST (34) MISSING (1954, Ap"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

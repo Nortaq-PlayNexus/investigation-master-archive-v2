@@ -1,0 +1,205 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155865.655843,
+  "sha256": "40dc1f75890acb0d99eba0fd2b67a2e2c8b99da9d3de4ec4553a444ba1f4aa5f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0328.pdf",
+    "name": "CTJH.221.10008.0328.pdf",
+    "size": 70003,
+    "mtime": 1795423784.8336718,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0328.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0328.pdf",
+      "retrieved_at": "2026-12-01T20:11:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0328.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0328",
+      "CTJH.221.10008.0329",
+      "CTJH.221.10008.0330",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0328.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0328.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 70003,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "–eÓ¾Î\u0004YÑööË\u0002\u000b\u0013™˚",
+      "˜Q'(¦ÁëC½pÒN¡[ß5"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114127+11'00'",
+      "/ModDate": "D:20151119092031+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:41:27",
+      "xmp_modify_date": "2015-11-18T22:20:31",
+      "xmp_metadata_date": "2015-11-18T22:20:31",
+      "xmpmm_document_id": "uuid:023e60ae-f671-4218-beca-2015881193c1",
+      "xmpmm_instance_id": "uuid:86ade482-528c-41e7-868e-f2caa54fbecc",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1410,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 593.28,
+            "top": 847.44,
+            "width": 593.28,
+            "height": 847.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 593.28,
+            "top": 847.44,
+            "width": 593.28,
+            "height": 847.44
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1576,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 593.28,
+            "top": 848.88,
+            "width": 593.28,
+            "height": 848.88
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 593.28,
+            "top": 848.88,
+            "width": 593.28,
+            "height": 848.88
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 844,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.88,
+            "width": 592.56,
+            "height": 848.88
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.88,
+            "width": 592.56,
+            "height": 848.88
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0663b6e8b45a50a574caebbd10d74bd4a230346c926dac179b915f3f62573afc",
+    "text_chars": 3832,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\40dc1f75890acb0d99eba0fd2b67a2e2c8b99da9d3de4ec4553a444ba1f4aa5f.v001.txt",
+    "text": "CTJH.221.10008.0328\n; ,,..-\n' \nl \n1. \n2. \n3. \n4. \n5. \n5.1 \n5.2 \n6. \n7. \n8. \nMinutes of a Meeting of the Curia held in the Archbishop's Office \nJames Goold House, 228 Victoria Parade, East Melbourne, on \nWednesday, 21st February, 2001, at 2.00 p.m. \nOPENING PRAYER: Archbishop Pell. \nPRESENT: Archbishop G. Pell, Bishops H. Deakin, D. Hart, J. Grech. \nAPOLOGY: Bishop J. O'Connell (holidays). \nMINUTES OF PREVIOUS MEETING \nThe Minutes of the previous Meeting were accepted. \nMoved: Bishop Grech. Seconded: Bishop Hart. \nCARRIED \nMATTERS ARISING FROM THE MINUTES: \nFr. M. Cooney \nArchbishop Pell will speak with Father Cooney re Geelong meeting. \nFr. B. Robinson \nMr. O'Callaghan's reply re Father Robinson's offer re AIDS work is awaited. \nPARISH OF NOBLE PARK NORTH \nApplicants are being sought. \nMEETING OF DIOCESAN DIRECTORS OF CLERGY EDUCATION \nDocumentation from the meeting of Diocesan Directors of Continuing Clergy \nEducation was tabled. \nRECONCILIATION PROGRAMME \nBishop Grech tabled the list of Second Rite venues. \nArchbishop Pell will make his choices first, then Auxiliary Bishops will make \ntheir choices. \nArchbishop Pell has received the drafts of the two liturgies. \nFor the examination of conscience for the people more reference to the \nCommandments is needed. \n9. CHAPLAINCIES \n9.1 Father Leo Coshan will go into the hostel at Little Sisters. A letter of \nresignation as Chaplain is coming. \nCTJH.221.10008.0329\n( \nl \n9.2 Father Myles Lynch, O.S.M., will return to Melbourne in June and is offering to \nwork as a hospital chaplain, subject to his Superior's decision. \n10. SPECIAL ISSUES \nSpecial issues were discussed. \n11. GENERAL BUSINESS \nA number of matters were discussed. \nproposed legislation \nindividual priests \nChurch project at Hampton \na) \nb) \nc) \nd) Bishop Deakin mentioned that Father Priestley is making things difficult \nfor them to operate in Wattle Park- they wanted to have beginning at \nthe Easter Vigil at Wattle Park. \nBishop Deakin will speak with Father Priestley. \nThe Business Manager attended at 3.00 p.m. \n12. MATTERS BROUGHT FORWARD BY BUSINESS MANAGER \n12.1 Purchases and Sales were tabled. \n12.2 Payment has been made to Beaumaris/Biack Rock. \n12.3 Meredith: Inquiries are being made about a smaller number of housing units. \n12.4 . The Board of Catholic Broadcasting would like the Archbishop \nto visit a \nmeeting and share his views. \nThe Board should put out a bulletin to advise those who signed the petition on \nprogress. \n12.5 Cathedral Bells- a problem of headstocks being investigated. \n12.6 Catholic Homes for the Elderly- Recommended addition of Frank Shelton, \nbut at same time addition of females: Loretto Davey or Barbara Stolarek. \n12.7 R.C.T.C. will be registered Aged Care provider. \n12.8 Cathedral \nChoir Dinner- Mr. Exell will follow up with Dr. Cox and Jean \nCornish re a guest list. \nAgreement has been reached and documented with St. Kevin's about Choir \nfunding. \n12.9 Cluny Sisters - Sites being investigated. \n2 \nCTJH.221.10008.0330\n( \n12.10 Goold Museum is moving this week to 398 Albert Street, freeing up the \nBrunswick Street property for rental. \n12.11 Mr. Exell indicated the ongoing costs of retired priests; and of those who are \nconvicted and will need to be supported. \nThis question is to be looked at especially for those who have other sources \nof income. Need to ascertain whether any of them work or have other \nsources of income. \nMr. Exell is to convene a small committee with one for non-Catholics. \n12.12 Kairos: Janette Mentha may retire. The bulletin of news cuttings is taking a \nlong lime and is not cost effective (perhaps Lil Sinozic might be moved \nsideways). \n12.13 Estate of Sergio Castra: Proceedings may be issued. \nNEXT MEETING \nThe next meeting will be on Wednesday, 7'h March, at12.30 p.m. with lunch. \n2.25 p.m. finish. \n3 ",
+    "text_excerpt": "CTJH.221.10008.0328\n; ,,..-\n' \nl \n1. \n2. \n3. \n4. \n5. \n5.1 \n5.2 \n6. \n7. \n8. \nMinutes of a Meeting of the Curia held in the Archbishop's Office \nJames Goold House, 228 Victoria Parade, East Melbourne, on \nWednesday, 21st February, 2001, at 2.00 p.m. \nOPENING PRAYER: Archbishop Pell. \nPRESENT: Archbishop G. Pell, Bishops H. Deakin, D. Hart, J. Grech. \nAPOLOGY: Bishop J. O'Connell (holidays). \nMINUTES OF PREVIOUS MEETING \nThe Minutes of the previous Meeting were accepted. \nMoved: Bishop Grech. Seconded: Bishop Hart. \nCARRIED \nMATTERS ARISING FROM THE MINUTES: \nFr. M. Cooney \nArchbishop Pell will speak with Father Cooney re Geelong meeting. \nFr. B. Robinson \nMr. O'Callaghan's reply re Father Robinson's offer re AIDS work is awaited. \nPARISH OF NOBLE PARK NORTH \nApplicants are being sought. \nMEETING OF DIOCESAN DIRECTORS OF CLERGY EDUCATION \nDocumentation from the meeting of Diocesan Directors of Continuing Clergy \nEducation was tabled. \nRECONCILIATION PROGRAMME \nBishop Grech tabled the list of Second Rite venues. \nArchbishop Pell will make his choices first, then Auxiliary Bishops will make \ntheir choices. \nArchbishop Pell has received the drafts of the two liturgies. \nFor the examination of conscience for the people more reference to the \nCommandments is needed. \n9. CHAPLAINCIES \n9.1 Father Leo Coshan will go into the hostel at Little Sisters. A letter of \nresignation as Chaplain is coming. \nCTJH.221.10008.0329\n( \nl \n9.2 Father Myles Lynch, O.S.M., will return to Melbourne in June and is offering to \nwork as a hospital chaplain, subject to his Superior's decision. \n10. SPECIAL ISSUES \nSpecial issues were discussed. \n11. GENERAL BUSINESS \nA number of matters were discussed. \nproposed legislation \nindividual priests \nChurch project at Hampton \na) \nb) \nc) \nd) Bishop Deakin mentioned that Father Priestley is making things difficult \nfor them to operate in Wattle Park- they wanted to have beginning at \nthe Easter Vigil at Wattle Park. \nBishop Deakin will speak with Father Priestley. \nThe Business Manager attended at 3.00 p.m. \n12. MATTERS BROUGHT FORWARD BY BUSINESS MANAGER \n12.1 Purchases and Sales were tabled. \n12.2 Payment has been made to Beaumaris/Biack Rock. \n12.3 Meredith: Inquiries are being made about a smaller number of housing units. \n12.4 . The Board of Catholic Broadcasting would like the Archbishop \nto visit a \nmeeting and share his views. \nThe Board should put out a bulletin to advise those who signed the petition on \nprogress. \n12.5 Cathedral Bells- a problem of headstocks being investigated. \n12.6 Catholic Homes for the Elderly- Recommended addition of Frank Shelton, \nbut at same time addition of females: Loretto Davey or Barbara Stolarek. \n12.7 R.C.T.C. will be registered Aged Care provider. \n12.8 Cathedral \nChoir Dinner- Mr. Exell will follow up with Dr. Cox and Jean \nCornish re a guest list. \nAgreement has been reached and documented with St. Kevin's about Choir \nfunding. \n12.9 Cluny Sisters - Sites being investigated. \n2 \nCTJH.221.10008.0330\n( \n12.10 Goold Museum is moving this week to 398 Albert Street, freeing up the \nBrunswick Street property for rental. \n12.11 Mr. Exell indicated the ongoing costs of retired priests; and of those who are \nconvicted and will need to be supported. \nThis question is to be looked at especially for those who have other sources \nof income. Need to ascertain whether any of them work or have other \nsources of income. \nMr. Exell is to convene a small committee with one for non-Catholics. \n12.12 Kairos: Janette Mentha may retire. The bulletin of news cuttings is taking a \nlong lime and is not cost effective (perhaps Lil Sinozic might be moved \nsideways). \n12.13 Estate of Sergio Castra: Proceedings may be issued. \nNEXT MEETING \nThe next meeting will be on Wednesday, 7'h March, at12.30 p.m. with lunch. \n2.25 p.m. finish. \n3 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0328",
+        "CTJH.221.10008.0329",
+        "CTJH.221.10008.0330"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0328",
+        "CTJH.221.10008.0329",
+        "CTJH.221.10008.0330"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "Documentation",
+        "reference",
+        "documented"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<8565D3BECE0459D1F6F6CB020B13921E><1F512728A6C1EB43BD70D24EA15BDF35>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0328 ; ,,..-"
+    ]
+  },
+  "analysis_fingerprint": "411f4d10829053478691f9bf3497c99f6813b773d8fef30ec7f25987d69e3cc1",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\40dc1f75890acb0d99eba0fd2b67a2e2c8b99da9d3de4ec4553a444ba1f4aa5f.v001.json"
+}

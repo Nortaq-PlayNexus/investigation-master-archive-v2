@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143025.597915,
+  "sha256": "cb428541b10b2b6fa120d08c139959d547faea01b413de7b1aa3ce9fe6583ab8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0367_0.pdf",
+    "name": "CCI.0247.00002.0367_0.pdf",
+    "size": 37392,
+    "mtime": 1795421460.7110515,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0367_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0367_0.pdf",
+      "retrieved_at": "2026-12-01T16:37:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0367_0.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0134",
+      "CCI.0247.00002.0367_0"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 37392,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "/Łòù\u0001\u0010wÌ8ﬂ/Ï\u0015Ò\n…",
+      {
+        "hex": "16334939f93b594fbee22b50c8dcbfdb",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201318-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630173037+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:18",
+      "xmp_modify_date": "2015-06-30T07:30:37",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:30:37",
+      "xmpmm_document_id": "uuid:df7c92be-e89b-41e4-af38-33cd7992d86b",
+      "xmpmm_instance_id": "uuid:bc3016ed-66d2-4911-ac7f-cc6af11dcb6b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1422,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 619.2,
+            "top": 871.2,
+            "width": 619.2,
+            "height": 871.2
+          },
+          "crop_box": {
+            "left": 3.36,
+            "bottom": 2.39999,
+            "right": 615.84,
+            "top": 868.8,
+            "width": 612.48,
+            "height": 866.40001
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8c6791ba603abfa948ee309727a92bdb58735ac4b9e83ccf3f6a601861f4f144",
+    "text_chars": 1422,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cb\\cb428541b10b2b6fa120d08c139959d547faea01b413de7b1aa3ce9fe6583ab8.v001.txt",
+    "text": "• \nCCI.024 7.00002.0367 \nVIC.0026.0001.0134 \nRt. Rev. JOHN JUKES, OFM Conv.- Bishop of Strathearn and Auxiliary in Southwark \nTe~ephone: West Mailing (0732) 845486 The Hermitage \nFax: West Mailing (0732) 847888 More Park \nThe Most Reverend T. F. Little, \nP. 0. Box 146, \n383 Albert Street, \nEast Melbourne, \nVictoria 3002, \nAustralia. \nYour Grace, \nWest Mailing \nKent ME19 6HN \n27th October, 1993 \nFather Ronald Pickering has taken up residence in our parish \nof Cliftonville in Kent. He has shown the parish priest a.letter \nwhich you sent to him on the 26th March, 1993, agreeing to his \nretirement from his parish. He has told my parish priest in \nCliftonville that he would be very happy to give some assistance \nin the parish should he be called upon to do so, say Mass, etc., \nCould I ask you to certify that this priest is in good standing \nwith you and that you would have no objection to my granting \npermission for him to give some occasional assistance in the \nSouthwark Diocese. \nHe has made a favourable impression upon Father Michael ' \nBoland, our parish priest in Cliftonville, and the chance to call \nupon his services would be of help in this part of Kent which is \na pagan part of the diocese with a very low percentage of Catholics. \nMy priests there do find it difficult to get supplies and to get \naway on holidays. \nI am, devotedly yours in Christ, \nBishop John Jukes OFM Conv \nBishop of Strathearn ",
+    "text_excerpt": "• \nCCI.024 7.00002.0367 \nVIC.0026.0001.0134 \nRt. Rev. JOHN JUKES, OFM Conv.- Bishop of Strathearn and Auxiliary in Southwark \nTe~ephone: West Mailing (0732) 845486 The Hermitage \nFax: West Mailing (0732) 847888 More Park \nThe Most Reverend T. F. Little, \nP. 0. Box 146, \n383 Albert Street, \nEast Melbourne, \nVictoria 3002, \nAustralia. \nYour Grace, \nWest Mailing \nKent ME19 6HN \n27th October, 1993 \nFather Ronald Pickering has taken up residence in our parish \nof Cliftonville in Kent. He has shown the parish priest a.letter \nwhich you sent to him on the 26th March, 1993, agreeing to his \nretirement from his parish. He has told my parish priest in \nCliftonville that he would be very happy to give some assistance \nin the parish should he be called upon to do so, say Mass, etc., \nCould I ask you to certify that this priest is in good standing \nwith you and that you would have no objection to my granting \npermission for him to give some occasional assistance in the \nSouthwark Diocese. \nHe has made a favourable impression upon Father Michael ' \nBoland, our parish priest in Cliftonville, and the chance to call \nupon his services would be of help in this part of Kent which is \na pagan part of the diocese with a very low percentage of Catholics. \nMy priests there do find it difficult to get supplies and to get \naway on holidays. \nI am, devotedly yours in Christ, \nBishop John Jukes OFM Conv \nBishop of Strathearn "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0134"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0134"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<2F95F2F9011077CC38942FCF15D20A83><16334939F93B594FBEE22B50C8DCBFDB>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• CCI.024 7.00002.0367"
+    ]
+  },
+  "analysis_fingerprint": "ca64776dc910b58852772f7ad75fc912d210b1ef8160eb6d5e74654209c8d2e9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cb\\cb428541b10b2b6fa120d08c139959d547faea01b413de7b1aa3ce9fe6583ab8.v001.json"
+}

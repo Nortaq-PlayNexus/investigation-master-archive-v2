@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148852.7433746,
+  "sha256": "c0be922263057de34864b7e2277dad736b8946c2b773b59841d5981e30baa2d1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0216.pdf",
+    "name": "CTJH.221.06044.0216.pdf",
+    "size": 19551,
+    "mtime": 1795422597.4988143,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0216.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0216.pdf",
+      "retrieved_at": "2026-12-01T18:14:12Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0216.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0216",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0216.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0216.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 19551,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "f41dc23f4d2ce347a4299fa76f351751",
+        "truncated": false
+      },
+      "¼`ù®$w»C¬Ìq\u0004 ï±J"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155450+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155450+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:50",
+      "xmp_modify_date": "2015-11-10T04:54:50",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:50",
+      "xmpmm_document_id": "uuid:f76ae050-7eb4-471f-a386-fa5539ba5d58",
+      "xmpmm_instance_id": "uuid:57d51cfd-abe5-4463-b7da-b73b6f469f5d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 699,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 840.48,
+            "width": 590.88,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 840.48,
+            "width": 590.88,
+            "height": 840.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e690b614e5de6a1d7d0048df32681aff7bd746cb487f890bf7901ac2cbc8de6a",
+    "text_chars": 699,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c0\\c0be922263057de34864b7e2277dad736b8946c2b773b59841d5981e30baa2d1.v001.txt",
+    "text": "CTJH.221.06044.0216\nSenior Detective Peter Greaney \nGeelong C I B \n110 lVlercer Street \n22 September, 1995 \n• GEEWNG VIC 3220 \n• \nDear Detective Greaney, \nPlease find enclosed, as you requested of me on 19 July, 1995, \nevidence of Father N Fasciale's medical condition which you were to send \non to the Office of the D P P. \nI apologise for the delay but had to obtain written permission from \nFather Fasciale before such evidence could be obtained. Father Fasciale \nwrote from Italy on 6 September and gave his permission for such \ninformation to be passed on. I enclose the letter from lVlr Kennedy. \nWith best wishes, I remain, \nYours sincerely, \nRev. lVlons. G. A. Cudmore \nVicar General \nEncl. ",
+    "text_excerpt": "CTJH.221.06044.0216\nSenior Detective Peter Greaney \nGeelong C I B \n110 lVlercer Street \n22 September, 1995 \n• GEEWNG VIC 3220 \n• \nDear Detective Greaney, \nPlease find enclosed, as you requested of me on 19 July, 1995, \nevidence of Father N Fasciale's medical condition which you were to send \non to the Office of the D P P. \nI apologise for the delay but had to obtain written permission from \nFather Fasciale before such evidence could be obtained. Father Fasciale \nwrote from Italy on 6 September and gave his permission for such \ninformation to be passed on. I enclose the letter from lVlr Kennedy. \nWith best wishes, I remain, \nYours sincerely, \nRev. lVlons. G. A. Cudmore \nVicar General \nEncl. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0216"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0216"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<F41DC23F4D2CE347A4299FA76F351751><BC60F9AE2477BB43ACCC710420EFB14A>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06044.0216 Senior Detective Peter Greaney"
+    ]
+  },
+  "analysis_fingerprint": "6dbf34b0f6016504e527672c8e1d0ac13d8ea2a0ea1dd4c217ce62a063b4dc6c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c0\\c0be922263057de34864b7e2277dad736b8946c2b773b59841d5981e30baa2d1.v001.json"
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A34-7ff2296ff65e",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 78.0,
+    "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+    "anchors": [
+      "Newhaven",
+      "VPRS 24/71/827A",
+      "exact Case Study 35 archival identifier"
+    ],
+    "hosts": [
+      "prov.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": true,
+    "visible_text": "VPRS 24/71/827A ? PROV targeted catalogue search for reported Newhaven inquest item Official PROV metadata-only search route for the reported Newhaven inquest item; item relevance to the Newhaven/Storey-Story case remains unconfirmed. Public Record Office Victoria Public Record Office Victoria https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2024%2071%20827A https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2024%2071%20827A html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2024%2071%20827A",
+  "final_url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2024%2071%20827A",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "f110c818cd53313aade4190b000e853bedca5bc3fa31f9daaa6e1b5e82187c9e",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-f110c818cd53313a",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-f110c818cd53313a.html",
+  "sha256": "f110c818cd53313aade4190b000e853bedca5bc3fa31f9daaa6e1b5e82187c9e",
+  "bytes": 2424,
+  "page_count": null,
+  "extraction_path": "",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

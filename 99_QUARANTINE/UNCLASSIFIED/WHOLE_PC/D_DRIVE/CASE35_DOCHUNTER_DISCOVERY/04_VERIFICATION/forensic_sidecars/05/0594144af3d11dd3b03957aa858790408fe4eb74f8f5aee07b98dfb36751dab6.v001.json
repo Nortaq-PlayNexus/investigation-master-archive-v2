@@ -1,0 +1,203 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145238.1241956,
+  "sha256": "0594144af3d11dd3b03957aa858790408fe4eb74f8f5aee07b98dfb36751dab6",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0129_R.pdf",
+    "name": "COM.0172.0001.0129_R.pdf",
+    "size": 323584,
+    "mtime": 1795421772.334675,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0129_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0129_R.pdf",
+      "retrieved_at": "2026-12-01T17:13:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0129_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0129_R",
+      "COM.0172.0001.0130_R",
+      "COM.0172.0001.0131_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 323584,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\t’œí®—˛J·pkšX!Ùt",
+      "MÂÍ§ÿalE¡(ã$èjÅw"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:2232607d-aabb-49ec-90ed-ab00c424c985",
+      "xmpmm_instance_id": "uuid:7f4200fb-17ba-48b1-a025-1ce804c483c2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1108,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2019,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 151,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2d252494eb25226698f1fecb1ac2b27ae327bd7d38c193b318f0f425ede5c40a",
+    "text_chars": 3280,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\05\\0594144af3d11dd3b03957aa858790408fe4eb74f8f5aee07b98dfb36751dab6.v001.txt",
+    "text": "Commission into Sexual Abuse \nT.J. Mulvany & Co., \nSolicitors \n51 Queen Street \nMelbourne 3000 \nFax:96145898 \nDear Sir, \nRe: Farther Searson \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \n30 May 1997 \nTel: 9221 6190 \nFax: 9221 6191 \nI have been appointed to act as Counsel assisting the Independent \nCommissioner. \nI accordingly advise that at the hearing fixed for 4 June 1997, the following \ncomplaints will be enquired into and reported upon by the Commissioner, \nnamely: \n1. On a number of days in 1985 {the precise number of which cannot be \nidentified) when students in the fourth grade at The Holy Family \nSchool, Doveton were attending reconciliation, at the Holy Family \nChurch, Farther Searson in the room set aside for reconciliation \nindecently assaulted a fourth grade student {herein called \"Julie\"), \n(i) by requiring Julie to sit on his lap {which she did) whereby she \ncame in contact through clothing with his erect penis; \n(ii) by rubbing his hand up and down Julie's thigh; \n(iii) requiring Julie to kiss him and to tell him that she loved him. \nCOM.0172.0001.0129_R\n2 \n2. On a day in second term 1985, when students in the fourth grade at \nThe Holy Family School Doveton were attending reconciliation at The \nFamily Church Doveton in the room set aside at the Church for hearing \nreconciliation Father Searson indecently assaulted Julie by having her \nkiss him and by moving his hand across and in contact through \nclothing with her vagina. \n3. On a number of days (the precise number of which cannot be \nidentified) in 1985, when students in the fourth grade at The Holy \nFamily School, Doveton were attending reconciliation, at The Holy \nFamily Church, Father Searson indecently assaulted a Fourth Grade \nstudent (herein called \"IBTV I)\" in the room set aside for reconciliation, \n(a) by requiring IBTV Ito sit on his lap (which she did); and \n(b) by placing his right hand on her leg. \n4. That Father Searson on days during 1985, (the date or number of \nwhich cannot be identified) during lunch time or at recess walked \naround the school wearing a holster carrying a gun and thereby \nengaged in professional misconduct. \n5. That on a date in or about 1985 Father Searson engaged in \nprofessional misconduct in that he permitted two female fourth grade \nstudents to be with him in the foyer Holy Family Church Doveton and to \ndo hand stands with their skirts tucked into their pants. \nWith respect to complaints 4 and 5 above I advise that they have been \nincluded so as to allow persons who will be at the hearing in respect of \ncomplaints 1, 2 and 3 to give evidence and thus negate the necessity to bring \nthem back on a further occasion. The evidence in respect of paragraph 4 will \nbe given bylBTV I and the evidence in respect of paragraph 5 will be given by \nShirley Barrett. \nWith respect to the latter Shirley Barrett was a signatory to a letter dated 23 \nJune 1989 which was sent to the Catholic Education office and which was \nalso the subject of a deputation to Bishop Pell as he then was. A copy of this \nletter and enclosure is provided herewith. \nCOM.0172.0001.0130_R\n3 \nIt is proposed to adduce from Shirley Barrett evidence in relation to the \nd to under the headings \"Incidents and Grievances\". \nCOM.0172.0001.0131_R",
+    "text_excerpt": "Commission into Sexual Abuse \nT.J. Mulvany & Co., \nSolicitors \n51 Queen Street \nMelbourne 3000 \nFax:96145898 \nDear Sir, \nRe: Farther Searson \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \n30 May 1997 \nTel: 9221 6190 \nFax: 9221 6191 \nI have been appointed to act as Counsel assisting the Independent \nCommissioner. \nI accordingly advise that at the hearing fixed for 4 June 1997, the following \ncomplaints will be enquired into and reported upon by the Commissioner, \nnamely: \n1. On a number of days in 1985 {the precise number of which cannot be \nidentified) when students in the fourth grade at The Holy Family \nSchool, Doveton were attending reconciliation, at the Holy Family \nChurch, Farther Searson in the room set aside for reconciliation \nindecently assaulted a fourth grade student {herein called \"Julie\"), \n(i) by requiring Julie to sit on his lap {which she did) whereby she \ncame in contact through clothing with his erect penis; \n(ii) by rubbing his hand up and down Julie's thigh; \n(iii) requiring Julie to kiss him and to tell him that she loved him. \nCOM.0172.0001.0129_R\n2 \n2. On a day in second term 1985, when students in the fourth grade at \nThe Holy Family School Doveton were attending reconciliation at The \nFamily Church Doveton in the room set aside at the Church for hearing \nreconciliation Father Searson indecently assaulted Julie by having her \nkiss him and by moving his hand across and in contact through \nclothing with her vagina. \n3. On a number of days (the precise number of which cannot be \nidentified) in 1985, when students in the fourth grade at The Holy \nFamily School, Doveton were attending reconciliation, at The Holy \nFamily Church, Father Searson indecently assaulted a Fourth Grade \nstudent (herein called \"IBTV I)\" in the room set aside for reconciliation, \n(a) by requiring IBTV Ito sit on his lap (which she did); and \n(b) by placing his right hand on her leg. \n4. That Father Searson on days during 1985, (the date or number of \nwhich cannot be identified) during lunch time or at recess walked \naround the school wearing a holster carrying a gun and thereby \nengaged in professional misconduct. \n5. That on a date in or about 1985 Father Searson engaged in \nprofessional misconduct in that he permitted two female fourth grade \nstudents to be with him in the foyer Holy Family Church Doveton and to \ndo hand stands with their skirts tucked into their pants. \nWith respect to complaints 4 and 5 above I advise that they have been \nincluded so as to allow persons who will be at the hearing in respect of \ncomplaints 1, 2 and 3 to give evidence and thus negate the necessity to bring \nthem back on a further occasion. The evidence in respect of paragraph 4 will \nbe given bylBTV I and the evidence in respect of paragraph 5 will be given by \nShirley Barrett. \nWith respect to the latter Shirley Barrett was a signatory to a letter dated 23 \nJune 1989 which was sent to the Catholic Education office and which was \nalso the subject of a deputation to Bishop Pell as he then was. A copy of this \nletter and enclosure is provided herewith. \nCOM.0172.0001.0130_R\n3 \nIt is proposed to adduce from Shirley Barrett evidence in relation to the \nd to under the headings \"Incidents and Grievances\". \nCOM.0172.0001.0131_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0129_R",
+        "COM.0172.0001.0130_R",
+        "COM.0172.0001.0131_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "30 May 1997",
+        "4 June 1997",
+        "23 June 1989"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Melbourne 3000"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Commission into Sexual Abuse T.J. Mulvany & Co"
+    ]
+  },
+  "analysis_fingerprint": "c58a344b0f9fa65237bd198cf4fb0970cd77bb664ff7520f3371d7b104a561e6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\05\\0594144af3d11dd3b03957aa858790408fe4eb74f8f5aee07b98dfb36751dab6.v001.json"
+}

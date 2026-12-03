@@ -1,0 +1,35 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-b33591f828f1",
+  "action_id": "P3-A06",
+  "identifier": "NLA 205424607",
+  "title": "The Age 22 December 1952 — Newhaven Private Hospital advertisement",
+  "repository": "National Library of Australia / Trove",
+  "originating_url": "https://nla.gov.au/nla.news-article205424607",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/205424607",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_bytes": 303069,
+  "response_sha256": "685505a3f74258a3a4a6d69a0fa2138c18da83e5325e0e74871b169436cbf5e6",
+  "source_kind": "phase2_exact_source",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:46+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "The Age 22 December 1952 — Newhaven Private Hospital advertisement Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article205424607 https://nla.gov.au/nla.news-article205424607 html 1952-12-22"
+  }
+}

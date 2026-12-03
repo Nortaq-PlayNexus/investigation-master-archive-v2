@@ -1,0 +1,266 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153788.115343,
+  "sha256": "6eaa08d61ae4aa61d839b53765ebebc2fdbd317699e0e9d893b3da47a75a61ab",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.1137.pdf",
+    "name": "CTJH.221.06059.1137.pdf",
+    "size": 229979,
+    "mtime": 1795423569.863272,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.1137.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.1137.pdf",
+      "retrieved_at": "2026-12-01T19:36:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.1137.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.1137",
+      "CTJH.221.06059.1138",
+      "CTJH.221.06059.1139",
+      "CTJH.221.06059.1140",
+      "CTJH.221.06059.1141",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.1137.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.1137.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 229979,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "á:WrÓM^B¦ÐžèÌdª\t",
+      {
+        "hex": "f33b3c97977bf24b95a17fbccfdf37d2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150717004357+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151119091926+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "1137",
+      "/csft_bates_NumEnd": "1141",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-16T14:43:57",
+      "xmp_modify_date": "2015-11-18T22:19:26",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-11-18T22:19:26",
+      "xmpmm_document_id": "uuid:84059894-c33d-4ac7-8da7-95ade33c8fbc",
+      "xmpmm_instance_id": "uuid:019f2f5b-b5a1-4f3e-acc8-5c7255153e26",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1501,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1572,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1470,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1591,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1695,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8d330a32f35ebfb28787bfe0c69340f8ab0e6389cdc19fb9f93ec2027b200674",
+    "text_chars": 7833,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6e\\6eaa08d61ae4aa61d839b53765ebebc2fdbd317699e0e9d893b3da47a75a61ab.v001.txt",
+    "text": "CTJH.221.06059.1137\nMINUTES OF CURIA MEETING \nTHURSDAY, 11TH MAY 1995. \nSECTION A \nFather Mark Coleridge was invited to \nquestions relating to liaison with \nhospital amalgamation proposals. \nCuria to \nthe Press \ndiscuss \nabout \nOutlines for discussion \n* \n* \n* \n* \n* * \n* \n* \n* \n* \n* \n* * \n1. \nWhat is the relationship of Catholic hospital \nBoards to new regional Boards in their area and to \nthose Boards in other areas? \nAll employees must be employed in terms of \nCatholic hospitals' philosophy of care and \nmanagement. \nCatholic culture and ethos must be kept essential \nin negotiations. \nNegotiations cannot be reduced to a merely \neconomic or administrative level. \nThere is need for choice. \nCatholic hospitals stand for this availability of \nchoice in healthcare. \nIn negotiations between Government and the \nArchdiocese and between Government and religious, \nthings must not be made difficult for the \nreligious. \nArchbishop Little has a pastoral overview in this \nsituation. \nEmphasis must be on care of the poor and \nmarginalised. \nCollaboration is possible with Government over \nrestructuring as long as long as Catholic ethos \nand identity is secured. \nNo mention must be made of individual hospitals \nthat may compromise their negotiations. \nAt this point discussion is still under way. \nThe Catholic Archdiocese is committed with \nreligious orders to ensure Christ's compassion is \nextended through Catholic healthcare which is \ntotal human care. \nPROPERTY UPDATE As per status report. \nCTJH.221.06059.1138\n2 \n2. PARISH MATTERS \nWest Melbourne \nA letter from Father Michael Sierakowski \nwas discussed regarding the state of the \nChurch. The Church building needs \nattention. Engineers have made Church \nsafe inside. They are in the process of \nmaking outside secure. There is a need \nfor a big policy decision on this \nbuilding. Engineers report and quotes are \nbeing formulated. Discussion on \npossibility of using Church as a migrant \ncentre. This has not been taken up. \nLithuanian Chaplain \nReference was made to a letter from the \nLithuanian Chaplain who uses St. Mary's, \nWest Melbourne as a centre for Mass. His \nletter was in regard to cost of the \noffering for use of St. Mary's. He will \nbe asked to approach St. Michael's, North \nMelbourne for his Chaplaincy work. \nCraigieburn/Roxburgh Park \nNo money is available for Roxburgh Park \ndevelopment at the moment. Discussion on \nchange of policy regarding educational \ngrant to be used to pay off loan for land. \nMr. Exell to provide a position paper on \nthis. \n3. CATHOLIC HEALTH CARE \nThis was covered in initial discussion. \n4. CCC/CTC \nRegarding the future of seminary report. Bishop \nConnors to ensure Minutes of meeting are typed up \nand available on Monday. \n5. CROATIAN CATHOLIC COMMUNITY, SPRINGVALE \nMr. Exell reported that the two sides are still in \ndisagreement. Negotiations are continuing with \ntheir solicitors. To be advised. \n6. TEMPLESTOWE HOSTEL \nThe Archdiocese, Mr. Exell reported, \nlead if this project can get off \nNegotiations are still in progress. \nmust take a \nthe ground. \nCTJH.221.06059.1139\n3 \n7. RICE HOMES \nMr. Exell reported this project is in progress. \n8. BISHOPS' CONFERENCE - Sources of funding \n9. \nThis matter regards a charge being made on \ndevelopment funds. Mr. Exell to advise Archbishop \non a response to Father Michael McKenna's letter. \nAUSTRALIAN SECURITIES \nIt was noted that \nHowever, parish banks \nExell stated that a \nissue regarding the \nabout parish funds. \nCOMMISSION ARRANGEMENTS \nschool funds are secure. \nwill be under scrutiny. Mr. \nmatter of principle was at \nGovernment making decisions \n10. CAM CAR FLEET \nMr. Exell reported that the resubmission is ready. \nIt will be taken to Deanery meeting on 23rd May at \nSt. Mary's, Dandenong. \n11. DEMF AGENCY REVIEW \nMr. Exell reported that there is a document now on \nthe Archbishop's desk recommending a professional \nreview of the some DEMF agencies. For \nconsideration. \n12. COUNCIL FOR THE FAMILY - finance \nA discussion on the position of NETCO a network of \nfamily workers. Should this group work in with \nCatholic Social Services rather than Council for \nthe Family? \n13. ST. PATRICK'S ASSISTANCE FUND \nMr. Exell reported funds are now audited and the \nFund is looking to be wound up. How it will be \nrun in the future is to be decided. \n1 4. OFFICE FOR WORSHIP \nMr. Exell reported that AGAPE was not a financial \nsuccess. There was a brief discussion on why it \nwas felt that AGAPE was not supported. There is \nsome hope that new hymnal may recoup some funds. \nCTJH.221.06059.1140\n4 \n15. CATHEDRAL PLACE \nMr. Exell reported there have been interviews with \nbidders. This is still in the early stages of \ndecision making. Mr. Exell reported that he had \nseen Grocon' s plans. These early plans looked \ngood. The question was discussed on what would \nbe preferred to be built on the site. An \napartment block or hotel? All agreed an apartment \nblock would be more suitable. Mr. Exell detailed \ncar park planning around the Cathedral. \n16. HERITAGE ACT \nThis Bill will be ready in a month. Mr. Exell \nreported that there used to be no great problems. \nHowever, he wants to examine the Bill before it is \npassed. \n1 7 . MANNIX COLLEGE \nMr. Exell reported on discussions to Finance \nCouncil regarding its tax status. \n18. ST. MARY'S COLLEGE, PARKVILLE \nThere has been a change to the Incorporation of \nCollege Council. Mr. Exell to advise further on \nthis. Copy of document to be sent to him. \n19. KAIROS \nIt was reported that Mr. Frawley Acting Editor of \nKAIROS, is doing a good job. Jesuit Publications \nare to take over publishing of KAIROS, not the \nediting. It was reported that Mr. Frawley needs \nSecretarial assistance. \nSECTION B \n1. ASHBURTON AND FATHER J. BARRY, CM \nIt was thought that this should be referred to \nPAB. Monsignor Cudmore read from a letter \nreceived from Father Barry. \n2. DUTCH CHAPLAINCY \nDue to death of Father Hank Meijer, the need for a \nnew Chaplain has arisen. A Father Wim Valckx an \nSVD father says he might take the position on \npermanently. He has support from the Dutch \nChaplains' Assistance Committee. A letter was \nCTJH.221.06059.1141\n5 \nread from Father John Murphy touching on the \nissue. Funding of position was discussed. Part­\nfunding from Dutch Chaplaincy, part from Cambodian \nChaplaincy in which Father Vin also works. \nRelated to this was the request of Father Meijer's \nExecutors to bury his ashes in Crypt at Melbourne \nGeneral Cemetery. Discussion on this which \nreferred back to earlier decision at Curia of \nMarch 2nd, 1995. \n3. FATHER BARRY ROBINSON \nDiscussion on this was referred to PAB. \n4. OUR LADY OF TA PINU Mass 18th June, St. \nBernadette's, North Sunshine. \nMonsignor Cudmore has double booked himself. He \ncannot attend. \n5. MACLEOD PARISH \nMonsignor Cudmore led discussion on letter from \nParish Priest of MacLeod regarding a process of \nreconciliation and healing in the parish. \nMonsignor Cudmore said he would follow this up \nwith the Parish Priest. \n6.. SUNDAY MASS FOR LITHUANIANS- WEST MELBOURNE \nAlready discussed under No.2 Section A. \n7. APPLICATIONS TO SERVICE IN MINISTRY \nTwo letters received, one from Justin and Anne \nLee. One from Sister Moira Broderick. Sister \nMoira's request sent from overseas was considered \ntoo early for her return for a decision. The \nletter will be sent to CROPP and Pastoral \nLeadership Board for decisions. \n8. FIRST COMMUNIONS AT BORONIA \nThe Archbishop led discussion on correspondence \nreceived about celebration of First Communions in \nthe parish. \n9. EPISCOPAL ENGAGEMENTS \nLangwarrin - Sunday, 18th June 1995. Bishop Pell \nmay be able to fulfil this appointment. \nSalesian College, Sunbury - Sunday, 20th August, \n1995. Bishop Connors advised Rector to contact \nFather Doyle. \nNext Curia meeting, Thursday, 25th May 1995, at 2.00 -pm. ",
+    "text_excerpt": "CTJH.221.06059.1137\nMINUTES OF CURIA MEETING \nTHURSDAY, 11TH MAY 1995. \nSECTION A \nFather Mark Coleridge was invited to \nquestions relating to liaison with \nhospital amalgamation proposals. \nCuria to \nthe Press \ndiscuss \nabout \nOutlines for discussion \n* \n* \n* \n* \n* * \n* \n* \n* \n* \n* \n* * \n1. \nWhat is the relationship of Catholic hospital \nBoards to new regional Boards in their area and to \nthose Boards in other areas? \nAll employees must be employed in terms of \nCatholic hospitals' philosophy of care and \nmanagement. \nCatholic culture and ethos must be kept essential \nin negotiations. \nNegotiations cannot be reduced to a merely \neconomic or administrative level. \nThere is need for choice. \nCatholic hospitals stand for this availability of \nchoice in healthcare. \nIn negotiations between Government and the \nArchdiocese and between Government and religious, \nthings must not be made difficult for the \nreligious. \nArchbishop Little has a pastoral overview in this \nsituation. \nEmphasis must be on care of the poor and \nmarginalised. \nCollaboration is possible with Government over \nrestructuring as long as long as Catholic ethos \nand identity is secured. \nNo mention must be made of individual hospitals \nthat may compromise their negotiations. \nAt this point discussion is still under way. \nThe Catholic Archdiocese is committed with \nreligious orders to ensure Christ's compassion is \nextended through Catholic healthcare which is \ntotal human care. \nPROPERTY UPDATE As per status report. \nCTJH.221.06059.1138\n2 \n2. PARISH MATTERS \nWest Melbourne \nA letter from Father Michael Sierakowski \nwas discussed regarding the state of the \nChurch. The Church building needs \nattention. Engineers have made Church \nsafe inside. They are in the process of \nmaking outside secure. There is a need \nfor a big policy decision on this \nbuilding. Engineers report and quotes are \nbeing formulated. Discussion on \npossibility of using Church as a migrant \ncentre. This has not been taken up. \nLithuanian Chaplain \nReference was made to a letter from the \nLithuanian Chaplain who uses St. Mary's, \nWest Melbourne as a centre for Mass. His \nletter was in regard to cost of the \noffering for use of St. Mary's. He will \nbe asked to approach St. Michael's, North \nMelbourne for his Chaplaincy work. \nCraigieburn/Roxburgh Park \nNo money is available for Roxburgh Park \ndevelopment at the moment. Discussion on \nchange of policy regarding educational \ngrant to be used to pay off loan for land. \nMr. Exell to provide a position paper on \nthis. \n3. CATHOLIC HEALTH CARE \nThis was covered in initial discussion. \n4. CCC/CTC \nRegarding the future of seminary report. Bishop \nConnors to ensure Minutes of meeting are typed up \nand available on Monday. \n5. CROATIAN CATHOLIC COMMUNITY, SPRINGVALE \nMr. Exell reported that the two sides are still in \ndisagreement. Negotiations are continuing with \ntheir solicitors. To be advised. \n6. TEMPLESTOWE HOSTEL \nThe Archdiocese, Mr. Exell reported, \nlead if this project can get off \nNegotiations are still in progress. \nmust take a \nthe ground. \nCTJH.221.06059.1139\n3 \n7. RICE HOMES \nMr. Exell reported this project is in progress. \n8. BISHOPS' CONFERENCE - Sources of funding \n9. \nThis matter regards a charge being made on \ndevelopment funds. Mr. Exell to advise Archbishop \non a response to Father Michael McKenna's letter. \nAUSTRALIAN SECURITIES \nIt was noted that \nHowever, parish banks \nExell stated that a \nissue regarding the \nabout parish funds. \nCOMMISSION ARRANGEMENTS \nschool funds are secure. \nwill be under scrutiny. Mr. \nmatter of principle was at \nGovernment making decisions \n10. CAM CAR FLEET \nMr. Exell reported that the resubmission is ready. \nIt will be taken to Deanery meeting on 23rd May at \nSt. Mary's, Dandenong. \n11. DEMF AGENCY REVIEW \nMr. Exell reported that there is a document now on \nthe Archbishop's desk recommending a professional \nreview of the some DEMF agencies. For \nconsideration. \n12. COUNCIL FOR THE FAMILY - finance \nA discussion on the position of NETCO a network of \nfamily workers. Should this group work in with \nCatholic Social Services rather than Council for \nthe Family? \n13. ST. PATRICK'S ASSISTANCE FUND \nMr. Exell reported funds are now audited and the \nFund is looking to be wound up. How it will be \nrun in the future is to be decided. \n1 4. OFFICE FOR WORSHIP \nMr. Exell reported that AGAPE was not a financial \nsuccess. There was a brief discussion on why it \nwas felt that AGAPE was not supported. There is \nsome hope that new hymnal may recoup some funds. \nCTJH.221.06059.1140\n4 \n15. CATHEDRAL PLACE \nMr. Exell reported there have been interviews with \nbidders. This is still in the early stages of \ndecision making. Mr. Exell reported that he had \nseen Grocon' s plans. These early plans looked \ngood. The question was discussed on what would \nbe preferred to be built on the site. An \napartment block or hotel? All agreed an apartment \nblock would be more suitable. Mr. Exell detailed \ncar park planning around the Cathedral. \n16. HERITAGE ACT \nThis Bill will be ready in a month. Mr. Exell \nreported that there used to be no great problems. \nHowever, he wants to examine the Bill before it is \npassed. \n1 7 . MANNIX COLLEGE \nMr. Exell reported on discussions to Finance \nCouncil regarding its tax status. \n18. ST. MARY'S COLLEGE, PARKVILLE \nThere has been a change to the Incorporation of \nCollege Council. Mr. Exell to advise further on \nthis. Copy of document to be sent to him. \n19. KAIROS \nIt was reported that Mr. Frawley Acting Editor of \nKAIROS, is doing a good job. Jesuit Publications \nare to take over publishing of KAIROS, not the \nediting. It was reported that Mr. Frawley needs \nSecretarial assistance. \nSECTION B \n1. ASHBURTON AND FATHER J. BARRY, CM \nIt was thought that this should be referred to \nPAB. Monsignor Cudmore read from a letter \nreceived from Father Barry. \n2. DUTCH CHAPLAINCY \nDue to death of Father Hank Meijer, the need for a \nnew Chaplain has arisen. A Father Wim Valckx an \nSVD father says he might take the position on \npermanently. He has support from the Dutch \nChaplains' Assistance Committee. A letter was \nCTJH.221.06059.1141\n5 \nread from Father John Murphy touching on the \nissue. Funding of position was discussed. Part­\nfunding from Dutch Chaplaincy, part from Cambodian \nChaplaincy in which Father Vin also works. \nRelated to this was the request of Father Meijer's \nExecutors to bury his ashes in Crypt at Melbourne \nGeneral Cemetery. Discussion on this which \nreferred back to earlier decision at Curia of \nMarch 2nd, 1995. \n3. FATHER BARRY ROBINSON \nDiscussion on this was referred to PAB. \n4. OUR LADY OF TA PINU Mass 18th June, St. \nBernadette's, North Sunshine. \nMonsignor Cudmore has double booked himself. He \ncannot attend. \n5. MACLEOD PARISH \nMonsignor Cudmore led discussion on letter from \nParish Priest of MacLeod regarding a process of \nreconciliation and healing in the parish. \nMonsignor Cudmore said he would follow this up \nwith the Parish Priest. \n6.. SUNDAY MASS FOR LITHUANIANS- WEST MELBOURNE \nAlready discussed under No.2 Section A. \n7. APPLICATIONS TO SERVICE IN MINISTRY \nTwo letters received, one from Justin and Anne \nLee. One from Sister Moira Broderick. Sister \nMoira's request sent from overseas was considered \ntoo early for her return for a decision. The \nletter will be sent to CROPP and Pastoral \nLeadership Board for decisions. \n8. FIRST COMMUNIONS AT BORONIA \nThe Archbishop led discussion on correspondence \nreceived about celebration of First Communions in \nthe parish. \n9. EPISCOPAL ENGAGEMENTS \nLangwarrin - Sunday, 18th June 1995. Bishop Pell \nmay be able to fulfil this appointment. \nSalesian College, Sunbury - Sunday, 20th August, \n1995. Bishop Connors advised Rector to contact \nFather Doyle. \nNext Curia meeting, Thursday, 25th May 1995, at 2.00 -pm. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.1137",
+        "CTJH.221.06059.1138",
+        "CTJH.221.06059.1139",
+        "CTJH.221.06059.1140",
+        "CTJH.221.06059.1141"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.1137",
+        "CTJH.221.06059.1138",
+        "CTJH.221.06059.1139",
+        "CTJH.221.06059.1140",
+        "CTJH.221.06059.1141"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "Reference",
+        "document",
+        "referred"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "* *"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<E13A5772D34D5E42A6D09EE8CC64AA09><F33B3C97977BF24B95A17FBCCFDF37D2>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.1137 MINUTES OF CURIA MEETING"
+    ]
+  },
+  "analysis_fingerprint": "314e2e2b74c8cbbd7778f6a2f964171e8ccb55407518a0b783e0ee542f0ca7dc",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6e\\6eaa08d61ae4aa61d839b53765ebebc2fdbd317699e0e9d893b3da47a75a61ab.v001.json"
+}

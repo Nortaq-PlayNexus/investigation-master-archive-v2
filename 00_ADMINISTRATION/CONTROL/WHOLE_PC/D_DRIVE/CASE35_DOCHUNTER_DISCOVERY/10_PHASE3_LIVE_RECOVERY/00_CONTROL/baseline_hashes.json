@@ -1,0 +1,127 @@
+{
+  "captured_at": "2026-12-02T13:40:36+00:00",
+  "phase2_integrity_report_authorization": {
+    "deletion_authorized": false,
+    "mass_acquisition_authorized": false,
+    "pilot_executed": false,
+    "resume_authorized": false
+  },
+  "protected_inputs": [
+    {
+      "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv",
+      "exists": true,
+      "bytes": 198643,
+      "sha256": "da39b3d3333812cb150f2b8bca9de1354631d6434ea881df9e80bfe14d3ce4e0"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\11_MASTER_REGISTERS_AND_DATABASES\\MASTER_SOURCE_REGISTER.csv",
+      "exists": true,
+      "bytes": 2321416,
+      "sha256": "599cd16e177b6cf82802d6741d4c208e2bec0cfa3a1afe224f2163e5a2262f56"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\checkpoint.json",
+      "exists": true,
+      "bytes": 1708,
+      "sha256": "7b4c05db8b775e7cf3788f61de530e0a758d13bc312a1b5edc50247501ed3700"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\discovery.sqlite3",
+      "exists": true,
+      "bytes": 284471296,
+      "sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\relevance.sqlite3",
+      "exists": true,
+      "bytes": 2060718080,
+      "sha256": "af2ee37a22fababc10740b2518c8a933702b181f298c6c143be48972364c6e94"
+    },
+    {
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\discovery.py",
+      "exists": true,
+      "bytes": 166828,
+      "sha256": "da3fd0cb41c48e858a52e3b56fcc9d06abc40b62eac8bae581aaf2d40bc5c622"
+    },
+    {
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\relevance.py",
+      "exists": true,
+      "bytes": 80366,
+      "sha256": "055c3c9867aacdc5e86f523a1b3c74d9aac698736b27190dd3e18452e7f6f041"
+    },
+    {
+      "path": "C:\\Users\\PlayNexus\\govdoc-harvester\\tests\\test_relevance.py",
+      "exists": true,
+      "bytes": 9079,
+      "sha256": "45cb047d23c264fa87bd2b8e7ce66f164128f30c75e052bd10559cf9311fe359"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\consolidated_readiness_20261202.json",
+      "exists": true,
+      "bytes": 10945,
+      "sha256": "c716e0d5ccf6a7f3b7ea4167350e0d74326471a83f7de1ef573b99a89434f397"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\v7_control_register_20261202.json",
+      "exists": true,
+      "bytes": 46334,
+      "sha256": "05cc1ac2a24ad893c79d956b099e16b7ad77509b83abb4a77ad6d03623e08c1c"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\expanded_relevance_gate_interception_test_20261202.json",
+      "exists": true,
+      "bytes": 21911,
+      "sha256": "793de7459dffdca3d070354c3e6fe3426e49fff18ef3be450f1febebd5cbbd85"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\final_non_destructive_gate_validation_20261202.json",
+      "exists": true,
+      "bytes": 1727051,
+      "sha256": "46c967549cd8d9f8dfa7b43d0a4ec816c03c5054a3440b58524b0b7e640b6d2f"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\sidecar_quarantine_disposition_20261202.json",
+      "exists": true,
+      "bytes": 126365,
+      "sha256": "8d1cec0e98833a4fe35d48e8a3e58f59b534fca560c65a701a9cad998b2bfb64"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\00_CONTROL\\phase2_scope_and_protected_inputs_20261202.json",
+      "exists": true,
+      "bytes": 4884,
+      "sha256": "1d7f0bcab84c5ad0ac8d1e1fbb5127e84bc47ed184ec67c4d2b63bb0fc6ac4c1"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\00_CONTROL\\phase2_provenance_register_20261202.csv",
+      "exists": true,
+      "bytes": 7915,
+      "sha256": "e93218eddd7ae9341a0a3a540aa4fb8cec8cb766145cbaa327489595f28b12ad"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\01_REGISTRIES\\phase2_target_registry_20261202.csv",
+      "exists": true,
+      "bytes": 36409,
+      "sha256": "8cdf3e04fb152d7ed78e67d6fd0e883b11fc52ad0dc46233d041a424472f935d"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\02_CONTROLS\\phase2_mocked_v7_validation_20261202.json",
+      "exists": true,
+      "bytes": 6888,
+      "sha256": "1525788e7721a595c010591e930873dc974535451a90053b51b6e26f9e4b8603"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\04_INTEGRITY\\phase2_integrity_report_20261202.json",
+      "exists": true,
+      "bytes": 6851,
+      "sha256": "6eba24ce4da93cc3269a12008dfaa8471a3ce984b32bb33c6c5eb4a410ebc8a5"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\04_INTEGRITY\\phase2_provenance_hash_manifest_20261202.csv",
+      "exists": true,
+      "bytes": 2254,
+      "sha256": "33493ec96c068e656178042b2b4bc099871ab6e5fa0cedc507a953b080f93acd"
+    }
+  ],
+  "phase2_root": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY",
+  "phase3_root": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY"
+}

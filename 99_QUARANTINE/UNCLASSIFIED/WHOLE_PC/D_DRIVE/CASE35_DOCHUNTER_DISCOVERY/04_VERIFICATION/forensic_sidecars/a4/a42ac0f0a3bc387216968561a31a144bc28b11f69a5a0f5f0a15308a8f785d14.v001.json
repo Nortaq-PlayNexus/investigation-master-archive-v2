@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142732.6564226,
+  "sha256": "a42ac0f0a3bc387216968561a31a144bc28b11f69a5a0f5f0a15308a8f785d14",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0090.pdf",
+    "name": "CCI.0247.00002.0090.pdf",
+    "size": 45554,
+    "mtime": 1795421423.8688831,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0090.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0090.pdf",
+      "retrieved_at": "2026-12-01T16:32:12Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0090.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0089",
+      "CCI.0247.00002.0090"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 45554,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "*\b\u0007šłíîJ−`ó9ı˝\râ",
+      "Õêä„)~CH¿BÎtþ˙Åã"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201307-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172113+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:07",
+      "xmp_modify_date": "2015-06-30T07:21:13",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:21:13",
+      "xmpmm_document_id": "uuid:0eee0b61-7bd8-4bf0-86de-de5ec79d3b02",
+      "xmpmm_instance_id": "uuid:c865d1d4-b542-4025-b1b6-6bd7bf8e2c04",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1716,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 615.84,
+            "top": 868.8,
+            "width": 615.84,
+            "height": 868.8
+          },
+          "crop_box": {
+            "left": 1.67999,
+            "bottom": 1.2,
+            "right": 614.16,
+            "top": 867.6,
+            "width": 612.48001,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d52e6f455cb31005d20e408e606b717ad1941c8738f3d6ef7413318cae2084c1",
+    "text_chars": 1716,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a4\\a42ac0f0a3bc387216968561a31a144bc28b11f69a5a0f5f0a15308a8f785d14.v001.txt",
+    "text": ") \ne \n>e \nCCI.024 7.00002.0090 \nVIC.0026.0002.0089 \nTELEPHONE: (03) 667 0377 \nFACSIMILE: Office (Preferred) \nDATE: \nHome · \n.J.o.tf . ..z1()y,--J~. r ??.3. . r -13~ u {-( .. .r.-r.: • .--Il' •. -~ •.•.•. ~ m....L.~ TO: \nFROM:· \n....................................... \n. . . _tf.:._~~- '?.C:~.(J .!C\\..£a{.;. ....... . \nMESSAGE: \nDear Brian, \n(03) \n(03) \n667 0313 \n862 3598 \nFr. Bob Nink rang to discuss with me his authority as \n\"dean\" to oversee the packaging of materials to be sent to Father \nPickering in England. Already some boxes have been filled. He has \nsome feeling that parochial property could have been packed. He \nwould be prepared to provide in writing some authorisation. \nI therefore decided to appoint Father James Briglia as \nAdministrator of the parish from Monday, 31st May, 1993. He is happy \nto take up the appointment. Ron Pickering left signed cheques prior \nto his departure; I believe that it is important to have his \nsignature cancelled as soon as possible. Father Jim Briglia' s \nsignature could be authorised and he can attend to urgent business \nmatters prior to his taking up residence. I would be grateful if Mr. \nE. Exell could attend to that matter. \nFather Jim Briglia will visit tomorrow, Monday, the people \nwho are attending to parochial business and to the house. He will \nthen ascertain if it is necessary to put into operation the offer of \nFather Nink. \nI would be grateful if you would attend to putting the \nvarious issues relating to this change of scenario into effect. Very \nmany thanks. I wi 11 be home through the afternoon. Warm gar also \nto Audrey. \nNUMBER OF PAGES ( INCLUDING THIS ONE )f.\"-) 0 ..... \nPLEASE NOTIFY US IMMEDIATELY IF ALL PAGES ARE NOT RECEIVED ",
+    "text_excerpt": ") \ne \n>e \nCCI.024 7.00002.0090 \nVIC.0026.0002.0089 \nTELEPHONE: (03) 667 0377 \nFACSIMILE: Office (Preferred) \nDATE: \nHome · \n.J.o.tf . ..z1()y,--J~. r ??.3. . r -13~ u {-( .. .r.-r.: • .--Il' •. -~ •.•.•. ~ m....L.~ TO: \nFROM:· \n....................................... \n. . . _tf.:._~~- '?.C:~.(J .!C\\..£a{.;. ....... . \nMESSAGE: \nDear Brian, \n(03) \n(03) \n667 0313 \n862 3598 \nFr. Bob Nink rang to discuss with me his authority as \n\"dean\" to oversee the packaging of materials to be sent to Father \nPickering in England. Already some boxes have been filled. He has \nsome feeling that parochial property could have been packed. He \nwould be prepared to provide in writing some authorisation. \nI therefore decided to appoint Father James Briglia as \nAdministrator of the parish from Monday, 31st May, 1993. He is happy \nto take up the appointment. Ron Pickering left signed cheques prior \nto his departure; I believe that it is important to have his \nsignature cancelled as soon as possible. Father Jim Briglia' s \nsignature could be authorised and he can attend to urgent business \nmatters prior to his taking up residence. I would be grateful if Mr. \nE. Exell could attend to that matter. \nFather Jim Briglia will visit tomorrow, Monday, the people \nwho are attending to parochial business and to the house. He will \nthen ascertain if it is necessary to put into operation the offer of \nFather Nink. \nI would be grateful if you would attend to putting the \nvarious issues relating to this change of scenario into effect. Very \nmany thanks. I wi 11 be home through the afternoon. Warm gar also \nto Audrey. \nNUMBER OF PAGES ( INCLUDING THIS ONE )f.\"-) 0 ..... \nPLEASE NOTIFY US IMMEDIATELY IF ALL PAGES ARE NOT RECEIVED "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0089"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0089"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "(03)"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<2A08079D9BEDEE4A8A60F3399A1C0DE2><D5EAE48C297E4348BF42CE74FE1BC5E3>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") e"
+    ]
+  },
+  "analysis_fingerprint": "d8c959dc6a4ed2286b9e8bd3f0b2a80eb628ffec0f5c57a92b02f6dc4a72cf9a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a4\\a42ac0f0a3bc387216968561a31a144bc28b11f69a5a0f5f0a15308a8f785d14.v001.json"
+}

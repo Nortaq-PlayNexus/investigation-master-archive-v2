@@ -1,0 +1,321 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149428.0571673,
+  "sha256": "4393ce4d54edd59a78a551138ef3dc5fc04d3550acaf10deec6e0f0708ac126a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0050.pdf",
+    "name": "CTJH.221.06046.0050.pdf",
+    "size": 400739,
+    "mtime": 1795422759.5131845,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0050.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0050.pdf",
+      "retrieved_at": "2026-12-01T18:23:47Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0050.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06046.0050",
+      "CTJH.221.06046.0051",
+      "CTJH.221.06046.0052",
+      "CTJH.221.06046.0053",
+      "CTJH.221.06046.0054",
+      "CTJH.221.06046.0055",
+      "CTJH.221.06046.0056",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0050.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0050.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 400739,
+    "encrypted": false,
+    "page_count": 7,
+    "pages_examined": 7,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Û¹Ú\u0015Þ\u000bAÕ´óúŁŁþÏ\f",
+      "‰ùçè‰ﬁ‡@’Av:8,-R"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230506+11'00'",
+      "/ModDate": "D:20150728105631+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0050",
+      "/csft_bates_NumEnd": "0056"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:05:06",
+      "xmp_modify_date": "2015-07-28T00:56:31",
+      "xmp_metadata_date": "2015-07-28T00:56:31",
+      "xmpmm_document_id": "uuid:2377dbc3-7d25-4a6f-a0e2-f3e7e9b73c22",
+      "xmpmm_instance_id": "uuid:3975344f-1106-4020-bb5a-f534a2ad43c2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 7,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1474,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 840.96,
+            "width": 589.92,
+            "height": 840.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 840.96,
+            "width": 589.92,
+            "height": 840.96
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2384,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 840.48,
+            "width": 589.44,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 840.48,
+            "width": 589.44,
+            "height": 840.48
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 3043,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 841.44,
+            "width": 588.96,
+            "height": 841.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 841.44,
+            "width": 588.96,
+            "height": 841.44
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2112,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.48,
+            "top": 840.96,
+            "width": 588.48,
+            "height": 840.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.48,
+            "top": 840.96,
+            "width": 588.48,
+            "height": 840.96
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2661,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 586.08,
+            "top": 839.52,
+            "width": 586.08,
+            "height": 839.52
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 586.08,
+            "top": 839.52,
+            "width": 586.08,
+            "height": 839.52
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 2972,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 587.04,
+            "top": 840.48,
+            "width": 587.04,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 587.04,
+            "top": 840.48,
+            "width": 587.04,
+            "height": 840.48
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2111,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 840.0,
+            "width": 589.44,
+            "height": 840.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 840.0,
+            "width": 589.44,
+            "height": 840.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "25d7428127965a872f80dcfa7b8485a48fa1c8f66e94ba0e2c599ef09bb8038b",
+    "text_chars": 16763,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\43\\4393ce4d54edd59a78a551138ef3dc5fc04d3550acaf10deec6e0f0708ac126a.v001.txt",
+    "text": "• \nENCOMPASS \n. GA~~o~ 0 AUSTRALASIA' . \nEncompass Melbourne \nLocated at I 6 Gertrude Street Fitzroy Vic 3065 \nPostal Address: P.o. Box 276 Fitzroy Vic 3065 \nPh: +61 3 9486 0222 Fax: +61 3 9486 0200 \nPRIVATE AND CONFIDENTIAL \nThe Most. Rev. Archbishop George Pell \nJames Goold House \n228 Victoria Parade \nEAST MELBOURNE Vic 3002 \nJuly 13, 1998 \nRe: \nDate of Birth: \nReason for Referral \nASSESSMENT REPORT \nFr Desmond Gannon \n27/811929 \nFr Gannon was referred for assessment by Archbishop Pell because of his sexual \nabuse of minors. After admitting a number of sexual offences between about 1957 and \n1979, Fr Gannon was trialed and sentenced to a year's imprisonment which he served \nbeginning in 1995. After his release further charges for sexual offences were made \nwhich Fr Gannon admitted to. He was sentenced to another year's prison which was \nsuspended for two years. Fr Gannon was asked to stand aside from his parish in 1994 \nand has since then experienced major dislocations in his life . \nDates of Assessment \nSources of Information \n1. The historical and contemporary information about the client was supplied by the \nclient in the first instance. \n2. Correspondence between the law firm, Cannon and Augustinus, and Professor R. \nBall in 1994 and 1995. \n3. Assessment report by Professor R. Ball 1994. \nNational Secretariat Ph: +61 2 971 6 5602 Encompass Sydney Ph: +61 ~ 9716 5602 \nAC.N. 079 854 747 \nTHE UNIVERSITY OF \nNEW SOUTH WALES \nI \nCTJH.221.06046.0050\n\n• \nClient's Approach \nFr Gannon's co-operation during the period of assessment was open, frank and \nforthcoming. This co-operative performance may be viewed as a positive indication of \nhis involvement with the evaluation. \nProcess of Assessment \nThis included the following elements: \n1. A series of clinical interviews to determine the client's psychological state and the \npresence of any psychiatric disorder including a review of psycho-social and \ndevelopmental history to discover factors which may influence personality and \nbehaviour. \n2. Psychological testing to assess personality, including characteristic ways of \nviewing the self and the world. Instruments of measurement included the MMPI-\n2, the Rorschach, and a number of other psychological tests and questionnaires. \n3. Medical assessment. \nPresenting Problem as Seen by Client \nFr Gannon mentioned that he was following the advice of his Archbishop who was \nconcerned to help him undergo some form of counselling and rehabilitation to \nminimize the risks of future falls and to bring healing to himself. Fr Gannon \nacknowledged that he has had a serious sexual offending problem, but he did not think \nthat he needed long-term treatment. He believed that he did not need anybody to help \nhim control his sexual behaviour. \nBackground \nThe information presented is considered to be relevant for the purpose of making an \ninformed clinical assessment. \nFr Gannon is the youngest of four children. The eldest was his sister who died in 1981 \nof a stroke at 65 years old. Next eldest is his brother who is now 81 years old and \nwidowed. Next eldest was his sister who died in 1991 of cancer at 70 years old. There \nwas an eight year gap between himself and his younger sister. Fr Gannon recalled that \nbecause his siblings were so much older than himself he was left rather more attached \nto his mother than to the others in the family. He described his father as a fairly \nreserved man who was a good organizer and good provider for the family who was \ndetermined to help his children avoid suffering the difficulties in life that he had \nexperienced in the depression. He worked his main job on the trams as a grip-man but \nalso worked part-time elsewhere. He provided Fr Gannon with the best education he \ncould afford at the time, and being the youngest, Fr Gannon thought that he received \n2 \nCTJH.221.06046.0051\n\n• \nthe best. His father was able to cope well with situations as they arose. At first Pr \nGannon thought his father was surprised and perhaps disappointed that he (Pr \nGannon) had decided to become a priest, but upon ordination this feeling had changed \nto 'unbounded joy.' He believes he inherited his father's confidence, ingenuity and \nreadiness to tackle new fields. Although Pr Gannon thought that he wasn't perhaps as \nclose to his father as his siblings were, he felt his father was generous to him and he \ngenerally regarded him with awe. His father died in 1963 at 74 years old of a \nstrokelheart attack having suffered a sad deterioration with Alzheimer's. Pr Gannon \ndescribed his mother as a very gentle person who had many illnesses when he was \nyoung. But, she was 'always there for him' as a child and youth, and he felt she was \nproud of him. She taught him to be self-reliant in cooking and in looking after his \nliving needs. Fr Gannon felt he could be himself with his mother and he described \nhow he had been able to sob in her arms at a time of his deepest grief over the death of \nan esteemed mentor priest. He said he was like his mother in gentleness and \nhospitality. Fr Gannon recalls discipline in the family as fairly gentle for him. His \nmother's obvious distress about any of his misbehaviour was sufficient for him to \ncomply. \nFr Gannon's education at school appears to have been normal and enjoyable despite a \nparticularly hard teacher in Primary School. \nFr Gannon was ordained in 1956 after spending a few years studying accountancy and \nworking in banking. He was an assistant priest at first until 1971 when he was \nappointed parish priest. He held many other responsible positions as a priest including \nschool chaplaincy, hospital chaplaincy, chaplain to scouts and a variety of committee \npositions at Diocesan level. \nSexual History \nPr Gannon recalled early sexual experience in sexual play with peer boys and girls at \nabout 7 or 8 years old. During puberty at about 13 years old he recalled being attached \nto one male peer with whom there was mutual penetrative sexual activity on about 6 \nto 8 occasions. At about 15 years old he attended school socials and had a girlfriend \nbut there were no sexual relationships though he did think that he was in love at the \ntime. Sexual matters were never discussed in his family and his knowledge was \nderived from his peers. He recalls a single talk given to a group by a rector when he \nwas about 14 years old at secondary school. \nFr Gannon said his sexual offences ranged over the years from about 1957 to 1979, \nthough this last date may stretch to 1981. He said there were about 15 boys with \nwhom he variously formed sexual relationships. He estimated that there were between \n51 and 100 boys between 13 to 15 years old that he had touched in a sexual way. The \noffences included masturbation of boys, sexual fondling and sexual body contact \nwhich simulated sexual intercourse. He was able to identify that his victims were \n3 \nCTJH.221.06046.0052\n\n• \noften youth with family problems of one sort or another such as an ill mother or some \nemotional vulnerability or disturbance. A number of the relationships were quite long­\ntenn, lasting for between one and about three years with regular weekly or monthly \nsexual activity. Although there was some attempted penetration, Fr Gannon says this \nalways failed and that penetration did not occur amongst his offences. He said that \nearly in his priestly ministry he became interested in the problems of pubescent boys \nwith regard to masturbation. He was concerned to understand adolescent development \nand the onset of the anxiety associated with their sexuality. Unfortunately, he said, it \nled to closer sexual relations. \nResults of the Assessment \nPsychological Assessment \nOverall View \nFr Gannon shows very significant levels of depression with suicidal ideation. His \nlevels of anxiety and sense of being persecuted are also at high levels. These \nemotional disturbances have seriously disrupted his capacity to adjust to the demands \nof his current life. His personality is currently dominated by depressive, dependent, \navoidant and self-defeating personality traits. \nFr Gannon's self-awareness and understanding of the nature and origin of his sexual \nbehaviours and of the effects these may have is severely deficient. \nIn other respects, Fr Gannon is suffering from a number of medical ailments which \nsignificantly compound his state of psychological maladjustment. \nPersonality \nSense of self \nFr Gannon's past high levels of self-esteem and self-confidence have suffered since \nhis prison experience to the point where he feels isolated, alienated, rejected, without \nlove and attention. His deflated self-esteem and sense of humiliation threaten his \ncapacity for autonomy and independence as a person. \nBeneath the current despair however, is the sense of a man with a grandiose \nconception of his capabilities. \nFr Gannon feels misunderstood, unappreciated and demeaned. He anticipates ridicule, \nand defends himself against this by denigration and scornful dismissal. \n4 \nCTJH.221.06046.0053\n\n• \nInterpersonal Relations \nFr Gannon struggles between his feelings of dependence upon others, and his feelings \nof guilt and self-condemnation. He wants his dependent needs attended to, but has \nlearnt to anticipate pain and disillusionment. Because of this he is reluctant to 'make a \nfuss' and hesitant to seek assistance in overcoming his feelings of inadequacy and \nsadness. \nIn his depressed state, depreciation of Fr Gannon by others leads him to pessimism, \ndeep brooding, self-pity and a retreat into his fantasy world which obscures the real \nworld. \nFr Gannon is harboring deep and enduring resentments against many of the forces in \nhis world that have had a role in his current predicament. He blames others for \nproblems he has helped to create. He rationalizes his difficulties and denies some \nresponsibility for his actions. In these states of mind he is hostile and irritable. It is the \nanger and resentment towards various others that disturb his personality and then \njeopardize the very contact with caring people that he yearns for. This is a self­\ndefeating cycle he has entered from time to time. \nFr Gannon has shown a manipulative side to his interpersonal relations where he \nwould use, on the one hand, his esteemed status and 'duty of care' to satisfy his sexual \nproclivities, and on the other hand, use his sullenness, resentment or passive­\naggressive stance to have his way. \nThere are strong finding of low impulse control in Fr Gannon's interpersonal relations \nboth in his personal relationships where his frustration can lead to rage, and in his \nsexual states of mind where his sexual impulses were satisfied through deviant \nbehaviours. \nManagement of Anxiety \nFr Gannon's current state sees him vulnerable to impUlsiveness and disorganization. \nGiven the high levels of anxiety he experiences his responses tend, on the one hand, to \nbe self-recriminative, and on the other hand, resentful, blaming and denigrating of \nthose others he sees to have contributed to his trauma. In neither of these cases is his \nstate of anxiety adequately managed. \nIssues Relating to the Reason for Assessment \nFr Gannon has come some way along the path of realization about the meaning and \neffect of his sexually abusive behaviours. However, this understanding is only in an \nincipient phase. He minimizes the offences, shows scant understanding of the \nemotional consequences experienced by his victims and maintains resentments against \nhis opponents in order to avoid a genuine understanding of the essential nature of their \ngrievances against him. It is clear that sexual needs, and needs for intimacy and \n5 \nCTJH.221.06046.0054\n\naffection, were confounded by him and he was unable to extract himself from an \nentrenched set of deviant cyclical sexually abusive behaviours. He therefore \nmaintained a deep division in his personality between his sexual needs and his priestly \nministry which has never been resolved satisfactorily. This situation suggests strongly \nthat Fr Gannon is still at risk of enacting deviant sexual behaviours. \nSpiritual Assessment (by Fr Bill Attard) \nIn all areas of formal prayer, private devotions, charity, priestly duties and church \nlife, Fr Gannon came across a very spiritual man. He has developed the prayerful \nhabits of a priest and fulfils his obligation to the Divine Office, Eucharist, spiritual \nreading, retreats etc. without difficulty. He finds the promises of obedience, celibacy \nand living simply 'easy enough' to keep. He said celibacy/chastity has never really \nworried him. He admitted becoming 'overinvolved with some kids' and he was proud \nthat in his last parish he was able to develop friendships with women, and that in \nrecent years he has been free enough to kiss or hug people. There was a sense of some \ndenial. He had a tendency to derail the conversation and stray into his current ailments \nand his history. In general he was concerned to present himself in a very positive light. \nGiven Fr Gannon's recent history of imprisonment for sexual offences, it is surprising \nthat he would claim that he had no difficulties with celibacy. \nPsychiatric Assessment \nNo formal evidence emerged of major psychiatric illness which could trigger \ndisinhibition and/or foster inappropriate behaviour (that is as secondary phenomena); \nhowever the clinical assessment supported the evidence for personality and \nbehavioural problems. \nMedical Assessment (by Dr Edward O'Sullivan 21\\6\\1998) \nFr Gannon has a past history of hiatus hernia with gastro-intestinal reflux complicated \nby obesity. He has had hypertension, asthma and gout. In 1993 he had an episode of \ncellulitis complicated by a DVT. More recently he had an operation on his ankle and \nhas developed a staph infection. He also has anxiety and depression. His current \nmedications include Monopril and Aspirin. He has been troubled by the infection in \nthe post operative period. His oesophageal reflux symptom are not a problem and \nGaviscon is taken only intermittently. He has no bowel or urinary symptoms. His \nweight has decreased slightly but he is still a formidable 105 kilo. His asthma is not a \nproblem and he feels that the diagnosis may have been incorrect when it was \noriginally made. He has not played any sport for years because of his osteoarthritis. \nHe has no chest pain or undue dyspnoea. On examination he was markedly \noverweight. Blood pressure 140/80. Heart not enlarged. Lung fields clear. Evidence of \ngeneralized arthritis. Abdominal examination showed obesity but no other particular \nabnormalities. Results to hand thus far are normal. \n6 \nCTJH.221.06046.0055\n\n· Summary and Recommendations \nOverall Fr Gannon is suffering from significant levels of depression and anxiety. His \nlevel of suicidal ideation has been at extreme levels at times. His feeling of \npersecution is also at high levels. The emotional disturbances have seriously disrupted \nhis capacity to adjust to the demands of his current life. His personality is currently \ndominated by depressive, dependent, avoidant and self-defeating personality traits. \nHis resources for coping with the difficulties he is experiencing are insufficient for the \ntask. His coping is too often marked by denial, or resentful denigration and dismissal \nof people and ideas he experiences as threatening or not to his liking. \nFr Gannon's understanding ofthe nature, origin and effects of his sexual behaviours is \ndeficient. This deficiency, together with the absence of effective resources in coping \nwith his overall psychological disturbances, means his level of risk for re-offending is \na very real concern and needs to be attended to forthwith. \nFinally, Fr Gannon is suffering from a number of medical ailments which \nsignificantly compound his state of psychological maladjustment. \nGiven these difficulties it is recommended that Fr Gannon enter into an intensive \ncognitive-behavioural therapy which targets the sexual issues, enter a personal \npsychotherapy to assist with his depression, anxiety and support his personal \ndevelopment, and enter group psychotherapy to assist him further with interpersonal \nIssues. \nIt is recommended that during such a program Fr Gannon not be involved in ministry \nso that the investigations and growth processes would be able to occur without being \nconfounded by external impingements. This would be reviewed before the end of such \na program. \nEncompass is able to provide suitable referral for these therapies. \nEncompass is able to provide these therapies in the form of an intensive program \nwhich runs for six months and provides on-going support subsequent to the program \nfor a number of years. \nYours sincerely, \nBen Nisenbaum \nPsychologist. \n7 \nCTJH.221.06046.0056\n",
+    "text_excerpt": "• \nENCOMPASS \n. GA~~o~ 0 AUSTRALASIA' . \nEncompass Melbourne \nLocated at I 6 Gertrude Street Fitzroy Vic 3065 \nPostal Address: P.o. Box 276 Fitzroy Vic 3065 \nPh: +61 3 9486 0222 Fax: +61 3 9486 0200 \nPRIVATE AND CONFIDENTIAL \nThe Most. Rev. Archbishop George Pell \nJames Goold House \n228 Victoria Parade \nEAST MELBOURNE Vic 3002 \nJuly 13, 1998 \nRe: \nDate of Birth: \nReason for Referral \nASSESSMENT REPORT \nFr Desmond Gannon \n27/811929 \nFr Gannon was referred for assessment by Archbishop Pell because of his sexual \nabuse of minors. After admitting a number of sexual offences between about 1957 and \n1979, Fr Gannon was trialed and sentenced to a year's imprisonment which he served \nbeginning in 1995. After his release further charges for sexual offences were made \nwhich Fr Gannon admitted to. He was sentenced to another year's prison which was \nsuspended for two years. Fr Gannon was asked to stand aside from his parish in 1994 \nand has since then experienced major dislocations in his life . \nDates of Assessment \nSources of Information \n1. The historical and contemporary information about the client was supplied by the \nclient in the first instance. \n2. Correspondence between the law firm, Cannon and Augustinus, and Professor R. \nBall in 1994 and 1995. \n3. Assessment report by Professor R. Ball 1994. \nNational Secretariat Ph: +61 2 971 6 5602 Encompass Sydney Ph: +61 ~ 9716 5602 \nAC.N. 079 854 747 \nTHE UNIVERSITY OF \nNEW SOUTH WALES \nI \nCTJH.221.06046.0050\n\n• \nClient's Approach \nFr Gannon's co-operation during the period of assessment was open, frank and \nforthcoming. This co-operative performance may be viewed as a positive indication of \nhis involvement with the evaluation. \nProcess of Assessment \nThis included the following elements: \n1. A series of clinical interviews to determine the client's psychological state and the \npresence of any psychiatric disorder including a review of psycho-social and \ndevelopmental history to discover factors which may influence personality and \nbehaviour. \n2. Psychological testing to assess personality, including characteristic ways of \nviewing the self and the world. Instruments of measurement included the MMPI-\n2, the Rorschach, and a number of other psychological tests and questionnaires. \n3. Medical assessment. \nPresenting Problem as Seen by Client \nFr Gannon mentioned that he was following the advice of his Archbishop who was \nconcerned to help him undergo some form of counselling and rehabilitation to \nminimize the risks of future falls and to bring healing to himself. Fr Gannon \nacknowledged that he has had a serious sexual offending problem, but he did not think \nthat he needed long-term treatment. He believed that he did not need anybody to help \nhim control his sexual behaviour. \nBackground \nThe information presented is considered to be relevant for the purpose of making an \ninformed clinical assessment. \nFr Gannon is the youngest of four children. The eldest was his sister who died in 1981 \nof a stroke at 65 years old. Next eldest is his brother who is now 81 years old and \nwidowed. Next eldest was his sister who died in 1991 of cancer at 70 years old. There \nwas an eight year gap between himself and his younger sister. Fr Gannon recalled that \nbecause his siblings were so much older than himself he was left rather more attached \nto his mother than to the others in the family. He described his father as a fairly \nreserved man who was a good organizer and good provider for the family who was \ndetermined to help his children avoid suffering the difficulties in life that he had \nexperienced in the depression. He worked his main job on the trams as a grip-man but \nalso worked part-time elsewhere. He provided Fr Gannon with the best education he \ncould afford at the time, and being the youngest, Fr Gannon thought that he received \n2 \nCTJH.221.06046.0051\n\n• \nthe best. His father was able to cope well with situations as they arose. At first Pr \nGannon thought his father was surprised and perhaps disappointed that he (Pr \nGannon) had decided to become a priest, but upon ordination this feeling had changed \nto 'unbounded joy.' He believes he inherited his father's confidence, ingenuity and \nreadiness to tackle new fields. Although Pr Gannon thought that he wasn't perhaps as \nclose to his father as his siblings were, he felt his father was generous to him and he \ngenerally regarded him with awe. His father died in 1963 at 74 years old of a \nstrokelheart attack having suffered a sad deterioration with Alzheimer's. Pr Gannon \ndescribed his mother as a very gentle person who had many illnesses when he was \nyoung. But, she was 'always there for him' as a child and youth, and he felt she was \nproud of him. She taught him to be self-reliant in cooking and in looking after his \nliving needs. Fr Gannon felt he could be himself with his mother and he described \nhow he had been able to sob in her arms at a time of his deepest grief over the death of \nan esteemed mentor priest. He said he was like his mother in gentleness and \nhospitality. Fr Gannon recalls discipline in the family as fairly gentle for him. His \nmother's obvious distress about any of his misbehaviour was sufficient for him to \ncomply. \nFr Gannon's education at school appears to have been normal and enjoyable despite a \nparticularly hard teacher in Primary School. \nFr Gannon was ordained in 1956 after spending a few years studying accountancy and \nworking in banking. He was an assistant priest at first until 1971 when he was \nappointed parish priest. He held many other responsible positions as a priest including \nschool chaplaincy, hospital chaplaincy, chaplain to scouts and a variety of committee \npositions at Diocesan level. \nSexual History \nPr Gannon recalled early sexual experience in sexual play with peer boys and girls at \nabout 7 or 8 years old. During puberty at about 13 years old he recalled being attached \nto one male peer with whom there was mutual penetrative sexual activity on about 6 \nto 8 occasions. At about 15 years old he attended school socials and had a girlfriend \nbut there were no sexual relationships though he did think that he was in love at the \ntime. Sexual matters were never discussed in his family and his knowledge was \nderived from his peers. He recalls a single talk given to a group by a rector when he \nwas about 14 years old at secondary school. \nFr Gannon said his sexual offences ranged over the years from about 1957 to 1979, \nthough this last date may stretch to 1981. He said there were about 15 boys with \nwhom he variously formed sexual relationships. He estimated that there were between \n51 and 100 boys between 13 to 15 years old that he had touched in a sexual way. The \noffences included masturbation of boys, sexual fondling and sexual body contact \nwhich simulated sexual intercourse. He was able to identify that his victims were \n3 \nCTJH.221.06046.0052\n\n• \noften youth with family problems of one sort or another such as an ill mother or some \nemotional vulnerability or disturbance. A number of the relationships were quite long­\ntenn, lasting for between one and about three years with regular weekly or monthly \nsexual activity. Although there was some attempted penetration, Fr Gannon says this \nalways failed and that penetration did not occur amongst his offences. He said that \nearly in his priestly ministry he became interested in the problems of pubescent boys \nwith regard to masturbation. He was concerned to understand adolescent development \nand the onset of the anxiety associated with their sexuality. Unfortunately, he said, it \nled to closer sexual relations. \nResults of the Assessment \nPsychological Assessment \nOverall View \nFr Gannon shows very significant levels of depression with suicidal ideation. His \nlevels of anxiety and sense of being persecuted are also at high levels. These \nemotional disturbances have seriously disrupted his capacity to adjust to the demands \nof his current life. His personality is currently dominated by depressive, dependent, \navoidant and self-defeating personality traits. \nFr Gannon's self-awareness and understanding of the nature and origin of his sexual \nbehaviours and of the effects these may have is severely deficient. \nIn other respects, Fr Gannon is suffering from a number of medical ailments which \nsignificantly compound his state of psychological maladjustment. \nPersonality \nSense of self \nFr Gannon's past high levels of self-esteem and self-confidence have suffered since \nhis prison experience to the point where he feels isolated, alienated, rejected, without \nlove and attention. His deflated self-esteem and sense of humiliation threaten his \ncapacity for autonomy and independence as a person. \nBeneath the current despair however, is the sense of a man with a grandiose \nconception of his capabilities. \nFr Gannon feels misunderstood, unappreciated and demeaned. He anticipates ridicule, \nand defends himself against this by denigration and scornful dismissal. \n4 \nCTJH.221.06046.0053\n\n• \nInterpersonal Relations \nFr Gannon struggles between his feelings of dependence upon others, and his feelings \nof guilt and self-condemnation. He wants his dependent needs attended to, but has \nlearnt to anticipate pain and disillusionment. Because of this he is reluctant to 'make a \nfuss' and hesitant to seek assistance in overcoming his feelings of inadequacy and \nsadness. \nIn his depressed state, depreciation of Fr Gannon by others leads him to pessimism, \ndeep brooding, self-pity and a retreat into his fantasy world which obscures the real \nworld. \nFr Gannon is harboring deep and enduring resentments against many of the forces in \nhis world that have had a role in his current predicament. He blames others for \nproblems he has helped to create. He rationalizes his difficulties and denies some \nresponsibility for his actions. In these states of mind he is hostile and irritable. It is the \nanger and resentment towards various others that disturb his personality and then \njeopardize the very contact with caring people that he yearns for. This is a self­\ndefeating cycle he has entered from time to time. \nFr Gannon has shown a manipulative side to his interpersonal relations where he \nwould use, on the one hand, his esteemed status and 'duty of care' to satisfy his sexual \nproclivities, and on the other hand, use his sullenness, resentment or passive­\naggressive stance to have his way. \nThere are strong finding of low impulse control in Fr Gannon's interpersonal relations \nboth in his personal relationships where his frustration can lead to rage, and in his \nsexual states of mind where his sexual impulses were satisfied through deviant \nbehaviours. \nManagement of Anxiety \nFr Gannon's current state sees him vulnerable to impUlsiveness and disorganization. \nGiven the high levels of anxiety he experiences his responses tend, on the one hand, to \nbe self-recriminative, and on the other hand, resentful, blaming and denigrating of \nthose others he sees to have contributed to his trauma. In neither of these cases is his \nstate of anxiety adequately managed. \nIssues Relating to the Reason for Assessment \nFr Gannon has come some way along the path of realization about the meaning and \neffect of his sexually abusive behaviours. However, this understanding is only in an \nincipient phase. He minimizes the offences, shows scant understanding of the \nemotional consequences experienced by his victims and maintains resentments against \nhis opponents in order to avoid a genuine understanding of the essential nature of their \ngrievances against him. It is clear that sexual needs, and needs for intimacy and \n5 \nCTJH.221.06046.0054\n\naffection, were confounded by him and he was unable to extract himself from an \nentrenched set of deviant cyclical sexually abusive behaviours. He therefore \nmaintained a deep division in his personality between his sexual needs and his priestly \nministry which has never been resolved satisfactorily. This situation suggests strongly \nthat Fr Gannon is still at risk of enacting deviant sexual behaviours. \nSpiritual Assessment (by Fr Bill Attard) \nIn all areas of formal prayer, private devotions, charity, priestly duties and church \nlife, Fr Gannon came across a very spiritual man. He has developed the prayerful \nhabits of a priest and fulfils his obligation to the Divine Office, Eucharist, spiritual \nreading, retreats etc. without difficulty. He finds the promises of obedience, celibacy \nand living simply 'easy enough' to keep. He said celibacy/chastity has never really \nworried him. He admitted becoming 'overinvolved with some kids' and he was proud \nthat in his last parish he was able to develop friendships with women, and that in \nrecent years he has been free enough to kiss or hug people. There was a sense of some \ndenial. He had a tendency to derail the conversation and stray into his current ailments \nand his history. In general he was concerned to present himself in a very positive light. \nGiven Fr Gannon's recent history of imprisonment for sexual offences, it is surprising \nthat he would claim that he had no difficulties with celibacy. \nPsychiatric Assessment \nNo formal evidence emerged of major psychiatric illness which could trigger \ndisinhibition and/or foster inappropriate behaviour (that is as secondary phenomena); \nhowever the clinical assessment supported the evidence for personality and \nbehavioural problems. \nMedical Assessment (by Dr Edward O'Sullivan 21\\6\\1998) \nFr Gannon has a past history of hiatus hernia with gastro-intestinal reflux complicated \nby obesity. He has had hypertension, asthma and gout. In 1993 he had an episode of \ncellulitis complicated by a DVT. More recently he had an operation on his ankle and \nhas developed a staph infection. He also has anxiety and depression. His current \nmedications include Monopril and Aspirin. He has been troubled by the infection in \nthe post operative period. His oesophageal reflux symptom are not a problem and \nGaviscon is taken only intermittently. He has no bowel or urinary symptoms. His \nweight has decreased slightly but he is still a formidable 105 kilo. His asthma is not a \nproblem and he feels that the diagnosis may have been incorrect when it was \noriginally made. He has not played any sport for years because of his osteoarthritis. \nHe has no chest pain or undue dyspnoea. On examination he was markedly \noverweight. Blood pressure 140/80. Heart not enlarged. Lung fields clear. Evidence of \ngeneralized arthritis. Abdominal examination showed obesity but no other particular \nabnormalities. Results to hand thus far are normal. \n6 \nCTJH.221.06046.0055\n\n· Summary and Recommendations \nOverall Fr Gannon is suffering from significant levels of depression and anxiety. His \nlevel of suicidal ideation has been at extreme levels at times. His feeling of \npersecution is also at high levels. The emotional disturbances have seriously disrupted \nhis capacity to adjust to the demands of his current life. His personality is currently \ndominated by depressive, dependent, avoidant and self-defeating personality traits. \nHis resources for coping with the difficulties he is experiencing are insufficient for the \ntask. His coping is too often marked by denial, or resentful denigration and dismissal \nof people and ideas he experiences as threatening or not to his liking. \nFr Gannon's understanding ofthe nature, origin and effects of his sexual behaviours is \ndeficient. This deficiency, together with the absence of effective resources in coping \nwith his overall psychological disturbances, means his level of risk for re-offending is \na very real concern and needs to be attended to forthwith. \nFinally, Fr Gannon is suffering from a number of medical ailments which \nsignificantly compound his state of psychological maladjustment. \nGiven these difficulties it is recommended that Fr Gannon enter into an intensive \ncognitive-behavioural therapy which targets the sexual issues, enter a personal \npsychotherapy to assist with his depression, anxiety and support his personal \ndevelopment, and enter group psychotherapy to assist him further with interpersonal \nIssues. \nIt is recommended that during such a program Fr Gannon not be involved in ministry \nso that the investigations and growth processes would be able to occur without being \nconfounded by external impingements. This would be reviewed before the end of such \na program. \nEncompass is able to provide suitable referral for these therapies. \nEncompass is able to provide these therapies in the form of an intensive program \nwhich runs for six months and provides on-going support subsequent to the program \nfor a number of years. \nYours sincerely, \nBen Nisenbaum \nPsychologist. \n7 \nCTJH.221.06046.0056\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06046.0050",
+        "CTJH.221.06046.0051",
+        "CTJH.221.06046.0052",
+        "CTJH.221.06046.0053",
+        "CTJH.221.06046.0054",
+        "CTJH.221.06046.0055",
+        "CTJH.221.06046.0056"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06046.0050",
+        "CTJH.221.06046.0051",
+        "CTJH.221.06046.0052",
+        "CTJH.221.06046.0053",
+        "CTJH.221.06046.0054",
+        "CTJH.221.06046.0055",
+        "CTJH.221.06046.0056"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "July 13, 1998"
+      ],
+      "bates_or_control": [
+        "Referral",
+        "referred"
+      ],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "significantly compound his state of psychological maladjustment"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<DBB9DA15DE0B41D5B4F3FA9595FECF0C><8BF9E7E88B9382409041763A382C2D52>",
+        "/ID [<DBB9DA15DE0B41D5B4F3FA9595FECF0C> <8BF9E7E88B9382409041763A382C2D52>"
+      ],
+      "markers": [
+        "confidential",
+        "pii"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "pii"
+    ],
+    "title_candidates": [
+      "• ENCOMPASS"
+    ]
+  },
+  "analysis_fingerprint": "6bfbf464eb98ced16bd7fe8fb01cb90f77c3f1e392e01ce8e5b75c670469f43e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\43\\4393ce4d54edd59a78a551138ef3dc5fc04d3550acaf10deec6e0f0708ac126a.v001.json"
+}

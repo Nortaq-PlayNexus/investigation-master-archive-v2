@@ -289,6 +289,11 @@ def main() -> int:
     rows: list[dict[str, object]] = []
     for record in inventory:
         row = manifest_row(record, args.batch, recorded)
+        if record["selection_status"] == "excluded-generated-or-backup":
+            row["status"] = "excluded-generated-or-backup"
+            row["reason"] = record["selection_reason"]
+            rows.append(row)
+            continue
         if record["selection_status"] != "selected-for-copy":
             row["status"] = "deferred-review"
             row["reason"] = record["selection_reason"]

@@ -1,0 +1,135 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144420.5347178,
+  "sha256": "563ec05177fabdc565bacd1139b96b8a04dc6fa40f68b5da3e9d81cf9688d79d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0098.pdf",
+    "name": "COM.0078.0001.0098.pdf",
+    "size": 11688,
+    "mtime": 1795421657.9313962,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0098.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0098.pdf",
+      "retrieved_at": "2026-12-01T17:00:20Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0098.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0098"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 11688,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815150227+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:16 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 728,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e619a87f029a01fa6653b0327ac89ec8ac8fd2b471ecfdf2e60b60096078f8d4",
+    "text_chars": 728,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\56\\563ec05177fabdc565bacd1139b96b8a04dc6fa40f68b5da3e9d81cf9688d79d.v001.txt",
+    "text": "CATHOLIC ARCHDIOCESE OF MELBOURNE\n24th October, 1996.\nFAX:Reverend Peter Searson PP\n9792 4396\nFROM:Monsignor Denis J. Hart\nDear Father Searson,\nVICAR GENERAL\n383 Albert Street,\nEast Melbourne, Mc. 3002\n(P.O. Box 146, East Melbourne, 3002)\nTelephone: (03) 9667 0377\nFacsimile: (03) 9667 0398\nFAX OUT\nIt has come to my notice that an allegation has been made that you struck a young\nboy around the head after a Mass at which he was an altar server.\nUntil this matter is resolved and appropriately investigated, I request that you do not\ncontact the School to ask for altar servers to come over to serve weekday Mass.\nWith all good wishes.\nYours sincerely in Christ,\n41\nRev. Monsignor Denis J. Hart\nVICAR GENERAL\nCOM.0078.0001.0098",
+    "text_excerpt": "CATHOLIC ARCHDIOCESE OF MELBOURNE\n24th October, 1996.\nFAX:Reverend Peter Searson PP\n9792 4396\nFROM:Monsignor Denis J. Hart\nDear Father Searson,\nVICAR GENERAL\n383 Albert Street,\nEast Melbourne, Mc. 3002\n(P.O. Box 146, East Melbourne, 3002)\nTelephone: (03) 9667 0377\nFacsimile: (03) 9667 0398\nFAX OUT\nIt has come to my notice that an allegation has been made that you struck a young\nboy around the head after a Mass at which he was an altar server.\nUntil this matter is resolved and appropriately investigated, I request that you do not\ncontact the School to ask for altar servers to come over to serve weekday Mass.\nWith all good wishes.\nYours sincerely in Christ,\n41\nRev. Monsignor Denis J. Hart\nVICAR GENERAL\nCOM.0078.0001.0098"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0098"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "VICAR GENERAL"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CATHOLIC ARCHDIOCESE OF MELBOURNE 24th October, 1996"
+    ]
+  },
+  "analysis_fingerprint": "52270317b1908badceab2de06c4e67d556945e3b41b4750c73d715a8715549bf",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\56\\563ec05177fabdc565bacd1139b96b8a04dc6fa40f68b5da3e9d81cf9688d79d.v001.json"
+}

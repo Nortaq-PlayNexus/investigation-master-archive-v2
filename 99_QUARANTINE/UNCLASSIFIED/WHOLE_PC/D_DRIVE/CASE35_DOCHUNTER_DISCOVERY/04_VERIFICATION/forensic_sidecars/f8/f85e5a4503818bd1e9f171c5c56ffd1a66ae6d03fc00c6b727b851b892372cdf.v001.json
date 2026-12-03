@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150452.7601628,
+  "sha256": "f85e5a4503818bd1e9f171c5c56ffd1a66ae6d03fc00c6b727b851b892372cdf",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0055.pdf",
+    "name": "CTJH.221.06050.0055.pdf",
+    "size": 28844,
+    "mtime": 1795423000.8218646,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0055.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0055.pdf",
+      "retrieved_at": "2026-12-01T18:40:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0055.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06050.0055",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0055.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0055.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 28844,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0004¼\u0017$°áËH³ÖÄ\u0005ÖŠ€\"",
+      {
+        "hex": "169dc66e5f63844bab09d855e503b2d2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155452+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155452+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:52",
+      "xmp_modify_date": "2015-11-10T04:54:52",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:52",
+      "xmpmm_document_id": "uuid:e5cca252-a476-4925-a5c9-10224837297f",
+      "xmpmm_instance_id": "uuid:84fffa55-8555-4b44-8cda-355da5b571b4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 533,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 581.76,
+            "top": 734.88,
+            "width": 581.76,
+            "height": 734.88
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 581.76,
+            "top": 734.88,
+            "width": 581.76,
+            "height": 734.88
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ca5e5c104231701752b459b757ec8c6f0a3d0b3dc82401a3e79a3675ca09435c",
+    "text_chars": 533,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f8\\f85e5a4503818bd1e9f171c5c56ffd1a66ae6d03fc00c6b727b851b892372cdf.v001.txt",
+    "text": "CTJH.221.06050.0055\n• \n• \nRev. Fr. D. H. Winters, S.M., St. Paul's College, \nAl.TONA NOHTH, VICTOHIA, 3025. \nReverend and dear Father ;:inters, \n28th March, 1972. \nI write to acknowledge with thanks receipt of your letter of the 24th March concerning Rev. Fr. Fascia.le. \nI am grateful for your thoughtfulness in forwarding this information, and very rz,rateful for your continuing assistance in this delicate and important matter. \nWith renewed thanks and cordial best wishes, \nYours sincerely in Christ, \nARCHBISHOP OF 1~1ELBOURNE ",
+    "text_excerpt": "CTJH.221.06050.0055\n• \n• \nRev. Fr. D. H. Winters, S.M., St. Paul's College, \nAl.TONA NOHTH, VICTOHIA, 3025. \nReverend and dear Father ;:inters, \n28th March, 1972. \nI write to acknowledge with thanks receipt of your letter of the 24th March concerning Rev. Fr. Fascia.le. \nI am grateful for your thoughtfulness in forwarding this information, and very rz,rateful for your continuing assistance in this delicate and important matter. \nWith renewed thanks and cordial best wishes, \nYours sincerely in Christ, \nARCHBISHOP OF 1~1ELBOURNE "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06050.0055"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06050.0055"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<04BC1724B0E1CB48B3D6C405D697A022><169DC66E5F63844BAB09D855E503B2D2>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06050.0055 •"
+    ]
+  },
+  "analysis_fingerprint": "3a2ab157bbf23bd2b955b4926eae8b2aa48b33a9bd61d60d9d5bcb11df4b91ed",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f8\\f85e5a4503818bd1e9f171c5c56ffd1a66ae6d03fc00c6b727b851b892372cdf.v001.json"
+}

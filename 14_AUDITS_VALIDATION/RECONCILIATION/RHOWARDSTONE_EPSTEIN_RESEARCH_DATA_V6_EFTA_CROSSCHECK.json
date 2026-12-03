@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/rhowardstone/Epstein-research-data",
+  "repository_commit": "251ebd718ac8a7a9fb747e3351a38e3aa32e8ec9",
+  "release": "v6",
+  "release_url": "https://github.com/rhowardstone/Epstein-research-data/releases/tag/v6",
+  "release_published_utc": "2026-11-22T23:26:10Z",
+  "reviewed_utc": "2026-12-04",
+  "scope": [
+    "EFTA00129247",
+    "EFTA00129253"
+  ],
+  "assets": [
+    {
+      "name": "handwriting_transcriptions.db.gz",
+      "download_url": "https://github.com/rhowardstone/Epstein-research-data/releases/download/v6/handwriting_transcriptions.db.gz",
+      "release_size_bytes": 5293585,
+      "release_sha256": "fa06d622c500dd2659efea4a194d3e85931e6a80dcdb48180f7fb931d25928b7",
+      "query": "SELECT * FROM transcriptions WHERE doc_efta = 'EFTA00129247' ORDER BY doc_page",
+      "matching_rows": 6,
+      "matching_ids": [
+        24483,
+        24484,
+        24485,
+        24486,
+        24487,
+        24488
+      ],
+      "efta_pages": [
+        "EFTA00129247",
+        "EFTA00129248",
+        "EFTA00129249",
+        "EFTA00129250",
+        "EFTA00129251",
+        "EFTA00129252"
+      ],
+      "source": "human",
+      "contributor": "E.J. Kohn",
+      "source_url": "https://epsteinforums.org/viewtopic.php?t=681",
+      "archive_comparison": {
+        "path": "99_QUARANTINE/SENSITIVE_LOCAL_ONLY/NXIVM_EFTA/api/EFTA00129247.human_transcriptions.json",
+        "parsed_records_exact_match": true,
+        "archive_file_sha256": "87fdb907b584c1fe089637a76fb61cbb3be09cc1d76b170b3eb704811406343b"
+      }
+    },
+    {
+      "name": "transcripts.db.gz",
+      "download_url": "https://github.com/rhowardstone/Epstein-research-data/releases/download/v6/transcripts.db.gz",
+      "release_size_bytes": 2646190,
+      "release_sha256": "9da7afbd0d0a072b8fff48a4e81e9d76a0a35fb6680bf54d3d9f75b348ca8155",
+      "query": "SELECT * FROM transcripts WHERE efta_number IN ('EFTA00129247', 'EFTA00129253')",
+      "matching_rows": 0
+    }
+  ],
+  "disposition": {
+    "full_repository_imported": false,
+    "new_raw_database_archived": false,
+    "existing_derivative_reconciled": true,
+    "claims_promoted": false,
+    "note": "The repository data is a derivative cross-check, not independent corroboration of the EFTA submission."
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145568.7288284,
+  "sha256": "fcd6122986722ddd1a79bb7b3f05add4501b5c5a1a43020ca0e1afd5fe1601ea",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0500.0006.0019_R.pdf",
+    "name": "COM.0500.0006.0019_R.pdf",
+    "size": 2251821,
+    "mtime": 1795421874.6144998,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0500.0006.0019_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0500.0006.0019_R.pdf",
+      "retrieved_at": "2026-12-01T17:19:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0500.0006.0019_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0500.0006.0019_R",
+      "COM.0500.0006.0020_R",
+      "COM.0500.0006.0021_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2251821,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "X †€:\u0017~O”v0ß\u00044\u0013¾",
+      "s¢;uò‡×D—.ÒèÇ—GD"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151120151125+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120151125+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "20/11/2015",
+      "/iCourts.Stamper.Time": "3:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T04:11:25",
+      "xmp_modify_date": "2015-11-20T04:11:25",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T04:11:25",
+      "xmpmm_document_id": "uuid:0d6a9d47-5228-425a-ae4c-e89410ae90ef",
+      "xmpmm_instance_id": "uuid:2c690618-6c62-4d09-b2b7-38020b1d567d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2419,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2353,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1339,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 621.64,
+            "top": 865.0,
+            "width": 634.64,
+            "height": 878.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 621.64,
+            "top": 865.0,
+            "width": 634.64,
+            "height": 878.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4ace3b18ef84c7beaaffc70d3b1a90435685eeab475539a50e2ad567e4d9fa04",
+    "text_chars": 6113,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fc\\fcd6122986722ddd1a79bb7b3f05add4501b5c5a1a43020ca0e1afd5fe1601ea.v001.txt",
+    "text": "e \n• \nStatement of Complaint: AOM: REDACTED 16 May2013 \nMy date ofbirth is 980. \nREDACTED \nI went to prep at St Leo's AltOna North. 1 did Prep, Grades one and Two at that \nschool. I was· a good student, with no particular school problems. \nI then went to St James Parish School in Gardenvale. The Church was St James. \nMy Na,n was Catholic, and she suggested ~hat I go to the school. My parents \nweren't big believers. \nGrade J1989 \nThis is the year ) came into contact with Father Pickering. I was preparing for \nmy first communion. During cla.ss the teacher Mr Horwood sent three kids, me \nand two boys over to the presbyt.ery that was across the road from the school. I . \ncan't remember the names of the boys. ,Father Pickering was there. I think this \n.is.the first time something bad h:: \\·1ened with Father Pickering. \n;:-(?'a> . \nI remember standing in the ro.om, knowing it wasn't right. I drank out of the \nchalice ... he gave it to me to drink ... the holy wine .... I remember reading a book. \nI can picture a bed. ! was sitting on the bed looking at a book. Pickering was \nwith anothe.r kid. I can't recall What happ~ned. I was looking at a book about \nHansel and Gretel and I remember it was all dark. I woke up in the same room \nsometime later. I can't say what happened to me. I believe that I was drugged. I \nbelieve that I was sexually assaulted in some way, but I cannot say what. \nI do recall at so.me stage in grade 3 I had severe thrush. So bad I could not walk. \nl told my mum. She put cream on me . \nThere was a celebration ar the school It's might have been something like the \n50th anniversary or something like that. I went _that evening early, to help out. \nBut'l really went to protect another little girl who 1 though was at risi< of Father \nPickering. Archbishop Pell '1'as ~here . Pickering and Pell were in a room yelling \nat each ·other. All my life his voice has stuck in my head and when I hear him on \nthe ·radio I want to scream. I can't remember what they were yelling at each \nother:. It was upstairs in an officf ,. : the school. \nI went to t:onfessional a lot during school and talk about \nREDACTED I tried to get help. I went to confession. \nmasturbating. This happened quite a lot. \nIt was an old fashioned confessional box w ith me on one side and him on· the \nother. Through the grill I could see that he was masturbating. He was wearing a \n1 \n \n..... \nCOM.0500.0006.0019_R\n, \n/ \nI \n'e \n• \ne \n• \n/ \nwhite gown type thJng and I could his hands moving. He'd make me do the \"Hail \nMary\" and \"Our Fathers\". He'd make me leave the confessional and go into the \nchurch. Hfs masturbating while I was in confession became a bit of a habit for \nrum. \nI'd be talking to him about the sexual abuse by my Father. He'd ask me what my \nDad would do to me and questions about the abuse. He encouraged me to talk \nabout the specific sexual content. Then when he was done, he'd make me do hail \nMary's .and Our Fathers. He'd disappear out the door of the confessional and I'd \ntry to find him, to get some help. · · \nThis happened 2 - 3 times a we:. ... , ·,hroughout all of grade 3 and grade 4 - dur'ing \nthe school year. \nI didn't have contact with him over the holidays, my family did not go to church. \nI wanted to join the choir to be close to Father Pickering but he told me it was \nonly for boys . \nThe sexual assaults were in grade 3 and 4. In Grade 4 the abuse by Father \nPickering died down a little bit. \nSometimes at lunchtime Father Pi~kering, ~ou l d give me some coloured pencils, \njust one every now and then. N'-C·\\ LoU..,e \"> . \n \nGrade 5 he started handing out cigarettes to me and another student on our \nlunch breaks. He did not continue to sexually assault me in Grade 5. \\\\·,~ f\\ \"(\\~ ~ o..r..o' ~, /.) - .. v ye lt~w' \nAfter a while I think I went crazy ... I was very rebellious, I did not want to learn · \nanymore. ,..... \nOne morning I came to school very upset In grade 5 a teacher \nabbed me around the throat, pinned me up against the \nup your crying.\" \nWe used to call our school \"Suicide School\". Father Pickering was \"The big bad \nwolf.\" \nGrade 6 I went off the rails and lost the plot. I did not want to learn anymore. \nhad been put tn a special ed class in grade 4. Then I gave up .. .....,. \nIn grade 6 Father Pickering told me he was leaving. I was devastated. He told \nme he was going ba(:k to Ireland. . f.. . , .-. al~ .__;,. ltv ~c~ ~~ . ( l)S~ f4f Sf'«>-k. ._.., ~ N\"~<,\\.~\"'e. ~<> ~6 ~,.,,9. \nFor High S~ooll went to the Star of the Sea In Gardenvale, next door. I did Year \n7 in 1993 and Year 8 1994. I did Year 91995. I did not pass. \nI started with drugs in Year 7, jn 1993 -I drank very heavily, stealing it from rny · \nStep Dad's parents. l started to smoke pot in year 7. \n2 \nCOM.0500.0006.0020_R\n \n.•.. y \n,/ \n~ / \ne \n• \ne \n• \n;/ \nIn Year 8 I was smoking dope and drinki ng. In year 9 I was into heroin.l did that \nfor 2 - 3 years. \nl ran away in Year 7, but I conlhiued to go to school in year 8 and 9. I was \nstaying at friends' houses. \nI was hospitalized in 2012 in Alfred Hospital in the Psychiatric ward. There was \na lot in the media about Catholic Clergy abuse. I did an internet search on Father \nPickering and this was on factor that triggered my breakdown: \nl was diagnoses with Bl - Polar but there is some uncertainly about the \ndiagnosis. \nI was a voluntary patient at Alfred. \nMy GP has been trying to get me on DSP- she said the problem was bi-polar. But \nI am currently on Newstart. ~ \nI made an appointment a t Morrauin Police, but they told me there was nothing \nthey could do as Pickering was dead. A ft~r that I just feel like a ghost. \nMu01 remarried when I was 7, and she married REDACTED \nWe did not by deed poll, mum just changed my name when I \nwent to the new school, but when I started working I needed to get my TFN so I \nwent back to \nMy boys father was 35 and I was 17, I fell pregnant at J.8. I didn't want to Jive \nlike that any more. Just before getting pregnant, in 1997, I decided I did not want \nto live like anymore. I wen.t cold turkey on the heroin. \nSigned Date]:~. :J3 \n3 \nCOM.0500.0006.0021_R",
+    "text_excerpt": "e \n• \nStatement of Complaint: AOM: REDACTED 16 May2013 \nMy date ofbirth is 980. \nREDACTED \nI went to prep at St Leo's AltOna North. 1 did Prep, Grades one and Two at that \nschool. I was· a good student, with no particular school problems. \nI then went to St James Parish School in Gardenvale. The Church was St James. \nMy Na,n was Catholic, and she suggested ~hat I go to the school. My parents \nweren't big believers. \nGrade J1989 \nThis is the year ) came into contact with Father Pickering. I was preparing for \nmy first communion. During cla.ss the teacher Mr Horwood sent three kids, me \nand two boys over to the presbyt.ery that was across the road from the school. I . \ncan't remember the names of the boys. ,Father Pickering was there. I think this \n.is.the first time something bad h:: \\·1ened with Father Pickering. \n;:-(?'a> . \nI remember standing in the ro.om, knowing it wasn't right. I drank out of the \nchalice ... he gave it to me to drink ... the holy wine .... I remember reading a book. \nI can picture a bed. ! was sitting on the bed looking at a book. Pickering was \nwith anothe.r kid. I can't recall What happ~ned. I was looking at a book about \nHansel and Gretel and I remember it was all dark. I woke up in the same room \nsometime later. I can't say what happened to me. I believe that I was drugged. I \nbelieve that I was sexually assaulted in some way, but I cannot say what. \nI do recall at so.me stage in grade 3 I had severe thrush. So bad I could not walk. \nl told my mum. She put cream on me . \nThere was a celebration ar the school It's might have been something like the \n50th anniversary or something like that. I went _that evening early, to help out. \nBut'l really went to protect another little girl who 1 though was at risi< of Father \nPickering. Archbishop Pell '1'as ~here . Pickering and Pell were in a room yelling \nat each ·other. All my life his voice has stuck in my head and when I hear him on \nthe ·radio I want to scream. I can't remember what they were yelling at each \nother:. It was upstairs in an officf ,. : the school. \nI went to t:onfessional a lot during school and talk about \nREDACTED I tried to get help. I went to confession. \nmasturbating. This happened quite a lot. \nIt was an old fashioned confessional box w ith me on one side and him on· the \nother. Through the grill I could see that he was masturbating. He was wearing a \n1 \n \n..... \nCOM.0500.0006.0019_R\n, \n/ \nI \n'e \n• \ne \n• \n/ \nwhite gown type thJng and I could his hands moving. He'd make me do the \"Hail \nMary\" and \"Our Fathers\". He'd make me leave the confessional and go into the \nchurch. Hfs masturbating while I was in confession became a bit of a habit for \nrum. \nI'd be talking to him about the sexual abuse by my Father. He'd ask me what my \nDad would do to me and questions about the abuse. He encouraged me to talk \nabout the specific sexual content. Then when he was done, he'd make me do hail \nMary's .and Our Fathers. He'd disappear out the door of the confessional and I'd \ntry to find him, to get some help. · · \nThis happened 2 - 3 times a we:. ... , ·,hroughout all of grade 3 and grade 4 - dur'ing \nthe school year. \nI didn't have contact with him over the holidays, my family did not go to church. \nI wanted to join the choir to be close to Father Pickering but he told me it was \nonly for boys . \nThe sexual assaults were in grade 3 and 4. In Grade 4 the abuse by Father \nPickering died down a little bit. \nSometimes at lunchtime Father Pi~kering, ~ou l d give me some coloured pencils, \njust one every now and then. N'-C·\\ LoU..,e \"> . \n \nGrade 5 he started handing out cigarettes to me and another student on our \nlunch breaks. He did not continue to sexually assault me in Grade 5. \\\\·,~ f\\ \"(\\~ ~ o..r..o' ~, /.) - .. v ye lt~w' \nAfter a while I think I went crazy ... I was very rebellious, I did not want to learn · \nanymore. ,..... \nOne morning I came to school very upset In grade 5 a teacher \nabbed me around the throat, pinned me up against the \nup your crying.\" \nWe used to call our school \"Suicide School\". Father Pickering was \"The big bad \nwolf.\" \nGrade 6 I went off the rails and lost the plot. I did not want to learn anymore. \nhad been put tn a special ed class in grade 4. Then I gave up .. .....,. \nIn grade 6 Father Pickering told me he was leaving. I was devastated. He told \nme he was going ba(:k to Ireland. . f.. . , .-. al~ .__;,. ltv ~c~ ~~ . ( l)S~ f4f Sf'«>-k. ._.., ~ N\"~<,\\.~\"'e. ~<> ~6 ~,.,,9. \nFor High S~ooll went to the Star of the Sea In Gardenvale, next door. I did Year \n7 in 1993 and Year 8 1994. I did Year 91995. I did not pass. \nI started with drugs in Year 7, jn 1993 -I drank very heavily, stealing it from rny · \nStep Dad's parents. l started to smoke pot in year 7. \n2 \nCOM.0500.0006.0020_R\n \n.•.. y \n,/ \n~ / \ne \n• \ne \n• \n;/ \nIn Year 8 I was smoking dope and drinki ng. In year 9 I was into heroin.l did that \nfor 2 - 3 years. \nl ran away in Year 7, but I conlhiued to go to school in year 8 and 9. I was \nstaying at friends' houses. \nI was hospitalized in 2012 in Alfred Hospital in the Psychiatric ward. There was \na lot in the media about Catholic Clergy abuse. I did an internet search on Father \nPickering and this was on factor that triggered my breakdown: \nl was diagnoses with Bl - Polar but there is some uncertainly about the \ndiagnosis. \nI was a voluntary patient at Alfred. \nMy GP has been trying to get me on DSP- she said the problem was bi-polar. But \nI am currently on Newstart. ~ \nI made an appointment a t Morrauin Police, but they told me there was nothing \nthey could do as Pickering was dead. A ft~r that I just feel like a ghost. \nMu01 remarried when I was 7, and she married REDACTED \nWe did not by deed poll, mum just changed my name when I \nwent to the new school, but when I started working I needed to get my TFN so I \nwent back to \nMy boys father was 35 and I was 17, I fell pregnant at J.8. I didn't want to Jive \nlike that any more. Just before getting pregnant, in 1997, I decided I did not want \nto live like anymore. I wen.t cold turkey on the heroin. \nSigned Date]:~. :J3 \n3 \nCOM.0500.0006.0021_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0500.0006.0019_R",
+        "COM.0500.0006.0020_R",
+        "COM.0500.0006.0021_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "e •"
+    ]
+  },
+  "analysis_fingerprint": "a23e387fbce2aaf83db270955e0b2e9248fdc49a037d6d2949ed3b7f51786830",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fc\\fcd6122986722ddd1a79bb7b3f05add4501b5c5a1a43020ca0e1afd5fe1601ea.v001.json"
+}

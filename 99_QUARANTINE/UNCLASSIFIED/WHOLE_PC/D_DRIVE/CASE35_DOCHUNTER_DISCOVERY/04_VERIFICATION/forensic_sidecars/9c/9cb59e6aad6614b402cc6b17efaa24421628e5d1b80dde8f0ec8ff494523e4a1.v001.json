@@ -1,0 +1,190 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158547.3676605,
+  "sha256": "9cb59e6aad6614b402cc6b17efaa24421628e5d1b80dde8f0ec8ff494523e4a1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0060_R.pdf",
+    "name": "CTJH.222.02001.0060_R.pdf",
+    "size": 1153766,
+    "mtime": 1795424524.349155,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0060_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0060_R.pdf",
+      "retrieved_at": "2026-12-01T20:55:47Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0060_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02001.0060_R",
+      "CTJH.222.02001.0061_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0060_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0060_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1153766,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "zÊè0’¼ŽrŒœﬁítÕ—Ü",
+      "V„˝¯[„pL„€šœ+ÁÐv"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151113112509+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151113112537+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.222.02001.0060.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "13/11/2015",
+      "/iCourts.Stamper.Time": "11:26 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.222.02001.0060.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-13T00:25:09",
+      "xmp_modify_date": "2015-11-13T00:25:37",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-13T00:25:37",
+      "xmpmm_document_id": "uuid:7a7de523-8365-4cb5-8c3f-6a61ce21d951",
+      "xmpmm_instance_id": "uuid:68b2a98b-4e24-4d57-ba1c-1f8212c78582",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2374,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1247,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "f10959b4d4399b18c17d081687defd16f2bd033bc35a2882f42431f7bab7fb69",
+    "text_chars": 3622,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9c\\9cb59e6aad6614b402cc6b17efaa24421628e5d1b80dde8f0ec8ff494523e4a1.v001.txt",
+    "text": "REDACTED \nFOUNTAIN GATE. 3805. \nllth Movember, 1989. \nDear Father Deakin, \nI wish to make an official complaint against Fr. Searson \ninvolving his treatment of me in the past few days. \nI have been a Doveton parishioner for 16 years and my \nchildren have attended Holy Family school during this time. \nFather Searson rang me on Thursday evening, November 9th, \nand demanded I go to the Presbytery to see him - urgently. I said \nI could not go at this time as there was a school meeting for \nSt . John's entry. \nI went to the evening meeting at which Fr. Searson was \npresent, but he did not mention what he wanted to see me about. \nWe did make an appointment for 9 . 00 a.m. Friday. I went to the \nPresbytery on Friday morning, November lOth. We entered along \nwith some other ladies in the Parish. I went with Father and \nthe other ladies left . He suggested it was difficult to be a \npriest and administrator when people don't pay. He did not want \nto listen to my reply. \nHe sat at his desk and said: \n\"How can you live in luxury on my money. You don't \npay a nyone. You have a big house, big business . \" \nI said: \n\"No, father, we lost the business . \" \nHe said: \n\"Bullshit!\" He became very angry. \nI explained we were having difficulty getting out \nof the contract for our house . \nHe talked over me and wouldn't listen. \nI said: \n\"if you will not listen to me, I wi:ll go . \" \nHe continued to ignore me, shuffled papers, looked \nin the drawers when I tried to explain my circumstances. \nAs I was coming out through the porch he said, \n\"if that ' s your attitude, take your kids out of school.\" \nI replied: \n\"you d.ld.rlt believe me when my husband had an accident . \nI am behind with my fees, I am helping whenever I can. \nYour only concern is money.\" \nHe replied: \n\"I don't want to see you here again - take your bastards \nout of here. Don ' t bring them on Monday. Don ' t think \nthey will go to St. John's because you don ' t pay. \" \nHe fol lowed me to the school building, yelling abuse at \nme all the way. saying, you are disgusting, disgraceful, \ndishonest and indecent, etc. In order to stop me entering \nthe school door he grabbed me and pushed me and told me \nnot to go into the school because my protector was away \ntoday. Meaning the Principal, Mrs. McGrath who was sick. \nI pushed him back and went into the school office. \n. .. I 2. \nCTJH.222.02001.0060_R\n............ \n2. \nOnce in the office, Shirley Barrett, the Acting Principal, \nassisted me . I fainted and she helped me. I remained in the school \nfor some time and Father returned three times . I was frightened and \nMrs. Barrett kept him out of the office till I recovered. \nI left my children at the school following Mrs. Barrett's \nadvice. I will send them to school on Monday and I have spoken with \nBishop Pell who advised me to do this. \nI don't wish my children or myself to be harassed any \nfurther. I do not think Father' s actions were appropriate or proper \nfor a priest and I would like action taken . \nI am sure that verbal and physical abuse of parishioners \nby Parish Priests is not tolerated. Father Searson practices verbal \nabuse on those with less English ability than himself and I can no \nlonger cope with this behaviour. He frightens them so that they will \nnot argue. I have worked as an interpreter for the Latin-American \nCommunity and I cannot see this continue without some comment. He \nharasses migrants who cannot answer. \nI have tried to present an accurate and unemotional record \nof happenings in the hope that some action can be taken regarding \nFather Searson's behaviour. \nYours sincerely, \nCTJH.222.02001.0061_R",
+    "text_excerpt": "REDACTED \nFOUNTAIN GATE. 3805. \nllth Movember, 1989. \nDear Father Deakin, \nI wish to make an official complaint against Fr. Searson \ninvolving his treatment of me in the past few days. \nI have been a Doveton parishioner for 16 years and my \nchildren have attended Holy Family school during this time. \nFather Searson rang me on Thursday evening, November 9th, \nand demanded I go to the Presbytery to see him - urgently. I said \nI could not go at this time as there was a school meeting for \nSt . John's entry. \nI went to the evening meeting at which Fr. Searson was \npresent, but he did not mention what he wanted to see me about. \nWe did make an appointment for 9 . 00 a.m. Friday. I went to the \nPresbytery on Friday morning, November lOth. We entered along \nwith some other ladies in the Parish. I went with Father and \nthe other ladies left . He suggested it was difficult to be a \npriest and administrator when people don't pay. He did not want \nto listen to my reply. \nHe sat at his desk and said: \n\"How can you live in luxury on my money. You don't \npay a nyone. You have a big house, big business . \" \nI said: \n\"No, father, we lost the business . \" \nHe said: \n\"Bullshit!\" He became very angry. \nI explained we were having difficulty getting out \nof the contract for our house . \nHe talked over me and wouldn't listen. \nI said: \n\"if you will not listen to me, I wi:ll go . \" \nHe continued to ignore me, shuffled papers, looked \nin the drawers when I tried to explain my circumstances. \nAs I was coming out through the porch he said, \n\"if that ' s your attitude, take your kids out of school.\" \nI replied: \n\"you d.ld.rlt believe me when my husband had an accident . \nI am behind with my fees, I am helping whenever I can. \nYour only concern is money.\" \nHe replied: \n\"I don't want to see you here again - take your bastards \nout of here. Don ' t bring them on Monday. Don ' t think \nthey will go to St. John's because you don ' t pay. \" \nHe fol lowed me to the school building, yelling abuse at \nme all the way. saying, you are disgusting, disgraceful, \ndishonest and indecent, etc. In order to stop me entering \nthe school door he grabbed me and pushed me and told me \nnot to go into the school because my protector was away \ntoday. Meaning the Principal, Mrs. McGrath who was sick. \nI pushed him back and went into the school office. \n. .. I 2. \nCTJH.222.02001.0060_R\n............ \n2. \nOnce in the office, Shirley Barrett, the Acting Principal, \nassisted me . I fainted and she helped me. I remained in the school \nfor some time and Father returned three times . I was frightened and \nMrs. Barrett kept him out of the office till I recovered. \nI left my children at the school following Mrs. Barrett's \nadvice. I will send them to school on Monday and I have spoken with \nBishop Pell who advised me to do this. \nI don't wish my children or myself to be harassed any \nfurther. I do not think Father' s actions were appropriate or proper \nfor a priest and I would like action taken . \nI am sure that verbal and physical abuse of parishioners \nby Parish Priests is not tolerated. Father Searson practices verbal \nabuse on those with less English ability than himself and I can no \nlonger cope with this behaviour. He frightens them so that they will \nnot argue. I have worked as an interpreter for the Latin-American \nCommunity and I cannot see this continue without some comment. He \nharasses migrants who cannot answer. \nI have tried to present an accurate and unemotional record \nof happenings in the hope that some action can be taken regarding \nFather Searson's behaviour. \nYours sincerely, \nCTJH.222.02001.0061_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02001.0060_R",
+        "CTJH.222.02001.0061_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02001.0060_R",
+        "CTJH.222.02001.0061_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "I said:"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "CTJH.222.02001.0060.riv",
+      "{'x-default': 'CTJH.222.02001.0060.riv'}",
+      "REDACTED FOUNTAIN GATE. 3805"
+    ]
+  },
+  "analysis_fingerprint": "e8ce70c863856ff607175f5f034721e9d4fe9c528dc08f85a2c61b3954db652a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9c\\9cb59e6aad6614b402cc6b17efaa24421628e5d1b80dde8f0ec8ff494523e4a1.v001.json"
+}

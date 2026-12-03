@@ -1,0 +1,1611 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796162103.2509203,
+  "sha256": "f6acc338cd0ff3abb388fca12f3036371d37ef9791a672bb4626336a84181277",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0782.001.0001_R.pdf",
+    "name": "STAT.0782.001.0001_R.pdf",
+    "size": 35447485,
+    "mtime": 1795425314.459695,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0782.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0782.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:54:57Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0782.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0055",
+      "CTJH.222.01011 .0066",
+      "CTJH.221.06041..0001",
+      "CTJH.222.01005.0011",
+      "CTJH.221 .06005.0026",
+      "CTJH.221.06045.0110",
+      "CTJH.221 .06050.0027",
+      "CTJH.221 .06050.0025",
+      "CTJH.221.06050.0101",
+      "CTJH.221.06044.0171",
+      "CTJH.221.06044.0301",
+      "CTJH.221.06046.0160",
+      "CTJH.221.06046.0177",
+      "CTJH.221 .06046.0147",
+      "CTJH.221 .06053.0012",
+      "CTJH.221.06047.0071",
+      "CTJH.221.06047.0001",
+      "CTJH.221.06003.0040",
+      "VPOL.3037.007.0095_E",
+      "STAT.0782.001.0001_R",
+      "STAT.0782.001.0002_R",
+      "STAT.0782.001.0003_R",
+      "STAT.0782.001.0004_R",
+      "STAT.0782.001.0005_R",
+      "STAT.0782.001.0006_R",
+      "STAT.0782.001.0007_R",
+      "STAT.0782.001.0008_R",
+      "STAT.0782.001.0009_R",
+      "STAT.0782.001.0010_R",
+      "STAT.0782.001.0011_R",
+      "STAT.0782.001.0012_R",
+      "STAT.0782.001.0013_R",
+      "COM.0172.0001.0221",
+      "COM.0172.0001",
+      "PS.0623.001",
+      "STAT.0782.001.0014_R",
+      "STAT.0782.001.0015_R",
+      "STAT.0782.001.0016_R",
+      "STAT.0782.001.0017_R",
+      "STAT.0782.001.0018_R",
+      "COM.0172.0001.0154",
+      "COM.0122.0001.0582",
+      "STAT.0782.001.0019_R",
+      "STAT.0782.001.0020_R",
+      "CTJH.222.01011",
+      "CTJH.222.0101",
+      "COM.0078.0001",
+      "STAT.0782.001.0021_R",
+      "COM.0172.0001.0157",
+      "COM.0078.0001.0259",
+      "STAT.0782.001.0022_R",
+      "COM.0078.0001.0092",
+      "STAT.0782.001.0023_R",
+      "COM.0130.0003.0004",
+      "CTJH.221.06041",
+      "STAT.0782.001.0024_R",
+      "STAT.0782.001.0025_R",
+      "COM.0078.0001.0248",
+      "STAT.0782.001.0026_R",
+      "STAT.0782.001.0027_R",
+      "COM.1006.0001",
+      "COM.0007.0002.0033",
+      "COM.0007.0002.0035",
+      "COM.1006.0001.0083",
+      "COM.0007.0002.0043",
+      "STAT.0782.001.0028_R",
+      "COM.1006.0001.0098",
+      "STAT.0782.001.0029_R",
+      "STAT.0782.001.0030_R",
+      "STAT.0782.001.0031_R",
+      "STAT.0782.001.0032_R",
+      "STAT.0782.001.0033_R",
+      "STAT.0782.001.0034_R",
+      "STAT.0782.001.0035_R",
+      "COM.0034.0001",
+      "STAT.0782.001.0036_R",
+      "STAT.0782.001.0037_R",
+      "STAT.0782.001.0038_R",
+      "STAT.0782.001.0039_R",
+      "STAT.0782.001.0040_R",
+      "STAT.0782.001.0041_R",
+      "CTJH.221.06002.01",
+      "CTJH.221.06003.QOOS",
+      "STAT.0782.001.0042_R",
+      "STAT.0782.001.0043_R",
+      "STAT.0782.001.0044_R",
+      "STAT.0782.001.0045_R",
+      "STAT.0782.001.0046_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 35447485,
+    "encrypted": false,
+    "page_count": 46,
+    "pages_examined": 46,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ZÏw¤ﬁ¶}Ú®\tàDiE\u0011?",
+      "f£4\u0007ÕFoB³@ÂÓ¬Æ¯d"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151201181842+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151201182703+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "STAT.0782.001.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "6:27 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "STAT.0782.001.0001.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-01T07:18:42",
+      "xmp_modify_date": "2015-12-01T07:27:03",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-01T07:27:03",
+      "xmpmm_document_id": "uuid:ec36c518-b935-4933-9e61-4d15775a28ef",
+      "xmpmm_instance_id": "uuid:f6f00913-faf7-4a97-a899-2d37b47e607e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 64,
+      "text_pages": 46,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2193,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2999,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2963,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 3188,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2257,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 2606,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2570,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 3232,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 3012,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 3138,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 3367,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 2723,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 2048,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 14,
+          "text_chars": 3165,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 15,
+          "text_chars": 3237,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 16,
+          "text_chars": 2833,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 17,
+          "text_chars": 3178,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 18,
+          "text_chars": 2548,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 19,
+          "text_chars": 2757,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 20,
+          "text_chars": 2261,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 21,
+          "text_chars": 3106,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 22,
+          "text_chars": 3009,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 23,
+          "text_chars": 3134,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 24,
+          "text_chars": 3152,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 25,
+          "text_chars": 3258,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 26,
+          "text_chars": 3026,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 27,
+          "text_chars": 2199,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 28,
+          "text_chars": 3376,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 29,
+          "text_chars": 3185,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 30,
+          "text_chars": 2361,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 31,
+          "text_chars": 3352,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 32,
+          "text_chars": 3102,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 33,
+          "text_chars": 3666,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 34,
+          "text_chars": 3079,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 35,
+          "text_chars": 2564,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 36,
+          "text_chars": 3033,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 610.12,
+            "top": 856.84,
+            "width": 623.12,
+            "height": 869.84
+          }
+        },
+        {
+          "page": 37,
+          "text_chars": 2919,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 38,
+          "text_chars": 3206,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 39,
+          "text_chars": 3083,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 40,
+          "text_chars": 3214,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 41,
+          "text_chars": 2572,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 42,
+          "text_chars": 2926,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 43,
+          "text_chars": 3431,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 44,
+          "text_chars": 3206,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 45,
+          "text_chars": 2392,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 46,
+          "text_chars": 768,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ea2cdf606ac6b7fb988c6fa8148697c01b20958a537ce8f22506ca467932d9fa",
+    "text_chars": 132639,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f6\\f6acc338cd0ff3abb388fca12f3036371d37ef9791a672bb4626336a84181277.v001.txt",
+    "text": "Royal Comm1sst0n n10 lnst•lubonat Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nWitness Statement \nName Archbishop Denis Hart \nAddress REDACTED \nOccupation Archbishop of Melbourne \nDate 19 November 2015 \nIntroduction \n1 My name is Denis Hart. I currently hold the position of Archbishop of Melbourne. \n2 I make this statement in response to a request from the Royal Commission dated 20 October 2015 in \nconnection with a hearing into Case Study 35. It has been prepared with the assistance of \nGilbert+ Tobin and counsel. \n3 This statement Is produced to the Royal Commission on the basis that it will be tendered and \nreceived in evidence by the Commission pursuant to a Summons or Notice, and on the basis that the \nstatement will be treated as evidence pursuant to the Commonwealth or State legislation applicable \nto this Royal Commission case study. \nBackground \n4 I was born at East Melbourne on 16 May 1941 . I was educated in Victoria and I studied for the \npriesthood at Corpus Christi College at Werribee between 1960 and 1963, and at Corpus Christi \nCollege at Glen Waverley between 1963 and 1967. \n5 I was ordained as a priest of the Catholic Archdiocese of Melbourne on 22 July 1967 at St Patrick's \nCathedral in Melbourne. \n6 I have held a series of appointments in the Archdiocese of Melbourne. \n7 I was Chaplain at the Repatriation Hospital In Heidelberg from 20 December 1967 to 20 January \n1968. \n8 I was then assistant priest at North Balwyn (1968), and Assistant Priest and Master of Ceremonies at \nSt Patrick's Cathedral (1969 to 1974), and on 25 March 1970 I was appointed Prefect of Ceremonies \nfor the Archdiocese of Melbourne. This appointment continued until 17 August 1996. \n9 From 1975 to 1986 I was an Advocate and Notary of the Regional Matrimonial Tribunal while residing \nin the North Richmond Parish. I was also the Executive Director of the National Liturgical \nCommission of the Australia Catholic Bishops' Conference from 1 July 1975 until 1 July 1990. The \nAustralia Catholic Bishops' Conference is the permanent national assembly of Bishops In Australia. \nP:ige 1 \nSTAT.0782.001.0001_R\n \nRoyal Commission into Institutional Responses to Child SeJ<ual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n10 On 28 January 1987 I was appointed Parish Priest at St Joseph's, West Brunswick. I held this \nposition until 20 December 1996. \n11 On 1 September 1996 I was appointed Vicar General and Moderator of the Curia of the Archdiocese \nof Melbourne. I also subsequently became a Diocesan Consultor. I had various additional roles within \nthe Archdiocese as Vicar General, including Chairman of the Diocesan Liturgical Commission, \nDeputy Chairman of the Diocesan Extension and Maintenance Fund, and Deputy Chairman of the \nDiocesan Finance Council. \n12 I was named an Auxiliary Bishop of the Archdiocese of Melbourne on 10 November 1997. I was \nconsecrated as a Bishop on 9 December 1997. I was also appointed to the position of Titular Bishop \nof Vagada. \n13 On 22 June 2001 I was appointed Archbishop of Melbourne. \n14 In May 2012, I was elected to the position of President of the Australia Catholic Bishops' Conference. \nI will hold that position until the meeting of the Conference to be held in May 2016. \nCommission Request \n15 The Commission has requested that I address a number of topics. The full details of those topics are \noutside my personal knowledge. In addressing the topics much of what I say is based upon \ninformation and belief having reviewed relevant documents of the Catholic Archdiocese of Melbourne \nthat have been produced to the Commission pursuant to summonses to produce. The documents \nthat I have reviewed include documents of my predecessor Archbishops going back to the early \n1950s. \n16 While I have been a priest of the Archdiocese of Melbourne for 48 years, my leadership \nresponsibilities within the Archdiocese commenced with my appointment as Vicar General by the \nthen newly appointed Archbishop George Pell on 1 September 1996. Prior to becoming Vicar \nGeneral, I had some involvement with Archbishop Frank Little initially as the Master of Ceremonies at \nSt Patrick's Cathedral and later as the Prefect of Ceremonies for the Archdiocese from 1970 to 1996 \nand as an Advocate and Notary of the Regional Matrimonial Tribunal from 1975 to 1985. My role as \nPrefect of Ceremonies meant that I was responsible for organising all of the major liturgical events of \nthe Archdiocese involving the Archbishop, Auxiliary Bishops as well as local, national and \ninternational events in Melbourne such as the Eucharist Congress in 1973 and the Papal Visit in \n1986. \n17 While my direct knowledge and experience of Archbishop Little was that he was a kind and pastoral \nArchbishop supportive of his priests, he never discussed with me matters relating to clergy or the \nadministration of the Archdiocese. I was however able to observe something of his leadership style \nand the impact on him of filling a demanding and challenging role such as the Archbishop of \nMelbourne. \nI S.gnatll'e P...,e 2 \nSTAT.0782.001.0002_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n18 It is apparent from my review of the records relating to the Parish of Doveton, and relating to the \nseven priests the focus of this hearing, that common features emerge which point to the failure of \nprocess and the poor handling and response to complaints which came forward to the Archdiocese \nwhich, if they had been dealt with promptly and effectively, would have prevented further abuse and \nsuffering from occurring. These features include: \nthe absence of adequate policies, processes and procedures to deal with complaints of abuse \nwhen they were received; \nwhere policies, processes and procedures did exist, the failure to implement and follow their \nrequirements; \nthe failure by Church leaders to listen when complaints were made and then to have those \ncomplaints investigated and acted upon; \nthe failure to act upon credible information which was indicative of risk, but instead requiring \n\"proof' of allegations or the involvement of police before being willing to act; \nin some cases discouraging those who wished to make complaints from doing so; \nprocrastination and an unwillingness to confront difficult decisions particularly where they \ninvolved acting against priests; and \nthe failure to withdraw priests from involvement with children or from ministry when the \nevidence of their inadequacies or wrong doing was clear. \n19 I have previously commented that the Church failed to recognise that we had paedophiles in our \nmidst. What is now apparent to me is that there was knowledge of their existence and that we failed \nto act to have them withdrawn from ministry and referred to the police. I am appalled by the actions \nof these criminal paedophiles against the weakest and most defenceless in our community, and by \nour failures to act which placed children at risk of abuse. \n20 I am also appalled by the number of priests who have perpetrated abuse, and the damage which \ntheir actions have done to their victims and families, and to the reputations and good standing of the \nmany, many fine priests who have served faithfully and selflessly in the Archdiocese. \n21 I renew my apology to the children who were victims and their families who also suffered. I am truly \nsorry for the abuse perpetrated on you and the impact of that abuse on your lives. Any apology must \nhowever be coupled with a commitment to ensure that we do not see a repeat in the years to come \nof the tragic and appalling abuse which occurred in our past. I make that commitment. \n22 Determined efforts have been made both by my predecessor and myself to ensure that we place the \nsafety of children foremost in all our considerations. The changes which the Church has made \ntogether with changes in the community through the introduction of mandatory reporting and Working \nPage 3 \nSTAT.0782.001.0003_R\nRoyal Commission into lnst11utlonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nwith Children Checks reduce the risk of abuse occurring. I am confident that these measures can be \nfurther improved through the implementation of the recommendations made by the Royal \nCommission. \nInvolvement in professional standards matters before 1996 \n23 In order to explain my own involvement in relation to the handling of complaints within the Diocese, \nand to provide some context for the way In which the Archdiocese deals with complaints, I first \noutline below my own Involvement in the handling of professional standards matters within the \nArchdiocese, and the processes which have applied in the Archdiocese. \n24 My appointment as Vicar General to Archbishop Pell on 1 September 1996 was my fi rst role within \nthe administration of the Archdiocese. Before then, my only involvement in issues of child sexual \nabuse had been presenting cases for laicisation including in relation lo Michael Glennon. When I \nbecame Vicar General I had no specific knowledge of or involvement in any particular cases of child \nsexual abuse other than in connection with the laicisation of Michael Glennon. \n25 It appears that prior to my appointment, my predecessor as Vicar General, Monsignor Gerald \nCudmore, was responsible for dealing with complaints to the Archdiocese of child sexual abuse, on \nbehalf of Archbishop Little. I did not receive any handover from Monsignor Cudmore. \n26 At about the time of my appointment on 1 September 1996, Archbishop Pell told me that the \nestablishment of a new set of initiatives for responding to complaints of child sexual abuse was \nimminent, and that this would mean that I would not be involved in complaints of child sexual abuse \nin the same way that Monsignor Cudmore had been involved as Vicar General. \n27 As Vicar General, after 1 September 1996, I had some involvement in assisting Archbishop Pell with \nthe establishment of the Melbourne Response, but this was not one of my primary responsibilities. \nArchbishop Pell was driving the creation of the Melbourne Response, and I assisted him when \nrequested on discrete matters. \n28 As Vicar General I was responsible for the general administration of the Archdiocese, and that was \nmy focus in the first few months in the role. \n29 I replaced Monsignor Cudmore for a short period from about 1 September 1996 as the Chair of the \nVictorian Professional Standards Resource Group. However, shortly after the establishment of the \nMelbourne Response on 30 October 1996, although such a group continued after the introduction of \nTowards Healing, without the formal involvement of the Archdiocese, I was no longer involved with its \nwork and was replaced as its Chair. \n30 On 30 October 1996, the Archdiocese announced the establishment of a new initiative to respond to \ncomplaints of abuse committed by a priest of the Archdiocese or by any religious or lay person \nworking within the Archdiocese [CT J H.221 .04015.001 8). The Initiative came to be known as the \nMelbourne Response. \nr.;: .. + ~i.u w·- M ~ Page 4 I \nSTAT.0782.001.0004_R\nRoyal Commission nto lnstolu~onal Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n31 After I became Archbishop in June 2001 , I decided to continue the Melbourne Response. I believed \nthat it was working effectively to deliver outcomes for victiO)S, and that having an Independent model \nfor considering cases remained appropriate tor the Archdiocese. As a result, the Melbourne \nResponse continues in operation within the Archdiocese today. \n32 As the Archbishop, I have the overall responsibility for the operation of the Melbourne Response, but \nin relation to individual claims, my role is limited to acting on the recommendations of the \nIndependent Commissioner and the Compensation Panel, providing apologies to the victims, and \nauthorising payments to them in accordance with the Panei's recommendations. \n33 Until recently, the Archdiocese did not hold detailed information about particular claims of abuse and \nmy knowledge of the details of any victim's abuse was limited to the amount of compensation \nrecommended by the Compensation Panel. In recent years I have sought to address this issue by \nhaving more information about the particular person and their situation provided to me, so that a \nmore personal apology can be sent. \nCommission Request - Roles and Responsibilities \n, 34 The Commission has asked me to address the roles and responsibilities of a number of \nArchdiocesan bodies or committees between 197 4 and 1996, and the roles of individuals holding \ncertain positions in the Archdiocese, in relation to complaints and allegations against priests or \nreligious holding appointments in the Archdiocese, including their role in: \nmanaging the complaint process; \ndetermining what action to take about the complaint; \nrisk assessment; \ninvestigating the complaint; \ndetermining what action to take following investigation, including referring the complaint to \nany person or agency; \ntaking disciplinary action, including administrative or other leave and removal of faculties; \nresponse to the complainant; \nto whom or what any part of the process. including receipt of the complaint, should be \ndisclosed or reported; and \nrecord keeping. \nSTAT.0782.001.0005_R\nRoyal Commission into lnsbluuonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n35 In describing the bodies below, I use the present tense, as the description is based upon my current \npersonal knowledge. I do not believe that there was any material difference in these descriptions for \nthe period 1974 to 1996 under Archbishop Little. \nThe Archbishop \n36 The Archbishop of Melbourne is responsible for the pastoral care of the Archdiocese. He is vested \nwith all powers necessary for the exercise of his pastoral office save for matters reserved to the \nPontiff or to some other ecclesiastical authority. The power to laicise a priest is an example of such a \npower reserved to the Pontiff. \n37 Among the Archbishop's ultimate responsibilities is the power to appoint a priest to a particular \nposition or transfer him within the Archdiocese, or to remove his clerical faculties. The exercise of the \nArchbishop's powers of appointment of clergy is not subject to the sanction of any other person or \nbody within the Archdiocese. \n38 The relevant persons and bodies within the Archdiocese of Melbourne that have administrative and \nadvisory functions are explained below. \nAuxiliary Bishops \n39 There are currently four Auxiliary Bishops in the Archdiocese of Melbourne each appointed to one of \nits four regions (Northern, Southern, Eastern and Western). Until 1987 there were three Auxiliary \nBishops, and correspondingly, only three regions. The Auxiliary Bishops assist the Archbishop in his \npastoral care of the Archdiocese and give their attention to specific portfolios such as: religious \neducation; social services; evangelization and mission; and tertiary education and youth. \n40 The Auxiliary Bishops do not have the plenary powers of a Diocesan Bishop. Rather, they are subject \nto the direction of the Diocesan Bishop, which in the case of Melbourne is the Archbishop. \nVicar-General \n41 The Vicar General is the principal vicar of the Archbishop and his role is to assist the Archbishop in \nmatters of general and personnel administration. The Archbishop can delegate much of his executive \npower to the Vicar General but the Vicar General works in accordance with the mind of the \nArchbishop and subject to his direction. \n42 The Vicar General is the Chair of the Personnel Advisory Board, the Diocesan Pastoral & \nDevelopment Fund and the Planning Building and Finance Committee. He also deals with matters \nsuch as dispensations, special appeals and clergy personnel management. \nSignature Pa~ \nSTAT.0782.001.0006_R\nRoyal Commission into lnsllluoonal Responses lo Child Sexual Abuse \nCose Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nCuria \n43 The role of the Curia is to advise and assist the Archbishop in his pastoral care and general \nadministration of the Archdiocese. \n44 The Curia is comprised of the Vicar General and the Auxiliary Bishops for the four regions of the \nArchdiocese. The Vicar General is the pre-eminent official within the Curia. \n45 The composition of the Curia is determined by convention and has remained the same since \nArchbishop Knox was Archbishop of Melbourne. \n46 The Diocesan Financial Administrator (known in the Archdiocese of Melbourne as the Executive \nDirector Administration) is not a member of the Curia but usually attends part of the meeting in order \nto report on administrative matters for which he is responsible. \n47 The Curia typically meets fortnightly and the Vicar General is responsible for keeping the minutes. \nCollege of Consultors \n48 The functions of the College of Consultors are determined by Canon Law and include being \nconsulted by the Archbishop concerning the appointment or dismissal of the Diocesan Financial \nAdministrator and other administrative acts of major importance. \n49 If there is a vacancy in the office of Archbishop the College governs the Archdiocese pending the \nelection by the College of a Diocesan Administrator. \n50 The College is chaired by the Archbishop and comprises: the Vicar General; the four Auxiliary \nBishops and up to a total of twelve members in addition to the Archbishop, appointed by the \nArchbishop from the Council of Priests. The College typically meets quarterly. \nPersonnel Advisory Board (PAB) \n51 The Personnel Advisory Board {the PAB) has existed since 1984 and advises the Archbishop in \nrelation to the appointment of priests to various positions within the Archdiocese. Prior to 1984 this \nadvisory responsibility lay with the College of Consultors. While the PAS provides advice and \nrecommendations to the Archbishop, it has no authority in relation to the making of appointments. \nSuch authority rests with the Archbishop. \n52 The PAB is chaired by the Vicar General and also comprises the Director of Ministry to Priests and \nother priests appointed by the Archbishop. \n53 The PAB typically meets monthly if there are vacant parishes to be filled, priests requiring a transfer \nor new priests arriving into the Archdiocese. Meetings are not held if there are no appointments \nrequiring consideration. \nWitness Page 7 \nSTAT.0782.001.0007_R\nRoyal Commisst0n nto Institutional Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han \nThe Catholic Education Office Melbourne \n54 The Catholic Education Office is responsible for the support and management of the diocesan \nschools within the Archdiocese. However, the Parish Priest is the employer of the principal and \nteachers at parish schools. The Catholic Education Office is subject to the direction of the \nArchbishop; it has no separate legal personality. \n55 My review of the documents for the purposes of this hearing shows that from time to lime the \nCatholic Education Office received a number of complaints about the conduct and behaviour of Fr \nPeter Searson (Searson) when at Ooveton, and to a much lesser extent, in relation to Fr Baker. \nMembers and consultants of the Catholic Education Office could liaise with a Parish Priest, such as \nSearson, in relation to some issues that might be raised. However, the Catholic Education Office had \nno ability to take the type of action that was required in relation to Searson, such as suspension or \nremoval of faculties, or placement on administrative leave. Those powers lay with the Archbishop. \nRoles and responsibilities within the Archdiocese in respect of complaint handling between 1974 \nand 1996 \n56 In addressing this question, I focus on complaints relating to child sexual abuse on the basis of my \nunderstanding of what the position was based upon information in my possession. \n57 Prior to the introduction of the Melbourne Response in October 1996 the process for removing a \npriest was governed by the provisions of Canon Law (Canons 1740 to 1747). In practice, these \nprocedures were not frequently used, and the Archdiocese does not appear to have followed any \nformal procedure for the handling or investigation of complaints made against priests or religious \nholding appointments within the Archdiocese. This was the case whether the complaint involved an \nallegation of sexual abuse or matters of general behaviour. This ad hoc approach to the handling of \ncomplaints was wholly inadequate. \n58 To the extent that there was any convention or protocol in relation to such complaints, it was \ninformed by the understanding of clergy, religious and officers within the Archdiocese that the \nauthority and capacity to act on serious complaints lay solely with the Archbishop. \n59 There were many possible pathways for a complaint. However the particular pathway emerged not \nfrom any established procedures, but rather from the complainant's initial point of contact. For \nexample, a complaint involving a victim in the setting of a Diocesan school may have been \ncommunicated to the Archdiocese through the channels of the Catholic Education Office, but it need \nnot have been. The same complaint could just as likely be transmitted directly to the Vicar General, \nor indirectly via another path, depending on the circumstances of the initial report of the complaint. \n60 The Curia, the College of Consultors and the PAB were not responsible for the recording, \ninvestigation. monitoring or general governance of complaints. These responsibilities lay solely with \n+ \nSTAT.0782.001.0008_R\nRoyal Commission into lnsUlut1onal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbi shop Denis Hart \nthe Archbishop who had the capacity to request the Vicar General or an Auxiliary Bishop to make \nenquiries. \n61 I believe that Archbishop Little's practice was to retain correspondence in relation to serious \ncomplaints, including complaints of sexual misconduct or sexual abuse. in files kept in his office and \navailable only to him, which were separate from the regular personnel files of priests. I believe that \nArchbishop Little kept much information to himself. Later in the period under consideration, when \nMonsignor Cudmore was Vicar-General, I believe that Monsignor Cudmore kept notes, many of them \nhandwritten, as is evident from the documents that have been produced. I believe that Monsignor \nCudmore's own practice was to open a \"red file\" where there was a serious complaint. \n62 In preparing this statement I have reviewed the material to hand relating to the seven named \noffender priests as well as material relating to other complaints of sexual abuse. It is apparent that \nrelevant pieces of information were transmitted to Archbishop Little from time to time, but there was \nno response or, at least, an inadequate response by him. In at least one case (Fr Baker), the \nresponse from Archbishop Little was entirely inappropriate. Certainly, none of the seven matters was \nproperly investigated. \n63 I understand that from 1993 to 1996 Monsignor Cudmore, as Vicar General, received complaints and \noffered counselling and other support to victims. Monsignor Cudmore was assisted in this regard by \nthe Pastoral Response Office which was established in the Archdiocese in 1994. \n64 These developments were a more pro-active attempt to investigate and respond to complaints of \nsexual abuse but ultimately the Vicar General was limited by the lack of a proper comprehensive \nsystem for the investigation of complaints and the apparent reluctance of Archbishop Little to act \ndecisively. \nPolicies, Procedures and Guidelines \n65 I have been asked by the Commission to identify any document containing policies, procedures or \nguidelines which applied in the period 1974-1996 in relation to complaints against priests or religious \nholding an appointment with the Archdiocese of Melbourne. \n66 From 1974 until I became Vicar General in September 1996, I held appointments outside the office of \nthe Archbishop. As a result, my comments on the policies, procedures and guidelines which applied \nduring this period are based almost entirely on the records held by the Archdiocese, and are subject \nto any limitations in those records. \n67 Of the policies and procedures I have identified as relevant during the period 1974-1996, some were \ndeveloped and released at a national level, through the Australian Catholic Bishops Conference, \nwhile others appear to have been developed within the Archdiocese of Melbourne. \nPa~ \nSTAT.0782.001.0009_R\nRoyal Comm1ss10n onto lnsMutional Responses lo Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n68 At the national level, I am aware now that during the relevant period, the ACBC produced a series of \nprocedural guidelines which applied to the handling of complaints or allegations of child sexual abuse \nagainst members of the clergy. These documents Include: \na) ACBC, Special Issues Committee, \"Protocol for Dealings with Allegations of Criminal \nBehaviour\", November/December 1989; \nb) ACBC, Special Issues Committee, \"Protocol for Dealing with Allegations of Criminal \nBehaviour\", April 1991; and \nc) ACBC, Special Issues Committee, \"Protocol for Dealing with Allegations of Criminal \nBehaviour\", April 1992. \n69 The ACBC Protocols listed above set out the procedures which should be followed on receipt of a \ncomplaint of child sexual abuse by a member of the clergy. These Protocols came into effect \nnationally, and applied to all dioceses across Australia, including the Archdiocese of Melbourne. \n70 At the Diocesan level, in 1996, the Archdiocese under the leadership of then Archbishop Pell was \nresponsible for a major initiative in developing procedures for the handling of complaints, the \nMelbourne Response. The components and procedures of the Melbourne Response were \nintroduced by Archbishop Pell within three months of his installation as the Archbishop of Melbourne \non 16 August 1996. The Melbourne Response was announced on 30October1996. \n71 The Melbourne Response remains in place today as the procedure which applies to the handling of \ncomplaints of sexual abuse by clergy and religious who hold appointments in the Archdiocese of \nMelbourne. The details of the development of the Melbourne Response are set out in paragraphs \n37-80 of the statement of Cardinal George Pell dated 7 August 2014 to Case Study 16 of this \nCommission. In my statement to that Case Study dated 8 August 2014 I also outlined the operation \nof the Melbourne Response at paragraphs 23-74. \n72 I have also identified an Archdiocesan Protocol which applied in the period leading up to the \nintroduction of the Melbourne Response, in addition to the ACBC protocols. That Protocol appears \nto have been introduced in 1994, and is titled \"Interim Procedures to be followed where a Priest is \nAccused of Sexual Abuse\" [CT JH.221.10021 .0054). \ni3 I did not recall the Interim Procedures prior to my preparation for this hearing, and I am not aware of \nthe extent to which the Procedures were followed in practice by the Archbishop or any person \nengaged in dealing with complaints of sexual abuse by clergy within the Archdiocese of Melbourne. \ndo not believe that I have seen any reference to the application of the Interim Procedures in my \nreview of material relating to the handling of specific complaints or allegations in the course of \npreparing this statement. \n74 The Interim Procedures provided that a Professional Standards Standing Committee was to be \nestablished by the Archbishop. The Committee was to be chaired by the Vicar-General and to \nPage 10 \nSTAT.0782.001.0010_R\nRoyal Commission into lns11tuto00al Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Arc hbishop Denis Han \ncomprise at least a parish priest, a canon lawyer, a medical doctor, a psychologist and a civil lawyer. \nThe Committee was also to include at least one woman. \n75 Under the Interim Procedures the Committee was to play a role in the handling and investigation of \ncomplaints. Its role in relation to a complaint of sexual abuse by a member of the clergy was to \ndecide if there was a case to answer or if further investigation was warranted. Under the Interim \nProcedures, the Vicar-General was to nominate a delegate to conduct an inquiry and investigate any \nallegation of sexual abuse, Including interviewing the complainant, the offender and other persons. \nWhere a priest admitted to a complaint, or the PSSC after investigation decided there was a basis for \nthe complaint, the priest would be placed on administrative leave. \n76 I am aware that the Archdiocese of Melbourne established a Professional Standards Standing \nCommittee in June 1995. That Committee was chaired by the Vicar-General, then Monsignor Gerald \nCudmore, and included as members Sister Mary Wright IBVM, Fr Paul Dalton PP, Dr Margaret \nHowsom, Dr D Horgan and Mr Bernard Bongiorno QC. The members were appointed for a 3 year \nterm beginning on 1 July 1995. It is unclear from the records of the Archdiocese how frequently the \nCommittee met, and minutes for the Committee have not been located. \n77 Notwithstanding the role the Committee appears to have been intended to play under the interim \nprocedures, I have seen no documents evidencing the Committee being involved in dealing with or \ninvestigating complaints of abuse in the Archdiocese. \n78 In relation to the procedures which applied nationally, the April 1992 ACBC Protocol for Dealing with \nAllegations of Criminal Behaviour required each Province to establish a Special Issues Resource \nGroup, consisting of personnel skilled in dealing with allegations of criminal behaviour. \n79 Under the Protocol, the personnel of the Special Interest Resource Group were to be available to the \necclesial authority as required for the purpose of providing advice, conducting or assisting with \ninvestigations, and managing c.ontact with the media. The protocol provided that information of \nalleged criminal behaviour should immediately be referred by the ecclesial authority to the relevant \nSpecial Issues Resource Group. The Group was then required to assist the ecclesial authority to \ninvestigate the complaint. \n80 It would appear that a Special Issues Resource Group was established in accordance with the \nprovisions of the ACBC 1992 Protocol. The group comprised the then Vicar-General, Hilton Deakin, \nSister Leonie Mayne RSJ for the Conference of Leaders of Religious Congregations in Victoria, Fr \nGerald Gallagher for the Diocese of Sandhurst, Fr John Allen for the Diocese of Sale, Fr Dan Tarpy \nfor the Diocese of Ballarat and Monsignor Cudmore. \n81 The group appears to have been created as the successor to a group which had been established in \n1991 by Archbishop Little, the Regional Committee on Special Issues. That was a Victoria-wide \ncommittee which included nominees from the dioceses of Ballarat, Sale, and Sandhurst, as well as a \nP.;e 11 \nSTAT.0782.001.0011_R\nRoyal Comm1ss10n into lnstilullonat Responses 10 Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nnominee from the Conference of Leaders of Religious Congregations in Victoria. Minutes have been \nlocated for meetings of the SIRG in 1993 and 1994. \n82 Again, notwithstanding the role and purpose of the Special Issues Resource Group as set out in the \n1992 ACBC protocol. I have not seen any documents showing the Special Issues Resource Group \nplaying a role in the investigation of complaints in the period of its existence. \n83 In May 1994, the Special Issues Resource Group changed its name to the Professional Standards \nResource Group. \n84 I am aware of only one other committee established during the period 197 4 to 1996. I have \nreviewed the minutes of the Curia meeting of 16 June 1988 and I note that the Curia agreed to \nestablish a committee to meet and draw up guidelines in relation to sexual molestation. The \nmembers of the committee were the Vicar-General, Monsignor Hilton Deakin, Peter O'Callaghan QC, \nDr Eric Seal (a psychiatrist) and Fr Dan Torpy (a psychologist). Again, there is no record of this \ncommittee dealing with complaints of abuse In the Archdiocese, nor are there any records of \nmeetings of the committee. \n85 I am also aware of a document titled \"Code of Ethics for Clergy\", which was adopted by the \nArchdiocese in June 1995, and issued to all diocesan clergy in the following month \n[CT JH.221 .10021 .0001 at 0002]. The Code refers to the Interim Procedures. and includes a \nprovision that clergy are aware of and willing to abide by the Interim Procedures. \n86 The adoption of the Code followed consultations at the Senate of Priests, the Special Issues \nResource Group and the Professional Standards Resource Group in 1994 and 1995. At a meeting \non 3 February 1995, the PSRG recommended that the Code of Ethics for Clergy be promulgated by \nthe Archbishop. \n87 I understand that a revised version of the Code of Ethics was sent to priests in August 1995 \n[CT JH.221.10021.0012]. \n88 The position of the Catholic Education Office (CEO) in terms of the policies and procedures which \napplied to the CEO and Catholic schools from 197 4 to 1996 is addressed in the statement of \nMonsignor Thomas Doyle to this Case Study. \nResponse to complaints in respect of Fr Searson at Doveton \n89 The Commission has asked me to address the response of the Archdiocese of Melbourne to \ncomplaints made in respect of Searson during his appointment to the Holy Family Parish Doveton, \nand also during his appointments at the following locations: \nSt Peter and St Paul Parish, South Melbourne \nSt Cecilia Parish, Camberwell \nSTAT.0782.001.0012_R\nRoyal Commission into lnsbtutJOnal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nMount Waverley Parish \nAltona P~rish \nOur Lady of Mount Carmel Parish, Sunbury \nSalesian College Rupertswood \nElsternwick Catholic Blind Community or Villa Maria Society for the Blind \nMarist Brothers Agricultural College Mount Gambier. \n90 Searson was born in 1923. He was ordained in Rome in 1962. Prior to this. from 1939 to 1958, \nSearson had been a Maris! Brother known then as Brother Bonaventure. \n91 Searson was convicted of an offence relating to the physical (non-sexual) assault of a child in 1997. \nHe died on 20 June 2009. \n92 Searson held the following appointments as a priest of the Archdiocese [CT JH.221 .06039.0333]: \nAssistant Priest, Carlton, from November 1962 to March 1966; \nAssistant Priest, South Melbourne, from March 1966 to January 1968; \nAssistant Priest, Camberwell South, from January 1968 to February 1969; \nAssistant Priest, Mt Waverl ey, from February 1969 to March 1972; \nAssistant Priest, Altona, from March 1972 to January 1974; \nChaplain to the Catholic Blind Community, from January 1974 to June 1977; \nParish Priest, Sunbury, from June 1977 to January 1984; and \nParish Priest, Doveton, from January 1984 to March 1997. \n93 I had no Involvement in respect of Searson until after I became Vicar General in September 1996. In \nrelation to events that occurred prior to 1996, the information that I set out below is based on \ninformation in documents held by the Archdiocese in its files concerning Searson and documents in \nthe tender bundle provided by the Royal Commission in respect of Searson. \n94 I have not seen any document which sets out a complaint against Searson that was made to the \nArchdiocese before he was appointed to Sunbury. \n95 I am aware that there were complaints made about Searson during his time at Sunbury. The \ncomplaints included a letter from Mr Quin to Archbishop Little in which Mr Quin stated that he had \nSTAT.0782.001.0013_R\nRoyal Commission into lnst1tu11onal Responses to Child Sexual Abuse \nCase St udy 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \ninstructed his children to refuse to be called to Fr Searson's office unless accompanied by another \nchild or an adult [COM.0172.0001.0221]. I am aware that the Independent Commissioner, Mr \no ·callaghan, has accepted complaints from victims of Searson at Villa Maria and at Sunbury. I am \nunaware of complaints of this nature arising from South Melbourne, Camberwell, Mt Waverley, \nAltona or Rupertswood in Sunbury. The Maris! Brothers College at Mount Gambier in South \nAustralia is outside the Archdiocese of Melbourne. I understand the Marist Brothers have received \ncomplaints relating to Searson's time at Mount Gambier. \nSunbury \n96 Searson was appointed as the Parish Priest in Sunbury in June 1977. \n97 From around 1982 complaints about Searson were made by parishioners, school personnel, and \nSearson's assistant priest (Fr Phil O'Donnell}, to senior diocesan personnel, including Archbishop \nLittle and Bishop O'Connell, who was then the Auxiliary Bishop for the region in which Sunbury was \nsituated. \n98 From the information contained In the documents, the complaints made during Searson's time in \nSunbury largely fall Into two broad categories - complaints about Searson's financial management of \nthe parish, and complaints about his relationships and communication with parishioners, school staff, \nand other clergy [see COM.0172.0001 .0221, COM.0172.0001 .0220, PS.0623.001 .0008, \nCT JH.221.06039.0169, CT JH.221 .06039.0167; CT JH.222.02002.0051 ; CT JH.222.01 011 .0080]. For \nexample, in an undated letter from around May 1982, a parishioner in Sunbury reported to \nArchbishop Little that the \"principals and staff of our schools are working under extreme provocation \nfrom autocratic decisions and lack of sincere communication from Fr. Searson ... \" \n[COM.0172.0001 .0221]. \n99 The minutes of meetings of the Diocesan Consultors and the Personnel Advisory Board show that \nthere were a number of discussions about the Parish of Sunbury in 1982 and 1983. For example, at \nthe meeting of the Diocesan Consultors held on 29 June 1982, the minutes record \"It was agreed \nthat the personnel situation in the Parish of Sunbury requires constant review' \n[CT J H.221 .06058.0014]. \n100 Although there were complaints made about Searson during the time he was at Sunbury, the \ndocuments I have reviewed from that period do not appear to disclose any contemporaneous \ncomplaints of sexual misconduct being made against him while he was in Sunbury. \n101 Based on the material I have reviewed, the response of the Archdiocese to the general complaints \nthat were being raised about Searson at Sunbury was inadequate. The approach appears to have \nbeen simply to monitor the situation. Archbishop Little did respond to some complaints that were \nmade (see for example Archbishop Little's letter to Mr Quin dated 5 May 1982 \n[COM .0172.0001 .0220]), but there seems to have been no investigation of the matters being raised \nagainst Searson at that time. \nI SQ\"alure w.~ Page 14 \nSTAT.0782.001.0014_R\nRoyal Commission into Institutional Responses 10 Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n102 I have reviewed a note dated 17 November 1983, which I believe was typed by Archbishop Little \n[COM.0172.0001 .0227], summarising a meeting in which Searson asked Archbishop Little for a \ntransfer at the beginning of 1984. \n103 Searson was subsequently appointed to the position of Parish Priest al Doveton from January 1984. \nDoveton \n104 The material I have reviewed with respect to Searson's time at Doveton suggests that Searson \ncaused further damage in Ooveton, creating havoc for both parish life and the Holy Family School. \nThe documents I have read record a staggering number of complaints about Searson, starting almost \nimmediately after he became Parish Priest in 1984. Complaints were made to the Catholic Education \nOffice, to the Vicar General, to the Bishop for the region, and to the Archbishop himself. They were \nmade, and made repeatedly, by parishioners, the principals of the school, teachers at the school, and \nthe parents of school students. \n105 The complaints against Searson at Doveton varied enormously in type and seriousness. Many of the \ncomplaints were very serious. Some were about financial and general mismanagement of the parish \nand the school, but most were about his aggressive and intimidating behaviour, and his treatment of \nthe school principal and teachers, parents, children and parishioners. \n106 Most of the complaints about Searson at Doveton were not about sexual misconduct. But amongst \nthe many complaints coming to the Archdiocese and the Catholic Education Office about him, were \nsome very significant complaints of sexual conduct towards children. Two complaints in particular \nwere extremely serious. One related to abuse in the confessional. That complaint was ultimately the \nsubject of findings by the Independent Commissioner, some 12 years after the conduct had first been \nreported. The other related to abuse in a car. \n107 The material I have reviewed in relation to Ooveton shows a complete failure of process as to the \nhandling of the complaints by the Archdiocese. In the Archdiocese, complaints received by the Vicar \nGeneral, either directly or via the Catholic Education Office, appear in many cases to have been \nreported to the Archbishop. but the lack of any action appears not to have been re-visited. Many such \ncomplaints are documented on the file. \n108 Multiple complaints were also received by the Catholic Education Office, typically by report to the \nEducational Consultant responsible for Doveton. That person looks into the complaint and obtains \nthe facts • .-and then reports the complaint to someone senior in the Catholic Education Office, usually \na Co-ordinating Chairperson or the Director or his Deputy. Such reports were made orally and in \nwriting, and many were then referred from the Catholic Education Office to the Vicar General or the \nArchbishop. \n109 Wherever a complaint was made, unless it came directly to the Archbishop, the approach appears to \nhave been to escalate it through the Archdiocese, from the Vicar General or the Catholic Education \nPage~ \nSTAT.0782.001.0015_R\n \nRoyal Commission 1n10 lns111u11ona1 Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Arc hbishop Denis Hart \nOffice, to the Archbishop - and then to wait for the Archbishop to take action, since he alone had the \nauthority needed to discipline or remove a priest. \n110 Until the Independent Commissioner became involved in late 1996, no proper and thorough \ninvestigation of any of the complaints about Searson appears to have been carried out. No \ndisciplinary action was taken against Searson until 1993 when he was issued with a canonical \nwarning. Even then, the canonical warning related to a complaint that was far less serious than some \nof the other complaints which had been made. \n11 1 The result of this process was. overall, simply inadequate. Archbishop Little's reluctance to take any \neffective action to remove, restrain or discipline Searson meant that he remained at Doveton for \nthirteen years, despite continuing pleas for his removal. His presence there was an ongoing threat to \nchildren, and a cause of widespread distress and unhappiness amongst parishioners. It is clear that \nthe Archdiocese failed in its duty to the parishioners and children of Doveton, and I want to express \nmy profound apology to them. \n112 Moreover, Searson caused profound and permanent harm to a number of children who have had to \nlive with the impact of his abuse. I have been distressed by the evidence, and I want especially to \nexpress my apologies to all the victims of Searson's abuse and to their families. \n113 I set out below further information in respect of the response of the Archdiocese to some of the many \nserious complaints that were made. \nComplaints raising sexual misconduct \nPrior to November 1985 \n114 The documents I have reviewed record that prior to November 1985 a number of serious complaints \nwere made against Searson in Doveton, and reported through to the Catholic Education Office: \n(a) Searson was reported to have spoken to a girl about her size, and tickled her stomach. \nSearson was also said to have made comments about another \"oversize girf' saying \"donY \nyou ever look at yourself in the shower''. There is also a reference to one of the girls being the \n\"same one whom Father had cuddled In the sacristy in February''. [CT JH.222.01010.0008) \n(b} A student had said she did not want to go to confession because Searson always wanted her \nto sit on his knee, and that he had done this since her first reconciliation. \n[CT JH.222.01010.0008) \n(c) Searson was reported to have been tape recording a child when she gave her confession, and \none teacher said that Searson had told her in respect of the children's confessions, \"when it \nstarts to hot up I'll put on the tape\". [CT JH.222.01010.0002, CT JH.222.01010.0009) \nPag~ \nSTAT.0782.001.0016_R\nRoyal Comm1ss1on nto lnst11ut1onal Responses to Chlld Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n(d) Searson was asking children to kneel between his legs when they went to reconciliation. \n[CT JH.222.01 01 0.0004) \n115 In each case, the complaint was received by the Educational Consultant for Doveton (who was Mr \nDooley in 1985), and reported up to more senior personnel of the Catholic Education Office (usually \na Co-ordinating Chairperson or the Director, Fr Doyle). In the case of the complaints at (c) and (d), \nthe documents record that those complaints were also then reported through to the Vicar General \n(who was at that time Monsignor Connors). However, I would expect that Fr Doyle reported all of \nthese matters (which were serious) to Archbishop Little, in their regular meetings. \n116 I have read a memorandum from Monsignor Connors to Archbishop Little dated 31October1985 in \nrespect of the complaints at (c) and (d) above [COM .0172.0001.0224). In the memorandum, \nMonsignor Connors states that he had discussed the allegations with Searson. Searson is recorded \nas having said that the tape recorder was used to play hymns, and that he would insist upon the use \nof a kneeler in future. The documents do not record any other formal investigation of these matters. \nNovember 1985 \n117 I have read a letter dated 20 November 1985 from Mr Dooley to Fr Doyle in respect of an issue \nraised by a parent of a child at Holy Family School [CT JH.222.01010.0012; CT JH.222.01011 .0011). \nThe parent had \"indicated concern about what they saw as a sexual advance to their daughter by \nFather Searson during reconciliation. nThis is obviously an extremely serious allegation. The letter \nrecords Searson's denial of the allegation. \n118 The nature of the incident itself is not described in the letter, nor in any other document I have seen \nfrom 1985. \n119 The complaint appears to have been reported to Monsignor Connors as the Vicar General. \n120 I have seen no document which records any steps taken in respect of Searson In response to the \ncomplaint, aside from the matters set out in the letter dated 20 November 1985. The documents do \nnot show any investigation taking place. \n121 I have also read documents which show that the same incident which is the subject of the complaint \nin the letter dated 20 November 1985 was raised again with the Catholic Education Office and the \nArchdiocese on two separate occasions - in 1987, and again in 1991 . \n122 I have read a letter dated 26 July 1987 from Mr Doo)ey to Fr Doyle in respect of a grade 6 student at \nSt Mary's Primary in Dandenong [CTJH.222.01010.0055). The student is said to have been recently \nreferred to counselling services in Dandenong in respect of two matters, one of which was to do with \nSearson and an incident which had occurred when she was in grade 4 at Holy Family School in \nDoveton. Mr Dooley said in his letter that the \"matter was detailed to you in a letter from me on the \n2dh November 1985.\" The letter sets out information as to the treatment the student was receiving \nfrom a psychologist at the time. \nSTAT.0782.001.0017_R\nRoyal Commission into Institutional Responses to Child Sexua Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han \n123 I have not seen any document which shows that this report was communicated to the Vicar General \nor the Archbishop. However, given the seriousness of the matter, it would be my expectation that \nFr Doyle would have escalated the matter to the Archbishop. \n124 Again, the documents do not record any investigation of these matters at the later times when the \nissue came up again. There is also no record of any communication with Searson in respect of the \nissue in 1987. \n125 I have also read a note dated 13 March 1991 prepared by Frank Rogan (who was the Deputy \nDirector of the Catholic Education Office at the time; [CT JH.222.01011.0028]) which discloses the \nfollowing: \n(a} Michael Quin, the principal of St John's College, Dandenong, had interviewed a year 10 girl at \nthe College who had been questioned by police about \"alleged sexual offences of a minor \nnature said to have occurred during the girl's days at the primary school'. \n(b) Michael Quin had spoken to Fr Doyle and the Vicar General (Hilton Deakin) about the matter. \n(c) It was alleged that other girl s had been involved and questioned by the police. \n(d) The Pastoral Care people from the Catholic Education Office would provide support to the \nprincipal. \n(e} Michael Quin would not interview the other girls involved. \n126 This 1991 note concerns the same student about whom complaints were reported to the Catholic \nEducation Office in 1985 and 1987, and the documents disclose that both the Catholic Education \nOffice and the Vicar General were aware that this matter was being raised again when it came up in \n1991. \n127 Again however, the documents do not show that there was any serious investigation of the matter in \n1991 , and do not record any communication with Searson in respect of the issue. \n128 This complaint was the subject of the Independent Commissioner's investigation in 1997 (see \nparagraphs 151 to 156 below). \n1992 Complaint \n129 I have read a document from June 1992 titled \"Report regarding Holy Family School Doveton\" \n[CT JH.222.01011.0047]. The report is signed by Fr Chris Toms, who I understand was working in \nthe Catholic Education Office at the time. \n130 The report sets out an allegation by a girl who was said to be 16 or 17 years old who claimed that \nshe was molested by Searson eighteen months to two years earlier, while Searson was driving her \nP•ge 18 \nSTAT.0782.001.0018_R\nRoyal Comm1ssoon into lnst.tutoonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nhome from school. This is also an extremely serious allegation. The report refers to counselling the \ngirl was receiving at the time. \n131 Handwriting on the document shows that it was discussed with the Vicar General (who was at that \ntime Hilton Deakin) on 2 June 1992. There is also a reference to a meeting held on 12 June 1992. \n132 The same report also sets out some general concerns that had been expressed by various \nunidentified year 6 boys, in respect of their advfjnced sexual knowledge and their concerns in relation \nto Fr Searson. \n133 I have read a note signed by Bishop O'Connell dated 22 September 1992 which appears to attach a \ncopy of the June 1992 report [COM.0172.0001 .0167]. This material appears to have then been \nbrought to the attention of the Curia. The minutes of its meeting on 1 October 1992 record: \"A \nCERTAIN PP: The Archbishop referred to some material which had been provided to Bishop \nO'Connell by the Catholic Education Office. \" [CT JH.221.06059.0466]. \n134 There is no record in the documents of any investigation in respect of these allegations. Again, the \ndocuments do not disclose that this matter was raised with Searson. \nFurther complaints \n135 I am aware of information that on 29 July 1993 Carmel Giddings (Rafferty) was interviewed by Peter \nAnnett of the Catholic Education Office [COM.0172.0001.0154]. Ms Giddings apparently had a file of \n40 to 50 pages which she indicated had statements alleging unusual and deviant behaviour by \nSearson. The relevant file note records that she was told to take the allegations to the police if they \nwere bona fide. The note suggests that a copy of the note was given to the Vicar General. This was \nan inadequate response, especially having regard to the apparent state of knowledge of Searson, \nthat had accumulated by that time. \n136 In addition to the complaints set out above, Searson was the subject of many other complaints, on a \nwide variety of subjects. By way of example, I have read documents which record the following \ncomplaints that were made: \n(a) Searson was alleged to have produced a gun and pointed it at a child on two separate \noccasions [COM.0172.0001 .0171]; \n(b) In 1987, Searson was reported to have removed half the lighting from many of the classrooms \nin the Holy Family School to reduce the electricity bill. There had been earlier reports that \nSearson would turn lights and heaters off around the school [COM.0122.0001.0582); \n(c) In 1988, a parent complained that Searson had struck her son in the face with a clipboard \n[See CT JH.222.02001.007 4]; \nP~ 19 \nSTAT.0782.001.0019_R\n \nRoyal Comm1ss1on 1n10 lns111u110nal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Arc hbishop Denis Hart \n(d) In 1988, Searson was reported to have come across a cat on the school grounds (which may \nor may not have been dead) and, in the presence of children, swung it around through the air \nand threw it over a cyclone wire fence where it then lay dead [See CT JH.222.02001 .0074]; \n(e) In 1989, the staff of the Holy Family School presented the Catholic Education Office with a list \nof incidents and grievances in respect of Searson including allegations of harassment of \nindividuals around sch~ol premises, accusing staff of disloyalty, confrontations on trivial \nmatters, excessive demands of staff and belittling of staff. In respect of the children of the \nschool, the grievances listed were: \n(i) showing a group of children a dead body in a coffin; \n(ii) cruelty to an animal in front of young children; \n(iii) compelling children to attend reconciliation on demand; \n(iv) unnecessary use of children's toilets; and \n(v) harassment of children [CT JH.221.06039.0133]; \n(f) On 11 November 1989, a parishioner from Oovetonl;Jd•'+'H••wrote a letter in which she \ncomplained that Searson had verbally and physically assaulted her at the presbytery \n[CT JH.222.01011 .0021]; \n(g) On 22 March 1991 , a parishioner from Doveton';Jf ' 1f '!'9vrote a letter In which she \ncomplained that Searson had stabbed a bird to death with a screwdriver in front of children at \nthe school [CT JH.221.06039.0108); \n(h) On 26 August 1991, 'dd•nl'd•lwrote another letter [CT JH.221 .06039.0105] on behalf of a \nnumber of concerned parents at Holy Family School in Doveton and St John's College in \nDandenong in which she described some of the ·many allegations against this man• during his \nlime at Ooveton, including that Searson had (amongst other complaints including some of \nthose listed above): \n(i) pulled children's hair; \n(ii) put children's heads on his knee, \n(iii) hit an altar boy twice with a candle-snuffer; \n(iv) frequented the boys toilets; \n(v) observed boys going through showers at camp; and \n(vi) misappropriated money from the St Vincent de Paul Society in Doveton; and \nPage 20 \nSTAT.0782.001.0020_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n{i) In 1993, the Principal at Holy Family School reported that Searson had started a fire on the \nschool playground during morning recess and had encouraged children to throw material into \nthe fire [CTJH.222.01011 .0066]. \n137 The records show that most of these complaints were made known to the Director of the Catholic \nEducation Office, and the Vicar General or the Archbishop. Except in some cases where personnel \nfrom the Catholic Education Office took some steps to understand what had occurred (including \nspeaking to Searson), the documents do not record any proper investigation having been undertaken \nin respect of these matters, nor of Searson being the subject of any disciplinary or protective action. \n138 A further very serious incident occurred in April 1993 where it was alleged that Searson had held a \nknife to a girl's chest and threatened her. The Catholic Education Office was informed of the \ncomplaint, and advised the principal of the school that he should inform the police of the matter. The \npolice were informed of the incident, and interviewed Searson, but ultimately the parents of the girl \ndid not want to proceed with the police complaint. The documents record that the Vicar General, \nArchbishop and the Curia were aware of the matter. Although the matter was raised with Searson, \nthe documents record that the decision was taken that because the police were not taking action, \nnothing further could be done in respect of the matter. \n139 This issue appears to have prompted the Catholic Education Office to obtain a written legal advice \nfrom Minter Ellison, who reviewed documents from the Catholic Education Office's files and provided \nan advice dated 3May1993 [CTJH.222.0101 1.0088]. The advice referred to a number of \ncomplaints, including those of sexual misconduct made in 1985 and 1987. Minter Ellison said that \nwhilst none of the documents they had reviewed disclosed any evidence which would justify a charge \nagainst Searson in relation to sexual offences, \" ... the fact that over the years a number of \nsuggestions have been made from a number of different people that there is something untoward \nabout Father Searson's behaviour with children is, in my view, sufficient to warrant some \ninvestigation of his conduct in view of his position of responsibility to the children in hfs Parish.\" \n140 The documents do not record any steps having been taken by the Archdiocese or the Catholic \nEducation Office to investigate Searson's conduct following receipt of the advice from Minter Ellison. \nCanonical warning \n141 The documents show that in June 1993, the then Vicar General Monsignor Cudmore gave Searson a \ncanonical warning, in response to an allegation by a parent of defamation by Searson of his child. \n[CT JH.221.06038.0107] \n142 The warning was confirmed in a letter from Monsignor Cudmore to Searson dated 17 September \n1993. [COM.0078.0001 .0099] \nWllness Page 21 \nSTAT.0782.001.0021_R\n \nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n143 From my review of the fi les, this appears to be the first formal disciplinary step that the Archdiocese \ntook against Searson since his appointment to the parish of Doveton in 1984. \n[CT JH.221.06038.0107] \nReports to the Curia and the Personnel Advisory Board from 1984 until 1996 \n144 In the period from 1984 until 1996, the Curia and the PAB received a number of reports concerning \nSearson and Doveton on a range of issues. However, the nature of the actual disclosure made to the \nCuria or the PAB, and the extent of any discussion of relevant matters, is unclear from many of the \nminutes. For example, the minutes of the meeting of the PAB held on 1 May 1985 \n[CT JH.221.06060.0217) record that Monsignor Connors was to receive a \"delegation of concerned \nparishioners\". The minute does not record the content of the report to Curia in respect of this item, \nincluding any information as to the purpose of the delegation. \n145 There are a number of more specific references to complaints in the minutes. For example: \n(a) The minutes of the meeting of the PAB held on 5 November 1986 record that \"Father Peter \nSearson has written to inform the Archbishop that he seeks a transfer from the Parish of \nDoveton to another suitable Parish ... He is to be advised that if is noted that he considers that \nhe ought to leave his present appointment for the sake of the Parish. Meanwhile he is to be \ninformed that no suitable Parish is available.\" [CT JH.221.06060.0023] This issue appears to \nhave been preceded by communications between Archbishop Little and Searson by letter \ndated 31 October 1986 [COM.0172.0001 .0159]. Following the meeting of the PAB, it appears \nthat Archbishop Little wrote to Searson by letter dated 17 November 1986 \n[COM.0172.0001.0157). The correspondence suggests to me that Archbishop Little \"called in\" \nSearson to discuss the situation at Doveton. \n(b) The minutes of the meeting of the PAB held on 16 November 1989 record: \"Priests: A \ncomplaint has been received by the VG against the parish priest of Doveton alleging assault \non a parishioner. The Vicar General is to refer this to the CEO. \"This appears to record a \n146 The minutes record that during 1988, concerns were also raised with the Curia about the financial \nmanagement of the parish, including the apparent intention of Searson to construct a new church. \nFor example, the minutes of 14 July 1988 record: \"Doveton: PP still keen to build church, despite \ninstruction to desist for five years.\" [CT JH.221.06059.01 59) \nFrom October 1996 \n147 My own involvement in the complaints concerning Searson commenced in October 1996 when I \nreceived a memo from Maria Kirkwood of the Catholic Education Office dated 21 October 1996 \n[COM.0078.0001.0259]. The memo briefly summarises a range of complaints made by the Principal \nPage 22 \nSTAT.0782.001.0022_R\n \nRoyal Commission into lns~tutronal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nof Holy Family Primary School, Ray Adams, to Marla Kirkwood, and reported an Immediate concern \nthat Searson was alleged to have hit a student around the head after a Mass. \n148 Until that time I had no knowledge of the problems with Searson or the many complaints that had \nbeen made about him. I had been appointed Vicar General on 1 September 1996. Archbishop Pell \nhad been appointed Archbishop some two and a half months before I became Vicar General and he \nbriefed me in broad terms concerning the problems of sexual abuse by clergy. The focus of my \nbriefings was the proposed implementation of the Melbourne Response which, by October 1996, was \nin its final draft stages. \n149 I considered the matters raised in Maria Kirkwood's memorandum to be very serious. I met Maria \nKirkwood and Ray Adams (the principal of Holy Family Parish School) on 24 October to discuss the \nmatter. In that meeting I was informed Searson had been given a formal warning in 1993. This was \nthe canonical warning given lo Searson by Monsignor Cudmore on 25 June 1993 concerning \ndefamatory and intimidating behaviour towards a student at the school. [CT JH.221 .06038.0107] I \nmade a memo of the meeting the following day. (CT JH.221.06038.0093) \n150 On 24 October 1996 I sent a fax to Searson instructing that he not contact the school to ask for altar \nservers to serve weekday Mass (COM.0078.0001 .0098). This was an interim measure but I \nconsidered It to be the most immediate and practical action I could take to guard against a repeat of \nsuch behaviour. \n151 On 25 October 1996 I sought advice from Richard Leder of Corrs Chambers Westgarth \n(COM.0078.0001.0092]. In his response, Mr Leder drew attention to wider issues, including evidence \nof sexual offences, and advised that an investigation should be undertaken by Mr O'Callaghan QC \n(who had by then been appointed as Independent Commisl?loner), and that he was referring the \nmatter to him (COM.0078.0001 .0092]. The materials were referred to by Mr Leder to Mr O'Callaghan \nfor investigation the same day [COM.0078.0001 .0091 ]. \n152 On 12 November 1996 I sent another fax to Searson directing that he was to have no contact \nwhatsoever with the boy the subject of the assault complaint, REDACTED \n[CT JH.221 .06038.0090]. I sent this fax because of a complaint that Searson had spoken to ldj•• \n~since the original complaint and the boy was in fear. I cannot recall when or by what means \nthis further complaint came to me but I recall that I responded promptly. \n153 I received a letter from Mr O'Callaghan dated 21 November 1996 in which he advised that the police \nwere investigating the assault on - and had taken statements. Mr O'Callaghan also \nadvised that he should not make any recommendations regarding administrative leave or otherwise \nwhile the police were investigating but that administrative leave may be an option to be considered if \nSearson was charged [CT JH.221.06038.0060]. \nPage 23 \nSTAT.0782.001.0023_R\nRoyal Commission onto lnstllutional Responses to Chold Sexual Abuse \nCa5e Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n154 On 29 January 1997 I sent a letter to Searson reiterating my instruction of 24 October 1996 that he \nwas not to contact the school to ask for altar servers to serve weekday Mass \nlCT JH.221.06038.0057). \n155 I believe that on about 13 March 1997 Mr O'Callaghan recommended to Archbishop Pell that \nSearson be placed on administrative leave [COM.0078.0001 .0073]. By letter dated 14 March 1997 \nArchbishop Pell placed Searson on administrative leave and rescinded his priestly faculties. \n(COM.0172.0001 .0059). Searson remained on administrative leave until 17 July 1998 when \nArchbishop Pell issued decrees withdrawing his faculties and removing him from the Parish of \nDoveton. On 14 March 1997 Archbishop Pell also wrote to the parishioners of Doveton notifying them \nthat Searson had been placed on administrative leave for an unspecified peri od and that Searson \nwas required to assist the Independent Commissioner in his inquiries Into serious allegations. \n[CT JH.221.06041 .0001at .0059) \n156 On 9 February 1998 Mr O'Callaghan sent a report to Archbishop Pell with his findings of investigation \ninto the sexual abuse suffered by Julie Stewart. Mr O'Callaghan found the allegations proved and \nmade a preliminary recommendation that Searson should not be returned to ministry. The \nrecommendation was preliminary in order to allow for further submissions to be made on behalf of \nSearson [CT JH.221 .06041 .0001 at 0110). \n157 On 30 March 1998 Mr O'Callaghan sent a further report to Archbishop Pell in which he repeated the \nsubstance of his findings and made a final recommendation that Searson should not be returned to \nministry. [COM.0130.0003.0004]. The Archbishop then instructed me to gather and prepare \nmaterials for the acta (acts of canonical process) for the purpose of permanently removing Searson \nas Parish Priest of Doveton, which Canon Law required to be reviewed by two members of the \nSenate of Priests. \n158 On 13 May 1998 the Promotor of Justice for the Archdiocese of Melbourne, Sr Mary Wright IBVM, \nprovided her advice that the rights of Searson had been respected and that the appropriate \nprocedures for investigation had been observed [CT JH.221.06041 .0001 at 0111). \n159 Archbishop Pell met Searson on 14 May 1998. I did not attend the meeting but I read the written \nrecord a short time later. I knew that the Archbishop had delivered an ultimatum that Searson resign \nas Parish Priest at Doveton and retire, or the canonical process to secure his dismissal would be \ncommenced. Searson sought to negotiate matters which the Archbishop refused. \n[CT JH.221 .06041 .0001 at 0114 & .0115) \n160 Over the next two months Searson made representations via his advocate challenging the validity of \nthe disciplinary process and seeking to negotiate a conditional resignation. \n161 On 16 July 2008 both priests from the Senate of Priests acknowledged that they had been consulted \nas required [CTJH.221.06041..0001at0125 & .01 26]. \nPOY,Je 24 \nSTAT.0782.001.0024_R\nRoyal Comm1ss1on into Institutional Responses to Child Se~ual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n162 On 17 July 1998 Archbishop Pell met Searson and issued decrees withdrawing his faculties and \nremoving him from the Parish at Doveton [CT JH.221.06041.0001 at 0135). I was not present at the \nmeeting but I was aware it was taking place and I was also made aware of the outcome. \n163 On 4 August 1998 Searson sent a letter of resignation to Archbishop Pell which was accepted in a \nletter from the Archbishop dated 14 August 1998 [CT JH.221.06041.0001 at 0141 & .0142). \n164 On 26September1998 the Congregation for the Clergy at the Vatican wrote to Archbishop Pell to \nadvise that Searson had petitioned for recourse from the decree issued on 17 July 1998 withdrawing \nhis faculties. Archbishop Pell replied on 14 October 1998 by sending the acta and a letter \nsummarising the case [CT JH.221.06041.0001 at 0004 & .0005). \n165 By letter dated 23 May 2001 the Congregation for the Clergy wrote to me advising that it was \nextending the time it was taking to consider Searson's petition for recourse until 31 June 2001 [sic]. \n[CT JH.221 .06039.0005] I am not aware of any further correspondence from the Vatican in respect of \nSearson's case. \n166 Searson remained In retirement with the decrees in place and his faculties withdrawn until his death \non 20 June 2009. \n167 In about April 2004 I read Mr O'Callaghan's report concerning the complaints made by Mr Graeme \nSleeman titled \"The Principal & the Parish Priest\" [CTJH.222.01005.0011] and, subsequently, Mr \nSleeman's response to that report. [CT JH.222.01005.0051) \n168 I had not been involved with Mr Sleeman but I was deeply troubled when I, as Archbishop, read of \nhis time as Principal of Holy Family Primary School and the terrible difficulties he faced with Searson. \nMr Sleeman's story of his time as principal is emblematic of the lack of response by the Archdiocese \nat that time to serious and obvious problems. \n169 In a letter dated 23 April 2004 Mr O'Callaghan recommended an ex gratia payment of $150,000 to Mr \nSleeman [CT JH.221.06057.0129). I agreed but some time was then taken in discussions with the \nCatholic Education Office concerning its contribution to the ex gratia payment which was ultimately \nfifty percent. On 24 December 2004 I approved the payment subject to a deed of release \n[CT JH.221.06057.0030). In a letter dated 8 May 2005 Mr Sleeman accepted the payment although \nhe was obviously very unhappy with the position that had been reached [CT JH.221 .06057.0044). \n170 In October 2010 I read Mr O'Callaghan's report dated 14 October 2010 concerning Carmel Rafferty's \nexperiences at Holy Family Primary School from 1987 to 1993. [CT JH.222.01005.0115) I read of her \nresignation and the subsequent impacts on her life, not the least of which were the impacts upon her \nhealth and career. Searson had caused distress and damage to so many people around him and Ms \nRafferty was not spared. \n171 Mr O'Callaghan recommended an ex gratia payment of $150,000. I agreed and on 30 November \n2010 Ms Rafferty accepted the payment with a deed of release [CT JH.221.06057.0162). Again, the \nPa;e 25 \nSTAT.0782.001.0025_R\nRoyal Commission mto lnst1tuto0nal Responses to Ch1kl Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nCatholic Education Office contributed fifty per cent of the ex gratia payment. On 8 December 2010 I \nsent a letter of apology to Ms Rafferty [CT JH.221.06057.0172). \nInvolvement with police in relation to Searson \n172 The Commission has asked me to address the involvement of the Archdiocese of Melbourne with \nVictoria Police in relation to any investigation of Fr Peter Searson. \n1990 Investigation \n173 It appears that the Archdiocese of Melbourne had limited involvement in relation to police \ninvestigations concerning Searson. To the best of my knowledge the extent of any involvement was \nessentially limited to communications advising about police investigations and some conversations \nwith the investigating officers. \n174 On 12 December 1990 Fr Gerard Smith, secretary to Archbishop Little, wrote a memo to the \nArchbishop noting a telephone conversation with Mr Sleeman who stated he was to be interviewed \nby the police in respect of allegations against Searson. In summary, the allegations were that \nSearson had interfered with children in the confessional. Mr Sleeman sought advice and was told by \nFr Smith that he should cooperate with the police. [CT JH.221.06039.0113) \n175 On 13 December 1990 Allan Dooley wrote a memo to Fr Doyle advising about a conversation with \nMr Sleeman earlier that day. Mr Dooley noted that Mr Sleeman was to be interviewed by police the \nnext day and that he intended to answer questions honestly. Also noted were brief details about the \nscope of the investigation. [CT JH.222.01011 .0026) \n176 On 17 December 1990 Nancy Holmes of the Catholic Education Office recorded In a memo \ninformation passed from Mr Sleeman to Allan Dooley in a conversation. The information included the \nfact that Mr Sleeman had been interviewed by police on 14 December 1990 and brier details about \nthe scope of the investigation. The memo also included the comment that the police may interview \nthe current Principal (who I believe was Mrs McGrath). Finally, there is a note that \"Marie Therese \nwill speak to her\" [COM.0078.0001.0248). I do not know whether the police interviewed Mrs \nMcGrath. \n1993 Investigation \n177 On 2 April 1993 Fr Mark Reynolds, a priest working in the Catholic Education Office, was advised by \nMr Ray Adams, the Principal of the Holy Family School, of a serious incident involving Searson \n(which is the incident described in paragraph 138 above involving Searson holding a knife to a young \ngirl's chest and threatening her). Fr Reynolds recorded the actions he took that day including his \nadvice to Mr Adams to contact the police and his encouragement to the girl's father to allow the \npolice to take action. The memo is initially dated 7 April and records other actions to that date. There \nare supplementary entries dated 7 April 1993 and 19 April 1993. [CT JH.222.01011.0066) \nI Sogna:\"'e \nSTAT.0782.001.0026_R\nRoyal Comm1sso0n Into lnsMulo0nal Responses lo Child Sexual Abuse \nCase Study 35 Melbourne Archdicx:ese I Witness Statement of Archbishop Denis Hart \n178 On 2 April 1993 there commences a series of handwritten notes which appear to extend to 5 April \nand to have been written by Monsignor Cudmore. [CT JH.221 .06039.0088] [CT JH.221.06039.0086] \n[CT JH.221 .06039.0087] The notes record various communications including conversations with \nSenior Constables Howard and Corrigan. \nCommission Request - Involvement in 1997 criminal proceedings in relation to Searson \n179 The Commission has asked me to address involvement, if any, of the Archdiocese of Melbourne in \nthe criminal proceedings against Fr Peter Searson in 1997. I am unaware of any involvement of the \nArchdiocese in relation to criminal proceedings against Searson in 1997. \nCommission Request - Archdiocese involvement in response to complaints against other \nnominated priests \n180 The Commission has asked me to address the response of the Archdiocese of Melbourne to \ncomplaints of child sexual abuse made in respect of a number of other nominated priests in the \nArchdiocese. I address each of these below, based largely on information and belief. \nWilfred (Bill) Baker \n181 Wilfred Baker (Baker) was born on 1July1936 and ordained in 1961 . He served across several \nparishes namely: \nJordanville; \nBrighton East; \nBalaclava; \nDove ton; \nGladstone Park; \nEltham; and \nNorth Richmond. \n182 In 1999 Baker was convicted of offences relating to his abuse and served a term of imprisonment. \nHe died on 14 February 2014. \n183 In 1978 the parents of a boy in the Gladstone Park parish raised concerns with the assistant priest at \nthe parish, Fr Phil O'Donnell about inappropriate behaviour by Baker towards their son \n[CT JH.221.06008.0020]. In consequence, Brian Cosgriff, a Magistrate, and Brendan Murphy, a \n~arrister , attended upon Archbishop Little and informed him of the complaint about Baker. This \nattendance upon Archbishop Little Is confirmed by Bishop Connors, who was Vicar General at the \ntime [CT JH.221 .06005.0034]. Information varies as to whether the boy's parents also attended upon \nPage 27 \nSTAT.0782.001.0027_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nArchbishop Little, either with Mr Cosgri ff and Mr Murphy, or separately. There is no doubt, though, \nthat the substance of the complaint about Baker was conveyed to Archbishop Little in 1978, and the \ninformation is that Archbishop Little was dismissive of the complaint. The information is that following \nthe complaint, Archbishop Little telephoned Brian Cosgriff late at night and informed him that Baker \ndenied the allegations, and that he did not propose to do anything about it [COM.1006.0001 .0052]. \nRather than investigating the complaint, shortly after receiving the complaint Archbishop Little moved \nBaker from the Gladstone Park parish to the Eltham parish. That was a totally wrong decision which \nhad devastating consequences. \n184 After Baker was moved to Eltham, a number of complaints were made about his appalling behaviour \ntowards other people in the parish, a drinking problem, and the unease that people evidently felt \nbeing around him. The complaints included a complaint by a young female teacher at the parish \nschool at Eltham who was subjected to a most offensive telephone call from Baker \n[CT JH.221.06008.0044]. \n185 We now know that Baker sexually abused children when he was at Eltham, but I am unaware of any \nfurther complaint of sexual abuse being made until 1993, by which time Baker had been moved to \nthe North Richmond parish. \n186 In 199 ~EDACTED wrote a letter \ndated 6 September 1993 in which he refers to Baker in the context of a news article about sexual \nabuse [CT JH.221.06008.0007). By letter dated 17 November 1993 Monsignor Cudmore wrote noting \nthat, \"there have been many rumours but no facts\" , and seeking the opportunity to discuss in the \nnear future [CT JH.221.06008.0009].IBTL r rote again to Monsignor Cudmore by letter \ndated 25 November 1993, and detailed Baker's abuse of him [CT JH.221 .06008.0004]. Monsignor \nCudmore appears to have spoken to Baker abou ~BTL f omplaint, as Baker refers to it in \na letter to Monsignor Cudmore which is marked as received on 23 June 1994 \n[COM.0007.0002.0033]. I am unaware what further steps Monsignor Cudmore look lo investigate the \ninformation provided byjBTL ~ save that it would appear that in 1994 Monsignor Cudmore \nnotified the circumstances to Catholic Church Insurances [CCl.0323.00002.0003]. IBTL I \ncomplaint was later considered by Mr O'Callaghan, the Independent Commissioner \n[CT JH.221 .06005.0016). \nI\nBTN I 187 The Archdiocese received letters from dated 18 February 1994 \n[COM.0007.0002.0035] and 22August 1995 [COM.1006.0001.0083], which provided information \nthat ~had been abused by Baker. By letter dated 1 September 1995 Monsignor Cudmore \ninformed Mr and Mrs BTN that he would take action once he received a written and detailed \nstatement of the allegations. BTN rote to Monsignor Cudmore by letter dated 4 October \n1995 expressing dissatisfaction with the response that he had received (COM.0007.0002.0043]. I \ncan well understandlBTN f s dissatisfaction in the circumstances, and I am unable to explain \nwhy Monsignor Cudmore required a detailed written statement before acting, and did not investigate \nthe complaints himself, as he had done in other instances. \nPage 28 \nSTAT.0782.001.0028_R\nRoyal Commission onto lnst1lu~onal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nREDACTED 188 There is also a reference in a Carelink report to a victim of Baker, complaining about \nabuse by Baker In 1994-1995 to a Fr Gill, but I have seen no other information in respect of such a \ndisclosure. [CCl.0001.00107.0041]. \n189 By letter dated 12 June 1996 [CT JH.221.06008.0020) Fr Phil O'Donnell provided further information \nto Monsignor Cudmore about the disclosure to Archbishop Little in 1978 of Baker's conduct. \n190 There is a note of Fr Ian Waters dated 26 August 1996 [CT JH.221 .06008.0073) in which he records \nreceiving information that Baker had been questioned by police and were most likely to proceed with \ncharges. This matter appears to have then been raised with the Curia at its meeting on 29 August \n1996 [CT JH.221.06059.0545). I was appointed Vicar General on 1 September 1996, but I did not \nbecome aware of Fr Waters' information at that time. A memorandum to me from Maria Kirkwood \ndated 19 November 1996 [CT JH.221 .06008.0014) records that I advised her that to the best of my \nknowledge no formal investigation of Baker was being undertaken by the police., That was my state \nof knowledge at the time. \n191 As was the case at Eltham, there were a number of complaints made by those in the North \nRichmond parish about Baker's general behaviour and conduct towards others. \n192 It appears that by 1997, Mr O'Callaghan QC was examining files in relation to Baker and had \nreceived information and complaints alleging sexual abuse by Baker [COM.1006.0001.0098, \nCOM.1 006.0001 .0052, CT JH.221.06005.0016). \n193 On 22May1997, Archbishop Pell wrote to Baker placing him on administrative leave and rescinding \nhis faculties [CT JH.221 .06005.0083). On 6 June 1998 Archbishop Pell wrote to Baker advising him \nthat his term as parish priest at North Richmond had expired and that he had decided not to re­\nappoint Baker to North Richmond, as he had decided that Richmond and North Richmond should \ncollaborate [CT JH.221.06008.0062). \n194 Baker appears to have been charged by police on 22 July 1998 [CT JH.221.06005.0040), and on 8 \nJune 1999 he was sentenced to 4 years in prison. with a non-parole period of 2 years, after having \npleaded guilty to charges of indecent assault of a male under 16, and committing an act of gross \nindecency with a male person [VIC.001 0.001 .0395). I have read the sentencing remarks of His \nHonour Judge Russell Lewis, and I am utterly appalled that Baker abused boys for his sexual \ngratification. \n195 Following the criminal conviction, many other victims came forward and received compensation. \n196 Following his release from prison in about 2002 [VPOL.3037.007.0095_E], Baker remained a priest \nwithout his faculties. \n197 On 14 April 2010, I wrote a proforma letter to Baker and a number of other priests, providing them \nwith the details of the new more simplified Vatican processes for dispensation from the priesthood for \nthose who had been away from ministry for a period [CTJH.221 .06005.0026). On 7 May 2010, Baker \nPage 29 \nSTAT.0782.001.0029_R\nRoyal Commission onto lnsbtubonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nwrote to me and indicated that since he had been faithfully celebrating mass privately and praying \nthe Divine Office from the time of his first suspension, he did not consider that he had \"been away \nfrom the pnesthooct' [CT JH.221 .06005.0014]. \n198 On 7 December 2010 I began the necessary steps to have Baker laicised by the Vatican \n[CT JH.221.06006.0005]. By August 2012, I had not received a response from the Congregation for \nthe Doctrine of the Faith so by letter dated 30 August 2012, I wrote to the Congregation and \nrequested clarification of the situation having regard to the Victorian Parliamentary Inquiry \n[CT JH.221.06005.0001]. By letter dated 28 September 2012, the Congregation informed me that the \nHoly Father had dismissed Baker from the clerical state [CT JH.221 .06006.0048]. \n199 The case of Baker is an utterly appalling case of terrible sexual abuse of children. Baker's case was \nan instance (along with Fasciale and Pickering) of the Archdiocese failing to act on credible \ninformation about criminal abuse by a priest, which failure resulted in more children being abused, \nand resulted in a long delay in developing widespread awareness of the incidence and the risk of \nsexual abuse by some members of the clergy, and in preventing its occurrence. \nDavid Daniel \n200 David Daniel (Daniel) was born on 19 September 1942. He was ordained in the Archdiocese of \nMelbourne on 25May 1975. \n201 In 2000 Daniel was imprisoned for serious sexual offences committed between 1978 and 1994. He \ndied on 12 December 2014. \n202 Daniel served in the following parishes until his resignation in January 1995 [CT JH.221.06052 .. 0011 \nat0016]: \nChaplain, Heidelberg Repatriation Hospital, 1975; \nAssistant Priest, Newport, 1976 to April 1979; \nAssistant Priest, Gardenvale, April 1979 to October 1979; \nAssistant Priest, East Brighton, October 1979 to March 1982; \nAdministrator, Healesville, March 1982 to August 1982; \nAssistant Priest; Werribee, August 1982 to July 1983; \nAssistant Priest, Mount Waverley, July 1983 to January 1987; \nAssistant Priest. Camberwell , January 1987 to January 1990; and \nParish Priest. Healesville, January 1990 to January 1995. \nPage 30 \nSTAT.0782.001.0030_R\nRoyal Commission n10 lnsMuhonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han \n203 The first complaint concerning Daniel received by the Archdiocese appears to be a letter to Bishop \nPerkins dated 27 May 1991 from BTH. At that time Bishop Perkins was an Auxiliary Bishop \nappointed to the Eastern Region of the Archdiocese. [CT JH.221.06045.0253_R] The essence of the \ncomplaint from BTH {who appears to have been 20 years old at the time of the incidents) was \nunwanted homosexual advances made towards him by Daniel. This appears to be the first \nArchdiocesan record of a complaint about Daniel. \n204 The next matter that came to the attention of the Archdiocese were the concerns raised in a letter \nfrom Fr Ernie Smith to Monsignor Cudmore dated 24 February 1994 [CT JH.221.06045.0244_R]. I \nam mindful of the redactions in this document so I summarise the complaint only by noting that it \nrelated to the sexual abuse of a number of children some four years earlier. There is no doubt that \nthe matters raised in Fr Smith's letter were extremely serious and warranted immediate action. \n205 On 7 June 1994 Monsignor Cudmore interviewed Daniel. Monsignor Cudmore made only a brief note \nof this interview but it appears allegations were put to Daniel and he denied any improper conduct \n[CT JH.221.06045.0238_R]. \n206 On 21 June 1994 It appears that Monsignor Cudmore spoke with one of the parents or one of the \nvictims of the sexual abuse described in Fr Smith's letter. The offences are described and the \nconversation is briefly recorded in Monsignor Cudmore's handwritten note of the same date \n[CT JH.221 .06045.0138_R]. It also appears that Monsignor Cudmore spoke with another victim or \nparent on 22 June 1994, and again took a brief note of the sexual abuse described to him \n[CT JH.221.06045.0137 _]. \n207 On 20 December 1994 BVA made a written complaint to Monsignor Cudmore concerning unwanted \nhomosexual advances by Daniel as well as drunkenness and volatile aggressive behaviour \n(CT JH.221 .06045.021 S_R]. Two other complaints concerning other behavioural issues were also \nreceived that month [CT JH.221 .06045.0117 _RJ [CT JH.221 .06045.0131_RJ. \n208 On 3 January 1995 Daniel sought to resign as parish priest claiming ill health \n(CT JH.221 .06052.0028_E]. The resignation was accepted by Archbishop Little as recorded in the \nminutes of a meeting of the PAS on 4 January 1995 [CT JH.221.06060.0150). \n209 I have read a note dated 10 January 1995 which Is written by Monsignor Cudmore and appears to \nrecord a discussion between him and Archbishop Little [CTJH.221.06045.0110]. The note records \n\"Faculties not withdrawn\". I consider that this was an inappropriate response in light of the serious \ncomplaints of sexual abuse that had been received by the Archdiocese. Daniel's clerical faculties \nshould have been withdrawn by that time notwithstanding that he was not exercising priestly duties \ndue to ill health. Daniel received payments from the Priests' Retirement Foundation and was treated \nby Fr Peter Cantwell OFM (a psychologist). \n210 On 5 October 1997 I received information from Bishop O'Connell concerning a further complaint of \nsexual abuse by Daniel. I Immediately communicated this information to Mr O'Callaghan QC who \nSTAT.0782.001.0031_R\nRoyal Comm1ss1011 into lnstttutlOllal Responses to Child Sexual Abuse \nCase Study 35: Melboume Archdioc ese I Witness Statement of Archbishop Denis Hart \nsubsequently informed me on 8 October 1997 that he had made arrangements with the victim for a \nmeeting that week [CT JH.221.06045.0193_R]. \n211 On 8 October 1997 Mr O'Callaghan advised that another victim. BTI, wanted to report his complaint \nto the police and that arrangements had been made for him to be interviewed by the Child \nExploitation Squad. Mr O'Callaghan advised that he was suspending his investigation into that \nmatter. He also observed that there was no need to place Daniel on administrative leave as he was \nnot exercising any priestly faculties in retirement [CT JH.221 .06045.0194_R]. \n212 On 28 May 1998 I was informed that police had executed a search warrant in connection with their \ninvestigation into the matters detailed by Fr Ernie Smith in February 1994. I do not know whether \nDaniel was also interviewed by police that day but he was charged some time later \n[CT JH.221.06045.0189]. \n213 On 14 July 2000 Daniel was sentenced after a trial on some 17 counts of various serious sexual \noffences involving five victims: He was sentenced to a total effective term of imprisonment of six \nyears with a non parole period of four and a half years. I understand that Daniel lodged an appeal \nand in September 2002 the sentence was reduced to five years and three months with a non parole \nperiod of four years [CT JH.221.06052.0011 at 0065]. \n214 I have read the sentencing remarks of His Honour Judge Kimm in which the offences are described \n[CT JH.221.06052.0052_E_R]. It is a confronting litany of sexual predation spanning 16 years up to \nDecember 1994. Tragically, it seems the last offence, committed against a 14 year old boy in \nNovember 1994, would never have happened if appropriate action had been taken after the \ninformation given by Fr Ernie Smith in February 1994. Daniel should have been placed on \nadministrative leave from that time and his faculties withdrawn. \n215 On 28 January 2011 I forwarded to the Congregation for the Doctrine of the Faith acta and a petition \nseeking laicisation [CT JH.221.06052.0011 at 0012). On 12 April 2011 the Congregation requested \nthat I have Daniel seek a dispensation on his own behalf [CT JH.221.06052.0190_R at 0194_R]. He \ndid so on 12 May 2011. [CT JH.221.06052.0190_R at 0196_R] On 10 June 2011 he was laicised. \n[CT JH.221.06052.0006) \nNazareno Fasciale \n216 Nazareno Fasciale (Fasciale) was born in Italy on 30 December 1926, and migrated to Australia with \nhis family as a child. He was ordained in Melbourne on 27 July 1952. \n217 Fasciale served as an assistant priest from 1952 to 1973 in a number of parishes within the \nArchdiocese of Melbourne - Geelong, North Fitzroy, Thornbury, Brunswick East, Ascot Vale, North \nMelbourne and Williamstown. He was appointed Parish Priest at St Augustine's Parish in Yarraville in \n1973, and remained in that position until his faculties were removed In 1994. \n218 Fasciale died on 13 March 1996. \nSTAT.0782.001.0032_R\nRoyal Comm1sS1011 mto lns~tubonat Responses to Child Sexual Abuse \nCase St udy 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n219 In the early 1950s two sisters IBTC land BTD were abused by \nFascia le when they were young girls. There is information that the girls' father, BTE !reported \nthe abuse to Fr O'Regan in consequence of which Fasciale left the parish two days later, and that the \nincident was \"hushed up\" [CCl.0001.00054.0020, CT JH.221.06044.0309 at .0311]. There does not \nappear to be any Archdiocesan record of Fasciale moving from Geelong until 1957, when Fasciale \nwas appointed to North Fitzroy [CT JH.221 .06050.0094). However, I have no reason to doubt that the \nreport was made to Fr O'Regan bylBTE ~ and that no appropriate response was made. \nBTA \n220 In about 1960 Fasciale abused a young girl when Fasciale was assistant \npriest at North Fitzroy. The information available to me shows that BTA Js mother ..... i8_rF ___ _. \nreported the abuse to Fr Tom Little (Archbishop Little's uncle), and that she then confronted Fasciale \nwho admitted the abuse. Fr Tom Little later attended IBTF Is house and told her to keep quiet \nand not to say anything to anybody. BTF then took the matter up with Monsignor Moran at the \nCathedral, who told her to try and forget rt an get on with things because it was bad for the Church \nand bad for priests [CCl.0001.00055.0011 , see also CT JH.221.06044.0309]. By any standards the \nresponses of Fr Little and of Monsignor Moran were totally unacceptable, but unfortunately, having \nregard to what I have read and learned, I am not surprised. The responses reflect a mentality of \nsuppression of such complaints to protect the name of the Church, without having any regard to the \nseri ousness of the complaint, the interests of the victim of the abuse, or to the prospect that such \nabuse might occur again. \n221 We know that after 1960 Fasciale continued to abuse children over very many years and in different \nparishes. The reports of abuse to Fr O'Regan at Geelong, and to Fr Little and Monsignor Moran were \nmissed opportunities, and the failure to act on those complaints allowed Fasciale to cause terrible \nharm to many other children over many years, which has resulted in immense suffering. I apologise \nto all the victims of Fasciale and to their families and am profoundly sorry for the immense suffering \nthat has been caused to them. \n222 There is information from Fr Ernie Smith, who lived in the presbytery with Fasciale in Yarraville from \n1975, that Fr Smith referred to Bishop O'Connell the father of a boy who complained that Fasciale \nwas too close to his son. Bishop O'Connell was the Auxiliary Bishop for that region at the time \n[CT JH.221 .06044.0278]. Fr Smith said that he was later told by Bishop O'Connell that Fasciale was \n\"called in\" and was referred to a psychologist or counsellor. \n223 I have examined a series of documents, being correspondence in the 1970s between Fr Winters (a \npsychologist) and Archbishop Knox [CT JH.221.06050.0044, CT JH.221 .06050.0043], and between \nFasciale and Archbishop LiWe [CTJH.221 .06050.0027, CTJH.221 .06050.0025, \nCT JH.221.06050.0025] and between Archbishop LitUe and Fr Watson (also a psychologist) \n[CT JH.221.06050.0020]. Those documents Indicate that it was likely that Fasciale was then \nundergoing regular counselling at the insistence of Archbishop Knox, and then Archbishop Little. In \nthe context of the facts now known that Fasciale had been abusing children over this period, the \nelliptical language employed in some of the correspondence, the insistence that Fasciale undergo \nSTAT.0782.001.0033_R\nRoyal Commission into lnst1lut10nal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nregular counselling, and Fasciale's later admission of treatment when speaking to Monsignor \nCudmore [CTJH.221.06050.0101), I believe that both Archbishop Knox and Archbishop Little were \nlikely aware of at least serious questions around Fasclale's behaviour. The view that Fasciale had \nknown problems is reinforced by the contents of an earlier letter dated 15 June 1962 from Fasciale to \nBishop Fox [CT JH.221 .06050.0068). \n224 The documents show that in December 1992.rc j met with the Vicar General Monsignor \nDeakin and Fr Fleming, and spoke about Fasciale's abuse of both her and her sister in 1953 at \nGeelong [CT JH.221.06044.0307, CT JH.221 .06044.0323). \n225 There are some notes that I recognise as being those of the Vicar General, Monsignor Cudmore, \ndating from 28 June 1993 that show that Monsignor Cudmore spoke tof c =i and her sister \nSTD labout Fasciale's abuse of them at Geelong, and that Monsignor Cudmore later \nspoke also to A and her mother lSTF _jabout Fasciale's abuse in 1960 at North Fitzroy \n[CT JH.221.06050.0097 I CT JH.221 .06044.0321, CT JH.221.06050.0100, CT JH.221 .06044.0320). \nMonsignor Cudmore also appears to have obtained some statements [CT JH.221 .06044.0172, \nCT J H.221 .06044.0168). \n226 It appears that in October 1993, Monsignor Cudmore spoke to Fasciale, and confronted him with the \nallegations [CT JH.221.06050.0101). A note suggests that Fasciale claimed he had some memory of \nthe events, but no detail, and the events did take place, or may have taken place, but not in the way \nreported. He said he was repentant, had received treatment, and asked not to be stripped of his \nfaculties. Monsignor Cudmore appears to have referred the matter to the Special Issues Resource \nGroup and received advice from them that Fasciale should offer his resignation, or he would be \nsuspended (CT JH.221 .06050.0102). Fasciale also appears to have advised Monsignor Cudmore of \nsome other past incidents, including one involving a girl around 1970-72, in respect of which he \nclaimed he saw Archbishop Knox [CT JH.221 .06044.0318]. \n227 Consideration appears to have been given in November 1993 to placing Fasciale on administrative \nleave [CTJH.221.06044.0171). \n228 \n229 \nOn 4 December 1993, Mons;gnor Cudmore convened a mej\"ng wUh Frclale, Fr Salvano.rro \nIP1'f''1 ~STC =i andlSTD ] and STA and there is a deta ~ile-d-~ \nrecord of that meeting [CT JH.221.06044.0309]. \nBy letter to Archbishop Little dated 6 December 1993 Fasciale resigned claiming \"ill health and \nstress\" [CT JH.221.06044.0306). A medical report dated 6 December 1993 appears to have been \nprocured [CT JH.221 .06044.0174]. This resignation, for the reason of illness, was recorded in the \nminutes of the meeting of the Personnel Advisory Board of 8 December 1993 \n[CT JH.221.06060.0069), and was accepted by Archbishop Little by letter 10 December 1993 \n[CT JH.221 .06044.0305). \nP;Y,!e 34 \nSTAT.0782.001.0034_R\nRoyal Commission into lnsotullOnal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n230 By letter dated 10February1994, Monsignor Cudmore informed Fasciale that he could no longer \nexercise the faculties of the Archdiocese, but that he could celebrate J ass pr i vat ~ \n[CTJH.221.06044.0301]. Monsignor Cudmore informedlBTC IBTD __Jand lBTA I \n. that he had informed Fasciale that his faculties had been removed [CT JH.221.06044.0302, \nCT JH.221.06044.0303, CT JH.221.06044.0296). \nI\nBTD 1 231 There was further correspondence from Monsignor Cudmore to'-_____ _,1offering counselling \ncosts, but subject to a release [CT JH.221.06044.0292). \n232 In 1995, prior to the introduction of the Melbourne Response, the Archdiocese received unissued \n233 \nclaims for damages on behalf of the four victims of Fasciale, namelylBTC JIBTD I \niBTA land her mother[BTF I The position of the Archdiocese at that time was that it was \nnot responsible for the criminal acts of priests, and was not open to paying damages or \ncompensation, and no compromise of the common law claims occurred. \nFollowing the lntroducllon of the Melbourne Jsponse, claims for compensation by~TC I \niBTD \"] ~T~and her mother BTF ----iere accepted, and compensation was \npaid. Sadly, there were many other victims o Fasaarewi;1o have suffered great harm and pain as a \nresult of being abused by him when they were children. Many of them have also made claims under \nthe Melbourne Response process. Compensation has been paid to them and apologies have been \ngiven. \n234 I am aware from the records I have reviewed that Fasciale was interviewed by the police in \nSeptember 1994 and a brief of evidence prepared. However, I am not aware that any charges were \nlaid against Fasciale before his death on 13 March 1996. \nDesmond Gannon \n235 Desmond Gannon (Gannon) was born in Melbourne on 27 August 1929, and was ordained on \n22 July 1956. \n236 Gannon served as an Assistant Priest from 1956 to 1971 In numerous parishes within the \nArchdiocese of Melbourne. These parishes were located in West Preston, Glenhuntly, Alphington, \nBraybrook, Ashburton, East St Kilda, and Kilmore. \n237 Gannon then served as Parish Priest of: \nChrist the King in Braybrook from 1971 to 1980; and \nSt Martin of Tours in Macleod and Rosanna East from 1980 until he was appointed Pastor \nEmeritus in May 1993. \n238 Gannon was convicted of a large number of offences and served multiple prison terms. Gannon died \non 12 April 2015. \nPa-e 35 \nSTAT.0782.001.0035_R\nRoyal Commission onto Institutional Responses to Child Sexual Abuse \nCaso Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n239 It appears from information given to Mr O'Callaghan QC during the course of his investigations that a \ncomplaint against Gannon was made in about 1960 by the mother of a child victim to the Parish \nPriest at Ashburton, Fr Connellan [COM.0034.0001 .0057]. It appears that Fr Connellan rebuffed the \ncomplaint and never gave it proper consideration. \n240 The first written complaint of abuse to the Archdiocese appears to have occurred in early 1993, when \nIBTP I wrote to Archbishop Little on 8 April 1993 [CT JH.221.06046.0191 ). The Vicar \nGeneral, Monsignor Cudmore, then contactedE ~on 14 April 1993 \n[CT JH.221 .06046.0191, CT JH.221 .06046.0187], and interviewed him on 27 April 1993 \n[CT JH.221 .06046.0184]. \n241 On 30 April 1993, Monsignor Cudmore visited Gannon, who admitted the allegations regarding \nIBTP 1. and appears also to have admitted abusing others, including ..... ls_r_a _____ _, \nwhile he was an Assistant Priest in Kilmore [CT JH.221 .06046.0181 ). \n242 A second victim to report abuse by Gannon wasfBTR 'cwho had been a priest of the \nArchdiocese), who wrote to Archr shop Little r 15 June 1993 [CT JH.221.06053.0113]. On 20 June \n1993, Bishop O'Connell wrote to BTR (on behalf of Archbishop Little, who was ill at the time) \nnoting that he would do whatever he could to help [CT JH.221.06046.0148]. On 8 July 1993 \nMonsignor Cudmore interviewe~BTR !together with Fr Fleming [CT JH.221.06046.0152). \n243 Many other complaints of abuse by Gannon were subsequently made, including a claim by Maurice \nBlackburn dated 26 November 1993 on behalf of ';Jj'1@1j••ccT JH.221.06053.0313]. \n244 Following his meeting with Gannon, Monsignor Cudmore appears to have spoken to Archbishop \nLittle who suggested to Monsignor Cudmore that he ask Gannon to submit a resignation as Parish \nPriest on health grounds [CT JH.221 .06046.0181 at .0182). Monsignor Cudmore also appears to \nhave contacted Bishop Connors on 30 April 1993, who appears to have advised the Vicar General to \ntell Gannon that the Archbishop wanted his resignation, and to take him out of the parish. The note \nalso says \"don't admit accusation\". \n245 On 3 May 1993, Gannon sent a letter of resignation to Monsignor Cudmore [CT JH.221.06046.0158) \nwhich was accepted on 7 May 1993 by Monsignor Cudmore [CTJH.221.06046.0160) and \nArchbishop Little, who appointed him \"Pastor Emeritus\", thereby making him eligible for remuneration \nand allowances. [CTJH.221.06046.0177]. Also on 7May1993, Monsignor Cudmore appears to have \nspoken to Gannon [CT JH.221.06046.0176]. \n246 A medical report in relation to Gannon dated 11 May 1993 appears to have been procured \n[CT JH.221.06046.017 4). \n247 On 3 August 1993, Monsignor Cudmore wrote to Gannon, advising him that his faculties had been \nwithdrawn [CTJH.221 .06046.0147). Gannon was permitted to celebrate Mass privately in \nPage 36 \nSTAT.0782.001.0036_R\nRoyal Commission Into lnsbtu11onal Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Arc:hdiocese I Witness Statement of Archbishop Denis Hart \ncircumstances that could not lead anyone to conclude that he had any currently priestly appointment. \nGannon accepted his removal of faculties by letter dated 10 August 1993 [CT JH.221 .06046.0143). \n248 Gannon appears to have admitted to sexual abuse, yet his resignation was publicly attributed to \nhealth reasons. \n249 Following Gannon's resignation in 1993, the Archdiocese began to receive legal claims. Initially, the \nArchdiocese did not accept liability for those claims. After the Melbourne Response was commenced \nby Archbishop Pell, the Archdiocese of Melbourne provided compensation to at least 22 victims of \nGannon. These victims were abused by Gannon from between 1954 and 1985 at the following \nparishes: Glenhuntly, Carnegie, Alphington, Ashburton, East St Kilda, Kilmore, Braybrook, and \nRosanna East. \n250 In about 1998 Archbishop Pell referred Gannon to Encompass Australasia for assessment and \npossible treatment [CT JH.221 .06046.0058). Gannon underwent a program, and the Archdiocese \nreceived reports [CT JH.221.06046.0050, CT JH.221.06053.0115). \n251 I am aware of Gannon being charged on at least four occasions for the abuse he Infli cted on victims \nwithin his parishes, including: \n(a) in 1995 when he was charged and pleaded guilty to 9 counts of indecent assault of a minor. \nHe was sentenced to one year for each count, to be served concurrently, with no parole; \n(b) in 1997 when he was charged with 18 counts of buggery, indecent assault of a male person, \nand gross indecency. He pleaded guilty on 9 counts and was sentenced to 13 months on each \ncount, which was suspended for 2 years; \n(c) in 2000 when he was charged and found guilty of 11 counts of indecent assault of a male and \n4 counts of gross indecency. He was sentenced to 3 years' prison, which was suspended for \n2 years; and \n(d) in 2009, when he was charged and found guilty of 5 counts of indecent assault of a male \nperson. He was sentenced to 25 months prison, with a non-parole period 14 months. \n[CTJH.221 .06053.0012 at .0018] \n252 By a proforma letter dated 14 April 2010, I wrote to Gannon, providing him with details as to the new \nVatican processes for dispensation from obligations arising from his ordination \n[CT JH.221 .06053.0231). Gannon did not agree to participate in this process, and he responded by \nletter dated 23 April 2010 saying, \"As regards your proposal of a dispensation from all obligations \narising from ordination I will leave to your judgment to do what you believe to be best for all \nconcerned. \" [CT JH.221.06046.0004) \n253 Accordingly, I prepared an \"Acts of the Preliminary Investigation\" dated 25 January 2011 by which I \nrequested that Gannon be dismissed from the clerical state [CT JH.221 .06053.0012). \nSTAT.0782.001.0037_R\nRoyal CommissiOn 1n10 lnst11u11ooal Responses 10 Chdd Sexual Abuse \nCase Study 35: Melbourne Archdiocese f Witness Statement of Archbishop Denis Hart \n254 By letter dated 25 October 2011, Cardinal Levada of the Congregation for the Doctrine of the Faith \nwrote to me, and advised that I should issue a Penal Precept [CT JH.221 .06046.0008). This involved \na necessary rejection of my application that Gannon be dismissed from the clerical state. The Penal \nPrecept was issued to Gannon in December 2011 [CT JH.221.06053.0006, CT JH.221.06053.0008). \n255 By letter dated 18 December 2012 to the Congregation for the Doctrine of the Faith I sought a re­\nassessment of the adequacy of the measure in place noting that the mood of the faithful and of the \nwider public is that laicisation was the appropriate action to be taken by the Church, and noting the \nVictorian Parliamentary Inquiry and the Royal Commission [CT JH.221 .06046.0006]. My request was \nnot determined before Gannon's death in April 2015. \n256 Gannon abused a large number of vulnerable children over many years in the most despicable way. I \nam deeply troubled by the stories of his abuse. I apologise to all his victims and to their families, and \nam profoundly sorry for the suffering he caused them. \nPaul Pavlou \n257 Paul Pavlou (Pavlou) was born on 12 April 1959. He was ordained on 9 October 2004 and served in \nthe following parishes [CT JH.221.06047.0001 at .0005]: \nAssistant Priest, Sacred Heart, Croydon from November 2004 to November 2005; and \nAdministrator, Healesville. from November 2005 to October 2006. \n258 Pavlou had been a member of the Greek Orthodox Church [CT JH.221 .06047.0001 at 0012] before \nhe was received into the Rom~n Catholic Church. In 1995, he entered the Salesians of Don Bosco, \nand spent some years as a teacher. \n259 On 11 October 2006, I had a telephone conversation with Pavlou. in which Pavlou advised me that \nhe was \"battling with the isolation\" of the parish [CT JH.221.06054.0102]. This was reported to the \nCuria on 18 October 2006 [CT JH.221.10008.0128]. \n260 On 25 October 2006, Stephen Elder (the director of the Catholic Education Office) informed me of \nserious allegations relating to the conduct and mental health of Pavlou [CT JH.222.01006.0063]. A \ncomplaint had been made by BT J to the principal of St Brigid's School, Healesville, in \nrelation to her son, F TK who was fifteen at the time (he was a student at the separate \nMt Lilydale College). BT J also had another child in primary school at St Brigid's, Healesville, \nand Pavlou was the Administrator of the Parish which included the school.BT J ~complained \nthat Pavlou was contactingBTK directly, text messaging him, meeting him after school and inviting \nhim to the presbyteryiBTJ also said that she had observed Pavlou strokin ~TK Jhair. \nMr Elder also reported that Pavlou broke down in front of parishioners at Mass a few days prior, \nciting difficulties with isolation and post-traumatic stress relating to an unnamed incident that \noccurred in 1991. Mr Elder made several recommendations, including that Pavlou be immediately \nwithdrawn from the parish and that the matter be fully investigated. \nSTAT.0782.001.0038_R\nRoyal Commrssoo roto lnsl•IUtlOnal Responses lo Child Sexua Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han \n261 On about 26 October 2006, I placed Pavlou on sick leave and I instructed him not to return to the \nparish or to do any weddings or to contacE ] or her son, directly or indirectly \n[CT JH.221.06054.0040, CT JH.221 .06054.0038]. On 1 November 2006, the Curia was Informed of \nthe fact that Pavlou was on sick leave, and the minutes record (inter alia) \"Rev Paul Pavlou - On sick \n/eave - Issue in the parish, Seeking clarifications. \" [CT JH.221.10008.0126). \n262 At this time, the Independent Commissioner Mr O'Callaghan had advised that on the facts known, no \nallegation of sexual abuse had been made, and that his office should not be presently involved \n[CT JH.221 .06054.0040). Mr O'Callaghan sent me some notes of his conversation with._IB_T_J __ _, \n[CT JH.221.06047.0109, CT JH.221 .06047.0110). \n263 \n264 \nIRT.I - ' On 30 October 2006 in an interview with Sue Sharkey and Maria Kirkwood.i8T J further \ndisclosed that her son had been staying at the presbytery with Pavlou overnight and that he been \ngiven a key to the presbytery, and he had provided ~with access to a computer and video \ngames [CT JH.222.01006.0034). \nOn 8 November 2006, I met with Pavlou. A file note of the meeting records: \n\"Today I met with Fr Paul Pavlou. It is clear that he needs to remain on sick leave and we \nhave agreed that he will not attempt any ministry until his medical advisers, advise me, that he \nis free to do so. I asked him specifically whether there was anything inappropriate in his \ncontact with the family in the parish. He assured me there was no sexual touching. He has \nagreed to absent himself totally from Healesvil/e and he does not see that he would be \nreturning once he is well.\" \n[CT JH.221 .06054.0037). \n265 I then sent a letter to Pavlou dated 8 November 2006 [CT JH.221.06047 .0106), and a further letter \ndated 9 November 2006 terminating his appointment at Healesville effective 29 November 2006 \n[CT JH.221.06054.0101 ). \n266 On 10 November 2006, I prepared a statement for the parishioners of Healesville, which informed \nthem that Pavlou was on sick leave and would not be returning to the parish, and that \n267 \nFr Kandarapally had been appointed Administrator of Healesville [CT JH.222.01006.0073). \nOn 9 November 2006 further disclosures of a more serious nature were made by._IB_T_K _ _ __ __. \nduring an Interview with Susan Sharkey and Maria Kirkwood of the Catholic Education Office (the \ndisclosures were apparently made in writing by 8 T~fter the interview, and his handwritten note is \ndated 9 November 2006) [CT JH.221.06047.0097). These concerned an allegation that Pavlou had \ntold BTK on the telephone that he \"loved him and wanted to be part of his life\", and that Pavlou told \nBTK that he \"felt like masturbating himself while talking to him. \"The substance of these allegations \nwas reported to me, as I have noted on 14 November 2006 [CT JH.221.06047.0105). \nS.gna\"'e \nSTAT.0782.001.0039_R\nRoyal Comm1ssoon 1nto lnsMutl()llal Responses to Child Sexua Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n268 Following this additional disclosure, the matter was referred for further investigation by the \nIndependent Commissioner, Mr O'Callaghan. Mr O'Callaghan me,BT J f ndt K Jon 31 \nJanuary 2007 and has summarised In a letter dated 25 September 2007 to Detective Senior \nConstable Molloy the course of his investigation thereafter, which he put on hold in July 2007 upon \nlearning that a police investigation was on foot [CT JH.221.06054.0027). \n269 On 8 February 2007 I wrote to Pavlou and informed him of a number of matters including that I was \nunable to allow him to undertake any ministry until I had considered any recommendation that the \nIndependent Commissioner might make, and counselling him not to be In contact with parishioners in \neither Croydon or Healesville [CT JH.221.06054.0098, CT JH.221.06054.0041). \n270 My information is that during this period, there appears to have been some discussion amongst \nparishioners as to why Pavlou had left the parish, and the exact nature of the allegations that were \nbeing made against him [CT JH.222.01006.0080). Meetings with parishioners occurred on \n13 February and 21 February 2007 and were attended by Maria Kirkwood of the Archdiocese who \nprovided further information. My information is that around this time, Pavlou was contacting \nparishioners to discuss the allegations made against him, and had made negative remarks to other \nparishioners aboutiBT J land her son, and also asked parishioners to sign affidavits in support \nof him [CT JH.222.01006.0080, CT JH.221.06047.0085). The Vicar General, Monsignor Tomlinson, \nwrote to Pavlou by letter dated 22 February 2007 and directed him not to contact parishioners of \neither Healesville or Croydon [CT JH.221.06054.0034). \n271 During the period in which investigations were underway, Pavlou remained on sick leave and \nreceived a living allowance and rental assistance on conditions including that he had no further \ninvolvement with any organised children's activities, such as umpiring cricket \n[CT JH.221 .06054.0022]. \n272 In November 2007, the Archdiocese received information that police were interviewing parishioners \nat Healesville, and had found child pornography on a hard drive [CT JH.222.01 006.0087). \n273 In July 2008, Monsignor Tomlinson wrote to Pavlou, requesting that Pavlou inform the Archdiocese \nwhether he had been charged with any offences, at which point the Archdiocese would place him on \nadministrative leave (CT JH.221.06054.0072). \n274 By letter dated 12 November 2008, I placed Pavlou on administrative leave, after I became aware \nthat he had made a court appearance [CT JH.221 .06054.0076). \n275 In June 2009 Pavlou was convicted of the following offences [CT JH.221.06047.0001 at .0005): \n(a) indecent assault of a child under 16 in relation to jBTK I for which he received an \n18 month sentence (which was suspended for 24 months), and was placed on the Sex \nOffenders Register for 15 years; and \n(b) possession of child pornography, for which he received a 24 month community-based order. \nSTAT.0782.001.0040_R\nRoyal Comm1SS>On into lns~luhonal Responses to Child Sexual Abuse \nCas e Study 35: Melbourne Archdlcx:ese I Witness Statement of Archbishop Denis Hart \n276 In April 2010 the lnde endent Commissioner found thatlBTK Jcomplaint was sustained and \nthat BT J was also a victim of Pavlou's actions [CT JH.222.01006.0112). I do \nnot believe that BTK has yet made a clalm for compensation BT J has made but not \nprogressed an application for compensation and monies have been a vance to her against \ncompensation she would expect to receive, and relief has been given to her in respect of some \nschool fees. \n277 From April 2010, I commenced an administrative process to the Holy See to have Pavlou granted a \ndispensation from his obligations arising from ordination, that is, to have him \"lalclsed\" \n[CTJH.221.06047.0071 , CTJH.221.06047.0001]. The ground used to invoke the power was Pavlou's \ntime away from the priesthood, but the material deployed to support the exercise of the power was \nthe criminal convictions for sexual abuse of a minor and possession of child pornography. On 10 \nDecember 201 0 Pavlou was dismissed from the clerical state ex officio et in poenam (an involuntary \ngrant of dispensation approved personally by the Pope) [CT JH.221 .06047 .0137]. \n278 The Archdiocese ceased to pay Pavlou's living allowance from 30 September 2010 \n[CT JH.221 .06054.0014), and the Archdiocese ceased to provide rental accommodation from the end \nof June 2011 [CT JH.221.06054.0005]. \n279 I have information that following his laicisation, Pavlou breached his conditions as a sex offender by \numpiring a junior sports game under a false name for which he received on appeal a three month jail \nterm, suspended for two years [CT JH.221 .06077.0001, CT JH.221.06077.0017). \nRonald Pickering \n280 Ronald Pickering (Pickering) was born in London, England on 2 July 1927. He was ordained in \nEngland in June 1957 and arrived in the Archdiocese in November 1957. Pickering died in June 2009 \nin England. \n281 Pickering served in the following parishes until he left Australia permanently for England in May 1993 \n[CT JH.221 .06003.0434): · \na three month pro tern to St Raphael's, West Preston (from December 1957 to Febru ary \n1958); \nAssistant Priest. Essendon, from August 1958 to January 1966; \nAssistant Priest, St Kilda East, from January 1966 to February 1969; \nParish Priest, Warburton, from February 1969 to May 1972; and \nParish Pri est, Clayton, from May 1972 to January 1978; and \nParish Priest, Gardenvale, from January 1978 until May 1993. \nSTAT.0782.001.0041_R\nRoyal Commiss10n into lns1otu1o0nal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n282 During my time as a Diocesan priest I was acquainted with Pickering as another Diocesan pri est, but \nI did not know him well, and I had little to do with him. My personal involvement in matters relating to \nPickering, has been limited to considering and acting upon recommendations or the Independent \nCommissioner and the Compensation Panel as part of the Melbourne Response. Accordingly, much \nof what follows is based upon information and belief. \n283 The first written claim of child sexual abuse on behalf of a victim of Pickering appears to have been \nsent to the Archdiocese in December 1993 [CTJH.221.06002.01 35]. However, the available \ndocuments suggest that prior to this time concerns had been raised with Archbishop Little about \nPickering's conduct, and particularly the fact that he had young men visiting him at the presbytery at \nGardenvale. \n284 There is a note dated 15December1978 [CTJH.221.06003.QOOS] which I believe to have been \nprepared by Archbishop Little, because I recognise his style. The note records a conversation with a \nPresentation sister, Sister Marie Therese Harold, who was then the Congregational Leader for the \nPresentation Sisters in Victoria. The note records a number of issues in relation to Pickering, \nincluding that, \"there is always a coterie of males hanging around the presbyter/'. \n285 There is a note dated 14February1986 [CTJH.221.06003.0040], which I also believe to have been \nprepared by Archbishop Little, which refers to a confidential meeting he had with Pickering. The note \nincludes the following: \nI told him the story regarding which I had invited him to come. (It had come from Dr. Peter \nBarker 054. 56. 2609, but I did not advise Fr. P. of that fact.) He indicated that he had given \ndrink to those whom he knew were offered it in their own homes. As regards any further \nactivities, he completely denied them. \nHe told me that Bishop Kelly had always warned him that someone would misinterpret the \nopen house which he has conducted to this stage. \nHe also advised that on occasions he was imprudent, but that there were no improprieties \nabout which any legal action could be taken and which could do harm to the Church. Again \nand again he assured me that he would ask to be removed from his parish should be believe \nthat he had ever acted in a way which could harm the church. \nHis two worst and common dreams are that he could have murdered someone or that he was \naway from the parish of Gardenvale. I told him of the possibility of legal action and asked that \nhe take such action that would do least harm to the Church should that possibility take place. \nFinally he promised that he would not admit anyone to the house unless specifically for an \nappointment. \nPaqe 42 \nSTAT.0782.001.0042_R\n \nRoyal CommlSSlon Into lns~tutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han \n286 Shortly thereafter, Pickering took some months leave from the parish, and travelled to England \nfCT JH.221 .06002.0165, CT JH.221.06002.0162, CT JH.221.06060.0036, CT JH.221.06060.0032, \nCT JH.221.06003.0178, CT JH.221.06003.0177]. \n287 I have been provided with an unsigned statement [CCl.0001.00038.0117] of Monsignor Cudmore \ntaken by a loss adjuster appointed by Catholic Church Insurances following the making of the claim \nin December 1993, at which time Monsignor Cudmore was Vicar General of the Archdiocese. \nMonsignor Cudmore stated [at .0018] that the allegation of abuse against Pickering did not come as \na complete surprise, and stated [at .01 22] that \"there has afways been rumours\". In the statement \nMonsignor Cudmore recounts that he visited Gardenvale shortly after Pickering's departure and \nspoke to the housekeeper, who implied that the police were on Pickering's tail. Monsignor Cudmore \nstated that in that context, the housekeeper said something like\"/ told him he shouldn't have taken \nthose boys upstairsn. Monsignor Cudmore stated, \"There has always been a lot of talk, but no \nevidence\". \n288 I have no information that, prior to Pickering's departure to England in 1993, there was any response \nby the Archdiocese in relation to any concerns about Pickering's sexual behaviour, and in particular \nany possibility of child sexual abuse. \n289 Contemporaneous documents indicate that in May 1993 Pickering left the Archdiocese suddenly and \nwithout notice to the Archbishop or his parishioners. In March 1993, Pickering had sought early \nretirement as parish priest of Gardenvale on medical grounds and stated an intention to retire to \nHobart (CT JH.221.06003.0121]. This was accepted by Archbishop Little who then appointed \nPickering as administrator of the parish until 30 June 1993 [CT JH.221.06003.0115]. The \npar.ishioners of Gardenvale organised a farewell for Pickering on 30 May 1993 \n(CT JH.221.06003.0090]. \n290 However, Pickering departed early and suddenly [CT JH.221.06059.0446 at .0449]. \nCT JH.221 .06003.0091, CT JH.221.06003.0088, CT JH.221.06003.0089]. By letter dated 31 May \n1993 Archbishop Little revoked Pickering's appointment as administrator of the Gardenvale parish, \nand Fr Briglia, who was then the Parish Priest at Bulleen, was appointed administrator in his place \n[CT JH.221 .06003.0084]. Pickering's authority to operate parish bank accounts was withdrawn \n[CT JH.221.06003.0087]. The conclusion that Pickering's departure was sudden is also supported \nthe unsigned statement of Monsignor Cudmore, to which I refer in paragraph 287 above. \n291 It appears that the first written claim of child sexual abuse by Pickering was made to the Archdiocese \nby letter dated 23 December 1993 from solicitors acting for a man who alleged that he had been \nsexually abused by Pickering in East St Kilda between 1966 and 1975, which is referred to in \nparagraph 283 above [CT JH.221.06002.0135]. \n292 Shortly prior to the making of that claim the Archdiocese had been communicating with Bishop Jukes \nin the UK in relation to Pickering. The Curia minutes for 11 November 1993 [CT JH.221 .06059.0405] \nrecord that the Archbishop had received an inquiry from Bishop John Jukes, OFM, Auxiliary Bishop \nPa~ 43 \nSTAT.0782.001.0043_R\nRoyal CommtSs1on into lnsbtutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nof Southwark, seeking an indication that Pickering was in good standing. The minutes record that it \nwas suggested that the Archbishop reply to Bishop Jukes by telephone. I am not aware.of what \n··information was then given to Bishop Jukes. \n293 The request from Bishop Jukes appears to have been discussed again at the meeting of the Curia on \n9 December 1993, where the minutes record that the discussion focused on the need to protect the \nArchbishop and the Diocese [CT JH.221 .06059.0965). \n294 The minutes of the Curia meeting on 23 December 1993, record \"FATHER R. PICKERING -\nFaculties are to be withdrawn. n [CT JH.221.06059.0393). I am not able to say whether on this \noccasion the Archdiocese had notice of the claim referred to in paragraph 291 above. \n295 The withdrawal of faculties was communicated in correspondence from Archbishop Little to Pickering \ndated 4 January 1994 [CT JH.221.06002.0129), a copy of which was sent to Bishop Jukes \n[CT JH.221.06002.0131]. By letter dated 24 January 1994 Bishop Jukes informed Archbishop Little \nthat Pickering had given Bishop Jukes an assurance by telephone that he would not seek to exercise \nministry in his area [CT JH.221.06002.0124). \n296 The initial response of the Archdiocese to the claim made in late 1993 followed the same course as \nother claims against the Archdiocese during the period from 1993 up to the establishment of the \nMelbourne Response. By letter dated 11 January 1994 the solicitors for the Archdiocese informed \nthe solicitors for the claimant that he should look to Pickering for compensation for any injuries that \nwere sustained [CT JH.221 .06002.0144]. \n297 The Archdiocese's insurer, Catholic Church Insurance Limited, undertook an investigation into the \nclaim [CT JH.221 .06002.0140). That investigation involved a review of the Archdiocese's files in \nrelation to Pickering [CT JH.221.06002.0012, CT JH.221 .06002.0101 , CT JH.221.06002.0090), and \ninterviews with witnesses including Monsignor Cudmore [CCl.0001 .00038.0117). As part of this \nprocess, attempts were made in 1995 to interview Pickering in England, but he refused \n[CT JH.221 .06002.0085). \n298 The first claim against Pickering was resolved in 1998, when the claimant received an ex gratia \npayment in the amount of $30,000 under the Melbourne Response process [CT JH.221 .06064.0102). \n299 Following the appointment of the Independent Commissioner in October 1996 to investigate \nallegations of sexual abuse within the Archdiocese, a Commissioner has upheld 19 complaints from \nvictims who alleged that they were abused by Pickering between the 1960s and the 1980s. \n300 In 2001 , a person enquired as to what the Archdiocese had done to locate Pickering and to ensure \nthat he would not offend again. The response of the Archdiocese was that it had limited ability to take \nany steps in relation to Pickering because he was outside the Archdiocese, but that attempts were \nbeing made to locate him, with a view to obtaining legal advice on the possibility of extradition. \nSTAT.0782.001.0044_R\nRoyal CommisSion into lnsul utoonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement or Archbishop Denis Hart \nHowever, it appeared that the police would only seek extradition in limited cases \n[CT JH.221 .06002.0058]. \n301 On 25 March 2002, at a time when the sexual abuse of children by Pickering at Gardenvale was \nreceiving attention in the press, I issued a statement to the parishioners at St James Parish \nGardenvale [CT JH.221 .06002.0027]. \n302 Despite the withdrawal of Pickering's faculties, until mid-2002 the Priest's Retirement Foundation \nprovided financial support to Pickering in England. It appears that during this period, stipend money \nwas sent from the Priests' Retirement Foundation to a former Gardenvale parishioner, who then \nforwarded the money to Pickering in England. In about mid-2002, I became aware that this was \noccurring. I then approved the suspension of payments to Pickering in June 2002 \n[CT JH.221 .06002.0026, CT JH.221 .06002.0023]. \n303 Also in 2002 the Archdiocese made attempts to locate Pickering [CT JH.221 .06002.0021], but these \nattempts do not appear to have been successful. In August 2002 Monsignor Prowse took a call from \na person who claimed to be Pickering's carer, but she refused to provide his address \n[CT JH.221 .06002.0016]. I have no information that there were any further attempts to locate \nPickering before he died in England In June 2009. \n304 It is clear to me that Pickering abused many young people over an extended period of years. That \nabuse has had tragic consequences for some and has been the cause of great harm to all those \naffected. I apologise to the victims of Pickering, and to their families, and am profoundly sorry for the \ninjury and suffering that has been caused to them. \nConcluding observations \n305 I have reflected in preparing this statement on whether the events which I have described could \nhappen again in the Archdiocese of Melbourne. What I have described has been a terrible failure, \nwhich has caused great harm and suffering. The Church should be a safe place for children, but the \nevents I have described point to it having been unsafe for all those who are victims. Where this \nabuse occurred resulting from the passivity or inactivity of predecessors of mine, I apologise and \naccept responsibility. \nI Sgna11.re P~e 4 5 \nSTAT.0782.001.0045_R\n \nRoyal Commission onto Institutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Arc hbishop Denis Hart \n306 I remain confident that the lessons from that time have been learnt and at least since 1996 that \ndetermined efforts have been made to receive and investigate complaints, to provide access to \ncounselling and financial redress. I am also confident of the firm commitment of all those in the. \nArchdiocese, the Catholic Education Office, our parishes and our schools to the safety and wellbeing \nof children in our care. \nSignature Wlloo\" µ I/ \nName Archbishop Denis Hart Name OAN IE L C HR>STOrHfl< So\\..Kv1')ow1c.2-\nDate 19 November 2015 Date 19 November 2015 \nSignature Witness Page 46 \nSTAT.0782.001.0046_R",
+    "text_excerpt": "Royal Comm1sst0n n10 lnst•lubonat Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nWitness Statement \nName Archbishop Denis Hart \nAddress REDACTED \nOccupation Archbishop of Melbourne \nDate 19 November 2015 \nIntroduction \n1 My name is Denis Hart. I currently hold the position of Archbishop of Melbourne. \n2 I make this statement in response to a request from the Royal Commission dated 20 October 2015 in \nconnection with a hearing into Case Study 35. It has been prepared with the assistance of \nGilbert+ Tobin and counsel. \n3 This statement Is produced to the Royal Commission on the basis that it will be tendered and \nreceived in evidence by the Commission pursuant to a Summons or Notice, and on the basis that the \nstatement will be treated as evidence pursuant to the Commonwealth or State legislation applicable \nto this Royal Commission case study. \nBackground \n4 I was born at East Melbourne on 16 May 1941 . I was educated in Victoria and I studied for the \npriesthood at Corpus Christi College at Werribee between 1960 and 1963, and at Corpus Christi \nCollege at Glen Waverley between 1963 and 1967. \n5 I was ordained as a priest of the Catholic Archdiocese of Melbourne on 22 July 1967 at St Patrick's \nCathedral in Melbourne. \n6 I have held a series of appointments in the Archdiocese of Melbourne. \n7 I was Chaplain at the Repatriation Hospital In Heidelberg from 20 December 1967 to 20 January \n1968. \n8 I was then assistant priest at North Balwyn (1968), and Assistant Priest and Master of Ceremonies at \nSt Patrick's Cathedral (1969 to 1974), and on 25 March 1970 I was appointed Prefect of Ceremonies \nfor the Archdiocese of Melbourne. This appointment continued until 17 August 1996. \n9 From 1975 to 1986 I was an Advocate and Notary of the Regional Matrimonial Tribunal while residing \nin the North Richmond Parish. I was also the Executive Director of the National Liturgical \nCommission of the Australia Catholic Bishops' Conference from 1 July 1975 until 1 July 1990. The \nAustralia Catholic Bishops' Conference is the permanent national assembly of Bishops In Australia. \nP:ige 1 \nSTAT.0782.001.0001_R\n \nRoyal Commission into Institutional Responses to Child SeJ<ual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n10 On 28 January 1987 I was appointed Parish Priest at St Joseph's, West Brunswick. I held this \nposition until 20 December 1996. \n11 On 1 September 1996 I was appointed Vicar General and Moderator of the Curia of the Archdiocese \nof Melbourne. I also subsequently became a Diocesan Consultor. I had various additional roles within \nthe Archdiocese as Vicar General, including Chairman of the Diocesan Liturgical Commission, \nDeputy Chairman of the Diocesan Extension and Maintenance Fund, and Deputy Chairman of the \nDiocesan Finance Council. \n12 I was named an Auxiliary Bishop of the Archdiocese of Melbourne on 10 November 1997. I was \nconsecrated as a Bishop on 9 December 1997. I was also appointed to the position of Titular Bishop \nof Vagada. \n13 On 22 June 2001 I was appointed Archbishop of Melbourne. \n14 In May 2012, I was elected to the position of President of the Australia Catholic Bishops' Conference. \nI will hold that position until the meeting of the Conference to be held in May 2016. \nCommission Request \n15 The Commission has requested that I address a number of topics. The full details of those topics are \noutside my personal knowledge. In addressing the topics much of what I say is based upon \ninformation and belief having reviewed relevant documents of the Catholic Archdiocese of Melbourne \nthat have been produced to the Commission pursuant to summonses to produce. The documents \nthat I have reviewed include documents of my predecessor Archbishops going back to the early \n1950s. \n16 While I have been a priest of the Archdiocese of Melbourne for 48 years, my leadership \nresponsibilities within the Archdiocese commenced with my appointment as Vicar General by the \nthen newly appointed Archbishop George Pell on 1 September 1996. Prior to becoming Vicar \nGeneral, I had some involvement with Archbishop Frank Little initially as the Master of Ceremonies at \nSt Patrick's Cathedral and later as the Prefect of Ceremonies for the Archdiocese from 1970 to 1996 \nand as an Advocate and Notary of the Regional Matrimonial Tribunal from 1975 to 1985. My role as \nPrefect of Ceremonies meant that I was responsible for organising all of the major liturgical events of \nthe Archdiocese involving the Archbishop, Auxiliary Bishops as well as local, national and \ninternational events in Melbourne such as the Eucharist Congress in 1973 and the Papal Visit in \n1986. \n17 While my direct knowledge and experience of Archbishop Little was that he was a kind and pastoral \nArchbishop supportive of his priests, he never discussed with me matters relating to clergy or the \nadministration of the Archdiocese. I was however able to observe something of his leadership style \nand the impact on him of filling a demanding and challenging role such as the Archbishop of \nMelbourne. \nI S.gnatll'e P...,e 2 \nSTAT.0782.001.0002_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n18 It is apparent from my review of the records relating to the Parish of Doveton, and relating to the \nseven priests the focus of this hearing, that common features emerge which point to the failure of \nprocess and the poor handling and response to complaints which came forward to the Archdiocese \nwhich, if they had been dealt with promptly and effectively, would have prevented further abuse and \nsuffering from occurring. These features include: \nthe absence of adequate policies, processes and procedures to deal with complaints of abuse \nwhen they were received; \nwhere policies, processes and procedures did exist, the failure to implement and follow their \nrequirements; \nthe failure by Church leaders to listen when complaints were made and then to have those \ncomplaints investigated and acted upon; \nthe failure to act upon credible information which was indicative of risk, but instead requiring \n\"proof' of allegations or the involvement of police before being willing to act; \nin some cases discouraging those who wished to make complaints from doing so; \nprocrastination and an unwillingness to confront difficult decisions particularly where they \ninvolved acting against priests; and \nthe failure to withdraw priests from involvement with children or from ministry when the \nevidence of their inadequacies or wrong doing was clear. \n19 I have previously commented that the Church failed to recognise that we had paedophiles in our \nmidst. What is now apparent to me is that there was knowledge of their existence and that we failed \nto act to have them withdrawn from ministry and referred to the police. I am appalled by the actions \nof these criminal paedophiles against the weakest and most defenceless in our community, and by \nour failures to act which placed children at risk of abuse. \n20 I am also appalled by the number of priests who have perpetrated abuse, and the damage which \ntheir actions have done to their victims and families, and to the reputations and good standing of the \nmany, many fine priests who have served faithfully and selflessly in the Archdiocese. \n21 I renew my apology to the children who were victims and their families who also suffered. I am truly \nsorry for the abuse perpetrated on you and the impact of that abuse on your lives. Any apology must \nhowever be coupled with a commitment to ensure that we do not see a repeat in the years to come \nof the tragic and appalling abuse which occurred in our past. I make that commitment. \n22 Determined efforts have been made both by my predecessor and myself to ensure that we place the \nsafety of children foremost in all our considerations. The changes which the Church has made \ntogether with changes in the community through the introduction of mandatory reporting and Working \nPage 3 \nSTAT.0782.001.0003_R\nRoyal Commission into lnst11utlonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nwith Children Checks reduce the risk of abuse occurring. I am confident that these measures can be \nfurther improved through the implementation of the recommendations made by the Royal \nCommission. \nInvolvement in professional standards matters before 1996 \n23 In order to explain my own involvement in relation to the handling of complaints within the Diocese, \nand to provide some context for the way In which the Archdiocese deals with complaints, I first \noutline below my own Involvement in the handling of professional standards matters within the \nArchdiocese, and the processes which have applied in the Archdiocese. \n24 My appointment as Vicar General to Archbishop Pell on 1 September 1996 was my fi rst role within \nthe administration of the Archdiocese. Before then, my only involvement in issues of child sexual \nabuse had been presenting cases for laicisation including in relation lo Michael Glennon. When I \nbecame Vicar General I had no specific knowledge of or involvement in any particular cases of child \nsexual abuse other than in connection with the laicisation of Michael Glennon. \n25 It appears that prior to my appointment, my predecessor as Vicar General, Monsignor Gerald \nCudmore, was responsible for dealing with complaints to the Archdiocese of child sexual abuse, on \nbehalf of Archbishop Little. I did not receive any handover from Monsignor Cudmore. \n26 At about the time of my appointment on 1 September 1996, Archbishop Pell told me that the \nestablishment of a new set of initiatives for responding to complaints of child sexual abuse was \nimminent, and that this would mean that I would not be involved in complaints of child sexual abuse \nin the same way that Monsignor Cudmore had been involved as Vicar General. \n27 As Vicar General, after 1 September 1996, I had some involvement in assisting Archbishop Pell with \nthe establishment of the Melbourne Response, but this was not one of my primary responsibilities. \nArchbishop Pell was driving the creation of the Melbourne Response, and I assisted him when \nrequested on discrete matters. \n28 As Vicar General I was responsible for the general administration of the Archdiocese, and that was \nmy focus in the first few months in the role. \n29 I replaced Monsignor Cudmore for a short period from about 1 September 1996 as the Chair of the \nVictorian Professional Standards Resource Group. However, shortly after the establishment of the \nMelbourne Response on 30 October 1996, although such a group continued after the introduction of \nTowards Healing, without the formal involvement of the Archdiocese, I was no longer involved with its \nwork and was replaced as its Chair. \n30 On 30 October 1996, the Archdiocese announced the establishment of a new initiative to respond to \ncomplaints of abuse committed by a priest of the Archdiocese or by any religious or lay person \nworking within the Archdiocese [CT J H.221 .04015.001 8). The Initiative came to be known as the \nMelbourne Response. \nr.;: .. + ~i.u w·- M ~ Page 4 I \nSTAT.0782.001.0004_R\nRoyal Commission nto lnstolu~onal Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n31 After I became Archbishop in June 2001 , I decided to continue the Melbourne Response. I believed \nthat it was working effectively to deliver outcomes for victiO)S, and that having an Independent model \nfor considering cases remained appropriate tor the Archdiocese. As a result, the Melbourne \nResponse continues in operation within the Archdiocese today. \n32 As the Archbishop, I have the overall responsibility for the operation of the Melbourne Response, but \nin relation to individual claims, my role is limited to acting on the recommendations of the \nIndependent Commissioner and the Compensation Panel, providing apologies to the victims, and \nauthorising payments to them in accordance with the Panei's recommendations. \n33 Until recently, the Archdiocese did not hold detailed information about particular claims of abuse and \nmy knowledge of the details of any victim's abuse was limited to the amount of compensation \nrecommended by the Compensation Panel. In recent years I have sought to address this issue by \nhaving more information about the particular person and their situation provided to me, so that a \nmore personal apology can be sent. \nCommission Request - Roles and Responsibilities \n, 34 The Commission has asked me to address the roles and responsibilities of a number of \nArchdiocesan bodies or committees between 197 4 and 1996, and the roles of individuals holding \ncertain positions in the Archdiocese, in relation to complaints and allegations against priests or \nreligious holding appointments in the Archdiocese, including their role in: \nmanaging the complaint process; \ndetermining what action to take about the complaint; \nrisk assessment; \ninvestigating the complaint; \ndetermining what action to take following investigation, including referring the complaint to \nany person or agency; \ntaking disciplinary action, including administrative or other leave and removal of faculties; \nresponse to the complainant; \nto whom or what any part of the process. including receipt of the complaint, should be \ndisclosed or reported; and \nrecord keeping. \nSTAT.0782.001.0005_R\nRoyal Commission into lnsbluuonal Responses to Child Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \n35 In describing the bodies below, I use the present tense, as the description is based upon my current \npersonal knowledge. I do not believe that there was any material difference in these descriptions for \nthe period 1974 to 1996 under Archbishop Little. \nThe Archbishop \n36 The Archbishop of Melbourne is responsible for the pastoral care of the Archdiocese. He is vested \nwith all powers necessary for the exercise of his pastoral office save for matters reserved to the \nPontiff or to some other ecclesiastical authority. The power to laicise a priest is an example of such a \npower reserved to the Pontiff. \n37 Among the Archbishop's ultimate responsibilities is the power to appoint a priest to a particular \nposition or transfer him within the Archdiocese, or to remove his clerical faculties. The exercise of the \nArchbishop's powers of appointment of clergy is not subject to the sanction of any other person or \nbody within the Archdiocese. \n38 The relevant persons and bodies within the Archdiocese of Melbourne that have administrative and \nadvisory functions are explained below. \nAuxiliary Bishops \n39 There are currently four Auxiliary Bishops in the Archdiocese of Melbourne each appointed to one of \nits four regions (Northern, Southern, Eastern and Western). Until 1987 there were three Auxiliary \nBishops, and correspondingly, only three regions. The Auxiliary Bishops assist the Archbishop in his \npastoral care of the Archdiocese and give their attention to specific portfolios such as: religious \neducation; social services; evangelization and mission; and tertiary education and youth. \n40 The Auxiliary Bishops do not have the plenary powers of a Diocesan Bishop. Rather, they are subject \nto the direction of the Diocesan Bishop, which in the case of Melbourne is the Archbishop. \nVicar-General \n41 The Vicar General is the principal vicar of the Archbishop and his role is to assist the Archbishop in \nmatters of general and personnel administration. The Archbishop can delegate much of his executive \npower to the Vicar General but the Vicar General works in accordance with the mind of the \nArchbishop and subject to his direction. \n42 The Vicar General is the Chair of the Personnel Advisory Board, the Diocesan Pastoral & \nDevelopment Fund and the Planning Building and Finance Committee. He also deals with matters \nsuch as dispensations, special appeals and clergy personnel management. \nSignature Pa~ \nSTAT.0782.001.0006_R\nRoyal Commission into lnsllluoonal Responses lo Child Sexual Abuse \nCose Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart \nCuria \n43 The role of the Curia is to advise and assist the Archbishop in his pastoral care and general \nadministration of the Archdiocese. \n44 The Curia is comprised of the Vicar General and the Auxiliary Bishops for the four regions of the \nArchdiocese. The Vicar General is the pre-eminent official within the Curia. \n45 The composition of the Curia is determined by convention and has remained the same since \nArchbishop Knox was Archbishop of Melbourne. \n46 The Diocesan Financial Administrator (known in the Archdiocese of Melbourne as the Executive \nDirector Administration) is not a member of the Curia but usually attends part of the meeting in order \nto report on administrative matters for which he is responsible. \n47 The Curia typically meets fortnightly and the Vicar General is responsible for keeping the minutes. \nCollege of Consultors \n48 The functions of the College of Consultors are determined by Canon Law and include being \nconsulted by the Archbishop concerning the appointment or dismissal of the Diocesan Financial \nAdministrator and other administrative acts of major importance. \n49 If there is a vacancy in the office of Archbishop the College governs the Archdiocese pending the \nelection by the College of a Diocesan Administrator. \n50 The College is chaired by the Archbishop and comprises: the Vicar General; the four Auxiliary \nBishops and up to a total of twelve members in addition to the Archbishop, appointed by the \nArchbishop from the Council of Priests. The College typically meets quarterly. \nPersonnel Advisory Board (PAB) \n51 The Personnel Advisory Board {the PAB) has existed since 1984 and advises the Archbishop in \nrelation to the appointment of priests to various positions within the Archdiocese. Prior to 1984 this \nadvisory responsibility lay with the College of Consultors. While the PAS provides advice and \nrecommendations to the Archbishop, it has no authority in relation to the making of appointments. \nSuch authority rests with the Archbishop. \n52 The PAB is chaired by the Vicar General and also comprises the Director of Ministry to Priests and \nother priests appointed by the Archbishop. \n53 The PAB typically meets monthly if there are vacant parishes to be filled, priests requiring a transfer \nor new priests arriving into the Archdiocese. Meetings are not held if there are no appointments \nrequiring consideration. \nWitness Page 7 \nSTAT.0782.001.0007_R\nRoyal Commisst0n nto Institutional Responses to Ch Id Sexual Abuse \nCase Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han \nThe Catholic Education Office Melbourne \n54 The Catholic Education Office is responsible for the support and management of the diocesan \nschools within the Archdiocese. However, the Parish Priest is the employer of the principal and \nteachers at parish schools. The Catholic Education Office is subject to the direction of the \nArchbishop; it has no separate legal personality. \n55 My review of the documents for the purposes of this hearing shows that from time to lime the \nCatholic Education Office received a number of complaints about the conduct and behaviour of Fr \nPeter Searson (Searson) when at Ooveton, and to a much lesser extent, in relation to Fr Baker. \nMembers and consultants of the Catholic Education Office could liaise with a Parish Priest, such as \nSearson, in relation to some issues that might be raised. However, the Catholic Education Office had \nno ability to take the type of action that was required in relation to Searson, such as suspension or \nremoval of faculties, or placement on administrative leave. Those powers lay with the Archbi"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0055",
+        "CTJH.222.01011 .0066",
+        "CTJH.221.06041..0001",
+        "CTJH.222.01005.0011",
+        "CTJH.221 .06005.0026",
+        "CTJH.221.06045.0110",
+        "CTJH.221 .06050.0027",
+        "CTJH.221 .06050.0025",
+        "CTJH.221.06050.0101",
+        "CTJH.221.06044.0171",
+        "CTJH.221.06044.0301",
+        "CTJH.221.06046.0160",
+        "CTJH.221.06046.0177",
+        "CTJH.221 .06046.0147",
+        "CTJH.221 .06053.0012",
+        "CTJH.221.06047.0071",
+        "CTJH.221.06047.0001",
+        "CTJH.221.06003.0040"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [
+        "VPOL.3037.007.0095_E"
+      ],
+      "archival_identifiers": [
+        "CTJH.222.01010.0055",
+        "CTJH.222.01011 .0066",
+        "CTJH.221.06041..0001",
+        "CTJH.222.01005.0011",
+        "CTJH.221 .06005.0026",
+        "CTJH.221.06045.0110",
+        "CTJH.221 .06050.0027",
+        "CTJH.221 .06050.0025",
+        "CTJH.221.06050.0101",
+        "CTJH.221.06044.0171",
+        "CTJH.221.06044.0301",
+        "CTJH.221.06046.0160",
+        "CTJH.221.06046.0177",
+        "CTJH.221 .06046.0147",
+        "CTJH.221 .06053.0012",
+        "CTJH.221.06047.0071",
+        "CTJH.221.06047.0001",
+        "CTJH.221.06003.0040",
+        "VPOL.3037.007.0095_E",
+        "STAT.0782.001.0001_R",
+        "STAT.0782.001.0002_R",
+        "STAT.0782.001.0003_R",
+        "STAT.0782.001.0004_R",
+        "STAT.0782.001.0005_R",
+        "STAT.0782.001.0006_R",
+        "STAT.0782.001.0007_R",
+        "STAT.0782.001.0008_R",
+        "STAT.0782.001.0009_R",
+        "STAT.0782.001.0010_R",
+        "STAT.0782.001.0011_R",
+        "STAT.0782.001.0012_R",
+        "STAT.0782.001.0013_R",
+        "COM.0172.0001.0221",
+        "COM.0172.0001",
+        "PS.0623.001",
+        "STAT.0782.001.0014_R",
+        "STAT.0782.001.0015_R",
+        "STAT.0782.001.0016_R",
+        "STAT.0782.001.0017_R",
+        "STAT.0782.001.0018_R",
+        "COM.0172.0001.0154",
+        "COM.0122.0001.0582",
+        "STAT.0782.001.0019_R",
+        "STAT.0782.001.0020_R",
+        "CTJH.222.01011",
+        "CTJH.222.0101",
+        "COM.0078.0001",
+        "STAT.0782.001.0021_R",
+        "COM.0172.0001.0157",
+        "COM.0078.0001.0259",
+        "STAT.0782.001.0022_R",
+        "COM.0078.0001.0092",
+        "STAT.0782.001.0023_R",
+        "COM.0130.0003.0004",
+        "CTJH.221.06041",
+        "STAT.0782.001.0024_R",
+        "STAT.0782.001.0025_R",
+        "COM.0078.0001.0248",
+        "STAT.0782.001.0026_R",
+        "STAT.0782.001.0027_R",
+        "COM.1006.0001",
+        "COM.0007.0002.0033",
+        "COM.0007.0002.0035",
+        "COM.1006.0001.0083",
+        "COM.0007.0002.0043",
+        "STAT.0782.001.0028_R",
+        "COM.1006.0001.0098",
+        "STAT.0782.001.0029_R",
+        "STAT.0782.001.0030_R",
+        "STAT.0782.001.0031_R",
+        "STAT.0782.001.0032_R",
+        "STAT.0782.001.0033_R",
+        "STAT.0782.001.0034_R",
+        "STAT.0782.001.0035_R",
+        "COM.0034.0001",
+        "STAT.0782.001.0036_R",
+        "STAT.0782.001.0037_R",
+        "STAT.0782.001.0038_R",
+        "STAT.0782.001.0039_R",
+        "STAT.0782.001.0040_R",
+        "STAT.0782.001.0041_R",
+        "CTJH.221.06002.01",
+        "CTJH.221.06003.QOOS",
+        "STAT.0782.001.0042_R",
+        "STAT.0782.001.0043_R",
+        "STAT.0782.001.0044_R",
+        "STAT.0782.001.0045_R",
+        "STAT.0782.001.0046_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "19 November 2015",
+        "20 October 2015",
+        "16 May 1941",
+        "22 July 1967",
+        "20 December 1967",
+        "20 January 1968",
+        "25 March 1970",
+        "17 August 1996",
+        "1 July 1975",
+        "1 July 1990",
+        "28 January 1987",
+        "20 December 1996",
+        "1 September 1996",
+        "10 November 1997",
+        "9 December 1997",
+        "22 June 2001",
+        "30 October 1996",
+        "16 August 1996",
+        "7 August 2014",
+        "8 August 2014",
+        "1 July 1995",
+        "16 June 1988",
+        "3 February 1995",
+        "20 June 2009",
+        "29 June 1982",
+        "5 May 1982",
+        "17 November 1983",
+        "20 November 1985",
+        "26 July 1987",
+        "13 March 1991",
+        "2 June 1992",
+        "12 June 1992",
+        "22 September 1992",
+        "1 October 1992",
+        "29 July 1993",
+        "11 November 1989",
+        "22 March 1991",
+        "26 August 1991",
+        "17 September 1993",
+        "1 May 1985",
+        "5 November 1986",
+        "31 October 1986",
+        "17 November 1986",
+        "16 November 1989",
+        "14 July 1988",
+        "21 October 1996",
+        "25 June 1993",
+        "24 October 1996",
+        "25 October 1996",
+        "12 November 1996",
+        "21 November 1996",
+        "29 January 1997",
+        "13 March 1997",
+        "14 March 1997",
+        "17 July 1998",
+        "9 February 1998",
+        "30 March 1998",
+        "13 May 1998",
+        "14 May 1998",
+        "16 July 2008",
+        "4 August 1998",
+        "14 August 1998",
+        "14 October 1998",
+        "23 May 2001",
+        "31 June 2001",
+        "23 April 2004",
+        "24 December 2004",
+        "8 May 2005",
+        "14 October 2010",
+        "30 November 2010",
+        "8 December 2010",
+        "12 December 1990",
+        "13 December 1990",
+        "17 December 1990",
+        "14 December 1990",
+        "2 April 1993",
+        "7 April 1993",
+        "19 April 1993",
+        "14 February 2014",
+        "6 September 1993",
+        "17 November 1993",
+        "25 November 1993",
+        "23 June 1994",
+        "18 February 1994",
+        "1 September 1995",
+        "4 October 1995",
+        "12 June 1996",
+        "26 August 1996",
+        "29 August 1996",
+        "19 November 1996",
+        "6 June 1998",
+        "22 July 1998",
+        "8 June 1999",
+        "14 April 2010",
+        "7 May 2010",
+        "7 December 2010",
+        "30 August 2012",
+        "28 September 2012",
+        "19 September 1942",
+        "12 December 2014",
+        "27 May 1991",
+        "24 February 1994",
+        "7 June 1994",
+        "21 June 1994",
+        "22 June 1994",
+        "20 December 1994",
+        "3 January 1995",
+        "4 January 1995",
+        "10 January 1995",
+        "5 October 1997",
+        "8 October 1997",
+        "28 May 1998",
+        "14 July 2000",
+        "28 January 2011",
+        "12 April 2011",
+        "12 May 2011",
+        "10 June 2011",
+        "30 December 1926",
+        "27 July 1952",
+        "13 March 1996",
+        "15 June 1962",
+        "28 June 1993",
+        "4 December 1993",
+        "6 December 1993",
+        "8 December 1993",
+        "10 December 1993",
+        "27 August 1929",
+        "22 July 1956",
+        "12 April 2015",
+        "8 April 1993",
+        "14 April 1993",
+        "27 April 1993",
+        "30 April 1993",
+        "15 June 1993",
+        "20 June 1993",
+        "8 July 1993",
+        "26 November 1993",
+        "3 May 1993",
+        "7 May 1993",
+        "11 May 1993",
+        "3 August 1993",
+        "10 August 1993",
+        "23 April 2010",
+        "25 January 2011",
+        "25 October 2011",
+        "18 December 2012",
+        "12 April 1959",
+        "9 October 2004",
+        "11 October 2006",
+        "18 October 2006",
+        "25 October 2006",
+        "26 October 2006",
+        "1 November 2006",
+        "30 October 2006",
+        "8 November 2006",
+        "9 November 2006",
+        "29 November 2006",
+        "10 November 2006",
+        "14 November 2006",
+        "31 January 2007",
+        "25 September 2007",
+        "8 February 2007",
+        "21 February 2007",
+        "22 February 2007",
+        "12 November 2008",
+        "30 September 2010",
+        "2 July 1927",
+        "30 June 1993",
+        "30 May 1993",
+        "31 May 1993",
+        "23 December 1993",
+        "11 November 1993",
+        "9 December 1993",
+        "4 January 1994",
+        "24 January 1994",
+        "11 January 1994",
+        "25 March 2002"
+      ],
+      "bates_or_control": [
+        "documents",
+        "referred",
+        "referring",
+        "record keeping",
+        "document containing",
+        "reference",
+        "document titled",
+        "document which",
+        "documented",
+        "record that",
+        "document",
+        "document from",
+        "document shows",
+        "file note",
+        "references",
+        "refused",
+        "record various",
+        "Doctrine",
+        "reflect",
+        "reflected"
+      ],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Archbishop of Melbourne",
+        "Victoria Police",
+        "Personnel Advisory Board",
+        "Curia",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Case Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart",
+        "Case Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Han",
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Case Study 35: Melbourne Archdiocese I Witness Statement of Arc hbishop Denis Hart",
+        "Case St udy 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart",
+        "[CT JH.221.06038.0107]",
+        "Royal Commission onto Institutional Responses to Child Sexual Abuse"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "STAT.0782.001.0001.riv",
+      "{'x-default': 'STAT.0782.001.0001.riv'}",
+      "Royal Comm1sst0n n10 lnst•lubonat Responses to Ch Id Sexual Abuse Case Study 35: Melbourne Archdiocese I Witness Statement of Archbishop Denis Hart"
+    ]
+  },
+  "analysis_fingerprint": "b0ab298494e8d935996e4557ab3465f8c0f0d6b6985ebbc563a5803ea9968280",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f6\\f6acc338cd0ff3abb388fca12f3036371d37ef9791a672bb4626336a84181277.v001.json"
+}

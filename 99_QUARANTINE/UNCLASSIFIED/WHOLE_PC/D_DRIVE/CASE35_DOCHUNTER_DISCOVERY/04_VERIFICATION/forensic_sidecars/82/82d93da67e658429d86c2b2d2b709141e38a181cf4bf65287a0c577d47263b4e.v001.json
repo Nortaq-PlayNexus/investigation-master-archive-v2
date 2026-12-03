@@ -1,0 +1,393 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153267.007037,
+  "sha256": "82d93da67e658429d86c2b2d2b709141e38a181cf4bf65287a0c577d47263b4e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0545.pdf",
+    "name": "CTJH.221.06059.0545.pdf",
+    "size": 451972,
+    "mtime": 1795423548.2951572,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0545.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0545.pdf",
+      "retrieved_at": "2026-12-01T19:27:46Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0545.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0545",
+      "CTJH.221.06059.0546",
+      "CTJH.221.06059.0547",
+      "CTJH.221.06059.0548",
+      "CTJH.221.06059.0549",
+      "CTJH.221.06059.0550",
+      "CTJH.221.06059.0551",
+      "CTJH.221.06059.0552",
+      "CTJH.221.06059.0553",
+      "CTJH.221.06059.0554",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0545.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0545.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 451972,
+    "encrypted": false,
+    "page_count": 10,
+    "pages_examined": 10,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "|ÃéZ\u0012øÿ@´\f…ˇ™ÞL‹",
+      {
+        "hex": "3f2cbefaf1b4f546916d04adb16addec",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133203+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133203+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:03",
+      "xmp_modify_date": "2015-11-23T02:32:03",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:03",
+      "xmpmm_document_id": "uuid:9e435cdb-ac95-4145-9dac-dc0b59703323",
+      "xmpmm_instance_id": "uuid:f59df365-95bf-419d-aa9f-95ed8cabcd1b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 10,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1431,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 845.76,
+            "width": 589.92,
+            "height": 845.76
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 845.76,
+            "width": 589.92,
+            "height": 845.76
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1553,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 846.24,
+            "width": 591.84,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 846.24,
+            "width": 591.84,
+            "height": 846.24
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1807,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 846.72,
+            "width": 591.84,
+            "height": 846.72
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 846.72,
+            "width": 591.84,
+            "height": 846.72
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1801,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.28,
+            "width": 591.84,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.28,
+            "width": 591.84,
+            "height": 845.28
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1581,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 846.72,
+            "width": 591.36,
+            "height": 846.72
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 846.72,
+            "width": 591.36,
+            "height": 846.72
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1498,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 846.24,
+            "width": 591.36,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 846.24,
+            "width": 591.36,
+            "height": 846.24
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1922,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.28,
+            "width": 591.84,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.28,
+            "width": 591.84,
+            "height": 845.28
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1475,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 846.24,
+            "width": 592.32,
+            "height": 846.24
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 846.24,
+            "width": 592.32,
+            "height": 846.24
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 1627,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.28,
+            "width": 591.84,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.28,
+            "width": 591.84,
+            "height": 845.28
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 1093,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.76,
+            "width": 591.84,
+            "height": 845.76
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 845.76,
+            "width": 591.84,
+            "height": 845.76
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "00fcc29e8ed7553605dfafa795f5c7fc602ac6b9b369a3344353b06e91f91219",
+    "text_chars": 15797,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\82\\82d93da67e658429d86c2b2d2b709141e38a181cf4bf65287a0c577d47263b4e.v001.txt",
+    "text": "CTJH.221.06059.0545\nv \nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 29TH AUGUST 1996 \nBefore Curia began to move through the items on the \nagenda, Archbishop Pell noted that any new arrangements \nregarding the organisation of Curia will begin next year. \nIn the meantime structures are to remain as they are. The \nforthcoming PAB agenda is to be worked on by Bishop \nConnors and Father Ian Waters to be ready to brief the \nnew Vicar General. \nArchbishop Pell also noted that in terms of the agenda for \nCuria meetings there needs to be written reports published \nfor certain i terns to be brought forward for Curia. This \nmight allow time to concentrate on matters thought to hold \ngreater priority. \nMr. Exell then asked how should these reports be framed? \nIt was though Curia should be a \"clearing house\" for \ninformation. Although there needs to be further thought \non this. \nArchbishop Pell noted that major policy issues will be for \nthe Diocesan Consultors. \nA suggestion was made that the Curia should begin with \nwhat is known as Section B. Then Mr. Exell would be given \na particular time to join the Curia to begin what has been \nknown as Section A. \nMr. Exell suggested the Agenda be divided into 1) for \ninformation, 2) for decision, 3) for policy direction. \n1. PROPERTY UPDATE \nOakleigh - Sacred Heart School \nMr. Exell reported to Curia on the \npossible purchase of land near the school \nfor the school's expansion. \nCTJH.221.06059.0546\nDrysdale \nSALES \n2 \nMr. Exell alerted the Curia to Council \ndemands to pay for land bought in Drysdale \nby the RCTC. \n2. Fawkner North \nMr. Exell drew attention of the Curia to \npossible sale of Campbellfield Church to \nthe Chaldean Community. This he noted is \nunder consideration. \nCastlemaine \nMr. Exell noted complications developing \nin the sale of a property in the parish of \nCastlemaine. Ownership questions have \narisen over the possible sale of the \nconvent building in the parish. This \nconvent had belonged to the Sisters of \nMercy. \nMr. Exell explained that building now \nbelongs to the parish. However it was \ndecided that this question needs to be \ndiscussed with Sister Helen Delaney RSM. \nHere Bishop Deakin mentioned sale of \nproperties in Mansfield by the Parish \nPriest. The PP of Mansfield has already \ncontacted Mr. Bill Burton. \nWest St. Kilda \nMr. Exell explained his concerns regarding \nstructural problems at Sacred Heart \nMission, West St. Kilda. He noted that \nthe current budget must be put in order. \nMr. Exell is to meet with Father E. Smith \nand Mr. Grace. He strongly noted that \naction needs to be taken soon. Father \nSmith must accept the financial plan to \nreturn Mission to financial stability. \n3. 228 VICTORIA PARADE \nMr. Exell reported that the re-development of 228 \nVictoria Parade is progressing. The CEO should \nmove in by November 1996. The Archdiocesan office \ncould move in soon after. It was formally agreed \nby Curia that the building at 2 28 Victoria be \ncalled \"James Goold House.\" \nCTJH.221.06059.0547\n4. \n3 \nCATHEDRAL RESTORATION \nMr. Exell reported that new landscaping plans will \nbe forwarded to the Archbishop. \nArchbishop Pell asked that the landscaping \nconsul tors contact him regarding suggestions for \nnew plantings. \nArchbishop Pell then reflected on the need to make \nthe Cathedral a place of worship for all ethnic \ncommunities. He noted that this might be \nexpressed through specific ethnic communities \ncontributing towards stained glass windows in the \nCathedral. He also mentioned that he would like \nto see a statue of Archbishop Mannix in the \nprecincts of the Cathedral, a memorial to Mary \nMacKillop and some acknowledgment of the \nAboriginal and Torres Strait Islander Community in \nAustralia. This acknowledgment of Aboriginal and \nTorres Strait Islanders could, he suggested, form \npart of the forecourt of the Cathedral entrance. \nBishop Deakin asked that this should be reflected \nupon in terms of who should be consulted regarding \nthis, what artists could be used and other issues \nrelating to such a piece of artwork. \nMr. Exell noted that the forecourt will be laid \nwith a concrete slab until further discussions \nregarding the forecourt are forthcoming. \nStatue of Archbishop Mannix: It was commented \nthat there should be no problem with a statue \noutside the Cathedral building. \nThe Archbishop also noted that he is anxious that \noverseas visitors for the Centenary be invited to \nAustralia to Melbourne. He noted that these \nvisitors will need to be invited soon. \nMinutes of recent meeting are to be sent to \nArchbishop. \nMary MacKillop Memorial: Mr. Exell suggested that \na Commission for a stained glass window could \nbegin soon. An advisory group needed for this. A \nsuggestion was made that Sister Margaret Manion \nmight share this advisory group. \nCTJH.221.06059.0548\nFather Ian Waters \nconnected with 1997, \nBishop Goold, date \nDiocese, Centenary \nCathedral. These \nnoted. \n4 \nthen noted important dates \ni.e. dates for the arrival of \nfor the erection of the \nof Consecration of the \ndates need to be carefully \n5. CATHOLIC HEALTH CARE - meeting with Minister \nMr. Exell reported to Curia on a recent meeting \nwith the Sisters of Charity and the Health \nMinister, Mr. Knowles. The Bishops are to receive \na copy of the notes from this meeting. It was \nnoted that a joint statement is to be organised \nfor next week on the future of st. Vincent's \nHospital. Mr. Exell noted that this entire issue \nwill be ongoing. \nArchbishop Pell noted that a list of those things \nwhich one could reasonably expect to re-enforce \nCatholic identity at St. Vincent's Hospital needs \nto be made. \n6. EXTENSION FUND \nMr. Exell reported to Curia that there is a review \nperiod at the moment and that Contracts need to be \nhonoured. \"Steady as she goes\", for the next \ntwelve months. \nArchbishop Pell reported on a meeting with Father \nRuys regarding Catholic Youth Ministry. He asked \nFather Ruys to write a proposal regarding CYM' s \nfuture for the Archbishop. Needs to be further \nadvice on this, 1) CYM immediate future. 2) \nSuccessor for Father Joe Ruys. \n7 . VIRGIN MARY'S BAR \nMr. Exell reported that there are two cases \nregarding this issue. 1) is the sign over the \nBar, he noted this case is going positively. 2) \nregistration of the name of the Bar. Mr. Exell \nnoted that this is more difficult to change and a \npreliminary hearing on this issue will be held \nsoon. \n8 • BEQUEST PROGRAMME \nMr. Exell reported that this programme is under \nway and a draft brochure is to go to Archbishop to \nadvertise this programme. Archbishop is in \nagreement with this. \nCTJH.221.06059.0549\n9. \n5 \nSPECIAL ISSUES \nMr. Exell invited ideas regarding nominations for \nthose who will build and lead new structures. \n1 ) Compensation Panel - Sister Mary Kehoe' s \nname was suggested. She would need to be \nfirmly briefed on her role. \n2) Independent Investigator No new names \nwere forthcoming. \nRegarding the Compensation Panel the Archbishop \nnoted that a suggestion has been made to establish \na Trust, the interest of which would pay for \ncounselling fees. This suggestion has been made \nto avoid an open-ended call on funding for \ncounselling services. \nArchbishop Pell noted that parish meetings \nregarding special issues, although difficult, need \nto be followed through. \nArchbishop Pell then gave Mr. Exell a vote of \nthanks for his help over the last two weeks. \n1 0 & 11 . Mr. Exell noted to Curia the suggestion \nthat the diocese might develop a \"Council \nfor the Ageing\" to advise the diocese on \nhealth care needs for the aged and \ndisabled. There needs to be consistent \npolicies developed in this area. \nEspecially for care in the home. This is \na suggestion at this stage, Mr. Exell \nnoted. \nAt this point a suggestion was made \nregarding the possible naming of the \nClifton Hill Villa. The Archbishop \nrecommended the Frank Little Villa with a \nFrank Harman Wing. \n12. BENEDICTINE SISTERS - Croydon \nMr. Exell noted that Sisters are now pressing for \nan Agreement with the diocese regarding the \nproperty in which they live. It was suggested \nthat any Agreement should be between the \nArchdiocese and the Benedictine Priory at \nLamermore. \nCTJH.221.06059.0550\n13. \n14. \n1 5. \n6 \nST. PATRICK'S ASSISTANCE FUND \nThe restructured fund is about to commence Mr. \nExell noted. He also suggested that a morning tea \nmight be held to thank the old Trustees and launch \nthe new structure of the St. Patrick's Assistance \nFund. \nINSURANCE ISSUES \nMr. Exell noted that nothing further needs to be \nsaid on this. \nSEMINARY \nMr. Exell reported on the Architect's brief on \nsuggested adaptation of Cathedral College site for \na seminary complex. He noted that other options \nand suggestions now need to be considered. \nArchbishop Pell noted that he envisaged the \nCathedral College site becoming a Centre for \ntheological and pastoral formation for the \nArchdiocese. \nThere was some brief discussion on the suitability \nof a Rippon Lea property for a seminary building. \nBishop O'Connell then noted: \n1 ) Possible sale of land at Campbellfield by \nChaldeans. \n2) Sales Tax exemption for parish priests.· \nBishop 0' Connell gave name of two former \nTax Commissioners to Mr. Exell regarding \nfurther inquiries on tax exemption for \nparish priests. Mr. Exell confirmed that \nthere had been correspondence on this \nissue with the Tax Office. \nReddan College Bishop O'Connell briefly \ndiscussed details of a College loan with Mr. \nExell. \nArchbishop Pell reported on a recent letter from a \nCroatian person. He has passed this on to Mr. \nExell for inquiry. \nSECTION B \n16. PAB \nBishop Connors and Father Waters to organise PAB \nagenda for next PAB meeting. \nCTJH.221.06059.0551\nfl\\ \n-\n1 7. \n18. \n7 \nJUBILEE CELEBRATIONS FOR 2000/1 \nBishop Connors is to liaise with Victorian Council \nof Churches as agreed. \nArchbishop Pell suggested that there might need to \nbe a priest appointed to develop a programme for \nthe Jubilee 2000/1. \nAs agreed Bishop Connors will attend the VCC \nmeeting as a Catholic representative in the \npreparation of the Jubilee. \nSISTER JANE KELLY \n- Celebration Dinner 13th November \nArchbishop Pell to attend. \nArchbishop Pell then discussed with Curia the \npossibility of taking turns in Chairing the \nmeetings of the University Colleges in Melbourne. \nIt was agreed that Archbishop Pell would . Chair \nNewman College meetings. \nBishop Deakin would Chair Mannix College meetings. \nBishop Connors would Chair St. Mary's College \nmeetings. \nFather Denis Stanley is to prepare a letter \ninforming Colleges of this. He is also to obtain \na copy of the Constitutions of these Colleges to \nensure that this procedure can go ahead. \n19. SISTER M BRODERICK CSB \nBishop Connors noted that Sister Broderick is \nseeking employment in the Archdiocese. \n19. 1 Archbishop Pell discussed with Curia the need to \nadhere to liturgical norms of the universal \nchurch. He is to discuss this with individual \npriests of the Archdiocese. He also noted that he \nneeds to be briefed on these particular clergy by \nthe regional bishops. Fathers Carrucan and Foley \nwere mentioned. \nThe Archbishop will also approach this matter when \nhe meets with the priests of the Archdiocese at \nthe forthcoming regional meetings. \nIn this context of liturgical norms the Third Rite \nof Reconciliation was mentioned. \nArchbishop Pell made a suggestion that this issue \nmight be approached through the Senate of Priests. \nA suggestion might be made to the Senate about \nhow the priests of the Archdiocese might make \ncurrent practice conform with the norms laid down \nin the Code of Canon Law. \nCTJH.221.06059.0552\n8 \nFor the benefit of Curia Father Ian Waters \nreviewed the history briefly of practice of the \nThird Rite siting the appropriate Canons. \nArchbishop Pell noted that he would like to attend \nto this matter in the future. \nThen followed a brief general discussion on \nliturgical practices in the Archdiocese. \n20. PRAHRAN PARISH \nArchbishop Pell informed Curia that Monsignor \nCudmore has been made Administrator of Prahran \nParish. \nFather Waters reported on a forthcoming meeting at \nthe parish to reflect on its future. \n21 . FATHER W BAKER \nFather Ian Waters reported on the present \nsituation of Father Baker. It was noted that \nFather Baker's situation could need further \ninvestigation. Father Waters was asked by Curia to \nfollow up Father Baker's situation with the \nreligious sisters in the parish or with the school \nPrincipal. \nThe Archbishop is to ask advice on this particular \ncase. \n22. FATHER BONGIORNO \nArchbishop Pell reported on Father Bongiorno's \npresent situation. \n23. FATHER J. VAN SUYLEN \nFather Waters is to follow up on the question of \nremuneration for Father Van Suylen. The \nArchbishop would like to know if Father Van Suylen \nhas been paid either from PRF or from the parish \nsince March. \n24. FATHER P. PRIESTLY \nBishop Connors reported on plans for Father \nPriestly's future. The Curia has no objection to \npaying HEC fees on an ex gratia basis. Archbishop \nPell would like to arrange an appointment for \nFather Priestly. \nCTJH.221.06059.0553\n25. \n26. \n26.1 \n27. \n28. \n29. \n30. \n9 \nFATHER M. KALKA Re. Permission to Celebrate \nByzantine Rite in Castlemaine Parish Churches. \nThe present letter brought to Curia needs to be \nre-written. It was agreed that weekday \ncelebrations of the Byzantine Rite with adequate \nnotice given to parishioners would be suitable. \nFather Kalka is also to be encouraged to offer \nhimself to supply for Bishop Stasiuk where \npossible. \nFATHER B. MAXWELL \nFather Waters reported on a need to excardinate \nFather Maxwell from the Diocese. He inquired \nwhether this should be followed through? The \nconsensus of Curia is that it should be. Father \nWaters to attend to this. \nGeneral discussion on the question of introducing \nthe process of laicisation. Father Waters is to \nbrief the Archbishop on the Glennon case. A \nletter is to be sent on to Glennon with cover note \nstating that the Archbishop will start the process \nof laicisation. \nBORONIA PARISH \nFather Waters and Bishop Deakin reported on Father \nRubeo's resignation. Father Michael Casey is \nAdministrator of the parish pro tern. \nWARBURTON PARISH \nFather Waters reported to Curia on withdrawal of \nthe Pallotine Fathers from Warburton from next \nyear. This is to be noted as an i tern on PAB \nagenda. \nCENSORS \nFather Waters commented that there needs to be a \nnew list of censors for the Archdiocese. The \nArchbishop commented that this was for the new \nVicar General to decide upon. \nRAY WYRE WORKSHOPS \nArchbishop Pell flagged that he may attend part of \nthis forthcoming Workshop. \nIt was noted that Bishop Connors my be available \nto open this Workshop. \nCTJH.221.06059.0554\n10 \n31. CONFIRMATION BY PRIESTS \nFather Waters presented a paper on this topic and \nit was noted that he will speak to this paper at \nthe next Curia meeting on S~ptember 12th. \n31 .1 South Clayton Father Waters reported on the \narrangements for the forthcoming celebration of \nConfirmation at this parish. \n32. APPOINTMENTS \nITIM Function - 25th October 1996 - 5.00 pm. New \nVicar General is to be invited to attend \nthis. \nNational Communities Mass - Sunday, 20th October \n1996, \nat 3. 00 pm. New Vicar General is to be \ninvited to attend. \nFather Denis \ninviting the \ncelebrations. \nStanley \nVicar \nis to \nGeneral \n33. VIETNAMESE NUNS - BRAYBROOK \nprepare letters \nto these two \nArchbishop Pell reported to the Curia on an \ninitiative to bring a Vietnamese Congregation of \nSisters to a convent in Bray brook parish. \nArchbishop Pell noted that an investigation needs \nto be made of the financial implications of this. \nFather Stanley is to ask Archbishop Little \nregarding some background to the Sisters. \nNext Curia meeting, Thursday, 12th September, 1996 at \n2.00 pm. ",
+    "text_excerpt": "CTJH.221.06059.0545\nv \nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 29TH AUGUST 1996 \nBefore Curia began to move through the items on the \nagenda, Archbishop Pell noted that any new arrangements \nregarding the organisation of Curia will begin next year. \nIn the meantime structures are to remain as they are. The \nforthcoming PAB agenda is to be worked on by Bishop \nConnors and Father Ian Waters to be ready to brief the \nnew Vicar General. \nArchbishop Pell also noted that in terms of the agenda for \nCuria meetings there needs to be written reports published \nfor certain i terns to be brought forward for Curia. This \nmight allow time to concentrate on matters thought to hold \ngreater priority. \nMr. Exell then asked how should these reports be framed? \nIt was though Curia should be a \"clearing house\" for \ninformation. Although there needs to be further thought \non this. \nArchbishop Pell noted that major policy issues will be for \nthe Diocesan Consultors. \nA suggestion was made that the Curia should begin with \nwhat is known as Section B. Then Mr. Exell would be given \na particular time to join the Curia to begin what has been \nknown as Section A. \nMr. Exell suggested the Agenda be divided into 1) for \ninformation, 2) for decision, 3) for policy direction. \n1. PROPERTY UPDATE \nOakleigh - Sacred Heart School \nMr. Exell reported to Curia on the \npossible purchase of land near the school \nfor the school's expansion. \nCTJH.221.06059.0546\nDrysdale \nSALES \n2 \nMr. Exell alerted the Curia to Council \ndemands to pay for land bought in Drysdale \nby the RCTC. \n2. Fawkner North \nMr. Exell drew attention of the Curia to \npossible sale of Campbellfield Church to \nthe Chaldean Community. This he noted is \nunder consideration. \nCastlemaine \nMr. Exell noted complications developing \nin the sale of a property in the parish of \nCastlemaine. Ownership questions have \narisen over the possible sale of the \nconvent building in the parish. This \nconvent had belonged to the Sisters of \nMercy. \nMr. Exell explained that building now \nbelongs to the parish. However it was \ndecided that this question needs to be \ndiscussed with Sister Helen Delaney RSM. \nHere Bishop Deakin mentioned sale of \nproperties in Mansfield by the Parish \nPriest. The PP of Mansfield has already \ncontacted Mr. Bill Burton. \nWest St. Kilda \nMr. Exell explained his concerns regarding \nstructural problems at Sacred Heart \nMission, West St. Kilda. He noted that \nthe current budget must be put in order. \nMr. Exell is to meet with Father E. Smith \nand Mr. Grace. He strongly noted that \naction needs to be taken soon. Father \nSmith must accept the financial plan to \nreturn Mission to financial stability. \n3. 228 VICTORIA PARADE \nMr. Exell reported that the re-development of 228 \nVictoria Parade is progressing. The CEO should \nmove in by November 1996. The Archdiocesan office \ncould move in soon after. It was formally agreed \nby Curia that the building at 2 28 Victoria be \ncalled \"James Goold House.\" \nCTJH.221.06059.0547\n4. \n3 \nCATHEDRAL RESTORATION \nMr. Exell reported that new landscaping plans will \nbe forwarded to the Archbishop. \nArchbishop Pell asked that the landscaping \nconsul tors contact him regarding suggestions for \nnew plantings. \nArchbishop Pell then reflected on the need to make \nthe Cathedral a place of worship for all ethnic \ncommunities. He noted that this might be \nexpressed through specific ethnic communities \ncontributing towards stained glass windows in the \nCathedral. He also mentioned that he would like \nto see a statue of Archbishop Mannix in the \nprecincts of the Cathedral, a memorial to Mary \nMacKillop and some acknowledgment of the \nAboriginal and Torres Strait Islander Community in \nAustralia. This acknowledgment of Aboriginal and \nTorres Strait Islanders could, he suggested, form \npart of the forecourt of the Cathedral entrance. \nBishop Deakin asked that this should be reflected \nupon in terms of who should be consulted regarding \nthis, what artists could be used and other issues \nrelating to such a piece of artwork. \nMr. Exell noted that the forecourt will be laid \nwith a concrete slab until further discussions \nregarding the forecourt are forthcoming. \nStatue of Archbishop Mannix: It was commented \nthat there should be no problem with a statue \noutside the Cathedral building. \nThe Archbishop also noted that he is anxious that \noverseas visitors for the Centenary be invited to \nAustralia to Melbourne. He noted that these \nvisitors will need to be invited soon. \nMinutes of recent meeting are to be sent to \nArchbishop. \nMary MacKillop Memorial: Mr. Exell suggested that \na Commission for a stained glass window could \nbegin soon. An advisory group needed for this. A \nsuggestion was made that Sister Margaret Manion \nmight share this advisory group. \nCTJH.221.06059.0548\nFather Ian Waters \nconnected with 1997, \nBishop Goold, date \nDiocese, Centenary \nCathedral. These \nnoted. \n4 \nthen noted important dates \ni.e. dates for the arrival of \nfor the erection of the \nof Consecration of the \ndates need to be carefully \n5. CATHOLIC HEALTH CARE - meeting with Minister \nMr. Exell reported to Curia on a recent meeting \nwith the Sisters of Charity and the Health \nMinister, Mr. Knowles. The Bishops are to receive \na copy of the notes from this meeting. It was \nnoted that a joint statement is to be organised \nfor next week on the future of st. Vincent's \nHospital. Mr. Exell noted that this entire issue \nwill be ongoing. \nArchbishop Pell noted that a list of those things \nwhich one could reasonably expect to re-enforce \nCatholic identity at St. Vincent's Hospital needs \nto be made. \n6. EXTENSION FUND \nMr. Exell reported to Curia that there is a review \nperiod at the moment and that Contracts need to be \nhonoured. \"Steady as she goes\", for the next \ntwelve months. \nArchbishop Pell reported on a meeting with Father \nRuys regarding Catholic Youth Ministry. He asked \nFather Ruys to write a proposal regarding CYM' s \nfuture for the Archbishop. Needs to be further \nadvice on this, 1) CYM immediate future. 2) \nSuccessor for Father Joe Ruys. \n7 . VIRGIN MARY'S BAR \nMr. Exell reported that there are two cases \nregarding this issue. 1) is the sign over the \nBar, he noted this case is going positively. 2) \nregistration of the name of the Bar. Mr. Exell \nnoted that this is more difficult to change and a \npreliminary hearing on this issue will be held \nsoon. \n8 • BEQUEST PROGRAMME \nMr. Exell reported that this programme is under \nway and a draft brochure is to go to Archbishop to \nadvertise this programme. Archbishop is in \nagreement with this. \nCTJH.221.06059.0549\n9. \n5 \nSPECIAL ISSUES \nMr. Exell invited ideas regarding nominations for \nthose who will build and lead new structures. \n1 ) Compensation Panel - Sister Mary Kehoe' s \nname was suggested. She would need to be \nfirmly briefed on her role. \n2) Independent Investigator No new names \nwere forthcoming. \nRegarding the Compensation Panel the Archbishop \nnoted that a suggestion has been made to establish \na Trust, the interest of which would pay for \ncounselling fees. This suggestion has been made \nto avoid an open-ended call on funding for \ncounselling services. \nArchbishop Pell noted that parish meetings \nregarding special issues, although difficult, need \nto be followed through. \nArchbishop Pell then gave Mr. Exell a vote of \nthanks for his help over the last two weeks. \n1 0 & 11 . Mr. Exell noted to Curia the suggestion \nthat the diocese might develop a \"Council \nfor the Ageing\" to advise the diocese on \nhealth care needs for the aged and \ndisabled. There needs to be consistent \npolicies developed in this area. \nEspecially for care in the home. This is \na suggestion at this stage, Mr. Exell \nnoted. \nAt this point a suggestion was made \nregarding the possible naming of the \nClifton Hill Villa. The Archbishop \nrecommended the Frank Little Villa with a \nFrank Harman Wing. \n12. BENEDICTINE SISTERS - Croydon \nMr. Exell noted that Sisters are now pressing for \nan Agreement with the diocese regarding the \nproperty in which they live. It was suggested \nthat any Agreement should be between the \nArchdiocese and the Benedictine Priory at \nLamermore. \nCTJH.221.06059.0550\n13. \n14. \n1 5. \n6 \nST. PATRICK'S ASSISTANCE FUND \nThe restructured fund is about to commence Mr. \nExell noted. He also suggested that a morning tea \nmight be held to thank the old Trustees and launch \nthe new structure of the St. Patrick's Assistance \nFund. \nINSURANCE ISSUES \nMr. Exell noted that nothing further needs to be \nsaid on this. \nSEMINARY \nMr. Exell reported on the Architect's brief on \nsuggested adaptation of Cathedral College site for \na seminary complex. He noted that other options \nand suggestions now need to be considered. \nArchbishop Pell noted that he envisaged the \nCathedral College site becoming a Centre for \ntheological and pastoral formation for the \nArchdiocese. \nThere was some brief discussion on the suitability \nof a Rippon Lea property for a seminary building. \nBishop O'Connell then noted: \n1 ) Possible sale of land at Campbellfield by \nChaldeans. \n2) Sales Tax exemption for parish priests.· \nBishop 0' Connell gave name of two former \nTax Commissioners to Mr. Exell regarding \nfurther inquiries on tax exemption for \nparish priests. Mr. Exell confirmed that \nthere had been correspondence on this \nissue with the Tax Office. \nReddan College Bishop O'Connell briefly \ndiscussed details of a College loan with Mr. \nExell. \nArchbishop Pell reported on a recent letter from a \nCroatian person. He has passed this on to Mr. \nExell for inquiry. \nSECTION B \n16. PAB \nBishop Connors and Father Waters to organise PAB \nagenda for next PAB meeting. \nCTJH.221.06059.0551\nfl\\ \n-\n1 7. \n18. \n7 \nJUBILEE CELEBRATIONS FOR 2000/1 \nBishop Connors is to liaise with Victorian Council \nof Churches as agreed. \nArchbishop Pell suggested that there might need to \nbe a priest appointed to develop a programme for \nthe Jubilee 2000/1. \nAs agreed Bishop Connors will attend the VCC \nmeeting as a Catholic representative in the \npreparation of the Jubilee. \nSISTER JANE KELLY \n- Celebration Dinner 13th November \nArchbishop Pell to attend. \nArchbishop Pell then discussed with Curia the \npossibility of taking turns in Chairing the \nmeetings of the University Colleges in Melbourne. \nIt was agreed that Archbishop Pell would . Chair \nNewman College meetings. \nBishop Deakin would Chair Mannix College meetings. \nBishop Connors would Chair St. Mary's College \nmeetings. \nFather Denis Stanley is to prepare a letter \ninforming Colleges of this. He is also to obtain \na copy of the Constitutions of these Colleges to \nensure that this procedure can go ahead. \n19. SISTER M BRODERICK CSB \nBishop Connors noted that Sister Broderick is \nseeking employment in the Archdiocese. \n19. 1 Archbishop Pell discussed with Curia the need to \nadhere to liturgical norms of the universal \nchurch. He is to discuss this with individual \npriests of the Archdiocese. He also noted that he \nneeds to be briefed on these particular clergy by \nthe regional bishops. Fathers Carrucan and Foley \nwere mentioned. \nThe Archbishop will also approach this matter when \nhe meets with the priests of the Archdiocese at \nthe forthcoming regional meetings. \nIn this context of liturgical norms the Third Rite \nof Reconciliation was mentioned. \nArchbishop Pell made a suggestion that this issue \nmight be approached through the Senate of Priests. \nA suggestion might be made to the Senate about \nhow the priests of the Archdiocese might make \ncurrent practice conform with the norms laid down \nin the Code of Canon Law. \nCTJH.221.06059.0552\n8 \nFor the benefit of Curia Father Ian Waters \nreviewed the history briefly of practice of the \nThird Rite siting the appropriate Canons. \nArchbishop Pell noted that he would like to attend \nto this matter in the future. \nThen followed a brief general discussion on \nliturgical practices in the Archdiocese. \n20. PRAHRAN PARISH \nArchbishop Pell informed Curia that Monsignor \nCudmore has been made Administrator of Prahran \nParish. \nFather Waters reported on a forthcoming meeting at \nthe parish to reflect on its future. \n21 . FATHER W BAKER \nFather Ian Waters reported on the present \nsituation of Father Baker. It was noted that \nFather Baker's situation could need further \ninvestigation. Father Waters was asked by Curia to \nfollow up Father Baker's situation with the \nreligious sisters in the parish or with the school \nPrincipal. \nThe Archbishop is to ask advice on this particular \ncase. \n22. FATHER BONGIORNO \nArchbishop Pell reported on Father Bongiorno's \npresent situation. \n23. FATHER J. VAN SUYLEN \nFather Waters is to follow up on the question of \nremuneration for Father Van Suylen. The \nArchbishop would like to know if Father Van Suylen \nhas been paid either from PRF or from the parish \nsince March. \n24. FATHER P. PRIESTLY \nBishop Connors reported on plans for Father \nPriestly's future. The Curia has no objection to \npaying HEC fees on an ex gratia basis. Archbishop \nPell would like to arrange an appointment for \nFather Priestly. \nCTJH.221.06059.0553\n25. \n26. \n26.1 \n27. \n28. \n29. \n30. \n9 \nFATHER M. KALKA Re. Permission to Celebrate \nByzantine Rite in Castlemaine Parish Churches. \nThe present letter brought to Curia needs to be \nre-written. It was agreed that weekday \ncelebrations of the Byzantine Rite with adequate \nnotice given to parishioners would be suitable. \nFather Kalka is also to be encouraged to offer \nhimself to supply for Bishop Stasiuk where \npossible. \nFATHER B. MAXWELL \nFather Waters reported on a need to excardinate \nFather Maxwell from the Diocese. He inquired \nwhether this should be followed through? The \nconsensus of Curia is that it should be. Father \nWaters to attend to this. \nGeneral discussion on the question of introducing \nthe process of laicisation. Father Waters is to \nbrief the Archbishop on the Glennon case. A \nletter is to be sent on to Glennon with cover note \nstating that the Archbishop will start the process \nof laicisation. \nBORONIA PARISH \nFather Waters and Bishop Deakin reported on Father \nRubeo's resignation. Father Michael Casey is \nAdministrator of the parish pro tern. \nWARBURTON PARISH \nFather Waters reported to Curia on withdrawal of \nthe Pallotine Fathers from Warburton from next \nyear. This is to be noted as an i tern on PAB \nagenda. \nCENSORS \nFather Waters commented that there needs to be a \nnew list of censors for the Archdiocese. The \nArchbishop commented that this was for the new \nVicar General to decide upon. \nRAY WYRE WORKSHOPS \nArchbishop Pell flagged that he may attend part of \nthis forthcoming Workshop. \nIt was noted that Bishop Connors my be available \nto open this Workshop. \nCTJH.221.06059.0554\n10 \n31. CONFIRMATION BY PRIESTS \nFather Waters presented a paper on this topic and \nit was noted that he will speak to this paper at \nthe next Curia meeting on S~ptember 12th. \n31 .1 South Clayton Father Waters reported on the \narrangements for the forthcoming celebration of \nConfirmation at this parish. \n32. APPOINTMENTS \nITIM Function - 25th October 1996 - 5.00 pm. New \nVicar General is to be invited to attend \nthis. \nNational Communities Mass - Sunday, 20th October \n1996, \nat 3. 00 pm. New Vicar General is to be \ninvited to attend. \nFather Denis \ninviting the \ncelebrations. \nStanley \nVicar \nis to \nGeneral \n33. VIETNAMESE NUNS - BRAYBROOK \nprepare letters \nto these two \nArchbishop Pell reported to the Curia on an \ninitiative to bring a Vietnamese Congregation of \nSisters to a convent in Bray brook parish. \nArchbishop Pell noted that an investigation needs \nto be made of the financial implications of this. \nFather Stanley is to ask Archbishop Little \nregarding some background to the Sisters. \nNext Curia meeting, Thursday, 12th September, 1996 at \n2.00 pm. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0545",
+        "CTJH.221.06059.0546",
+        "CTJH.221.06059.0547",
+        "CTJH.221.06059.0548",
+        "CTJH.221.06059.0549",
+        "CTJH.221.06059.0550",
+        "CTJH.221.06059.0551",
+        "CTJH.221.06059.0552",
+        "CTJH.221.06059.0553",
+        "CTJH.221.06059.0554"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0545",
+        "CTJH.221.06059.0546",
+        "CTJH.221.06059.0547",
+        "CTJH.221.06059.0548",
+        "CTJH.221.06059.0549",
+        "CTJH.221.06059.0550",
+        "CTJH.221.06059.0551",
+        "CTJH.221.06059.0552",
+        "CTJH.221.06059.0553",
+        "CTJH.221.06059.0554"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reflected",
+        "reflect"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "noted"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<7CC3E95A12F8FF40B40C831992DE4C88><3F2CBEFAF1B4F546916D04ADB16ADDEC>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0545 v"
+    ]
+  },
+  "analysis_fingerprint": "f9c3f6c831cc5466a59c929eccfa619a6706409e0e226f78ed6394877fae499f",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\82\\82d93da67e658429d86c2b2d2b709141e38a181cf4bf65287a0c577d47263b4e.v001.json"
+}

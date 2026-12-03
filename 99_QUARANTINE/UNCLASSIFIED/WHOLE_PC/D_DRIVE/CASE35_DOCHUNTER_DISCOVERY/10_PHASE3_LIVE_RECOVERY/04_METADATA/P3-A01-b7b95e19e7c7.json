@@ -1,0 +1,37 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A01-b7b95e19e7c7",
+  "action_id": "P3-A01",
+  "identifier": "VPRS 17369/P0001/2990",
+  "title": "VPRS 17369/P0001/2990 — Newhaven private hospitals registrations, certificates, proprietors and transfers",
+  "repository": "Public Record Office Victoria",
+  "originating_url": "https://prov.vic.gov.au/archive/6E0B4451-F9F0-11E9-AE98-8756CFF6F4BB",
+  "final_url": "https://prov.vic.gov.au/archive/6E0B4451-F9F0-11E9-AE98-8756CFF6F4BB",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "response_bytes": 2424,
+  "response_sha256": "40828b1fd3e0207a089f6f335060c481db484aef752359a42fc6bf189514135a",
+  "source_kind": "catalogue_metadata",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:36:26+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 78.0,
+    "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+    "anchors": [
+      "Newhaven",
+      "VPRS 17369/P0001/2990",
+      "exact Case Study 35 archival identifier"
+    ],
+    "hosts": [
+      "prov.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": true,
+    "visible_text": "VPRS 17369/P0001/2990 — Newhaven private hospitals registrations, certificates, proprietors and transfers Official PROV catalogue record VPRS 17369/P0001/2990; physical archival record; no digital copy stated. Public Record Office Victoria Public Record Office Victoria https://prov.vic.gov.au/archive/6E0B4451-F9F0-11E9-AE98-8756CFF6F4BB https://prov.vic.gov.au/archive/6E0B4451-F9F0-11E9-AE98-8756CFF6F4BB html"
+  }
+}

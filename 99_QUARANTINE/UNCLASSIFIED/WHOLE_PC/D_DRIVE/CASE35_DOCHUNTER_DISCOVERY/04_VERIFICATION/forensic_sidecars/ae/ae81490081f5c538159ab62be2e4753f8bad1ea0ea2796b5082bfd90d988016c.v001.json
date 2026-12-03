@@ -1,0 +1,200 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152341.7552533,
+  "sha256": "ae81490081f5c538159ab62be2e4753f8bad1ea0ea2796b5082bfd90d988016c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0191.pdf",
+    "name": "CTJH.221.06059.0191.pdf",
+    "size": 435135,
+    "mtime": 1795423484.3567922,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0191.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0191.pdf",
+      "retrieved_at": "2026-12-01T19:12:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0191.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0191",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0191.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0191.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 435135,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "èË‚µ9Ð˝E¦\u0017łgHﬂZ\u000e",
+      "'·Ê6š¨mO¶’e²\u0005æ4\u0004"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151118100110+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151118100110+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-17T23:01:10",
+      "xmp_modify_date": "2015-11-17T23:01:10",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-17T23:01:10",
+      "xmpmm_document_id": "uuid:63bd0e06-3040-4602-8b56-d517bb9dac38",
+      "xmpmm_instance_id": "uuid:ede0c947-6e07-45ae-88d2-9754a2167958",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1232,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1236,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1238,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fd4cc53e687d6746422012057b66b8773c564734f7683b7fd0983087e09580b7",
+    "text_chars": 3708,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ae\\ae81490081f5c538159ab62be2e4753f8bad1ea0ea2796b5082bfd90d988016c.v001.txt",
+    "text": "CT JH.221 .06059.0191 \n(~ . ~ \nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 16TH NOVEMBER, 1989. \nSECTION A \n.1. PROPERTY UPDATE - SALES - as per status report \nPURCHASES - per status report \n2. CROATIAN CENTRE, KEYSBOROUGH \nFather John Murphy has sought the assistance of \nMr. Exell with regard to a problem concerning the \n1980 Trust Deed of the Croatian Centre, \nKeysborough. \n3. HISTORICAL COMMISSION, ARCHIVAL MATERIAL \nMr. Exell reported that, having met with Torn \nHazel the Historical Conunission is outgrowing \nits premises. Also, the fire protection for \ndocuments needed to be upgraded. Mr. Exell · \nproposes bringing in a Consultant. \n4. CATHEDRAL CHOIR \nAfter meeting with the Dean, Mr. Exell is to \narrange a summit \"meeting.\" \n5. PRIESTS' RETIREMENT FUND FOUNDATION \nAll the points raised in Father Fleming's \nnotes on Father Beasley's letter have been \nresolved. The Vicar General referred to \nFather Cat~rinich and Father Shorten, both \ndue for retirement in 1992, and looking at \noptions following their retirement. \n6. ABBOTSFORD \nThe matter of the Collingwood parish's interest \nin the property is being investigated. Mr. \nExell proposes that the debt from Abbotsford be \nset against the sale of South Melbourne. \nCT JH.221.06059.0192 \n2 \n1. ADVOCATE \nThe Archbishop referred to yesterday's meeting \nof the Bishops' of the Province. The Archbishop \nwill follow these questions up with Dean \nChamberlin. Mr. Exell is to check the Articles \nof Association. · \n·8 . INDUSTRIAL RELATIONS \nThe Archbishop distributed a draft letter \naddressed to Judge Jones in which the Bishops \nof the Province of Melbourne will agree to fund \na Research Officer to conduct a survey concerning \nindustrial relations. \n9. BELLOC HOUSE \nInvestigations are beginning to sell BELLOC \nHOUSE . \n10 • CHURCH AT ARTHUR'S CREEK \nThe Vicar General raised the question of the \ndisused Church at Arthur's Creek being relocated \nat Loyola College for use as the School Chapel. \n11. SOUTH MELTON \nThe Vicar General sought Mr. Exell's views \nconcerning the viability of the parish at South \nMelton. The parish will not be advertised as \nvacant. \n12. BELMONT \nMr. Exell will meet again with the Planning Group \nfrom the Belmont parish concerning relocation. A \ncommittee similar to the one investigating the \nCroydon relocation will be established. \nSECTION B \n13. PRISON CHAPLAINCY \nFollowing the discussion ·at the Bishops' Province \nmeeting, no firm decision was taken. \nr ; \n'\"·'-. \nCT JH.221 .06059.0193 \n3 \n14. CASINO \nFather Noel Ryan has proposed a thousand word \nletter for the Archbishop to present to the media \nopposing the introduction of the CASINO. \n15. KILDARA \nFather Doyle has advised Kildara College that the \nproper procedure needs to be followed regarding \nthe appointment of the proposed Co-Principal. \n16. CIVIL CELEBRANTS & 'BAPTISMS' \nThe Archbishop reported this issue that was raised \nwith the Heads of Churches. \n17. PRIESTS \na) Father .Feenan, Manifold, has written to the \nArchbishop submitting his retirement at the \nend of this year. \nb) The Vicar General has received a letter fr.om \nFather Shadbolt requesting study leave next \nyear. \nc) A complaint has been received by the Vicar \nGeneral against the parish priest of Doveton \nalleging assault on a parishioner. The Vicar \nGeneral is to refer this to the CEO. \n18 . HALLOWEEN \nThe Archbishop has received correspondence \nobjecting to the celebration of Halloween \nin Catholic schools. \n19. RECEPTION OF COMMUNION \nThe Archbishop has received correspondence from \npeople objecting to having to stand for the \nreception of Communion. \n20. HOSPITAL INSURANCE \nThe Vicar General's draft document will be held \nover till the next Curia meeting. ",
+    "text_excerpt": "CT JH.221 .06059.0191 \n(~ . ~ \nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 16TH NOVEMBER, 1989. \nSECTION A \n.1. PROPERTY UPDATE - SALES - as per status report \nPURCHASES - per status report \n2. CROATIAN CENTRE, KEYSBOROUGH \nFather John Murphy has sought the assistance of \nMr. Exell with regard to a problem concerning the \n1980 Trust Deed of the Croatian Centre, \nKeysborough. \n3. HISTORICAL COMMISSION, ARCHIVAL MATERIAL \nMr. Exell reported that, having met with Torn \nHazel the Historical Conunission is outgrowing \nits premises. Also, the fire protection for \ndocuments needed to be upgraded. Mr. Exell · \nproposes bringing in a Consultant. \n4. CATHEDRAL CHOIR \nAfter meeting with the Dean, Mr. Exell is to \narrange a summit \"meeting.\" \n5. PRIESTS' RETIREMENT FUND FOUNDATION \nAll the points raised in Father Fleming's \nnotes on Father Beasley's letter have been \nresolved. The Vicar General referred to \nFather Cat~rinich and Father Shorten, both \ndue for retirement in 1992, and looking at \noptions following their retirement. \n6. ABBOTSFORD \nThe matter of the Collingwood parish's interest \nin the property is being investigated. Mr. \nExell proposes that the debt from Abbotsford be \nset against the sale of South Melbourne. \nCT JH.221.06059.0192 \n2 \n1. ADVOCATE \nThe Archbishop referred to yesterday's meeting \nof the Bishops' of the Province. The Archbishop \nwill follow these questions up with Dean \nChamberlin. Mr. Exell is to check the Articles \nof Association. · \n·8 . INDUSTRIAL RELATIONS \nThe Archbishop distributed a draft letter \naddressed to Judge Jones in which the Bishops \nof the Province of Melbourne will agree to fund \na Research Officer to conduct a survey concerning \nindustrial relations. \n9. BELLOC HOUSE \nInvestigations are beginning to sell BELLOC \nHOUSE . \n10 • CHURCH AT ARTHUR'S CREEK \nThe Vicar General raised the question of the \ndisused Church at Arthur's Creek being relocated \nat Loyola College for use as the School Chapel. \n11. SOUTH MELTON \nThe Vicar General sought Mr. Exell's views \nconcerning the viability of the parish at South \nMelton. The parish will not be advertised as \nvacant. \n12. BELMONT \nMr. Exell will meet again with the Planning Group \nfrom the Belmont parish concerning relocation. A \ncommittee similar to the one investigating the \nCroydon relocation will be established. \nSECTION B \n13. PRISON CHAPLAINCY \nFollowing the discussion ·at the Bishops' Province \nmeeting, no firm decision was taken. \nr ; \n'\"·'-. \nCT JH.221 .06059.0193 \n3 \n14. CASINO \nFather Noel Ryan has proposed a thousand word \nletter for the Archbishop to present to the media \nopposing the introduction of the CASINO. \n15. KILDARA \nFather Doyle has advised Kildara College that the \nproper procedure needs to be followed regarding \nthe appointment of the proposed Co-Principal. \n16. CIVIL CELEBRANTS & 'BAPTISMS' \nThe Archbishop reported this issue that was raised \nwith the Heads of Churches. \n17. PRIESTS \na) Father .Feenan, Manifold, has written to the \nArchbishop submitting his retirement at the \nend of this year. \nb) The Vicar General has received a letter fr.om \nFather Shadbolt requesting study leave next \nyear. \nc) A complaint has been received by the Vicar \nGeneral against the parish priest of Doveton \nalleging assault on a parishioner. The Vicar \nGeneral is to refer this to the CEO. \n18 . HALLOWEEN \nThe Archbishop has received correspondence \nobjecting to the celebration of Halloween \nin Catholic schools. \n19. RECEPTION OF COMMUNION \nThe Archbishop has received correspondence from \npeople objecting to having to stand for the \nreception of Communion. \n20. HOSPITAL INSURANCE \nThe Vicar General's draft document will be held \nover till the next Curia meeting. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "documents",
+        "referred",
+        "document will"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<E8CB91B539D01C45A6179B6748945A0E><27B7CA369DA86D4FB69065B205E63404>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CT JH.221 .06059.0191 (~ . ~"
+    ]
+  },
+  "analysis_fingerprint": "93d90c94eac39ea4ee8eccec4747e2851b0db9e9da0c706e73d47c1dbb17e1a8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ae\\ae81490081f5c538159ab62be2e4753f8bad1ea0ea2796b5082bfd90d988016c.v001.json"
+}

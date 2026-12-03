@@ -1,0 +1,531 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796164328.7339785,
+  "sha256": "3ea3960ef7fe67f7070e51b0b7060f2b2ee3b7a9f4025c24c78477adc4fa46b8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3029.002.1064.pdf",
+    "name": "VPOL.3029.002.1064.pdf",
+    "size": 556985,
+    "mtime": 1795426020.7167697,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3029.002.1064.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3029.002.1064.pdf",
+      "retrieved_at": "2026-12-01T22:32:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3029.002.1064.pdf"
+    ],
+    "archival_identifiers": [
+      "VPOL.3029.002.1064",
+      "VPOL.3029.002.1065",
+      "VPOL.3029.002.1066",
+      "VPOL.3029.002.1067",
+      "VPOL.3029.002.1068",
+      "VPOL.3029.002.1069",
+      "VPOL.3029.002.1070",
+      "VPOL.3029.002.1071",
+      "VPOL.3029.002.1072",
+      "VPOL.3029.002.1073",
+      "VPOL.3029.002.1074",
+      "VPOL.3029.002.1075",
+      "VPOL.3029.002.1076",
+      "VPOL.3029.002.1077",
+      "VPOL.3029.002.1078",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3029.002.1064.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VPOL.3029.002.1064.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 556985,
+    "encrypted": false,
+    "page_count": 15,
+    "pages_examined": 15,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ÝFÔûółVM¡ËbÖ”0‡\u0013",
+      {
+        "hex": "9a34e6972828314da0552e7b16fb91fb",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151116121705+11'00'",
+      "/ModDate": "D:20151116121717+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.7 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.7 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T01:17:05",
+      "xmp_modify_date": "2015-11-16T01:17:17",
+      "xmp_metadata_date": "2015-11-16T01:17:17",
+      "xmpmm_document_id": "uuid:cecb77d2-b15d-42ff-9f7b-ff76bcdaac97",
+      "xmpmm_instance_id": "uuid:7b94fdb0-f813-44a3-b6bf-704de6b6cf03",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 24,
+      "text_pages": 15,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 769,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.68,
+            "top": 846.48,
+            "width": 601.68,
+            "height": 846.48
+          },
+          "crop_box": {
+            "left": 3.12,
+            "bottom": 2.39999,
+            "right": 598.32,
+            "top": 844.32,
+            "width": 595.2,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 577,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 617,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.32,
+            "top": 844.08,
+            "width": 598.32,
+            "height": 844.08
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 1.2,
+            "right": 596.64,
+            "top": 843.12,
+            "width": 595.1999999999999,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1398,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 596.64,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 842.4,
+            "width": 595.1999989999999,
+            "height": 841.920004
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2076,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1625,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1764,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 1742,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 2251,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.68,
+            "top": 846.48,
+            "width": 601.68,
+            "height": 846.48
+          },
+          "crop_box": {
+            "left": 3.12,
+            "bottom": 2.39999,
+            "right": 598.32,
+            "top": 844.32,
+            "width": 595.2,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 2208,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 596.64,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 842.4,
+            "width": 595.1999989999999,
+            "height": 841.920004
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 1765,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.68,
+            "top": 846.48,
+            "width": 601.68,
+            "height": 846.48
+          },
+          "crop_box": {
+            "left": 3.12,
+            "bottom": 2.39999,
+            "right": 598.32,
+            "top": 844.32,
+            "width": 595.2,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 2354,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 596.64,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 842.4,
+            "width": 595.1999989999999,
+            "height": 841.920004
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 1775,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 14,
+          "text_chars": 1522,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 596.64,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 842.4,
+            "width": 595.1999989999999,
+            "height": 841.920004
+          }
+        },
+        {
+          "page": 15,
+          "text_chars": 608,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 603.36,
+            "top": 847.68,
+            "width": 603.36,
+            "height": 847.68
+          },
+          "crop_box": {
+            "left": 4.08,
+            "bottom": 2.88,
+            "right": 599.28,
+            "top": 844.8,
+            "width": 595.1999999999999,
+            "height": 841.92
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ea89946c4a5cf45be5f1de18e68759039e3ba4e764ca7490e5a3cfe2ca1db399",
+    "text_chars": 23065,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3e\\3ea3960ef7fe67f7070e51b0b7060f2b2ee3b7a9f4025c24c78477adc4fa46b8.v001.txt",
+    "text": "APPENDIX \"A.1\" \nFORCE CIRCULAR MEMO \nNo: 92 -5 \nDate: 6 March 1992 \nLegislation and Policy Division \nResearch and Development Department \nPhone: 320 3291 \nThese guidelines are issued pursuant to the powers of the Chief Commissioner under the \nPolice Regulation Act 1958 and in the exercise of his Office under the Public Service Act \n1958. \nThey will remain in force until 31 December 1993 unless earlier revoked or incorporated \nin Standing Orders or the Police Manual. \n92 -5 \n14 June, 1994 \n© Victoria Police \nCONTENTS \nPOLICE CODE OF PRACTICE \nFOR \nSEXUAL ASSAULT CASES \nThis Code of Pr~ctice has beeh compiled in conjtln~tion. \nwith th(;Y Law Reform Commission of Victoria and \n· · Vidtoria~ CehfresA~ain$t ~exuafA~~ault \n- 18 - Recruit Item 88 VPOL.3029.002.1064\n\nIntroduction \nPOLICE CODE OF PRACTICE \nFOR \nSEXUAL ASSAULT CASES \nAPPENDIX \"A.2\" \nThese guidelines are designed to inform all members of the Victoria Police \nof the procedures to be followed when a sexual assault is reported. \nThey deal primarily with cases where an assault is very recent. However \nthe principles on which they are based - providing a co-ordinated and \nsupportive police service to sexual assault victims - apply regardless of \nwhen an assault occurred. \nK.GLARE \nCHIEF COMMISSIONER \n14 June, 1994 - 19 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1065\n\nAPPENDIX \"A.3\" \nCONTENTS \nParagraph \n1. Aims of the Code 1 \n2. Overview - All Members 2 - 7 \nGUIDELINES \n3. Members who receive the initial report 8 - 17 \n4. Members who are first on the scene 18 - 24 \n5. Community Policing Squad members 25 - 39 \n6. Members interviewing a sexual assault victim 40 - 46 \n7. Investigators 47 - 58 \nSUPPORT SERVICES \n8. Centres against Sexual Assault 59 - 60 \n9. Contact Numbers 61 \n10. Victorian Court Information and Welfare Network 62 - 63 \n11. Office of Forensic Medicine 64 \n12. Victim Liaison Officer 65 \n14 June, 1994 - 20 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1066\n\nAPPENDIX \"A.4\" \n- 1 -\n92-5 \nPOLICE CODE OF PRACTICE FOR SEXUAL ASSAULT CASES \nAims of the Code \n1. The main aims of this Code are to: \n* \n* \n* \n* \n* \nprovide a co-ordinated approach to the handling of sexual assault cases by \npolice, Centres Against Sexual Assault (CASA) and other victim assistance \nprograms \nincrease the confidence of sexual assault victims and the public in police \nmanagement of sexual assault cases so as to increase reporting of sexual \noffences \nincrease the apprehension of offenders \nmaximise successful prosecutions \nminimise trauma experienced by sexual assault victims during the \ninvestigative process. \nOVERVIEW • ALL MEMBERS \nFunctions of the Victoria Police \n2. Members of the Victoria Police have three main functions in sexual assault cases: \n* \n* \n* \nto protect and support victims \nto establish that a crime has been committed by gathering evidence, \nincluding interviewing the victim and arranging an immediate medical \nexamination where necessary \nto identify, apprehend and prosecute the offender(s). \nCaring for the Victim \n3. The first priority in sexual assault cases is care for the victim. Every officer involved \nin the investigation must be sympathetic and supportive to the victim. \n4. Police sensitivity to victims will: \n* help the victim recover from the assault trauma \n14 June, 1994 - 21 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1067\n\nAPPENDIX A.5\" \n- 2 -\n* assist in the gathering of evidence to produce a stronger court case \n* lead to victim co-operation with investigations and involvement in court \nproceedings. \nEnsuring Prompt Medical Attention \n5. Members must consider the victim's immediate medical needs and take them to the \nnearest CASA or Hospital Crisis Care Unit (HCCU) as soon as possible. This is an \nabsolute PRIORITY in cases of recent sexual assault and should occur within TWO \nhours of the reporting of the assault. \nMonitoring Adherence to the Guidelines \n6. If a member is concerned about the performance of workers or procedures adopted \nin a CASA or HCCU, contact the local Community Policing Squad who will initiate \nfollow-up action with the Centre's Co-ordinator to address these concerns. \n7. Note that a similar procedure applies where a CASA or HCCU wishes to raise \nconcerns about police involvement. Should this relate to Criminal Investigation \nBranch (C.l.B.) involvement, the matters will be raised with the Officer in Charge, \nRape Squad. For CPS members, concerns will be addressed to the Officer in \nCharge of that member's Community Policing Squad. \nGUIDELINES FOR MEMBERS WHO RECEIVE THE INITIAL REPORT \nListen carefully and be supportive \n8. A recent sexual assault victim is likely to be distraught and a description of events \nmay not appear logical. Be patient and reassuring. Encourage the victim to tell \nyou the information you need to take further action. Assure the victim of your \nsupport. \n9. Consider the victim's physical circumstances and safety. They may be injured or \nstill in danger. \n1 O. First find out if the victim is safe or needs immediate medical attention. If the victim \nhas telephoned, find out their location and offer immediate assistance. Also offer \nto contact a friend or relative of the victim. \nQuickly Obtain Brief Details About What has Happened \n11. Find out, if possible: \n* the nature of the offence \n* the victim's current location and contact number \n14 June, 1994 - 22 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1068\n\nAPPENDIX \"A.6\" \n- 3 -\n* the victim's name, address and telephone number (if different to above) \n* the time and place of the offence \n* the number of offenders \n* the name (if known) and a description of each offender \n* the direction and means of departure of the offender(s) \n* if weapons were used. \nContact Relevant Police and Emergency Units \n12. Once the necessary information has been obtained: \n* request an ambulance if urgent medical attention is required \n* dispatch a response unit \n* notify CPS and GIB members to attend \n* notify the on-call Forensic Medical Officer. \nInform the Victim about Retaining Forensic Evidence \n13. Tell the victim that they should be careful to retain any evidence which may be \nuseful in court. Encourage the victim not to wash, change clothes or touch anything \nfrom which evidence may be collected. Reassure the victim that a decision about \nwhether to be involved in a prosecution does not have to be made immediately. \n··If the.victirnhas contacted.you bytel~pqone; theymaywaf1t.fr> \nretain someone onthe line until help arrives.'. ThisJs a critical \ntime .to offer support and rnake the victim feel secure; \nDO NOT continue questioning; Justhaving anopen line may \nprovide the necessary feeling o~security'. \nVictims Who do not Want Further Police Involvement \n14. Sometimes a victim may not want to become involved in a police investigation and \nmay notify the police only to make them aware of the assault. If that is the case, \ntry to find out as much about the offence as possible, in particular: \n14 June. 1994 - 23 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1069\n\n* \n* \n* \n* \n* \nAPPENDIX \"A.7\" \n- 4 -\nthe nature of the offence (e.g., vaginal, oral or anal intercourse) \nthe name or a description of the offender(s) including identifying marks or \ntraits \nthe time and place of the assault \nwhether weapons were used \nwhether any other violence was involved \n15. Attempt to obtain this information even if the victim does not want to give their \nname and address. \n16. After obtaining as much information as possible, thank the victim for informing the \npolice and advise them to contact their local CPS or CASA. Tell the victim it is \nimportant for their well-being to attend a sexual assault centre, hospital or doctor \nfor a medical examination. Let the victim know that during the medical examination \nforensic evidence may be collected, which would help the police investigation if the \nvictim should change their mind at a later stage. \n17. CPS members and sexual assault counsellors will also be able to provide advice \non: \n* application procedures for the Crimes Compensation Tribunal. \n* support and counselling services. \nGUIDELINES FOR MEMBERS WHO ARE FIRST ON THE SCENE \nProtect and Support the Victim \n18. The victim may be in shock or experiencing extreme trauma. Tell the victim your \nname and assure the person they are safe, and that they should not blame \nthemselves for the assault. Show your concern about the events. \nConfirm or Establish Details to Identify the Offender \n19. Though the member may have some information there may be need to confirm or \nestablish: \n* the victim's name \n* the time and place of the assault \n* the name and/or a description of each offender. \n*the direction and means of the offender(s)' departure. \n14 June, 1994 - 24 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1070\n\nAPPENDIX \"A.8\" \n- 5 -\nDo notatterllptto go tnto great detail or obl<:iin a lengthy statement \nfrorn the victim ~ this should be a brief interview. You should not \nattempt to go into detail to determine if the allegation is \"rear. \nNever presume an allegation is false until it.is thoroughly investig(lted. \n20. Initiate a search for the offender by relaying the relevant information to the nearest \nPolice Communications Centre or 024. \n21. Do not allow unnecessary patrol units to gather. \nPreserve the Crime Scene \n22. If attending to the victim, make sure another member is responsible for preserving \nthe crime scene. When the crime scene involves a dwelling, include the complete \ndwelling and its surrounds. \n23. Stay with the victim until a CPS or CIB member is available to take charge. \nContinue to provide support to the victim. \n24. If there are no CPS members available, comply with the guidelines in the next \nsection. \nGUIDELINES FOR COMMUNITY POLICING SQUAD MEMBERS \nCare for the Victim \n25. When you are with the victim, be sensitive to their immediate physical and \nemotional needs. \nProvide Information About a Medical Examination and Other Support Services \n26. Advise the victim that you will take them to the nearest CASA or HCCU for a \nmedical examination. Explain that a forensic medical officer will: \n* assess and treat any immediate medical needs \n* do tests for sexually transmitted diseases and pregnancy \n* collect evidence for use in the investigation and possible prosecution. \n27. A counsellor or advocate should be at the crisis care unit to provide emotional \nsupport for the victim and explain medical and legal options available. \n14 June, 1994 - 25 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1071\n\nAPPENDIX \"A.9\" \n- 6 -\n28. Emphasise that decisions about how to proceed are for the victim but that you, \nother police and the support people are there to help. \nOrganise a Change of Clothing \n29. Before you take the victim to a CASA or HCCU, assist the victim to obtain a change \nof clothing if possible. Explain that the clothing worn at the time of the offence will \nbe required for forensic evidence. Clothing must be carefully handled and \nindividually packaged. If it is not possible to obtain a change of clothing before you \ngo, it may be provided at the unit or hospital. \nIn cases· of recent sexual ass~tiJ!j th~ Viet!~ shC>uld be cdrweye~ to \nthe nearest CA~~ orHOCU.as ~oonas possible and inany event no .. \nlater than TWQ hour$ aft~p~portiriQ the a~sault t()police. .· \n30. Notify the appropriate CASA or HCCU and the Forensic Medical Officer that a \nvictim is being brought in for examination and support. \n31. During weekends and public holidays, access to the relevant CASA can be \nobtained through the After Hours Service Against Sexual Assault (see para 61). \nConduct a Preliminary Interview \n32. Before the medical examination begins, find out what information has already been \nobtained from the victim. Then ask the victim for any other information about the \noffence that you (or they) think may assist the investigation or the forensic medical \nofficer. \n33. Advise the victim that a more detailed statement will need to be taken later (see \nparagraphs 40-46 for guidelines on interviewing sexual assault victims). \nAllow the Victim as Much Control as Possible over their Situation \n34. Explain all the necessary procedures - for example, that it is highly desirable that \na medical examination be conducted and a statement taken. Also explain the \ninvestigative steps that are likely to follow. This will help the victim to make \ninformed decisions about what to do and to regain a sense of control which they \nmay have lost as a result of the assault. \nVictirns.are<far··•rnore.•·likely to .• ~gree to be· invol\\fe~·•·iri police \ninvestigations i1 they .have been properly bdefedand treated as \n.v~lua~le ... VJ.itness~s at.·.t~i~ •. Elt:l;rly~tag~~ \n14 June, 1994 - 26 -\n© Victoria Police \nRecruit Item 88 VPOL.3029.002.1072\n\nAPPENDIX \"A.10\" \n- 7 -\nCheck that all Possible Evidence has Been Secured \n35. This includes evidence at the crime scene, any medical evidence and the victim's \nclothing. Make sure exhibits are properly labelled and taken to the State Forensic \nScience Laboratory without delay. \n36. Make notes of the victim's physical condition. Where appropriate, and the victim \nconsents, ensure that photographs are taken of any injuries inflicted during the \nassault. \nProvide the Victim with Information About Support Services \n37. Make sure that the victim is given written information about sexual assault \ncounselling, V.O.C.A.L., Crimes Compensation, the Victorian Court Information and \nWelfare Network and other relevant agencies. \nComplete Paperwork and Give Your Name and Contact Number to the Victim \n38. Complete a Sexual Offence Report (Form 284) and a Crime Report (Form 220). \nProvide the victim with your name and the telephone number for the nearest CPS. \nFollow up When Preliminary Investigations Have Been Completed \n39. Make sure that the victim is contacted within 1 O days. This will enable you to obtain \nany further information about the offence that the victim might recall, as well as \nmaking sure that appropriate support and advice has been provided. \nGUIDELINES FOR MEMBERS INTERVIEWING A SEXUAL ASSAUl T VICTIM \nConducting the Interview \n40. Unless the victim otherwise requests, a CPS member of the same sex should \nconduct the interview and take a full statement. \n41. Conduct the interview in a private and comfortable setting and limit the persons \npresent. Gain the confidence of the victim - explain how and why the interview is \nto be conducted and assure them of your concern. \n42. Take into account the physical and emotional state of the victim. Consult with the \nattending forensic medical officer and the victim or a sexual assault counsellor \nacting on the victim's behalf. \n43. If the victim is intellectually disabled, conduct the interview with the assistance an \nindependent third person. If necessary, contact the Office of Intellectual Disability \nServices (phone (03) 412 7 495) for assistance. \n14 June, 1994 - 27 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1073\n\nAPPENDIX \"A.11 \" \n- 8 -\nTake a Detailed and Accurate Statement \n44. Allow the victim to describe the assault in their own words without interruptions. \nPhrase the questions sensitively. Try to reduce any embarrassment, shame or self \nblame. Remind the victim that it is the offender who has committed the crime. \n45. Provide the victim with a copy of their statement as soon as possible after it has \nbeen completed.· \n46. Liaise with the investigator to provide information and support to the victim \nthroughout the investigation and prosecution process. \nGUIDELINES FOR INVESTIGATORS \nMake an Initial Assessment \n47. When you arrive: \n* \n* \n* \n* \n* \n* \nfind out who is in charge, and note their name, rank, and station \nfind out what has been discovered about the incident so far and what action \nhas been taken \nmake sure the crime scene is identified. It should be adequately protected \nfrom contamination and guarded. If it has already been contaminated, find \nout what has been touched \nfind out if any witnesses have been located. If so, find out if they have been \nrecorded, isolated and are awaiting interview \nfind out if any suspects have been apprehended. If so, determine whether \nthey have been separated, searched and secured \ncheck who has been notified of the incident, e.g. Forensic Medical Officer, \nRape Squad, CPS, CASA or HCCU. \nConsider the Victim \n48. Introduce yourself to the victim and explain your role as the investigator on the \ncase. \n49. Make sure priority is given to the physical and emotional welfare of the victim. \n50. Do not attempt to undertake extensive investigative procedures involving the victim \nuntil a medical examination has been conducted. \n14 June, 1994 - 28 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1074\n\nAPPENDIX \"A.12\" \n- 9 -\nIn cases .of recent sexual assault, the victim should be taken. to the \nnearest CASA or HCCU as soQn as possible and in any event no \nlater than TWO hours after reporting the assault to the police. .. . ·. .... . \n51. Remember that people react differently to traumatic events. A victim may appear \nvery composed and be able to calmly discuss the incident. You should not infer \nfrom this that the victim is unaffected by the assault or is lying - the victim may be \nable to control their true feelings or may be suffering from physical exhaustion. \nAlternatively, a victim may be in a very distressed state, (crying, shaking etc) and \nmay not be able to relate details of the incident in an accurate or chronological \nmanner. You should not infer from this that you are being given false or misleading \ninformation. \nMonitor the Progress of the Victim's Statement \n52. The victim's statement will be taken by a CPS member. Do not stay in the same \nroom but remain where you can be contacted by the CPS member. This will mean \nyou can be told details of the statement which may be important for the \ninvestigation. You will also be able to ask the CPS member to obtain more \ninformation on specific matters without disturbing the taking of the statement. \nKeep the Victim Informed About the Investigation \n53. Let the victim know if an alleged offender is caught and whether charges have or \nwill be laid. If no progress is made, you should advise the victim within 7 days of \nthe initial report. After that time, contact should be made every week (or more \nfrequently where appropriate) until the offender is located or the investigation \ndiscontinued. \n54. Arrange with CPS members to provide support for the victim throughout the \ninvestigation and prosecution process. \n55. In co-operation with the CPS member(s), make sure: \n* \n* \n* \n14 June, 1994 \n© Victoria Police \nthe victim is made aware of available counselling services and their right to \napply for crimes compensation \nthe victim is advised about what may be required of them at subsequent \ncourt hearings. Assistance can be obtained from the Court Information and \nWelfare Network (see para 62) \narrangements are made, if necessary, for: \nchild minding facilities; and \ntransport for the victim to and from court hearings. \n- 29 - Recruit Item 88 VPOL.3029.002.1075\n\nAPPENDIX \"A.13\" \n- 10 -\n56. Advise the victim of the outcome of bail applications and any conditions of bail \nwhich are designed to protect the victim from the accused. \nYou.• are responsible tot providing information a.rid support. to the \nvictim throllghoutthe investigation and prosecution process . \n. Close liaison·with·the CPs·wm result in an.efficient and \nprofessional investigation andwiU helpthevictim be a better witness \nih the courtroortt · \nMake Sure the Victim is Told if a Decision is Made Not to Continue Investigations or \nnot to Lay Charges \n57. Make sure that the decision and reasons for it are communicated to the victim both \nverbally and, if requested, in writing. \n58. Tell the victim that they have a right to request the Director of Public Prosecutions \nfor a review if a decision not to charge has been made. \nSUPPORT SERVICES \nCentres Against Sexual Assault \n59. CASA's operate throughout Victoria. These services have been established to \nprovide both crisis and ongoing counselling support to recent and past victims of \nsexual assault. Not all operate on a 24 hour basis. \n60. All victims of sexual assault have the right of access to sexual assault services. \nPolice members should provide victims with information regarding the existence of \nsuch centres and the services offered. These include: \n* \n* \n* \n* \n* \n14 June. 1994 \n© Victoria Police \nimmediate crisis counselling and support \nfollow-up, longer term counselling and support \ninformation regarding the victim's options and rights within the legal system \ninformation regarding medical options, including follow-up medical treatment \nassistance in the management of sexually transmitted diseases and/or \npregnancy arising from the assault \n- 30 - Recruit Item 88 VPOL.3029.002.1076\n\nAPPENDIX \"A.14\" \n- 11 -\n\" assistance in the management of other practical consequences of the \nassault such as emergency housing, compensation, etc. \n* support and information to friends and family members. \nContact Numbers \n61. Metropolitan (24 hour service) \nAfter Hours Service Against Sexual Assault (03)349 1212 \n(Weekends & Public Holidays only) \nC.A.S.A. House (Royal Women's Hospital) (03) 344 2210 \nRoyal Children's Hospital (03) 345 5522 \nMonash Medical Centre (03) 550 2289 \nNorth East CASA (Austin Hospital) (03) 450 5770 \nCountry (if no answer, ring After Hours Service) \nRape Crisis Centre Geelong \nGoulburn Valley CASA \nLoddon Campaspe Sexual Assault Service \n(Bendigo Base Hospital) \nBallarat Sexual Assault Centre (Ballarat Base Hospital) \nKalparrin CASA Morwell \nMallee Sexual Assault Unit \nWarrnambool Sexual Assault Centre \nHorsham Sexual Assault Service \nVictorian Court Information and Welfare Network \n(052) 22 4802 \n(058) 31 2343 \n(054) 41 0430 \n(053) 32 1771 \n(051) 34 3992 \n(050) 22 3444 \n(055) 64 9400 \n(053) 81 9111 \n62. The Court Information and Welfare Network offers assistance in the form of support \nand non-legal information to all people in contact with the courts. Court Network \nservices are available at a number of metropolitan and country Magistrate's Courts, \nand at the County, Supreme and Coroner's Courts. \n63. The Network's headquarters are at 241 William Street, Melbourne. Telephone (03) \n670 6977. \n14 June, 1994 - 31 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1077\n\nAPPENDIX \"A.15\" \n- 12 -\nOffice of Forensic Medicine \n64. The Office of Forensic Medicine is available 24 hours a day to offer advice on \nmedical or forensic issues relating to sexual assaults and can be contacted on (03) \n667 1657 or via 024. \nVictim Liaison Officer \n65. The Victim Liaison Officer for the Victoria Police is located at Hamilton House, 102 \nJolimont Road, Jolimont and can be contacted on (03) 655 9340 for advice on: \n* assistance for victims \n* Crimes Compensation procedures and entitlements. \n(CRB File 51-151) \n14 June, 1994 - 32 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1078\n",
+    "text_excerpt": "APPENDIX \"A.1\" \nFORCE CIRCULAR MEMO \nNo: 92 -5 \nDate: 6 March 1992 \nLegislation and Policy Division \nResearch and Development Department \nPhone: 320 3291 \nThese guidelines are issued pursuant to the powers of the Chief Commissioner under the \nPolice Regulation Act 1958 and in the exercise of his Office under the Public Service Act \n1958. \nThey will remain in force until 31 December 1993 unless earlier revoked or incorporated \nin Standing Orders or the Police Manual. \n92 -5 \n14 June, 1994 \n© Victoria Police \nCONTENTS \nPOLICE CODE OF PRACTICE \nFOR \nSEXUAL ASSAULT CASES \nThis Code of Pr~ctice has beeh compiled in conjtln~tion. \nwith th(;Y Law Reform Commission of Victoria and \n· · Vidtoria~ CehfresA~ain$t ~exuafA~~ault \n- 18 - Recruit Item 88 VPOL.3029.002.1064\n\nIntroduction \nPOLICE CODE OF PRACTICE \nFOR \nSEXUAL ASSAULT CASES \nAPPENDIX \"A.2\" \nThese guidelines are designed to inform all members of the Victoria Police \nof the procedures to be followed when a sexual assault is reported. \nThey deal primarily with cases where an assault is very recent. However \nthe principles on which they are based - providing a co-ordinated and \nsupportive police service to sexual assault victims - apply regardless of \nwhen an assault occurred. \nK.GLARE \nCHIEF COMMISSIONER \n14 June, 1994 - 19 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1065\n\nAPPENDIX \"A.3\" \nCONTENTS \nParagraph \n1. Aims of the Code 1 \n2. Overview - All Members 2 - 7 \nGUIDELINES \n3. Members who receive the initial report 8 - 17 \n4. Members who are first on the scene 18 - 24 \n5. Community Policing Squad members 25 - 39 \n6. Members interviewing a sexual assault victim 40 - 46 \n7. Investigators 47 - 58 \nSUPPORT SERVICES \n8. Centres against Sexual Assault 59 - 60 \n9. Contact Numbers 61 \n10. Victorian Court Information and Welfare Network 62 - 63 \n11. Office of Forensic Medicine 64 \n12. Victim Liaison Officer 65 \n14 June, 1994 - 20 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1066\n\nAPPENDIX \"A.4\" \n- 1 -\n92-5 \nPOLICE CODE OF PRACTICE FOR SEXUAL ASSAULT CASES \nAims of the Code \n1. The main aims of this Code are to: \n* \n* \n* \n* \n* \nprovide a co-ordinated approach to the handling of sexual assault cases by \npolice, Centres Against Sexual Assault (CASA) and other victim assistance \nprograms \nincrease the confidence of sexual assault victims and the public in police \nmanagement of sexual assault cases so as to increase reporting of sexual \noffences \nincrease the apprehension of offenders \nmaximise successful prosecutions \nminimise trauma experienced by sexual assault victims during the \ninvestigative process. \nOVERVIEW • ALL MEMBERS \nFunctions of the Victoria Police \n2. Members of the Victoria Police have three main functions in sexual assault cases: \n* \n* \n* \nto protect and support victims \nto establish that a crime has been committed by gathering evidence, \nincluding interviewing the victim and arranging an immediate medical \nexamination where necessary \nto identify, apprehend and prosecute the offender(s). \nCaring for the Victim \n3. The first priority in sexual assault cases is care for the victim. Every officer involved \nin the investigation must be sympathetic and supportive to the victim. \n4. Police sensitivity to victims will: \n* help the victim recover from the assault trauma \n14 June, 1994 - 21 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1067\n\nAPPENDIX A.5\" \n- 2 -\n* assist in the gathering of evidence to produce a stronger court case \n* lead to victim co-operation with investigations and involvement in court \nproceedings. \nEnsuring Prompt Medical Attention \n5. Members must consider the victim's immediate medical needs and take them to the \nnearest CASA or Hospital Crisis Care Unit (HCCU) as soon as possible. This is an \nabsolute PRIORITY in cases of recent sexual assault and should occur within TWO \nhours of the reporting of the assault. \nMonitoring Adherence to the Guidelines \n6. If a member is concerned about the performance of workers or procedures adopted \nin a CASA or HCCU, contact the local Community Policing Squad who will initiate \nfollow-up action with the Centre's Co-ordinator to address these concerns. \n7. Note that a similar procedure applies where a CASA or HCCU wishes to raise \nconcerns about police involvement. Should this relate to Criminal Investigation \nBranch (C.l.B.) involvement, the matters will be raised with the Officer in Charge, \nRape Squad. For CPS members, concerns will be addressed to the Officer in \nCharge of that member's Community Policing Squad. \nGUIDELINES FOR MEMBERS WHO RECEIVE THE INITIAL REPORT \nListen carefully and be supportive \n8. A recent sexual assault victim is likely to be distraught and a description of events \nmay not appear logical. Be patient and reassuring. Encourage the victim to tell \nyou the information you need to take further action. Assure the victim of your \nsupport. \n9. Consider the victim's physical circumstances and safety. They may be injured or \nstill in danger. \n1 O. First find out if the victim is safe or needs immediate medical attention. If the victim \nhas telephoned, find out their location and offer immediate assistance. Also offer \nto contact a friend or relative of the victim. \nQuickly Obtain Brief Details About What has Happened \n11. Find out, if possible: \n* the nature of the offence \n* the victim's current location and contact number \n14 June, 1994 - 22 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1068\n\nAPPENDIX \"A.6\" \n- 3 -\n* the victim's name, address and telephone number (if different to above) \n* the time and place of the offence \n* the number of offenders \n* the name (if known) and a description of each offender \n* the direction and means of departure of the offender(s) \n* if weapons were used. \nContact Relevant Police and Emergency Units \n12. Once the necessary information has been obtained: \n* request an ambulance if urgent medical attention is required \n* dispatch a response unit \n* notify CPS and GIB members to attend \n* notify the on-call Forensic Medical Officer. \nInform the Victim about Retaining Forensic Evidence \n13. Tell the victim that they should be careful to retain any evidence which may be \nuseful in court. Encourage the victim not to wash, change clothes or touch anything \nfrom which evidence may be collected. Reassure the victim that a decision about \nwhether to be involved in a prosecution does not have to be made immediately. \n··If the.victirnhas contacted.you bytel~pqone; theymaywaf1t.fr> \nretain someone onthe line until help arrives.'. ThisJs a critical \ntime .to offer support and rnake the victim feel secure; \nDO NOT continue questioning; Justhaving anopen line may \nprovide the necessary feeling o~security'. \nVictims Who do not Want Further Police Involvement \n14. Sometimes a victim may not want to become involved in a police investigation and \nmay notify the police only to make them aware of the assault. If that is the case, \ntry to find out as much about the offence as possible, in particular: \n14 June. 1994 - 23 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1069\n\n* \n* \n* \n* \n* \nAPPENDIX \"A.7\" \n- 4 -\nthe nature of the offence (e.g., vaginal, oral or anal intercourse) \nthe name or a description of the offender(s) including identifying marks or \ntraits \nthe time and place of the assault \nwhether weapons were used \nwhether any other violence was involved \n15. Attempt to obtain this information even if the victim does not want to give their \nname and address. \n16. After obtaining as much information as possible, thank the victim for informing the \npolice and advise them to contact their local CPS or CASA. Tell the victim it is \nimportant for their well-being to attend a sexual assault centre, hospital or doctor \nfor a medical examination. Let the victim know that during the medical examination \nforensic evidence may be collected, which would help the police investigation if the \nvictim should change their mind at a later stage. \n17. CPS members and sexual assault counsellors will also be able to provide advice \non: \n* application procedures for the Crimes Compensation Tribunal. \n* support and counselling services. \nGUIDELINES FOR MEMBERS WHO ARE FIRST ON THE SCENE \nProtect and Support the Victim \n18. The victim may be in shock or experiencing extreme trauma. Tell the victim your \nname and assure the person they are safe, and that they should not blame \nthemselves for the assault. Show your concern about the events. \nConfirm or Establish Details to Identify the Offender \n19. Though the member may have some information there may be need to confirm or \nestablish: \n* the victim's name \n* the time and place of the assault \n* the name and/or a description of each offender. \n*the direction and means of the offender(s)' departure. \n14 June, 1994 - 24 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1070\n\nAPPENDIX \"A.8\" \n- 5 -\nDo notatterllptto go tnto great detail or obl<:iin a lengthy statement \nfrorn the victim ~ this should be a brief interview. You should not \nattempt to go into detail to determine if the allegation is \"rear. \nNever presume an allegation is false until it.is thoroughly investig(lted. \n20. Initiate a search for the offender by relaying the relevant information to the nearest \nPolice Communications Centre or 024. \n21. Do not allow unnecessary patrol units to gather. \nPreserve the Crime Scene \n22. If attending to the victim, make sure another member is responsible for preserving \nthe crime scene. When the crime scene involves a dwelling, include the complete \ndwelling and its surrounds. \n23. Stay with the victim until a CPS or CIB member is available to take charge. \nContinue to provide support to the victim. \n24. If there are no CPS members available, comply with the guidelines in the next \nsection. \nGUIDELINES FOR COMMUNITY POLICING SQUAD MEMBERS \nCare for the Victim \n25. When you are with the victim, be sensitive to their immediate physical and \nemotional needs. \nProvide Information About a Medical Examination and Other Support Services \n26. Advise the victim that you will take them to the nearest CASA or HCCU for a \nmedical examination. Explain that a forensic medical officer will: \n* assess and treat any immediate medical needs \n* do tests for sexually transmitted diseases and pregnancy \n* collect evidence for use in the investigation and possible prosecution. \n27. A counsellor or advocate should be at the crisis care unit to provide emotional \nsupport for the victim and explain medical and legal options available. \n14 June, 1994 - 25 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1071\n\nAPPENDIX \"A.9\" \n- 6 -\n28. Emphasise that decisions about how to proceed are for the victim but that you, \nother police and the support people are there to help. \nOrganise a Change of Clothing \n29. Before you take the victim to a CASA or HCCU, assist the victim to obtain a change \nof clothing if possible. Explain that the clothing worn at the time of the offence will \nbe required for forensic evidence. Clothing must be carefully handled and \nindividually packaged. If it is not possible to obtain a change of clothing before you \ngo, it may be provided at the unit or hospital. \nIn cases· of recent sexual ass~tiJ!j th~ Viet!~ shC>uld be cdrweye~ to \nthe nearest CA~~ orHOCU.as ~oonas possible and inany event no .. \nlater than TWQ hour$ aft~p~portiriQ the a~sault t()police. .· \n30. Notify the appropriate CASA or HCCU and the Forensic Medical Officer that a \nvictim is being brought in for examination and support. \n31. During weekends and public holidays, access to the relevant CASA can be \nobtained through the After Hours Service Against Sexual Assault (see para 61). \nConduct a Preliminary Interview \n32. Before the medical examination begins, find out what information has already been \nobtained from the victim. Then ask the victim for any other information about the \noffence that you (or they) think may assist the investigation or the forensic medical \nofficer. \n33. Advise the victim that a more detailed statement will need to be taken later (see \nparagraphs 40-46 for guidelines on interviewing sexual assault victims). \nAllow the Victim as Much Control as Possible over their Situation \n34. Explain all the necessary procedures - for example, that it is highly desirable that \na medical examination be conducted and a statement taken. Also explain the \ninvestigative steps that are likely to follow. This will help the victim to make \ninformed decisions about what to do and to regain a sense of control which they \nmay have lost as a result of the assault. \nVictirns.are<far··•rnore.•·likely to .• ~gree to be· invol\\fe~·•·iri police \ninvestigations i1 they .have been properly bdefedand treated as \n.v~lua~le ... VJ.itness~s at.·.t~i~ •. Elt:l;rly~tag~~ \n14 June, 1994 - 26 -\n© Victoria Police \nRecruit Item 88 VPOL.3029.002.1072\n\nAPPENDIX \"A.10\" \n- 7 -\nCheck that all Possible Evidence has Been Secured \n35. This includes evidence at the crime scene, any medical evidence and the victim's \nclothing. Make sure exhibits are properly labelled and taken to the State Forensic \nScience Laboratory without delay. \n36. Make notes of the victim's physical condition. Where appropriate, and the victim \nconsents, ensure that photographs are taken of any injuries inflicted during the \nassault. \nProvide the Victim with Information About Support Services \n37. Make sure that the victim is given written information about sexual assault \ncounselling, V.O.C.A.L., Crimes Compensation, the Victorian Court Information and \nWelfare Network and other relevant agencies. \nComplete Paperwork and Give Your Name and Contact Number to the Victim \n38. Complete a Sexual Offence Report (Form 284) and a Crime Report (Form 220). \nProvide the victim with your name and the telephone number for the nearest CPS. \nFollow up When Preliminary Investigations Have Been Completed \n39. Make sure that the victim is contacted within 1 O days. This will enable you to obtain \nany further information about the offence that the victim might recall, as well as \nmaking sure that appropriate support and advice has been provided. \nGUIDELINES FOR MEMBERS INTERVIEWING A SEXUAL ASSAUl T VICTIM \nConducting the Interview \n40. Unless the victim otherwise requests, a CPS member of the same sex should \nconduct the interview and take a full statement. \n41. Conduct the interview in a private and comfortable setting and limit the persons \npresent. Gain the confidence of the victim - explain how and why the interview is \nto be conducted and assure them of your concern. \n42. Take into account the physical and emotional state of the victim. Consult with the \nattending forensic medical officer and the victim or a sexual assault counsellor \nacting on the victim's behalf. \n43. If the victim is intellectually disabled, conduct the interview with the assistance an \nindependent third person. If necessary, contact the Office of Intellectual Disability \nServices (phone (03) 412 7 495) for assistance. \n14 June, 1994 - 27 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1073\n\nAPPENDIX \"A.11 \" \n- 8 -\nTake a Detailed and Accurate Statement \n44. Allow the victim to describe the assault in their own words without interruptions. \nPhrase the questions sensitively. Try to reduce any embarrassment, shame or self \nblame. Remind the victim that it is the offender who has committed the crime. \n45. Provide the victim with a copy of their statement as soon as possible after it has \nbeen completed.· \n46. Liaise with the investigator to provide information and support to the victim \nthroughout the investigation and prosecution process. \nGUIDELINES FOR INVESTIGATORS \nMake an Initial Assessment \n47. When you arrive: \n* \n* \n* \n* \n* \n* \nfind out who is in charge, and note their name, rank, and station \nfind out what has been discovered about the incident so far and what action \nhas been taken \nmake sure the crime scene is identified. It should be adequately protected \nfrom contamination and guarded. If it has already been contaminated, find \nout what has been touched \nfind out if any witnesses have been located. If so, find out if they have been \nrecorded, isolated and are awaiting interview \nfind out if any suspects have been apprehended. If so, determine whether \nthey have been separated, searched and secured \ncheck who has been notified of the incident, e.g. Forensic Medical Officer, \nRape Squad, CPS, CASA or HCCU. \nConsider the Victim \n48. Introduce yourself to the victim and explain your role as the investigator on the \ncase. \n49. Make sure priority is given to the physical and emotional welfare of the victim. \n50. Do not attempt to undertake extensive investigative procedures involving the victim \nuntil a medical examination has been conducted. \n14 June, 1994 - 28 - Recruit Item 88 \n© Victoria Police VPOL.3029.002.1074\n\nAPPENDIX \"A.12\" \n- 9 -\nIn cases .of recent sexual assault, the victim should be taken. to the \nnearest CASA or HCCU as soQn as possible and in any event no \nlater than TWO hours after reporting the assault to the police. .. . ·. .... . \n51. Remember that people react differently to traumatic events. A victim may appear \nvery composed and be able to calmly discuss the incident. You should not infer \nfrom this that the victim is unaffected by the assault or is lying - the victim may be \nable to control their true feelings or may be suffering from physical exhaustion. \nAlternatively, a victim may be in a very distressed state, (crying, shaking etc) and \nmay not be able to relate details of the incident in an accurate or chronological \nmanner. You should not infer from this that you are being given false or misleading \ninformation. \nMonitor the Progress of the Victim's Statement \n52. The victim's statement will be taken by a CPS member. Do not stay in the same \nroom but remain where you can be contacted by the CPS member. This will mean \nyou can be told details of the statement which may be important for the \ninvestigation. You will also be able to ask the CPS member to obtain more \ninformation on specific matters without disturbing the taking of the statement. \nKeep the Victim Informed About the Investigation \n53. Let the victim know if an alleged offender is caught and whether charges have or \nwill be laid. If no progress is made, you should advise the victim within 7 days of \nthe initial report. After that time, contact should be made every week (or more \nfrequently where appropriate) until the offender is located or the investigation \ndiscontinued. \n54. Arrange with CPS members to provide support for the victim throughout the \ninvestigation and prosecution process. \n55. In co-operation with the CPS member(s), make sure: \n* \n* \n* \n14 June, 1994 \n© Victoria Police \nthe victim is made aware of available counselling services and their right to \napply for crimes compensation \nthe victim is advised about what may be required of them at subsequent \ncourt hearings. Assistance can be obtained from the Court Information and \nWelfare Network (see para 62) \narrangements are made, if necessary, for: \nchild minding facilities; and \ntransport for the victim to and from court hearings. \n- 29 - Recruit Item 88 VPOL.3029.002.1075\n\nAPPENDIX \"A.13\" \n- 10 -\n56. Advise the victim of the outcome of bail applications and any conditions of bail \nwhich are designed to protect the victim from the accused. \nYou.• are responsible tot providing information a.rid support. to the \nvictim throllghoutthe investigation and prosecution process . \n. Close liaison·with·the CPs·wm result in an.efficient and \nprofessional investigation andwiU helpthevictim be a better witness \nih the courtroortt · \nMake Sure the Victim is Told if a Decision is Made Not to Continue Investigations or \nnot to Lay Charges \n57. Make sure that the decision and reasons for it are communicated to the victim both \nverbally and, if requested, in writing. \n58. Tell the victim that they have a right to request the Director of Public Prosecutions \nfor a review if a decision not to charge has been made. \nSUPP"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [
+        "VPOL.3029.002.1064",
+        "VPOL.3029.002.1065",
+        "VPOL.3029.002.1066",
+        "VPOL.3029.002.1067",
+        "VPOL.3029.002.1068",
+        "VPOL.3029.002.1069",
+        "VPOL.3029.002.1070",
+        "VPOL.3029.002.1071",
+        "VPOL.3029.002.1072",
+        "VPOL.3029.002.1073",
+        "VPOL.3029.002.1074",
+        "VPOL.3029.002.1075",
+        "VPOL.3029.002.1076",
+        "VPOL.3029.002.1077",
+        "VPOL.3029.002.1078"
+      ],
+      "archival_identifiers": [
+        "VPOL.3029.002.1064",
+        "VPOL.3029.002.1065",
+        "VPOL.3029.002.1066",
+        "VPOL.3029.002.1067",
+        "VPOL.3029.002.1068",
+        "VPOL.3029.002.1069",
+        "VPOL.3029.002.1070",
+        "VPOL.3029.002.1071",
+        "VPOL.3029.002.1072",
+        "VPOL.3029.002.1073",
+        "VPOL.3029.002.1074",
+        "VPOL.3029.002.1075",
+        "VPOL.3029.002.1076",
+        "VPOL.3029.002.1077",
+        "VPOL.3029.002.1078"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "6 March 1992",
+        "31 December 1993"
+      ],
+      "bates_or_control": [
+        "control which",
+        "control their",
+        "File 51-151"
+      ],
+      "agency_names": [
+        "Victoria Police",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "© Victoria Police",
+        "14 June, 1994",
+        "CONTENTS",
+        "POLICE CODE OF PRACTICE",
+        "FOR",
+        "SEXUAL ASSAULT CASES",
+        "SUPPORT SERVICES"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<DD46D4FBF39B564DA1CB62D68E308213><9A34E6972828314DA0552E7B16FB91FB>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "APPENDIX \"A.1\" FORCE CIRCULAR MEMO"
+    ]
+  },
+  "analysis_fingerprint": "d2130b1df95aced760af7c896e343e711b5991f96e4fd1ca22f20224b90bc8bb",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3e\\3ea3960ef7fe67f7070e51b0b7060f2b2ee3b7a9f4025c24c78477adc4fa46b8.v001.json"
+}

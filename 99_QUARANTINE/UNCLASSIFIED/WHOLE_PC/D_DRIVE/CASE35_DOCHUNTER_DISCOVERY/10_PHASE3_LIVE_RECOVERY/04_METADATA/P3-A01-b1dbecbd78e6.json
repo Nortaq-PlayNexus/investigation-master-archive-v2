@@ -1,0 +1,37 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A01-b1dbecbd78e6",
+  "action_id": "P3-A01",
+  "identifier": "VIC 1995 1 VR 129",
+  "title": "Re ANNE HAMILTON-BYRNE and Others — Victorian Reports legal record",
+  "repository": "Victorian Reports",
+  "originating_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+  "final_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+  "http_status": 200,
+  "content_type": "text/html",
+  "response_bytes": 28568,
+  "response_sha256": "2f93c35f5116d71a5e46e09fda460a17ec392165fa7db8ac7557dda47b8a192b",
+  "source_kind": "legal_record",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:58+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne",
+      "The Family"
+    ],
+    "hosts": [
+      "victorianreports.com.au"
+    ],
+    "trusted_domain": false,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Re ANNE HAMILTON-BYRNE and Others — Victorian Reports legal record Legal record metadata/HTML route for the Family-linked stated-case proceeding. Victorian Reports Victorian Reports https://victorianreports.com.au/judgment/1995-1-VR-129 https://victorianreports.com.au/judgment/1995-1-VR-129 html 1995"
+  }
+}

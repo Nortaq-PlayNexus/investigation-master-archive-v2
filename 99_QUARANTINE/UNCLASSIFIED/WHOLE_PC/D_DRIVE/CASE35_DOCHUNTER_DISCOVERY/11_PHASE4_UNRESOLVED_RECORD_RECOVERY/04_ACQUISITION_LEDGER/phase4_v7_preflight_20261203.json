@@ -1,0 +1,617 @@
+{
+  "schema": "case35.phase4.v7_preflight",
+  "schema_version": 1,
+  "created_at_utc": "2026-12-03T00:00:00Z",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "policy": "Every Phase 4 public fetch or target-specific acquisition must have a recorded accepted v7 gate; WAF shells remain unavailable attempts. Phase 3 routes are retained by hash and explicitly not repeated.",
+  "all_planned_routes_accepted": true,
+  "gate_count": 17,
+  "gates": [
+    {
+      "gate_id": "P4-GATE-VR-001",
+      "gate_type": "query",
+      "purpose": "Documented public Victorian Reports routes for the source-linked legal record",
+      "query": "Victorian Reports Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 official judgment view metadata and litigation history",
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 90.0,
+        "reason": "The query contains an established Family leadership or organisation entity.",
+        "query": "Victorian Reports Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 official judgment view metadata and litigation history",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [],
+        "trusted_domain": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false
+      },
+      "planned_for_fetch": false,
+      "execution_status": "QUERY_PREFLIGHT_ONLY"
+    },
+    {
+      "gate_id": "P4-GATE-VR-002",
+      "gate_type": "candidate",
+      "purpose": "Target-specific public view-route inspection",
+      "candidate": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports judgment view",
+        "snippet": "Official Victorian Reports judgment page; judgment metadata, catchwords, citation and documented view route.",
+        "source_url": "https://victorianreports.com.au/judgment/view/1995-1-VR-129",
+        "doc_url": "https://victorianreports.com.au/judgment/view/1995-1-VR-129",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au"
+        ],
+        "trusted_domain": false,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports judgment view Official Victorian Reports judgment page; judgment metadata, catchwords, citation and documented view route. https://victorianreports.com.au/judgment/view/1995-1-VR-129 record"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-VR-003",
+      "gate_type": "candidate",
+      "purpose": "Target-specific structured metadata route",
+      "candidate": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports structured judgment metadata",
+        "snippet": "Official structured judgment metadata endpoint with citation, decision date, title, catchwords, page range and DOI.",
+        "source_url": "https://victorianreports.com.au/judgment/get/1995-1-VR-129",
+        "doc_url": "https://victorianreports.com.au/judgment/get/1995-1-VR-129",
+        "filetype": "json"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au"
+        ],
+        "trusted_domain": false,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports structured judgment metadata Official structured judgment metadata endpoint with citation, decision date, title, catchwords, page range and DOI. https://victorianreports.com.au/judgment/get/1995-1-VR-129 json"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "PHASE3_CAPTURE_REFERENCED_NOT_REPEATED"
+    },
+    {
+      "gate_id": "P4-GATE-VR-004",
+      "gate_type": "candidate",
+      "purpose": "Target-specific litigation-history route; existing Phase 3 response is not repeated",
+      "candidate": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports litigation history",
+        "snippet": "Official litigation-history POST endpoint for the named Hamilton-Byrne legal record; response envelope is JSON.",
+        "source_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+        "doc_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+        "filetype": "json"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au"
+        ],
+        "trusted_domain": false,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports litigation history Official litigation-history POST endpoint for the named Hamilton-Byrne legal record; response envelope is JSON. https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129 json"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "PHASE3_CAPTURE_REFERENCED_NOT_REPEATED"
+    },
+    {
+      "gate_id": "P4-GATE-PROV-VPRS-24-71-827A",
+      "gate_type": "candidate",
+      "purpose": "Lawful exact-identifier catalogue route; metadata only",
+      "candidate": {
+        "title": "VPRS 24/71/827A Kevin Joseph Storey Newhaven inquest official catalogue metadata",
+        "snippet": "Official Public Record Office Victoria catalogue metadata route for exact identifier VPRS 24/71/827A; no record bytes requested.",
+        "source_url": "https://prov.vic.gov.au/archive/VPRS24/records",
+        "doc_url": "https://prov.vic.gov.au/archive/VPRS24/records",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 78.0,
+        "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+        "anchors": [
+          "Newhaven",
+          "VPRS 24/71/827A",
+          "VPRS24/records",
+          "exact Case Study 35 archival identifier"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": true,
+        "visible_text": "VPRS 24/71/827A Kevin Joseph Storey Newhaven inquest official catalogue metadata Official Public Record Office Victoria catalogue metadata route for exact identifier VPRS 24/71/827A; no record bytes requested. https://prov.vic.gov.au/archive/VPRS24/records record"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-PROV-F12-0316",
+      "gate_type": "candidate",
+      "purpose": "Exact-identifier PROV metadata route; candidate text includes the retained LSD/Newhaven documentary context",
+      "candidate": {
+        "title": "F12/0316 Hallucinogens - PROV targeted metadata search for the source-supported Newhaven regulatory lead",
+        "snippet": "Official PROV archival metadata-only exact search route for Department of Health file F12/0316, the Hallucinogens/LSD archival lead cited in Newhaven research; no file bytes or access request.",
+        "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316",
+        "doc_url": "https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 70.0,
+        "reason": "The candidate combines an established institution/property with a documentary connection.",
+        "anchors": [
+          "LSD/historical-scientific",
+          "Newhaven"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "F12/0316 Hallucinogens - PROV targeted metadata search for the source-supported Newhaven regulatory lead Official PROV archival metadata-only exact search route for Department of Health file F12/0316, the Hallucinogens/LSD archival lead cited in Newhaven research; no file bytes or access request. https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316 record"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "PHASE3_CAPTURE_REFERENCED_NOT_REPEATED"
+    },
+    {
+      "gate_id": "P4-GATE-PROV-FOI-00071607",
+      "gate_type": "candidate",
+      "purpose": "Lawful exact-identifier catalogue route; metadata only",
+      "candidate": {
+        "title": "FOI-00071607 F12/0316 Hallucinogens Newhaven archival catalogue metadata",
+        "snippet": "Official Public Record Office Victoria catalogue metadata route for exact identifier FOI-00071607; no record bytes requested.",
+        "source_url": "https://prov.vic.gov.au/search_journey/select?keywords=FOI-00071607",
+        "doc_url": "https://prov.vic.gov.au/search_journey/select?keywords=FOI-00071607",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 78.0,
+        "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+        "anchors": [
+          "FOI-00071607",
+          "Newhaven",
+          "exact Case Study 35 archival identifier"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": true,
+        "visible_text": "FOI-00071607 F12/0316 Hallucinogens Newhaven archival catalogue metadata Official Public Record Office Victoria catalogue metadata route for exact identifier FOI-00071607; no record bytes requested. https://prov.vic.gov.au/search_journey/select?keywords=FOI-00071607 record"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "PHASE3_CAPTURE_REFERENCED_NOT_REPEATED"
+    },
+    {
+      "gate_id": "P4-GATE-RDA-VPRS24",
+      "gate_type": "candidate",
+      "purpose": "Independent public series-level metadata route; not item-level evidence",
+      "candidate": {
+        "title": "VPRS 24 Inquest Deposition Files official Research Data Australia metadata",
+        "snippet": "Research Data Australia record describing the Public Record Office Victoria VPRS 24 inquest deposition series and its archival scope.",
+        "source_url": "https://researchdata.edu.au/vprs-24-inquest-deposition-files/493298",
+        "doc_url": "https://researchdata.edu.au/vprs-24-inquest-deposition-files/493298",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "vprs-24-inquest-deposition-files/493298"
+        ],
+        "hosts": [
+          "researchdata.edu.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "VPRS 24 Inquest Deposition Files official Research Data Australia metadata Research Data Australia record describing the Public Record Office Victoria VPRS 24 inquest deposition series and its archival scope. https://researchdata.edu.au/vprs-24-inquest-deposition-files/493298 record"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "BLOCKED_NOT_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-RDA-VPRS17369",
+      "gate_type": "candidate",
+      "purpose": "Independent public creator/series context route; not item-level evidence",
+      "candidate": {
+        "title": "Department of Health II official Research Data Australia metadata with PROV context",
+        "snippet": "Research Data Australia metadata for the Victorian Department of Health II record group, used only to map creator and custody context for VPRS 17369.",
+        "source_url": "https://researchdata.edu.au/department-health-ii-department-victoria/490714",
+        "doc_url": "https://researchdata.edu.au/department-health-ii-department-victoria/490714",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 78.0,
+        "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+        "anchors": [
+          "VPRS 17369",
+          "exact Case Study 35 archival identifier"
+        ],
+        "hosts": [
+          "researchdata.edu.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": true,
+        "visible_text": "Department of Health II official Research Data Australia metadata with PROV context Research Data Australia metadata for the Victorian Department of Health II record group, used only to map creator and custody context for VPRS 17369. https://researchdata.edu.au/department-health-ii-department-victoria/490714 record"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "BLOCKED_NOT_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-CROSSREF-001",
+      "gate_type": "candidate",
+      "purpose": "Independent bibliographic confirmation of the Victorian Reports metadata record; no judgment text expected",
+      "candidate": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Crossref bibliographic metadata",
+        "snippet": "Crossref API record for the DOI, title, Victorian Reports volume, page range and official resource URL.",
+        "source_url": "https://api.crossref.org/works/10.25291/VR/1995-1-VR-129",
+        "doc_url": "https://api.crossref.org/works/10.25291/VR/1995-1-VR-129",
+        "filetype": "json"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "api.crossref.org"
+        ],
+        "trusted_domain": false,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Crossref bibliographic metadata Crossref API record for the DOI, title, Victorian Reports volume, page range and official resource URL. https://api.crossref.org/works/10.25291/VR/1995-1-VR-129 json"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-VR-005",
+      "gate_type": "candidate",
+      "purpose": "Narrow public client-interface asset explicitly linked from the captured view shell; no judgment content requested",
+      "candidate": {
+        "title": "Victorian Reports article-full.js client interface for Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129",
+        "snippet": "Public JavaScript component explicitly linked by the official judgment view; documents the ordinary client-side content request only.",
+        "source_url": "https://victorianreports.com.au/assets/elements/article/article-full.js?v=20261117-pagination",
+        "doc_url": "https://victorianreports.com.au/assets/elements/article/article-full.js?v=20261117-pagination",
+        "filetype": "js"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au"
+        ],
+        "trusted_domain": false,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Victorian Reports article-full.js client interface for Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Public JavaScript component explicitly linked by the official judgment view; documents the ordinary client-side content request only. https://victorianreports.com.au/assets/elements/article/article-full.js?v=20261117-pagination js"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-VR-006",
+      "gate_type": "candidate",
+      "purpose": "Documented empty-body POST content route explicitly generated by the public /judgment/view client component",
+      "candidate": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports documented view POST content route",
+        "snippet": "Official Victorian Reports view component sends an ordinary POST to the named judgment view route to retrieve the content model; no token or access-control handling.",
+        "source_url": "https://victorianreports.com.au/judgment/view/1995-1-VR-129",
+        "doc_url": "https://victorianreports.com.au/judgment/view/1995-1-VR-129",
+        "filetype": "json"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au"
+        ],
+        "trusted_domain": false,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports documented view POST content route Official Victorian Reports view component sends an ordinary POST to the named judgment view route to retrieve the content model; no token or access-control handling. https://victorianreports.com.au/judgment/view/1995-1-VR-129 json"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-VR-007",
+      "gate_type": "candidate",
+      "purpose": "Documented empty-body POST report/litigation route explicitly generated by the public /judgment/view client component",
+      "candidate": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports documented report POST route",
+        "snippet": "Official Victorian Reports view component maps the named judgment view route to /judgment/report/ for the litigation report table; no token or access-control handling.",
+        "source_url": "https://victorianreports.com.au/judgment/report/1995-1-VR-129",
+        "doc_url": "https://victorianreports.com.au/judgment/report/1995-1-VR-129",
+        "filetype": "json"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au"
+        ],
+        "trusted_domain": false,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others [1995] 1 VR 129 Victorian Reports documented report POST route Official Victorian Reports view component maps the named judgment view route to /judgment/report/ for the litigation report table; no token or access-control handling. https://victorianreports.com.au/judgment/report/1995-1-VR-129 json"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-PROV-VPRS24-ABOUT",
+      "gate_type": "candidate",
+      "purpose": "Target-specific PROV series context route for the reported VPRS 24/71/827A Newhaven inquest lead",
+      "candidate": {
+        "title": "VPRS 24 Inquest Deposition Files official PROV series about page for VPRS 24/71/827A Newhaven inquest lead",
+        "snippet": "Official Public Record Office Victoria series page for VPRS 24; documents series scope and linked record route, not physical contents.",
+        "source_url": "https://prov.vic.gov.au/archive/VPRS24/about",
+        "doc_url": "https://prov.vic.gov.au/archive/VPRS24/about",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 78.0,
+        "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+        "anchors": [
+          "Newhaven",
+          "VPRS 24/71/827A",
+          "VPRS24/about",
+          "exact Case Study 35 archival identifier"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": true,
+        "visible_text": "VPRS 24 Inquest Deposition Files official PROV series about page for VPRS 24/71/827A Newhaven inquest lead Official Public Record Office Victoria series page for VPRS 24; documents series scope and linked record route, not physical contents. https://prov.vic.gov.au/archive/VPRS24/about record"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED",
+      "source_reference": {
+        "identifier": "VPRS 24/71/827A",
+        "reference_type": "archival_record"
+      }
+    },
+    {
+      "gate_id": "P4-GATE-PROV-VPRS24-GROUPINGS",
+      "gate_type": "candidate",
+      "purpose": "Target-specific PROV grouping route for the reported VPRS 24/71/827A Newhaven inquest lead",
+      "candidate": {
+        "title": "VPRS 24 Inquest Deposition Files official PROV record-groupings route for VPRS 24/71/827A Newhaven inquest lead",
+        "snippet": "Official Public Record Office Victoria grouping interface for VPRS 24; may identify unit/grouping context without requesting record contents.",
+        "source_url": "https://prov.vic.gov.au/archive/VPRS24/record_groupings",
+        "doc_url": "https://prov.vic.gov.au/archive/VPRS24/record_groupings",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 78.0,
+        "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+        "anchors": [
+          "Newhaven",
+          "VPRS 24/71/827A",
+          "VPRS24/record_groupings",
+          "exact Case Study 35 archival identifier"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": true,
+        "visible_text": "VPRS 24 Inquest Deposition Files official PROV record-groupings route for VPRS 24/71/827A Newhaven inquest lead Official Public Record Office Victoria grouping interface for VPRS 24; may identify unit/grouping context without requesting record contents. https://prov.vic.gov.au/archive/VPRS24/record_groupings record"
+      },
+      "planned_for_fetch": true,
+      "execution_status": "PHASE4_FETCHED",
+      "source_reference": {
+        "identifier": "VPRS 24/71/827A",
+        "reference_type": "archival_record"
+      }
+    },
+    {
+      "gate_id": "P4-GATE-CORONERS-STOREY-002",
+      "gate_type": "candidate",
+      "purpose": "Exact-name variant public Coroners findings route for the unresolved Newhaven inquest lead",
+      "candidate": {
+        "title": "Kevin Storey official Victorian Coroners Court findings search Newhaven inquest",
+        "snippet": "Official Victorian Coroners Court findings search for the exact Storey name variant associated with the unresolved Newhaven inquest lead; no restricted file requested.",
+        "source_url": "https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Storey",
+        "doc_url": "https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Storey",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven"
+        ],
+        "hosts": [
+          "www.coronerscourt.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Kevin Storey official Victorian Coroners Court findings search Newhaven inquest Official Victorian Coroners Court findings search for the exact Storey name variant associated with the unresolved Newhaven inquest lead; no restricted file requested. https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Storey record"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "BLOCKED_NOT_FETCHED"
+    },
+    {
+      "gate_id": "P4-GATE-CORONERS-STORY-001",
+      "gate_type": "candidate",
+      "purpose": "Exact-name spelling variant public Coroners findings route for the unresolved Newhaven inquest lead",
+      "candidate": {
+        "title": "Kevin Story official Victorian Coroners Court findings search Newhaven inquest",
+        "snippet": "Official Victorian Coroners Court findings search for the Story spelling variant retained in the identity-conflict register; no restricted file requested.",
+        "source_url": "https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Story",
+        "doc_url": "https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Story",
+        "filetype": "record"
+      },
+      "result": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven"
+        ],
+        "hosts": [
+          "www.coronerscourt.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Kevin Story official Victorian Coroners Court findings search Newhaven inquest Official Victorian Coroners Court findings search for the Story spelling variant retained in the identity-conflict register; no restricted file requested. https://www.coronerscourt.vic.gov.au/inquests-findings/findings?combine=Kevin+Story record"
+      },
+      "planned_for_fetch": false,
+      "execution_status": "BLOCKED_NOT_FETCHED"
+    }
+  ],
+  "source_linked_inputs": {
+    "parent_html": {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-2f93c35f5116d71a.html",
+      "bytes": 28568,
+      "sha256": "2f93c35f5116d71a5e46e09fda460a17ec392165fa7db8ac7557dda47b8a192b"
+    },
+    "metadata_json": {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-8a0015d09fc2dfda.json",
+      "bytes": 1569,
+      "sha256": "8a0015d09fc2dfda0a494be19d20a3910f1c670093c2ce4b541e5a9bafc4e44d"
+    },
+    "litigation_history_json": {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-5c6eff0c3c0c543e.json",
+      "bytes": 106,
+      "sha256": "5c6eff0c3c0c543e0b78dbd1fbeaa3870fdd1df26f1c6b1a29b9c06aa2cd2073"
+    },
+    "phase3_completion_report": {
+      "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\08_REPORTS\\phase3_continuation_completion_20261203_04.json",
+      "bytes": 4366,
+      "sha256": "bc07e6af805bb476eae8e8cea3863d14c8fed96c0dd015506d738808537efb11"
+    }
+  },
+  "limitations": [
+    "Query/candidate acceptance authorizes only the narrow named route, not unrestricted discovery or physical/restricted access.",
+    "Series-level RDA metadata cannot prove item identity or contents."
+  ],
+  "blocked_routes": [
+    {
+      "route_id": "P4-BLOCK-RDA-VPRS24",
+      "url": "https://researchdata.edu.au/vprs-24-inquest-deposition-files/493298",
+      "reason": "Candidate gate did not accept the series-level page as a target-specific Case Study 35 documentary candidate; do not fetch as an acquisition.",
+      "next_step": "Use only as a search lead if a future candidate-visible result independently passes v7; no item-level inference."
+    },
+    {
+      "route_id": "P4-BLOCK-RDA-VPRS17369",
+      "url": "https://researchdata.edu.au/department-health-ii-department-victoria/490714",
+      "reason": "Candidate gate accepted only as an investigative lead in a prior synthetic test, but it is creator/series context and not item-level evidence.",
+      "next_step": "No acquisition in this pass; retain the URL as a non-evidentiary discovery lead."
+    }
+  ],
+  "planned_route_count": 8,
+  "policy_note": "Rejected name-only Coroners spelling variants were not fetched; accepted PROV series routes returned WAF shells and add no item-level metadata."
+}

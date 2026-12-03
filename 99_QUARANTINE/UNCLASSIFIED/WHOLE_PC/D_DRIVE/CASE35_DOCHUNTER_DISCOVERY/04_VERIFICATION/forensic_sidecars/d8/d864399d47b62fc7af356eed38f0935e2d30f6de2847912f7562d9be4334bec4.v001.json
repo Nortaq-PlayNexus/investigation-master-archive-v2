@@ -1,0 +1,177 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142785.3894086,
+  "sha256": "d864399d47b62fc7af356eed38f0935e2d30f6de2847912f7562d9be4334bec4",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0143.pdf",
+    "name": "CCI.0247.00002.0143.pdf",
+    "size": 38184,
+    "mtime": 1795421429.1905806,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0143.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0143.pdf",
+      "retrieved_at": "2026-12-01T16:33:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0143.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0142",
+      "VIC.0026.0002.0143",
+      "CCI.0247.00002.0143",
+      "CCI.0247.00002.0144"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 38184,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "7‰`ð\"˝\u0001E P¼ÀÂ_È×",
+      "P\u0011žŠéW¾K¤˛}ì\b¹ˆ>"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201309-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172302+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:09",
+      "xmp_modify_date": "2015-06-30T07:23:02",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:23:02",
+      "xmpmm_document_id": "uuid:d00e0185-444e-4817-8295-49a06d020988",
+      "xmpmm_instance_id": "uuid:6c63bc0c-4f8a-43f6-970e-ab8bcca6c006",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1081,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 620.88,
+            "top": 872.4,
+            "width": 620.88,
+            "height": 872.4
+          },
+          "crop_box": {
+            "left": 4.08,
+            "bottom": 3.12,
+            "right": 616.56,
+            "top": 869.52,
+            "width": 612.4799999999999,
+            "height": 866.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 101,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "96fe9a162499c58511a37393a241739d842e8664d41e14814b008a1afd87d3a4",
+    "text_chars": 1183,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d8\\d864399d47b62fc7af356eed38f0935e2d30f6de2847912f7562d9be4334bec4.v001.txt",
+    "text": ") \ne \n5th. January, 1989 \nMost reverend & dear Archbishop, \nCCI.0247.00002.0143 \nVIC.0026.0002.0142 \n~.~~.~~~.:SJ \n73, North Road, \nGARDENV ALE 3185 \nThe enclosed copy of a rather poor original is sent on my volition and with the \napproval of my priestly friend of some 28 or more years. \nFather Pickering gave me access to the diatribe as his confidant. As you would \nexpect, he is very upset and I think he will need your support (again) as a result. \nThe writer is a single mother with a family of at least 5 children. She was a \nparishioner in Warburton during Fr. Pickering's incumbency where she owned a milk bar. She now \nruns a very successful fabric business in Queensland. \nYou will understand, Your Grace, that I hate to burden you with yet another \nproblem, but feel compelled in this case. \nWith cordial good wishes, \n~'- --\\?\\.~\\ .:J ~-., \nBill James \n(occasional fac totem) \np.s. No need for acknowledgement- you've got enough to do!·. \np.p.s. The last page of the copies is Fr. Picketing's reply. (He has taken a couple of days off- Fr. \nSharkey is here to cover). \nCCI.0247.00002.0144 \nVIC.0026.0002.0143 \n) \n. .. \n,··: ·c:. • \".'.cl\\\\ s \\ ~4 \n•' ' \n~~~· (;;_.\"/--~ ",
+    "text_excerpt": ") \ne \n5th. January, 1989 \nMost reverend & dear Archbishop, \nCCI.0247.00002.0143 \nVIC.0026.0002.0142 \n~.~~.~~~.:SJ \n73, North Road, \nGARDENV ALE 3185 \nThe enclosed copy of a rather poor original is sent on my volition and with the \napproval of my priestly friend of some 28 or more years. \nFather Pickering gave me access to the diatribe as his confidant. As you would \nexpect, he is very upset and I think he will need your support (again) as a result. \nThe writer is a single mother with a family of at least 5 children. She was a \nparishioner in Warburton during Fr. Pickering's incumbency where she owned a milk bar. She now \nruns a very successful fabric business in Queensland. \nYou will understand, Your Grace, that I hate to burden you with yet another \nproblem, but feel compelled in this case. \nWith cordial good wishes, \n~'- --\\?\\.~\\ .:J ~-., \nBill James \n(occasional fac totem) \np.s. No need for acknowledgement- you've got enough to do!·. \np.p.s. The last page of the copies is Fr. Picketing's reply. (He has taken a couple of days off- Fr. \nSharkey is here to cover). \nCCI.0247.00002.0144 \nVIC.0026.0002.0143 \n) \n. .. \n,··: ·c:. • \".'.cl\\\\ s \\ ~4 \n•' ' \n~~~· (;;_.\"/--~ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0142",
+        "VIC.0026.0002.0143"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0142",
+        "VIC.0026.0002.0143",
+        "CCI.0247.00002.0143",
+        "CCI.0247.00002.0144"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<378B60F0221C01452050BCC0C25FC8D7><50119E97E957BE4BA41D7DEC08B91A3E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") e"
+    ]
+  },
+  "analysis_fingerprint": "9d849e347de87f891e1f68ec55b7b121988c4584f1bb8fed7b0e091a67c802f8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d8\\d864399d47b62fc7af356eed38f0935e2d30f6de2847912f7562d9be4334bec4.v001.json"
+}

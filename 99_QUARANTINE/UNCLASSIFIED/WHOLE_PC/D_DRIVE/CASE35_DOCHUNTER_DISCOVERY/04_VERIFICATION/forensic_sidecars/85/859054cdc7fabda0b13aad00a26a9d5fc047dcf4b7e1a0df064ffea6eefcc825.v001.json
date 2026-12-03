@@ -1,0 +1,187 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796163012.684326,
+  "sha256": "859054cdc7fabda0b13aad00a26a9d5fc047dcf4b7e1a0df064ffea6eefcc825",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0001.0142_R.pdf",
+    "name": "VIC.0026.0001.0142_R.pdf",
+    "size": 984711,
+    "mtime": 1795425434.2891471,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0001.0142_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0001.0142_R.pdf",
+      "retrieved_at": "2026-12-01T22:10:12Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0001.0142_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0142_R",
+      "VIC.0026.0001.0143_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0001.0142_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0001.0142_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 984711,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "âžíó{ˇÀI“\r–'$'Má",
+      {
+        "hex": "c6a76992ecf781449513ac441cfe008f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151201102409+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151201102409+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "10:24 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T23:24:09",
+      "xmp_modify_date": "2015-11-30T23:24:09",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T23:24:09",
+      "xmpmm_document_id": "uuid:00fbc400-2902-4517-83ee-8348d4cf17bf",
+      "xmpmm_instance_id": "uuid:f65d6fa4-8194-4efb-b2fc-0951b81fcc8f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1548,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.2,
+            "top": 857.08,
+            "width": 615.2,
+            "height": 870.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.2,
+            "top": 857.08,
+            "width": 615.2,
+            "height": 870.08
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 39,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 850.12,
+            "width": 614.0,
+            "height": 863.12
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 850.12,
+            "width": 614.0,
+            "height": 863.12
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "64830bcadf3c7e90f5553b866fb5ca2c9195be858194612e4bab7518bba1b04a",
+    "text_chars": 1588,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\85\\859054cdc7fabda0b13aad00a26a9d5fc047dcf4b7e1a0df064ffea6eefcc825.v001.txt",
+    "text": "Catholic Church Insurances Limited \nA.C.N. 000 005 210 \nHead Office: 324 St. Kilda Road, Melbourne, 3004. \nTelephone 1031696 3733Facsimile1031696 7124 \nG.P.O. Box 180 B, Melbourne, 3001 \n.17 January 1994 \nRev. Fr. B J Fleming SJ \nOffice of the Archbishop \nSt Patrick's Cathedral \nMELBOURNE VIC 3002 \nDear Fr. Fleming. \nRe: Special Issues Matter \nR Pickering re. c-IB_T_U ___ _____, \nI thank you for your letter of 13 January 1994 and advise that this matter was referred \nto us via the Christian Brothers as the alleged offences may have taken place at the \nEast St. Kilda College during the time when Fr. Pickering was stationed at the local \nparish. \nOur file is in the hands of Dunhill's solicitors and a detailed investigation is being \ncarried out Our investigator has already arranged to discuss the matter with the Vicar \nGeneral. \nThere is nothing further you need to do at this stage. \nYours sincerely, \nGKRIPoN \nHEAD OFFICE, CLAIMS \nClR1701 \nVIC. 324 St Kilda Road Melbourne 3004Phone1031 696 3733 Fax (03J 699 9363 S.A. 39 Wakefield Street Adelaide 5000 Phone {08/ 2!0 8228 Fax{08/ 223 1946 \nN.S.W. 276 Pitt Street Sydney 2000 Phone I02J 264 5799 Fax 1021 261 3202 TAS. 20 Brisbane Street Launceston 7250Phone10031314 773 Fax {0031342 873 \nQLD. 143 Edward Street Brisbane 4000Phone1071229 3894Fax1071229 9262 N.T. 90 Mitchell StreetDarwin0800Phone10891411 244Fax10891412 IOI \nWA 12 Victoria Avenue Penh 6000 Pho1le (091325 4788Fax1091325 4965 A.C.T. I Ballumbir Street Braddon 2601Phone106) 201 9884Fax106) 248 5416 \nVIC.0026.0001.0142_R\n• \n1 9 JAN 1994 · \nVIC.0026.0001.0143_R",
+    "text_excerpt": "Catholic Church Insurances Limited \nA.C.N. 000 005 210 \nHead Office: 324 St. Kilda Road, Melbourne, 3004. \nTelephone 1031696 3733Facsimile1031696 7124 \nG.P.O. Box 180 B, Melbourne, 3001 \n.17 January 1994 \nRev. Fr. B J Fleming SJ \nOffice of the Archbishop \nSt Patrick's Cathedral \nMELBOURNE VIC 3002 \nDear Fr. Fleming. \nRe: Special Issues Matter \nR Pickering re. c-IB_T_U ___ _____, \nI thank you for your letter of 13 January 1994 and advise that this matter was referred \nto us via the Christian Brothers as the alleged offences may have taken place at the \nEast St. Kilda College during the time when Fr. Pickering was stationed at the local \nparish. \nOur file is in the hands of Dunhill's solicitors and a detailed investigation is being \ncarried out Our investigator has already arranged to discuss the matter with the Vicar \nGeneral. \nThere is nothing further you need to do at this stage. \nYours sincerely, \nGKRIPoN \nHEAD OFFICE, CLAIMS \nClR1701 \nVIC. 324 St Kilda Road Melbourne 3004Phone1031 696 3733 Fax (03J 699 9363 S.A. 39 Wakefield Street Adelaide 5000 Phone {08/ 2!0 8228 Fax{08/ 223 1946 \nN.S.W. 276 Pitt Street Sydney 2000 Phone I02J 264 5799 Fax 1021 261 3202 TAS. 20 Brisbane Street Launceston 7250Phone10031314 773 Fax {0031342 873 \nQLD. 143 Edward Street Brisbane 4000Phone1071229 3894Fax1071229 9262 N.T. 90 Mitchell StreetDarwin0800Phone10891411 244Fax10891412 IOI \nWA 12 Victoria Avenue Penh 6000 Pho1le (091325 4788Fax1091325 4965 A.C.T. I Ballumbir Street Braddon 2601Phone106) 201 9884Fax106) 248 5416 \nVIC.0026.0001.0142_R\n• \n1 9 JAN 1994 · \nVIC.0026.0001.0143_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0142_R",
+        "VIC.0026.0001.0143_R"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0142_R",
+        "VIC.0026.0001.0143_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "17 January 1994",
+        "13 January 1994"
+      ],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Catholic Church Insurances Limited A.C.N. 000 005 210"
+    ]
+  },
+  "analysis_fingerprint": "a59ccb96887d6493724063162f87be12acb9fa2b54274cee7759a12742f636c8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\85\\859054cdc7fabda0b13aad00a26a9d5fc047dcf4b7e1a0df064ffea6eefcc825.v001.json"
+}

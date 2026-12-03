@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158416.2746897,
+  "sha256": "98a3a27b8ecd569d65736595af369d43da465ed48802bad64b96fa90f94edd7a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0025.pdf",
+    "name": "CTJH.222.01020.0025.pdf",
+    "size": 431870,
+    "mtime": 1795424506.3927574,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0025.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0025.pdf",
+      "retrieved_at": "2026-12-01T20:53:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0025.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01020.0025",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0025.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0025.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 431870,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "*˘•Èq\u00069D¬AïKPu|˙",
+      "û¹…˜É{9C¬¾êC’Î\u0004Y"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151016144555+11'00'",
+      "/Creator": "Canon iR-ADV C5250  PDF",
+      "/ModDate": "D:20151016144555+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-16T03:45:55",
+      "xmp_modify_date": "2015-10-16T03:45:55",
+      "xmp_creator_tool": "Canon iR-ADV C5250  PDF",
+      "xmp_metadata_date": "2015-10-16T03:45:55",
+      "xmpmm_document_id": "uuid:d21d07e9-f0d5-491b-a071-ee87fa2771f5",
+      "xmpmm_instance_id": "uuid:810f5e7f-51fc-4df3-aa9e-47821a5e1013",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1988,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.64,
+            "width": 596.64,
+            "height": 842.64
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 595.92,
+            "top": 842.16,
+            "width": 595.1999989999999,
+            "height": 841.439999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9589bbe57c4387979cd3e6e95615af480a3a4d9c5e62632470816d66dcc7e4fd",
+    "text_chars": 1988,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\98\\98a3a27b8ecd569d65736595af369d43da465ed48802bad64b96fa90f94edd7a.v001.txt",
+    "text": "The Archbishop of Melbourne, \nRev. Sir Frances Little, \nCatholic Education Office, \nBox 14 6 P. 0. , \nEast Melbourne. 3002. \nYour Grace, \n29th October, 1986. \nAs principals from the 'Wantirna South' zone of schools, \nwe would like to express our concerns about the implications \nof any situations where principals have resigned, apparently \nas a result of stress induced by a deterioration in the \nrelationship between themselves and their Parish Priest. \nA recent such resignation is that of Graeme Sleeman, the \nprincipal of 'Holy Family School, Doveton', a situation \nthat has been widely publicised in the local press. Although \nnone of us can claim to be fully informed on all thats \nhappened there, we are deeply concerned about both Graeme \nand his family on the one hand, and the welfare of the \nDoveton community on the other. \nT·vh:ile rf?.c:osni_sjnrr the uflJua.ble lrJork 0one hy zone c0nsu1tants \nand in particular by Allan Dooley, (our own consultant) in \nthe conflict resolutions that do occur from time to time, \nwe still feel that more can be done to ensure the longterrn \nmorale, job satisfaction and sense of security of all \nprincipals. \nWe do not want to judge what occured at Doveton, but we feel \nthat the available processes for reconciliation ought to be \nexamined at a Church and system level, in order to prevent \nfuture situations from becoming irreconcible, where possible. \nCurrently this 'resolution process' is not clearly understood \nand it is seen by us as favouring the Parish Priest, rather \nthat the principal and the community, regardless of principles \nof \"justice\". \nWe urge that serious consideration be given to finding \nsystemic strategies which will meet the above concerns and \nwhich will assist in the ongoing development of the sort of \nharmonious relationships which form the majority of principal/ \nparish priest interactions. \nYours in Christ, \n-~-~ \nc '\"' ~--he~ \\V-C>\\_:_ \nTHE WANTIRNA SOUTH PRINCIPAL'S FRATERNAL. CTJH.222.01020.0025\n",
+    "text_excerpt": "The Archbishop of Melbourne, \nRev. Sir Frances Little, \nCatholic Education Office, \nBox 14 6 P. 0. , \nEast Melbourne. 3002. \nYour Grace, \n29th October, 1986. \nAs principals from the 'Wantirna South' zone of schools, \nwe would like to express our concerns about the implications \nof any situations where principals have resigned, apparently \nas a result of stress induced by a deterioration in the \nrelationship between themselves and their Parish Priest. \nA recent such resignation is that of Graeme Sleeman, the \nprincipal of 'Holy Family School, Doveton', a situation \nthat has been widely publicised in the local press. Although \nnone of us can claim to be fully informed on all thats \nhappened there, we are deeply concerned about both Graeme \nand his family on the one hand, and the welfare of the \nDoveton community on the other. \nT·vh:ile rf?.c:osni_sjnrr the uflJua.ble lrJork 0one hy zone c0nsu1tants \nand in particular by Allan Dooley, (our own consultant) in \nthe conflict resolutions that do occur from time to time, \nwe still feel that more can be done to ensure the longterrn \nmorale, job satisfaction and sense of security of all \nprincipals. \nWe do not want to judge what occured at Doveton, but we feel \nthat the available processes for reconciliation ought to be \nexamined at a Church and system level, in order to prevent \nfuture situations from becoming irreconcible, where possible. \nCurrently this 'resolution process' is not clearly understood \nand it is seen by us as favouring the Parish Priest, rather \nthat the principal and the community, regardless of principles \nof \"justice\". \nWe urge that serious consideration be given to finding \nsystemic strategies which will meet the above concerns and \nwhich will assist in the ongoing development of the sort of \nharmonious relationships which form the majority of principal/ \nparish priest interactions. \nYours in Christ, \n-~-~ \nc '\"' ~--he~ \\V-C>\\_:_ \nTHE WANTIRNA SOUTH PRINCIPAL'S FRATERNAL. CTJH.222.01020.0025\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01020.0025"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01020.0025"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<2A1880C871063944AC41EF4B50757C1B><FBB9831FC97B3943ACBEEA4390CE0459>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "The Archbishop of Melbourne, Rev. Sir Frances Little"
+    ]
+  },
+  "analysis_fingerprint": "9b5784b9022c0e5e33505eaa03ba18b79dd43824bc3368e76201036670406886",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\98\\98a3a27b8ecd569d65736595af369d43da465ed48802bad64b96fa90f94edd7a.v001.json"
+}

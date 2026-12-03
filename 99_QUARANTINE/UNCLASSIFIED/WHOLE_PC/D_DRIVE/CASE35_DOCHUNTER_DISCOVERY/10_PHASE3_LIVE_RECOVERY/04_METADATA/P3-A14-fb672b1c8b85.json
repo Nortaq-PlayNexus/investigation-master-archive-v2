@@ -1,0 +1,36 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A14-fb672b1c8b85",
+  "action_id": "P3-A14",
+  "identifier": "FINDCONNECT ST PAULS NEWHAVEN",
+  "title": "Phillip Island, Newhaven, St Paul's Discovery Centre — Find & Connect record",
+  "repository": "Find & Connect",
+  "originating_url": "https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/",
+  "final_url": "https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "response_bytes": 86749,
+  "response_sha256": "94c863f949681b2f6d5d06fce0b8fedf0db57dd6271afe703df61b6826326427",
+  "source_kind": "institutional_finding_aid",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:42+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "www.findandconnect.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Phillip Island, Newhaven, St Paul's Discovery Centre — Find & Connect record Institutional/property context for St Paul's, Phillip Island; not a Kew hospital link. Find & Connect Find & Connect https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/ https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/ html"
+  }
+}

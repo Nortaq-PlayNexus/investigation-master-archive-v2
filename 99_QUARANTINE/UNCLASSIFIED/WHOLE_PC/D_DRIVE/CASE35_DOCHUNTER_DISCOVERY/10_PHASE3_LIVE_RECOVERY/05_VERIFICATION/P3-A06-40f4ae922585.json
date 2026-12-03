@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-40f4ae922585",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Daily Telegraph 4 April 1953 — Newhaven Private Hospital report Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article248866545 https://nla.gov.au/nla.news-article248866545 html 1953-04-04"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://nla.gov.au/nla.news-article248866545",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/248866545",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "fa608ba0b8798b432524ed9619f4d6cf6cd5b73fa98de91e02b6e546f72eac80",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-fa608ba0b8798b43",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-fa608ba0b8798b43.html",
+  "sha256": "fa608ba0b8798b432524ed9619f4d6cf6cd5b73fa98de91e02b6e546f72eac80",
+  "bytes": 76941,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-fa608ba0b8798b43.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: Width Height Mouse: X 0 , Y 0 Caption Cancel Metadata Heading Subheadings Authors Abstract PICTURES on this page show three incidents after an Italian mental patient escaped from Newhaven Private Hospital, East Kew, a Melbourne suburb, on Thursday. TOP LEFT: The patient stands on the roof of a house Cancel Save Save & Exit Cancel — Em Dash ½ One Half £ Pound ¼ One Quarter ¾ Three Quarters Æ Ligature AE æ Ligature ae Œ Ligature OE œ Ligature oe"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

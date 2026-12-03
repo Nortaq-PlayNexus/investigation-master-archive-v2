@@ -1,0 +1,189 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147484.4218903,
+  "sha256": "c62471487ae914d4f970074dcb0b3e4f3c6aa5e753f245db233b351b509e912f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06021.0033_R.pdf",
+    "name": "CTJH.221.06021.0033_R.pdf",
+    "size": 292529,
+    "mtime": 1795422249.8694687,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06021.0033_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06021.0033_R.pdf",
+      "retrieved_at": "2026-12-01T17:51:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06021.0033_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06021.0033_R",
+      "CTJH.221.06021.0034_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06021.0033_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06021.0033_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 292529,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "fc0fd9aa801a28499aee4ca24726a67f",
+        "truncated": false
+      },
+      {
+        "hex": "39a1dfb366018f4f81634833b159b2ad",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109191546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109191546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "9/11/2015",
+      "/iCourts.Stamper.Time": "7:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:15:46",
+      "xmp_modify_date": "2015-11-09T08:15:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:15:46",
+      "xmpmm_document_id": "uuid:2f8f227c-59dc-452d-8fa2-2359364427cd",
+      "xmpmm_instance_id": "uuid:f5dbfed7-017b-40e1-90fa-8414ac6bee30",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1969,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.0,
+            "top": 853.0,
+            "width": 611.0,
+            "height": 866.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.0,
+            "top": 853.0,
+            "width": 611.0,
+            "height": 866.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1262,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 855.0,
+            "width": 614.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 855.0,
+            "width": 614.0,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b44596d3afb28aad6f6246978794dfcbefe10b2c8578606b302c3a6c2330793a",
+    "text_chars": 3232,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c6\\c62471487ae914d4f970074dcb0b3e4f3c6aa5e753f245db233b351b509e912f.v001.txt",
+    "text": "• \n• \nMEMORANDUM \nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vic. 3002 \nCorrespondence to: \nP.O. Bo>< 146, East Melbourne, 3002 \nTelephone: (03) 667 0377 \nFacslmlle: (03) 667 0398 \n15th September, 1994 \nI \nOn W-dl'esday, l 4th September, 1994 I re<eived a phone call from g BTT Jone of the alleged victims of Fr. K O'Donnell whom I had previously met in the Parish of Dandenong and on another occasion in the presbytery at Belgrave on the night when 12 people gathered, at the invitation of Fr. Phil O'Donnell who had known some of them previously. The gathering was a suggestion of Fr. Phil O'Donnell to begin a process of providing some pastoral care to people who indicated that they had been victims of Fr. K. O'Donnell. I have already provided support to ISTT ~nd indicated that he was free to approach a psychologist in Shepparton where he lives to receive counselling and that the Archdiocese would support him in this. \nBTT \nindicated to me in this phone call that he had been elected as a '=sp~o~e~sm==-=a-=n---..-::o~r some of t nd asked me if I was prepared to \"do a deal\". He indicated that another of the alleged victims who also lives in Shepparton and for whom I had also given the offer of psychological support, was very unwell; he was out of sick pay; he had no holidays left and he was off work because of fused vertebrae and was in hospital in Melbourne for treatment. He nominated four - they ~ F , fu indicated that tWo ot ers - BTZ \nindependently. He indicatedL.o-c~a-z--co--=e--.-o-::-::p:::-ce:c-::r-:<1t at as a result of discussions with the Archdiocese the matter might be brought to a satisfactory conclusion. When I asked what he meant by \"doing a deal\", he said \"Oh, we'd probably be looking for $150,000 for each person or perhaps might look at $100,000\". He also \nindicated~f they were to go through a solicitor it would take a long time and iiiilllimwas very frail in health. \n1 \nCTJH.221.06021.0033_R\n• \n-e \nI\nBTT 1 ···' then told me that of course the Archdiocese was told in \n1958. I asked him 1f he had told the Archdiocese of these events; his answer \nwas \"No, I was only 14 at the time but I told Gerry Drummond who was the scout \nmaster. The matter must be documented.\" He than told me that Monsignor \nLaurie Moran on his own s oke to Fr. Kevin O'Donnell and in turn Fr. Kevin \nO'Donnell spoke to BTT and he quoted him as saying \"I'm not crook \non you, it won't hap this stagelBTT !thought that there \nwas something wrong with him and that he was tne omy who was abused. \nWhen the matter became nuhlic last vearlBTT lwas surprised to find \nREDACTED that his younger brother, had also been a victim. \nI receird further information from Fr. Glynn Murphy (Ballarat) who \ntold me that BTT had had discussions with a retired magistrate in \nBallarat, whom I believe to be Alan Spencer, and that Alan had made \nsuggestions that perhaps these matte~ld be handled better through \nanother solicitor and suggested that ~ might approach a solicitor in \nDandenong by the name of Ron Pierce, in a firm of solicitors bearing two \nnames, the second name Carlisle. \n11 \ni.AA ~ \n1 \n\"( ~ _'\n1 \nRev. Mons. G. A. Cudmore \nVicar General \nI .. I Ii.Al\" , \n2 \nCTJH.221.06021.0034_R",
+    "text_excerpt": "• \n• \nMEMORANDUM \nVICAR GENERAL \nCatholic Diocesan Centre \n383 Albert Street, \nEast Melbourne, Vic. 3002 \nCorrespondence to: \nP.O. Bo>< 146, East Melbourne, 3002 \nTelephone: (03) 667 0377 \nFacslmlle: (03) 667 0398 \n15th September, 1994 \nI \nOn W-dl'esday, l 4th September, 1994 I re<eived a phone call from g BTT Jone of the alleged victims of Fr. K O'Donnell whom I had previously met in the Parish of Dandenong and on another occasion in the presbytery at Belgrave on the night when 12 people gathered, at the invitation of Fr. Phil O'Donnell who had known some of them previously. The gathering was a suggestion of Fr. Phil O'Donnell to begin a process of providing some pastoral care to people who indicated that they had been victims of Fr. K. O'Donnell. I have already provided support to ISTT ~nd indicated that he was free to approach a psychologist in Shepparton where he lives to receive counselling and that the Archdiocese would support him in this. \nBTT \nindicated to me in this phone call that he had been elected as a '=sp~o~e~sm==-=a-=n---..-::o~r some of t nd asked me if I was prepared to \"do a deal\". He indicated that another of the alleged victims who also lives in Shepparton and for whom I had also given the offer of psychological support, was very unwell; he was out of sick pay; he had no holidays left and he was off work because of fused vertebrae and was in hospital in Melbourne for treatment. He nominated four - they ~ F , fu indicated that tWo ot ers - BTZ \nindependently. He indicatedL.o-c~a-z--co--=e--.-o-::-::p:::-ce:c-::r-:<1t at as a result of discussions with the Archdiocese the matter might be brought to a satisfactory conclusion. When I asked what he meant by \"doing a deal\", he said \"Oh, we'd probably be looking for $150,000 for each person or perhaps might look at $100,000\". He also \nindicated~f they were to go through a solicitor it would take a long time and iiiilllimwas very frail in health. \n1 \nCTJH.221.06021.0033_R\n• \n-e \nI\nBTT 1 ···' then told me that of course the Archdiocese was told in \n1958. I asked him 1f he had told the Archdiocese of these events; his answer \nwas \"No, I was only 14 at the time but I told Gerry Drummond who was the scout \nmaster. The matter must be documented.\" He than told me that Monsignor \nLaurie Moran on his own s oke to Fr. Kevin O'Donnell and in turn Fr. Kevin \nO'Donnell spoke to BTT and he quoted him as saying \"I'm not crook \non you, it won't hap this stagelBTT !thought that there \nwas something wrong with him and that he was tne omy who was abused. \nWhen the matter became nuhlic last vearlBTT lwas surprised to find \nREDACTED that his younger brother, had also been a victim. \nI receird further information from Fr. Glynn Murphy (Ballarat) who \ntold me that BTT had had discussions with a retired magistrate in \nBallarat, whom I believe to be Alan Spencer, and that Alan had made \nsuggestions that perhaps these matte~ld be handled better through \nanother solicitor and suggested that ~ might approach a solicitor in \nDandenong by the name of Ron Pierce, in a firm of solicitors bearing two \nnames, the second name Carlisle. \n11 \ni.AA ~ \n1 \n\"( ~ _'\n1 \nRev. Mons. G. A. Cudmore \nVicar General \nI .. I Ii.Al\" , \n2 \nCTJH.221.06021.0034_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06021.0033_R",
+        "CTJH.221.06021.0034_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06021.0033_R",
+        "CTJH.221.06021.0034_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "documented"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "• •"
+    ]
+  },
+  "analysis_fingerprint": "12b4acffc8b71e382ce401a2f056fb2058f1cf8f6ee4753212ccc1fc767fdb00",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c6\\c62471487ae914d4f970074dcb0b3e4f3c6aa5e753f245db233b351b509e912f.v001.json"
+}

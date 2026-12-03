@@ -1,0 +1,33 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A27-710308ef6ec6",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne",
+      "The Family"
+    ],
+    "hosts": [
+      "doi.org"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Anne Hamilton-Byrne and the Family ? DOI resolver record Exact DOI resolver route for the cited Nova Religio article; lawful metadata/landing route only. Crossref / DOI resolver Crossref / DOI resolver https://doi.org/10.1525/nr.2020.24.1.31 https://doi.org/10.1525/nr.2020.24.1.31 html 2020"
+  },
+  "phase3_classification": "DIRECT",
+  "source_url": "https://doi.org/10.1525/nr.2020.24.1.31",
+  "final_url": "https://online.ucpress.edu/nr/article/24/1/31/111017/Anne-Hamilton-Byrne-and-the-FamilyCharisma",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "fc681cbe1ca74d1db025ff23b8bee9f90c9596f42e81ac65be1953a7ca03c7db",
+  "verification_status": "ACCESS_BLOCKED",
+  "downloaded": false,
+  "limitation": "HTTP status 403"
+}

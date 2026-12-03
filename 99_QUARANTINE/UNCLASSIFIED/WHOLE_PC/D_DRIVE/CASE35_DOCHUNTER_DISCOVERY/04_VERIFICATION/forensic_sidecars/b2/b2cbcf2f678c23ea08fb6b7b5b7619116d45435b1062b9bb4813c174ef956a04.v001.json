@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145262.992762,
+  "sha256": "b2cbcf2f678c23ea08fb6b7b5b7619116d45435b1062b9bb4813c174ef956a04",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0133.pdf",
+    "name": "COM.0172.0001.0133.pdf",
+    "size": 16647,
+    "mtime": 1795421773.5859284,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0133.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0133.pdf",
+      "retrieved_at": "2026-12-01T17:14:22Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0133.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0133"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 16647,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114138+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:19 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 825,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c4706863509a83852f5b0d149c9c0a7cd8a31cbef1ce386348f03e7d7e23e2dc",
+    "text_chars": 825,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b2\\b2cbcf2f678c23ea08fb6b7b5b7619116d45435b1062b9bb4813c174ef956a04.v001.txt",
+    "text": "Fax sent by:RRRRRRRR --RRCTIF.FCHT.TKI.MMp4->94RR/RS/9714:99Pg:S/S\nIncidents and grievances.\nHealth & Safety\nLights removed from sockets in classrooms-/\nWindows secured closed. V\nOas heaters not working /serviced.,\nShade trees cut down.\nLack of cleaning throughout school./\nHarrassment of Staff and Parents.'\nHarraement of individuals around the school premises.\nAccusing individual staff of disloyalty without cause.\nConfronting of staff on trivial matters before children.\nExcessivedemandaofstaffpersonaltimeforreli.gi.ous\nobservance.\nConstant belittling of staff on handing over paycheques,\nChildren.\nSmall group of children shown dead body incoffin.\nCruelty to an animal in front of young'children.\nCompugio,n.,Eon,chilgrer, to_,attend.reconciliation on demand.\nlU.tiíY''o`aäséy yáe'çt chiYóñ's toners.\nCOM.0172.0001.0133",
+    "text_excerpt": "Fax sent by:RRRRRRRR --RRCTIF.FCHT.TKI.MMp4->94RR/RS/9714:99Pg:S/S\nIncidents and grievances.\nHealth & Safety\nLights removed from sockets in classrooms-/\nWindows secured closed. V\nOas heaters not working /serviced.,\nShade trees cut down.\nLack of cleaning throughout school./\nHarrassment of Staff and Parents.'\nHarraement of individuals around the school premises.\nAccusing individual staff of disloyalty without cause.\nConfronting of staff on trivial matters before children.\nExcessivedemandaofstaffpersonaltimeforreli.gi.ous\nobservance.\nConstant belittling of staff on handing over paycheques,\nChildren.\nSmall group of children shown dead body incoffin.\nCruelty to an animal in front of young'children.\nCompugio,n.,Eon,chilgrer, to_,attend.reconciliation on demand.\nlU.tiíY''o`aäséy yáe'çt chiYóñ's toners.\nCOM.0172.0001.0133"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0133"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Fax sent by:RRRRRRRR --RRCTIF.FCHT.TKI.MMp4->94RR/RS/9714:99Pg:S/S Incidents and grievances"
+    ]
+  },
+  "analysis_fingerprint": "e8798c24c66a0289384b09ecc6e981fe31e3112f2956c7052e40ba0eae407fc1",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b2\\b2cbcf2f678c23ea08fb6b7b5b7619116d45435b1062b9bb4813c174ef956a04.v001.json"
+}

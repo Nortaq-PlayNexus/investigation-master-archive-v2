@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155917.2972958,
+  "sha256": "8c410212b43f89a98532bd5d633f8eccad12ce3c4ad6b7aeb659ac5eddc19fb1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0394.pdf",
+    "name": "CTJH.221.10008.0394.pdf",
+    "size": 80879,
+    "mtime": 1795423786.706872,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0394.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0394.pdf",
+      "retrieved_at": "2026-12-01T20:11:57Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0394.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0394",
+      "CTJH.221.10008.0395",
+      "CTJH.221.10008.0396",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0394.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0394.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 80879,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Å\u00012óî“f\u0010˛°Òà⁄táB",
+      "\t'ûä¿ÔïN‚¤†·]+ª…"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114140+11'00'",
+      "/ModDate": "D:20151119092036+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:41:40",
+      "xmp_modify_date": "2015-11-18T22:20:36",
+      "xmp_metadata_date": "2015-11-18T22:20:36",
+      "xmpmm_document_id": "uuid:0fec9b9c-2c34-402d-988c-29d693a211c5",
+      "xmpmm_instance_id": "uuid:7c913c2d-5d7d-4578-8796-498b9063b923",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1962,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.88,
+            "width": 592.56,
+            "height": 848.88
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.88,
+            "width": 592.56,
+            "height": 848.88
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1896,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 847.44,
+            "width": 592.56,
+            "height": 847.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 847.44,
+            "width": 592.56,
+            "height": 847.44
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1111,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 849.6,
+            "width": 592.56,
+            "height": 849.6
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 849.6,
+            "width": 592.56,
+            "height": 849.6
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "882cc170ea8d91ade9bb63c37de034c3cb141d5b8523436255d31c392740a7af",
+    "text_chars": 4971,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8c\\8c410212b43f89a98532bd5d633f8eccad12ce3c4ad6b7aeb659ac5eddc19fb1.v001.txt",
+    "text": "CTJH.221.10008.0394\n( \n1. \n2. \n3. \n4. \nMinutes of a Meeting of the Curia held in the Archbishop's Office \nJames Goold House, 228 Victoria Parade, East Melbourne, on \nWednesday, 13th September, 2000, at 12.30 p.m. \nOPENING PRAYER: Archbishop Pell recited grace. \nPRESENT: Archbishop Pell, Bishops J. O'Connell, D. Hart, J. Grech. \nFather G. Bennet visited the meeting at 1.30 p.m. \nAPOLOGIES: Bishop H. Deakin. \nMINUTES OF PREVIOUS MEETING \n' The Minutes of the previous Meeting were accepted. \nMoved: Bishop Grech, Seconded: Bishop O'Connell. \nCARRIED \n5. MATTERS ARISING FROM THE MINUTES: \n5.1 Maidstone/Braybrook \nBishop Hart reported that he had spoken with Father Cosgriff concerning an \nassistant for Maidstone/Braybrook in 2001. \nFather Cosgriff has spoken with Father E. Purcell, C.S.Sp., concerning their \noffer to be assistant in the parish and live in Braybrook. Father T. Crean, \nC.S.Sp., would live with him and help with some Masses. The house in \nBraybrook may be part of a swap in the regional school, which may free up \nanother property. \nFather Cosgriff has spoken with the Braybrook people who are happy to be \nserved from Maidstone. \nFather Cosgriff has spoken also to Father Barry Robinson who is willing to be \nassistant. \nFather Cosgriff can see advantages in either side of the proposal -if the Holy \nGhost Fathers come to Braybrook and then leave, there would be a period of \nreadjustment. Maybe it would be best to offer a parish to them when one is \navailable. \nIt was decided to appoint Father Robinson with the provisos in his previous \nletter of appointment. \nFather L. Size forSt Vincent's was discussed. \nPreston discussed as a possibility for Father Vodola. \n5.2 Society of Christ \nThe offer of the Society of Christ to staff a parish remains. \n5.3 Holy Ghost Fathers \nThe Holy Ghost Fathers are as discussed in 5.1. The Vicar General to inform \nFather McNamara that we are ready to offer them a parish as one becomes \navailable. \nCTJH.221.10008.0395\n( \n( \n5.4 Reverend Abraham Anthony \nBishop Hart reported the availability of Father Abraham Anthony from India for \nat least twelve months. Visa is being negotiated. Suggestion was Mentone. \nTo be discussed at next meeting. \n5.5 Reverend Paul McGavin \nFather Pritchard has agreed to house Dr. Paul McGavin and to have him part \nor full-time. He wishes to have regular Mass and Sacramental Ministry and is \nwilling to do \nchaplaincy in a hospital or university. \nCould he work at Melbourne or St Albans (Victoria University) or Deakin \n(Burwood) or Clayton (Rusden) or Toorak. \nThe Vicar General to contact. \n5.6 Reverend Francis Ly \nFather Francis Ly has been Vietnamese Chaplain in the Archdiocese of Perth \nand has been here on Sabbatical studies till October. Archbishop Hickey has \nresponded to his request to remain until the end of 2001. His English is quite \ngood and he is available for a pastoral appointment from October. \nThe Vicar General to ring Father J. McCarthy. \nSuggestions: St Albans South or West. \n5.7 Reverend W. Chuchala \nFather W. Chuchala has asked the Archbishop's permission to offer himself \nas a full-time military chaplain. \nIf a replacement at Greensborough is needed, could Father P. McGavin (after \nMarch) help with the Austin Chaplaincy at Heidelberg, thus freeing the \nAssistant for transfer. \n5.8 Reverend T. Curtin \nFather T. Curtin has sought to move at the end of the. year and live at \nBrighton. This would be helpful if Gardenvale is forced into a partnership. \n6. CHINESE/WATTLE PARK \nThere has been no response from the Chinese re Wattle Park. Bishop \nDeakin has offered to speak to Lucy Luen to see what is happening. \nLetter from Father Tsang awaited by the Archbishop. \n7. SPECIAL ISSUES \nWere discussed. \n8. The next meeting will take place on Wednesday, 11\"' October at 10.30 a.m., \nwith lunch at 12 noon. (NOTE TIME CHANGE) \n2 \nCTJH.221.10008.0396\n( \nFather Greg Bennet attended the meeting at 1.30 p.m. \n1. Archbishop Pell has encouraged him to do something for the young priests. \n2. There is also a meeting with the clergy proposed to speak of the future of the \nChurch and the challenges facing us. \nSuggested: Father M. Mason \nFather K. Dillon \nSomeone? \nFather J. O'Reilly \nBishop J. Grech \nFather P. Stuart \nSociology \nParish Life \nSecondary Schools \nNewer Parishes \nReconciliation \nVocations \nThe Advisory Group under Bishop O'Connell has yet to meet Father Bennet. \nFather Bennet mentioned: \n(i) Length of such a meeting- normally in February (poor attendance of \npriests this year). \n(ii) Clear idea of what is to be done -to give priests something useful for \ntheir ministry and compatible with general direction of diocese. \n(iii) Bishop Grech suggested that input from carefully chosen laity (young \nand old) and they can be very challenging and affirming. \nFather Bennet will meet with the Committee to look at a date and possibilities \nfor 2001. \nThis is in addition to what will be done regularly to help young priests. \n3 ",
+    "text_excerpt": "CTJH.221.10008.0394\n( \n1. \n2. \n3. \n4. \nMinutes of a Meeting of the Curia held in the Archbishop's Office \nJames Goold House, 228 Victoria Parade, East Melbourne, on \nWednesday, 13th September, 2000, at 12.30 p.m. \nOPENING PRAYER: Archbishop Pell recited grace. \nPRESENT: Archbishop Pell, Bishops J. O'Connell, D. Hart, J. Grech. \nFather G. Bennet visited the meeting at 1.30 p.m. \nAPOLOGIES: Bishop H. Deakin. \nMINUTES OF PREVIOUS MEETING \n' The Minutes of the previous Meeting were accepted. \nMoved: Bishop Grech, Seconded: Bishop O'Connell. \nCARRIED \n5. MATTERS ARISING FROM THE MINUTES: \n5.1 Maidstone/Braybrook \nBishop Hart reported that he had spoken with Father Cosgriff concerning an \nassistant for Maidstone/Braybrook in 2001. \nFather Cosgriff has spoken with Father E. Purcell, C.S.Sp., concerning their \noffer to be assistant in the parish and live in Braybrook. Father T. Crean, \nC.S.Sp., would live with him and help with some Masses. The house in \nBraybrook may be part of a swap in the regional school, which may free up \nanother property. \nFather Cosgriff has spoken with the Braybrook people who are happy to be \nserved from Maidstone. \nFather Cosgriff has spoken also to Father Barry Robinson who is willing to be \nassistant. \nFather Cosgriff can see advantages in either side of the proposal -if the Holy \nGhost Fathers come to Braybrook and then leave, there would be a period of \nreadjustment. Maybe it would be best to offer a parish to them when one is \navailable. \nIt was decided to appoint Father Robinson with the provisos in his previous \nletter of appointment. \nFather L. Size forSt Vincent's was discussed. \nPreston discussed as a possibility for Father Vodola. \n5.2 Society of Christ \nThe offer of the Society of Christ to staff a parish remains. \n5.3 Holy Ghost Fathers \nThe Holy Ghost Fathers are as discussed in 5.1. The Vicar General to inform \nFather McNamara that we are ready to offer them a parish as one becomes \navailable. \nCTJH.221.10008.0395\n( \n( \n5.4 Reverend Abraham Anthony \nBishop Hart reported the availability of Father Abraham Anthony from India for \nat least twelve months. Visa is being negotiated. Suggestion was Mentone. \nTo be discussed at next meeting. \n5.5 Reverend Paul McGavin \nFather Pritchard has agreed to house Dr. Paul McGavin and to have him part \nor full-time. He wishes to have regular Mass and Sacramental Ministry and is \nwilling to do \nchaplaincy in a hospital or university. \nCould he work at Melbourne or St Albans (Victoria University) or Deakin \n(Burwood) or Clayton (Rusden) or Toorak. \nThe Vicar General to contact. \n5.6 Reverend Francis Ly \nFather Francis Ly has been Vietnamese Chaplain in the Archdiocese of Perth \nand has been here on Sabbatical studies till October. Archbishop Hickey has \nresponded to his request to remain until the end of 2001. His English is quite \ngood and he is available for a pastoral appointment from October. \nThe Vicar General to ring Father J. McCarthy. \nSuggestions: St Albans South or West. \n5.7 Reverend W. Chuchala \nFather W. Chuchala has asked the Archbishop's permission to offer himself \nas a full-time military chaplain. \nIf a replacement at Greensborough is needed, could Father P. McGavin (after \nMarch) help with the Austin Chaplaincy at Heidelberg, thus freeing the \nAssistant for transfer. \n5.8 Reverend T. Curtin \nFather T. Curtin has sought to move at the end of the. year and live at \nBrighton. This would be helpful if Gardenvale is forced into a partnership. \n6. CHINESE/WATTLE PARK \nThere has been no response from the Chinese re Wattle Park. Bishop \nDeakin has offered to speak to Lucy Luen to see what is happening. \nLetter from Father Tsang awaited by the Archbishop. \n7. SPECIAL ISSUES \nWere discussed. \n8. The next meeting will take place on Wednesday, 11\"' October at 10.30 a.m., \nwith lunch at 12 noon. (NOTE TIME CHANGE) \n2 \nCTJH.221.10008.0396\n( \nFather Greg Bennet attended the meeting at 1.30 p.m. \n1. Archbishop Pell has encouraged him to do something for the young priests. \n2. There is also a meeting with the clergy proposed to speak of the future of the \nChurch and the challenges facing us. \nSuggested: Father M. Mason \nFather K. Dillon \nSomeone? \nFather J. O'Reilly \nBishop J. Grech \nFather P. Stuart \nSociology \nParish Life \nSecondary Schools \nNewer Parishes \nReconciliation \nVocations \nThe Advisory Group under Bishop O'Connell has yet to meet Father Bennet. \nFather Bennet mentioned: \n(i) Length of such a meeting- normally in February (poor attendance of \npriests this year). \n(ii) Clear idea of what is to be done -to give priests something useful for \ntheir ministry and compatible with general direction of diocese. \n(iii) Bishop Grech suggested that input from carefully chosen laity (young \nand old) and they can be very challenging and affirming. \nFather Bennet will meet with the Committee to look at a date and possibilities \nfor 2001. \nThis is in addition to what will be done regularly to help young priests. \n3 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0394",
+        "CTJH.221.10008.0395",
+        "CTJH.221.10008.0396"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0394",
+        "CTJH.221.10008.0395",
+        "CTJH.221.10008.0396"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Curia",
+        "Gardenvale",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "available"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<C50132F3EE8D66101DB0D2E08774E142><0927FBE4BFD4EF4E91A481B75D2BAA83>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0394 ("
+    ]
+  },
+  "analysis_fingerprint": "28db88712bf18f1e7302108e3849f140285d572dadbb8fb6c5c2191aa0529ba7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8c\\8c410212b43f89a98532bd5d633f8eccad12ce3c4ad6b7aeb659ac5eddc19fb1.v001.json"
+}

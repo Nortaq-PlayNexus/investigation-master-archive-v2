@@ -1,0 +1,44 @@
+{
+  "checkpoint_id": "checkpoint_001",
+  "created_utc": "2026-12-03T00:00:00Z",
+  "priority": "P0_CRITICAL",
+  "status": "INITIALIZED_BLOCKED_ON_DOJ_ENDPOINT",
+  "scope": "DOJ Epstein Library / EFTA00129247-252 / EFTA00129253-258 / Hamilton-Byrne / The Family / NXIVM / O'Neill / Assange / international network hypothesis",
+  "completed": [
+    "Located two supplied PDFs in C:\\Users\\PlayNexus\\Downloads",
+    "Calculated SHA-256 hashes for both PDFs",
+    "Copied originals to 01_PRIMARY_SOURCES (preserved; originals untouched)",
+    "Confirmed different hashes/sizes (not byte-identical); substantive-duplicate candidate pending page-level review",
+    "Extracted pypdf text and tesseract OCR to 01_PRIMARY_SOURCES/*.json and 04_TRANSCRIPTS/*.ocr.json",
+    "Created investigation directory structure and initial registers",
+    "Verified DOJ /multimedia-search endpoint from this environment: HTTP 403 (urllib and webfetch) - BLOCKED HERE"
+  ],
+  "blocked": [
+    {
+      "item": "DOJ multimedia-search endpoint verification/query",
+      "detail": "GET https://www.justice.gov/multimedia-search?keys=Hamilton-Byrne&page=0 returned 403 from this runtime. No auth bypass attempted.",
+      "next_route": "Run from authorized browser/network session; export raw JSON per query/page; ingest into 02_RAW_API_RESPONSES and 05_REGISTERS/10_DOJ_LIBRARY_COMPLETE_QUERY_REGISTER.csv"
+    },
+    {
+      "item": "Handwritten transcription quality",
+      "detail": "Scanned handwritten PDFs; pypdf/tesseract OCR garbled on several pages. Human review or better OCR pipeline required.",
+      "next_route": "Manual transcription from preserved originals; record [UNCLEAR] tokens; keep original OCR separate"
+    }
+  ],
+  "not_started": [
+    "Full page-by-page human transcription",
+    "Exhaustive DOJ query run across all name variants/datasets",
+    "Download/acquire DOJ hit PDFs",
+    "Australian archive cross-reference beyond existing Storey/Phase 4 context",
+    "Estate/probate/corporate/property records for O'Neill/Hamilton-Byrne",
+    "NXIVM founding chronology independent verification",
+    "Authority/journalist reporting trail verification"
+  ],
+  "next_actions": [
+    "Human review/OCR correction of both EFTA PDFs; complete 03_FULL_SUBMISSION_TRANSCRIPTION.md",
+    "Run DOJ query ledger from allowed session; capture raw JSON and paginate to exhaustion",
+    "Acquire and hash any relevant DOJ hits; update EFTA register",
+    "Build claim-by-claim evidence records in 04_CLAIM_AND_ALLEGATION_REGISTER.csv",
+    "Cross-reference named individuals against existing investigation DB/registers with identity-match rules"
+  ]
+}

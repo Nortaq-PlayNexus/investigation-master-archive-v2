@@ -1,0 +1,50 @@
+{
+  "schema": "case35.phase4.lawful_enquiry_brief",
+  "schema_version": 1,
+  "created_at_utc": "2026-12-02T14:59:01.522564+00:00",
+  "status": "DRAFT_NOT_SENT",
+  "request_scope": "Metadata/custody/access-status enquiry only; no document bytes, personal records or restricted contents requested.",
+  "controls": [
+    "No WAF bypass",
+    "No access-control workaround",
+    "Kew/East Kew Newhaven remains separate from St Pauls/Newhaven, Phillip Island",
+    "No Phase 2 or Phase 3 register modification"
+  ],
+  "brief_id": "P4-REQ-002",
+  "target": "Department of Health reference F12/0316, titled Hallucinogens; agency/custody and FOI linkage unresolved",
+  "suggested_recipient": "Victorian Department of Health records/FOI metadata contact and PROV collection-access/custody team",
+  "target_identifiers": [
+    "F12/0316",
+    "Hallucinogens",
+    "F26-3943",
+    "FOI-00071607 (possible but unconfirmed relation)"
+  ],
+  "existing_source_anchors": [
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S037_F12_0316_hallucinogens_archival_lead.md",
+      "bytes": 1054,
+      "sha256": "2b5a48f01988a43088656eab0205b8ac52a93e574839787ede2242823344fc87"
+    },
+    {
+      "path": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\COORDINATION_2026-11-19\\06_F12_0316_HALLUCINOGENS\\12_FINAL_REPORTS\\F12_0316_COMPLETE_ARCHIVAL_REPORT.md",
+      "bytes": 6452,
+      "sha256": "107dab11d1ecce8ce75ff9d9ce4413af4355dc896de87ca311916d33ea8cc8b1"
+    }
+  ],
+  "documentary_anchors": [
+    "The preserved source lead attributes the reference to the Victorian Department of Health and cites a 28 November 1966 letter from the Secretary of the Poisons Advisory Committee to the Chief Health Officer.",
+    "The source lead reports that the material was obtained under Victorian FOI on 30 July 2012 and associates it with the Poisons (Hallucinogenic Drugs) Regulations 1967; these details remain source-reported, not independently verified from the file contents.",
+    "The separate local F26-3943 PDF characterization is file-level metadata only: all 1009 pages were scanned/image-only in the prior text-layer probe and no page content was OCR-verified."
+  ],
+  "requested_metadata": [
+    "Confirm the responsible agency and whether F12/0316 is held by the agency, PROV or another custodian.",
+    "Provide series, consignment, unit/item/PID and catalogue title/date if the record is in PROV custody.",
+    "Confirm whether request F26-3943 and/or FOI-00071607 refers to this file, a related file, or a different record.",
+    "Provide access/restriction status and the lawful route for a future access request."
+  ],
+  "boundary": "The thesis citation and local file-level characterization do not establish the contents, legal effect, custody or relation to Newhaven practice.",
+  "do_not_request": [
+    "No document bytes or restricted file contents in this metadata-only enquiry.",
+    "Do not treat the Gazette notice or thesis citation as proof of implementation at Newhaven."
+  ]
+}

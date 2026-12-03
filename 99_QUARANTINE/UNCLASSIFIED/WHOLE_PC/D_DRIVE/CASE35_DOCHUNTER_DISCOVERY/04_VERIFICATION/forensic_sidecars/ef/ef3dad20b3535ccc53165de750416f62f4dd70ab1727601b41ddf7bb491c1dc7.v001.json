@@ -1,0 +1,292 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147775.9728422,
+  "sha256": "ef3dad20b3535ccc53165de750416f62f4dd70ab1727601b41ddf7bb491c1dc7",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0037_R.pdf",
+    "name": "CTJH.221.06039.0037_R.pdf",
+    "size": 543075,
+    "mtime": 1795422288.1352825,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0037_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0037_R.pdf",
+      "retrieved_at": "2026-12-01T17:56:15Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0037_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0037_R",
+      "CTJH.221.06039.0038_R",
+      "CTJH.221.06039.0039_R",
+      "CTJH.221.06039.0040_R",
+      "CTJH.221.06039.0041_R",
+      "CTJH.221.06039.0042_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0037_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0037_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 543075,
+    "encrypted": false,
+    "page_count": 6,
+    "pages_examined": 6,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "‘ífm;|ŠLžR*æ\u0015wŁ7",
+      {
+        "hex": "4946f36368170c4f9a408b16b05dd0fa",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184353+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184353+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:53",
+      "xmp_modify_date": "2015-11-11T07:43:53",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:53",
+      "xmpmm_document_id": "uuid:45846cd7-6907-43f5-ac8d-725fcca7a357",
+      "xmpmm_instance_id": "uuid:2fa69763-399d-402e-b572-3e8cd3570faf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 6,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2817,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 859.24,
+            "width": 615.44,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 859.24,
+            "width": 615.44,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3038,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 861.16,
+            "width": 615.44,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 861.16,
+            "width": 615.44,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2658,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 859.0,
+            "width": 615.0,
+            "height": 872.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 859.0,
+            "width": 615.0,
+            "height": 872.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2706,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.32,
+            "top": 859.24,
+            "width": 618.32,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.32,
+            "top": 859.24,
+            "width": 618.32,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 3105,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 859.24,
+            "width": 615.44,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 859.24,
+            "width": 615.44,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 843,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 859.24,
+            "width": 615.44,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 859.24,
+            "width": 615.44,
+            "height": 872.24
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ac334770e926f70960a077e9b6ce9a12c8163d040fdcd0c08ed13be01d17109a",
+    "text_chars": 15172,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ef\\ef3dad20b3535ccc53165de750416f62f4dd70ab1727601b41ddf7bb491c1dc7.v001.txt",
+    "text": "St. :llwma:J more~ Pari:Jk \n17 TERRY AVENUE, BELGRAVE, 3160 \n(P.O. BOX 100, BELGRAVE, 3160) \nTelephone: 9754 2141 Fax: 9754 4118 \nP~so ww \n'-----\nDear Gerry, 12th June 1996. \nThis will be a rather lengthy and difficult letter on a matter of major \nimportance to our community, our church and me. \nThe topic is child sexual abuse by clergy. \nA fortnight ago a Melbourne priest phoned me with two allegations \nabout another Melbourne priest - one general and one specific. \nI mulled over this information for a few days and then decided \nI must act in accordance with the protocol that abliges a cleric \nto inform the competent ecclesial authority if he has knowledge \nor the possibility of a complaint of child sexual abuse by a cleric. \nI wrote a \"Private & Confidential\" letter to you. \nI decided not to send it immediately, to give it a cooling period. \nThat night I faxed my letter to the informant who modified it slightly, \nbut agreed to the substance of the complaint. \nEarly the next morning the informant rang with a changed version. \nThe general allegation had become so general it Mas not worth stating, \nand the specific allegation was a mistake - it was another priest, not \nthe formerly named person. \nThere are at least iive possibilities in the switch: \n- that an honest mistake was made; - that the cleric got \"cold feet\"; \n- that the cleric's sources got \"cold feet\" and didn't want them \nor their children involved; \n- that the mentioned priest was a victim of clergy gossip; or \n- that the mentioned priest was a target for malicious attack. \nMy continuing difficulty is that ~he priest mentioned is known to \nme as a child sexual abuser. This priest still is on Archdiocesan \nappointment, \nI wish now to move away from this specific instance to some general \nbackground knowledge. I presume you will be aware of most of the \nfollowing, but I believe it should be placed on record. \nUnfortunately, this area of child sexual abuse has been an aspect of \nmy priestly ministry for over twenty years. \nI start with my first appointment to~;·d~~=~ 1976. \nThe Parish Priest, at that time, was r. Bill~ \nI had known Bill previously in his role as chaplain to St. Ievin's \nCollege, Toorak. \nIn January of 1978 a parishioner came to me with a specific complaint \nabout Fr. Baker in relation to his teen-age son. \nA Magistrate and a Lawyer went to the Archbishop's residence with \nthe complaint. \nThe Archbishop invited the boy's parents to visit him at Raheen, \nThe boy's family were being visited by a senior Archdiocesan official \nwho assured the parents that Bill would be shifted when the new Church \nhad been completed. \nThe new Church was blessed on June 3rd 1978 and Bill was immediately \nshifted to Parish Priest of Eltham, taking effect on 17th June 1978. \n~ 4 Pf1l1- ~ t/~1e \nCTJH.221.06039.0037_R\nl. \nAs part of the process of invest~· ting the complaint the parents \nasked me to speak to their child /; \nIn an~effort to protect the chi! t was decided to tape the interview. \nThis was done with the~plicit permission of both the child and the \nparents. During this interview there were, at least, two specific \nallegations mentioned. Again, the first was more general but the \nsecond was specific and explicit. At that stage, I chose not to \ncontinue the interview because the matter was already of grave \nsubstance and I thought it unnecessary to delve further iil'tOSuch \npersona'l\" matters with a young boy. \nI skip a couple of years and come to 1981 when I was appointed as \nAssistant Priest for three years to the parish of Sunbury. \nThe Parish Priest, at the time, was Fr. Peter Searson. \nI regularly communicated with the Archbishop on matters of grave \nmisconduct that reflected upon the well-being of Fr. Searson~ \nThese ranged over a wide subject matter but did include the anxiety \nof the then Principal, parents and myself of Fr. jearson's practise \nof conducting individual sex education in the ~ii~acy of his own \nOffice/rooms. \nI did not have specific allegations agains \nserious reservations about the propriety of \nbut had \nl:-1 ........ --i.....-i,,.,,a;-;v;;-·i our • \nFr. Searson was shifted to Doveton in the January of 1984 after his \nrefusal to implement a directive of the Archbishop on a technicle, \nbut specific, issue - the request for a fair and reasonable Mass Roster. \nI leave my voluminous file on Fr. Searson to speak for itself and \nwill proceed no further in this correspondence with the many specifics \nthat clearly pointed to a disfunctional personality. \nIn my current a have become involved with \nvictims o~ evin \nOne eveniri~ a yo me for an appointment. \nThey left four hours later having outlined to me the specific \nallegations that were later proven against Kevin O'Donnell. \nThe young man involved had a suspicion that his former employer \ncould also have been a victim. \nAs it happens, I~new the identity of that person as he and his family \nwere close friends of mine in my second appointment at Scoresby in \n1979-80. The Belgrave paiishioner had no idea that I knew his former \nemployer. \nI then suggested that he contact his former employer the next day \nand be specific about his fears of possible allegations. \nHis worst fears were realised (in fact his former employer was not \nthe only victim of Kevin O'Donnell. All his sibliigs and all.of.his \nwife's siblings claimed to be victims - with the exception of the wife.) \nThese two men immediately began to contact young men in the Dandenong \nand Hastings area and within two days had a list of over 70 alleged \nvictims. It was at this stage that I contacted you to inform you of \nthe possible extent of the problem. \nAs you know, we then had a meeting of about a dozen of the victims \nat a meal in the Belgrave Presbytery. You were in attendance that night \nto be available to those who wished to speak with you. \nCTJH.221.06039.0038_R\nThrough my pastoral care of the Belgrave parishioner and his \nI have been exposed to the ' operations of a group \n\"Br ken Rites\". \nI \ner still sees me regularly. He is \nand there has been significant damage within the family relation~hips. \nAs you know, he is one of the 3 O'Donnell victims currently pursuing · \nlitigation against the Archbishop and the Archdiocese. \nAs it happens, his lawyer is the son of the Magistrate who visited \nthe Archbishop with the original complaint against Fr. Baker, and the \nlawyer grew up as a close friend of Fr. Baker's alle~ed victim. \n6ut a month ago a person associated with \"Broken Rites'' made an \nappointment to see me. In a three hour interview he named a list of \nMelbourne priests who \"Broken Rites\" suspect of child sexual abuse. \nThis list contained few surprises, and was about the size generally \nregarded in priestly circles as the extent of the problem. \nNeedless to say, this is not the forum for specific naming of suspected \nclergy. However, it is worth you noting that nBroken Rites\" are actively \ninvestigating these priests. \nThe person from \"Broken Rites\" had bot~ a \nas his two prime targets! ~ \nHe informed me, inter alia!! !: \n- that a complaint has been made against Fr. Baker from his days in \nJordan ville; lfP~-1'/l:-ft:> \nthat a complaint had been made against Fr. Baker from his days in \nEast Brighton; and l'/i»- 1'161 \n- that both compainants were unaware of the other's allegations. \nHe then went on to name a Police Officer with the Child Exploitation \nquad who has been given the file to invest:if:lt\"e Fr. Searson. \n\\ \nhen last night I had a meal wif1' the father involved in the Gladstone \nPark incident (his wife has since died). I maintain a personal friendshiJ \nwith him and his family and we rarely even allude to the events \nof 1978. \nHowever, he informed me that he was recently contacted by a Police \nOfficer over the 1978 allegations. He has no idea how the police \nhad knowledge, but believes it was probably through \"Operation Paradox\". \nHe was surprised that they knew his son's name and had his phone number. \nThe son, now living in Western Australia, agreed to speak with the \nPolice Officer. Obviously, I have no idea of what was discussed. \nWhat is important is the fact that both Fr. Searson & Fr. Baker are \ncurrently under police investigation over possible child sexual abuse. \nThis leads me to yet another dimension of this tra~ic scandal. \nI find it difficult to reconcile how the Church Authorities have, \nor at least should have, specific allegations against priests, \nand that these priests are still on active Archdiocesari appointment. \nCTJH.221.06039.0039_R\ne \nl \nt. \nI do have to question whether the competent ecclesial authorities \nhave the will to address the sad reality of clergy child sexual abuse. \nDo we just sit and wait until the Police get enough information to \nlay formal chargers ? \nDo we wait until \"Broken Rites\" amasses enough information to go public \nDo we wait for the Media to slowly, but surely, expose each clergy \nchild sexual offendar as they come to court ? \nDo we wait until shows like \"Four Corners\" make a case for cover-up \nagainst the Catholic Church ? \nEvery time an individual priest is exposed in public the credibility \nof the Church and its priests is lessened. \nI liken it to having each tooth extracted one at a time - without an \nanesthetic \nWhat worries me in the Fr. Baker situation is the legal and moral \nimplications of knowledge and responsibility. \nIf any external source can substantiate a specific complaint against \nFr. Baker after his removal to Eltham it opens frightening \npossi bili ti~ \nIt also wor~ies me that this issue seems to be largely driven by \nlawyers and issues surrounding litigation. \nWhereas these obviously have great implications there are also many \nother aspects of the scandal that are not being addressed. \n~was impressed by the Australian Foreign Minister recently when \n.. Yi\\ he announced an internal investigation into possible child sex offenders \nl1J within his department. By publicly being pro-active in the internal \n· forum he will both expose offenders and clear the good name of the \nvast majority who are \"tarred with this brushh. \n4jt Very simply, why can't we as an Archdiocese do the same ? \nEach year society conducts the \"ring-in\" named \"Operation Paradox\" \nwhere people can name possible offenders. This has obvious problems \nsuch as privacy issues and possible vindictive naming of innocent \npeople. But it appears to be the cost the community is prepared to \naccept for the greater good - the protection of our children against \nadult sexual offenders. \nI strongly request that the Archdiocese initiates an internal \ninvestigation through a Confidential Memo to each priest requesting \nspecific or possible information. \nAs with \"Operation Paradox\" a patten> may emerge and some names \nmight consistently surface. At the very least these priests can \nbe internally confronted and given the opportunity to admit to the \ntruth of the allegations, or otherwise. \nThere are problems involved in being pro-active, but I suspect they \nare not as great of sitting back and waiting for the next public \ndisclosure. \nI'm sure you could receive professional legal advice on how to go \nabout such an internal investigation to minimise damage to individuals. \nCTJH.221.06039.0040_R\n@ ~~ ~,__._:M-, 1 ~ ~t;t!:f~· \nAnd so, I repeat the request that the competent ecclesial authorities \nin the Archdiocese of Melbourne take the initiative and conduct \nan internal investigation of possible child sexual abuse by priests \nof this Archdiocese. \nThis action alone could begin to re-dress the appalling image we now \nhave in the general community, and it would assist in re-building the \nbonds of trust that had previously existed between a priest and his \npeople, as well as restoring some pride in being a Catholic priest today. \nAnd yet these benefits pale into insignificance to our responsibility \nto ensure the well-being and protection of innocent children from \nadult~s~x76ffenders. \nWhereas there is anger towards the abusers, it is not primar±ly \nvengeance that must drive the response. It is justice, responsibility \nand care. \nThe sad reality is that some of these child sex abusers are multiple \nand repeat offenders. We have seen this in the Ridesdale and O'Donnell \ncases.tWe also know that what actually went to court is \"the tip of \nthe ice-berg\". \nFr. Canice Connors, while addressing the priests of Melbourne on this \nissue, held out hope that priests with this behavioural problem could \nbe rehabilitated by proper therapy. \nHowever, if these men are not challenged there can be no hope of \nbehavioural change. This appears to be an area where \"a leopard does \nnot change its spots\" unless there is some intervention and therapy. \n···-\"~·-·····----......... \nIt is naive, and I believ~%~~l?_c:l_~si_Ql~o believe that priests \nin active duty who have this problem are not continuing to violate \nchildren. \nWe all know how difficult it is to re-dress the damage of the past. \nAt least, we can do something to minimise the possibli (using the \nlanguage of the protocol) or probable present and future violation \nof children in our care. \nIt appea~s·that patterns of behaviour emerge in the lives of these \ndisfunctional men that result in continuing offending. Perhaps the \nproblem is so deep that they are incapable of not re-offending. \nSomewhere, somehow there must be some intervention to stop the \nviolation that can be hidden by secrecy. \nSome argue that a person is innocent until proven guilty. \nThere is no doubt that that is a correct point of law. \nHowever one of the difficulties is that it is often impossible to \nget a conviction against a child sexual offendor. \nVery often the child is too young and too confused on what was happening. \nSometimes the victim feels guilt and believes they are part of the \nproblem. Sometimes it is not possible to get corroborating evidence -\nit is simply a child's word against an adult's. Sometimes victims of \nthe past don't want the emotional pain of re-visiting what happened \nyers ago. Sometimes they simply can't face their offender, And, often, \nit is the parents who wish to protect their child from further damage \ncaused by the legal process and public disclosure. \nAnd so everythin s in favour of the child sexual offender, \nand more often than not he is free to continue his amaging behaviour. \nCTJH.221.06039.0041_R\nAlthough the catalyst for this correspondence to you was the \ntelephone call from the priest with his allegations, I am pleased \nto have had the opportunity to express some of the difficulties \nassociated with being exposed to this particular problem since \nmy very first days as a priest. \nIt has been an issue that has negatively coloured my understanding \nof priesthood. \n6. \nI also have to add that it disappoints me that the competent ecclesial \nauthorities have not been seen to be addressing the real problem \nlet alone the real underlying issues! \nI would appreciate an opportunity to talk with you. \nObviously not all can or should be put on paper. \nHoping that we, as Church, can address the total problem \nwhich has caused so much damage to both our children and our Church. \nYours sincerely, \nPhil O'Donnell. \nCTJH.221.06039.0042_R",
+    "text_excerpt": "St. :llwma:J more~ Pari:Jk \n17 TERRY AVENUE, BELGRAVE, 3160 \n(P.O. BOX 100, BELGRAVE, 3160) \nTelephone: 9754 2141 Fax: 9754 4118 \nP~so ww \n'-----\nDear Gerry, 12th June 1996. \nThis will be a rather lengthy and difficult letter on a matter of major \nimportance to our community, our church and me. \nThe topic is child sexual abuse by clergy. \nA fortnight ago a Melbourne priest phoned me with two allegations \nabout another Melbourne priest - one general and one specific. \nI mulled over this information for a few days and then decided \nI must act in accordance with the protocol that abliges a cleric \nto inform the competent ecclesial authority if he has knowledge \nor the possibility of a complaint of child sexual abuse by a cleric. \nI wrote a \"Private & Confidential\" letter to you. \nI decided not to send it immediately, to give it a cooling period. \nThat night I faxed my letter to the informant who modified it slightly, \nbut agreed to the substance of the complaint. \nEarly the next morning the informant rang with a changed version. \nThe general allegation had become so general it Mas not worth stating, \nand the specific allegation was a mistake - it was another priest, not \nthe formerly named person. \nThere are at least iive possibilities in the switch: \n- that an honest mistake was made; - that the cleric got \"cold feet\"; \n- that the cleric's sources got \"cold feet\" and didn't want them \nor their children involved; \n- that the mentioned priest was a victim of clergy gossip; or \n- that the mentioned priest was a target for malicious attack. \nMy continuing difficulty is that ~he priest mentioned is known to \nme as a child sexual abuser. This priest still is on Archdiocesan \nappointment, \nI wish now to move away from this specific instance to some general \nbackground knowledge. I presume you will be aware of most of the \nfollowing, but I believe it should be placed on record. \nUnfortunately, this area of child sexual abuse has been an aspect of \nmy priestly ministry for over twenty years. \nI start with my first appointment to~;·d~~=~ 1976. \nThe Parish Priest, at that time, was r. Bill~ \nI had known Bill previously in his role as chaplain to St. Ievin's \nCollege, Toorak. \nIn January of 1978 a parishioner came to me with a specific complaint \nabout Fr. Baker in relation to his teen-age son. \nA Magistrate and a Lawyer went to the Archbishop's residence with \nthe complaint. \nThe Archbishop invited the boy's parents to visit him at Raheen, \nThe boy's family were being visited by a senior Archdiocesan official \nwho assured the parents that Bill would be shifted when the new Church \nhad been completed. \nThe new Church was blessed on June 3rd 1978 and Bill was immediately \nshifted to Parish Priest of Eltham, taking effect on 17th June 1978. \n~ 4 Pf1l1- ~ t/~1e \nCTJH.221.06039.0037_R\nl. \nAs part of the process of invest~· ting the complaint the parents \nasked me to speak to their child /; \nIn an~effort to protect the chi! t was decided to tape the interview. \nThis was done with the~plicit permission of both the child and the \nparents. During this interview there were, at least, two specific \nallegations mentioned. Again, the first was more general but the \nsecond was specific and explicit. At that stage, I chose not to \ncontinue the interview because the matter was already of grave \nsubstance and I thought it unnecessary to delve further iil'tOSuch \npersona'l\" matters with a young boy. \nI skip a couple of years and come to 1981 when I was appointed as \nAssistant Priest for three years to the parish of Sunbury. \nThe Parish Priest, at the time, was Fr. Peter Searson. \nI regularly communicated with the Archbishop on matters of grave \nmisconduct that reflected upon the well-being of Fr. Searson~ \nThese ranged over a wide subject matter but did include the anxiety \nof the then Principal, parents and myself of Fr. jearson's practise \nof conducting individual sex education in the ~ii~acy of his own \nOffice/rooms. \nI did not have specific allegations agains \nserious reservations about the propriety of \nbut had \nl:-1 ........ --i.....-i,,.,,a;-;v;;-·i our • \nFr. Searson was shifted to Doveton in the January of 1984 after his \nrefusal to implement a directive of the Archbishop on a technicle, \nbut specific, issue - the request for a fair and reasonable Mass Roster. \nI leave my voluminous file on Fr. Searson to speak for itself and \nwill proceed no further in this correspondence with the many specifics \nthat clearly pointed to a disfunctional personality. \nIn my current a have become involved with \nvictims o~ evin \nOne eveniri~ a yo me for an appointment. \nThey left four hours later having outlined to me the specific \nallegations that were later proven against Kevin O'Donnell. \nThe young man involved had a suspicion that his former employer \ncould also have been a victim. \nAs it happens, I~new the identity of that person as he and his family \nwere close friends of mine in my second appointment at Scoresby in \n1979-80. The Belgrave paiishioner had no idea that I knew his former \nemployer. \nI then suggested that he contact his former employer the next day \nand be specific about his fears of possible allegations. \nHis worst fears were realised (in fact his former employer was not \nthe only victim of Kevin O'Donnell. All his sibliigs and all.of.his \nwife's siblings claimed to be victims - with the exception of the wife.) \nThese two men immediately began to contact young men in the Dandenong \nand Hastings area and within two days had a list of over 70 alleged \nvictims. It was at this stage that I contacted you to inform you of \nthe possible extent of the problem. \nAs you know, we then had a meeting of about a dozen of the victims \nat a meal in the Belgrave Presbytery. You were in attendance that night \nto be available to those who wished to speak with you. \nCTJH.221.06039.0038_R\nThrough my pastoral care of the Belgrave parishioner and his \nI have been exposed to the ' operations of a group \n\"Br ken Rites\". \nI \ner still sees me regularly. He is \nand there has been significant damage within the family relation~hips. \nAs you know, he is one of the 3 O'Donnell victims currently pursuing · \nlitigation against the Archbishop and the Archdiocese. \nAs it happens, his lawyer is the son of the Magistrate who visited \nthe Archbishop with the original complaint against Fr. Baker, and the \nlawyer grew up as a close friend of Fr. Baker's alle~ed victim. \n6ut a month ago a person associated with \"Broken Rites'' made an \nappointment to see me. In a three hour interview he named a list of \nMelbourne priests who \"Broken Rites\" suspect of child sexual abuse. \nThis list contained few surprises, and was about the size generally \nregarded in priestly circles as the extent of the problem. \nNeedless to say, this is not the forum for specific naming of suspected \nclergy. However, it is worth you noting that nBroken Rites\" are actively \ninvestigating these priests. \nThe person from \"Broken Rites\" had bot~ a \nas his two prime targets! ~ \nHe informed me, inter alia!! !: \n- that a complaint has been made against Fr. Baker from his days in \nJordan ville; lfP~-1'/l:-ft:> \nthat a complaint had been made against Fr. Baker from his days in \nEast Brighton; and l'/i»- 1'161 \n- that both compainants were unaware of the other's allegations. \nHe then went on to name a Police Officer with the Child Exploitation \nquad who has been given the file to invest:if:lt\"e Fr. Searson. \n\\ \nhen last night I had a meal wif1' the father involved in the Gladstone \nPark incident (his wife has since died). I maintain a personal friendshiJ \nwith him and his family and we rarely even allude to the events \nof 1978. \nHowever, he informed me that he was recently contacted by a Police \nOfficer over the 1978 allegations. He has no idea how the police \nhad knowledge, but believes it was probably through \"Operation Paradox\". \nHe was surprised that they knew his son's name and had his phone number. \nThe son, now living in Western Australia, agreed to speak with the \nPolice Officer. Obviously, I have no idea of what was discussed. \nWhat is important is the fact that both Fr. Searson & Fr. Baker are \ncurrently under police investigation over possible child sexual abuse. \nThis leads me to yet another dimension of this tra~ic scandal. \nI find it difficult to reconcile how the Church Authorities have, \nor at least should have, specific allegations against priests, \nand that these priests are still on active Archdiocesari appointment. \nCTJH.221.06039.0039_R\ne \nl \nt. \nI do have to question whether the competent ecclesial authorities \nhave the will to address the sad reality of clergy child sexual abuse. \nDo we just sit and wait until the Police get enough information to \nlay formal chargers ? \nDo we wait until \"Broken Rites\" amasses enough information to go public \nDo we wait for the Media to slowly, but surely, expose each clergy \nchild sexual offendar as they come to court ? \nDo we wait until shows like \"Four Corners\" make a case for cover-up \nagainst the Catholic Church ? \nEvery time an individual priest is exposed in public the credibility \nof the Church and its priests is lessened. \nI liken it to having each tooth extracted one at a time - without an \nanesthetic \nWhat worries me in the Fr. Baker situation is the legal and moral \nimplications of knowledge and responsibility. \nIf any external source can substantiate a specific complaint against \nFr. Baker after his removal to Eltham it opens frightening \npossi bili ti~ \nIt also wor~ies me that this issue seems to be largely driven by \nlawyers and issues surrounding litigation. \nWhereas these obviously have great implications there are also many \nother aspects of the scandal that are not being addressed. \n~was impressed by the Australian Foreign Minister recently when \n.. Yi\\ he announced an internal investigation into possible child sex offenders \nl1J within his department. By publicly being pro-active in the internal \n· forum he will both expose offenders and clear the good name of the \nvast majority who are \"tarred with this brushh. \n4jt Very simply, why can't we as an Archdiocese do the same ? \nEach year society conducts the \"ring-in\" named \"Operation Paradox\" \nwhere people can name possible offenders. This has obvious problems \nsuch as privacy issues and possible vindictive naming of innocent \npeople. But it appears to be the cost the community is prepared to \naccept for the greater good - the protection of our children against \nadult sexual offenders. \nI strongly request that the Archdiocese initiates an internal \ninvestigation through a Confidential Memo to each priest requesting \nspecific or possible information. \nAs with \"Operation Paradox\" a patten> may emerge and some names \nmight consistently surface. At the very least these priests can \nbe internally confronted and given the opportunity to admit to the \ntruth of the allegations, or otherwise. \nThere are problems involved in being pro-active, but I suspect they \nare not as great of sitting back and waiting for the next public \ndisclosure. \nI'm sure you could receive professional legal advice on how to go \nabout such an internal investigation to minimise damage to individuals. \nCTJH.221.06039.0040_R\n@ ~~ ~,__._:M-, 1 ~ ~t;t!:f~· \nAnd so, I repeat the request that the competent ecclesial authorities \nin the Archdiocese of Melbourne take the initiative and conduct \nan internal investigation of possible child sexual abuse by priests \nof this Archdiocese. \nThis action alone could begin to re-dress the appalling image we now \nhave in the general community, and it would assist in re-building the \nbonds of trust that had previously existed between a priest and his \npeople, as well as restoring some pride in being a Catholic priest today. \nAnd yet these benefits pale into insignificance to our responsibility \nto ensure the well-being and protection of innocent children from \nadult~s~x76ffenders. \nWhereas there is anger towards the abusers, it is not primar±ly \nvengeance that must drive the response. It is justice, responsibility \nand care. \nThe sad reality is that some of these child sex abusers are multiple \nand repeat offenders. We have seen this in the Ridesdale and O'Donnell \ncases.tWe also know that what actually went to court is \"the tip of \nthe ice-berg\". \nFr. Canice Connors, while addressing the priests of Melbourne on this \nissue, held out hope that priests with this behavioural problem could \nbe rehabilitated by proper therapy. \nHowever, if these men are not challenged there can be no hope of \nbehavioural change. This appears to be an area where \"a leopard does \nnot change its spots\" unless there is some intervention and therapy. \n···-\"~·-·····----......... \nIt is naive, and I believ~%~~l?_c:l_~si_Ql~o believe that priests \nin active duty who have this problem are not continuing to violate \nchildren. \nWe all know how difficult it is to re-dress the damage of the past. \nAt least, we can do something to minimise the possibli (using the \nlanguage of the protocol) or probable present and future violation \nof children in our care. \nIt appea~s·that patterns of behaviour emerge in the lives of these \ndisfunctional men that result in continuing offending. Perhaps the \nproblem is so deep that they are incapable of not re-offending. \nSomewhere, somehow there must be some intervention to stop the \nviolation that can be hidden by secrecy. \nSome argue that a person is innocent until proven guilty. \nThere is no doubt that that is a correct point of law. \nHowever one of the difficulties is that it is often impossible to \nget a conviction against a child sexual offendor. \nVery often the child is too young and too confused on what was happening. \nSometimes the victim feels guilt and believes they are part of the \nproblem. Sometimes it is not possible to get corroborating evidence -\nit is simply a child's word against an adult's. Sometimes victims of \nthe past don't want the emotional pain of re-visiting what happened \nyers ago. Sometimes they simply can't face their offender, And, often, \nit is the parents who wish to protect their child from further damage \ncaused by the legal process and public disclosure. \nAnd so everythin s in favour of the child sexual offender, \nand more often than not he is free to continue his amaging behaviour. \nCTJH.221.06039.0041_R\nAlthough the catalyst for this correspondence to you was the \ntelephone call from the priest with his allegations, I am pleased \nto have had the opportunity to express some of the difficulties \nassociated with being exposed to this particular problem since \nmy very first days as a priest. \nIt has been an issue that has negatively coloured my understanding \nof priesthood. \n6. \nI also have to add that it disappoints me that the competent ecclesial \nauthorities have not been seen to be addressing the real problem \nlet alone the real underlying issues! \nI would appreciate an opportunity to talk with you. \nObviously not all can or should be put on paper. \nHoping that we, as Church, can address the total problem \nwhich has caused so much damage to both our children and our Church. \nYours sincerely, \nPhil O'Donnell. \nCTJH.221.06039.0042_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0037_R",
+        "CTJH.221.06039.0038_R",
+        "CTJH.221.06039.0039_R",
+        "CTJH.221.06039.0040_R",
+        "CTJH.221.06039.0041_R",
+        "CTJH.221.06039.0042_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0037_R",
+        "CTJH.221.06039.0038_R",
+        "CTJH.221.06039.0039_R",
+        "CTJH.221.06039.0040_R",
+        "CTJH.221.06039.0041_R",
+        "CTJH.221.06039.0042_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "record. Unfortunately",
+        "reflected",
+        "refusal"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "St. :llwma:J more~ Pari:Jk 17 TERRY AVENUE, BELGRAVE, 3160"
+    ]
+  },
+  "analysis_fingerprint": "2f442267d45c353cd1283fd2509544b6b0d301da71d862412724acde8d0313b3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ef\\ef3dad20b3535ccc53165de750416f62f4dd70ab1727601b41ddf7bb491c1dc7.v001.json"
+}

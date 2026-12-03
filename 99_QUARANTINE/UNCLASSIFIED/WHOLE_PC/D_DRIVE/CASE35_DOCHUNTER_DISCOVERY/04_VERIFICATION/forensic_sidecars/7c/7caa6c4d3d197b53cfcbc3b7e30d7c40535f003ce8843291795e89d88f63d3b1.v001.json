@@ -1,0 +1,260 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154539.74207,
+  "sha256": "7caa6c4d3d197b53cfcbc3b7e30d7c40535f003ce8843291795e89d88f63d3b1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0144.pdf",
+    "name": "CTJH.221.06060.0144.pdf",
+    "size": 240263,
+    "mtime": 1795423622.3395534,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0144.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0144.pdf",
+      "retrieved_at": "2026-12-01T19:48:59Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0144.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0144",
+      "CTJH.221.06060.0145",
+      "CTJH.221.06060.0146",
+      "CTJH.221.06060.0147",
+      "CTJH.221.06060.0148",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0144.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0144.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 240263,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "QÐ›`›Ú³mŒ×Sæy³FW",
+      {
+        "hex": "a3834d3256dacb48821550c29a00a0d5",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004421+10'00'",
+      "/ModDate": "D:20151119091947+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0144",
+      "/csft_bates_NumEnd": "0148",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T14:44:21",
+      "xmp_modify_date": "2015-11-18T22:19:47",
+      "xmp_metadata_date": "2015-11-18T22:19:47",
+      "xmpmm_document_id": "uuid:b754eb60-1bec-4443-ab28-06bfabf517bc",
+      "xmpmm_instance_id": "uuid:b6c7746f-db9b-4ac1-a413-3c0aad82202b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2107,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2005,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1874,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1748,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1008,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2117debde7bc2a1b68d3db59f08c0106276f8d305ab4ede54520744e7e0ea86f",
+    "text_chars": 8746,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7c\\7caa6c4d3d197b53cfcbc3b7e30d7c40535f003ce8843291795e89d88f63d3b1.v001.txt",
+    "text": "EDA.0020.0003.0041\nCTJH.221.06060.0144\nPRESENT: \nAPOLOGIES: \nMINUTES OF THE MEETING OF THE \nARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE ARCHBISHOP'S BOARDROOM \nON WEDNESDAY, 15TH JUNE, 1994 AT 2 P.M. \nMost Rev. T .F. Little, D.D. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. \nMost Rev. H. Deakin, D.D. \nRev. Mons. G.A. Cudmore, V.G., P.P. \nRev. Monsignor J. Murray, E.V., P.P. \nRev. J. Mullally, P. P . \nRev. J. McMahon, P.P. \nRev. B. Cosgriff \nRev. P. Rogers \nRev. P. Dalton, P. P. \n1. Minutes of the meeting held 18th May were read and confirmed. \n2. HADFIELD \nBishop O'Connell reported on rece1vmg a deputation of four persons \nfrom the parish of Hadfield, concerning the future. Fr. Brian \nCosgriff reported on plans for a resolution process. After discussion \nthe board decided that the appointment of a Parish Priest would be \ndesirable. It was moved Bishop O'Connell and seconded Fr. Mullally \nthat Fr. E. Bonello be appointed Parish Priest of Hadfield. The \nmotion was carried. The date of the appointment would be advised \nafter discussions between the Archbishop and Fr. Bonello. \n3. HEIDELBERG \nAfter lengthy discussion, the board recommended that Fr. J. B. Whelan \nshould not continue as Parish Priest of Heidelberg. The board \nstrongly recommended that Fr. Whelan should undergo psychological \nexamination and an opportunity for renewal and healing during the time \nof his leave. On receipt of a favourable report the board would \nrecommend another appointment. Bishop Deakin is to consult with Fr. \nWhelan. It was moved Monsignor Cudmore, seconded Fr. Cosgriff that \nFr. J. Petrulis be given a temporary appointment as Assistant Priest, \nHeidelberg, from the 1st August, 1994. \n4. LILYDALE \nThe Vicar General reported that Fr. Whitehouse continues to receive \nmedical treatment and is still in residence at Lilydale presbytery. He \nproposes to have a period of leave and rehabilitation following medical \nclearance. Fr. M. Moody had been appointed for the time being to \nsupply in the parish of Lilydale. A period of 2 months had been \ndetermined. \nEDA.0020.0003.0042\nCTJH.221.06060.0145\n- 2 -\n5. BURWOOD \nThe Vicar General reported that Fr. Durkin was still recmvmg medical \nattention and a visiting priest, Fr. H. Hernandez, OSB was available to \nlive at Burwood presbytery and supply for a 3-week period. \n6. FR. B. ROBINSON \nFr. B. Cosgriff reported that Fr. Robinson had been visited by an \nAdelaide priest, Fr. B. Harnett, who had studied with Fr. Robinson in \nBoston and brought details of a Masters degree received by Fr. \nRobinson. Fr. Cosgriff also reported that Fr. P. Wood, MSC had \nbeen made aware of the concern of the P.A.B. about Fr. Robinson \nbeing involved in counselling. Fr. Cosgriff also reported that Fr. \nRobinson continued to undergo group therapy and was attending \nmeetings of Sexaholics Anonymous. The Vicar General reported Fr. \nRobinson had attended for the first of his monthly consultations with \nhim. \n7. FR. J.L. O'NEILL \nThe Vicar General reported that Fr. O'Neill was approaching the \ncelebration of his Golden Jubilee and had made enquiries about \nprocedures and places for retirement. \n8. FR. J. BARRY, CM. \nThe Vicar General reported that Fr. Barry had been informed of his \nacceptance for service within the Archdiocese of Melbourne for 3 years \nfrom 1st January, 1994. He is to consult with the Vicar General in \nMelbourne on the 19th July, 1994. \n9. FR. A. CALLINAN \nFr. B. Cosgriff reported that Fr. Callinan's condition was \nunchanged. A letter of appointment is to be provided for signature \nby the Archbishop. If Fr. Callinan indicates he does not wish to take \nup the appointment, he is to be referred for medical treatment. \nThe Vicar General was reminded to arrange payment to the Columban \nFathers for accommodation provided to Fr. Callinan. \n10. FR. B. SAN \nFr. B. Cosgriff reported that Fr. San was happy to remain in his \npresent position and had requested that he be given sabbatical leave \n:t.- for a period of 3 months in 1995. The board recommended that Fr. \nSan remain in his present appointment. \nEDA.0020.0003.0043\nCTJH.221.06060.0146\n- 3 -\n11. FR. M. AHERN \nBishop O'Connell reported on Fr. Ahern's medical condition. The \nVicar General reported that he had received a phone call from Fr. J. \nHynan, Parish Priest, Kyneton, who was concerned about Fr. Ahern's \nstate of health and indicated he was not coping. \n12. FR. D. GANNON \nThe Vicar General read a letter written from Fr. Gannon, in which he \nindicated that he had continuing health problems. He is in contact \nwith some friends and older clergy. He is content to accept the \npresent situation and provided a phone number for contact. \n13. FR. G. CARTER \nThe Vicar General reported that Fr. Graham Carter (Toowoomba \nDiocese) had commenced saying the 10.30 Mass at the Mercy Hospital on \nSunday, 12th June. The Mercy Sisters are endeavouring to provide \naccommodation. \n14. FR. K. O'DONNELL \nThe Vicar General reported that the anticipated court appearance for \nFr. O'Donnell at Frankston Court had been adjourned to a date to be \nfixed. \n15. FR. E. T. ESCRIBANO \nThe Vicar General reported that Fr. Escribano had offered himself for \nsupply work in the Archdiocese from the 17th July until the end of \nAugust. The matter was referred to the Vicar General for action. \n16. FR. J. SCANNELL \nThe Vicar General reported that Fr. Scannell had visited him for \nconsultation on the 27th May and had reported the position as Chaplain \nto the mentally ill was likely to be terminated. Similar information had \nbeen conveyed by the Director of Catholic Social Services, Fr. K. \nMogg, to both the Archbishop and the Vicar General. \n17. FR. J. AHERN \nThe Vicar General reported that Fr. Ahern had failed to present \nhimself for a meeting with the Vicar General and the Director of \nMinistry to Priests on the 2nd June, 1994. Fr. Cosgriff has made \nattempts to make another appointment but to date has not been \nsuccessful. \nEDA.0020.0003.0044\nCTJH.221.06060.0147\n- 4 -\n18. FR. M. MIFSUD \nThe Archbishop read a letter from Fr. Mifsud to the meeting which \nsought permission for him to remain in his present situation at \nMillgrove. The PAB recommended that the previous advice that he \nshould apply to join the Pallottine Fathers remains. \n19. FR. NGUYEN CONG TRU \nThe Archbishop reported that Fr. Nguyen , aged 38, had been \naccepted to work in the Archdiocese of Melbourne and had made \npreliminary arrangements for him to attend the Archdiocesan seminary \nfor English studies and inculturation. \n20. FR. L. RAJ, SJ \nThe Archbishop advised that Fr. Raj completes his appointment at the \nRoyal Children's Hospital on the 31st July, 1994 and is to return to \nSingapore. \n21. PROFESSIONAL STANDARDS \nThe Vicar General reported that legal advice had been received on the \ndraft of Professional Standards and finalisation of the protocol would be \ncompleted within several weeks. \n22. CLERGY GATHERING - 28/30 JUNE, 1994 \nFr. Cosgriff reported that 165 priests to date had indicated their \nattendance at this gathering. \n23. PASTORAL LEADERSHIP BOARD/PERSONNEL ADVISORY BOARD \nBishop O'Connell clarified that Fr. Cosgriff had accepted the position of \nbeing the representative on the PAB to liaise with the Pastoral \nLeadership Board. \n24. CATHEDRAL/HOSPITAL CHAPLAINCY \nThe Vicar General read a memorandum from the Dean. The PAB \npointed out the difficulty of providing hospital chaplaincy in the light \nof shortage of priests and recommended that advice be sought from Fr. \nG. Munoz, SSS (formerly chaplain, Peter MacCallum) concerning \nchaplaincy requirements. The board suggested that hospital \nchaplaincy should be advertised in the Vicar General's Letter. \n003/JM/PAB/4 \nEDA.0020.0003.0045\nCTJH.221.06060.0148\n- 5 -\n25. FR. T. HIRD \nBishop 0' Connell reported Fr. Hird had left the parish of Sun bury, \nand although there had been reports that he had received an offer to \nserve in the Sydney Archdiocese, the Archbishop reported that earlier \nadvice had indicated Fr. Hird was interested in returning to the \nArchdiocese of Melbourne. The Vicar General is to check out his \nfinancial situation. \n26. FR. J. COWBURN, SJ \nBishop O'Connell reported that Fr. Cow burn would not be available to \nsupply in the parish of Bundoora from the end of 1994. \n27. ASSISTANT PRIEST APPOINTMENTS SUB-COMMITTEE \nThe Board nominated the Vicar General, Fr. B. Cosgriff and Fr. J. \nMcMahon to constitute this sub-committee. \n28. NORTH RESERVOIR \nAs a result of the appointment of Fr. E. Bonello to Hadfield, the board \nrecommended that Fr. K. Eaton (Reservoir) be asked to assist in the \nparish of North Reservoir. \nThe meeting concluded at 5.15 p.m. \nNext Meeting: 27th July, 1994. \n003/JM/PAB/5 ",
+    "text_excerpt": "EDA.0020.0003.0041\nCTJH.221.06060.0144\nPRESENT: \nAPOLOGIES: \nMINUTES OF THE MEETING OF THE \nARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE ARCHBISHOP'S BOARDROOM \nON WEDNESDAY, 15TH JUNE, 1994 AT 2 P.M. \nMost Rev. T .F. Little, D.D. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. \nMost Rev. H. Deakin, D.D. \nRev. Mons. G.A. Cudmore, V.G., P.P. \nRev. Monsignor J. Murray, E.V., P.P. \nRev. J. Mullally, P. P . \nRev. J. McMahon, P.P. \nRev. B. Cosgriff \nRev. P. Rogers \nRev. P. Dalton, P. P. \n1. Minutes of the meeting held 18th May were read and confirmed. \n2. HADFIELD \nBishop O'Connell reported on rece1vmg a deputation of four persons \nfrom the parish of Hadfield, concerning the future. Fr. Brian \nCosgriff reported on plans for a resolution process. After discussion \nthe board decided that the appointment of a Parish Priest would be \ndesirable. It was moved Bishop O'Connell and seconded Fr. Mullally \nthat Fr. E. Bonello be appointed Parish Priest of Hadfield. The \nmotion was carried. The date of the appointment would be advised \nafter discussions between the Archbishop and Fr. Bonello. \n3. HEIDELBERG \nAfter lengthy discussion, the board recommended that Fr. J. B. Whelan \nshould not continue as Parish Priest of Heidelberg. The board \nstrongly recommended that Fr. Whelan should undergo psychological \nexamination and an opportunity for renewal and healing during the time \nof his leave. On receipt of a favourable report the board would \nrecommend another appointment. Bishop Deakin is to consult with Fr. \nWhelan. It was moved Monsignor Cudmore, seconded Fr. Cosgriff that \nFr. J. Petrulis be given a temporary appointment as Assistant Priest, \nHeidelberg, from the 1st August, 1994. \n4. LILYDALE \nThe Vicar General reported that Fr. Whitehouse continues to receive \nmedical treatment and is still in residence at Lilydale presbytery. He \nproposes to have a period of leave and rehabilitation following medical \nclearance. Fr. M. Moody had been appointed for the time being to \nsupply in the parish of Lilydale. A period of 2 months had been \ndetermined. \nEDA.0020.0003.0042\nCTJH.221.06060.0145\n- 2 -\n5. BURWOOD \nThe Vicar General reported that Fr. Durkin was still recmvmg medical \nattention and a visiting priest, Fr. H. Hernandez, OSB was available to \nlive at Burwood presbytery and supply for a 3-week period. \n6. FR. B. ROBINSON \nFr. B. Cosgriff reported that Fr. Robinson had been visited by an \nAdelaide priest, Fr. B. Harnett, who had studied with Fr. Robinson in \nBoston and brought details of a Masters degree received by Fr. \nRobinson. Fr. Cosgriff also reported that Fr. P. Wood, MSC had \nbeen made aware of the concern of the P.A.B. about Fr. Robinson \nbeing involved in counselling. Fr. Cosgriff also reported that Fr. \nRobinson continued to undergo group therapy and was attending \nmeetings of Sexaholics Anonymous. The Vicar General reported Fr. \nRobinson had attended for the first of his monthly consultations with \nhim. \n7. FR. J.L. O'NEILL \nThe Vicar General reported that Fr. O'Neill was approaching the \ncelebration of his Golden Jubilee and had made enquiries about \nprocedures and places for retirement. \n8. FR. J. BARRY, CM. \nThe Vicar General reported that Fr. Barry had been informed of his \nacceptance for service within the Archdiocese of Melbourne for 3 years \nfrom 1st January, 1994. He is to consult with the Vicar General in \nMelbourne on the 19th July, 1994. \n9. FR. A. CALLINAN \nFr. B. Cosgriff reported that Fr. Callinan's condition was \nunchanged. A letter of appointment is to be provided for signature \nby the Archbishop. If Fr. Callinan indicates he does not wish to take \nup the appointment, he is to be referred for medical treatment. \nThe Vicar General was reminded to arrange payment to the Columban \nFathers for accommodation provided to Fr. Callinan. \n10. FR. B. SAN \nFr. B. Cosgriff reported that Fr. San was happy to remain in his \npresent position and had requested that he be given sabbatical leave \n:t.- for a period of 3 months in 1995. The board recommended that Fr. \nSan remain in his present appointment. \nEDA.0020.0003.0043\nCTJH.221.06060.0146\n- 3 -\n11. FR. M. AHERN \nBishop O'Connell reported on Fr. Ahern's medical condition. The \nVicar General reported that he had received a phone call from Fr. J. \nHynan, Parish Priest, Kyneton, who was concerned about Fr. Ahern's \nstate of health and indicated he was not coping. \n12. FR. D. GANNON \nThe Vicar General read a letter written from Fr. Gannon, in which he \nindicated that he had continuing health problems. He is in contact \nwith some friends and older clergy. He is content to accept the \npresent situation and provided a phone number for contact. \n13. FR. G. CARTER \nThe Vicar General reported that Fr. Graham Carter (Toowoomba \nDiocese) had commenced saying the 10.30 Mass at the Mercy Hospital on \nSunday, 12th June. The Mercy Sisters are endeavouring to provide \naccommodation. \n14. FR. K. O'DONNELL \nThe Vicar General reported that the anticipated court appearance for \nFr. O'Donnell at Frankston Court had been adjourned to a date to be \nfixed. \n15. FR. E. T. ESCRIBANO \nThe Vicar General reported that Fr. Escribano had offered himself for \nsupply work in the Archdiocese from the 17th July until the end of \nAugust. The matter was referred to the Vicar General for action. \n16. FR. J. SCANNELL \nThe Vicar General reported that Fr. Scannell had visited him for \nconsultation on the 27th May and had reported the position as Chaplain \nto the mentally ill was likely to be terminated. Similar information had \nbeen conveyed by the Director of Catholic Social Services, Fr. K. \nMogg, to both the Archbishop and the Vicar General. \n17. FR. J. AHERN \nThe Vicar General reported that Fr. Ahern had failed to present \nhimself for a meeting with the Vicar General and the Director of \nMinistry to Priests on the 2nd June, 1994. Fr. Cosgriff has made \nattempts to make another appointment but to date has not been \nsuccessful. \nEDA.0020.0003.0044\nCTJH.221.06060.0147\n- 4 -\n18. FR. M. MIFSUD \nThe Archbishop read a letter from Fr. Mifsud to the meeting which \nsought permission for him to remain in his present situation at \nMillgrove. The PAB recommended that the previous advice that he \nshould apply to join the Pallottine Fathers remains. \n19. FR. NGUYEN CONG TRU \nThe Archbishop reported that Fr. Nguyen , aged 38, had been \naccepted to work in the Archdiocese of Melbourne and had made \npreliminary arrangements for him to attend the Archdiocesan seminary \nfor English studies and inculturation. \n20. FR. L. RAJ, SJ \nThe Archbishop advised that Fr. Raj completes his appointment at the \nRoyal Children's Hospital on the 31st July, 1994 and is to return to \nSingapore. \n21. PROFESSIONAL STANDARDS \nThe Vicar General reported that legal advice had been received on the \ndraft of Professional Standards and finalisation of the protocol would be \ncompleted within several weeks. \n22. CLERGY GATHERING - 28/30 JUNE, 1994 \nFr. Cosgriff reported that 165 priests to date had indicated their \nattendance at this gathering. \n23. PASTORAL LEADERSHIP BOARD/PERSONNEL ADVISORY BOARD \nBishop O'Connell clarified that Fr. Cosgriff had accepted the position of \nbeing the representative on the PAB to liaise with the Pastoral \nLeadership Board. \n24. CATHEDRAL/HOSPITAL CHAPLAINCY \nThe Vicar General read a memorandum from the Dean. The PAB \npointed out the difficulty of providing hospital chaplaincy in the light \nof shortage of priests and recommended that advice be sought from Fr. \nG. Munoz, SSS (formerly chaplain, Peter MacCallum) concerning \nchaplaincy requirements. The board suggested that hospital \nchaplaincy should be advertised in the Vicar General's Letter. \n003/JM/PAB/4 \nEDA.0020.0003.0045\nCTJH.221.06060.0148\n- 5 -\n25. FR. T. HIRD \nBishop 0' Connell reported Fr. Hird had left the parish of Sun bury, \nand although there had been reports that he had received an offer to \nserve in the Sydney Archdiocese, the Archbishop reported that earlier \nadvice had indicated Fr. Hird was interested in returning to the \nArchdiocese of Melbourne. The Vicar General is to check out his \nfinancial situation. \n26. FR. J. COWBURN, SJ \nBishop O'Connell reported that Fr. Cow burn would not be available to \nsupply in the parish of Bundoora from the end of 1994. \n27. ASSISTANT PRIEST APPOINTMENTS SUB-COMMITTEE \nThe Board nominated the Vicar General, Fr. B. Cosgriff and Fr. J. \nMcMahon to constitute this sub-committee. \n28. NORTH RESERVOIR \nAs a result of the appointment of Fr. E. Bonello to Hadfield, the board \nrecommended that Fr. K. Eaton (Reservoir) be asked to assist in the \nparish of North Reservoir. \nThe meeting concluded at 5.15 p.m. \nNext Meeting: 27th July, 1994. \n003/JM/PAB/5 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06060.0144",
+        "CTJH.221.06060.0145",
+        "CTJH.221.06060.0146",
+        "CTJH.221.06060.0147",
+        "CTJH.221.06060.0148"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06060.0144",
+        "CTJH.221.06060.0145",
+        "CTJH.221.06060.0146",
+        "CTJH.221.06060.0147",
+        "CTJH.221.06060.0148"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<51D0896089DAB36D96D753E679B34657><A3834D3256DACB48821550C29A00A0D5>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "EDA.0020.0003.0041 CTJH.221.06060.0144"
+    ]
+  },
+  "analysis_fingerprint": "9b20e97fef0910e3af05cedf494c88ed1d97a88d7f1560c33707a9ff9ce0121e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7c\\7caa6c4d3d197b53cfcbc3b7e30d7c40535f003ce8843291795e89d88f63d3b1.v001.json"
+}

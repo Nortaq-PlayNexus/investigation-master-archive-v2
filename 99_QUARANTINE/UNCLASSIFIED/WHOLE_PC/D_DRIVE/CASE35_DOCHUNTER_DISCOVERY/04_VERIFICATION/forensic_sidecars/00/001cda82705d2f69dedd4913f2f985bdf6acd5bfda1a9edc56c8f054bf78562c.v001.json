@@ -1,0 +1,159 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158313.214503,
+  "sha256": "001cda82705d2f69dedd4913f2f985bdf6acd5bfda1a9edc56c8f054bf78562c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0005_R.pdf",
+    "name": "CTJH.222.01020.0005_R.pdf",
+    "size": 404984,
+    "mtime": 1795424459.8546233,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0005_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0005_R.pdf",
+      "retrieved_at": "2026-12-01T20:51:53Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0005_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01020.0005_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0005_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0005_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 404984,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "f83c7f81f0742b478e18a64bba260fc4",
+        "truncated": false
+      },
+      "Ú:2\\mŸØB‹J\u0002j â¤C"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184356+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184356+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:56",
+      "xmp_modify_date": "2015-11-11T07:43:56",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:56",
+      "xmpmm_document_id": "uuid:9b5cfca9-cb4a-42c4-9b20-6f0132daba68",
+      "xmpmm_instance_id": "uuid:6409ed75-d797-42ba-aa95-5ddccc90b9cf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1144,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.0,
+            "top": 858.0,
+            "width": 626.0,
+            "height": 871.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.0,
+            "top": 858.0,
+            "width": 626.0,
+            "height": 871.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "cdcf21de801bc15e7e8d1a7f2bd9ae02df2fdcb9d4a18019b2c157f6ebda6e42",
+    "text_chars": 1144,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\00\\001cda82705d2f69dedd4913f2f985bdf6acd5bfda1a9edc56c8f054bf78562c.v001.txt",
+    "text": "/Jt l /\" \nSt. Patrick's Cathedral. \nMelbourne, Vic .. 3002 \n/ \n18th August, 1986. \nMr. Graeme Sleeman, \nREDACTED \nGLEN WAVERLEY, Vic. \nThank you for your letter of 30th July, \n1986, which was awaiting me on my return from overseas. \nIt is obvious from your letter \nare aware of the \"desk lag\" which follows \nfrom duties. On this occasion, there is no \nThe mounds of paper are higher than ever. \nthat you \ntime away \nexception. \nMay I therefore suggest that as a first \nstep in the matter which you have wished to raise, \nI would be grateful if you arrange for a meeting with \nmy Director of the Catholic Education Office, Father \nT.M. Doyle, to discuss the matters which are of concern \nto you at this particular time. \nI am taking the liberty of forwarding to \nFr. Doyle a copy of your letter so that he will expect \nto hear from you in the near future. \nMay the Lord bless you as you give yourself \nfor the purposes of excellence in Catholic education. \nWith cordial greetings and every best wish, \nI remain, \nYours sincerely in Christ, \nv t . \nARCHBISHOP OF MELBOURNE \n,,. -:-:-- .....-~ ~-- ·7 \n~0J: ::V lJ Fr. Doyle. \nCTJH.222.01020.0005_R",
+    "text_excerpt": "/Jt l /\" \nSt. Patrick's Cathedral. \nMelbourne, Vic .. 3002 \n/ \n18th August, 1986. \nMr. Graeme Sleeman, \nREDACTED \nGLEN WAVERLEY, Vic. \nThank you for your letter of 30th July, \n1986, which was awaiting me on my return from overseas. \nIt is obvious from your letter \nare aware of the \"desk lag\" which follows \nfrom duties. On this occasion, there is no \nThe mounds of paper are higher than ever. \nthat you \ntime away \nexception. \nMay I therefore suggest that as a first \nstep in the matter which you have wished to raise, \nI would be grateful if you arrange for a meeting with \nmy Director of the Catholic Education Office, Father \nT.M. Doyle, to discuss the matters which are of concern \nto you at this particular time. \nI am taking the liberty of forwarding to \nFr. Doyle a copy of your letter so that he will expect \nto hear from you in the near future. \nMay the Lord bless you as you give yourself \nfor the purposes of excellence in Catholic education. \nWith cordial greetings and every best wish, \nI remain, \nYours sincerely in Christ, \nv t . \nARCHBISHOP OF MELBOURNE \n,,. -:-:-- .....-~ ~-- ·7 \n~0J: ::V lJ Fr. Doyle. \nCTJH.222.01020.0005_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01020.0005_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01020.0005_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "/Jt l /\" St. Patrick's Cathedral"
+    ]
+  },
+  "analysis_fingerprint": "46c20d5b40535f3b32eb26417ed9046269733c3f72819396a115855e103ea042",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\00\\001cda82705d2f69dedd4913f2f985bdf6acd5bfda1a9edc56c8f054bf78562c.v001.json"
+}

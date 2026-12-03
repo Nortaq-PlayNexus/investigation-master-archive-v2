@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Core meta -->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <title>State Library Victoria</title>
+  <!-- FB meta -->
+  <meta property="fb:app_id" content="258110654381870" />
+
+  <meta property="og:site_name" content="State Library Victoria" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://viewer.slv.vic.gov.au" />
+  <meta property="og:title" content="State Library Victoria - Viewer" />
+  <meta property="og:description" content="State Library Victoria" />
+
+  <!-- twitter meta -->
+<meta name="twitter:card" content="summary_large_image" />
+<!-- <meta name="twitter:url" content="https://viewer.slv.vic.gov.au" /> -->
+<!-- <meta name="twitter:title" content="State Library Victoria - Viewer" />
+<meta name="twitter:description" content="" /> -->
+
+  <link type="text/css" rel="stylesheet" media="screen" href="/build/css/main.css" />
+
+  <link type="text/css" rel="stylesheet" media="screen" href="/css/thirdparty/jqueryui/1.12.1/jquery-ui.min.css" />
+
+  <link type="text/css" rel="stylesheet" media="print" href="/css/print.css" />
+
+  <link type="text/css" rel="stylesheet" media="screen" href="/css/debug.css" />
+
+  <script type="text/javascript" src="/build/js/jquery.min.fc9a93dd24.js"></script>
+
+  <!--Precompiled
+    <script src="/js/foundation/foundation.core.min.js"></script>
+
+    <script src="/js/foundation/foundation.util.box.min.js"></script>
+    <script src="/js/foundation/foundation.util.mediaQuery.min.js"></script>
+    <script src="/js/foundation/foundation.util.triggers.min.js"></script>
+    <script src="/js/foundation/foundation.util.keyboard.min.js"></script>
+    <script src="/js/foundation/foundation.util.motion.min.js"></script>
+
+    <script src="/js/foundation/foundation.tabs.min.js"></script>
+    <script src="/js/foundation/foundation.tooltip.js"></script>
+    <script src="/js/foundation/foundation.reveal.min.js"></script>
+    <script src="/js/foundation/foundation.util.touch.js"></script>
+
+  -->
+  <script type="text/javascript" src="/build/js/foundation.min.8a611de1c3.js"></script>
+  <script type="text/javascript" src="/build/js/lib.min.a7d6e2112d.js"></script>
+
+  <!--Precompiled
+    <script type="text/javascript" src="/js/autorun.js"></script>
+    <script type="text/javascript" src="/js/UXobjects.js"></script>
+    <script type="text/javascript" src="/js/IIIF.js"></script>
+    <script type="text/javascript" src="/js/scrollSideways.js"></script>
+    <script type="text/javascript" src="/js/debug.js"></script>
+  -->
+  <!-- <script type="text/javascript" src="/build/js/custom.min.02e1399960.js"></script> -->
+  <script type="text/javascript" src="/build/js/custom.min.8d606cd1eb.js"></script>
+
+  <!--Precompiled
+    <script type="text/javascript" src="/js/jquery.vwr.js"></script>
+    <script type="text/javascript" src="/js/utilities.js"></script>
+  -->
+  <script type="text/javascript" src="/build/js/main.min.648f464b2f.js"></script>
+
+  <script async type="text/javascript">
+    jQuery(document).foundation().ready(function () {
+
+      let options = Object.create(null);
+
+      let docLocHost = document.location.hostname;
+
+      let prod = true;
+
+      if (docLocHost.match(/dev/) || docLocHost.match(/localhost/)) {
+
+        debugOverlayTriggerUX();
+
+        if (!prod) {
+
+          options.APIaddr = '//viewerapidevel.slv.vic.gov.au/';
+          options.OACaddr = '//develdelivery.slv.vic.gov.au/';
+
+          // Primo isn't HTTPS yet, needs hard-coded http://
+          options.SEARCHaddr = '//slv-psb.primo.exlibrisgroup.com/';
+          options.ROSETTAaddr = '//rosetta-test.slv.vic.gov.au/';
+
+        }
+
+      }
+
+      jQuery('#stage').vwr(options);
+
+    });
+  </script>
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5FTVNW');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+
+  <script async type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=UA-429029-48"></script>
+
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FTVNW"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header>
+
+    <div id="westStretchyBox"></div>
+    <div id="eastStretchyBox"></div>
+
+    <div class="grid-container">
+
+      <div class="grid-x">
+
+        <div id="logopoly">
+
+          <svg id="logoBackgroundPolygon" viewBox="0 0 225 84" width="225" height="84"
+            xmlns="http://www.w3.org/2000/svg">
+            <polygon points="0,0 200,0 225,84 0,84" />
+          </svg>
+
+          <div class="site-logo">
+
+            <a href="//www.slv.vic.gov.au/">
+              <img src="//www.slv.vic.gov.au/sites/all/themes/corp/images/slv-white-small.png"
+                alt="State Library logo" />
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <section id="signage"></section>
+    <div class="off-canvas" id="offCanvasRight" data-off-canvas data-transition="overlap"></div>
+    <div class="off-canvas-content" data-off-canvas-content>
+      <section id="stage"></section>
+      <section id="controls"></section>
+    </div>
+  </main>
+
+  <footer class="site-footer--legal">
+
+    <div class="grid-container">
+      <div class="grid-x">
+        <div class="small-12 medium-9">
+          <nav class="footer-navigation">
+            <ul class="list-unstyled">
+              <li class="footer-navigation__item"><a class="footer-navigation__link"
+                  href="//www.slv.vic.gov.au/your-feedback">Feedback</a></li>
+              <li class="footer-navigation__item"><a class="footer-navigation__link"
+                  href="//www.slv.vic.gov.au/disclaimer">Disclaimer</a></li>
+              <li class="footer-navigation__item"><a class="footer-navigation__link"
+                  href="//www.slv.vic.gov.au/privacy">Privacy</a></li>
+              <li class="footer-navigation__item"><a class="footer-navigation__link"
+                  href="//www.slv.vic.gov.au/copyright">&copy;<script>
+                    document.write(new Date().getFullYear())
+                  </script> State Library Victoria</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="small-12 medium-3">
+          <div class="site-logo-footer ">
+            <a href="//www.vic.gov.au/"><img
+                src="//www.slv.vic.gov.au/sites/all/themes/corp/images/creative-victoria-gov-logo.jpg"
+                alt="State Library logo" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63aa5207f521f27',t:'MTc5NjIxNzc5NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63aa5207f521f27',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"6b03d3c9938e4f8f8a0900364654d40c","spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>

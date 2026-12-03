@@ -1,0 +1,264 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152492.4547668,
+  "sha256": "8372e48bf1311e2cdcb4ae1696da0e3cd274c18ea0df7e72ae86261133d3569e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0323.pdf",
+    "name": "CTJH.221.06059.0323.pdf",
+    "size": 234722,
+    "mtime": 1795423493.6742866,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0323.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0323.pdf",
+      "retrieved_at": "2026-12-01T19:14:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0323.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0323",
+      "CTJH.221.06059.0324",
+      "CTJH.221.06059.0325",
+      "CTJH.221.06059.0326",
+      "CTJH.221.06059.0327",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0323.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0323.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 234722,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "‡]‚_õŸWN¦¦Ëmk-*‹",
+      {
+        "hex": "85fb8b09069885489f589eb3cccb4075",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716052711+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151119091915+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0323",
+      "/csft_bates_NumEnd": "0327",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T19:27:11",
+      "xmp_modify_date": "2015-11-18T22:19:15",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-11-18T22:19:15",
+      "xmpmm_document_id": "uuid:1f0e6f14-3739-4f21-8ff8-487a369bf7d4",
+      "xmpmm_instance_id": "uuid:4d15faf5-ac72-4052-a9a6-3f4cf282e097",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1185,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1579,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1623,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1490,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1423,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fa53ae517a85eea816d0c189c22491c2b6d8dc4f3571e3b89a480b2d6ed96fb4",
+    "text_chars": 7304,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\83\\8372e48bf1311e2cdcb4ae1696da0e3cd274c18ea0df7e72ae86261133d3569e.v001.txt",
+    "text": "CTJH.221.06059.0323\nSECTION A \nMINUTES OF CURIA MEETING \nTHURSDAY, 25TH MAY, 1995 \n1. PROPERTY UPDATE As per status report. \nNothing new to note. Matters are \nprogressing. Mr. Ted Exell brought \nforward discussion on item No.5. Cathedral \nPlace. Three proposals have been made. \nOnly two developments have been sighted. \na) Grocon development for an apartment \nbuilding. \nb) The Lustigan & Moare development for a \nhotel. \nOn June 7th there will be a presentation \nby the Urban Land Authority to the \nneighbourhood groups of the proposed \ndevelopments prior to the closure of \ntenders. Neither development seems to \nencroach on Cathedral Place. Mr. Exell \nto call together a team to look at \ndevelopments and to seek advice. Criteria \nfor developments include materials used, \ncolour, height and traffic control. \n2 . PARISH MATTERS \nNorth Melbourne - Pipe Organ \nMoney has been approved as it comes from \nthe earlier Restoration Fund. \nWest Melbourne \nA report is being done on this Church. A \nmajor policy decision needed on this and \nother historic church buildings in the \nArchdiocese. Mr. Exell led discussion on \nissues involved with the future of West \nMelbourne Parish Church. \nCTJH.221.06059.0324\n2 \nThree buildings in Geelong have been \nsuggested for inclusion on Historic \nBuildings' Register. St. Mary's Hall, \nSs. Peter and Paul Presbytery, Ashby \nPresbytery and the Manifold Heights \nChurch. The question was asked; should \nthis be contested? A meeting has been \ncalled in Geelong and advice is being \nsought. A feeling arose in the meeting \nthat presbyteries should not be included \non Register. \nCraigieburn/Roxburgh Park \nMr. Exell led discussion on purchase of \nland at Roxburgh Park. To be kept advised \non the progress of this. \n3. CATHOLIC HEALTH CARE AND PLANNING BOARD PROPOSALS \nMr. Exell has already provided notes on this. \n4. DIOCESAN CENTRE - Cathedral College \nMr. Exell is to discuss with builders and \narchitects about the re-development of Cathedral \nCollege site. A working party is being \nestablished on this. \n5. CATHEDRAL PLACE \nRefer agenda item No.1. \n6 . DEMF AGENCY REVIEW \nMr. Exell read from a summary of meeting with \nFather Maurie Cooney and Joe Ruys with Mr. Joe \nMangelsdorf. Written proposals were discussed. A \nfirst step suggestion was that agencies be asked \nto assess what they are actually doing now. Mr. \nExell to ensure copies are available of the funded \nagency review. Meeting to be arranged about this \nspecific topic. \n7. PRF \nThis discussion needs to be put in a broader \nframework than retirement. The key issue is does \nthe Archdiocese provide for retirement of priests \nor should they provide for their own retirement? \n8. BUSINESS MANAGERS' CONFERENCE IN ADELAIDE \nMr. Exell to provide report on this. \nCTJH.221.06059.0325\n~ \n~ -\"'\"it\"\"\"-\n9. \n1 0. \n3 \nAGREED FORMULA FOR REGIONAL COLLEGES \nFather Brian Fleming led discussion on this. He \nprovided a document on an agreed formula of \nassociation. Mr. Exell pointed out the \ncomplications of drawing up an agreed formula. A \nsuggestion arose about a basic formula effective \nfor a set period of time, e.g. five years. Father \nTom Doyle, CEO is to be approached on this. \nCATHOLIC SOLO PARENTS \nRegarding a problem arising with \nIncorporation of Catholic Solo Parents. \nto seek further opinions on this. \nterms of \nMr. Exell \n11. CATHOLIC SOCIAL SERVICES \na) Reaction to Father Norden's position \nregarding Catholic Social Services. \nb) Funding of Catholic Social Services. \nMr. Exell led discussion on Social Services \nfunding in other Australian dioceses. \n12. JESUITS AND PAY TV \nMr. Exell led discussion on this. It is an idea \nthat should be sold to the whole Australian \nChurch. \n1 3 • ST. VINCENT DE PAUL - Calendar. \nst. Vincent de Paul has asked for financial \nsupport for a calendar they are publishing. Wider \nquestions involved in this request. Mr. Exell \nawaiting further response from St. Vincent de Paul \noffice. \n14. FATHER DENIS MINOGUE - Study Leave \nA policy has been set in place. Father Denis has \nalso asked for assistance for a supply while he is \naway. This usually comes from Church account. \nMr. Exell to attend to this. \n15. FINANCIAL ASSISTANCE - Wesley Mission, Melbourne \nCentral Mission \nThey have made requests for financial assistance. \nDo we have a policy on requests such as these? It \nwas noted that fund should go to Catholic groups \nfirst. \nCTJH.221.06059.0326\n~' j).. • L.• .. \\.\\\\ \n. '!tiii!J!\"ff/'i \\ .. \n·~· -~-\n1 6. \n4 \nLEGION OF MARY \nRegarding request to take their funds out of \nSchools Provident Fund. Discussions with them \nare being pursued. \n17. CATHOLIC HOMES FOR THE ELDERLY \nWork to start soon on this development. \n18. SOUTHERN CROSS HOMES Newcomb Hostel & Rice \nVillage \nThese projects are in progress. \n19. CLUNY HOSTEL, KEW \nMr. Exell visited the Hostel in response to the \nfinancial help given. \n20. CROATIAN COMMUNITY \nAction has been taken on this. \n21 . OUT OF SCHOOL HOURS CHILD CARE PROGRAMME \nMr. Exell led a discussion on the large questions \nof liabilities involved in setting up such a \ngroup. \n22. BENEDICTINE CONVENT, CROYDON \nMr. Exell to track down earlier agreement and he \nwill follow this up. \n23. CHALDEANS AND ASSYRIANS CATHOLIC CHURCH \nThis Community has found a buyer for its land. \n24. ST. MARY'S COLLEGE PARKVILLE, Committee Membership \nCorrection to last Curia meeting's Minutes. Agenda \ni tern No. 18. This should read: \"A change would be \nneeded if schedule A were to be altered in \nrelation to membership of Loreto Sisters on \nCollege Council. \n25. FATHER VAN SUYLEU CASE \nFather Brian Fleming noted that he had completed \nan abstract on all correspondence on this case. \nIs the case closed? Yes according to Mr. Exell. \n26. EUTHANASIA BILL/SURROGACY ISSUE \nGeneral discussion on these topics led by Father \nFleming regarding a line to be taken with \nGovernment re future legislation. \nCTJH.221.06059.0327\nSECTION \n1 . \n2. \n3. \n4. \n5. \n5 \nB \nFATHER BARRY ROBINSON \nFather Fleming led discussion on this with regard \nto legal opinion. Need for wider assessment is \nthe advice received. Monsignor Gerry Cudmore to \nfollow up on this. \nFATHER ROBERT NINK \nMonsignor Cudmore led discussion on this. He \nnoted that Father Nink will be returning to the \nparish and has informed Father Tim Tolan. He will \ncontinue following up this topic in the parish. \nMACLEOD PARISH PASTORAL CONCERN \nMonsignor Cudmore led discussion on this. He \nnoted that the Catholic Pastoral Formation Centre \nhas been involved in the beginnings of a \nreconciliation and healing process. He has \ninvestigated situation in the parish with Sister \nCath. Brabender. He hopes to continue speaking in \nthe parish with small groups. \nGEOFF MORRELL \nMonsignor Cudmore led discussion on correspondence \nwith him regarding suspension from faculties. The \nArchbishop gave his opinion clarifying his \nposition on the removal or not of faculties. \nABORIGINAL CATHOLIC MINISTRY \nA matter arose from Minutes of the Ecumenical \nAffairs Commission, regarding a request for \nclarification on joint use of a non-Catholic \nChurch building by the Aboriginal Catholic \nMinistry in conjunction with other Christian \ngroups. It was noted that the ownership and \nmanagement issues must first be clarified. \nNext meeting of Curia, Wednesday, 7th June 1995, 2.00 pm. ",
+    "text_excerpt": "CTJH.221.06059.0323\nSECTION A \nMINUTES OF CURIA MEETING \nTHURSDAY, 25TH MAY, 1995 \n1. PROPERTY UPDATE As per status report. \nNothing new to note. Matters are \nprogressing. Mr. Ted Exell brought \nforward discussion on item No.5. Cathedral \nPlace. Three proposals have been made. \nOnly two developments have been sighted. \na) Grocon development for an apartment \nbuilding. \nb) The Lustigan & Moare development for a \nhotel. \nOn June 7th there will be a presentation \nby the Urban Land Authority to the \nneighbourhood groups of the proposed \ndevelopments prior to the closure of \ntenders. Neither development seems to \nencroach on Cathedral Place. Mr. Exell \nto call together a team to look at \ndevelopments and to seek advice. Criteria \nfor developments include materials used, \ncolour, height and traffic control. \n2 . PARISH MATTERS \nNorth Melbourne - Pipe Organ \nMoney has been approved as it comes from \nthe earlier Restoration Fund. \nWest Melbourne \nA report is being done on this Church. A \nmajor policy decision needed on this and \nother historic church buildings in the \nArchdiocese. Mr. Exell led discussion on \nissues involved with the future of West \nMelbourne Parish Church. \nCTJH.221.06059.0324\n2 \nThree buildings in Geelong have been \nsuggested for inclusion on Historic \nBuildings' Register. St. Mary's Hall, \nSs. Peter and Paul Presbytery, Ashby \nPresbytery and the Manifold Heights \nChurch. The question was asked; should \nthis be contested? A meeting has been \ncalled in Geelong and advice is being \nsought. A feeling arose in the meeting \nthat presbyteries should not be included \non Register. \nCraigieburn/Roxburgh Park \nMr. Exell led discussion on purchase of \nland at Roxburgh Park. To be kept advised \non the progress of this. \n3. CATHOLIC HEALTH CARE AND PLANNING BOARD PROPOSALS \nMr. Exell has already provided notes on this. \n4. DIOCESAN CENTRE - Cathedral College \nMr. Exell is to discuss with builders and \narchitects about the re-development of Cathedral \nCollege site. A working party is being \nestablished on this. \n5. CATHEDRAL PLACE \nRefer agenda item No.1. \n6 . DEMF AGENCY REVIEW \nMr. Exell read from a summary of meeting with \nFather Maurie Cooney and Joe Ruys with Mr. Joe \nMangelsdorf. Written proposals were discussed. A \nfirst step suggestion was that agencies be asked \nto assess what they are actually doing now. Mr. \nExell to ensure copies are available of the funded \nagency review. Meeting to be arranged about this \nspecific topic. \n7. PRF \nThis discussion needs to be put in a broader \nframework than retirement. The key issue is does \nthe Archdiocese provide for retirement of priests \nor should they provide for their own retirement? \n8. BUSINESS MANAGERS' CONFERENCE IN ADELAIDE \nMr. Exell to provide report on this. \nCTJH.221.06059.0325\n~ \n~ -\"'\"it\"\"\"-\n9. \n1 0. \n3 \nAGREED FORMULA FOR REGIONAL COLLEGES \nFather Brian Fleming led discussion on this. He \nprovided a document on an agreed formula of \nassociation. Mr. Exell pointed out the \ncomplications of drawing up an agreed formula. A \nsuggestion arose about a basic formula effective \nfor a set period of time, e.g. five years. Father \nTom Doyle, CEO is to be approached on this. \nCATHOLIC SOLO PARENTS \nRegarding a problem arising with \nIncorporation of Catholic Solo Parents. \nto seek further opinions on this. \nterms of \nMr. Exell \n11. CATHOLIC SOCIAL SERVICES \na) Reaction to Father Norden's position \nregarding Catholic Social Services. \nb) Funding of Catholic Social Services. \nMr. Exell led discussion on Social Services \nfunding in other Australian dioceses. \n12. JESUITS AND PAY TV \nMr. Exell led discussion on this. It is an idea \nthat should be sold to the whole Australian \nChurch. \n1 3 • ST. VINCENT DE PAUL - Calendar. \nst. Vincent de Paul has asked for financial \nsupport for a calendar they are publishing. Wider \nquestions involved in this request. Mr. Exell \nawaiting further response from St. Vincent de Paul \noffice. \n14. FATHER DENIS MINOGUE - Study Leave \nA policy has been set in place. Father Denis has \nalso asked for assistance for a supply while he is \naway. This usually comes from Church account. \nMr. Exell to attend to this. \n15. FINANCIAL ASSISTANCE - Wesley Mission, Melbourne \nCentral Mission \nThey have made requests for financial assistance. \nDo we have a policy on requests such as these? It \nwas noted that fund should go to Catholic groups \nfirst. \nCTJH.221.06059.0326\n~' j).. • L.• .. \\.\\\\ \n. '!tiii!J!\"ff/'i \\ .. \n·~· -~-\n1 6. \n4 \nLEGION OF MARY \nRegarding request to take their funds out of \nSchools Provident Fund. Discussions with them \nare being pursued. \n17. CATHOLIC HOMES FOR THE ELDERLY \nWork to start soon on this development. \n18. SOUTHERN CROSS HOMES Newcomb Hostel & Rice \nVillage \nThese projects are in progress. \n19. CLUNY HOSTEL, KEW \nMr. Exell visited the Hostel in response to the \nfinancial help given. \n20. CROATIAN COMMUNITY \nAction has been taken on this. \n21 . OUT OF SCHOOL HOURS CHILD CARE PROGRAMME \nMr. Exell led a discussion on the large questions \nof liabilities involved in setting up such a \ngroup. \n22. BENEDICTINE CONVENT, CROYDON \nMr. Exell to track down earlier agreement and he \nwill follow this up. \n23. CHALDEANS AND ASSYRIANS CATHOLIC CHURCH \nThis Community has found a buyer for its land. \n24. ST. MARY'S COLLEGE PARKVILLE, Committee Membership \nCorrection to last Curia meeting's Minutes. Agenda \ni tern No. 18. This should read: \"A change would be \nneeded if schedule A were to be altered in \nrelation to membership of Loreto Sisters on \nCollege Council. \n25. FATHER VAN SUYLEU CASE \nFather Brian Fleming noted that he had completed \nan abstract on all correspondence on this case. \nIs the case closed? Yes according to Mr. Exell. \n26. EUTHANASIA BILL/SURROGACY ISSUE \nGeneral discussion on these topics led by Father \nFleming regarding a line to be taken with \nGovernment re future legislation. \nCTJH.221.06059.0327\nSECTION \n1 . \n2. \n3. \n4. \n5. \n5 \nB \nFATHER BARRY ROBINSON \nFather Fleming led discussion on this with regard \nto legal opinion. Need for wider assessment is \nthe advice received. Monsignor Gerry Cudmore to \nfollow up on this. \nFATHER ROBERT NINK \nMonsignor Cudmore led discussion on this. He \nnoted that Father Nink will be returning to the \nparish and has informed Father Tim Tolan. He will \ncontinue following up this topic in the parish. \nMACLEOD PARISH PASTORAL CONCERN \nMonsignor Cudmore led discussion on this. He \nnoted that the Catholic Pastoral Formation Centre \nhas been involved in the beginnings of a \nreconciliation and healing process. He has \ninvestigated situation in the parish with Sister \nCath. Brabender. He hopes to continue speaking in \nthe parish with small groups. \nGEOFF MORRELL \nMonsignor Cudmore led discussion on correspondence \nwith him regarding suspension from faculties. The \nArchbishop gave his opinion clarifying his \nposition on the removal or not of faculties. \nABORIGINAL CATHOLIC MINISTRY \nA matter arose from Minutes of the Ecumenical \nAffairs Commission, regarding a request for \nclarification on joint use of a non-Catholic \nChurch building by the Aboriginal Catholic \nMinistry in conjunction with other Christian \ngroups. It was noted that the ownership and \nmanagement issues must first be clarified. \nNext meeting of Curia, Wednesday, 7th June 1995, 2.00 pm. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0323",
+        "CTJH.221.06059.0324",
+        "CTJH.221.06059.0325",
+        "CTJH.221.06059.0326",
+        "CTJH.221.06059.0327"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0323",
+        "CTJH.221.06059.0324",
+        "CTJH.221.06059.0325",
+        "CTJH.221.06059.0326",
+        "CTJH.221.06059.0327"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "document"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Monsignor Cudmore led discussion on this. He"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<825D915FF598574EA6A6CB6D6B2D2A88><85FB8B09069885489F589EB3CCCB4075>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0323 SECTION A"
+    ]
+  },
+  "analysis_fingerprint": "124e64d12513cc653286115130da522c73aadeac865b4ce8a1ddfbb029364924",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\83\\8372e48bf1311e2cdcb4ae1696da0e3cd274c18ea0df7e72ae86261133d3569e.v001.json"
+}

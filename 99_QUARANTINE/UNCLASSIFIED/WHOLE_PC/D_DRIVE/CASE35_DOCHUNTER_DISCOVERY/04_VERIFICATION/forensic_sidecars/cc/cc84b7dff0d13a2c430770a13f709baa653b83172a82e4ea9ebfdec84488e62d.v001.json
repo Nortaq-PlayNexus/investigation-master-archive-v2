@@ -1,0 +1,134 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145269.007821,
+  "sha256": "cc84b7dff0d13a2c430770a13f709baa653b83172a82e4ea9ebfdec84488e62d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0149.pdf",
+    "name": "COM.0172.0001.0149.pdf",
+    "size": 9288,
+    "mtime": 1795421774.0326543,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0149.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0149.pdf",
+      "retrieved_at": "2026-12-01T17:14:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0149.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0149"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 9288,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114332+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:20 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1373,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1586582d5bbc27cd762b9f4c039d5c382fc8d71acaf77d60212b72a0bde04d33",
+    "text_chars": 1373,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cc84b7dff0d13a2c430770a13f709baa653b83172a82e4ea9ebfdec84488e62d.v001.txt",
+    "text": "Rev. Peter Searson\nHoly Family Parish\n100 Power Road\nDOVETON VICTORIA 3177\ni\nyear Father Searson,\nFriday, March 14th 1997\nYesterdayat1.15pmIreceivedaletterfromthe\nIndependent Commissioner, Mr Peter O'Callaghan QC, outlining\na'number of allegations againstyou and recommending you be\nplaced on administrative leave.\nThe import of this letter isto inform you that you\nhave now been placed on administrative leave.Ihereby\nrescind all the faculties of the Archdiocese for this period\nof leave, including the faculty to hear confessions and the\nfaculty to assist at marriages.I also remove your faculty\nto preach during this time.\nYoumaycelebrateMassprivately,butonlyin\ncircumstances that could lead no one topresume that you\nhave the faculties of the Archdiocese.Should you be asked\nto supply any priestly ministry, you are to state that you\nare unavailable for supply.\nYou may notresideintheDoveton presbytery,nor\nindeed within the boundaries of the Doveton parish.You are\nrequiredtoleavetheparish before12noontomorrow,\nSaturday March 15th, 1997.\nI emphasise that these actions in no way signify that\ntherehasbeenadecisionastowhetherornotthe\nallegations against you have been made out.I regret that\ncircumstances require them, and pray that all these matters\nwill be concluded in truth and justice.\nYours in Christ the Lord,\nARCHBISHOP OF MELBOURNE\nC\nNOTARY\nCOM.0172.0001.0149",
+    "text_excerpt": "Rev. Peter Searson\nHoly Family Parish\n100 Power Road\nDOVETON VICTORIA 3177\ni\nyear Father Searson,\nFriday, March 14th 1997\nYesterdayat1.15pmIreceivedaletterfromthe\nIndependent Commissioner, Mr Peter O'Callaghan QC, outlining\na'number of allegations againstyou and recommending you be\nplaced on administrative leave.\nThe import of this letter isto inform you that you\nhave now been placed on administrative leave.Ihereby\nrescind all the faculties of the Archdiocese for this period\nof leave, including the faculty to hear confessions and the\nfaculty to assist at marriages.I also remove your faculty\nto preach during this time.\nYoumaycelebrateMassprivately,butonlyin\ncircumstances that could lead no one topresume that you\nhave the faculties of the Archdiocese.Should you be asked\nto supply any priestly ministry, you are to state that you\nare unavailable for supply.\nYou may notresideintheDoveton presbytery,nor\nindeed within the boundaries of the Doveton parish.You are\nrequiredtoleavetheparish before12noontomorrow,\nSaturday March 15th, 1997.\nI emphasise that these actions in no way signify that\ntherehasbeenadecisionastowhetherornotthe\nallegations against you have been made out.I regret that\ncircumstances require them, and pray that all these matters\nwill be concluded in truth and justice.\nYours in Christ the Lord,\nARCHBISHOP OF MELBOURNE\nC\nNOTARY\nCOM.0172.0001.0149"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0149"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Rev. Peter Searson Holy Family Parish"
+    ]
+  },
+  "analysis_fingerprint": "0886fee45923b397acc2a0164ae3f4658b79189f7a8eeddf40b636ce4232260b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cc\\cc84b7dff0d13a2c430770a13f709baa653b83172a82e4ea9ebfdec84488e62d.v001.json"
+}

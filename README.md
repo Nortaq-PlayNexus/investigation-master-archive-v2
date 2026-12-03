@@ -7,10 +7,11 @@ source and has not been altered.
 ## Current state
 
 **Phase 1 complete; Batches A and B additive migration complete; the
-NXIVM/EFTA supplemental acquisition, whole-PC continuation batches E-G, and
-the Batch H parliamentary-record review are preserved, audited, and
-validated. The Hamilton-Byrne public-search acquisition and Phase 2
-source-level review are complete. Whole-PC archival is not complete.**
+NXIVM/EFTA supplemental acquisition, whole-PC continuation batches E-G, the
+Batch H parliamentary-record review, and Case 35 Batch L are preserved,
+audited, and validated. The Hamilton-Byrne public-search acquisition, Phase 2
+source-level review, and the C-drive Cult Education batches M-N are also
+preserved and validated. Whole-PC archival is not complete.**
 
 The structure scaffold and repository-level Phase 1 inventory are complete.
 Batch A copied 3,477 non-pointer source, register, report, tool, and
@@ -37,6 +38,25 @@ hash verification, and defers 21 runtime, backup, manifest, and sensitive rows.
 The Batch H parliamentary-record review hashes 6 files, creates source-only
 provenance rows, and defers all 6 without canonical copies because provenance
 and privacy review remain outstanding.
+
+Case 35 Batch L hashes 7,622 files from
+`D:\INVESTIGATION_MASTER\CASE35_DOCHUNTER_DISCOVERY`, preserves 7,591
+hash-verified source-path copies totaling 339,330,196 selected bytes, excludes
+27 generated/cache/backup rows, and records 4 deferred scripts. Exact-hash
+duplicates remain separate provenance records.
+
+The C-drive Cult Education Batch M preserves 9 initial HTML captures totaling
+221,713 bytes. Batch N preserves the refreshed folder state as 18 files
+totaling 4,384,445 bytes, including 9 HTML captures, 3 relevant EFTA PDF
+copies, structured EFTA records, blocked/negative retrieval responses, and the
+local SHA-256 manifest. The original source folder was left unchanged and
+exact-hash duplicates were not collapsed.
+
+The v6 release of
+`rhowardstone/Epstein-research-data` was checked read-only for the EFTA
+handwriting derivative. Its six `EFTA00129247` rows exactly match the already
+preserved local derivative; no separate `EFTA00129253` handwriting or media
+transcript rows were found. No new claim or corroboration was created.
 The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundary
 and next batch decision are recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
@@ -54,11 +74,11 @@ page, timestamp, dimension, attribution, sensitivity, and limitation fields.
 It does not allocate entity, claim, case, relationship, event, or evidence-item
 IDs. Entity resolution and substantive claim/case registers remain gated.
 
-The archive-wide mechanical registers currently contain 4,682 coverage/source
-rows, 4,189 hash-reconciled document/crosswalk rows, and 8,871 allocation
-rows. These totals do not establish whole-PC completion: 484 whole-PC files
-have been hashed (21 copied), while the 49 Hamilton-Byrne assets are a
-separate external public-search acquisition.
+The archive-wide mechanical registers currently contain 13,383 coverage/source
+rows, 12,862 hash-reconciled document/crosswalk rows, and 26,245 allocation
+rows. These totals do not establish whole-PC completion: the remaining
+whole-PC scope is still separately governed, while the Hamilton-Byrne public
+search and C-drive captures remain additive source batches.
 
 Current controlled outputs:
 
@@ -103,6 +123,14 @@ Current controlled outputs:
 - `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.md`
 - `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.csv`
 - `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_SOURCE_OBSERVATION_MATRIX.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_D_DRIVE_CASE35_DOCHUNTER_DISCOVERY_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_L_D_DRIVE_CASE35_DOCHUNTER_DISCOVERY_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_L_D_DRIVE_CASE35_DOCHUNTER_DISCOVERY_RECONCILIATION.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_M_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_MIGRATION_MANIFEST.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_N_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/RHOWARDSTONE_EPSTEIN_RESEARCH_DATA_V6_EFTA_CROSSCHECK.json`
 
 ## Navigation axes
 

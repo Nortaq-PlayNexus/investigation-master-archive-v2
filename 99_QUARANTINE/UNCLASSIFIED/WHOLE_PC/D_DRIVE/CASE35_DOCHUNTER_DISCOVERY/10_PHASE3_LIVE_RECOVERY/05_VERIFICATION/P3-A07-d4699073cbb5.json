@@ -1,0 +1,44 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A07-d4699073cbb5",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Canberra Times 11 August 1992 — Kevin Joseph Storey / Newhaven coroner report Contemporary newspaper page identified in the Phase 2 coronial register; newspaper reporting is not the inquest file. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article137172223 https://nla.gov.au/nla.news-article137172223 html 1992-08-11"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://nla.gov.au/nla.news-article137172223",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/137172223",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "f8aa5ffc6a5b17abe8353c6e4d39200793a65bed5ed0d50ca368b2168eabfca0",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-f8aa5ffc6a5b17ab",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-f8aa5ffc6a5b17ab.html",
+  "sha256": "f8aa5ffc6a5b17abe8353c6e4d39200793a65bed5ed0d50ca368b2168eabfca0",
+  "bytes": 89003,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-f8aa5ffc6a5b17ab.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: nurs- ing sister, said she had been married for 29 years and her husband showed no signs of a heart problem. On the advice of psychia- trist Arthur Klepfisz he was admitted to the Newhaven Private Hospital, in the east- em suburb of Kew, in January, 1975, for four or five weeks of drug therapy, she said. During the treatment his condition deteriorated, he was unsteady on his feet and un- able to do simple tasks like open a tobacco tin or roll a",
+    "page 1: BOURNE: The family of a man who died after under- going a drug-induced sleep therapy rejected the view that he died from a heart condition and alcoholism, a court heard yesterday. Kevin Joseph Storey, 49, died on February 25, 1975, in a private hospital at the end of a month-long drug treatment which rendered him uncon- scious for several hours, his widow Eileen told the Mel- bourne Coroners Court The family did not receive a death certificate and it was"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

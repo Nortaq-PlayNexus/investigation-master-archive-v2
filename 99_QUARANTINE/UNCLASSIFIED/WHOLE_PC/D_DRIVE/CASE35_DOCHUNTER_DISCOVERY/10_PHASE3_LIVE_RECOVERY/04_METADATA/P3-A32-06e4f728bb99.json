@@ -1,0 +1,36 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A32-06e4f728bb99",
+  "action_id": "P3-A32",
+  "identifier": "VIC 1995 1 VR 129 JSON metadata",
+  "title": "Re ANNE HAMILTON-BYRNE and Others ? Victorian Reports structured judgment metadata endpoint",
+  "repository": "Victorian Reports",
+  "originating_url": "https://victorianreports.com.au/judgment/get/1995-1-VR-129",
+  "final_url": "https://victorianreports.com.au/judgment/get/1995-1-VR-129",
+  "http_status": 200,
+  "content_type": "application/json",
+  "response_bytes": 1569,
+  "response_sha256": "8a0015d09fc2dfda0a494be19d20a3910f1c670093c2ce4b541e5a9bafc4e44d",
+  "source_kind": "legal_record_metadata",
+  "parent_candidate_id": "P3-A01-b1dbecbd78e6",
+  "accessed_at": "2026-12-02T13:32:22+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne"
+    ],
+    "hosts": [
+      "victorianreports.com.au"
+    ],
+    "trusted_domain": false,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Re ANNE HAMILTON-BYRNE and Others ? Victorian Reports structured judgment metadata endpoint Structured metadata endpoint derived from the acquired exact [1995] 1 VR 129 legal-record page; GET only, no access-control bypass. Victorian Reports Victorian Reports https://victorianreports.com.au/judgment/get/1995-1-VR-129 https://victorianreports.com.au/judgment/get/1995-1-VR-129 html 1995"
+  }
+}

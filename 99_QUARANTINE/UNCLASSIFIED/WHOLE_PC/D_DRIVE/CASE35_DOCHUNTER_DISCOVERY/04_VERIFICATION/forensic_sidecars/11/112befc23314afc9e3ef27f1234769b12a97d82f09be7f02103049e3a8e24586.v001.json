@@ -1,0 +1,140 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145276.6657512,
+  "sha256": "112befc23314afc9e3ef27f1234769b12a97d82f09be7f02103049e3a8e24586",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0154.pdf",
+    "name": "COM.0172.0001.0154.pdf",
+    "size": 13366,
+    "mtime": 1795421774.5947244,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0154.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0154.pdf",
+      "retrieved_at": "2026-12-01T17:14:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0154.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0154"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 13366,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114411+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:21 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1644,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0156a9640eabc1d732c0018cdc9648e4c33b645b69eb246843120df14f5ec818",
+    "text_chars": 1644,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\11\\112befc23314afc9e3ef27f1234769b12a97d82f09be7f02103049e3a8e24586.v001.txt",
+    "text": "f\nFILE NOTE\nRe: Mrs. Carmel Giddings (nee Rafferty)\nOn 26th July Gerry Palmer (V.C.P.S.A.) rang me to ask if 1 could grant\nan interview to a member (a Mrs. Carmel Giddings) who felt she had been hard\ndone by and was being difficult to handle from his perspective. She was making a\nnumber of allegations about the behaviour of Fr. Searson, Parish Priest of Doveton\nwho had been her employer and that it might be useful if I listened to her.\nOn 29th July I interviewed Mrs. Giddings who indicated she had\nresigned in late April because she had been put under pressure to do so. This is\nnot completly consistent with the version of events in file note of Fr. Reynolds\n(dated 6th July, 1993). She did indicate to me that she had not expected it to be so\ndifficult to find another position and could we help.I pointed out the employment\narrangements in Catholic education in Victoria, the very difficult employment\nsituation for teachers and that she would have to take her chances by applying for\nvacancies as they arose.\nShe produced a file (my guess is that it had 40/50 pages) of material\nwhich she indicated were statements alleging unusual and deviant behaviour by\nFr. Searson. She spoke of conspiracies and a secret Church enquiry.I told her that\nI didn't know anything of that but that she should take the allegations to the police\nif they were bona fide.\nI asked her how she was coping and suggested she seek counselling as\nshe appeared highly strung and stressed.\nher.\nShe then left indicating that she would consi r the advice I had given\n1/41)\nP. Annett\n28/7/93\njo.,,LLerida*/)\nCat -1A-.Ì\nP-Sre,\ntArent'A- 'A/\nZ,,12G43\nCOM.0172.0001.0154",
+    "text_excerpt": "f\nFILE NOTE\nRe: Mrs. Carmel Giddings (nee Rafferty)\nOn 26th July Gerry Palmer (V.C.P.S.A.) rang me to ask if 1 could grant\nan interview to a member (a Mrs. Carmel Giddings) who felt she had been hard\ndone by and was being difficult to handle from his perspective. She was making a\nnumber of allegations about the behaviour of Fr. Searson, Parish Priest of Doveton\nwho had been her employer and that it might be useful if I listened to her.\nOn 29th July I interviewed Mrs. Giddings who indicated she had\nresigned in late April because she had been put under pressure to do so. This is\nnot completly consistent with the version of events in file note of Fr. Reynolds\n(dated 6th July, 1993). She did indicate to me that she had not expected it to be so\ndifficult to find another position and could we help.I pointed out the employment\narrangements in Catholic education in Victoria, the very difficult employment\nsituation for teachers and that she would have to take her chances by applying for\nvacancies as they arose.\nShe produced a file (my guess is that it had 40/50 pages) of material\nwhich she indicated were statements alleging unusual and deviant behaviour by\nFr. Searson. She spoke of conspiracies and a secret Church enquiry.I told her that\nI didn't know anything of that but that she should take the allegations to the police\nif they were bona fide.\nI asked her how she was coping and suggested she seek counselling as\nshe appeared highly strung and stressed.\nher.\nShe then left indicating that she would consi r the advice I had given\n1/41)\nP. Annett\n28/7/93\njo.,,LLerida*/)\nCat -1A-.Ì\nP-Sre,\ntArent'A- 'A/\nZ,,12G43\nCOM.0172.0001.0154"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0154"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "28/7/93"
+      ],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "classified"
+      ]
+    },
+    "markers": [
+      "classified"
+    ],
+    "title_candidates": [
+      "f FILE NOTE"
+    ]
+  },
+  "analysis_fingerprint": "643c7ef462480b939ecb2633889ebe9c3dfe5c4e759316c670211fba731241f3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\11\\112befc23314afc9e3ef27f1234769b12a97d82f09be7f02103049e3a8e24586.v001.json"
+}

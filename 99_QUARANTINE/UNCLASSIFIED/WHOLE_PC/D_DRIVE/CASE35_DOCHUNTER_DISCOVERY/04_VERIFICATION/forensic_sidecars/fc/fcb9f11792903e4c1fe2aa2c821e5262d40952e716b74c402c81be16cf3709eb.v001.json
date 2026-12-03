@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157363.5106044,
+  "sha256": "fcb9f11792903e4c1fe2aa2c821e5262d40952e716b74c402c81be16cf3709eb",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01005.0051.pdf",
+    "name": "CTJH.222.01005.0051.pdf",
+    "size": 1715068,
+    "mtime": 1795424172.0581737,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01005.0051.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01005.0051.pdf",
+      "retrieved_at": "2026-12-01T20:36:03Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01005.0051.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01005.0051",
+      "CTJH.222.01005.0052",
+      "CTJH.222.01005.0053",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01005.0051.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01005.0051.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 1715068,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ošƒ£òˆ¿Ñ˝ºÆ»§<=±",
+      ">\nó»9ôpMﬁ&û«\u0014O]ð"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715123005+10'00'",
+      "/ModDate": "D:20150720200444+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0051",
+      "/csft_bates_NumEnd": "0053"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:30:05",
+      "xmp_modify_date": "2015-07-20T10:04:44",
+      "xmp_metadata_date": "2015-07-20T10:04:44",
+      "xmpmm_document_id": "uuid:de3b9772-921a-4fea-9500-626155a47460",
+      "xmpmm_instance_id": "uuid:98966ab0-4ce0-4f90-8829-ce4077e37917",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3226,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3592,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2948,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ee349e1aea299ef48d10ff4341a039b96cc63db4274ee111efaf58089db65784",
+    "text_chars": 9768,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fc\\fcb9f11792903e4c1fe2aa2c821e5262d40952e716b74c402c81be16cf3709eb.v001.txt",
+    "text": "RESPONSE TO THE PRINCIPAL & THE PARISH PRIEST \nTo fully understand the nature of how my future career in Catholic Education was halted \nand negated by my stance, on the grounds of morality, the Catholic Church's Teachings \nand the Federal and State Government laws regarding use of monies for education, \nagainst Searson the Parish Priest, YOll need to understand the unusual way that a principal \nis employed in Catholic schools in Victoria. A principal is employed by the Parish Priest \nof the Parish that he has appl ied to and been chosen by that Parish Priest. As a principal \nyou are answerable basically to that Parish Priest and you are dependent on your success \nin that school and future schools on the relationship you develop and maintain with that \nlocal priest. In fact your very salary is paid by the Parish Priest and whether you remain \nthere is dependent on the wishes, ideas, and likes of the Parish Priest. \nThe Catholic Education Office doesn't employ a principal and as in my case say it is not \nliable for any neglect, halm or set backs that may occur while you are employed as a \nprincipal in a Catholic School. However ifthere is an insurance claim against a principal \nfor a particular reason then the claim is served against the Catholic Church Melbourne \nArchdiocese Incorporated, Parish Priest and the Principal jointly. This has been the case \nthe whole time 1 was a Principal so therefore the Melbourne Archdiocese is liable or \nresponsible tor the emotional, physical stress, the cessation to my career and the ongoing \nhardships that I and my family have had to endure. This was brought about by the \nArchdiocese appointing Searson to Doveton when in his previous Parish he was a failure. \nThe Principal & The Parish Priest \n1.2: \"The surprising feature is that he was to continue for so long as a 'Parish Priest, \nproducing ill will, and concern to school and parish staff, fellow Priests and \nparishioners.\" \n1.3 ... \" In the late seventies and until 1983 he was the Parish Priest of an out lying \nparish ofMelboume, and in which he achieved a regrettable record of suspected \nsexual abuse of children, and considerable financial misappropriations. There was \nhowever no concrete evidence or specific complaints made in relation to any \nsexual misconduct. There was however little doubt offinancial follies and \nunsatisfactory relationship with his Assistant Priest.\" \nft is stated that there was no concrete evidence of sexual misconduct but little doubt of \nfinancial follies, yet Searson was appointed to another Parish, that is acknowledged as \none of the most disadvantaged communit.ies in the nation, when he has been anything but \npositive nor is he acknowledged as running a harmonious and successful previoUli··parish. \nThis appointment is made, as far as J am aware, without any counselling or me~t41gs to \ndiscuss with Searson his perfoJmance and the monitoring his future performan';t~r\\ \nCoupled with this there is no communications with me, as the Principal who is elrifl.l.pye'~ \nby Searson, as to how I should or could or what I can do to make Searson 's appoititrlifi':l1t \nto Doveton less traumatic for t~e pupils, parel]ts, staff and me the Principal \nCTJH.222.01005.0051\n\nFrom th e evidence you have supplied to me over the years . my own research on his \nappointment and having worked with Searson the Melbourne Archdiocese approach was \nlike letting a young child loose in a candy factory or allowing a thief to manage a bank. \nTo remain free offuture litigation, to honour the terms and conditions of my contract and \nto remain faithful to the codes of morality there was only one option open to me and that \nwas to resign. Even considering the f.'1ct that the Catholic Education Office would not \nsupport me in anyway, recent cases support my stance tbat they would be liable. One \nbeing the case brought against Toowoomba Grammar School for its negligence in \nrelation to its non-action to complaints concerning staff. Secondly the decision handed \ndown in the County Court by Judge Len Ostrowski on the 15th August J 7,2003 supports \nmy stance and therefore n!akes the Melbourne Archdiocese liable or responsible for my \nwell being after I resigned. \nWhen I was asked by the Catholic Education OfIice to go to Doveton, I was able to make \na decision on the facts that 1 was presented with and the insights 1 had gained from \nmeeting with Vic Rubeo. I was able to discuss and lay the foundations for a successful \nworking relationship to begin and to address the needs ofthe parents, pupils and staff of \nthe school community. This was done before I accepted the position yet Ijust had to \nwork with what ever was sent after Rubeo left. This was regardless of the new person's \npast performance. There was no way I could address the serious issues that Searson \npresented by his behaviour. Even when concrete evidence was produced regarding \nmisappropriated money, threatening the cleaners with a revolver and the fact that the \nparents of A.B were prepared to go to the police the Archdiocese through the Catholic \nEducation Office did nothing to address these matters. In regard to $55,000 being \nmisappropdated the reply that came back was that Father had made a mistake and this \nwas said after h is past performance at his last Parish. This is hardly the response that you \nwould expect fi:orn an organization that il> supposed to uphold justice and honesty. \nThe conclusion 1 draw from this whole slmation is that there is one set ofmles, laws and \nmoral ity govern ing the Principal's performance and a different set, if any, for the actions \nand behaviour of the Parish Priest. This is clearly stated in P&P pg 20 \n7.8 \"This situation is worrying because it may indicate the lack control the Principal is \nexercising. There is still three weeks to go to the end of the school year. Such threat \nby the Principal is worrying not only in a physical sense of how the Parish Priest \ncould use it to SUppOlt his case of not being fairly dealt with. It could also be a case of \ninstant dismissal of an employee. There is other evidence that the principal is not \nacting rationally due to the presence of the situation. There is some fear that worse \ncould happen - physically. Would it be better to suggest that the Parish Priest pay the \nPrincipal out and that the Principal ends at the school now.\" \nIt shows that within the Church no one cared what happened to the principal or what \npressures or stress he would have been enduring while trying to provide a safe \nenvironment for pupils, parents and staff. The Archdiocese's only concern was how to \ndeal with the Principal when there has been a physical threat to the Parish Priest and what \nwas the best and quickest way to remove the Principal so as to avoid upsetting the Parish \nCTJH.222.01005.0052\n\nPriest. The Archdiocese didn't act in the same manner whe,! they had constant complaints \nfrom the wider community and complaints with concrete evidence (i'om me in regard to \nthe behaviours of the Parish Priest. \n\"There is some fear that worse could happen - physically\" No matter what I said or \nevidence I produced, did the Catholic Education Office or the Archdiocese express any \nfears or concerns of what would happen in the nlture in regards to Searson's actions and \ntreatment of children and parents while he remained Parish Priest at Doveton. \nIn all my discussions with the Catholic Education Office and the Archdiocese I was \noffering suggestions on how the situation could be solved and that care is provided for \nSearson. [was always mindful of the fact that what ever action was taken it had to be \ndone in a p~st.oral manner. The same was 110t reciprocated bv.the Church. \nAll my efforts to maintain and contll1ue my alreaay successful career as an educationalist, \n(as evidenced by reports in YOUl' care), were aborted by the interview panels due to the \nanswer to my resignation fi'om Doveton. On the advice fi-om Allan Dooley T was to say \nwhen asked why I left Doveton, which always occupied a large section of the interview, \nthat I resigned for personnel '·easons. This was not the case as my letter of resignation \nspelt out my reasons clearly. 1t would be na'ive to think that the Parish Priest who was on \nevery interviewing panel did not know about Searson's reputation and performance as a \nParish Priest. Yet would not appoint me as they saw me as some one who would not \ncompromise the Church's Teachings, Morality and the safety of children, to protect their \ncareer. As a result of this rejection by an organisation who espoused pastoral care and \nsupport, I was forced to take itinerant work to support my family. This work caused \nenormous dislocation for my family, many days and months away fi'om home and the \nconstant shifting in an effort to spend more time with my family. In conjunction it also \nhas taken a toll on my overall well being. \nUntil 1998 there was no way that I could believe that the Church was in any way \nconcemed for my well being, after being placed in such an untenable position as having \nto work with Searson and the traumatic effect this case has had on my family and self. It \nwas at this time that I broke down and was unable to maintain my employment that you \ntook me to Melbollme to see Professor Ball and then suppOited me in attending Dr Arden \nin Queensland. This support included the costs to attend the doctor and the weekJy \npayment ofwages that 1 was receiving when I ceased work. These weekly payments have \ncontinued to be sent. \nI believe that 1 am entitled to compensation that enables me to live with the security that \nc~ntinued emn.lovmeo ~ as a I\")rincio~1 in a Catholic School would in normal circumstances \nhave provided for me and my tamily. \nCTJH.222.01005.0053\n",
+    "text_excerpt": "RESPONSE TO THE PRINCIPAL & THE PARISH PRIEST \nTo fully understand the nature of how my future career in Catholic Education was halted \nand negated by my stance, on the grounds of morality, the Catholic Church's Teachings \nand the Federal and State Government laws regarding use of monies for education, \nagainst Searson the Parish Priest, YOll need to understand the unusual way that a principal \nis employed in Catholic schools in Victoria. A principal is employed by the Parish Priest \nof the Parish that he has appl ied to and been chosen by that Parish Priest. As a principal \nyou are answerable basically to that Parish Priest and you are dependent on your success \nin that school and future schools on the relationship you develop and maintain with that \nlocal priest. In fact your very salary is paid by the Parish Priest and whether you remain \nthere is dependent on the wishes, ideas, and likes of the Parish Priest. \nThe Catholic Education Office doesn't employ a principal and as in my case say it is not \nliable for any neglect, halm or set backs that may occur while you are employed as a \nprincipal in a Catholic School. However ifthere is an insurance claim against a principal \nfor a particular reason then the claim is served against the Catholic Church Melbourne \nArchdiocese Incorporated, Parish Priest and the Principal jointly. This has been the case \nthe whole time 1 was a Principal so therefore the Melbourne Archdiocese is liable or \nresponsible tor the emotional, physical stress, the cessation to my career and the ongoing \nhardships that I and my family have had to endure. This was brought about by the \nArchdiocese appointing Searson to Doveton when in his previous Parish he was a failure. \nThe Principal & The Parish Priest \n1.2: \"The surprising feature is that he was to continue for so long as a 'Parish Priest, \nproducing ill will, and concern to school and parish staff, fellow Priests and \nparishioners.\" \n1.3 ... \" In the late seventies and until 1983 he was the Parish Priest of an out lying \nparish ofMelboume, and in which he achieved a regrettable record of suspected \nsexual abuse of children, and considerable financial misappropriations. There was \nhowever no concrete evidence or specific complaints made in relation to any \nsexual misconduct. There was however little doubt offinancial follies and \nunsatisfactory relationship with his Assistant Priest.\" \nft is stated that there was no concrete evidence of sexual misconduct but little doubt of \nfinancial follies, yet Searson was appointed to another Parish, that is acknowledged as \none of the most disadvantaged communit.ies in the nation, when he has been anything but \npositive nor is he acknowledged as running a harmonious and successful previoUli··parish. \nThis appointment is made, as far as J am aware, without any counselling or me~t41gs to \ndiscuss with Searson his perfoJmance and the monitoring his future performan';t~r\\ \nCoupled with this there is no communications with me, as the Principal who is elrifl.l.pye'~ \nby Searson, as to how I should or could or what I can do to make Searson 's appoititrlifi':l1t \nto Doveton less traumatic for t~e pupils, parel]ts, staff and me the Principal \nCTJH.222.01005.0051\n\nFrom th e evidence you have supplied to me over the years . my own research on his \nappointment and having worked with Searson the Melbourne Archdiocese approach was \nlike letting a young child loose in a candy factory or allowing a thief to manage a bank. \nTo remain free offuture litigation, to honour the terms and conditions of my contract and \nto remain faithful to the codes of morality there was only one option open to me and that \nwas to resign. Even considering the f.'1ct that the Catholic Education Office would not \nsupport me in anyway, recent cases support my stance tbat they would be liable. One \nbeing the case brought against Toowoomba Grammar School for its negligence in \nrelation to its non-action to complaints concerning staff. Secondly the decision handed \ndown in the County Court by Judge Len Ostrowski on the 15th August J 7,2003 supports \nmy stance and therefore n!akes the Melbourne Archdiocese liable or responsible for my \nwell being after I resigned. \nWhen I was asked by the Catholic Education OfIice to go to Doveton, I was able to make \na decision on the facts that 1 was presented with and the insights 1 had gained from \nmeeting with Vic Rubeo. I was able to discuss and lay the foundations for a successful \nworking relationship to begin and to address the needs ofthe parents, pupils and staff of \nthe school community. This was done before I accepted the position yet Ijust had to \nwork with what ever was sent after Rubeo left. This was regardless of the new person's \npast performance. There was no way I could address the serious issues that Searson \npresented by his behaviour. Even when concrete evidence was produced regarding \nmisappropriated money, threatening the cleaners with a revolver and the fact that the \nparents of A.B were prepared to go to the police the Archdiocese through the Catholic \nEducation Office did nothing to address these matters. In regard to $55,000 being \nmisappropdated the reply that came back was that Father had made a mistake and this \nwas said after h is past performance at his last Parish. This is hardly the response that you \nwould expect fi:orn an organization that il> supposed to uphold justice and honesty. \nThe conclusion 1 draw from this whole slmation is that there is one set ofmles, laws and \nmoral ity govern ing the Principal's performance and a different set, if any, for the actions \nand behaviour of the Parish Priest. This is clearly stated in P&P pg 20 \n7.8 \"This situation is worrying because it may indicate the lack control the Principal is \nexercising. There is still three weeks to go to the end of the school year. Such threat \nby the Principal is worrying not only in a physical sense of how the Parish Priest \ncould use it to SUppOlt his case of not being fairly dealt with. It could also be a case of \ninstant dismissal of an employee. There is other evidence that the principal is not \nacting rationally due to the presence of the situation. There is some fear that worse \ncould happen - physically. Would it be better to suggest that the Parish Priest pay the \nPrincipal out and that the Principal ends at the school now.\" \nIt shows that within the Church no one cared what happened to the principal or what \npressures or stress he would have been enduring while trying to provide a safe \nenvironment for pupils, parents and staff. The Archdiocese's only concern was how to \ndeal with the Principal when there has been a physical threat to the Parish Priest and what \nwas the best and quickest way to remove the Principal so as to avoid upsetting the Parish \nCTJH.222.01005.0052\n\nPriest. The Archdiocese didn't act in the same manner whe,! they had constant complaints \nfrom the wider community and complaints with concrete evidence (i'om me in regard to \nthe behaviours of the Parish Priest. \n\"There is some fear that worse could happen - physically\" No matter what I said or \nevidence I produced, did the Catholic Education Office or the Archdiocese express any \nfears or concerns of what would happen in the nlture in regards to Searson's actions and \ntreatment of children and parents while he remained Parish Priest at Doveton. \nIn all my discussions with the Catholic Education Office and the Archdiocese I was \noffering suggestions on how the situation could be solved and that care is provided for \nSearson. [was always mindful of the fact that what ever action was taken it had to be \ndone in a p~st.oral manner. The same was 110t reciprocated bv.the Church. \nAll my efforts to maintain and contll1ue my alreaay successful career as an educationalist, \n(as evidenced by reports in YOUl' care), were aborted by the interview panels due to the \nanswer to my resignation fi'om Doveton. On the advice fi-om Allan Dooley T was to say \nwhen asked why I left Doveton, which always occupied a large section of the interview, \nthat I resigned for personnel '·easons. This was not the case as my letter of resignation \nspelt out my reasons clearly. 1t would be na'ive to think that the Parish Priest who was on \nevery interviewing panel did not know about Searson's reputation and performance as a \nParish Priest. Yet would not appoint me as they saw me as some one who would not \ncompromise the Church's Teachings, Morality and the safety of children, to protect their \ncareer. As a result of this rejection by an organisation who espoused pastoral care and \nsupport, I was forced to take itinerant work to support my family. This work caused \nenormous dislocation for my family, many days and months away fi'om home and the \nconstant shifting in an effort to spend more time with my family. In conjunction it also \nhas taken a toll on my overall well being. \nUntil 1998 there was no way that I could believe that the Church was in any way \nconcemed for my well being, after being placed in such an untenable position as having \nto work with Searson and the traumatic effect this case has had on my family and self. It \nwas at this time that I broke down and was unable to maintain my employment that you \ntook me to Melbollme to see Professor Ball and then suppOited me in attending Dr Arden \nin Queensland. This support included the costs to attend the doctor and the weekJy \npayment ofwages that 1 was receiving when I ceased work. These weekly payments have \ncontinued to be sent. \nI believe that 1 am entitled to compensation that enables me to live with the security that \nc~ntinued emn.lovmeo ~ as a I\")rincio~1 in a Catholic School would in normal circumstances \nhave provided for me and my tamily. \nCTJH.222.01005.0053\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01005.0051",
+        "CTJH.222.01005.0052",
+        "CTJH.222.01005.0053"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01005.0051",
+        "CTJH.222.01005.0052",
+        "CTJH.222.01005.0053"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6F9D86A3F21ABFD11CBAC6BBA73C3DB1><3E0AF3BB39F4704D9326FBAB144F5DF0>",
+        "/ID [<6F9D86A3F21ABFD11CBAC6BBA73C3DB1> <3E0AF3BB39F4704D9326FBAB144F5DF0>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "RESPONSE TO THE PRINCIPAL & THE PARISH PRIEST To fully understand the nature of how my future career in Catholic Education was halted"
+    ]
+  },
+  "analysis_fingerprint": "6ad02a608b0ac4aed94dbd2c897d1db57ef2299051740ba3af351490a0786487",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fc\\fcb9f11792903e4c1fe2aa2c821e5262d40952e716b74c402c81be16cf3709eb.v001.json"
+}

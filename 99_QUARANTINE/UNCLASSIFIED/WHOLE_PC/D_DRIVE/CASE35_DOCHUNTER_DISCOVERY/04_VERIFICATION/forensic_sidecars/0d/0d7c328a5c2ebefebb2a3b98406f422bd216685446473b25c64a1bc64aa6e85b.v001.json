@@ -1,0 +1,292 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796153837.1223404,
+  "sha256": "0d7c328a5c2ebefebb2a3b98406f422bd216685446473b25c64a1bc64aa6e85b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.1162.pdf",
+    "name": "CTJH.221.06059.1162.pdf",
+    "size": 235621,
+    "mtime": 1795423571.563601,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.1162.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.1162.pdf",
+      "retrieved_at": "2026-12-01T19:37:16Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.1162.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.1162",
+      "CTJH.221.06059.1163",
+      "CTJH.221.06059.1164",
+      "CTJH.221.06059.1165",
+      "CTJH.221.06059.1166",
+      "CTJH.221.06059.1167",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.1162.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.1162.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 235621,
+    "encrypted": false,
+    "page_count": 6,
+    "pages_examined": 6,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "15351f03e23beb4ca0a914dd78fbad1f",
+        "truncated": false
+      },
+      {
+        "hex": "5268425063ac2a4e87f532f4b774127f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109190417+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109190417+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:04:17",
+      "xmp_modify_date": "2015-11-09T08:04:17",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:04:17",
+      "xmpmm_document_id": "uuid:d5d20033-d7c3-4c96-abde-25cf91f21ccc",
+      "xmpmm_instance_id": "uuid:f4fddd1c-c42c-4f12-a4ad-6ab3c2bf5f9b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 6,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 887,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1463,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1307,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1614,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1355,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 808,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "bd74605417043bfa03c98f5c3b2ed751652093f75c40e07d462ea1b215e7cf61",
+    "text_chars": 7439,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d7c328a5c2ebefebb2a3b98406f422bd216685446473b25c64a1bc64aa6e85b.v001.txt",
+    "text": "CTJH.221.06059.1162\nSECTION A \nMINUTES OF CURIA MEETING \nTHURSDAY, 17TH AUGUST 1995 \n1. PROPERTY UPDATE \nAs tabled. \n2. PARISH MATTERS \nWest Melbourne \nMr. Exell noted a meeting on future of \nChurch buildings to be held soon. \nWest St. Kilda \nCroydon \nFather Ernie Smith briefed Mr. Exell on \nre-development of parish school. Further \ndiscussion was held on development of \nparishes in the bay area. Can the \ndiocese, Mr. Exell asked, advise on the \ndevelopment of significant assets in the \nbay area? Discussion on ownership of \nvarious assets in this area. \nAs per property update. \nCastlemaine \nRetirement \nfor parish. \nfeasibility. \nFoundation property suggested \nMr. Exell was asked about its \nToo cold? \nCraigieburn \nUnfair dismissal case continuing. \ngoing through due process. \nSouth Melbourne \nAs per property update. \n3. MCQUADE ESTATE \nMr. Exell taking advice on this. \nIt is \nCTJH.221.06059.1163\n4. \n5. \n6. \n7. \n8. \n9. \n2 \nCALLANAN ESTATE \nPetition to Court for a negotiated settlement. \nST, VINCENT'S ORPHANAGE \nMr. Exell reported the Christian Brothers are \nseeking to approach Government to sell property to \nuse proceeds in new childcare services. There \nneeds to be recognition of earlier Archdiocesan \nuse of bl,;.ilding. \nST PATRICK'S CATHEDRAL PLACE DEVELOPMENT \nAs has been discussed. \nCATHEDRAL APPEAL RESTORATION \nFinal approval for Stage 4 has been given. \nINSURANCE OF CHURCH PROPERTY \nMr. Exell led discussion on \"leakage\" of \narchdiocesan institutions seeking insurance from \ninsurers other than CCI. Need to re-affirm \nunwritten policy that church property should \ninsure through CCI. Bishop Deakin noted: \na) parishes also looking to insure with \ninsurers for small claims; \nb) concern with CCI. Mr. Exell to \ninvestigate. \nSPF BOARD MEETING \nMr. Exell reported \nreport. Need for \nguidelines. \non annual meeting. A good \nfirm and balanced investment \n1 0 . PRIESTS' REMUNERATION FUND - Annual Meeting and \nRetirement Issues \nMr. Exell hopes the next meeting will go well. \n11. AGENCY REVIEW \nBishop Connors noted that three people have been \ninterviewed for position to lead review. \nDiscussion was held on various candidates. A \nbrief mention was made of CPFC employment budget \nin relation to agency review. \n12. CATHOLIC FAMILY WELFARE BUREAU - Financial Update \nAnnual finances to June. Mr. Exell reported were \ngood. \nCTJH.221.06059.1164\n1 3. \n14. \n1 5. \n16. \n3 \nSALES TAX \nMr. Exell reported that the Tax Office is \ninquiring into sales tax issues relating to CEO \ncars. Mr. Exell to be kept advised. \nEXTERNAL INVESTMENT \nMr. Exell reported that monies have been put out \nto external investors as per Financial Council's \ndecision. \nCPFC - Employment Issues \nRefer No.11. \nCLIFTON HILL PROJECT \nThis is reported to be progressing well. \n11. v.c.s.A. \nChange to Constitutions. Taking advice of \nEducation Office. Mr, Exell to report back. \n18. RICE VILLAGE \nThis is progressing well, it was reported. \n19. CORPUS CHRISTI GREENVALE \nMr. Exell reported that he has been advised that \ntax deductibility has been granted to the \nCommunity. Request will be made to Archbishop's \nCharitable Fund. \n20. FERNHILL HOSTEL \nReport on development of a new Management style \nbeing introduced. Request for Title by a non­\nparish Manager refused at this stage. \n21 . NEW HYMNAL \nMr. Exell noted that the new Hymnal will soon be \nreleased. He also noted that the Liturgy Seminar \ncosts have been covered. \nBishop Deakin made two inquiries. Is Central \nCatholic Library still selling Bishop Spong's \nbooks? Question to Mr. Exell regarding business \nbeing conducted on parish property and its effect \non land taxes. Mr. Exell to investigate. \nCTJH.221.06059.1165\nSECTION B \n1 • MANIFOLD HEIGHTS PARISH \nThe Archbishop led a discussion on the situation \nand its consequences. Further discussion followed \nand concerns expressed. The .question was asked, \nis a reconciliation process possible? It was \nnoted that Bishop Connors and Monsignor Jim Murray \nwill confer with Father Burns. \n2. FUNDED AGENCY \nRefer Section A, No.11. \n3. YEAR 2000 \nBishop Connors reported that Sister Brabender has \nbeen asked to study material available. He noted \nthat Bishop Michael Putney is Co-ordinator in \nBrisbane of Year 2000. Advice from others is \nbeing sought. \n4. FATHER MICHAEL RAFTER \nDiscussions on his health and position as PP. \nAlso discussion on Father Val Maglica and parish. \nMonsignor Cudmore to follow up. General \ndiscussion followed. \n5. FATHER KEVIN O'DONNELL \nMonsignor Cudmore noted that parish priests from \nparishes where Father O'Donnell had been \nministering are to meet and discuss progress of \nwhat is being done regarding a healing process. \nHomilies of Father Ted Teal and Tony Guelen were \nnoted. Monsignor Cudmore suggested that a \npastoral letter from the Archbishop could be \npossible. The timing of this is important. \nFather Bongiorno's and Father Gannon's current \nposition were both briefly mentioned. \nUpdate on Helen Last's response to reported \ncomments in In Fidelity. \n6. ROYAL MELBOURNE HOSPITAL \nMonsignor Cudmore reported that when Parish Priest \nof West Melbourne was not available, he has \nsuggested that the Parish Priest of the sick \nperson attend. Is this how it should be? \nGeneral discussion on chaplaincy in the future. \nCTJH.221.06059.1166\n7. \n5 \nHADFIELD \nAs per Mr. Exell' s memorandum. Bishop O'Connell \nspoke on the life and strategies of this parish. \n8. MINGARRA NEWS \nAs per tabled brochure. \n9. FUNDED AGENCY REVIEW \nRef~r Section A, No.11. \n10. C R O P P- Mass Count \nArchbishop spoke to this \nin the Senate recently. \nMass count and income. \nEvangelisation. \nand the discussion held \nComments on link between \nBrief discussion on \n11 . UNITING CHURCH GENERAL SYNOD - Representative for \nOpening Service of Worship, September 24th, 1995. \nBishop Deakin has agreed to attend. \n12. XAVIER CONVENTION- \"Come and See\" \nDiscussion on this Convention. Bishop Pell shared \na letter of concern regarding the Convention, \nasking questions on the policies of the organising \ngroup. \n13. RECTOR OF CORPUS CHRISTI COLLEGE \nArchbishop noted that procedures relating to \nrenewal of term of Rector of CCC are in progress. \n14. FATHER DUC TIEN \n1 5. \nBishop Connors will meet with Father Tien to \ndiscuss facilities for social workers at \nVietnamese Centre and his position as Chaplain. \nCASTLEMAINE \nBishop O'Connell noted a visit \nparish. Father Kalka' s choice of \ni.e. Father Woodstock. \nto Castlemaine \nsupply priests, \n16. GENERAL COMMENTS ON CLERGY \nFather Rebeschini's health was mentioned. \nThe need for someone to fill Father Brian \nFleming's position was briefly raised. \nCTJH.221.06059.1167\n6 \nA new portrait of the Archbishop was discussed. \nOpinions sought. \nFather A. Spiering's move to Brunswick was noted. \nFinancial support \ndiscussed. \nfor Father Bongiorno was \nStipends: Payment of \nquestioned. \nPeter Murphy's \nStipend for Father Sean O'Connell noted. \nFather Nink - Bishop Pell noted his current. \nstipend \nBishop Deakin sought clarification on process of \nlaicisation of Michael Glennon. Monsignor Cudmore \nto follow up. \nArchbishop Little spoke of Father Dupuche's recent \nrequest for study leave. \n17. Bishop Connors commented on confusion over the \nstatus of the Feast of the Assumption. \n18. Bishop Deakin is following through with a meeting \non channels of communication between the PAB and \nthe PLB. \nNext Curia Meeting, Thursday, 31st August 1995, at \n2.00 pm. ",
+    "text_excerpt": "CTJH.221.06059.1162\nSECTION A \nMINUTES OF CURIA MEETING \nTHURSDAY, 17TH AUGUST 1995 \n1. PROPERTY UPDATE \nAs tabled. \n2. PARISH MATTERS \nWest Melbourne \nMr. Exell noted a meeting on future of \nChurch buildings to be held soon. \nWest St. Kilda \nCroydon \nFather Ernie Smith briefed Mr. Exell on \nre-development of parish school. Further \ndiscussion was held on development of \nparishes in the bay area. Can the \ndiocese, Mr. Exell asked, advise on the \ndevelopment of significant assets in the \nbay area? Discussion on ownership of \nvarious assets in this area. \nAs per property update. \nCastlemaine \nRetirement \nfor parish. \nfeasibility. \nFoundation property suggested \nMr. Exell was asked about its \nToo cold? \nCraigieburn \nUnfair dismissal case continuing. \ngoing through due process. \nSouth Melbourne \nAs per property update. \n3. MCQUADE ESTATE \nMr. Exell taking advice on this. \nIt is \nCTJH.221.06059.1163\n4. \n5. \n6. \n7. \n8. \n9. \n2 \nCALLANAN ESTATE \nPetition to Court for a negotiated settlement. \nST, VINCENT'S ORPHANAGE \nMr. Exell reported the Christian Brothers are \nseeking to approach Government to sell property to \nuse proceeds in new childcare services. There \nneeds to be recognition of earlier Archdiocesan \nuse of bl,;.ilding. \nST PATRICK'S CATHEDRAL PLACE DEVELOPMENT \nAs has been discussed. \nCATHEDRAL APPEAL RESTORATION \nFinal approval for Stage 4 has been given. \nINSURANCE OF CHURCH PROPERTY \nMr. Exell led discussion on \"leakage\" of \narchdiocesan institutions seeking insurance from \ninsurers other than CCI. Need to re-affirm \nunwritten policy that church property should \ninsure through CCI. Bishop Deakin noted: \na) parishes also looking to insure with \ninsurers for small claims; \nb) concern with CCI. Mr. Exell to \ninvestigate. \nSPF BOARD MEETING \nMr. Exell reported \nreport. Need for \nguidelines. \non annual meeting. A good \nfirm and balanced investment \n1 0 . PRIESTS' REMUNERATION FUND - Annual Meeting and \nRetirement Issues \nMr. Exell hopes the next meeting will go well. \n11. AGENCY REVIEW \nBishop Connors noted that three people have been \ninterviewed for position to lead review. \nDiscussion was held on various candidates. A \nbrief mention was made of CPFC employment budget \nin relation to agency review. \n12. CATHOLIC FAMILY WELFARE BUREAU - Financial Update \nAnnual finances to June. Mr. Exell reported were \ngood. \nCTJH.221.06059.1164\n1 3. \n14. \n1 5. \n16. \n3 \nSALES TAX \nMr. Exell reported that the Tax Office is \ninquiring into sales tax issues relating to CEO \ncars. Mr. Exell to be kept advised. \nEXTERNAL INVESTMENT \nMr. Exell reported that monies have been put out \nto external investors as per Financial Council's \ndecision. \nCPFC - Employment Issues \nRefer No.11. \nCLIFTON HILL PROJECT \nThis is reported to be progressing well. \n11. v.c.s.A. \nChange to Constitutions. Taking advice of \nEducation Office. Mr, Exell to report back. \n18. RICE VILLAGE \nThis is progressing well, it was reported. \n19. CORPUS CHRISTI GREENVALE \nMr. Exell reported that he has been advised that \ntax deductibility has been granted to the \nCommunity. Request will be made to Archbishop's \nCharitable Fund. \n20. FERNHILL HOSTEL \nReport on development of a new Management style \nbeing introduced. Request for Title by a non­\nparish Manager refused at this stage. \n21 . NEW HYMNAL \nMr. Exell noted that the new Hymnal will soon be \nreleased. He also noted that the Liturgy Seminar \ncosts have been covered. \nBishop Deakin made two inquiries. Is Central \nCatholic Library still selling Bishop Spong's \nbooks? Question to Mr. Exell regarding business \nbeing conducted on parish property and its effect \non land taxes. Mr. Exell to investigate. \nCTJH.221.06059.1165\nSECTION B \n1 • MANIFOLD HEIGHTS PARISH \nThe Archbishop led a discussion on the situation \nand its consequences. Further discussion followed \nand concerns expressed. The .question was asked, \nis a reconciliation process possible? It was \nnoted that Bishop Connors and Monsignor Jim Murray \nwill confer with Father Burns. \n2. FUNDED AGENCY \nRefer Section A, No.11. \n3. YEAR 2000 \nBishop Connors reported that Sister Brabender has \nbeen asked to study material available. He noted \nthat Bishop Michael Putney is Co-ordinator in \nBrisbane of Year 2000. Advice from others is \nbeing sought. \n4. FATHER MICHAEL RAFTER \nDiscussions on his health and position as PP. \nAlso discussion on Father Val Maglica and parish. \nMonsignor Cudmore to follow up. General \ndiscussion followed. \n5. FATHER KEVIN O'DONNELL \nMonsignor Cudmore noted that parish priests from \nparishes where Father O'Donnell had been \nministering are to meet and discuss progress of \nwhat is being done regarding a healing process. \nHomilies of Father Ted Teal and Tony Guelen were \nnoted. Monsignor Cudmore suggested that a \npastoral letter from the Archbishop could be \npossible. The timing of this is important. \nFather Bongiorno's and Father Gannon's current \nposition were both briefly mentioned. \nUpdate on Helen Last's response to reported \ncomments in In Fidelity. \n6. ROYAL MELBOURNE HOSPITAL \nMonsignor Cudmore reported that when Parish Priest \nof West Melbourne was not available, he has \nsuggested that the Parish Priest of the sick \nperson attend. Is this how it should be? \nGeneral discussion on chaplaincy in the future. \nCTJH.221.06059.1166\n7. \n5 \nHADFIELD \nAs per Mr. Exell' s memorandum. Bishop O'Connell \nspoke on the life and strategies of this parish. \n8. MINGARRA NEWS \nAs per tabled brochure. \n9. FUNDED AGENCY REVIEW \nRef~r Section A, No.11. \n10. C R O P P- Mass Count \nArchbishop spoke to this \nin the Senate recently. \nMass count and income. \nEvangelisation. \nand the discussion held \nComments on link between \nBrief discussion on \n11 . UNITING CHURCH GENERAL SYNOD - Representative for \nOpening Service of Worship, September 24th, 1995. \nBishop Deakin has agreed to attend. \n12. XAVIER CONVENTION- \"Come and See\" \nDiscussion on this Convention. Bishop Pell shared \na letter of concern regarding the Convention, \nasking questions on the policies of the organising \ngroup. \n13. RECTOR OF CORPUS CHRISTI COLLEGE \nArchbishop noted that procedures relating to \nrenewal of term of Rector of CCC are in progress. \n14. FATHER DUC TIEN \n1 5. \nBishop Connors will meet with Father Tien to \ndiscuss facilities for social workers at \nVietnamese Centre and his position as Chaplain. \nCASTLEMAINE \nBishop O'Connell noted a visit \nparish. Father Kalka' s choice of \ni.e. Father Woodstock. \nto Castlemaine \nsupply priests, \n16. GENERAL COMMENTS ON CLERGY \nFather Rebeschini's health was mentioned. \nThe need for someone to fill Father Brian \nFleming's position was briefly raised. \nCTJH.221.06059.1167\n6 \nA new portrait of the Archbishop was discussed. \nOpinions sought. \nFather A. Spiering's move to Brunswick was noted. \nFinancial support \ndiscussed. \nfor Father Bongiorno was \nStipends: Payment of \nquestioned. \nPeter Murphy's \nStipend for Father Sean O'Connell noted. \nFather Nink - Bishop Pell noted his current. \nstipend \nBishop Deakin sought clarification on process of \nlaicisation of Michael Glennon. Monsignor Cudmore \nto follow up. \nArchbishop Little spoke of Father Dupuche's recent \nrequest for study leave. \n17. Bishop Connors commented on confusion over the \nstatus of the Feast of the Assumption. \n18. Bishop Deakin is following through with a meeting \non channels of communication between the PAB and \nthe PLB. \nNext Curia Meeting, Thursday, 31st August 1995, at \n2.00 pm. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.1162",
+        "CTJH.221.06059.1163",
+        "CTJH.221.06059.1164",
+        "CTJH.221.06059.1165",
+        "CTJH.221.06059.1166",
+        "CTJH.221.06059.1167"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.1162",
+        "CTJH.221.06059.1163",
+        "CTJH.221.06059.1164",
+        "CTJH.221.06059.1165",
+        "CTJH.221.06059.1166",
+        "CTJH.221.06059.1167"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "As per property update",
+        "7",
+        "1 5"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<15351F03E23BEB4CA0A914DD78FBAD1F><5268425063AC2A4E87F532F4B774127F>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.1162 SECTION A"
+    ]
+  },
+  "analysis_fingerprint": "3eedb09527889e4e2f3286874a2cd02296638abbb291966259794438f8db4d11",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d7c328a5c2ebefebb2a3b98406f422bd216685446473b25c64a1bc64aa6e85b.v001.json"
+}

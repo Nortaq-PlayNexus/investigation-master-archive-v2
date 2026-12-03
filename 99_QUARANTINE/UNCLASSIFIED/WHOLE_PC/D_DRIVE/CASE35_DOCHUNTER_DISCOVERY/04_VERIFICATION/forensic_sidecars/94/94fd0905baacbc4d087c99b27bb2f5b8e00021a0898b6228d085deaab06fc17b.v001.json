@@ -1,0 +1,149 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158720.9183536,
+  "sha256": "94fd0905baacbc4d087c99b27bb2f5b8e00021a0898b6228d085deaab06fc17b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02004.0031.pdf",
+    "name": "CTJH.222.02004.0031.pdf",
+    "size": 130789,
+    "mtime": 1795424546.964038,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e330d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02004.0031.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02004.0031.pdf",
+      "retrieved_at": "2026-12-01T20:58:40Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02004.0031.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02004.0031",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02004.0031.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02004.0031.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.3",
+    "bytes": 130789,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ë]Ø1Z¿\u0007N±G‡êÂHPù",
+      "‰$TÐLBéM±‚î\bHþ\b\r"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151020165610+11'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20151020165610+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-20T05:56:10",
+      "xmp_modify_date": "2015-10-20T05:56:10",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2015-10-20T05:56:10",
+      "xmpmm_document_id": "uuid:c7e0f827-bc90-4f61-b556-23ede3b3ed4b",
+      "xmpmm_instance_id": "uuid:832a0d14-d17c-4a58-a0a8-68fd5575361e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 619,
+          "has_text": true,
+          "image_count": 7,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 605.16,
+            "top": 849.6,
+            "width": 605.16,
+            "height": 849.6
+          },
+          "crop_box": {
+            "left": 4.67999,
+            "bottom": 3.60001,
+            "right": 600.12,
+            "top": 846.0,
+            "width": 595.44001,
+            "height": 842.39999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "28e68ab921cfc35a886bbabf6acda6f9a9783958744887bd9c87398f16cd8a51",
+    "text_chars": 619,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\94\\94fd0905baacbc4d087c99b27bb2f5b8e00021a0898b6228d085deaab06fc17b.v001.txt",
+    "text": "St. Patrick' s Cathedral. \nMelbourne. Vie.. 3002 \n( . r ,. . : 7th November , 1986 . \nReverend T.M. Doyle, \nDirector, \nCatholic Education Office. \nDear Father Doyle, \nWith your letter 5th November , 1986, \nI have received a copy of the~port prepared by Mr. \nAllan Dooley regarding the sit t · n at Doveton on the \nresignation of Mr. Graeme Slee as Principal of Holy \nFamily Primary School. \ninformation. \nhistory. \nI am very grateful indeed for this \nIt provides further details on a harrowing \nWith cordial greetings and best wishes, \nI remain , \nSincerely yours in Christ , \n--!J-\n• \nOF MELBOURNE CTJH.222.02004.0031\n",
+    "text_excerpt": "St. Patrick' s Cathedral. \nMelbourne. Vie.. 3002 \n( . r ,. . : 7th November , 1986 . \nReverend T.M. Doyle, \nDirector, \nCatholic Education Office. \nDear Father Doyle, \nWith your letter 5th November , 1986, \nI have received a copy of the~port prepared by Mr. \nAllan Dooley regarding the sit t · n at Doveton on the \nresignation of Mr. Graeme Slee as Principal of Holy \nFamily Primary School. \ninformation. \nhistory. \nI am very grateful indeed for this \nIt provides further details on a harrowing \nWith cordial greetings and best wishes, \nI remain , \nSincerely yours in Christ , \n--!J-\n• \nOF MELBOURNE CTJH.222.02004.0031\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02004.0031"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02004.0031"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<EB5DD8315ABF074EB14782EAC24850F9><8B2454D04C42E94DB191EE0848FE080D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "St. Patrick' s Cathedral. Melbourne. Vie.. 3002"
+    ]
+  },
+  "analysis_fingerprint": "b7d228cef3e3763a4184f0255f8dee11c75e87bfa2738b9e9accce7721488de7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\94\\94fd0905baacbc4d087c99b27bb2f5b8e00021a0898b6228d085deaab06fc17b.v001.json"
+}

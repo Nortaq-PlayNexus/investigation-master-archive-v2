@@ -1,0 +1,147 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155218.144515,
+  "sha256": "f3e9801ccd82a980c378734933d8e76a4580d6f3d7a1a8cf638b354ab69b0398",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09013.0246.pdf",
+    "name": "CTJH.221.09013.0246.pdf",
+    "size": 24427,
+    "mtime": 1795423733.901093,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09013.0246.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09013.0246.pdf",
+      "retrieved_at": "2026-12-01T20:00:18Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09013.0246.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.09013.0246",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.09013.0246.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.09013.0246.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 24427,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "©¥ÜU\nŠœB¸pÑ*hhÐr",
+      "º¢‹\u00041ùqC¡¨Q©)ÛÕA"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133204+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133204+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:04",
+      "xmp_modify_date": "2015-11-23T02:32:04",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:04",
+      "xmpmm_document_id": "uuid:df56627a-21d3-4608-8cb8-da94621945b6",
+      "xmpmm_instance_id": "uuid:3e551463-a02f-4812-aa91-252f508056ac",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 27,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.48,
+            "width": 596.88,
+            "height": 843.48
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "7cd6770629cb6df93855d8d04bcecb337a128cd265d844dec880ca7b622a8b06",
+    "text_chars": 27,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f3\\f3e9801ccd82a980c378734933d8e76a4580d6f3d7a1a8cf638b354ab69b0398.v001.txt",
+    "text": "CTJH.221.09013.0246\nt \nO,N ",
+    "text_excerpt": "CTJH.221.09013.0246\nt \nO,N "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.09013.0246"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.09013.0246"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A9A5DC550A979C42B870D12A6868D072><BAA2880431F97143A1A851A929DBD541>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.09013.0246 t"
+    ]
+  },
+  "analysis_fingerprint": "a08b112c34d85e8af20591161ba346c2759d60a9fee6bc076c14afa546597aae",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f3\\f3e9801ccd82a980c378734933d8e76a4580d6f3d7a1a8cf638b354ab69b0398.v001.json"
+}

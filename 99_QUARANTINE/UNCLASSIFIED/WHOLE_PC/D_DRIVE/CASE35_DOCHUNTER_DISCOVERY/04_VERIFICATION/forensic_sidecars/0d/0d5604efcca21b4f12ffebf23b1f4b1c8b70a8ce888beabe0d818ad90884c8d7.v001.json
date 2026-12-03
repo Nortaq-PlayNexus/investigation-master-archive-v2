@@ -1,0 +1,263 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152442.3244781,
+  "sha256": "0d5604efcca21b4f12ffebf23b1f4b1c8b70a8ce888beabe0d818ad90884c8d7",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0300.pdf",
+    "name": "CTJH.221.06059.0300.pdf",
+    "size": 229940,
+    "mtime": 1795423492.1827297,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0300.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0300.pdf",
+      "retrieved_at": "2026-12-01T19:14:01Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0300.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0300",
+      "CTJH.221.06059.0301",
+      "CTJH.221.06059.0302",
+      "CTJH.221.06059.0303",
+      "CTJH.221.06059.0304",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0300.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0300.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 229940,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "57270bd63084f74bb90609d76a1632db",
+        "truncated": false
+      },
+      {
+        "hex": "669945f07a16d043b35a5234b80db63c",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109190416+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109190416+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:04:16",
+      "xmp_modify_date": "2015-11-09T08:04:16",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:04:16",
+      "xmpmm_document_id": "uuid:3559735e-a4bd-4660-baa8-58f54f891499",
+      "xmpmm_instance_id": "uuid:3b36e90e-ee4b-4bdf-b79b-c553b1fcc691",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 11,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1304,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1583,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1461,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1592,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1239,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "cf4faacb09ab8d06769e4dd2edcea85f3a6b517cef80c054d3338752839d3b85",
+    "text_chars": 7183,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d5604efcca21b4f12ffebf23b1f4b1c8b70a8ce888beabe0d818ad90884c8d7.v001.txt",
+    "text": "CTJH.221.06059.0300\nSECTION A \nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 3RD AUGUST, 1995 \nMeeting began with \nAssociates Contract. \nthen text agreed upon. \na review of the Pastoral \nSome sections were amended, \n1 . PROPERTY UPDATE \nMr. Exell commented briefly on purchases and \nsales. Included in this section was a brief \ndiscussion on procedures involved in the decision \nto establish new schools. Lines of command need \nsome clarification. It was noted that the \nDevelopment Committee needed to discuss this \ntopic. Could a meeting be called on this ? \nItem 17 was brought forward to be included in this \ndiscussion. The Bellarine Peninsular Schools. \nDiscussion on the development of new primary and \nsecondary schools on the Peninsular. \n2. PARISH MATTERS \nWest Melbourne \nHadfield \nWider discussions are needed with Father \nSierakowski regarding the future of Church \nand presbytery before further monies are \nspent. Archbishop spoke on opinions \nregarding people using presbytery as a \nbusiness address. \nMr. Exell \ndifficulties. \nnoted its financial \nCraigieburn \nThere has been a personnel problem. A \nmeeting is to be held on this to come to \nsome resolutions. \nBrunswick \nThe presbytery is being cleared of \ntenants. Mr Exell noted that finance is \nunder control in both parish and school. \nCTJH.221.06059.0301\n2 \nCroydon \nSale of land is pending. \n3. PARISH INCOME AND EXPENDITURE \nRefer to handout on figures. Mr. Exell led the \nCuria through some figures prepared on parish \nincomes and expenditure, relating them to Mass \nattendance. He noted contracting of financial \nbase. Parish quotas and funded agencies both need \nto be consi0~red in terms of these figures on \nparish income and expenditure. How do these \nfigures relate to agency reviews now under way? \nNeed was noted of a broader review of all diocesan \nagencies. \n4. CATHEDRAL PLACE NEGOTIATIONS \nRefer page 3 of purchase status report. \n5. ST. PATRICK'S CATHEDRAL \nStage 4 planning underway. \n6. AGENCY REVIEW \nRefer item No. 3. After \nagencies a broader diocesan \nfrom this. \npresent review of \nreview should flow \n7. A. C. U. - history of Christ Campus \nCoverage of recent events of the College have been \nworked on for a history of Christ College soon to \nbe published. \n8. FATHER CASEY \nCoverage of some of his expenses discussed. Judged \nthat diocese should accept this item for payment. \n9.. MASTER PLANNING IMPLEMENTATION COMMITTEE \nCathedral College site was discussed. The \nquestion was asked could diocesan administration \nmove to a central site or remain divided on two \nsites? A discussion was held on this. \n10. CHALDEANS \nMr. Exell noted that we are giving them some \nassistance for purchase of the new Church site. \n11. HOLY LAND \nMr. Exell noted that a letter of thanks had been \nreceived from The Holy Land Commissariat. \n12. CROATIAN COMMUNITY \nThis debate hopefully coming to a conclusion. \nCTJH.221.06059.0302\n13. \n3 \nPASTORAL ASSOCIATES Contracts, Standing \nCommittee Minutes \nThe Archbishop commented on some points of Minutes \nregarding appointment and Contracts for Pastoral \nAssociates. \n14. Y.C.W. \nReport on YCW noted and briefly discussed. \n1 5. PAY TV· PROPOSAL FROM FATHER MICHAEL KELLY .;;ipd \nletter by Peter Thomas \nPeter Thomas' letter of response to questions in \nconnection regarding Pay TV were noted. He \nsupported free to air idea. Grant was noted to \nFather Michael Kelly to provide a survey of what \nis possible regarding Pay TV. On a basis of this \nsurvey on Pay TV, a professional approach can be \nmade to the Bishops' Conference. Discussion held \non Father Michael Kelly and his position in the \nmedia. \n16. ABORIGINAL CATHOLIC MINISTRY \nA letter requesting some help from Mrs. Vicki \nWalker was referred to. \n17. BELLARINE PENINSULAR SCHOOLS \nRefer to item 1 above. \n18. THE ESTATE OF ETHEL SHEENAN \nMr. Exell noted that a question needs to be \ncleared up on the phrasing used in the Will of \nEthel Sheenan. \nSECTION B \n1 \n. PARISH PASTORAL COUNCIL GUIDELINES \nA suggestion was made that Father Ian Waters be \nasked to comment on Guidelines for a canonical \nopinion. \n2. N.C.P., A.C.C., APREL \nThe Archbishop briefly noted the progress of these \ngroups. \n3. PASTORAL LEADERSHIP MODEL \nPort Melbourne It was noted that this \nparish could be a \npossibility for pastoral \nleadership model. Reactions \nof local clergy were noted. \nCTJH.221.06059.0303\n4 \nAspendale Father Bill Gill has been \ninformed about Aspendale as \na parish to be included in \npastoral leadership model. \nQuestions arising from Sister Mary Wright' s \narticle and their implications for pastoral \nleadership model were discussed. Copy of article \nto be sent to the Pastoral Leadership Board. This \narticle is included in the \"Proceedings of the \nTwenty-Eights Annual Conference of the Canon Law \n~ociety of Australia and New Zealand, Pgs. 120 -\n129.\" Broader issues were discussed of questions \nof Communion services and position of diocese \nlacking priests. Bishop 0' Connell nuanced Sister \nWright's article and general issues involved with \na brief discussion on the relationship between law \nand life. \n4. NATIONAL PLANNERS NATIONAL CONFERENCE \nProceedings of this Conference were noted. \n5. C.T.C. MASTER'S REPORT \nCopy of the report \nDiscussion on matters \nQuestions of integration \nactivities. \nwas given to Bishops. \narising from Minutes. \nof YTU and CTC and ACU \n6. FATHER FRANCIS DE SALES \nVicar General reported on a letter from his Bishop \nre Father De Sales' position. Vicar General to \nfollow up. \n7. FATHER G. FITZGERALD \nVicar General spoke to some reports and led \ndiscussion. \n8. FATHER T. EAMES \nVicar General reported on Father Earns' present \nposition. \n9. FATHER K. O'DONNELL \nVicar General reported on Father O'Donnell's \npresent position. \n10. FATHER PAUL BERNIER SSS \nVicar General reported on Father Bernier's \ninvitation to speak to priests of diocese. This \nseries of talks is to be hosted by the Blessed \nSacrament Fathers. \nCTJH.221.06059.0304\n5 \n11. PRAYER AND SPIRITUALITY CONFERENCE \nA query on advertising this via the Vicar \nGeneral's Newsletter. \n12. FATHER G. REDFERN \nVicar general reported on his position. \n13. NEWMAN MASS \nFather John Spillane project to be advertised in \nVicar General's Newsletter. \n14. KNIGHTS OF THE SOUTHERN CROSS \nVicar General reported on cessation of Victorian \nChapter from the national group. \n15. INFIDELITY MAGAZINE ARTICLE \n16. \nHow will the article quoting Helen Last be \nresponded to? Vicar General discussed the role of \nHelen Last. Is she a pastoral advocate or \npastoral support? Tony Darvall is awaiting \ninstructions from Vicar General on how best to \nrespond. Questions also arose about Miss Last' s \nfiles. Do we need legal advice on this? \nFATHER T. BURNS \nDiscussion on possible re-appointment. \nGeneral led discussion on this. \nVicar \n17. WESTERN PLAINS DEANERY \nThere was a brief discussion on this name change. \n18. HOSPITALS SITUATION \n1 9. \nUpdate re meeting with Religious on this issue. \nArchbishop updated the situation for Curia. \nREPORT ON MEETING OF VICTORIAN REPS. \nCONFERENCES OF LEADERS OF RELIGIOUS INSTITUTES \nThis was briefly noted. \nOF \nNext Curia meeting, 2.00 pm Thursday, 17th August 1995. ",
+    "text_excerpt": "CTJH.221.06059.0300\nSECTION A \nMINUTES OF CURIA MEETING \nHELD ON THURSDAY, 3RD AUGUST, 1995 \nMeeting began with \nAssociates Contract. \nthen text agreed upon. \na review of the Pastoral \nSome sections were amended, \n1 . PROPERTY UPDATE \nMr. Exell commented briefly on purchases and \nsales. Included in this section was a brief \ndiscussion on procedures involved in the decision \nto establish new schools. Lines of command need \nsome clarification. It was noted that the \nDevelopment Committee needed to discuss this \ntopic. Could a meeting be called on this ? \nItem 17 was brought forward to be included in this \ndiscussion. The Bellarine Peninsular Schools. \nDiscussion on the development of new primary and \nsecondary schools on the Peninsular. \n2. PARISH MATTERS \nWest Melbourne \nHadfield \nWider discussions are needed with Father \nSierakowski regarding the future of Church \nand presbytery before further monies are \nspent. Archbishop spoke on opinions \nregarding people using presbytery as a \nbusiness address. \nMr. Exell \ndifficulties. \nnoted its financial \nCraigieburn \nThere has been a personnel problem. A \nmeeting is to be held on this to come to \nsome resolutions. \nBrunswick \nThe presbytery is being cleared of \ntenants. Mr Exell noted that finance is \nunder control in both parish and school. \nCTJH.221.06059.0301\n2 \nCroydon \nSale of land is pending. \n3. PARISH INCOME AND EXPENDITURE \nRefer to handout on figures. Mr. Exell led the \nCuria through some figures prepared on parish \nincomes and expenditure, relating them to Mass \nattendance. He noted contracting of financial \nbase. Parish quotas and funded agencies both need \nto be consi0~red in terms of these figures on \nparish income and expenditure. How do these \nfigures relate to agency reviews now under way? \nNeed was noted of a broader review of all diocesan \nagencies. \n4. CATHEDRAL PLACE NEGOTIATIONS \nRefer page 3 of purchase status report. \n5. ST. PATRICK'S CATHEDRAL \nStage 4 planning underway. \n6. AGENCY REVIEW \nRefer item No. 3. After \nagencies a broader diocesan \nfrom this. \npresent review of \nreview should flow \n7. A. C. U. - history of Christ Campus \nCoverage of recent events of the College have been \nworked on for a history of Christ College soon to \nbe published. \n8. FATHER CASEY \nCoverage of some of his expenses discussed. Judged \nthat diocese should accept this item for payment. \n9.. MASTER PLANNING IMPLEMENTATION COMMITTEE \nCathedral College site was discussed. The \nquestion was asked could diocesan administration \nmove to a central site or remain divided on two \nsites? A discussion was held on this. \n10. CHALDEANS \nMr. Exell noted that we are giving them some \nassistance for purchase of the new Church site. \n11. HOLY LAND \nMr. Exell noted that a letter of thanks had been \nreceived from The Holy Land Commissariat. \n12. CROATIAN COMMUNITY \nThis debate hopefully coming to a conclusion. \nCTJH.221.06059.0302\n13. \n3 \nPASTORAL ASSOCIATES Contracts, Standing \nCommittee Minutes \nThe Archbishop commented on some points of Minutes \nregarding appointment and Contracts for Pastoral \nAssociates. \n14. Y.C.W. \nReport on YCW noted and briefly discussed. \n1 5. PAY TV· PROPOSAL FROM FATHER MICHAEL KELLY .;;ipd \nletter by Peter Thomas \nPeter Thomas' letter of response to questions in \nconnection regarding Pay TV were noted. He \nsupported free to air idea. Grant was noted to \nFather Michael Kelly to provide a survey of what \nis possible regarding Pay TV. On a basis of this \nsurvey on Pay TV, a professional approach can be \nmade to the Bishops' Conference. Discussion held \non Father Michael Kelly and his position in the \nmedia. \n16. ABORIGINAL CATHOLIC MINISTRY \nA letter requesting some help from Mrs. Vicki \nWalker was referred to. \n17. BELLARINE PENINSULAR SCHOOLS \nRefer to item 1 above. \n18. THE ESTATE OF ETHEL SHEENAN \nMr. Exell noted that a question needs to be \ncleared up on the phrasing used in the Will of \nEthel Sheenan. \nSECTION B \n1 \n. PARISH PASTORAL COUNCIL GUIDELINES \nA suggestion was made that Father Ian Waters be \nasked to comment on Guidelines for a canonical \nopinion. \n2. N.C.P., A.C.C., APREL \nThe Archbishop briefly noted the progress of these \ngroups. \n3. PASTORAL LEADERSHIP MODEL \nPort Melbourne It was noted that this \nparish could be a \npossibility for pastoral \nleadership model. Reactions \nof local clergy were noted. \nCTJH.221.06059.0303\n4 \nAspendale Father Bill Gill has been \ninformed about Aspendale as \na parish to be included in \npastoral leadership model. \nQuestions arising from Sister Mary Wright' s \narticle and their implications for pastoral \nleadership model were discussed. Copy of article \nto be sent to the Pastoral Leadership Board. This \narticle is included in the \"Proceedings of the \nTwenty-Eights Annual Conference of the Canon Law \n~ociety of Australia and New Zealand, Pgs. 120 -\n129.\" Broader issues were discussed of questions \nof Communion services and position of diocese \nlacking priests. Bishop 0' Connell nuanced Sister \nWright's article and general issues involved with \na brief discussion on the relationship between law \nand life. \n4. NATIONAL PLANNERS NATIONAL CONFERENCE \nProceedings of this Conference were noted. \n5. C.T.C. MASTER'S REPORT \nCopy of the report \nDiscussion on matters \nQuestions of integration \nactivities. \nwas given to Bishops. \narising from Minutes. \nof YTU and CTC and ACU \n6. FATHER FRANCIS DE SALES \nVicar General reported on a letter from his Bishop \nre Father De Sales' position. Vicar General to \nfollow up. \n7. FATHER G. FITZGERALD \nVicar General spoke to some reports and led \ndiscussion. \n8. FATHER T. EAMES \nVicar General reported on Father Earns' present \nposition. \n9. FATHER K. O'DONNELL \nVicar General reported on Father O'Donnell's \npresent position. \n10. FATHER PAUL BERNIER SSS \nVicar General reported on Father Bernier's \ninvitation to speak to priests of diocese. This \nseries of talks is to be hosted by the Blessed \nSacrament Fathers. \nCTJH.221.06059.0304\n5 \n11. PRAYER AND SPIRITUALITY CONFERENCE \nA query on advertising this via the Vicar \nGeneral's Newsletter. \n12. FATHER G. REDFERN \nVicar general reported on his position. \n13. NEWMAN MASS \nFather John Spillane project to be advertised in \nVicar General's Newsletter. \n14. KNIGHTS OF THE SOUTHERN CROSS \nVicar General reported on cessation of Victorian \nChapter from the national group. \n15. INFIDELITY MAGAZINE ARTICLE \n16. \nHow will the article quoting Helen Last be \nresponded to? Vicar General discussed the role of \nHelen Last. Is she a pastoral advocate or \npastoral support? Tony Darvall is awaiting \ninstructions from Vicar General on how best to \nrespond. Questions also arose about Miss Last' s \nfiles. Do we need legal advice on this? \nFATHER T. BURNS \nDiscussion on possible re-appointment. \nGeneral led discussion on this. \nVicar \n17. WESTERN PLAINS DEANERY \nThere was a brief discussion on this name change. \n18. HOSPITALS SITUATION \n1 9. \nUpdate re meeting with Religious on this issue. \nArchbishop updated the situation for Curia. \nREPORT ON MEETING OF VICTORIAN REPS. \nCONFERENCES OF LEADERS OF RELIGIOUS INSTITUTES \nThis was briefly noted. \nOF \nNext Curia meeting, 2.00 pm Thursday, 17th August 1995. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0300",
+        "CTJH.221.06059.0301",
+        "CTJH.221.06059.0302",
+        "CTJH.221.06059.0303",
+        "CTJH.221.06059.0304"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0300",
+        "CTJH.221.06059.0301",
+        "CTJH.221.06059.0302",
+        "CTJH.221.06059.0303",
+        "CTJH.221.06059.0304"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<57270BD63084F74BB90609D76A1632DB><669945F07A16D043B35A5234B80DB63C>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0300 SECTION A"
+    ]
+  },
+  "analysis_fingerprint": "168c1701c986353d3c9c644cdb4e81c4554e8e2fecd6448c2acd679eebd3d7e0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d5604efcca21b4f12ffebf23b1f4b1c8b70a8ce888beabe0d818ad90884c8d7.v001.json"
+}

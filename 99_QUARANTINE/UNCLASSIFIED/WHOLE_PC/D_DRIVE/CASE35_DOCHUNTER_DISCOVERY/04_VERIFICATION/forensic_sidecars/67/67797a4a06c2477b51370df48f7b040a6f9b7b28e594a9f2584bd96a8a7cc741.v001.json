@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144968.7137194,
+  "sha256": "67797a4a06c2477b51370df48f7b040a6f9b7b28e594a9f2584bd96a8a7cc741",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0136.0003.0053.pdf",
+    "name": "COM.0136.0003.0053.pdf",
+    "size": 7260,
+    "mtime": 1795421751.8876803,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0136.0003.0053.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0136.0003.0053.pdf",
+      "retrieved_at": "2026-12-01T17:09:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0136.0003.0053.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0136.0003.0053"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 7260,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120821135943+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Mon Aug 20 23:22:32 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 968,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.0,
+            "top": 834.0,
+            "width": 589.0,
+            "height": 834.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.0,
+            "top": 834.0,
+            "width": 589.0,
+            "height": 834.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "450dabd46bd10dbd51f6e8f4b76dc5456dcec5f26789821809c2555681fcb794",
+    "text_chars": 968,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\67\\67797a4a06c2477b51370df48f7b040a6f9b7b28e594a9f2584bd96a8a7cc741.v001.txt",
+    "text": "19 April, 1995\nReverend Gerard Beasley PP\nPriests' Retirement Foundation\nPO Box 239\nFOOTSCRAY VIC 3011\nDear Gerry,\nI have discussed your letter of 11 April, 1995 with theArchbishop, who\nis still concerned about beingseen to disclaim all responsibility for the actions\nof priests guilty of misdemeanours. He is alsoconcerned about the risk of\nunfavourable publicity if itwere perceived that he, even indirectly, provided\nincome for someone guilty of a misdemeanour.\nIn discussion, the Archbishop threw in these two ideasas possibilities:\n1.Could the Foundation establisha charitable grant to which application\ncould be made in special circumstances?\n2.Should the St Patrick's Assistance Trust Fund be looked at?If it is not\nconnected with the Archbishop, itmay be able to be revamped to extend to\ncases such as Des Gannon's.\nWith kind regards and every best wish,\nYours sincerely,\nL/\nVery Rev. Ian B. Waters\nfor Rev. Mons. G. A. Cudmore\nVicar General\nCOM.0136.0003.0053",
+    "text_excerpt": "19 April, 1995\nReverend Gerard Beasley PP\nPriests' Retirement Foundation\nPO Box 239\nFOOTSCRAY VIC 3011\nDear Gerry,\nI have discussed your letter of 11 April, 1995 with theArchbishop, who\nis still concerned about beingseen to disclaim all responsibility for the actions\nof priests guilty of misdemeanours. He is alsoconcerned about the risk of\nunfavourable publicity if itwere perceived that he, even indirectly, provided\nincome for someone guilty of a misdemeanour.\nIn discussion, the Archbishop threw in these two ideasas possibilities:\n1.Could the Foundation establisha charitable grant to which application\ncould be made in special circumstances?\n2.Should the St Patrick's Assistance Trust Fund be looked at?If it is not\nconnected with the Archbishop, itmay be able to be revamped to extend to\ncases such as Des Gannon's.\nWith kind regards and every best wish,\nYours sincerely,\nL/\nVery Rev. Ian B. Waters\nfor Rev. Mons. G. A. Cudmore\nVicar General\nCOM.0136.0003.0053"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0136.0003.0053"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "19 April, 1995 Reverend Gerard Beasley PP"
+    ]
+  },
+  "analysis_fingerprint": "69d6cde1703a8d13ece51f163fd4b9bc3ecaee43d1b71956e75e2dd0ed535c73",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\67\\67797a4a06c2477b51370df48f7b040a6f9b7b28e594a9f2584bd96a8a7cc741.v001.json"
+}

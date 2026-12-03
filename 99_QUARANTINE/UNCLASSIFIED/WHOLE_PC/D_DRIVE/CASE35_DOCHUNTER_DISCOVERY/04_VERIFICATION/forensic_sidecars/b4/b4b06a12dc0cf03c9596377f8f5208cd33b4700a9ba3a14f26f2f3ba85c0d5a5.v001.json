@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144658.470603,
+  "sha256": "b4b06a12dc0cf03c9596377f8f5208cd33b4700a9ba3a14f26f2f3ba85c0d5a5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0080.0002.0064_R.pdf",
+    "name": "COM.0080.0002.0064_R.pdf",
+    "size": 2517668,
+    "mtime": 1795421702.903833,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0080.0002.0064_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0080.0002.0064_R.pdf",
+      "retrieved_at": "2026-12-01T17:04:17Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0080.0002.0064_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "COM.0080.0002.0064_R",
+      "COM.0080.0002.0065_R",
+      "COM.0080.0002.0066_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2517668,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "f65003901c3e9f42a0f4d840710a80fd",
+        "truncated": false
+      },
+      ".$Ý˚ª¼üO¡Çš~œJ^b"
+    ],
+    "metadata": {
+      "/Author": "kevin.hutchins",
+      "/CreationDate": "D:20151123153422+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151123153422+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "3:35 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "kevin.hutchins"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T04:34:22",
+      "xmp_modify_date": "2015-11-23T04:34:22",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-23T04:34:22",
+      "xmpmm_document_id": "uuid:c7750dc3-3103-4a01-81c2-8cb3829d66f8",
+      "xmpmm_instance_id": "uuid:ed67ed62-9dde-45c2-9bc6-95d2baa57fa4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2716,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3339,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1606,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c96278cc4f04b4096f7644738fd66571a55fbed90032b25f78f714a7847830f9",
+    "text_chars": 7663,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b4\\b4b06a12dc0cf03c9596377f8f5208cd33b4700a9ba3a14f26f2f3ba85c0d5a5.v001.txt",
+    "text": "~I I • •.' \nREDACTED \nMy full name \nNovember, 1959. \nConstable KERR of \naddress. \n \nstate•, \nis ~ I am 37 years born on the lBth of I ~h a daughter 10 years old. Senior Rutherglen Police is aware of my occupation and my current \nmstown area. My parents iiiiii \nilliamstown~.,............~___, \n, I am next jBTB ] and then company called Red Robbin. My \nup in the Catholic Religion. \n. I first went to Sacred Heart Primary Sc.hool. in Newport. When I was in Grade two we all left that school and transferred to Saint Mary's Primary School in Cecil Street Williamstown. \nWe walked to school each day. The complex at Cecil Street Williamstown consisted of Saint M·ary• s Church, Saint Mary's Primary School and the Presbytery where Father FASCIALE and another Priest, I cannot reme~er his name resided. \nThe School was ran by the Nuns who actually lived in The Esplanade in Wiliiamstown. They travelled to the school each day to teach. Father FASCIALB was always present around the school and conducted the MASS each morning and the normal Church MASS over the weekend. \nAfter I left Primary School I attended at St Pauls Catholic College in Altona North. \nFather FASCIALE was of Italian backgro~nd. He became very friendly and had a good relationship with my parents who completely trusted him. He visited our home in Wiliamstown frequently during the years I attended St Marya Primary School and later when I went to St Pauls College. I think he had meals with us. We always attended the Mass as a family on Sunday and Father FASCIALB wae the attending Priest unti l he went to Yarraville. Sometimes the family went over to Yarraville for Mass there on Sunday. \nMy brothers and I often went to the Presbyt ery at Yarraville and counted the collection money for Father FAS~IALB, there was many a time when \\BTB I disappeared with FASCIALE in the Presbytery. for ·some .time. Some times FASCIALE would pick us up at our home and take .us· to the Presbytery in his car. \nFather FASCIALE was later transferred from St Mary's t o St Augustine fl Church in Sommer ville Road Yarraville. I think this would have been when l was in Form l or 2 and it would have been around 1973 to 1975. \nHe remained there (Yarraville) until· it became public notice t hat he had committed sex offences on children over the years. \nWhen I was at St Pauls College, Father FASCIALE would come around to our home and take my brothersBTB '!*'H•I, lim5jand myself on day trips. We travel led in his car whic reme er was ~t, i t was Black in colour. We sat in di fferent locations in the car. He had always packed a picnic lunch which usually consisted of Italian Br ead, cheese, Salami and bott les of beer. \nPS.1428.001.0001\nCOM.0080.0002.0064_R\n•' .. , \n\\ \n\" \n \nPage.2. \nI think my parents later found out about the beer and they told the Priest not to give us any more. \nWe often went to the Strand in Williamstown, the Strand is a Housing Estate on the Waterfront. We would also go to the Drive Inn Theatre at night at Altona, to Half Moon Bay at Sandringham and often we went to the Presbytery at St Augustines. I suppose I went on these outing about B times and I wou l d have gone to the Presbytery with him on numerous occasions . \n. I recall on a particular Sunday afternoon we were on an outinamwith Father FASCIALB at the Strand in Williamstown. IBTB I and IQ9•fit\"'ff( were with us; We were seated on a table in tne park riear the waterfront FASCIALR was seated beside me. We had been eating and having a beer. He suddenly put his hand under the table and grabbed me on the Penis. His hand wasn't there long because I reacted by pulling away and he immediately said \"Im sorry r dropped a piece of Bread. \" \nI didn't think any more of the incident. This would have occurred when \n~ - -¥'as . ~n Form One and I was about 13 years (1972). we went on daf trips with him after that but I got the feeling he didn't want to have anything to do with me . \n\". Not long after, I think it was during the summer period we went to the Altonei Drive Inn one night. The film we saw was \"To live and let die\" \nI was in the front seat of the car with FASCIALB and my brot hers '91'1'1•1and ~were in the back seat. I think he had also given us to some eer that \nAt one stage he gave f1'4''1'' and I some money and we went to the Drive Inn shop, we l:oug:J some cecream and when we got back to the car I saw FASCIALB an~ BTB in the back seat. They had a blanket over them from their waist down. ren n and I got into the front seat and watched the movie. I had no knowledge of what was happening in the back seat. \nIn the summer months I recall a trip we had to half Moon Bay in Sandringham with FASCIALE. It was a popular beach at the time for topless bathing. I remember BTB and 'dd'ff1ij1 also came with us. FASCIALE had a set of binoculars and we w re sitting on the cliffs above the beach w~ some of the topless girls with the glasses. At 9ne stage -FASCIALR and ~left \nus and walked further up the beach and into· th~ beach scrub. After they had been gone a little while I became was a bit suspicious. I walked up the \nbeach; I think 'f'M'\"d'! was with me, I went to see what BTB and Fasc iale were doing. I calle out to ~as I could actually see m for the scrub and shortly after he replie ~he was O.K. About 30 to 40 minutes later they \ncame back Clown to the cliff face where liJ1•&''9•1 and I were. \nOn a Sunday afternoon some months later, it was in the wi nter months, we went on a day trip with FASCIALE back to the STRAND. I thinkBTB was also there. We were seated on the same park bench. I remember was wearing a track suit and FASCIALE was seated beside me . We had been feeding \nthe swans and had been drinking alcohol. FASCIALE slid his hand inside my track suit pants and grabbed me on the penis. He started stroking my penis. I remember that I basically went into shock . . I got up . I was dumb founded I didn't know what to do or what to say. I can't remember if he said .anything. \n.................. .. •\"\"\"• ... - .. .... ... . ~ . \nPS.1428.001.0001\nCOM.0080.0002.0065_R\n• II  \n.. Page.3 . ·•. ··. \nLater during that day he told me not to say anything about what happened to anyone. When I got home I spoke to my mothe~, I told her that there was something wrong with PASCIALE, that he was touching us. I told her that I didn't what to go out with him any more. I cannot recall if I told her about what he did to me that day. \nI was in a situation where I felt violated me. I felt dirty. I felt I couldn't explain father, what FASCIALE had done to me. I was and something was wrong with to my parents, especially my ry suspicious that FASCIALE had done something indecent to my brotherBTB brothers and I conversed that FASCIALB ha ,__t_o_u_c~hed about the incidents in detail . At a later stage my us. We didn't speak \nI guess we wanted to forget about it. However, I never did forget about it. I couldn't tell anyone about this because he was a Priest. He was Gods law. As I grew older I turned away from the Catholic Church. I felt very guilty that I had never told anyone the truth about FASCIALB. I grew to hate FASCIALE and to hate all Priests. I often wondered if all Priest~were like that. The whole episode was an great embarresrnent to me. \nIt was a releif to me when I discovered that he had died \ntaken and signature d by me at Rutherglen 26th of December, \nSenior constable \n19607 \nacknowledge that this statement is true and correct and I make it in rson making a false statement in the circumstances is ies of perjury. \nAcknowledgement taken and signature witne ed by me at Rutherglen \nat 10.50.p. m. \nSenior Constable \n1%07 \nPS.1428.001.0001\nCOM.0080.0002.0066_R",
+    "text_excerpt": "~I I • •.' \nREDACTED \nMy full name \nNovember, 1959. \nConstable KERR of \naddress. \n \nstate•, \nis ~ I am 37 years born on the lBth of I ~h a daughter 10 years old. Senior Rutherglen Police is aware of my occupation and my current \nmstown area. My parents iiiiii \nilliamstown~.,............~___, \n, I am next jBTB ] and then company called Red Robbin. My \nup in the Catholic Religion. \n. I first went to Sacred Heart Primary Sc.hool. in Newport. When I was in Grade two we all left that school and transferred to Saint Mary's Primary School in Cecil Street Williamstown. \nWe walked to school each day. The complex at Cecil Street Williamstown consisted of Saint M·ary• s Church, Saint Mary's Primary School and the Presbytery where Father FASCIALE and another Priest, I cannot reme~er his name resided. \nThe School was ran by the Nuns who actually lived in The Esplanade in Wiliiamstown. They travelled to the school each day to teach. Father FASCIALB was always present around the school and conducted the MASS each morning and the normal Church MASS over the weekend. \nAfter I left Primary School I attended at St Pauls Catholic College in Altona North. \nFather FASCIALE was of Italian backgro~nd. He became very friendly and had a good relationship with my parents who completely trusted him. He visited our home in Wiliamstown frequently during the years I attended St Marya Primary School and later when I went to St Pauls College. I think he had meals with us. We always attended the Mass as a family on Sunday and Father FASCIALB wae the attending Priest unti l he went to Yarraville. Sometimes the family went over to Yarraville for Mass there on Sunday. \nMy brothers and I often went to the Presbyt ery at Yarraville and counted the collection money for Father FAS~IALB, there was many a time when \\BTB I disappeared with FASCIALE in the Presbytery. for ·some .time. Some times FASCIALE would pick us up at our home and take .us· to the Presbytery in his car. \nFather FASCIALE was later transferred from St Mary's t o St Augustine fl Church in Sommer ville Road Yarraville. I think this would have been when l was in Form l or 2 and it would have been around 1973 to 1975. \nHe remained there (Yarraville) until· it became public notice t hat he had committed sex offences on children over the years. \nWhen I was at St Pauls College, Father FASCIALE would come around to our home and take my brothersBTB '!*'H•I, lim5jand myself on day trips. We travel led in his car whic reme er was ~t, i t was Black in colour. We sat in di fferent locations in the car. He had always packed a picnic lunch which usually consisted of Italian Br ead, cheese, Salami and bott les of beer. \nPS.1428.001.0001\nCOM.0080.0002.0064_R\n•' .. , \n\\ \n\" \n \nPage.2. \nI think my parents later found out about the beer and they told the Priest not to give us any more. \nWe often went to the Strand in Williamstown, the Strand is a Housing Estate on the Waterfront. We would also go to the Drive Inn Theatre at night at Altona, to Half Moon Bay at Sandringham and often we went to the Presbytery at St Augustines. I suppose I went on these outing about B times and I wou l d have gone to the Presbytery with him on numerous occasions . \n. I recall on a particular Sunday afternoon we were on an outinamwith Father FASCIALB at the Strand in Williamstown. IBTB I and IQ9•fit\"'ff( were with us; We were seated on a table in tne park riear the waterfront FASCIALR was seated beside me. We had been eating and having a beer. He suddenly put his hand under the table and grabbed me on the Penis. His hand wasn't there long because I reacted by pulling away and he immediately said \"Im sorry r dropped a piece of Bread. \" \nI didn't think any more of the incident. This would have occurred when \n~ - -¥'as . ~n Form One and I was about 13 years (1972). we went on daf trips with him after that but I got the feeling he didn't want to have anything to do with me . \n\". Not long after, I think it was during the summer period we went to the Altonei Drive Inn one night. The film we saw was \"To live and let die\" \nI was in the front seat of the car with FASCIALB and my brot hers '91'1'1•1and ~were in the back seat. I think he had also given us to some eer that \nAt one stage he gave f1'4''1'' and I some money and we went to the Drive Inn shop, we l:oug:J some cecream and when we got back to the car I saw FASCIALB an~ BTB in the back seat. They had a blanket over them from their waist down. ren n and I got into the front seat and watched the movie. I had no knowledge of what was happening in the back seat. \nIn the summer months I recall a trip we had to half Moon Bay in Sandringham with FASCIALE. It was a popular beach at the time for topless bathing. I remember BTB and 'dd'ff1ij1 also came with us. FASCIALE had a set of binoculars and we w re sitting on the cliffs above the beach w~ some of the topless girls with the glasses. At 9ne stage -FASCIALR and ~left \nus and walked further up the beach and into· th~ beach scrub. After they had been gone a little while I became was a bit suspicious. I walked up the \nbeach; I think 'f'M'\"d'! was with me, I went to see what BTB and Fasc iale were doing. I calle out to ~as I could actually see m for the scrub and shortly after he replie ~he was O.K. About 30 to 40 minutes later they \ncame back Clown to the cliff face where liJ1•&''9•1 and I were. \nOn a Sunday afternoon some months later, it was in the wi nter months, we went on a day trip with FASCIALE back to the STRAND. I thinkBTB was also there. We were seated on the same park bench. I remember was wearing a track suit and FASCIALE was seated beside me . We had been feeding \nthe swans and had been drinking alcohol. FASCIALE slid his hand inside my track suit pants and grabbed me on the penis. He started stroking my penis. I remember that I basically went into shock . . I got up . I was dumb founded I didn't know what to do or what to say. I can't remember if he said .anything. \n.................. .. •\"\"\"• ... - .. .... ... . ~ . \nPS.1428.001.0001\nCOM.0080.0002.0065_R\n• II  \n.. Page.3 . ·•. ··. \nLater during that day he told me not to say anything about what happened to anyone. When I got home I spoke to my mothe~, I told her that there was something wrong with PASCIALE, that he was touching us. I told her that I didn't what to go out with him any more. I cannot recall if I told her about what he did to me that day. \nI was in a situation where I felt violated me. I felt dirty. I felt I couldn't explain father, what FASCIALE had done to me. I was and something was wrong with to my parents, especially my ry suspicious that FASCIALE had done something indecent to my brotherBTB brothers and I conversed that FASCIALB ha ,__t_o_u_c~hed about the incidents in detail . At a later stage my us. We didn't speak \nI guess we wanted to forget about it. However, I never did forget about it. I couldn't tell anyone about this because he was a Priest. He was Gods law. As I grew older I turned away from the Catholic Church. I felt very guilty that I had never told anyone the truth about FASCIALB. I grew to hate FASCIALE and to hate all Priests. I often wondered if all Priest~were like that. The whole episode was an great embarresrnent to me. \nIt was a releif to me when I discovered that he had died \ntaken and signature d by me at Rutherglen 26th of December, \nSenior constable \n19607 \nacknowledge that this statement is true and correct and I make it in rson making a false statement in the circumstances is ies of perjury. \nAcknowledgement taken and signature witne ed by me at Rutherglen \nat 10.50.p. m. \nSenior Constable \n1%07 \nPS.1428.001.0001\nCOM.0080.0002.0066_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "COM.0080.0002.0064_R",
+        "COM.0080.0002.0065_R",
+        "COM.0080.0002.0066_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "PS.1428.001.0001"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "~I I • •.' REDACTED"
+    ]
+  },
+  "analysis_fingerprint": "546d3b1812d168b4efd049d6d59af0b46b2a20979540a71037f82f3008e2cea0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b4\\b4b06a12dc0cf03c9596377f8f5208cd33b4700a9ba3a14f26f2f3ba85c0d5a5.v001.json"
+}

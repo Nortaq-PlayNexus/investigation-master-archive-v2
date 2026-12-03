@@ -1,0 +1,209 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796159639.8011203,
+  "sha256": "5063847295e3d18b0d3b230ba447bee04163cbd229f47bc51c3aee6b724b59c1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.301.11002.0098_0.pdf",
+    "name": "CTJH.301.11002.0098_0.pdf",
+    "size": 101317,
+    "mtime": 1795424662.009956,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.301.11002.0098_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.301.11002.0098_0.pdf",
+      "retrieved_at": "2026-12-01T21:13:59Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.301.11002.0098_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.301.11002.0098",
+      "CTJH.301.11002.0099",
+      "CTJH.301.11002.0100",
+      "CTJH.301.11002.0098_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.301.11002.0098_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.301.11002.0098_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 101317,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "k¼-S\"ú½D¶\u0002¤Ô6ÄöJ",
+      ".•ØÖqÛ\u0015H¹ﬂOpŁ\u0010UÌ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150731104920+10'00'",
+      "/Creator": "ScanSoft PDF Library",
+      "/ModDate": "D:20150811120653+10'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-31T00:49:20",
+      "xmp_modify_date": "2015-08-11T02:06:53",
+      "xmp_creator_tool": "ScanSoft PDF Library",
+      "xmp_metadata_date": "2015-08-11T02:06:53",
+      "xmpmm_document_id": "uuid:9f630e14-d2f4-463c-9839-065c92d09c57",
+      "xmpmm_instance_id": "uuid:52a698a1-c612-4ce7-8054-90a7a7e9c3f8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1753,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 840.0,
+            "width": 595.2,
+            "height": 840.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 840.0,
+            "width": 595.2,
+            "height": 840.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1810,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 840.0,
+            "width": 595.2,
+            "height": 840.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 840.0,
+            "width": 595.2,
+            "height": 840.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 289,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 840.96,
+            "width": 596.64,
+            "height": 840.96
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 840.48,
+            "width": 595.1999989999999,
+            "height": 840.000004
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0ebf7ff603dba374d9f9e1bdd46d3836c3ced9b660e7b0a3840ec3754b624898",
+    "text_chars": 3854,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\50\\5063847295e3d18b0d3b230ba447bee04163cbd229f47bc51c3aee6b724b59c1.v001.txt",
+    "text": "CTJH.301.11002.0098\n.... \nFacts \nLaw \nProblem \nCHILD SEXUAL ABUSE \ntr~r())f s;D\\··1 ~~.'./ l_J : .. ; \nJohn Usher \nBrian Lucas \n12 April 1988 \n1 in 10 boys from 0-18 are sexually \ninterfered with and \n1 in 3 girls suffer assault not \ncommitted by a stranger. \n50% of offenders have been victims. \nJ in 10 priests would have been victims. \n50% have potential to be offenders. \n1987 enactment made it compulsory for \nprofessional persons to notify any \nsuspicious i.e. mandatory reporting. \nMany notifications remain to be tested \nin law. \n2 priests (known to their bishops -\n9 not known) and 15 brothers have \nbeen charged, much of it on suspicion; \nmany who don't know about it are being \ninvestigated. \nmatter throws open the question of \npriesthood and the media are awaiting \nevery opportunity. \nlaw applies to any adult person in a \nposition of trust and is broad, ranging \nfrom exhibitionism to penetration: talk, \nfondling, etc., to get sexual pleasure. \nThe law is not as broad in other States. \nMost offences are heterosexual with \ngirls 8-10; homosexual offences generally \nwith older kids 10-14. Generally offenders \ndon't have healthy adult relationships and \nspend time with kids. Relates back to \nchildhood where they didn't cultivate \nrelationships with peers. · \npaedophiles are chronic liars. \nthose generally notified have committed \nmany offences. \nchange of parish doesn't cure affliction. \nCanada has set up its own tribunal. \nbishop must be able to demonstrate to \nthe community and secular law that he \nhas taken some action once he knows of \nthe problem. \ncommunity climate is to scrutinize \ncarefully men in positions of trust. \nadvise priests to act prudently e.g. \ncareful about kids in presbytery, not \nbeing alone with kids. \nCTJH.301.11002.0099\nSituation \n.... \nCompensation \n- ~ -\nadult victims are prepared to testify. \nYouth and Community Services will \nreport to police. \nposition of trust is an aggravation \nof charge . \noffender must seek legal advice \nimmediately. \ntalking to police without first \nseeking legal advice will prejudice \nposition. \nget a lawyer apart from the lawyer \nused by the diocese. \ncosts could run into tens of thousands. \nbishops must not be caught in cover-up \nby getting the offender out of the way \n(accessory). \nquestion of damages is unclear as the \nposition is not as legal for a priest \nas for an employer. \nbeware of making deals as this area is \nready-made for blackmail. \nguard against the Church being negligent \nin having failed to take steps to stop \noffence or have person treatea. \ntake steps to avoid repeat of offence (this \nraises the question of scandal). · Firstly, \nthere must be no formal judgment, but better \nif a leave of absence is given. A process \nwould be established after the court case. \nGuilt or innocence is not always decided \n.by the Court. \nConfidentiality of Church Process \nsecret archives may not be exempted from \ncivil law. \ninstruct the diocesan solicitor and give \nhim the documentation which then becomes \nII II \nmatter of public relations is critical as \nthis issue could provide a field-day for \nthe media who will sensationalize the \nmatter. \nAct sympathetically with complaints and \ndon't immediately make a disclaimer. Be \nable to say \"I did everything possible for \nthe family\". \nquestions for consideration: how to \ncommunicate to the Catholic community and \nCatholic press e.g. \"only an allegation\", \n\"he needs help\", \"no place in priesthood\". \nresist inclination to side with the offender -\nif there is an allegation relieve him of his \nappointment. \nCTJH.301.11002.0100\nRequirement \n... \nAddenda: \n- 3 -\nA committee to monitor cases in all \ndioceses . \n( 1) Age of consent for girls 15 - 16, for \nboys 18. \n(2) Protection of name comes under the \ngeneral law of defamation. \n(3) It is possible to convict on uncorroborated \nevidence. \n(4) ",
+    "text_excerpt": "CTJH.301.11002.0098\n.... \nFacts \nLaw \nProblem \nCHILD SEXUAL ABUSE \ntr~r())f s;D\\··1 ~~.'./ l_J : .. ; \nJohn Usher \nBrian Lucas \n12 April 1988 \n1 in 10 boys from 0-18 are sexually \ninterfered with and \n1 in 3 girls suffer assault not \ncommitted by a stranger. \n50% of offenders have been victims. \nJ in 10 priests would have been victims. \n50% have potential to be offenders. \n1987 enactment made it compulsory for \nprofessional persons to notify any \nsuspicious i.e. mandatory reporting. \nMany notifications remain to be tested \nin law. \n2 priests (known to their bishops -\n9 not known) and 15 brothers have \nbeen charged, much of it on suspicion; \nmany who don't know about it are being \ninvestigated. \nmatter throws open the question of \npriesthood and the media are awaiting \nevery opportunity. \nlaw applies to any adult person in a \nposition of trust and is broad, ranging \nfrom exhibitionism to penetration: talk, \nfondling, etc., to get sexual pleasure. \nThe law is not as broad in other States. \nMost offences are heterosexual with \ngirls 8-10; homosexual offences generally \nwith older kids 10-14. Generally offenders \ndon't have healthy adult relationships and \nspend time with kids. Relates back to \nchildhood where they didn't cultivate \nrelationships with peers. · \npaedophiles are chronic liars. \nthose generally notified have committed \nmany offences. \nchange of parish doesn't cure affliction. \nCanada has set up its own tribunal. \nbishop must be able to demonstrate to \nthe community and secular law that he \nhas taken some action once he knows of \nthe problem. \ncommunity climate is to scrutinize \ncarefully men in positions of trust. \nadvise priests to act prudently e.g. \ncareful about kids in presbytery, not \nbeing alone with kids. \nCTJH.301.11002.0099\nSituation \n.... \nCompensation \n- ~ -\nadult victims are prepared to testify. \nYouth and Community Services will \nreport to police. \nposition of trust is an aggravation \nof charge . \noffender must seek legal advice \nimmediately. \ntalking to police without first \nseeking legal advice will prejudice \nposition. \nget a lawyer apart from the lawyer \nused by the diocese. \ncosts could run into tens of thousands. \nbishops must not be caught in cover-up \nby getting the offender out of the way \n(accessory). \nquestion of damages is unclear as the \nposition is not as legal for a priest \nas for an employer. \nbeware of making deals as this area is \nready-made for blackmail. \nguard against the Church being negligent \nin having failed to take steps to stop \noffence or have person treatea. \ntake steps to avoid repeat of offence (this \nraises the question of scandal). · Firstly, \nthere must be no formal judgment, but better \nif a leave of absence is given. A process \nwould be established after the court case. \nGuilt or innocence is not always decided \n.by the Court. \nConfidentiality of Church Process \nsecret archives may not be exempted from \ncivil law. \ninstruct the diocesan solicitor and give \nhim the documentation which then becomes \nII II \nmatter of public relations is critical as \nthis issue could provide a field-day for \nthe media who will sensationalize the \nmatter. \nAct sympathetically with complaints and \ndon't immediately make a disclaimer. Be \nable to say \"I did everything possible for \nthe family\". \nquestions for consideration: how to \ncommunicate to the Catholic community and \nCatholic press e.g. \"only an allegation\", \n\"he needs help\", \"no place in priesthood\". \nresist inclination to side with the offender -\nif there is an allegation relieve him of his \nappointment. \nCTJH.301.11002.0100\nRequirement \n... \nAddenda: \n- 3 -\nA committee to monitor cases in all \ndioceses . \n( 1) Age of consent for girls 15 - 16, for \nboys 18. \n(2) Protection of name comes under the \ngeneral law of defamation. \n(3) It is possible to convict on uncorroborated \nevidence. \n(4) "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.301.11002.0098",
+        "CTJH.301.11002.0099",
+        "CTJH.301.11002.0100"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.301.11002.0098",
+        "CTJH.301.11002.0099",
+        "CTJH.301.11002.0100"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12 April 1988"
+      ],
+      "bates_or_control": [
+        "exhibitionism",
+        "documentation"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6BBC2D5322FABD44B602A4D436C4F64A><2E80D8D671DB1548B9944F70951055CC>"
+      ],
+      "markers": [
+        "classified"
+      ]
+    },
+    "markers": [
+      "classified"
+    ],
+    "title_candidates": [
+      "CTJH.301.11002.0098"
+    ]
+  },
+  "analysis_fingerprint": "1ecccb24b700df64001a694aebcd7b6149f041afe8099f59e129814578fe2c11",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\50\\5063847295e3d18b0d3b230ba447bee04163cbd229f47bc51c3aee6b724b59c1.v001.json"
+}

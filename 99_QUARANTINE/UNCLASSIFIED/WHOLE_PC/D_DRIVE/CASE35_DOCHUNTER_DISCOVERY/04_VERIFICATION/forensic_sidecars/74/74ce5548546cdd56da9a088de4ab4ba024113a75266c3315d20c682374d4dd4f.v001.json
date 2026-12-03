@@ -1,0 +1,161 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144613.0994065,
+  "sha256": "74ce5548546cdd56da9a088de4ab4ba024113a75266c3315d20c682374d4dd4f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0079.0001.0061.pdf",
+    "name": "COM.0079.0001.0061.pdf",
+    "size": 65185,
+    "mtime": 1795421689.906729,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0079.0001.0061.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0079.0001.0061.pdf",
+      "retrieved_at": "2026-12-01T17:03:33Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0079.0001.0061.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0079.0001.0061"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 65185,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "0963d5ee8f930bc89c45359f121c4f21",
+        "truncated": false
+      },
+      {
+        "hex": "e31a64cf26001f47b797fc34a39e7afb",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151202135847+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151202135856+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0079.0001.0061.riv"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0079.0001.0061.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-02T02:58:47",
+      "xmp_modify_date": "2015-12-02T02:58:56",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-02T02:58:56",
+      "xmpmm_document_id": "uuid:a86af3d6-203b-4612-8725-cef38ced4dfc",
+      "xmpmm_instance_id": "uuid:2ebd8a39-929b-494d-9dbb-c4062a32943c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 506,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 599.04,
+            "top": 844.32,
+            "width": 599.04,
+            "height": 844.32
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 0.960007,
+            "right": 597.12,
+            "top": 843.36,
+            "width": 595.68,
+            "height": 842.399993
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d64581be7e80d8a5b61991fa4f3fd1891f005f13998794cd21bdeb9eeb5af35f",
+    "text_chars": 506,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\74ce5548546cdd56da9a088de4ab4ba024113a75266c3315d20c682374d4dd4f.v001.txt",
+    "text": "I, \nSCHEDULE 2 \nUNDERTAKING OF CONFIDENTIALITY \nof \nCOM.0079.0001.0061 \nbeing a person present at a hearing (of complaints against Father Peter \nSearson) conducted by Mr Peter O'Callaghan Q.C. in his capacity as an \nIndependent Commissioner appointed by the Archbishop of Melbourne, do \nhereby undertake that I will not (unless compelled by law) disclose to any \nperson the statements made by me or information acquired by me whilst \npresent at the hearing of the Commission. \nDated the . day of June 1997 ",
+    "text_excerpt": "I, \nSCHEDULE 2 \nUNDERTAKING OF CONFIDENTIALITY \nof \nCOM.0079.0001.0061 \nbeing a person present at a hearing (of complaints against Father Peter \nSearson) conducted by Mr Peter O'Callaghan Q.C. in his capacity as an \nIndependent Commissioner appointed by the Archbishop of Melbourne, do \nhereby undertake that I will not (unless compelled by law) disclose to any \nperson the statements made by me or information acquired by me whilst \npresent at the hearing of the Commission. \nDated the . day of June 1997 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0079.0001.0061"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<0963D5EE8F930BC89C45359F121C4F21><E31A64CF26001F47B797FC34A39E7AFB>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COM.0079.0001.0061.riv",
+      "{'x-default': 'COM.0079.0001.0061.riv'}",
+      "I, SCHEDULE 2"
+    ]
+  },
+  "analysis_fingerprint": "23720ac7acf3029d92622e93c293fa2b73d46bd4a1213b9ed727c743058d1aa0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\74\\74ce5548546cdd56da9a088de4ab4ba024113a75266c3315d20c682374d4dd4f.v001.json"
+}

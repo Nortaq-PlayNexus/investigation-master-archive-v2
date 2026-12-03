@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149420.2353973,
+  "sha256": "07372b10e2f25c72fa3626220a2ad9104121e6ae9c57da218da807aac9fc8087",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0047.pdf",
+    "name": "CTJH.221.06046.0047.pdf",
+    "size": 23945,
+    "mtime": 1795422757.7741756,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0047.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0047.pdf",
+      "retrieved_at": "2026-12-01T18:23:40Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0047.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06046.0047",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0047.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0047.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 23945,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "4Ù«ÛcŽÚoï\u0014ÿ\u000ea.ž\u0002",
+      "«F„¿˜\u0013˝@²º4ÏõW~\u0006"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121130230454+11'00'",
+      "/ModDate": "D:20150728105616+10'00'",
+      "/Producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0047",
+      "/csft_bates_NumEnd": "0047"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp 5.0.5 (c) 1T3XT BVBA",
+      "xmp_create_date": "2012-11-30T12:04:54",
+      "xmp_modify_date": "2015-07-28T00:56:16",
+      "xmp_metadata_date": "2015-07-28T00:56:16",
+      "xmpmm_document_id": "uuid:c952aa6a-2ef4-4c03-bc9a-260af5807f41",
+      "xmpmm_instance_id": "uuid:94055d3e-21e8-40e4-8165-2685886e8c21",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 428,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 835.2,
+            "width": 590.88,
+            "height": 835.2
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 835.2,
+            "width": 590.88,
+            "height": 835.2
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1a4c00372719632c42a597efb82c77fcfd68472c8139f56798b6f7e03ba3e64d",
+    "text_chars": 428,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\07\\07372b10e2f25c72fa3626220a2ad9104121e6ae9c57da218da807aac9fc8087.v001.txt",
+    "text": "26 February 1999 \nMr Ben Nisenbaum \nEncompass Melbourne \nPO Box 276 \n'e FITZROY VIC 3065 \nDear Mr Nisenbaum, \nThank you very much for the careful report of Father Des Gannon's progress. \nBy virtue of this letter I confirm our approval for Father Gannon's extended care. \nThank you for all that you have done. \nWith every good wish, \nYours sincerely in Christ, \nMost Rev Denis J Hart DD VG \nAUXILIARY BISHOP \nCTJH.221.06046.0047\n",
+    "text_excerpt": "26 February 1999 \nMr Ben Nisenbaum \nEncompass Melbourne \nPO Box 276 \n'e FITZROY VIC 3065 \nDear Mr Nisenbaum, \nThank you very much for the careful report of Father Des Gannon's progress. \nBy virtue of this letter I confirm our approval for Father Gannon's extended care. \nThank you for all that you have done. \nWith every good wish, \nYours sincerely in Christ, \nMost Rev Denis J Hart DD VG \nAUXILIARY BISHOP \nCTJH.221.06046.0047\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06046.0047"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06046.0047"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "26 February 1999"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<34D9ABDB6399DA6FEF14FF0E612E9E02><AB468CBF1F131C40B2BA34CFF5577E06>",
+        "/ID [<34D9ABDB6399DA6FEF14FF0E612E9E02> <AB468CBF1F131C40B2BA34CFF5577E06>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "26 February 1999 Mr Ben Nisenbaum"
+    ]
+  },
+  "analysis_fingerprint": "eebe50d5739320af1191705eb52a97aedbdc836cd55e486c9aacd64ae411b534",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\07\\07372b10e2f25c72fa3626220a2ad9104121e6ae9c57da218da807aac9fc8087.v001.json"
+}

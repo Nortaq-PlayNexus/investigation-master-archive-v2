@@ -1,0 +1,162 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157738.60052,
+  "sha256": "89a2a61c8611dd77654637f8a22d86e5a05e19edb1ca0b4ffbc0ed59f5d195f8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01009.0004.pdf",
+    "name": "CTJH.222.01009.0004.pdf",
+    "size": 182327,
+    "mtime": 1795424262.06057,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01009.0004.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01009.0004.pdf",
+      "retrieved_at": "2026-12-01T20:42:18Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01009.0004.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01009.0004",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01009.0004.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01009.0004.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 182327,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "7ff57916f3777e44b59db5026ecb5bc3",
+        "truncated": false
+      },
+      "øËý?÷x¦E«\t<”ÈXÇŸ"
+    ],
+    "metadata": {
+      "/Author": "fmoore",
+      "/CreationDate": "D:20151123135425+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123135425+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "fmoore"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:54:25",
+      "xmp_modify_date": "2015-11-23T02:54:25",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:54:25",
+      "xmpmm_document_id": "uuid:9f7e12b2-91c1-4866-972d-03a493ed9780",
+      "xmpmm_instance_id": "uuid:6adcd7d5-fd7f-47f9-969a-d4a8215ee8db",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 662,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4e77d3648e0d71a8eda37b9bdf3b8d8b48824f6ef2b9d31133e059923714cff7",
+    "text_chars": 662,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89a2a61c8611dd77654637f8a22d86e5a05e19edb1ca0b4ffbc0ed59f5d195f8.v001.txt",
+    "text": "CTJH.222.01009.0004\nFILE NOTE RE. FR. WILLIAM BAKER. \nDATE: DECEMBER 12 1997 \nOn Wednesday December I 0, Sen Detective Tracy Leitch and Sen Detective Tony \nBurns attended at James Goold House and met with Maria Kirkwood for the purpose \nof viewing the Confidential Files held by the CEO on Fr William Baker. \nNo material was removed from the Files. \nSen Det Leitch stated that the investigation into allegations of child sexual assault \nagainst Fr Baker was proceeding and that it was anticipated that charges would be laid \nat some stage in the new year. Sen Det Leitch said the CEU anticipated further \nallegations once the matter became public. \nh~ \n12/12/97 ",
+    "text_excerpt": "CTJH.222.01009.0004\nFILE NOTE RE. FR. WILLIAM BAKER. \nDATE: DECEMBER 12 1997 \nOn Wednesday December I 0, Sen Detective Tracy Leitch and Sen Detective Tony \nBurns attended at James Goold House and met with Maria Kirkwood for the purpose \nof viewing the Confidential Files held by the CEO on Fr William Baker. \nNo material was removed from the Files. \nSen Det Leitch stated that the investigation into allegations of child sexual assault \nagainst Fr Baker was proceeding and that it was anticipated that charges would be laid \nat some stage in the new year. Sen Det Leitch said the CEU anticipated further \nallegations once the matter became public. \nh~ \n12/12/97 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01009.0004"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01009.0004"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12/12/97"
+      ],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<7FF57916F3777E44B59DB5026ECB5BC3><F8CBFD3FF778A645AB093C8EC858C798>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "CTJH.222.01009.0004 FILE NOTE RE. FR. WILLIAM BAKER"
+    ]
+  },
+  "analysis_fingerprint": "37d75f6422303dabd7809e609b60c97047d193ce8ce90ca10712d8d83535a0a1",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89a2a61c8611dd77654637f8a22d86e5a05e19edb1ca0b4ffbc0ed59f5d195f8.v001.json"
+}

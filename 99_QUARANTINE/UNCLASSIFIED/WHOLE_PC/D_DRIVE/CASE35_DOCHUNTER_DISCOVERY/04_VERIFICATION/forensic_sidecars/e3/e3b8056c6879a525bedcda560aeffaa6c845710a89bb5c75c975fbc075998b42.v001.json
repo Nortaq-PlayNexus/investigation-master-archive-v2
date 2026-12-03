@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158002.0898743,
+  "sha256": "e3b8056c6879a525bedcda560aeffaa6c845710a89bb5c75c975fbc075998b42",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0122.pdf",
+    "name": "CTJH.222.01010.0122.pdf",
+    "size": 1273600,
+    "mtime": 1795424360.1847503,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0122.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0122.pdf",
+      "retrieved_at": "2026-12-01T20:46:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0122.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0122",
+      "CTJH.222.01010.0123",
+      "CTJH.222.01010.0124",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0122.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0122.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 1273600,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Ð^×\t’gW,7qŽ3æÓâº",
+      "\f纡塬䡍领背폼≄"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715122939+10'00'",
+      "/ModDate": "D:20150720201102+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0122",
+      "/csft_bates_NumEnd": "0124"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:29:39",
+      "xmp_modify_date": "2015-07-20T10:11:02",
+      "xmp_metadata_date": "2015-07-20T10:11:02",
+      "xmpmm_document_id": "uuid:864e729d-d169-4865-9d1b-19b198104e35",
+      "xmpmm_instance_id": "uuid:a8678286-abf6-46f9-adda-efdf501fef38",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2288,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2223,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 964,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6e0e759d99964874ec171d80324949b78b23a3b2aa4b7a627b4cb3e33cd29067",
+    "text_chars": 5477,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e3\\e3b8056c6879a525bedcda560aeffaa6c845710a89bb5c75c975fbc075998b42.v001.txt",
+    "text": "Telephone: 762 7300 \nCb:2AL \n29th June , 1990 . \nRev . T . M. Doyle , \nDirector, \nCONFIDENT I AL \nCatholic Education Office , \nP . O. Box 146 , \nEAST MELBOURNE. 3002 . \nDear Father Doyle, \nCATHOLIC EDUCATION OFFICE \nOF VICTORIA \nZONE 20 - OUTER EASTERN ZONE \nSuite 5, 173 Boronia Road, \nBoronla 3155. \nI have just been involved in the Co-operative Review \nprocess at Holy Family, Doveton . The panel report will not be \nfully complete before I go on leave next week and there are two \nmajor areas of concern to which I wish to draw your attention, \n1 . Physical aspects of the school. \n2 . Climate / Learning environment. \n!5rs~~~he physical aspects of the school \nThe original buildings, I believe , are in the vicinity \nof 20-25 years ' old. They are structurally sound and of adequate \nsize and proportion . However, the overall maintenance of the school \nfrom a physical point of view is poor. Given the fact that the \nschool is a Parish asset, the whole physical state of repair , \nmaintenance and basic cleanliness is inept. \nWhen maintenance or painting is done , it is only surface \ncovering . One coat of paint to cover a multitude of sins approach. \nAlthough there is a maintenance fund charge to parents \nof $150 per family per year , there are innumerable items in need \nof repair . There is no mechanism whereby the principal can obtain \nservices of plumbers , electricians , repairmen , etc. for even the \nmost simple tasks , e . g . leaking taps , torn blinds, globe \nreplacement , etc . (some of which have been deliberately removed \nby the Parish Priest) , \ne . g . the prep room should have 6 double fluorescent tubes , it \nhas 5 singles ; \nthe library should have 8 doubles. One has been removed \nfrom eaCh:30 lL lid::; half lightillg; \nthe grades 3 and 4 should have 12 and they have 6 ; \nhalf of the hand-dryers in the toilets have been disconnected . \nThey are there. They look like they are working but have been \n\"rigged\" at the switch . \nOn a larger scale , repairs to toilet walls , re-connection \nof hand-dryers dnd general gardening, weeding , etc . does not occur . \n7he state of care and cleanliness of the school is close to \nneglectful and the overall impact this creates is not he l pful to \nan already unattractive site . \n.. . /2 . \nCTJH.222.01010.0122\n\n2 . \n2. Impact of school climate and learning environment . V \nMuch current educational research, data and practi~ \nemphasise.i\" the impact on pupil learning made by the environment \nand clim£te of the school. It is my belief that the e nvironment \ncreated and maintained by the Parish Priest at Doveton school is \ntotally inappropriate and in direct opposition to pupil outcomes \n(particularly in a Catholic school ) . \nThe mentality he fosters of division , envy , keeping \npeople in a state of fear, subservience and low self-esteem, \ndeprive children that are already working under difficulties of \nany \" hope\". \nHe divides the community of staff , of parents , of pupils \nand so creates a continuing atmosphere of ferment that it totally \nunsuitable and unsettling for pupils in such an area as Doveton, \nas per the following listed examples. \nDivision of Staff \nApproaches staff individually and pressures members to accept \nhis edicts by comparing one to another . \nDivision of Community \nAppears to support the Principal and then talks to parents and \ncommunity about her competence , her health, her attitude . \nDivision of Pupils \nSelects particular pupils to be altar boys , servers , etc. Uses \nhis \"power\" to coerce performance on the understanding that if \none doesn 1t serve if chosen , then one doesn 1t obtain entry to \nsecondary school. Praises or ridicules children in public , e.g. \nat Mass and Liturgies . \nIt is my belief that the pervasive nature of his \ninteraction with the school , stifles any possibility of elevation \nof people to a meaningful existence . \nThe hidden agenda and messages received by pupils are \nhighly negative of both themselves and their ability to form \nrelationships with others. \nIn summary, Holy Family is not conducive to quality \nlearning, the sel:.ting is illdPlJropriate and pupil ouLcornes succeed \nonly in perpetrating the self-despair and hopelessness \ncharacteristic of environments that our soul-destroying . \nThese factors , in my opinion , are attributable in \nthe major part to the nature of the influence of the Parish Priest \nand the manner in which he impacts on the dynamics of the groups \ninvolved in the learning process. \n. . . /3. \nCTJH.222.01010.0123\n\n3 . \nI also am of the belief that his impact is such that \nconsideration should be given to, \na ) placing Father Searson in a Parish without a school ; \nb) removing the jurisdiction of the school from his care 7 \nand placing it with a neighbouring Parish, e .g. \nSt. Mary's Dandenong or the Deanery; \nc) annex the Parish so that the school becomes part of \nits original Parish - St. Mary's, Dandenong; \nd) close Holy Family school and make arrangements for \npupils to be catered for at St. Mary's, St. Paul \nApostle, Endeavour Hills and st. Gerard's. \n77 \n) \nI realize al~ t ~iS \" may be considered presumptuous of \nme, but I cannot in all conscience have knowledge and support \ncontinuance of such a situation as exists at Holy Family , Doveton, \nwithout comment. \nIf you wish to discuss this matter with me further, \nI will be back from leave from August 27th. \nWith every best wish. \nYours sincerely, \nCath Briant, \nEducational Consultant. \nCTJH.222.01010.0124\n",
+    "text_excerpt": "Telephone: 762 7300 \nCb:2AL \n29th June , 1990 . \nRev . T . M. Doyle , \nDirector, \nCONFIDENT I AL \nCatholic Education Office , \nP . O. Box 146 , \nEAST MELBOURNE. 3002 . \nDear Father Doyle, \nCATHOLIC EDUCATION OFFICE \nOF VICTORIA \nZONE 20 - OUTER EASTERN ZONE \nSuite 5, 173 Boronia Road, \nBoronla 3155. \nI have just been involved in the Co-operative Review \nprocess at Holy Family, Doveton . The panel report will not be \nfully complete before I go on leave next week and there are two \nmajor areas of concern to which I wish to draw your attention, \n1 . Physical aspects of the school. \n2 . Climate / Learning environment. \n!5rs~~~he physical aspects of the school \nThe original buildings, I believe , are in the vicinity \nof 20-25 years ' old. They are structurally sound and of adequate \nsize and proportion . However, the overall maintenance of the school \nfrom a physical point of view is poor. Given the fact that the \nschool is a Parish asset, the whole physical state of repair , \nmaintenance and basic cleanliness is inept. \nWhen maintenance or painting is done , it is only surface \ncovering . One coat of paint to cover a multitude of sins approach. \nAlthough there is a maintenance fund charge to parents \nof $150 per family per year , there are innumerable items in need \nof repair . There is no mechanism whereby the principal can obtain \nservices of plumbers , electricians , repairmen , etc. for even the \nmost simple tasks , e . g . leaking taps , torn blinds, globe \nreplacement , etc . (some of which have been deliberately removed \nby the Parish Priest) , \ne . g . the prep room should have 6 double fluorescent tubes , it \nhas 5 singles ; \nthe library should have 8 doubles. One has been removed \nfrom eaCh:30 lL lid::; half lightillg; \nthe grades 3 and 4 should have 12 and they have 6 ; \nhalf of the hand-dryers in the toilets have been disconnected . \nThey are there. They look like they are working but have been \n\"rigged\" at the switch . \nOn a larger scale , repairs to toilet walls , re-connection \nof hand-dryers dnd general gardening, weeding , etc . does not occur . \n7he state of care and cleanliness of the school is close to \nneglectful and the overall impact this creates is not he l pful to \nan already unattractive site . \n.. . /2 . \nCTJH.222.01010.0122\n\n2 . \n2. Impact of school climate and learning environment . V \nMuch current educational research, data and practi~ \nemphasise.i\" the impact on pupil learning made by the environment \nand clim£te of the school. It is my belief that the e nvironment \ncreated and maintained by the Parish Priest at Doveton school is \ntotally inappropriate and in direct opposition to pupil outcomes \n(particularly in a Catholic school ) . \nThe mentality he fosters of division , envy , keeping \npeople in a state of fear, subservience and low self-esteem, \ndeprive children that are already working under difficulties of \nany \" hope\". \nHe divides the community of staff , of parents , of pupils \nand so creates a continuing atmosphere of ferment that it totally \nunsuitable and unsettling for pupils in such an area as Doveton, \nas per the following listed examples. \nDivision of Staff \nApproaches staff individually and pressures members to accept \nhis edicts by comparing one to another . \nDivision of Community \nAppears to support the Principal and then talks to parents and \ncommunity about her competence , her health, her attitude . \nDivision of Pupils \nSelects particular pupils to be altar boys , servers , etc. Uses \nhis \"power\" to coerce performance on the understanding that if \none doesn 1t serve if chosen , then one doesn 1t obtain entry to \nsecondary school. Praises or ridicules children in public , e.g. \nat Mass and Liturgies . \nIt is my belief that the pervasive nature of his \ninteraction with the school , stifles any possibility of elevation \nof people to a meaningful existence . \nThe hidden agenda and messages received by pupils are \nhighly negative of both themselves and their ability to form \nrelationships with others. \nIn summary, Holy Family is not conducive to quality \nlearning, the sel:.ting is illdPlJropriate and pupil ouLcornes succeed \nonly in perpetrating the self-despair and hopelessness \ncharacteristic of environments that our soul-destroying . \nThese factors , in my opinion , are attributable in \nthe major part to the nature of the influence of the Parish Priest \nand the manner in which he impacts on the dynamics of the groups \ninvolved in the learning process. \n. . . /3. \nCTJH.222.01010.0123\n\n3 . \nI also am of the belief that his impact is such that \nconsideration should be given to, \na ) placing Father Searson in a Parish without a school ; \nb) removing the jurisdiction of the school from his care 7 \nand placing it with a neighbouring Parish, e .g. \nSt. Mary's Dandenong or the Deanery; \nc) annex the Parish so that the school becomes part of \nits original Parish - St. Mary's, Dandenong; \nd) close Holy Family school and make arrangements for \npupils to be catered for at St. Mary's, St. Paul \nApostle, Endeavour Hills and st. Gerard's. \n77 \n) \nI realize al~ t ~iS \" may be considered presumptuous of \nme, but I cannot in all conscience have knowledge and support \ncontinuance of such a situation as exists at Holy Family , Doveton, \nwithout comment. \nIf you wish to discuss this matter with me further, \nI will be back from leave from August 27th. \nWith every best wish. \nYours sincerely, \nCath Briant, \nEducational Consultant. \nCTJH.222.01010.0124\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0122",
+        "CTJH.222.01010.0123",
+        "CTJH.222.01010.0124"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01010.0122",
+        "CTJH.222.01010.0123",
+        "CTJH.222.01010.0124"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<D05ED7099067572C37719933E6D3E2BA><000C7EA1586C484D988680CCD3FC2244>",
+        "/ID [<D05ED7099067572C37719933E6D3E2BA> <000C7EA1586C484D988680CCD3FC2244>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Telephone: 762 7300 Cb:2AL"
+    ]
+  },
+  "analysis_fingerprint": "9388e45edec7fc7e237da4adf461106c89eb46669efe9106d2c7a6bb0f6c8585",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e3\\e3b8056c6879a525bedcda560aeffaa6c845710a89bb5c75c975fbc075998b42.v001.json"
+}

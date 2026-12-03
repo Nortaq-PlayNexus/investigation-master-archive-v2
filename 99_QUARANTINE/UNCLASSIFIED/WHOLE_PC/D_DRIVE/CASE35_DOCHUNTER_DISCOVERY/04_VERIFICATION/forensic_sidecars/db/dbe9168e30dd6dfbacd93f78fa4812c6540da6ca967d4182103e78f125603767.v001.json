@@ -1,0 +1,217 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145592.1034482,
+  "sha256": "dbe9168e30dd6dfbacd93f78fa4812c6540da6ca967d4182103e78f125603767",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0510.0001.0041_R.pdf",
+    "name": "COM.0510.0001.0041_R.pdf",
+    "size": 2024207,
+    "mtime": 1795421882.2663102,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0510.0001.0041_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0510.0001.0041_R.pdf",
+      "retrieved_at": "2026-12-01T17:19:51Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0510.0001.0041_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0510.0001.0041_R",
+      "COM.0510.0001.0042_R",
+      "COM.0510.0001.0043_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2024207,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "†Aá”\u0011¹}E½D®Ô‹»\u00076",
+      {
+        "hex": "d5ad90826c57574cb97702c142dcecf8",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151120151125+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120151125+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "20/11/2015",
+      "/iCourts.Stamper.Time": "3:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T04:11:25",
+      "xmp_modify_date": "2015-11-20T04:11:25",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T04:11:25",
+      "xmpmm_document_id": "uuid:d186c152-ada4-4242-8679-84b157edb03f",
+      "xmpmm_instance_id": "uuid:f1ad307f-c9ae-441d-9cfe-d8ba25cea789",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2700,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 626.44,
+            "top": 868.84,
+            "width": 639.44,
+            "height": 881.84
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 626.44,
+            "top": 868.84,
+            "width": 639.44,
+            "height": 881.84
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3337,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 714,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 629.8,
+            "top": 871.24,
+            "width": 642.8,
+            "height": 884.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 629.8,
+            "top": 871.24,
+            "width": 642.8,
+            "height": 884.24
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "f702c9734c6d87c2d20748a322f7936be1376935bc572db073591b7bfd67028b",
+    "text_chars": 6753,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\db\\dbe9168e30dd6dfbacd93f78fa4812c6540da6ca967d4182103e78f125603767.v001.txt",
+    "text": ".. \n• \nMy date of birth is \nI am currently employed as a Council worke1·. \nI am making this complaint in relation to sexual abuse by Father Pickering which began when I was \napproximately 15 years old. \nI was sexually abused by Father Russell Years (aka Russell Walker). I have reported those matters \nto police and a criminal investigation is currently on foot. I do not wish to make a formal complaint \nabout those matters to the Archdiocese of Me lbourne until the criminal process has run its course. \n! married my wlf~~~-\n1 \n• in 1983. We have three children; . who wlll be 22 in August, \n-\nis 24 and • • · wi I be 261n September . \n• \nMy family was Catholic. We attended the St Peters Church In Clayton. I have two brothers and two \nsisters. 1 am the seco nd eldest. \nI attended the St Peter's Primary School, across the road from the Church, until Grade 6 in \napproximately 1973. There were no problems while I was at StPeter's Primary School. In 1974 I \nsta1-ted High School at De La Salle and completed Ponns I and H. In 1976 r moved to Clayton Tech. I \ncompleted Forms Ill and IV and part of Form Y. I left Clayton Tech part-way through Form V in \n1978. \nFather Pickering \nFather Pickering was one of the priests at St Peter's Church in Clayton he later moved to \nGarden vale. The sexual abuse began whilst he was still at Clayton. \nWhen I was approximately 15 in around 1977 Father Pickering began sexually abusing me. On one \noccasion I was at the presbytery and Father PlckeringJnvlted me in to join him in his office. \nHe then invited me to watch television in his bedroom. I remember lying down next to Pickering on \nhis single bed. He was talking to me and then put his hand on my knee. He told me he knew what \nwas going on between myself and Father Vears.l belteved he was referring to Vears' sexual abuse of \nme. Father Pickering told me this Information would be safe with him. Pickering then moved his \nhand down my thlgh to my groin then proceeded to stroke my penis. He was not threatening. but \nclever and grooming. I believe I was vulnerable to his grooming and that he took advantage of me, \nas he knew Vears was sexually abusing me. \nI recall Pickering telling me on one occasion that there was another priest at who also had a young \nmale friend. This had a reassuring effect on me, that most priests were sexual with young boys. He \nmade it seem normal. He knew I would keep the sexual abuse a secret as I had not been able to tell \nanyone about Years. \nPickering would groom me with money. Pickering was generous towards my family anct he offen~d \nto help my family out with a new oven on one occasion. I recall riding my bike to a pin ball parlour \nCOM.0510.0001.0041_R\n• \n• \n/ .. \non Centre Road after seeing Pickering on one occasion. I met with peopla from the Parish who \nasked where l got the money from, ! told them I had helped Father Pickering and he had given it to \nme. I remember them saying he was a poof and liked boys. I denied any sexual contact with \nPickering to de fend myself. Pickering gave me his Honda step-through motorbike. \nPickering moved to Gardenvale in approximately 1978, he told me this was because he disliked \nClayton. He would ask me to go to Gardenvale via bus and he would pay the fare . .J recall in the early \ndays he suggested I tell my parents that I was helping him. move furniture and doing odd jobs \naround Pickering's new presbytery. I recall he would show me around the presbytery and said he \nwould renovate it as it had been neglected. There was a tower out the front which was in a bad \nstate. \nWhen I went to meet Pickering I was taken straight up to his bedroom on the upper ·floor, North \nRoad end. We would talk and 1 would get undressed for him or he would undress me. I recall him \ntelling me I had the smoothest skin, like silk and that he loved touching my body. \nOf all the times we had sex, Pickering never had a full erection, nor did he produce any semen. He \nwould perform oral sex mainly and on a couple of occasions I anally penetrated him from behind on \nhis bed. We had oral sex In the sactisty at both Claytj:>n and Gardenvate. We also had showers \ntogether on a number of occasious. His bathroom was a room of his bedroom In the presbytery. \nPickering also took me to a unit in St Kilda on a couple of occasions. It was opposite a boat storage \nfacility. I remember the sheds were full of boats. When we went to the unit in St Kilda, Pickering \nwould organise a roast lunch to take with us th'at the presbytely caretaker would prepare for him. \nWe would have an afternoon siesta at the St Kllda unit after having sex, this was his afternoon \nrelaxation time. I would lay awake, impatient to get out of there. 1 also recall sexual assaults \noccurred in the Gardenvale sacristy and the front lounge in the presbytery. In Clayton, Pickering \nsexually abused me in the presbytery, the sacristy and his bedroom. \nPickering would drive me to the St Kilda unit and on occasions when it was dark, he would drive me \nhome. He had a luxurious White Rover. He told me he had the car restored and that he only liked \nprestige things ln life. I remember the Rover had low seats tn It and on occasions when he was \ndriving me home would have me pull my pants down so that he could fondle me. He would also \nperform oral sex if It was clear to do so -when there was no traffic and darl< outside. I only went to \nthe St Kllda unit a few times. \nThe abuse took place often. It continued until I was about 20 years old. 1 was ensnared by his \ngrooming and I felt consumed by guilt and somehow responsible for what seemed like a \nrelationship. It has been a life-long struggle to come to terms with the abuse and realise that I was \ngroomed from a young age to be abused. \nThe sexual abuse by Father Vears pre-dated that by Pickering, but it was Pickering who kept me In \nthis situation of abuse. \nI became a very secretive person and could not tell anyone about these incidents with Pickering. \nThe burden of secrecy has been life-long. \nCOM.0510.0001.0042_R\n• \n• \nI do not have a close relationship with my sons anymore. I have not told my wife about Pickering \nbecause I do not want her to know. I began dating my wife while the abuse with Pickering was still \non-going. \nI have had difficulties with alcohol over the years. I used to drink up to a bottle of wine a day. \nsometimes two. My last drink was on 13 October 2012. Thero have been times where I have came \nclose to having a drink. \nI have attempted suicide a number of times. Specifically on 13 October 2 012 I tried to gas myself in \nthe car. I nearly succeeded. Following, I was hospitalised for 4 weeks. \nREDAC TED \nSigned .... Date ... fk.;. .. QJ. ......... .f. ... 1.0.t fr-\nREDACTED \nCOM.0510.0001.0043_R",
+    "text_excerpt": ".. \n• \nMy date of birth is \nI am currently employed as a Council worke1·. \nI am making this complaint in relation to sexual abuse by Father Pickering which began when I was \napproximately 15 years old. \nI was sexually abused by Father Russell Years (aka Russell Walker). I have reported those matters \nto police and a criminal investigation is currently on foot. I do not wish to make a formal complaint \nabout those matters to the Archdiocese of Me lbourne until the criminal process has run its course. \n! married my wlf~~~-\n1 \n• in 1983. We have three children; . who wlll be 22 in August, \n-\nis 24 and • • · wi I be 261n September . \n• \nMy family was Catholic. We attended the St Peters Church In Clayton. I have two brothers and two \nsisters. 1 am the seco nd eldest. \nI attended the St Peter's Primary School, across the road from the Church, until Grade 6 in \napproximately 1973. There were no problems while I was at StPeter's Primary School. In 1974 I \nsta1-ted High School at De La Salle and completed Ponns I and H. In 1976 r moved to Clayton Tech. I \ncompleted Forms Ill and IV and part of Form Y. I left Clayton Tech part-way through Form V in \n1978. \nFather Pickering \nFather Pickering was one of the priests at St Peter's Church in Clayton he later moved to \nGarden vale. The sexual abuse began whilst he was still at Clayton. \nWhen I was approximately 15 in around 1977 Father Pickering began sexually abusing me. On one \noccasion I was at the presbytery and Father PlckeringJnvlted me in to join him in his office. \nHe then invited me to watch television in his bedroom. I remember lying down next to Pickering on \nhis single bed. He was talking to me and then put his hand on my knee. He told me he knew what \nwas going on between myself and Father Vears.l belteved he was referring to Vears' sexual abuse of \nme. Father Pickering told me this Information would be safe with him. Pickering then moved his \nhand down my thlgh to my groin then proceeded to stroke my penis. He was not threatening. but \nclever and grooming. I believe I was vulnerable to his grooming and that he took advantage of me, \nas he knew Vears was sexually abusing me. \nI recall Pickering telling me on one occasion that there was another priest at who also had a young \nmale friend. This had a reassuring effect on me, that most priests were sexual with young boys. He \nmade it seem normal. He knew I would keep the sexual abuse a secret as I had not been able to tell \nanyone about Years. \nPickering would groom me with money. Pickering was generous towards my family anct he offen~d \nto help my family out with a new oven on one occasion. I recall riding my bike to a pin ball parlour \nCOM.0510.0001.0041_R\n• \n• \n/ .. \non Centre Road after seeing Pickering on one occasion. I met with peopla from the Parish who \nasked where l got the money from, ! told them I had helped Father Pickering and he had given it to \nme. I remember them saying he was a poof and liked boys. I denied any sexual contact with \nPickering to de fend myself. Pickering gave me his Honda step-through motorbike. \nPickering moved to Gardenvale in approximately 1978, he told me this was because he disliked \nClayton. He would ask me to go to Gardenvale via bus and he would pay the fare . .J recall in the early \ndays he suggested I tell my parents that I was helping him. move furniture and doing odd jobs \naround Pickering's new presbytery. I recall he would show me around the presbytery and said he \nwould renovate it as it had been neglected. There was a tower out the front which was in a bad \nstate. \nWhen I went to meet Pickering I was taken straight up to his bedroom on the upper ·floor, North \nRoad end. We would talk and 1 would get undressed for him or he would undress me. I recall him \ntelling me I had the smoothest skin, like silk and that he loved touching my body. \nOf all the times we had sex, Pickering never had a full erection, nor did he produce any semen. He \nwould perform oral sex mainly and on a couple of occasions I anally penetrated him from behind on \nhis bed. We had oral sex In the sactisty at both Claytj:>n and Gardenvate. We also had showers \ntogether on a number of occasious. His bathroom was a room of his bedroom In the presbytery. \nPickering also took me to a unit in St Kilda on a couple of occasions. It was opposite a boat storage \nfacility. I remember the sheds were full of boats. When we went to the unit in St Kilda, Pickering \nwould organise a roast lunch to take with us th'at the presbytely caretaker would prepare for him. \nWe would have an afternoon siesta at the St Kllda unit after having sex, this was his afternoon \nrelaxation time. I would lay awake, impatient to get out of there. 1 also recall sexual assaults \noccurred in the Gardenvale sacristy and the front lounge in the presbytery. In Clayton, Pickering \nsexually abused me in the presbytery, the sacristy and his bedroom. \nPickering would drive me to the St Kilda unit and on occasions when it was dark, he would drive me \nhome. He had a luxurious White Rover. He told me he had the car restored and that he only liked \nprestige things ln life. I remember the Rover had low seats tn It and on occasions when he was \ndriving me home would have me pull my pants down so that he could fondle me. He would also \nperform oral sex if It was clear to do so -when there was no traffic and darl< outside. I only went to \nthe St Kllda unit a few times. \nThe abuse took place often. It continued until I was about 20 years old. 1 was ensnared by his \ngrooming and I felt consumed by guilt and somehow responsible for what seemed like a \nrelationship. It has been a life-long struggle to come to terms with the abuse and realise that I was \ngroomed from a young age to be abused. \nThe sexual abuse by Father Vears pre-dated that by Pickering, but it was Pickering who kept me In \nthis situation of abuse. \nI became a very secretive person and could not tell anyone about these incidents with Pickering. \nThe burden of secrecy has been life-long. \nCOM.0510.0001.0042_R\n• \n• \nI do not have a close relationship with my sons anymore. I have not told my wife about Pickering \nbecause I do not want her to know. I began dating my wife while the abuse with Pickering was still \non-going. \nI have had difficulties with alcohol over the years. I used to drink up to a bottle of wine a day. \nsometimes two. My last drink was on 13 October 2012. Thero have been times where I have came \nclose to having a drink. \nI have attempted suicide a number of times. Specifically on 13 October 2 012 I tried to gas myself in \nthe car. I nearly succeeded. Following, I was hospitalised for 4 weeks. \nREDAC TED \nSigned .... Date ... fk.;. .. QJ. ......... .f. ... 1.0.t fr-\nREDACTED \nCOM.0510.0001.0043_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0510.0001.0041_R",
+        "COM.0510.0001.0042_R",
+        "COM.0510.0001.0043_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "13 October 2012"
+      ],
+      "bates_or_control": [
+        "referring"
+      ],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "classified",
+        "pii",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "classified",
+      "pii",
+      "redacted"
+    ],
+    "title_candidates": [
+      "•"
+    ]
+  },
+  "analysis_fingerprint": "c8f7ed5ca80a1704bf4e8d2a4ff07c3f925fbe43e50b83b95e8e425166e9098e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\db\\dbe9168e30dd6dfbacd93f78fa4812c6540da6ca967d4182103e78f125603767.v001.json"
+}

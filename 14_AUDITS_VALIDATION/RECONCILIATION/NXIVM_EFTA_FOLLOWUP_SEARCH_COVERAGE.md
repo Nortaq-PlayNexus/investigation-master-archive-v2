@@ -32,6 +32,6 @@
 - `Australia` + `NXIVM`/`Raniere` returned zero records. `Australia` + `Nexium` returned only the same two handwritten submissions.
 - `The Family` + `NXIVM`/`Raniere` returned five records, but the controlled review found administrative/news/legal context and no Hamilton-Byrne cross-group proposition.
 - `Nexium` + `Raniere` returned two records, and `Cohen` + `Raniere` returned two records; neither set established the unresolved cross-group connection.
-- The separate handwriting-transcription database returned seven reader-contributed records attached to EFTA00129247 and EFTA01660880. These are derivatives of source pages, not independent testimony or corroboration.
+- The separate handwriting-transcription database returned seven reader-contributed records attached to EFTA00129247 and EFTA01660880. These are derivatives of source pages, not independent testimony or corroboration. A read-only v6 release cross-check confirmed the six EFTA00129247 rows and returned no separate EFTA00129253 handwriting or media-transcript rows; see `13_ACQUISITION_LOGS/PROVENANCE/RHOWARDSTONE_EPSTEIN_RESEARCH_DATA_V6_EFTA_CROSSCHECK.md`.
 
 No independent attributable record was located that upgrades the Australian-woman/Hamilton-Byrne/Raniere connection beyond **INVESTIGATIVE LEAD**.

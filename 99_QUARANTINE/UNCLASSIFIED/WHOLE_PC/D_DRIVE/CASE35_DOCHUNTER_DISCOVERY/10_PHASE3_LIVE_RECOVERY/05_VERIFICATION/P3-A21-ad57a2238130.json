@@ -1,0 +1,32 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A21-ad57a2238130",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne"
+    ],
+    "hosts": [
+      "law.justia.com"
+    ],
+    "trusted_domain": false,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "In the Matter of the Extradition of Anne Hamilton-Byrne and William Eric Hamilton-Byrne Reported extradition opinion route; probable-cause/bail proceedings are not Australian merits findings. United States federal court reported decision / Justia United States federal court reported decision / Justia https://law.justia.com/cases/federal/district-courts/FSupp/831/287/1813911/ https://law.justia.com/cases/federal/district-courts/FSupp/831/287/1813911/ html 1993"
+  },
+  "phase3_classification": "DIRECT",
+  "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp/831/287/1813911/",
+  "final_url": "https://law.justia.com/cases/federal/district-courts/FSupp/831/287/1813911/",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "49f18eaf184fe813cabf5aa6760970fc5860f162557721e2eeb55f60ed1b1528",
+  "verification_status": "ACCESS_BLOCKED",
+  "downloaded": false,
+  "limitation": "HTTP status 403"
+}

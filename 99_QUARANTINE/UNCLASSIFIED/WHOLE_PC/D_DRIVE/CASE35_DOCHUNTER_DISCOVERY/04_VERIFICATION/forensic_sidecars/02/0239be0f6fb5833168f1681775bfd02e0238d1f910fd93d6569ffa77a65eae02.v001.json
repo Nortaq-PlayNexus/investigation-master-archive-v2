@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158738.7363355,
+  "sha256": "0239be0f6fb5833168f1681775bfd02e0238d1f910fd93d6569ffa77a65eae02",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02006.0004.pdf",
+    "name": "CTJH.222.02006.0004.pdf",
+    "size": 268676,
+    "mtime": 1795424555.4682505,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e330d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02006.0004.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02006.0004.pdf",
+      "retrieved_at": "2026-12-01T20:58:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02006.0004.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02006.0004",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02006.0004.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02006.0004.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.3",
+    "bytes": 268676,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0002˝˚—\b„ÉFŸË˜}łBàV",
+      "¼{\u0002&¨G›C−¡ksðâ•ﬁ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151020165611+11'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20151020165611+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-20T05:56:11",
+      "xmp_modify_date": "2015-10-20T05:56:11",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2015-10-20T05:56:11",
+      "xmpmm_document_id": "uuid:18176c54-ce47-4f7f-ae04-32fec79c6bb7",
+      "xmpmm_instance_id": "uuid:8d6e9189-7860-4791-aead-191cd65caf04",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1109,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "7c58f1ac7c86db7d3db49f134a8d70655f52f7618240ef54afc4cff915650759",
+    "text_chars": 1109,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\02\\0239be0f6fb5833168f1681775bfd02e0238d1f910fd93d6569ffa77a65eae02.v001.txt",
+    "text": "CATHOLIC EDUCATION OFFICE DATE: 24 October, 1996 \nI \nINTRA- OFFICE MEMO \nI \nREF. NO.: \nTO REV. T. DOYLE \nFROM MARIA KIRKWOOD CONFIDENTIAL \nRE FR. SEARSON/DOVETON \nAttached is the memo I sent to Monsignor Hart regarding the complaint about the \naltar servers being hit after Mass last week. \nRay A dams and 1 met with Mons. Hart this morning. At that meeting it was agreed \nthat Mons. Hart would fax a letter to Fr. Searson informing him that a complaint of \nphysical abuse had been lodged and that pending an investigation of this complaint \nFr. Searson was not to request altar servers from the school for weekday masses. \nMons. Hart is also to fax a letter to Ray Adams informing him that altar servers are \nnot to be sent to the church for mass until further notice. \nMons. Hart is to take the matter up with Archbishop Pell. He indicated that he \n(DH) may wish to interview Fr. Searson and would probably require either you or \nme to be present at the interview. I told Mons. Hart about the 1993 warning that \nwas issued to Fr. Searson and indicated that it would be on file. \nPage: I CTJH.222.02006.0004\n",
+    "text_excerpt": "CATHOLIC EDUCATION OFFICE DATE: 24 October, 1996 \nI \nINTRA- OFFICE MEMO \nI \nREF. NO.: \nTO REV. T. DOYLE \nFROM MARIA KIRKWOOD CONFIDENTIAL \nRE FR. SEARSON/DOVETON \nAttached is the memo I sent to Monsignor Hart regarding the complaint about the \naltar servers being hit after Mass last week. \nRay A dams and 1 met with Mons. Hart this morning. At that meeting it was agreed \nthat Mons. Hart would fax a letter to Fr. Searson informing him that a complaint of \nphysical abuse had been lodged and that pending an investigation of this complaint \nFr. Searson was not to request altar servers from the school for weekday masses. \nMons. Hart is also to fax a letter to Ray Adams informing him that altar servers are \nnot to be sent to the church for mass until further notice. \nMons. Hart is to take the matter up with Archbishop Pell. He indicated that he \n(DH) may wish to interview Fr. Searson and would probably require either you or \nme to be present at the interview. I told Mons. Hart about the 1993 warning that \nwas issued to Fr. Searson and indicated that it would be on file. \nPage: I CTJH.222.02006.0004\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02006.0004"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02006.0004"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "file. Page"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<021C1E84088CC94698CB1F7D9B42E056><BC7B0226A84789438AA16B73F0E28093>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "CATHOLIC EDUCATION OFFICE DATE: 24 October, 1996 I"
+    ]
+  },
+  "analysis_fingerprint": "2a136314875848e72ba9d0cf3c586d368832d7895eaa60c2f72c2932026a2db5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\02\\0239be0f6fb5833168f1681775bfd02e0238d1f910fd93d6569ffa77a65eae02.v001.json"
+}

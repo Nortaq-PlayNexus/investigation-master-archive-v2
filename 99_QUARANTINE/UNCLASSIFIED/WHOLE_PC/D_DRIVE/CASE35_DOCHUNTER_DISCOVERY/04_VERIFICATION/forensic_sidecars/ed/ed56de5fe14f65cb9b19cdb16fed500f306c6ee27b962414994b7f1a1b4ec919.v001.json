@@ -1,0 +1,186 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149167.5811217,
+  "sha256": "ed56de5fe14f65cb9b19cdb16fed500f306c6ee27b962414994b7f1a1b4ec919",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0321_R.pdf",
+    "name": "CTJH.221.06044.0321_R.pdf",
+    "size": 960936,
+    "mtime": 1795422639.3764646,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0321_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0321_R.pdf",
+      "retrieved_at": "2026-12-01T18:19:27Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0321_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0321_R",
+      "CTJH.221.06044.0322_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0321_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0321_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 960936,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "f29b16ae02386e4c9be3f34f7fba60bc",
+        "truncated": false
+      },
+      {
+        "hex": "da92c4010562b742a3c08f16c45838ed",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151124145513+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151124145513+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "2:58 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T03:55:13",
+      "xmp_modify_date": "2015-11-24T03:55:13",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-24T03:55:13",
+      "xmpmm_document_id": "uuid:f07bef26-3a23-4f55-8c7f-dd515611780e",
+      "xmpmm_instance_id": "uuid:18ff2dd6-b530-477c-b206-8d18b69103da",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 48,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 852.04,
+            "width": 614.0,
+            "height": 865.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.0,
+            "top": 852.04,
+            "width": 614.0,
+            "height": 865.04
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 5726,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 602.44,
+            "width": 867.92,
+            "height": 615.44
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 854.92,
+            "top": 602.44,
+            "width": 867.92,
+            "height": 615.44
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1a33e10990737a7a5b870e64c46378503a60d1a11765639ff1b0d3ac44a1a3c8",
+    "text_chars": 5775,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ed\\ed56de5fe14f65cb9b19cdb16fed500f306c6ee27b962414994b7f1a1b4ec919.v001.txt",
+    "text": " \nBTD \nBTC \nBTC \nBTA \nBTD \nCTJH.221.06044.0321_R\ncold and unapproachable. Rather He is \n'our Father in heaven; watching over us at \nall times. Our prayer can reach Him at any \ntime, anywhere. \nWe have confirmation of this in today's \nreadings. Jeremiah is having a tough time \ntrying to get people to listen to God's \nmessage. He is ridiculed, denounced, be­\ntrayed by his friends but he is unshaken in \nhis belief that the 'Lord is at my side, a \nmighty hero'who will one day clobber his \nopponents. \nThe psalmist in a similar situation asks \nfor God's help 'that never fails~ \nAnd in the Gospel, after warning His \nfollowers to expect trouble and opposi­\ntion in proclaiming His message, Christ \ntells us not to be afraid. The God who \ncares even for the sparrows will be \nwatching over us every moment of our \nlives. \nWm. H. Stinson, C.SS.R. \n© Redemptorists, 1993 \n, Catholic Faithline iii \nYou can cal I members of our Maje/Ian Sunday Bulletin team on our Catholic Faithline \ntelephone service. Each pre-recorded message lasts about three minutes. Simply \ndial the numbers below for these topics for June: \nHints for Dealing with Anger Fr. William Stinson 0055 39281 \nThe Tenderness of God Fr. Paul Birt! 0055 39282 \nTelads Communications, Budget rate, maximum call cost $1.25 \nProper of the Mass \nENTRANCE ANTIPHON (or a hymn): God is the strength of his people. In him, we his chosen \nlive In safety. Save us, Lord, who share in your life, and give us your blessing; be our \nshepherd for ever. \nRESPONSORIAL PSALM (Ps. 68) \nAntiphon: Lord, in your great love, answer me. \nRESPONSE: Lord, in your great love, answer me. \nLector: It is fcir you that I suffer taunts, that shame covers my face, that I have become a stranger \nto my brothers, an alien to my own mother's sons. I burn with zeal for your house and taunts \nagainst you fall on me. R. \nLector: This is my prayer to you, my prayer for your favour. In your great love, answer me, 0 God, \nwith your help that never fails: Lord, answer, for your love is kind; in your compassion, turn towards \nme.A. \nLector: The poor when they see it will be glad and God-seeking hearts will revive; for the Lord \nlistens to the needy and does not spurn his servants in their chains. Letthe heavens and the earth \ngive him praise, the sea and all its living creatures. R. • \nGOSPEL ACCLAMATION: Alleluia, alleluia! The Spirit of Truth will bear witness to me, says \nthe Lord, and you also will be my witnesses. Alleluia! \nCOMMUNION ANTIPHON (1) or (2) (or a hymn): \n(1) The eyes of all look to you, 0 Lord, and you give them food In due season. \n(2) I am the Good Shepherd; I give my life for my sheep, says the Lord. \nToday's Readings: Jeremiah 20:10-13; Romans 5:12-15; Matthew 10:26-33 \nNext Week's Readings: 2 Kings 4:8-11, 14-16; Romans 6:3-4, 8-11;.Matthew 10:37-42 \nExcerpts from the English translation of the Roman Missal© 1973, ICEL. and the Lectionary for Mass© 1969, 1981, ICEL. \nAll rights reserved. \nRegistered by Australia Post - Publication No. VAA4885. Printed by Capitol Press, 486 Station St.. Box Hill. Vic. 3128 \nM537 Published with ecclesiastical approval by the Redemptorist Con ation, A.C.N. 004 392 063 \nP.O. Box 43, Brighton. Vic. 3186. Telephone: (03) 592 , Facsimile: (03) 5931337 \n12th Sunday of Year A June 20, 1993 \nWhy would Gocll bother? \n' Some people regard the Christian idea \nof God as quite childish. They may be \nready to believe in some sort of a God out \nthere or up there or wherever. But to \nbelieve that incomprehensible and remote \nBeing could possibly be bothered about \nthe likes of us is ridiculous. \nAnd when you think about it their \nproblem is understandable. Left to our­\nselves we too would find it difficult to \nimagine why an almighty God 'before \nwhom angels bow in adoration' would · \nvalue our prayers or why He would be \ninterested in what we do or how we live, or \nwhy He would care about the joys and \nsorrows of Tom, Dick and Harry or their \nwives and children. \nBut of course we are not left to our­\nselves with our limited knowledge and \nimagination. God has told us in no un­\ncertain terms of His measureless love and \nconcern for each one of us. \nHe has demonstrated it in His dealing \nwith the Chosen People as He guided and \nprotected them, forgiving their frequent \ninfidelities and restoring them to His \nfriendship. Those of them who learned \nthe lesson would have agreed with the \npsalmist who wrote: 'Yahweh is my light \nand my salvation, *m need I fear? . .. \nIf my father anTther desert me, \nYahweh will care for me still' (Psalm 2 7). \n'Yahweh is my shepherd, I lack nothing \n. . . Though I pass through a gloomy \nvalley, I fear no harm; beside me your rod \nand your staff are there, to hearten me' \n(Psalm23). \nBut much more convincing is the mes­\nsage God gives in sending His Son to \nredeem us and to illustrate His love in \nways we can easily understand. \nJesus is the mirror of God to us. To \nPhilip Jesus said, 'To have seen me is to \nhave seen the Father' (John 14:9). To have \nseen Him was to have watched Him show \nconstant love and concern for people in \ntheir needs. The need could be trivial, \nsuch as requiring more wine for a wedding \nfeast. The needs could be heart-rending \nlike those of the sick to be cured, the \nlepers to be cleansed, the blind to see, the \nlame to walk. They could be needs of the \nsoul such as faith to believe, forgiveness of \nsin. They could be needs like Magdalen's \nfor courage to begin a new life or like the \nthief on the cross to die a good death. In \nthe eyes of Christ no need was trivial and \nno person was insignificant. \nGiven this revelation of what God is \nlike, we are assured that, infinite and \ntranscendent though He is, God is any­\nthing but a distant, disinterested deity, \nCTJH.221.06044.0322_R",
+    "text_excerpt": " \nBTD \nBTC \nBTC \nBTA \nBTD \nCTJH.221.06044.0321_R\ncold and unapproachable. Rather He is \n'our Father in heaven; watching over us at \nall times. Our prayer can reach Him at any \ntime, anywhere. \nWe have confirmation of this in today's \nreadings. Jeremiah is having a tough time \ntrying to get people to listen to God's \nmessage. He is ridiculed, denounced, be­\ntrayed by his friends but he is unshaken in \nhis belief that the 'Lord is at my side, a \nmighty hero'who will one day clobber his \nopponents. \nThe psalmist in a similar situation asks \nfor God's help 'that never fails~ \nAnd in the Gospel, after warning His \nfollowers to expect trouble and opposi­\ntion in proclaiming His message, Christ \ntells us not to be afraid. The God who \ncares even for the sparrows will be \nwatching over us every moment of our \nlives. \nWm. H. Stinson, C.SS.R. \n© Redemptorists, 1993 \n, Catholic Faithline iii \nYou can cal I members of our Maje/Ian Sunday Bulletin team on our Catholic Faithline \ntelephone service. Each pre-recorded message lasts about three minutes. Simply \ndial the numbers below for these topics for June: \nHints for Dealing with Anger Fr. William Stinson 0055 39281 \nThe Tenderness of God Fr. Paul Birt! 0055 39282 \nTelads Communications, Budget rate, maximum call cost $1.25 \nProper of the Mass \nENTRANCE ANTIPHON (or a hymn): God is the strength of his people. In him, we his chosen \nlive In safety. Save us, Lord, who share in your life, and give us your blessing; be our \nshepherd for ever. \nRESPONSORIAL PSALM (Ps. 68) \nAntiphon: Lord, in your great love, answer me. \nRESPONSE: Lord, in your great love, answer me. \nLector: It is fcir you that I suffer taunts, that shame covers my face, that I have become a stranger \nto my brothers, an alien to my own mother's sons. I burn with zeal for your house and taunts \nagainst you fall on me. R. \nLector: This is my prayer to you, my prayer for your favour. In your great love, answer me, 0 God, \nwith your help that never fails: Lord, answer, for your love is kind; in your compassion, turn towards \nme.A. \nLector: The poor when they see it will be glad and God-seeking hearts will revive; for the Lord \nlistens to the needy and does not spurn his servants in their chains. Letthe heavens and the earth \ngive him praise, the sea and all its living creatures. R. • \nGOSPEL ACCLAMATION: Alleluia, alleluia! The Spirit of Truth will bear witness to me, says \nthe Lord, and you also will be my witnesses. Alleluia! \nCOMMUNION ANTIPHON (1) or (2) (or a hymn): \n(1) The eyes of all look to you, 0 Lord, and you give them food In due season. \n(2) I am the Good Shepherd; I give my life for my sheep, says the Lord. \nToday's Readings: Jeremiah 20:10-13; Romans 5:12-15; Matthew 10:26-33 \nNext Week's Readings: 2 Kings 4:8-11, 14-16; Romans 6:3-4, 8-11;.Matthew 10:37-42 \nExcerpts from the English translation of the Roman Missal© 1973, ICEL. and the Lectionary for Mass© 1969, 1981, ICEL. \nAll rights reserved. \nRegistered by Australia Post - Publication No. VAA4885. Printed by Capitol Press, 486 Station St.. Box Hill. Vic. 3128 \nM537 Published with ecclesiastical approval by the Redemptorist Con ation, A.C.N. 004 392 063 \nP.O. Box 43, Brighton. Vic. 3186. Telephone: (03) 592 , Facsimile: (03) 5931337 \n12th Sunday of Year A June 20, 1993 \nWhy would Gocll bother? \n' Some people regard the Christian idea \nof God as quite childish. They may be \nready to believe in some sort of a God out \nthere or up there or wherever. But to \nbelieve that incomprehensible and remote \nBeing could possibly be bothered about \nthe likes of us is ridiculous. \nAnd when you think about it their \nproblem is understandable. Left to our­\nselves we too would find it difficult to \nimagine why an almighty God 'before \nwhom angels bow in adoration' would · \nvalue our prayers or why He would be \ninterested in what we do or how we live, or \nwhy He would care about the joys and \nsorrows of Tom, Dick and Harry or their \nwives and children. \nBut of course we are not left to our­\nselves with our limited knowledge and \nimagination. God has told us in no un­\ncertain terms of His measureless love and \nconcern for each one of us. \nHe has demonstrated it in His dealing \nwith the Chosen People as He guided and \nprotected them, forgiving their frequent \ninfidelities and restoring them to His \nfriendship. Those of them who learned \nthe lesson would have agreed with the \npsalmist who wrote: 'Yahweh is my light \nand my salvation, *m need I fear? . .. \nIf my father anTther desert me, \nYahweh will care for me still' (Psalm 2 7). \n'Yahweh is my shepherd, I lack nothing \n. . . Though I pass through a gloomy \nvalley, I fear no harm; beside me your rod \nand your staff are there, to hearten me' \n(Psalm23). \nBut much more convincing is the mes­\nsage God gives in sending His Son to \nredeem us and to illustrate His love in \nways we can easily understand. \nJesus is the mirror of God to us. To \nPhilip Jesus said, 'To have seen me is to \nhave seen the Father' (John 14:9). To have \nseen Him was to have watched Him show \nconstant love and concern for people in \ntheir needs. The need could be trivial, \nsuch as requiring more wine for a wedding \nfeast. The needs could be heart-rending \nlike those of the sick to be cured, the \nlepers to be cleansed, the blind to see, the \nlame to walk. They could be needs of the \nsoul such as faith to believe, forgiveness of \nsin. They could be needs like Magdalen's \nfor courage to begin a new life or like the \nthief on the cross to die a good death. In \nthe eyes of Christ no need was trivial and \nno person was insignificant. \nGiven this revelation of what God is \nlike, we are assured that, infinite and \ntranscendent though He is, God is any­\nthing but a distant, disinterested deity, \nCTJH.221.06044.0322_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0321_R",
+        "CTJH.221.06044.0322_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0321_R",
+        "CTJH.221.06044.0322_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "June 20, 1993"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "BTD",
+        "BTC"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "BTD BTC"
+    ]
+  },
+  "analysis_fingerprint": "3cf0d10f7d89a236cb7c008f67e8cc676412b4955b5df5731c15ed012c3759bd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ed\\ed56de5fe14f65cb9b19cdb16fed500f306c6ee27b962414994b7f1a1b4ec919.v001.json"
+}

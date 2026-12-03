@@ -1,0 +1,300 @@
+{
+  "schema": "case35.phase4.source_linked_record",
+  "schema_version": 1,
+  "record_id": "P4-SLR-001",
+  "created_at_utc": "2026-12-02T14:04:46.008997+00:00",
+  "status": "TRUNCATED_CONTENT_AND_CITATION_METADATA",
+  "relevance_gate": "case35-relevance-gate-2026-12-02.v7",
+  "relevance_classification": "DIRECTLY_RELEVANT",
+  "record_identity": {
+    "repository": "Victorian Reports / Council of Law Reporting in Victoria",
+    "citation": "[1995] 1 VR 129",
+    "title": "Re ANNE HAMILTON-BYRNE and Others",
+    "client_handle": "1995-1-VR-129",
+    "decision_date": "1994-08-16",
+    "reported_year": 1995,
+    "report_pages": "129-149",
+    "doi": "10.25291/VR/1995-1-VR-129",
+    "dspace_handle": "1707/24102",
+    "publisher_record_id": 16949966,
+    "record_type": "JUDGMENT"
+  },
+  "official_routes": [
+    {
+      "role": "parent_interface",
+      "method": "GET",
+      "url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+      "phase3_document_id": "P3-DOC-2f93c35f5116d71a",
+      "phase3_sha256": "2f93c35f5116d71a5e46e09fda460a17ec392165fa7db8ac7557dda47b8a192b"
+    },
+    {
+      "role": "structured_metadata",
+      "method": "GET",
+      "url": "https://victorianreports.com.au/judgment/get/1995-1-VR-129",
+      "phase3_document_id": "P3-DOC-8a0015d09fc2dfda",
+      "phase3_sha256": "8a0015d09fc2dfda0a494be19d20a3910f1c670093c2ce4b541e5a9bafc4e44d"
+    },
+    {
+      "role": "documented_view_route",
+      "method": "GET",
+      "url": "https://victorianreports.com.au/judgment/view/1995-1-VR-129",
+      "phase4_document_id": "P4-DOC-vr-view",
+      "phase4_capture": {
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\02_PUBLIC_INTERFACES\\P4-DOC-vr-view.html",
+        "bytes": 46426,
+        "sha256": "bdd00c187ab9521c4edd35b90eb8e641f1d85a768f8b37ce7b9cb3d383b4f812"
+      },
+      "phase4_post_document_id": "P4-DOC-vr-view-post",
+      "phase4_post_capture": {
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\02_PUBLIC_INTERFACES\\P4-DOC-vr-view-post.response",
+        "bytes": 3387,
+        "sha256": "679cbcf4eb4aea6399bd6e0561cfd25e0380a010232246d89c9671acaf38c771"
+      }
+    },
+    {
+      "role": "litigation_history",
+      "method": "POST",
+      "url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+      "phase3_document_id": "P3-DOC-5c6eff0c3c0c543e",
+      "phase3_sha256": "5c6eff0c3c0c543e0b78dbd1fbeaa3870fdd1df26f1c6b1a29b9c06aa2cd2073"
+    },
+    {
+      "role": "independent_bibliographic_metadata",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.25291/VR/1995-1-VR-129",
+      "phase4_document_id": "P4-DOC-crossref",
+      "phase4_capture": {
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\02_PUBLIC_INTERFACES\\P4-DOC-crossref.json",
+        "bytes": 1255,
+        "sha256": "eb6548da59d19953e9e0e18f8df3e6b8f4c048b229986a8f11895e4ea3e259b9"
+      }
+    },
+    {
+      "role": "documented_report_table",
+      "method": "POST",
+      "url": "https://victorianreports.com.au/judgment/report/1995-1-VR-129",
+      "phase4_document_id": "P4-DOC-vr-report-post",
+      "phase4_capture": {
+        "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\02_PUBLIC_INTERFACES\\P4-DOC-vr-report-post.response",
+        "bytes": 15030,
+        "sha256": "c0bd9635ae0b4a30f1d6cdb41482288ce7cbedee8d5cebc36a568feefd88e4bb"
+      }
+    }
+  ],
+  "metadata_observations": {
+    "citation": "[1995] 1 VR 129",
+    "doc_title": "Re ANNE HAMILTON-BYRNE and Others",
+    "catchwords": "Criminal law - Conspiracy - Conspiracy to defraud - Conspiracy to make a false statutory declaration - Whether conspiracy in Victoria where offence to be committed abroad - Statutory declaration - Crimes Act 1958 (No. 6231) s314, s321, s321A, s321E, s321F, s446(2) - Evidence Act 1958 (No 6246) s107, s141.",
+    "decision_date": "16/08/1994",
+    "before": "TADGELL, ORMISTON AND SMITH JJ",
+    "start_page": 129,
+    "end_page": 149,
+    "has_content": true,
+    "can_view_full": false,
+    "can_download": false,
+    "file_url": null,
+    "pdf_only": false,
+    "date_available": "2016-05-15T09:47:28Z",
+    "metadata_last_indexed": "2026-11-16T10:05:58.218Z"
+  },
+  "documented_interface_behavior": [
+    "The parent interface declares /judgment/get as its metadata base URL and derives the handle from the /judgment/ path.",
+    "The parent interface exposes a /judgment/view/<handle> link. The ordinary GET is a client-side shell; the documented article-full.js component then issues an ordinary empty-body POST to the same /judgment/view/<handle> route.",
+    "The view POST returned a JSON model whose content is XML marked truncated=true. It supplies a publisher-supplied procedural summary, not complete reasons or final orders.",
+    "The public component maps the view path to /judgment/report/<handle> and issues an ordinary empty-body POST. The report response supplies citation and legislation tables plus incoming-citation links.",
+    "The parent interface transforms the current /judgment/<handle> path to /judgment/litigationHistory/<handle> and sends a POST; the retained Phase 3 response envelope contains only an empty content container."
+  ],
+  "litigation_history_observation": {
+    "http_status": 200,
+    "returned_json_keys": [
+      "content"
+    ],
+    "content_length_bytes": 106,
+    "content_value_is_empty_html_container": true,
+    "interpretation": "Records only the returned response body. It does not establish that litigation history is absent."
+  },
+  "independent_confirmation": {
+    "source": "Crossref API",
+    "title": "Re ANNE HAMILTON-BYRNE and Others",
+    "doi": "10.25291/vr/1995-1-vr-129",
+    "volume": "[1995] 1 VR",
+    "pages": "129-149",
+    "container": "Victorian Reports",
+    "publisher": "Little William Bourke",
+    "primary_resource_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+    "interpretation": "Independent bibliographic corroboration of identity and pagination; not judgment text or proof of outcome."
+  },
+  "case35_connection": {
+    "connection": "Direct legal positive control: the official record title names Anne Hamilton-Byrne and the structured legal citation.",
+    "supports": [
+      "Existence of the named reported legal record",
+      "Citation, title, date, page range, catchwords and documented public interface routes",
+      "The official truncated summary records a two-count presentment and the Crown case as described in the report.",
+      "The official summary records the alleged statutory-declaration account involving Anne Hamilton-Byrne and three children.",
+      "The official summary records a jurisdiction/questions-of-law reservation to the Full Court."
+    ],
+    "does_not_support": [
+      "Complete reasons or judgment text",
+      "Orders, disposition, conviction or final Australian criminal outcome beyond the metadata/catchwords",
+      "Any Newhaven/Kew hospital ownership, staffing or patient fact",
+      "Absence of related litigation based on the empty POST response",
+      "Truth of the allegations in the summary",
+      "Final determination, orders, conviction, sentence or later Australian disposition",
+      "Any inference that the reported children or allegations establish Newhaven hospital involvement"
+    ]
+  },
+  "cross_references": {
+    "phase2_targets": [
+      "P2-COURT-001",
+      "P3-A01",
+      "P3-A37"
+    ],
+    "phase2_conflicts": [
+      "RC-011",
+      "RC-012"
+    ],
+    "existing_master_sources": [
+      "SC21-001",
+      "SC21-002",
+      "NH-SRC-LEGAL-0004",
+      "NH-SRC-LEGAL-005"
+    ],
+    "inventory_note": "Existing master inventory already lists publisher metadata, Crossref metadata and prior rendered/truncated captures. Phase 4 captures are additional, separately hashed observations; no master register was edited."
+  },
+  "limitations": [
+    "No complete substantive judgment text was acquired in Phase 4; only the official truncated summary and report/citation metadata were recovered.",
+    "The view shell is not evidence that the judgment body is absent; it shows only that the ordinary GET capture did not contain it.",
+    "The Crossref record corroborates bibliographic identity only.",
+    "The Phase 3 parent, metadata and POST files remain immutable and are referenced by hash.",
+    "The ordinary documented view POST returned a truncated summary (`truncated=true`); it did not return complete reasons or final orders.",
+    "The documented report POST returns citation and legislation metadata, including Jade links, but does not resolve the proceeding outcome."
+  ],
+  "truncated_content_observation": {
+    "document_id": "P4-DOC-vr-view-post",
+    "http_status": 200,
+    "response_model_keys": [
+      "content",
+      "inBookshelf",
+      "internal",
+      "doi",
+      "tags",
+      "canViewFull",
+      "canDownload",
+      "citation"
+    ],
+    "judgment_attributes": {
+      "end_page": "149",
+      "start_page": "129",
+      "series": "vr",
+      "volume": "1",
+      "year": "1995",
+      "truncated": true,
+      "record_type": "reported",
+      "case_title": "Re ANNE HAMILTON-BYRNE and Others",
+      "court": "SUPREME COURT OF VICTORIA APPEAL DIVISION",
+      "coram": "TADGELL, ORMISTON AND SMITH JJ",
+      "sitting_dates": "23-25 May",
+      "judgment_date": "16 August 1994",
+      "coram_display": "TADGELL, ORMISTON AND SMITH JJ"
+    },
+    "summary_passages": [
+      "The accused were arraigned before the County Court upon a presentment containing two counts. Count one alleged a common law offence of conspiracy to defraud, and count two a conspiracy to commit perjury or make a false statutory declaration contrary to the law of New Zealand. The Crown case was that the accused had in Victoria made false declarations pursuant to s11 of the Oaths and Declarations Act 1957 (NZ) that three children had been born in New Zealand to the accused Anne Hamilton-Byrne as triplets and that all of the children had in fact been born to different women in Victoria.",
+      "Before a jury was empanelled counsel for the accused, with the support of counsel for the Crown, applied for the reservation pursuant to s446(2) of the Crimes Act 1958 of questions of law, including the question whether the County Court had jurisdiction to try the accused, for the consideration and determination of the Full Court. The judge acceded to the application."
+    ],
+    "interpretation": "Official publisher response supplies a truncated headnote/summary and procedural account. It is not the complete reasons or final orders."
+  },
+  "report_table_observation": {
+    "document_id": "P4-DOC-vr-report-post",
+    "http_status": 200,
+    "response_model_key": "content",
+    "summary": {
+      "sections": 3,
+      "incoming_citation_rows": 10,
+      "cases_cited_rows": 20,
+      "legislation_cited_rows": 5,
+      "response_contains_empty_content": false,
+      "linked_jade_urls": [
+        "https://jade.io/article/1053061",
+        "https://jade.io/article/10599",
+        "https://jade.io/article/174843",
+        "https://jade.io/article/174852",
+        "https://jade.io/article/175213",
+        "https://jade.io/article/216608",
+        "https://jade.io/article/216608/section/19809",
+        "https://jade.io/article/216608/section/844661",
+        "https://jade.io/article/218738",
+        "https://jade.io/article/218738/section/94",
+        "https://jade.io/article/281802",
+        "https://jade.io/article/281802/section/10320",
+        "https://jade.io/article/281802/section/15303",
+        "https://jade.io/article/281802/section/184935",
+        "https://jade.io/article/281802/section/21851",
+        "https://jade.io/article/281802/section/2638",
+        "https://jade.io/article/281802/section/403152",
+        "https://jade.io/article/281802/section/5734",
+        "https://jade.io/article/281802/section/690797",
+        "https://jade.io/article/281802/section/690798",
+        "https://jade.io/article/281802/section/690799",
+        "https://jade.io/article/281802/section/6928",
+        "https://jade.io/article/281802/section/7020",
+        "https://jade.io/article/281891",
+        "https://jade.io/article/281891/section/1073",
+        "https://jade.io/article/281891/section/5589",
+        "https://jade.io/article/282248",
+        "https://jade.io/article/282248/section/721",
+        "https://jade.io/article/48607",
+        "https://jade.io/article/537579/section/219",
+        "https://jade.io/article/66420",
+        "https://jade.io/article/66420/section/140068",
+        "https://jade.io/article/66841",
+        "https://jade.io/article/67503",
+        "https://jade.io/article/67503/section/140419",
+        "https://jade.io/article/68167",
+        "https://jade.io/article/69943",
+        "https://jade.io/article/71800",
+        "https://jade.io/article/74247",
+        "https://jade.io/citation/19201142",
+        "https://jade.io/citation/2700985",
+        "https://jade.io/citation/2764790",
+        "https://jade.io/citation/2786793",
+        "https://jade.io/citation/2812854",
+        "https://jade.io/citation/2812854/section/140262",
+        "https://jade.io/citation/2827878",
+        "https://jade.io/citation/2827878/section/140033",
+        "https://jade.io/citation/2827889",
+        "https://jade.io/citation/2846058",
+        "https://jade.io/citation/5211307",
+        "https://jade.io/citation/5211307/section/139969",
+        "https://jade.io/citation/5211308",
+        "https://jade.io/citation/5211309",
+        "https://jade.io/citation/5211311",
+        "https://jade.io/citation/5211311/section/140218",
+        "https://jade.io/citation/5211312",
+        "https://jade.io/citation/5211313",
+        "https://jade.io/citation/6023998"
+      ]
+    },
+    "interpretation": "Official publisher citation, legislation and incoming-citation metadata; not complete reasons, litigation-history disposition or final orders."
+  },
+  "documentary_fact_extractions": [
+    {
+      "source_document_id": "P4-DOC-vr-view-post",
+      "type": "procedural_summary",
+      "passage": "The accused were arraigned before the County Court upon a presentment containing two counts. Count one alleged a common law offence of conspiracy to defraud, and count two a conspiracy to commit perjury or make a false statutory declaration contrary to the law of New Zealand. The Crown case was that the accused had in Victoria made false declarations pursuant to s11 of the Oaths and Declarations Act 1957 (NZ) that three children had been born in New Zealand to the accused Anne Hamilton-Byrne as triplets and that all of the children had in fact been born to different women in Victoria.",
+      "boundary": "The response attributes these allegations and procedural facts to the reported judgment summary; it does not establish their truth or a final outcome."
+    },
+    {
+      "source_document_id": "P4-DOC-vr-view-post",
+      "type": "procedural_summary",
+      "passage": "Before a jury was empanelled counsel for the accused, with the support of counsel for the Crown, applied for the reservation pursuant to s446(2) of the Crimes Act 1958 of questions of law, including the question whether the County Court had jurisdiction to try the accused, for the consideration and determination of the Full Court. The judge acceded to the application.",
+      "boundary": "The response records the reservation of questions of law and referral to the Full Court; no later order or disposition is present in the truncated response."
+    }
+  ],
+  "acquisition_gate_ids": [
+    "P4-GATE-VR-002",
+    "P4-GATE-CROSSREF-001",
+    "P4-GATE-VR-005",
+    "P4-GATE-VR-006",
+    "P4-GATE-VR-007"
+  ]
+}

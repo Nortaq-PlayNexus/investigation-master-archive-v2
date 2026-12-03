@@ -1,0 +1,198 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145518.2882793,
+  "sha256": "e741ea79cdab4e14c6f73d02ddb91ddd1ea61fa23c39c70599c733f58aad1997",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0241_R.pdf",
+    "name": "COM.0172.0001.0241_R.pdf",
+    "size": 420742,
+    "mtime": 1795421859.3775873,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0241_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0241_R.pdf",
+      "retrieved_at": "2026-12-01T17:18:37Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0241_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0241_R",
+      "COM.0172.0001.0242_R",
+      "COM.0172.0001.0243_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 420742,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "e2d41743e9581d48bb0079e1a13b811a",
+        "truncated": false
+      },
+      "ÁÍ±ÃƒS)DŒäﬂ»½ËDz"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184352+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184352+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:52",
+      "xmp_modify_date": "2015-11-11T07:43:52",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:52",
+      "xmpmm_document_id": "uuid:25e77be9-6e48-4ec6-9cf0-7508b7bdcd87",
+      "xmpmm_instance_id": "uuid:4ea10a77-bec0-4140-aa07-fda4cd9d32a1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1183,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1483,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 850,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b2c2b3c2e6d2ff20be502be607210e0ed8223768944e7ad1289b812ecda5667b",
+    "text_chars": 3518,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e7\\e741ea79cdab4e14c6f73d02ddb91ddd1ea61fa23c39c70599c733f58aad1997.v001.txt",
+    "text": "·\"\"'\"·'\"\"\"\"'_, ___ ..... .............. . \ny \n~~ \\J1eor ~car~\\> \n:0e..or \\~ \\ o.\"\"' \\..;)r\\\\t\\;._~ -b k.\\\\ ? ~ \\.:::>OC'\"ne..d> \\ a....... ~;. D.lr ~~ '°\\T'ec;.\\- f=a-\\niv r--...\" \n>cl )- . s~. ' ~\\~ ~ '~ \\.-.ar vv-r\\L' \\-o ~ea.. . \n:::et-'€>~~ ~ ~~ c- °''\"'\\~here.. ~~l\"Yla1 .:p· \n\\ \\-..o.lJt!.... o. b '-\\~ o\\a QQ5Yi~ .Pr~~ o '°\"if o.\\.\\-~o.~ ~6\\o.\"tlo~ :1 ~ -\\he ~~ ~ ~ ·~ *''5. ~t'\\ - \\\\~.,.- ~ 3r-\\-\\r-,·e_\"'d ~ \\4\\- CJ..>.-- ~ ..a.-A~ \\.a ~\\~ YV)~\"'. \\ be.\\,~ ~ \\r-0\\.2... do-..e. ~, ... :~s \n~ ~\\d NO\\ 'no,.~ ~ done.. . \\ V:::.G\\.'Z:. -\\-Q\\c\\ o,,l.ccx...\\-\n'-~ \\\\-.\\~'O \\:i'\"\\ ~\\ ~ ~e.o.r e:.\\c\\. ~ '2:o.'1'b ~ ~ \\.-<;,. re~('.)~/\\\\. 'c-:. ~O.~~ Dore::\\ tr'~\\- ~ · \ne\\\\ \\ 'ecl~ ~\\ ~~~ , \\ ~\\>e.. ~'\"' ~\\- 'i~ old r ,, . ::ld'~ ~ well ~ \\ V:\\\\\\ Y'dr ~~ ~ - -\\-o· JJ \nI ~~ ~ ~ci\\o..1r°\"' ~ ~ ~ ~~ho.1 \nl~ \\.o \"\"'..t<.e · \\~ d.o \\ o..~ ~ \"-?°'r~~ ~p\\~~r-i -t-c \n\\ ~\\\\~~ -\\\\.'2 ~OC'\"\\~ ~ ~ e.c-01.:>l\"ct °'~-\\- ~ \n'..\\>'\") '! \n\\ ~<==> ~ o..\\-\\.~e\\....u.-c\\... o..~ \\\\o\\l \nc.......:.\\\\\\ °'\"' '-\\ ~. ~~~ ~\"\"\\'s.. ~..12... ~ ~ sd ~ 'N'.e.... ) \\ Y\"v=> \\°C)Q.r ~ ~a..x-~ .> ~ ~ \n~ ~ ~ bed. , \\ 0.1\"1'\"'\\ O.n o..c\\v...\\.-t O.\"\"\"'c\\ \\ ~ \n···-----·- ··········-··\"' \nCOM.0172.0001.0241_R\n'L..J \n~CU~<l...C'i\"'J w\"--o.\"C \"\"\\ c_.\\;.>\\\\ctre_..; \"\"-1..l<;.'r ~1..\\\\::. o.\\oou\\-\n~ e c.\\ · \\ L..:> C...~ tc;. i.. '.:) \\,-.'I\"' \\,..,e._ .._, ~ \n:i.'\"'cl ~ ... ~\\:, ,;..._'J '-\\~ \n~eh~ \\:l....e... \"\"=-\"\"'\"'\"\"-(,--.,''•, \n~'\"' \"- ~o a ·, c;. \"\"\"~ '\"' °\"' v. 0 _,,,_ \n~ ~-e. '2>\"\"-=\"--~ G.\\- ..-\\\\-;,\"~\"' -\nCa_,-; \"\"':J ,, \\ °\" ,·\" \".) \n\\a.._\\,..{..,..._ \\e, \\\\ \\~ \n.\\lR_ .,...._.,..\\u;;,s 'iD-.> \n\"lo '\\\"'-\" .....,;~ =nj0-.<2. \n\\ \\..,0.1:> L. \"b~c~ .\\-a \\\"...._.,c, me~ \nt<-o...-. cur ~oo\\· O\"\"- ~\"\".) \"\"\"\\ d.<=11..>~~ \nj~~\"'\"\"'~ mO~Q..C ~\"-\\ e,.._l ~ ~°\") \\--c.,I>.._ \n~~ ,',,.,>re \\.....~~\\-\\~ '?\\C\\C:~\"'=- °'-\"=u't- ~.e., ~c\\d ~...., \n\"'«-- 'vx:>....,<a... o.\"'cl.. -\\\\..,~\\ \\...:>~ -T-dd '- r'\"\\c\"Th.1;...'.'.J \npU\\O. \"'=--- o\\o.-,12- '-'\"''h\\- °' c...--...,,.,.,-.:\"'\\ ~ ~ (~ \\-..a.di \n~ C:O\"':\\,.,..;.\\futl ' · \\ ~\"\"\"\"''* \\:::,.,_'n~ ~ C.cv, \n\\.,\\$\"\"' \"b\\\\-- '-=:...ck. °'\"'di. v-:>O:A- ~ <2,,,-> c\\.-., a..--\\-\"\",,;-\".:) \n\"' V\"C\\?~\". 0iL. \"\"\"°'\"'\"\"'- ~\\>3:;~\\ c._,\\..:,~ °'~ \\ \nb,..,\\\\;: th.~'t::... ~A-\\ ~u\\c\\ V-0.~ -\\= ~W \nN'\\ ~ ~.-, ~e_.'\\ e._\\C't.Qd\"\\ ~Ill!_ • \n... \\\\_,~ ·,s. o..\\:':>.o \\o.~ o..'oo...+- c. \ne_..., Chuv-c:\\....... \\\"'-e._ c'h\"'rcJ,... '-\" '<- ~\"\"\"- '.,..,,, ~,.:,e.. · ~\\.t-...rcr­\n;:..,.._ .,...o', \\0. \\\\ ~'i;. c_\\,_._,cc,\\.... ~ \"3~\"~°\"-\\\"\" °'\"'\"'j''\"''\"\"'\"'-_, \"\"\"° \n~ de, '-'\"- \"\"--e.cl\\ c:w-,o~~ <21-..\"' ... ~. \\j e_ a,,....__ \n~c:.-:;,d. o~ <=>u< ~\"''\"\"-\\.... ~c\\ ~ ~'b~~ \n\"\"<'V..'\"\\ we... \\-.o...,L -=c.\\ ,·-. ~ ~\\\\\"cs: \nCOM.0172.0001.0242_R\n3/ \n{)'2...-,c..-\\- '\"'\\ 20.r . UV\" \\~S. ~\\S. \nw~ \\\\ vx::* ~\\'\"'\\cl \\o\\ o...-..c\\ \nc.-'-\",\\ 6..~ er r't\"\\'I ~~ -\n\\--o..~..e_ S~\\:_~ +o ~ \n~ ~'l\"<'\\e_ ~~,. \n\\ ~ \\ CD.\"\"' '00 \\~v- en~ ~ \n~o,..c1.-,. ~\"'\"'\\.\\...Q.. mz..,. ~Q..\"' \\.~ ~ =--~ \\ cl.a \n~ ~,~-.1t.'->-'2.. ~\\- \\--.e.- \\<:.,. ~~ \\\\\\ - ~~\\~I e..• , \\ \n-..0.\\l~ ~°'\\\\ \\ c~~ '0e.-~e--\\ ?- \"v.i.v\"\\ °\"'lo\\ Y\"f\\.\\ 0~\\\\~ \n).,..J_ di\\Jl!r 0,.:\\\\dn:.n \\ \\.-c..~ ~\\~ -\\-o ~ t.-.. .\\e.or o~ \n\\ b<l;Q.ue.- \\\\- \\s. ~~-e.. ~ .\\he. c.hl.)re.J,., ~ \nlor-, ~l\"t\"\\&\\;,.~ o...\\::>cl.)\\ \\\\..-.\\s. ~,...,. \\:Jc. ~..... \\.-o ~i:> .. .r \n' I \n~ ' ~e...f>\\- (..,,,\"\"clt<r ~~ °'3r~ - \\~ ~\\.S.. ~c....~ . l!'.:. \n~\\0-hea\\ -To e.o\"°\"'\\-t~u e.. ~~ ~~ \\ \\....;)\\ \\ \\ \\...-o\\ d ~e_ \n~~r-c..k v--~-po~\\\\de ~ °'l'\"\"\\'-1 c\\O\\t'Y'\\.~ dOJ-L \n:-o ~\\ e-~,\\a.~ 'oL~'i°6'~' er ~~\\. \n'-\\o.i (\"\"<:> ......-r-> • \nCOM.0172.0001.0243_R",
+    "text_excerpt": "·\"\"'\"·'\"\"\"\"'_, ___ ..... .............. . \ny \n~~ \\J1eor ~car~\\> \n:0e..or \\~ \\ o.\"\"' \\..;)r\\\\t\\;._~ -b k.\\\\ ? ~ \\.:::>OC'\"ne..d> \\ a....... ~;. D.lr ~~ '°\\T'ec;.\\- f=a-\\niv r--...\" \n>cl )- . s~. ' ~\\~ ~ '~ \\.-.ar vv-r\\L' \\-o ~ea.. . \n:::et-'€>~~ ~ ~~ c- °''\"'\\~here.. ~~l\"Yla1 .:p· \n\\ \\-..o.lJt!.... o. b '-\\~ o\\a QQ5Yi~ .Pr~~ o '°\"if o.\\.\\-~o.~ ~6\\o.\"tlo~ :1 ~ -\\he ~~ ~ ~ ·~ *''5. ~t'\\ - \\\\~.,.- ~ 3r-\\-\\r-,·e_\"'d ~ \\4\\- CJ..>.-- ~ ..a.-A~ \\.a ~\\~ YV)~\"'. \\ be.\\,~ ~ \\r-0\\.2... do-..e. ~, ... :~s \n~ ~\\d NO\\ 'no,.~ ~ done.. . \\ V:::.G\\.'Z:. -\\-Q\\c\\ o,,l.ccx...\\-\n'-~ \\\\-.\\~'O \\:i'\"\\ ~\\ ~ ~e.o.r e:.\\c\\. ~ '2:o.'1'b ~ ~ \\.-<;,. re~('.)~/\\\\. 'c-:. ~O.~~ Dore::\\ tr'~\\- ~ · \ne\\\\ \\ 'ecl~ ~\\ ~~~ , \\ ~\\>e.. ~'\"' ~\\- 'i~ old r ,, . ::ld'~ ~ well ~ \\ V:\\\\\\ Y'dr ~~ ~ - -\\-o· JJ \nI ~~ ~ ~ci\\o..1r°\"' ~ ~ ~ ~~ho.1 \nl~ \\.o \"\"'..t<.e · \\~ d.o \\ o..~ ~ \"-?°'r~~ ~p\\~~r-i -t-c \n\\ ~\\\\~~ -\\\\.'2 ~OC'\"\\~ ~ ~ e.c-01.:>l\"ct °'~-\\- ~ \n'..\\>'\") '! \n\\ ~<==> ~ o..\\-\\.~e\\....u.-c\\... o..~ \\\\o\\l \nc.......:.\\\\\\ °'\"' '-\\ ~. ~~~ ~\"\"\\'s.. ~..12... ~ ~ sd ~ 'N'.e.... ) \\ Y\"v=> \\°C)Q.r ~ ~a..x-~ .> ~ ~ \n~ ~ ~ bed. , \\ 0.1\"1'\"'\\ O.n o..c\\v...\\.-t O.\"\"\"'c\\ \\ ~ \n···-----·- ··········-··\"' \nCOM.0172.0001.0241_R\n'L..J \n~CU~<l...C'i\"'J w\"--o.\"C \"\"\\ c_.\\;.>\\\\ctre_..; \"\"-1..l<;.'r ~1..\\\\::. o.\\oou\\-\n~ e c.\\ · \\ L..:> C...~ tc;. i.. '.:) \\,-.'I\"' \\,..,e._ .._, ~ \n:i.'\"'cl ~ ... ~\\:, ,;..._'J '-\\~ \n~eh~ \\:l....e... \"\"=-\"\"'\"'\"\"-(,--.,''•, \n~'\"' \"- ~o a ·, c;. \"\"\"~ '\"' °\"' v. 0 _,,,_ \n~ ~-e. '2>\"\"-=\"--~ G.\\- ..-\\\\-;,\"~\"' -\nCa_,-; \"\"':J ,, \\ °\" ,·\" \".) \n\\a.._\\,..{..,..._ \\e, \\\\ \\~ \n.\\lR_ .,...._.,..\\u;;,s 'iD-.> \n\"lo '\\\"'-\" .....,;~ =nj0-.<2. \n\\ \\..,0.1:> L. \"b~c~ .\\-a \\\"...._.,c, me~ \nt<-o...-. cur ~oo\\· O\"\"- ~\"\".) \"\"\"\\ d.<=11..>~~ \nj~~\"'\"\"'~ mO~Q..C ~\"-\\ e,.._l ~ ~°\") \\--c.,I>.._ \n~~ ,',,.,>re \\.....~~\\-\\~ '?\\C\\C:~\"'=- °'-\"=u't- ~.e., ~c\\d ~...., \n\"'«-- 'vx:>....,<a... o.\"'cl.. -\\\\..,~\\ \\...:>~ -T-dd '- r'\"\\c\"Th.1;...'.'.J \npU\\O. \"'=--- o\\o.-,12- '-'\"''h\\- °' c...--...,,.,.,-.:\"'\\ ~ ~ (~ \\-..a.di \n~ C:O\"':\\,.,..;.\\futl ' · \\ ~\"\"\"\"''* \\:::,.,_'n~ ~ C.cv, \n\\.,\\$\"\"' \"b\\\\-- '-=:...ck. °'\"'di. v-:>O:A- ~ <2,,,-> c\\.-., a..--\\-\"\",,;-\".:) \n\"' V\"C\\?~\". 0iL. \"\"\"°'\"'\"\"'- ~\\>3:;~\\ c._,\\..:,~ °'~ \\ \nb,..,\\\\;: th.~'t::... ~A-\\ ~u\\c\\ V-0.~ -\\= ~W \nN'\\ ~ ~.-, ~e_.'\\ e._\\C't.Qd\"\\ ~Ill!_ • \n... \\\\_,~ ·,s. o..\\:':>.o \\o.~ o..'oo...+- c. \ne_..., Chuv-c:\\....... \\\"'-e._ c'h\"'rcJ,... '-\" '<- ~\"\"\"- '.,..,,, ~,.:,e.. · ~\\.t-...rcr­\n;:..,.._ .,...o', \\0. \\\\ ~'i;. c_\\,_._,cc,\\.... ~ \"3~\"~°\"-\\\"\" °'\"'\"'j''\"''\"\"'\"'-_, \"\"\"° \n~ de, '-'\"- \"\"--e.cl\\ c:w-,o~~ <21-..\"' ... ~. \\j e_ a,,....__ \n~c:.-:;,d. o~ <=>u< ~\"''\"\"-\\.... ~c\\ ~ ~'b~~ \n\"\"<'V..'\"\\ we... \\-.o...,L -=c.\\ ,·-. ~ ~\\\\\"cs: \nCOM.0172.0001.0242_R\n3/ \n{)'2...-,c..-\\- '\"'\\ 20.r . UV\" \\~S. ~\\S. \nw~ \\\\ vx::* ~\\'\"'\\cl \\o\\ o...-..c\\ \nc.-'-\",\\ 6..~ er r't\"\\'I ~~ -\n\\--o..~..e_ S~\\:_~ +o ~ \n~ ~'l\"<'\\e_ ~~,. \n\\ ~ \\ CD.\"\"' '00 \\~v- en~ ~ \n~o,..c1.-,. ~\"'\"'\\.\\...Q.. mz..,. ~Q..\"' \\.~ ~ =--~ \\ cl.a \n~ ~,~-.1t.'->-'2.. ~\\- \\--.e.- \\<:.,. ~~ \\\\\\ - ~~\\~I e..• , \\ \n-..0.\\l~ ~°'\\\\ \\ c~~ '0e.-~e--\\ ?- \"v.i.v\"\\ °\"'lo\\ Y\"f\\.\\ 0~\\\\~ \n).,..J_ di\\Jl!r 0,.:\\\\dn:.n \\ \\.-c..~ ~\\~ -\\-o ~ t.-.. .\\e.or o~ \n\\ b<l;Q.ue.- \\\\- \\s. ~~-e.. ~ .\\he. c.hl.)re.J,., ~ \nlor-, ~l\"t\"\\&\\;,.~ o...\\::>cl.)\\ \\\\..-.\\s. ~,...,. \\:Jc. ~..... \\.-o ~i:> .. .r \n' I \n~ ' ~e...f>\\- (..,,,\"\"clt<r ~~ °'3r~ - \\~ ~\\.S.. ~c....~ . l!'.:. \n~\\0-hea\\ -To e.o\"°\"'\\-t~u e.. ~~ ~~ \\ \\....;)\\ \\ \\ \\...-o\\ d ~e_ \n~~r-c..k v--~-po~\\\\de ~ °'l'\"\"\\'-1 c\\O\\t'Y'\\.~ dOJ-L \n:-o ~\\ e-~,\\a.~ 'oL~'i°6'~' er ~~\\. \n'-\\o.i (\"\"<:> ......-r-> • \nCOM.0172.0001.0243_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0241_R",
+        "COM.0172.0001.0242_R",
+        "COM.0172.0001.0243_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "·\"\"'\"·'\"\"\"\"'_, ___ ..... .............. . y"
+    ]
+  },
+  "analysis_fingerprint": "089ec8018d34e8bf347556dcebf152331746f9cf4d2e08343eea59790634f714",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e7\\e741ea79cdab4e14c6f73d02ddb91ddd1ea61fa23c39c70599c733f58aad1997.v001.json"
+}

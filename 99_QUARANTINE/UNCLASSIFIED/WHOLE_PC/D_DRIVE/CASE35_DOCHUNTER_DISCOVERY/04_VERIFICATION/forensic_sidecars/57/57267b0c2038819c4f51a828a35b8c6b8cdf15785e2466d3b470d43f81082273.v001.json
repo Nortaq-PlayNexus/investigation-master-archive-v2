@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148008.8729868,
+  "sha256": "57267b0c2038819c4f51a828a35b8c6b8cdf15785e2466d3b470d43f81082273",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0114.pdf",
+    "name": "CTJH.221.06039.0114.pdf",
+    "size": 73820,
+    "mtime": 1795422311.2598362,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0114.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0114.pdf",
+      "retrieved_at": "2026-12-01T18:00:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0114.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0114",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0114.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0114.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 73820,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "8d0ab49f2ee3e44fb4b55c9d78870168",
+        "truncated": false
+      },
+      "HÏ¾Œy XE¹H\u0014\tH¯\u0013˝"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095704+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721102135+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0114",
+      "/csft_bates_NumEnd": "0114"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-22T22:57:04",
+      "xmp_modify_date": "2015-07-21T00:21:35",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-21T00:21:35",
+      "xmpmm_document_id": "uuid:dc583aee-0cc6-406e-87f9-9cbe32fbce30",
+      "xmpmm_instance_id": "uuid:fea5f68b-c9d7-42b1-a8f6-4c8015da7ad9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 141,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 848.16,
+            "width": 589.44,
+            "height": 848.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.44,
+            "top": 848.16,
+            "width": 589.44,
+            "height": 848.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b085427fe719396cae225995656a99920138ed5f7e0f96282088be41ae7d82d2",
+    "text_chars": 141,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\57\\57267b0c2038819c4f51a828a35b8c6b8cdf15785e2466d3b470d43f81082273.v001.txt",
+    "text": "rl&G;1 k ~G. a G \n~ ... ~.~( r~·· \nlM- ~ v'- ' \n• ~ll 4<$tNJ vS' wr L ~ k L\"~' ~ .o~--( ~~7J<Z~~L~ (Jl~4t~ cf ,·ds . \n\\ \nCTJH.221.06039.0114\n",
+    "text_excerpt": "rl&G;1 k ~G. a G \n~ ... ~.~( r~·· \nlM- ~ v'- ' \n• ~ll 4<$tNJ vS' wr L ~ k L\"~' ~ .o~--( ~~7J<Z~~L~ (Jl~4t~ cf ,·ds . \n\\ \nCTJH.221.06039.0114\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0114"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0114"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<8D0AB49F2EE3E44FB4B55C9D78870168><48CFBE9679205845B948140948AF131C>",
+        "/ID [<8D0AB49F2EE3E44FB4B55C9D78870168> <48CFBE9679205845B948140948AF131C>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "rl&G;1 k ~G. a G ~ ... ~.~( r~··"
+    ]
+  },
+  "analysis_fingerprint": "c30b8077c4ba6043d7017e5e92e57d9668316185e9c3978880d4fa0361371eee",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\57\\57267b0c2038819c4f51a828a35b8c6b8cdf15785e2466d3b470d43f81082273.v001.json"
+}

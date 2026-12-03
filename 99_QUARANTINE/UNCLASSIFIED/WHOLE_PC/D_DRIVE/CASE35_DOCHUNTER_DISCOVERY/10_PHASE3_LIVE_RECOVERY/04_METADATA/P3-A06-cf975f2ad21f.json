@@ -1,0 +1,35 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-cf975f2ad21f",
+  "action_id": "P3-A06",
+  "identifier": "NLA 248858156",
+  "title": "Daily Telegraph 3 April 1953 — Newhaven Private Hospital, East Kew",
+  "repository": "National Library of Australia / Trove",
+  "originating_url": "https://nla.gov.au/nla.news-article248858156",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/248858156",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_bytes": 77619,
+  "response_sha256": "934413ea7491b6a925873a8d0703cc4a48756ad1fc3941a07e996473bd3f533a",
+  "source_kind": "phase2_exact_source",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:48+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Daily Telegraph 3 April 1953 — Newhaven Private Hospital, East Kew Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article248858156 https://nla.gov.au/nla.news-article248858156 html 1953-04-03"
+  }
+}

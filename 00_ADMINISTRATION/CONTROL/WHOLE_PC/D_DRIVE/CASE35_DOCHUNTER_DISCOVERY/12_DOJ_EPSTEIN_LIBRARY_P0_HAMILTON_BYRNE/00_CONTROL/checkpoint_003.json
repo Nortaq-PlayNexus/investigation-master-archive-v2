@@ -1,0 +1,29 @@
+{
+  "checkpoint_id": "checkpoint_003",
+  "created_utc": "2026-12-03T00:00:00Z",
+  "parent_checkpoint": "checkpoint_002",
+  "phase": "P0 Phase 2 continued - OCR-assisted transcription improvement",
+  "completed": [
+    "Improved tesseract psm6 OCR on enhanced 300 DPI renders for all 12 pages",
+    "Created TRANSCRIPTION_DRAFT_C003.md with tentative page mapping and [UNCLEAR] markers",
+    "Preliminary claim-to-page reconciliation (tentative, unverified)"
+  ],
+  "not_completed": [
+    "Human manual transcription/visual verification of all 12 pages",
+    "Confirmed substantive identity between two PDFs",
+    "Final claim register reconciliation with exact quotes/page refs"
+  ],
+  "metrics": {
+    "pages_rendered_compared": 12,
+    "pages_manually_transcribed": 0,
+    "pages_ocr_draft": 12,
+    "claims_tentatively_mapped": 20,
+    "claims_not_clearly_visible_in_ocr": ["C015","C016","C020"]
+  },
+  "next_actions": [
+    "Human review of page images against C003 draft; resolve [UNCLEAR]",
+    "Confirm NXIVM/Raniere wording on p3; confirm dentist/Palm Beach/missing children passages if present",
+    "Update claim register v2 with verified page refs and exact wording",
+    "Proceed to DOJ query ingestion once allowed-session exports available"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144225.497218,
+  "sha256": "4c28fc94ff75f1b29cbe6ec2f481a905a71299cc36ed1fd112f3f7fcf69651d9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0072.0003.0061_R.pdf",
+    "name": "COM.0072.0003.0061_R.pdf",
+    "size": 1673940,
+    "mtime": 1795421637.9933693,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0072.0003.0061_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0072.0003.0061_R.pdf",
+      "retrieved_at": "2026-12-01T16:57:04Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0072.0003.0061_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0072.0003.0061_R",
+      "COM.0072.0003.0062_R",
+      "COM.0072.0003.0063_R",
+      "COM.0072.0003.0064_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1673940,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ꕐ奊基锂☙劲咋",
+      "ÜaÜÜ‰@ÞF⁄':Û¦łþL"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151116123919+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151116124011+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0072.0003.0061.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "16/11/2015",
+      "/iCourts.Stamper.Time": "12:40 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0072.0003.0061.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T01:39:19",
+      "xmp_modify_date": "2015-11-16T01:40:11",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-16T01:40:11",
+      "xmpmm_document_id": "uuid:eb4fa743-c16e-4c1f-9457-2d3feba95c3b",
+      "xmpmm_instance_id": "uuid:c0b65e35-3e36-451a-bd11-3c48ab7c7e49",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1891,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2476,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2086,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 587,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "952060a833ad62df29e8ce2e624c16cb2bf09c8e904a897c9a392cd771f25276",
+    "text_chars": 7043,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c28fc94ff75f1b29cbe6ec2f481a905a71299cc36ed1fd112f3f7fcf69651d9.v001.txt",
+    "text": "I 0 \nName: \nOccupation: \nStates:-\n1. \nREDACTED \nSales Representative \nREDACTED \nMy full name is \nI \nand I am currently employed as a \nSales Representative with Scan Audio Pty. Ltd .. I have held this position for approximately 12 \nyears. \n2. My parish church that I attended with my family was St. James Catholic Church, \nNorth Road, Gardenvale. In 1978, I commenced Form 3 at Xavier College, Kew, it was in this \nyear that I turned 15 years of age. In this year I recall a new Parish Priest, Father Ronald \nPICKERING arrived at St. James. During thi:s period of time I was still continuing to attend \nchurch with my family and mends. \n3-. \nPICKERING. \nIt was through my attendance at St. James, I developed an association with \nThis association involved myself and a group of mends visiting him at his \npresbytery, which was adjacent to the church. On several occasions prior to the first occasion I \nwas assaulted, PICKERING gave myself and my mends, wine to drink and we would become \nquite drunk as a result of drinking this wine. There was one occasion. that I had drunk so much \nwine that I vomited in PICKERING's office. I recall on this occasion my mend was \nREDACTED \nt Oth m nds that went with me to the perspiratory to drink wine with PICKERING, were • REDACTE D \nREDACTED \n4. During my visits with my mends to see PICKERING, we would talk regularly \nabout having sex with women and masturbating. I can clearly recall PICKERING saying in regards \nto women, words similar to, \"he only liked their cunts and that he liked nothing else abo~t them.\" \nInitially I was very surprised how open PICKERING talked about sex and related issues, as I had \nnever talked to a Priest in \nthis similar manner prior to meeting him. PICKERING would talk about \nhaving sex with women, but he also would put them down and I quickly became aware that ihe had \na hatred for women. \nCOM.0072.0003.0061_R\n0 \n5. In 1978, when I was 14 years of age and in Form 3 at Xavier College, I was :first \nsexually assaulted by PICKERING. On this occasion I visited his presbytery by myself~ I had \nvisited PICKERJNG on previous occasions by myself, but I had not been assaulted. I believe this \noccasion was on the weekend, rather than during the school week. As young boys we used to \nclimb the balcony of the presbytery to gain access and it was always via PICKERJNG's bedroom. \nOn this occasion I climbed the balcony and entered PICKERJNG's bedroom. When I entered his \nbedroom PICKERJNG was present and he was in bed .. When I entered his bedroom I sat down on \na chair and we had a conversation. PICKERING then got out of his bed and· commenced to rub \none of my legs in a caressing manner. \n/ \n6. After he did this he then asked me to get on the bed, which I did. I then layed \ndown on the bed and PICKERING layed down beside me. Whilst he layed down beside me with \none of his hands he pulled my shorts down so my penis was exposed. PICKERJNG then \ncommenced to masturbate my penis, so I obtained an erection and as a result of him masturbating \nme, I ejaculated. At the completion of this I got dressed and then left the presbytery. Before \nleaving PICKERJNG said to me, \"now you won't get me into trouble with this, will you?\" I replied \nto him, no I wouldn't. \n7. After this experience, I felt very ashamed with what took place. I felt ashamed \nbecause I knew that what had taken place wasn't right. I also felt that my religion had betrayed me. \nAs a child I was always taught that a Priest was God's representative on our earth, so this made me \nfeel very disgusted and betrayed. I also felt very dirty and humiliated. I felt guilty because I \nbelieved it was my fault, because as a young teenager I was naturally sexually adventurous, also my \nfather warned me against him. My father warned me that PICKERJNG had an sexual inter,est in \nyoung boys and a history of this activity. \n8. There were two other occasions in 1978, when PICKERJNG sexually assaulted \nme. Both these occasions again took place in his bedroom and it involved him masturbating me. \nOn one of these occasions PICKERJNG attempted to perform oral sex on myself On this \noccasion he was kissing my stomach and moving his head towards the direction of my groin. He \nwas very close to my groin area, when I pushed his head away from me. It was quite clear in my \nmind what his intention was. \nCOM.0072.0003.0062_R\n9. The final occasion when PICKERING assaulted me was in 1979, when I was 15 \nyears of age and I was in Form 4, at Xavier College. On this occasion he invited me to visit a flat \nthat he had rented at Edgewater Towers, The Esplanade, St.Kilda. PICKERJNG drove me to this \nflat, during the day and I believe it was on the weekend. When we went to his flat, I saw that it \nwas sparsely furnished and that he had a double bed in a bedroom. PICKERJNG told me that he \nhad to have this flat as a place to get away and use it was a retreat. PICKERING sat me down on \nthe bed and he commenced to fondle my penis, attempting to get me erect. When he was doing \nthis I believe I was giving out hostile vibes to him and because of this, he stopped fondling with my \n() penis. After this nothing further took place and I ceased visiting PICKERJNG. \n' ) \n() \nt \\ . --\n10. Since these assaults I have always felt distanced from my friends and ~amily, often \nvery uneasy and anxious and for many years I have felt sexually dysfunctional. For many years I \nhave been confused with my sexuality. I have found it hard to maintain personal relationships and I \nhave often felt huge bouts of anger for which I have been unable to account for. I didn't realise the \nfull extent of what was going on inside my head, until I have started seeing Dr.Brian HICKMAN, \nwho is a Counselling Psychologist. Since then I have realised what has been causing my deep \nanxiety over the years. I now feel very hurt, angry and betrayed. \n11. One of the main reasons for my anger is that before the assaults took place I was a \ntop student, for example in Year 8 I achieved 98% in maths and I was placed in the top 5% of \nstudents in Year 9 at Xavier College. After the assaults my school work plummeted and I didn't \nunderstand why. I found it very difficult to concentrate even though I thought I was smart. I now \nunderstand the reasons why my school work suffered. \n12. I often have long periods of depression and anxiety and have felt suicidal on many \noccasions and still do regularly. \nREDACTED \nCOM.0072.0003.0063_R\n(' \n( \n() \n( \n' \n·, \nStatement taken and Signature witnessed by me \nat ~.(41-AA. •. ~ ...... on the ... ~.~ day of \n...... ~.~.~~It~ .. 1998, at . .lt.:.~.<;?. am/pm. \nRoss BINGLEY \nD/S/Const.24103 \nI hereby aclmowledge that this statement is true and correct and I make it in the belief that a person \nmaking a false statement in the circumstances is liable to the penalties of perjury. \nAclmowJ\"edgment~en and Signature witnessed by me \nat :1F.~+~~. .. on the ... . li,.±'ri.. day of \n.... $§.~~n~ .... 1998, at .. l\\~.3.o. ... ~pm. \nRoss BINGLEY \nD/S/Const.24103 \nCOM.0072.0003.0064_R",
+    "text_excerpt": "I 0 \nName: \nOccupation: \nStates:-\n1. \nREDACTED \nSales Representative \nREDACTED \nMy full name is \nI \nand I am currently employed as a \nSales Representative with Scan Audio Pty. Ltd .. I have held this position for approximately 12 \nyears. \n2. My parish church that I attended with my family was St. James Catholic Church, \nNorth Road, Gardenvale. In 1978, I commenced Form 3 at Xavier College, Kew, it was in this \nyear that I turned 15 years of age. In this year I recall a new Parish Priest, Father Ronald \nPICKERING arrived at St. James. During thi:s period of time I was still continuing to attend \nchurch with my family and mends. \n3-. \nPICKERING. \nIt was through my attendance at St. James, I developed an association with \nThis association involved myself and a group of mends visiting him at his \npresbytery, which was adjacent to the church. On several occasions prior to the first occasion I \nwas assaulted, PICKERING gave myself and my mends, wine to drink and we would become \nquite drunk as a result of drinking this wine. There was one occasion. that I had drunk so much \nwine that I vomited in PICKERING's office. I recall on this occasion my mend was \nREDACTED \nt Oth m nds that went with me to the perspiratory to drink wine with PICKERING, were • REDACTE D \nREDACTED \n4. During my visits with my mends to see PICKERING, we would talk regularly \nabout having sex with women and masturbating. I can clearly recall PICKERING saying in regards \nto women, words similar to, \"he only liked their cunts and that he liked nothing else abo~t them.\" \nInitially I was very surprised how open PICKERING talked about sex and related issues, as I had \nnever talked to a Priest in \nthis similar manner prior to meeting him. PICKERING would talk about \nhaving sex with women, but he also would put them down and I quickly became aware that ihe had \na hatred for women. \nCOM.0072.0003.0061_R\n0 \n5. In 1978, when I was 14 years of age and in Form 3 at Xavier College, I was :first \nsexually assaulted by PICKERING. On this occasion I visited his presbytery by myself~ I had \nvisited PICKERJNG on previous occasions by myself, but I had not been assaulted. I believe this \noccasion was on the weekend, rather than during the school week. As young boys we used to \nclimb the balcony of the presbytery to gain access and it was always via PICKERJNG's bedroom. \nOn this occasion I climbed the balcony and entered PICKERJNG's bedroom. When I entered his \nbedroom PICKERJNG was present and he was in bed .. When I entered his bedroom I sat down on \na chair and we had a conversation. PICKERING then got out of his bed and· commenced to rub \none of my legs in a caressing manner. \n/ \n6. After he did this he then asked me to get on the bed, which I did. I then layed \ndown on the bed and PICKERING layed down beside me. Whilst he layed down beside me with \none of his hands he pulled my shorts down so my penis was exposed. PICKERJNG then \ncommenced to masturbate my penis, so I obtained an erection and as a result of him masturbating \nme, I ejaculated. At the completion of this I got dressed and then left the presbytery. Before \nleaving PICKERJNG said to me, \"now you won't get me into trouble with this, will you?\" I replied \nto him, no I wouldn't. \n7. After this experience, I felt very ashamed with what took place. I felt ashamed \nbecause I knew that what had taken place wasn't right. I also felt that my religion had betrayed me. \nAs a child I was always taught that a Priest was God's representative on our earth, so this made me \nfeel very disgusted and betrayed. I also felt very dirty and humiliated. I felt guilty because I \nbelieved it was my fault, because as a young teenager I was naturally sexually adventurous, also my \nfather warned me against him. My father warned me that PICKERJNG had an sexual inter,est in \nyoung boys and a history of this activity. \n8. There were two other occasions in 1978, when PICKERJNG sexually assaulted \nme. Both these occasions again took place in his bedroom and it involved him masturbating me. \nOn one of these occasions PICKERJNG attempted to perform oral sex on myself On this \noccasion he was kissing my stomach and moving his head towards the direction of my groin. He \nwas very close to my groin area, when I pushed his head away from me. It was quite clear in my \nmind what his intention was. \nCOM.0072.0003.0062_R\n9. The final occasion when PICKERING assaulted me was in 1979, when I was 15 \nyears of age and I was in Form 4, at Xavier College. On this occasion he invited me to visit a flat \nthat he had rented at Edgewater Towers, The Esplanade, St.Kilda. PICKERJNG drove me to this \nflat, during the day and I believe it was on the weekend. When we went to his flat, I saw that it \nwas sparsely furnished and that he had a double bed in a bedroom. PICKERJNG told me that he \nhad to have this flat as a place to get away and use it was a retreat. PICKERING sat me down on \nthe bed and he commenced to fondle my penis, attempting to get me erect. When he was doing \nthis I believe I was giving out hostile vibes to him and because of this, he stopped fondling with my \n() penis. After this nothing further took place and I ceased visiting PICKERJNG. \n' ) \n() \nt \\ . --\n10. Since these assaults I have always felt distanced from my friends and ~amily, often \nvery uneasy and anxious and for many years I have felt sexually dysfunctional. For many years I \nhave been confused with my sexuality. I have found it hard to maintain personal relationships and I \nhave often felt huge bouts of anger for which I have been unable to account for. I didn't realise the \nfull extent of what was going on inside my head, until I have started seeing Dr.Brian HICKMAN, \nwho is a Counselling Psychologist. Since then I have realised what has been causing my deep \nanxiety over the years. I now feel very hurt, angry and betrayed. \n11. One of the main reasons for my anger is that before the assaults took place I was a \ntop student, for example in Year 8 I achieved 98% in maths and I was placed in the top 5% of \nstudents in Year 9 at Xavier College. After the assaults my school work plummeted and I didn't \nunderstand why. I found it very difficult to concentrate even though I thought I was smart. I now \nunderstand the reasons why my school work suffered. \n12. I often have long periods of depression and anxiety and have felt suicidal on many \noccasions and still do regularly. \nREDACTED \nCOM.0072.0003.0063_R\n(' \n( \n() \n( \n' \n·, \nStatement taken and Signature witnessed by me \nat ~.(41-AA. •. ~ ...... on the ... ~.~ day of \n...... ~.~.~~It~ .. 1998, at . .lt.:.~.<;?. am/pm. \nRoss BINGLEY \nD/S/Const.24103 \nI hereby aclmowledge that this statement is true and correct and I make it in the belief that a person \nmaking a false statement in the circumstances is liable to the penalties of perjury. \nAclmowJ\"edgment~en and Signature witnessed by me \nat :1F.~+~~. .. on the ... . li,.±'ri.. day of \n.... $§.~~n~ .... 1998, at .. l\\~.3.o. ... ~pm. \nRoss BINGLEY \nD/S/Const.24103 \nCOM.0072.0003.0064_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0072.0003.0061_R",
+        "COM.0072.0003.0062_R",
+        "COM.0072.0003.0063_R",
+        "COM.0072.0003.0064_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED",
+        "()",
+        "Ross BINGLEY",
+        "D/S/Const.24103"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "COM.0072.0003.0061.riv",
+      "{'x-default': 'COM.0072.0003.0061.riv'}",
+      "I 0 Name:"
+    ]
+  },
+  "analysis_fingerprint": "c6363418d07c7c36ed045789f7acba766b2e487ca477aff9583dd2525db613f2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c28fc94ff75f1b29cbe6ec2f481a905a71299cc36ed1fd112f3f7fcf69651d9.v001.json"
+}

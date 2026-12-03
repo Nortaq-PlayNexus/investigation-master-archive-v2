@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145955.9455116,
+  "sha256": "1087a3122cdf6e8f48a727a54e5946c1ab3b44c5af6eb67dc4ecd5bb33754f4a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.1006.0001.0052_R.pdf",
+    "name": "COM.1006.0001.0052_R.pdf",
+    "size": 230031,
+    "mtime": 1795422069.0870886,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.1006.0001.0052_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.1006.0001.0052_R.pdf",
+      "retrieved_at": "2026-12-01T17:25:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.1006.0001.0052_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.1006.0001.0052_R",
+      "COM.1006.0001.0053_R",
+      "COM.1006.0001.0054_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 230031,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "d669d6a070954540806e9fe15c7b4b41",
+        "truncated": false
+      },
+      "ﬁ«ZvłbÓCﬂ„·ïæœz["
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123134546+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123134546+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:46 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:45:46",
+      "xmp_modify_date": "2015-11-23T02:45:46",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:45:46",
+      "xmpmm_document_id": "uuid:23f0105d-deb4-4444-a57a-525156f824c2",
+      "xmpmm_instance_id": "uuid:7e2d5b44-5e2a-4a2d-be0b-c24bea5eeb53",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1269,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1175,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 188,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.2,
+            "top": 854.68,
+            "width": 621.2,
+            "height": 867.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "3cd4b25bbc8ea6b24c4a4e9ad04f313ad34112348c898eb38cc4573e654b35d0",
+    "text_chars": 2634,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\10\\1087a3122cdf6e8f48a727a54e5946c1ab3b44c5af6eb67dc4ecd5bb33754f4a.v001.txt",
+    "text": "NOTES \nRE FR BAKER \n! spoke to Brian Cosgriff, Magistrate at Shepparton ( REDACTED ) and told him \nthat I had spol<en to Brendan Murphy. I asked him who had they made the \ncomplaint in respect ot and he said it was ~IB_To ___ ~f He was not clear as to \nhow it has corne to hirr1 but it had certainly not come through thelit=;ttfamily -\neither fathor, mother orlBTO f He sayslBTO lis a[ijj~ftD!in Wef,t 'i ' Australian \nhaving given up teaching because he couldn't get appropriate permission to \ndiscipline the Greeks. \nWhat the complaint which was transmitted to Cosgriff who was then the president \nof the parish council was that Baker had taken IBTO !away for a weekend and \nhad interfered with him in the shower. Cosgriff had been approached by a Mrs \nColleen Peters whom he is not aware of being alive or not or living or whatever. \n-in any eve_nt he considered the matter so serious that he thought he should tell \nBaker's superiors. He did not converse with Baker at all about it. He took \nBrendon Murphy with him as corroborative or confirmatory proof and they met with \nFrank Little at Raheen. The reception was frosty and Frank constantly referred to \nthe despicable allegations and suggested they were untrue. They did not get \nanywhere. \nCOM.1006.0001.0052_R\nC:} ( -\n2 \nHowever they thought it necessary to take the matter further and accordingly \narranged a meeting at the Cathedral with Sir Frank and Monsignor Connors. It \nwas a them versus us situation but reasonably courteous. Cosgriff places the time \nat abo1Jt a month before the opening of the new church at Glads_tone Park. \nLittle continued to exercise scepticism and sometime l?J-ter he rang Cosgriff late at \nnight and said that Baker denied the.matter and he Little did not propose to do \nanything_ about it. Cosgriff told him that if he did no'; mything about it he \nCosgriff was going to approach the Assistant Commissioner Ron Hall to take \naction at police level. It was then that Baker was removed to Eltham. \nUnfortunately this is a case where there is the clearest knowledge being imparted \nto the Arch and he is truly ignoring it or doing little about it. It is appropriate to look \nto the O'Donnell letters in this regard. \nIt seems to me that I should deal with those complaints in the manner l have and \nperhaps get Baker in here. \nCosgriff confirms that Baker is all but an alcoholic - perhaps he is. \nThe number of REDACTED is REDACTED \nCOM.1006.0001.0053_R\nI rang the Gladstone Park parish and sought to ascertain the whereabouts of \nColleen Peters but was informed by the housekeeper that she dies about two \nyears ago. \n3 \nCOM.1006.0001.0054_R",
+    "text_excerpt": "NOTES \nRE FR BAKER \n! spoke to Brian Cosgriff, Magistrate at Shepparton ( REDACTED ) and told him \nthat I had spol<en to Brendan Murphy. I asked him who had they made the \ncomplaint in respect ot and he said it was ~IB_To ___ ~f He was not clear as to \nhow it has corne to hirr1 but it had certainly not come through thelit=;ttfamily -\neither fathor, mother orlBTO f He sayslBTO lis a[ijj~ftD!in Wef,t 'i ' Australian \nhaving given up teaching because he couldn't get appropriate permission to \ndiscipline the Greeks. \nWhat the complaint which was transmitted to Cosgriff who was then the president \nof the parish council was that Baker had taken IBTO !away for a weekend and \nhad interfered with him in the shower. Cosgriff had been approached by a Mrs \nColleen Peters whom he is not aware of being alive or not or living or whatever. \n-in any eve_nt he considered the matter so serious that he thought he should tell \nBaker's superiors. He did not converse with Baker at all about it. He took \nBrendon Murphy with him as corroborative or confirmatory proof and they met with \nFrank Little at Raheen. The reception was frosty and Frank constantly referred to \nthe despicable allegations and suggested they were untrue. They did not get \nanywhere. \nCOM.1006.0001.0052_R\nC:} ( -\n2 \nHowever they thought it necessary to take the matter further and accordingly \narranged a meeting at the Cathedral with Sir Frank and Monsignor Connors. It \nwas a them versus us situation but reasonably courteous. Cosgriff places the time \nat abo1Jt a month before the opening of the new church at Glads_tone Park. \nLittle continued to exercise scepticism and sometime l?J-ter he rang Cosgriff late at \nnight and said that Baker denied the.matter and he Little did not propose to do \nanything_ about it. Cosgriff told him that if he did no'; mything about it he \nCosgriff was going to approach the Assistant Commissioner Ron Hall to take \naction at police level. It was then that Baker was removed to Eltham. \nUnfortunately this is a case where there is the clearest knowledge being imparted \nto the Arch and he is truly ignoring it or doing little about it. It is appropriate to look \nto the O'Donnell letters in this regard. \nIt seems to me that I should deal with those complaints in the manner l have and \nperhaps get Baker in here. \nCosgriff confirms that Baker is all but an alcoholic - perhaps he is. \nThe number of REDACTED is REDACTED \nCOM.1006.0001.0053_R\nI rang the Gladstone Park parish and sought to ascertain the whereabouts of \nColleen Peters but was informed by the housekeeper that she dies about two \nyears ago. \n3 \nCOM.1006.0001.0054_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.1006.0001.0052_R",
+        "COM.1006.0001.0053_R",
+        "COM.1006.0001.0054_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "NOTES RE FR BAKER"
+    ]
+  },
+  "analysis_fingerprint": "88fe26937a400f8c4510f1cb00623cc874c0f8c0d74961ce8e44878050e16c97",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\10\\1087a3122cdf6e8f48a727a54e5946c1ab3b44c5af6eb67dc4ecd5bb33754f4a.v001.json"
+}

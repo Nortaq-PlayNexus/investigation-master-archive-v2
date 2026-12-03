@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149648.921511,
+  "sha256": "ac9f7760675c79a07a7c2b9fa5e5832c1f483cca3ada681bdd3324ad5d2dce1b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0276.pdf",
+    "name": "CTJH.221.06046.0276.pdf",
+    "size": 40941,
+    "mtime": 1795422834.727499,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0276.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0276.pdf",
+      "retrieved_at": "2026-12-01T18:27:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0276.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06046.0276",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06046.0276.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06046.0276.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 40941,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "c3242454b2647f43824b9450bf92fa10",
+        "truncated": false
+      },
+      "›døKÔ¦·@¼—Å˝*kWÉ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20130313122951+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150728111614+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0276",
+      "/csft_bates_NumEnd": "0276"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2013-03-13T02:29:51",
+      "xmp_modify_date": "2015-07-28T01:16:14",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-28T01:16:14",
+      "xmpmm_document_id": "uuid:b938fda6-72f4-402e-8b1c-df990a878b4e",
+      "xmpmm_instance_id": "uuid:d47f545c-909a-4972-9b22-b11315a7c6ea",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 766,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 270,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 833.76,
+            "top": 588.96,
+            "width": 833.76,
+            "height": 588.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 833.76,
+            "top": 588.96,
+            "width": 833.76,
+            "height": 588.96
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "147fb8aef40898da2a7026ce2b41cc5774bde5fbe295e8ced6afa175322e891f",
+    "text_chars": 766,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ac\\ac9f7760675c79a07a7c2b9fa5e5832c1f483cca3ada681bdd3324ad5d2dce1b.v001.txt",
+    "text": "29 March 1996\nDear Des,\nI know you are about to completeyour time at Ararat.I also know you have\nto attend Court on 4 April.I hope those matters are resolved quickly and do not\ninvolve,, more time in custody.\nI write to let you know that whileyou have been held accountable for your\nactions we will stand byyou as you suffer the consequences.I am sure life will be\ndifficult as you attempt to rehabilitate yourself butsupport and encouragement is\navailable as you acknowledge the harm done and seek forgiveness.\nI know that Brian Cosgriff has been in regular contact withyou but please feel\nfree to ring me either at the office on 9667.0377or at Armadale presbytery on\n9510.5042.\nI remain,\nYours sincerely,\nRev. Mons. G. A. Cudmore\nVicar General\nCTJH.221.06046.0276\n",
+    "text_excerpt": "29 March 1996\nDear Des,\nI know you are about to completeyour time at Ararat.I also know you have\nto attend Court on 4 April.I hope those matters are resolved quickly and do not\ninvolve,, more time in custody.\nI write to let you know that whileyou have been held accountable for your\nactions we will stand byyou as you suffer the consequences.I am sure life will be\ndifficult as you attempt to rehabilitate yourself butsupport and encouragement is\navailable as you acknowledge the harm done and seek forgiveness.\nI know that Brian Cosgriff has been in regular contact withyou but please feel\nfree to ring me either at the office on 9667.0377or at Armadale presbytery on\n9510.5042.\nI remain,\nYours sincerely,\nRev. Mons. G. A. Cudmore\nVicar General\nCTJH.221.06046.0276\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06046.0276"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06046.0276"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "29 March 1996"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<C3242454B2647F43824B9450BF92FA10><8964F84BD4A6B740BC84C51C2A6B57C9>",
+        "/ID [<C3242454B2647F43824B9450BF92FA10> <8964F84BD4A6B740BC84C51C2A6B57C9>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "29 March 1996 Dear Des"
+    ]
+  },
+  "analysis_fingerprint": "64c971a8dd564b87f98efb3399bac96bae99fb734f742706e492b3125821433d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ac\\ac9f7760675c79a07a7c2b9fa5e5832c1f483cca3ada681bdd3324ad5d2dce1b.v001.json"
+}

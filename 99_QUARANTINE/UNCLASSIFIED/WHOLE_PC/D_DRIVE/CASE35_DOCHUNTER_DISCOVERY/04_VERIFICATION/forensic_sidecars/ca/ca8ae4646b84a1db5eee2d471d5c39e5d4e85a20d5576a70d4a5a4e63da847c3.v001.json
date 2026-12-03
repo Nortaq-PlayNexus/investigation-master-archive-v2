@@ -1,0 +1,272 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143749.2732625,
+  "sha256": "ca8ae4646b84a1db5eee2d471d5c39e5d4e85a20d5576a70d4a5a4e63da847c3",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0035.0002.0030_R.pdf",
+    "name": "COM.0035.0002.0030_R.pdf",
+    "size": 837399,
+    "mtime": 1795421590.4339523,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0035.0002.0030_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0035.0002.0030_R.pdf",
+      "retrieved_at": "2026-12-01T16:49:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0035.0002.0030_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "COM.0035.0002.0030_R",
+      "COM.0035.0002.0031_R",
+      "COM.0035.0002.0032_R",
+      "COM.0035.0002.0033_R",
+      "COM.0035.0002.0034_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 837399,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "nŠÓâtd \u0005<t2˝+\u0010É\u0006",
+      {
+        "hex": "597c10d01ed3984b98f17fdca893807d",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "adrian.agius",
+      "/CreationDate": "D:20151110175752+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151110180023+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0035.0002.0030.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "5:59 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0035.0002.0030.riv"
+      },
+      "dc_creator": [
+        "adrian.agius"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T06:57:52",
+      "xmp_modify_date": "2015-11-10T07:00:23",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-10T07:00:23",
+      "xmpmm_document_id": "uuid:1da35110-c9c5-4977-a00d-78959a7dcd80",
+      "xmpmm_instance_id": "uuid:88607933-ce02-468e-a54c-0f1bf35f0c39",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1482,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1974,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2090,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1893,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1540,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "eea3b732f13b61c004a0f8ff6e4467ca5017b1f56ec772b1a57365efc7b4ded2",
+    "text_chars": 8983,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ca\\ca8ae4646b84a1db5eee2d471d5c39e5d4e85a20d5576a70d4a5a4e63da847c3.v001.txt",
+    "text": "P\nPS.1428.001.0001\nCOM.0035.0002.0030_R\nNAME: \nREDACTED \nSTATES: \n1. My full name is REDACTE D I am 40 years old and was \nborn in Melbourne, Victoria on the REDACTED 1955. \nseven years old and one daughter lfJ?'f\"! two and half years old. I live at an address \ndisclosed to Police and have lived at that address for \ntwo years. \n2. I was brought up in North Carlton. I lived with my Mum, -\n~nd my Dad . Dad was a statue maker and building renovator, Mum \n(l stayed at home and looked after the children. I have a sister - and a brother lt11'ff'f. \nboth are younger than me. I lived at REDACTED in North Carlton from 1955 \nuntil 1976 and attended school at ST BRIDGETS Primary School for both girls and boys. \nThe 3chccl is situated in North Fitzroy on the corner of Nicholson Street and Alexandra \nParade. l started school when I was 6 years old in 1961 and did all my schooling there \nuntil Form One. ~attended at St Bridgets as well. \n3 .• There was a church at St Bridgets called the St Bridget's Church. The \nschool was attached to the church. There was a convent there for the Nuns as well as a \npresbytery for the priest. The priest's name was Father FASCIALE. There must have been \nanother priest in the parish but I can't remember another one. Father FASCIALE would \nhave been about 30 or so at the time because he is about 65 years old now. Father \ni-ASCIALE always wore tinted prescription glasses and he would wear a black suit or a \nbleicl< robe most days. \nREDACTED \nI \nPS.1428.001.0001\nCOM.0035.0002.0031_R\n4. Father FASCIALE was a family friend of Mum and Dads, they met him on \nthe cruise ship that our family travelled back from Europe on in November 1960. We had \nbeen for a family holiday in Italy for six months. The cruise ship took about one month to \ntravel from Europe to Australia. I can't remember meeting him on the ship but I know Mum \nencl Dad became quite good friends with him. Father FASCIALE had been the parish' \npriest at St Bridgets prior to the European trip and continued his work there on his arrival \nhome. \n5. On our return, Father FASCIALE often visited our home in North Carlton. \nHe would visit my parents and family almost monthly. He was Italian and my parents are \nItalian so they all got on extremely well and because he was a priest he was made to feel \nwelcome at our home. \n6. On one occasion he visited our home in North Carlton in 1961 . This was \ne'fter we had returned from Europe in November \"1960. I can not remember the exact date \nbut it would have been soon after our return. I would have been 6 years old. On this \nparticular occasion he nursed both lilf1 and I on his knee. I was on the right knee and \n- was on the left knee. I was a little girl at that stage and lilflwas quite small in \nstatCfre. I 1Jvas wearing either a dress or a skirt. Father FASCIALE was wearing something \n() black I'm not sure whether it was the gown or the suit. They all used to wear black in \nthose days. My mother and my grandmother, - were in the kitchen with Father \nFASCIALE,.and I. The kitchen was at the end of the house. At the end of the house \nlt is the laundry, the toilet then the kitchen. There was a table in the middle of the kitchen. \n7. I remember being seated on Father FASCIALE's knee facing the kitchen \n'l\\.lindow and the cooking part of the kitchen, the sinl< and stove. Mum was on the opposite \nsicle of tile room near the sink. -was still on his other knee. The adults were talking \nREDACTED \nPS.1428.001.0001\nCOM.0035.0002.0032_R\ntogether, not with us. I can remember on this occasion feeling his hand on my leg rubbing \nunderneath my skirt or dress. His hand went up around my bottom and he kept his hand \nin that area. His fingers touched my vaginal area. I would have had undies on and I am \nnot sure whether he touched me beneath my undies or on top. It can't have gone on for \nlong because Mum was in the same room. I felt sick when he was doing this and I didn't\" \nunderstand it. I knew it wasn't right and I felt fear. Mum was preparing some form of \n_food. Mum looked over at us at the time with a very concerned look on her face. It was \nlook of concern, helplessness. I believe because he was a priest she was paralysed \nto do anything about it. He was a priest and I guess she didn't know how to handle the \nsituation. Being a priest he was a person of God and you couldn't question him. He was \nmeant to be holy man and was up on a pedestal. \n8. Father FASCIALE was the type of person who would put his arms around \nme and squeeze my shoulders every time he was at our home. He would be affectionate \nto both B and myself but never to my mother or any other adults. As time past Mum \nseemed to want us out of the way when Father FASCIALE would come to the home. She \nwould send us to the milk bar or give us odd jobs to keep us out of his reach and off of \nl1is knee. This indicated to me that Mum may have known that something wasn't right. \n-~nd I would hide when Father FASCIALE would arrive, whenever we had enough time \nto get out of the way. I would hide with . because I didn't want him to touch me. -\nand I didn't ever speak about it but it seemed like an understanding between the two of \nus. I can remember that Mum would tell us that Father FASCIALE was in the house or in \nthe yard as if to give us warning that he was around and to go and hide in the backyard \nor in the bedroom. \n9. That particular time was the only time I can remember in detail but there \nwere definitely other times that Father FASCIALE came to our home and had me sitting on \nREDACTED \nPS.1428.001.0001\nCOM.0035.0002.0033_R\nhis lap. I think that basically the same thing happened to me each time I sat on his lap \nand I can remember being frightened. He would touch me on the genital area. These \ntimes are not clear and I could not say when they occurred. The frequency of the visits \ndiminished over the years. As a teenager I can recall that he still visited my home. I still \nfelt threatened by his presence. He would take hold of my hand and not let it go, he \nwould bring me close to him and would look me up and down. He seemed to notice the \n_changes in my body. He would rub his hands up and down my arms, Mum would always \nbe there at this stage so he didn't get an opportunity to do anything else. \n10. I can not recall Father FASCIALE being around much at the school when I \nwas there but I think he started at another Parish in 1963. He never spoke to me at school \nanyway. \ni 1. Over the years since leaving home and being married I have suffered from \n'Jaginismus, a condition that has affected my sex life and my married life in general. I \ndidn't think I was going to be able to become pregnant with my children and had to \nundergo sexual counselling. When I first spoke to a counsellor in 1981 or 1982, I can \nremember that I spoke about Father FASCIALE and what he had done to me. I feel a lot \nof my problems were influenced by Father FASCIALE assaulting me and frightening me so \n('i much. At one stage when I was an adult our family met him again at the Organ Pipes, off \nthe Calder Highway. He had a group of school kids with him and I felt concerned that this \nproblem that happened to me was maybe continuing with the children that were under his \ncare. I saw him again on the television one time regarding his school and parish and I \nthougllt again that he still had children under his care and 1 wondered if any of that was \nstill going on. \nREDACTED \nPS.1428.001.0001\nCOM.0035.0002.0034_R\n12. The first time I discussed these assaults was with my sister and then my \nmother when we were adults. I don't know what ages we were. My mother did not tell me \nanything about Father FASCIALE, it was a topic she didn't like to talk about and avoided. \nLast month, June 1995, I decided that I wanted to speak with someone about these \nassaults and I rang the Broken Rites Organisation. I rang to see if my problem was \nserious enough and I felt that I needed to empower myself to get out of the victim role that \n_I am in. I just wanted to ring up and actually s~y his name in a formal way. They offered \nme a few suggestions as to what I could do and I decided to make a statement to Police. \n13. I have made this statement to let Father FASCIALE know how his actions \n·0 l1ave effected my life and to somehow stop him from being in touch with other children so \nhe is not able to continue assaulting anyone. No one protected me as a child and in a \nway I feel that I am now protecting myself and others by making this statement. \nStatement taken and signature witnessed by me \nat Newport Community Policing Squad att·<flp.m \n6t Jul 1995 . \n. . WATERS \nCONSTABLE 30074 \nREDACTED \nI hereby acknowledge that this statement is true and correct and I make it in the belief that \na person makin a false statement in the circumstances is liable to the penalties of perjury. \nAcknowledgement ma e an signature witneJsed by me \nat Newport Community Policing Squad at6·4'~p.m. \nt Jul 1995. \nCONSTABLE 30074 ",
+    "text_excerpt": "P\nPS.1428.001.0001\nCOM.0035.0002.0030_R\nNAME: \nREDACTED \nSTATES: \n1. My full name is REDACTE D I am 40 years old and was \nborn in Melbourne, Victoria on the REDACTED 1955. \nseven years old and one daughter lfJ?'f\"! two and half years old. I live at an address \ndisclosed to Police and have lived at that address for \ntwo years. \n2. I was brought up in North Carlton. I lived with my Mum, -\n~nd my Dad . Dad was a statue maker and building renovator, Mum \n(l stayed at home and looked after the children. I have a sister - and a brother lt11'ff'f. \nboth are younger than me. I lived at REDACTED in North Carlton from 1955 \nuntil 1976 and attended school at ST BRIDGETS Primary School for both girls and boys. \nThe 3chccl is situated in North Fitzroy on the corner of Nicholson Street and Alexandra \nParade. l started school when I was 6 years old in 1961 and did all my schooling there \nuntil Form One. ~attended at St Bridgets as well. \n3 .• There was a church at St Bridgets called the St Bridget's Church. The \nschool was attached to the church. There was a convent there for the Nuns as well as a \npresbytery for the priest. The priest's name was Father FASCIALE. There must have been \nanother priest in the parish but I can't remember another one. Father FASCIALE would \nhave been about 30 or so at the time because he is about 65 years old now. Father \ni-ASCIALE always wore tinted prescription glasses and he would wear a black suit or a \nbleicl< robe most days. \nREDACTED \nI \nPS.1428.001.0001\nCOM.0035.0002.0031_R\n4. Father FASCIALE was a family friend of Mum and Dads, they met him on \nthe cruise ship that our family travelled back from Europe on in November 1960. We had \nbeen for a family holiday in Italy for six months. The cruise ship took about one month to \ntravel from Europe to Australia. I can't remember meeting him on the ship but I know Mum \nencl Dad became quite good friends with him. Father FASCIALE had been the parish' \npriest at St Bridgets prior to the European trip and continued his work there on his arrival \nhome. \n5. On our return, Father FASCIALE often visited our home in North Carlton. \nHe would visit my parents and family almost monthly. He was Italian and my parents are \nItalian so they all got on extremely well and because he was a priest he was made to feel \nwelcome at our home. \n6. On one occasion he visited our home in North Carlton in 1961 . This was \ne'fter we had returned from Europe in November \"1960. I can not remember the exact date \nbut it would have been soon after our return. I would have been 6 years old. On this \nparticular occasion he nursed both lilf1 and I on his knee. I was on the right knee and \n- was on the left knee. I was a little girl at that stage and lilflwas quite small in \nstatCfre. I 1Jvas wearing either a dress or a skirt. Father FASCIALE was wearing something \n() black I'm not sure whether it was the gown or the suit. They all used to wear black in \nthose days. My mother and my grandmother, - were in the kitchen with Father \nFASCIALE,.and I. The kitchen was at the end of the house. At the end of the house \nlt is the laundry, the toilet then the kitchen. There was a table in the middle of the kitchen. \n7. I remember being seated on Father FASCIALE's knee facing the kitchen \n'l\\.lindow and the cooking part of the kitchen, the sinl< and stove. Mum was on the opposite \nsicle of tile room near the sink. -was still on his other knee. The adults were talking \nREDACTED \nPS.1428.001.0001\nCOM.0035.0002.0032_R\ntogether, not with us. I can remember on this occasion feeling his hand on my leg rubbing \nunderneath my skirt or dress. His hand went up around my bottom and he kept his hand \nin that area. His fingers touched my vaginal area. I would have had undies on and I am \nnot sure whether he touched me beneath my undies or on top. It can't have gone on for \nlong because Mum was in the same room. I felt sick when he was doing this and I didn't\" \nunderstand it. I knew it wasn't right and I felt fear. Mum was preparing some form of \n_food. Mum looked over at us at the time with a very concerned look on her face. It was \nlook of concern, helplessness. I believe because he was a priest she was paralysed \nto do anything about it. He was a priest and I guess she didn't know how to handle the \nsituation. Being a priest he was a person of God and you couldn't question him. He was \nmeant to be holy man and was up on a pedestal. \n8. Father FASCIALE was the type of person who would put his arms around \nme and squeeze my shoulders every time he was at our home. He would be affectionate \nto both B and myself but never to my mother or any other adults. As time past Mum \nseemed to want us out of the way when Father FASCIALE would come to the home. She \nwould send us to the milk bar or give us odd jobs to keep us out of his reach and off of \nl1is knee. This indicated to me that Mum may have known that something wasn't right. \n-~nd I would hide when Father FASCIALE would arrive, whenever we had enough time \nto get out of the way. I would hide with . because I didn't want him to touch me. -\nand I didn't ever speak about it but it seemed like an understanding between the two of \nus. I can remember that Mum would tell us that Father FASCIALE was in the house or in \nthe yard as if to give us warning that he was around and to go and hide in the backyard \nor in the bedroom. \n9. That particular time was the only time I can remember in detail but there \nwere definitely other times that Father FASCIALE came to our home and had me sitting on \nREDACTED \nPS.1428.001.0001\nCOM.0035.0002.0033_R\nhis lap. I think that basically the same thing happened to me each time I sat on his lap \nand I can remember being frightened. He would touch me on the genital area. These \ntimes are not clear and I could not say when they occurred. The frequency of the visits \ndiminished over the years. As a teenager I can recall that he still visited my home. I still \nfelt threatened by his presence. He would take hold of my hand and not let it go, he \nwould bring me close to him and would look me up and down. He seemed to notice the \n_changes in my body. He would rub his hands up and down my arms, Mum would always \nbe there at this stage so he didn't get an opportunity to do anything else. \n10. I can not recall Father FASCIALE being around much at the school when I \nwas there but I think he started at another Parish in 1963. He never spoke to me at school \nanyway. \ni 1. Over the years since leaving home and being married I have suffered from \n'Jaginismus, a condition that has affected my sex life and my married life in general. I \ndidn't think I was going to be able to become pregnant with my children and had to \nundergo sexual counselling. When I first spoke to a counsellor in 1981 or 1982, I can \nremember that I spoke about Father FASCIALE and what he had done to me. I feel a lot \nof my problems were influenced by Father FASCIALE assaulting me and frightening me so \n('i much. At one stage when I was an adult our family met him again at the Organ Pipes, off \nthe Calder Highway. He had a group of school kids with him and I felt concerned that this \nproblem that happened to me was maybe continuing with the children that were under his \ncare. I saw him again on the television one time regarding his school and parish and I \nthougllt again that he still had children under his care and 1 wondered if any of that was \nstill going on. \nREDACTED \nPS.1428.001.0001\nCOM.0035.0002.0034_R\n12. The first time I discussed these assaults was with my sister and then my \nmother when we were adults. I don't know what ages we were. My mother did not tell me \nanything about Father FASCIALE, it was a topic she didn't like to talk about and avoided. \nLast month, June 1995, I decided that I wanted to speak with someone about these \nassaults and I rang the Broken Rites Organisation. I rang to see if my problem was \nserious enough and I felt that I needed to empower myself to get out of the victim role that \n_I am in. I just wanted to ring up and actually s~y his name in a formal way. They offered \nme a few suggestions as to what I could do and I decided to make a statement to Police. \n13. I have made this statement to let Father FASCIALE know how his actions \n·0 l1ave effected my life and to somehow stop him from being in touch with other children so \nhe is not able to continue assaulting anyone. No one protected me as a child and in a \nway I feel that I am now protecting myself and others by making this statement. \nStatement taken and signature witnessed by me \nat Newport Community Policing Squad att·<flp.m \n6t Jul 1995 . \n. . WATERS \nCONSTABLE 30074 \nREDACTED \nI hereby acknowledge that this statement is true and correct and I make it in the belief that \na person makin a false statement in the circumstances is liable to the penalties of perjury. \nAcknowledgement ma e an signature witneJsed by me \nat Newport Community Policing Squad at6·4'~p.m. \nt Jul 1995. \nCONSTABLE 30074 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "COM.0035.0002.0030_R",
+        "COM.0035.0002.0031_R",
+        "COM.0035.0002.0032_R",
+        "COM.0035.0002.0033_R",
+        "COM.0035.0002.0034_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED",
+        "PS.1428.001.0001",
+        "CONSTABLE 30074"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<6E97D3E2746420053C74321C2B10C906><597C10D01ED3984B98F17FDCA893807D>"
+      ],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "COM.0035.0002.0030.riv",
+      "{'x-default': 'COM.0035.0002.0030.riv'}",
+      "P PS.1428.001.0001"
+    ]
+  },
+  "analysis_fingerprint": "109d4c529eedc182c93a933295c01e8a9ee7eb12bc04de37ebec3d7b6f6409fc",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ca\\ca8ae4646b84a1db5eee2d471d5c39e5d4e85a20d5576a70d4a5a4e63da847c3.v001.json"
+}

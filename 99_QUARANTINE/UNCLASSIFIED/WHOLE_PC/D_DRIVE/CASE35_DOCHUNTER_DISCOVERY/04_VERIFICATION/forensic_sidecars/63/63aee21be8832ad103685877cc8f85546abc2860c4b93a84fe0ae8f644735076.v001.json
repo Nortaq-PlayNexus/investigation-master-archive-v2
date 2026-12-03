@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152128.5133247,
+  "sha256": "63aee21be8832ad103685877cc8f85546abc2860c4b93a84fe0ae8f644735076",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06057.0129.pdf",
+    "name": "CTJH.221.06057.0129.pdf",
+    "size": 137318,
+    "mtime": 1795423473.564919,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06057.0129.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06057.0129.pdf",
+      "retrieved_at": "2026-12-01T19:08:48Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06057.0129.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06057.0129",
+      "CTJH.221.06057.0130",
+      "CTJH.221.06057.0131",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06057.0129.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06057.0129.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 137318,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "łáty0íŽøMW&vùÍÇY",
+      "W\\\u0015¨\u0014!&B«Ó=w†ÕÏ¼"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150702155059+10'00'",
+      "/ModDate": "D:20151124154327+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0129",
+      "/csft_bates_NumEnd": "0131",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-02T05:50:59",
+      "xmp_modify_date": "2015-11-24T04:43:27",
+      "xmp_metadata_date": "2015-11-24T04:43:27",
+      "xmpmm_document_id": "uuid:5504c00b-dd61-4d17-8f39-c2c09ff1f593",
+      "xmpmm_instance_id": "uuid:39723969-67fc-4b5d-9038-bdf4b9707ed1",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1818,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3070,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 551,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "98895bcb6929e67c368eaf99e72fab8a6723a6ecb464791c9ff1c8bc361f278b",
+    "text_chars": 5441,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\63\\63aee21be8832ad103685877cc8f85546abc2860c4b93a84fe0ae8f644735076.v001.txt",
+    "text": "CTJH.221.06057.0129\nCommission into Sexual Abuse \nPeter O'Callaghan Q.C. \nPrivate and Confidential \nHis Grace Archbishop Hart, \nPO Box 146, \nEAST MELBOURNE 3002 \nDear Archbishop, \nRe: Graeme Sleeman \nOwen Dixon Chambers West \n18/15 \n205 William Street \nMelbourne 3000 \n23rd April, 2004 \nTel: 9225 7979 \nFax: 9225 7114 \ne-mail \npj.Qg_!?,JJ.9..9.h.~n@.YJ..9.P.£!,.~.,.ggm, .. §!J! \nAs long ago as March 1998, Archbishop Pell asked me to report upon the \ncomplaints of the abovenamed, relative to his tenure as the principal of the Holy \nFamily School at Doveton, and his resignation from that post in September 1986. \nHis resignation was stated to be for \"irreconcilable personal differences\" between \nhim and the parish priest Father \nPeter Searson. Within that compendium of \n\"differences\" there lies complex and troublesome factual matters, which have \nbeen sporadically referred to, discussed and to some extent deal with over a \nvery protracted period. \nI have prepared a report which details the events of which Graeme complains, \nand the context in which they took place. \nI enclose a copy of that report, in which Graeme is referred to as the principal \nand Father Peter Searson as the parish priest. \nMy recommendation is, that in all the circumstances Graeme should be offered a \nwithout prejudice ex gratia payment of $150,000.00. To put it mildly, Graeme \ndisagrees with my findings that the Archdiocese was not negligent in the sense \nthat this caused Graeme's resignation, and he likewise disagrees with the \namount of the payment recommended, and contends that he should receive a \nvastly greater sum than that. I will return to this later. \nWhat I do first is to endeavour to summarise the report. It is lengthy, inter alia, \nbecause it refers to detailed correspondence between officers of the Catholic \nCTJH.221.06057.0130\n2 \nEducation Office and teachers at the school. This is done so as to illustrate the \nproblems which retained there for so long and so persistently. \nIn my report I again detail the undoubtedly bizarre and troublesome conduct of \nPeter Searson. His impact upon those around him in the parish of Sunbury, then \nat Doveton, was enormous and far reaching. \nFrom the beginning his relationship with Graeme was difficult. As was the case \ncontinuing after Graeme resigned, Searson intruded into the activities of \nteachers at the school and students in a way which could not be justified by \nreference to the normal conduct of a parish priest. These matters are detailed to \nsome extent in the report. However, in 1986 whilst strong suspicions abounded \nin relation to Searson's sexual misconduct there was no hard evidence \nestablishing that. In that context it will be appreciated that the child (called AB) \nwhom, later events demonstrated was seriously abused by Searson, was not \nprepared (nor were her parents) in 1986 to disclose the details of that abuse. It \nwas only in 1997 when AB was then twenty years of age, that she agreed to \nmeet with me and to review her complaint. \nThe report seeks to paint a full picture of the position at the school both before \nand after Graeme's resignation. This is done to illustrate the problems with \nSearson and the turmoil he created at the school. It reflects the pressures which \nGraeme was under, and to which pressure he eventually responded by \nresigning. \nAs appears in my report, I can attribute no blame to \nthe Archdiocese as at 1986. \nUndoubtedly in retrospect, Searson was engaging in conduct which was truly \nreprehensible, as later investigations revealed. In that sense Graeme's action in \nresigning was justified, but at the time he did resign it was not able to be, and \nwas not attributed to, the sexual misdemeanours of Searson. \nGraeme makes strong criticism of the Archdiocese and the Catholic Education \nOffice. I found no evidence of a black-balling process in relation to Graeme's \napplications for principalships. However the advice he had received from an \nofficer of the Catholic Education Office to state that he resigned for personal \nreasons, probably produced an insurmountable hurdle to his acceptance as a \nprincipal. To provide no explanation as to why he had resigned would have left \nthe interviewers with an unresolved doubt, such that other applicants would be \npreferred. Had the interviewers been apprised of what in retrospect can be seen \nas the intolerable situation in which Graeme found himself, no doubt things \nwould have been different. \nWhilst I have not \nfound there was any breach of the Archdiocese contractual or \ntorteous obligations, I do find that the course of Graeme's resignation was the \negregious conduct of the parish priest. It is for that reason that I recommend a \nwithout prejudice ex \ngratia payment of $150,000.00. In that context, I have had \nregard to the reports of Dr Byrne and Professor Ball, extracts of which appear in \nthe report. \nCTJH.221.06057.0131\n3 \nBecause of Graeme's disagreement with the extent of my recommendations, I \nenclose herewith relevant correspondence I have had with him in relation to the \nmatter. \nI have the greatest of sympathy for Graeme and his wife. I understand that he \nwishes to have the opportunity of meeting with you to explain and support his \nposition. I respectfully \nsuggest that this may be an appropriate course to follow. \nI have forwarded a copy of this letter to Richard Leder. \nYours sincerely, \nPeter O'Callaghan \nIndependent Commissioner ",
+    "text_excerpt": "CTJH.221.06057.0129\nCommission into Sexual Abuse \nPeter O'Callaghan Q.C. \nPrivate and Confidential \nHis Grace Archbishop Hart, \nPO Box 146, \nEAST MELBOURNE 3002 \nDear Archbishop, \nRe: Graeme Sleeman \nOwen Dixon Chambers West \n18/15 \n205 William Street \nMelbourne 3000 \n23rd April, 2004 \nTel: 9225 7979 \nFax: 9225 7114 \ne-mail \npj.Qg_!?,JJ.9..9.h.~n@.YJ..9.P.£!,.~.,.ggm, .. §!J! \nAs long ago as March 1998, Archbishop Pell asked me to report upon the \ncomplaints of the abovenamed, relative to his tenure as the principal of the Holy \nFamily School at Doveton, and his resignation from that post in September 1986. \nHis resignation was stated to be for \"irreconcilable personal differences\" between \nhim and the parish priest Father \nPeter Searson. Within that compendium of \n\"differences\" there lies complex and troublesome factual matters, which have \nbeen sporadically referred to, discussed and to some extent deal with over a \nvery protracted period. \nI have prepared a report which details the events of which Graeme complains, \nand the context in which they took place. \nI enclose a copy of that report, in which Graeme is referred to as the principal \nand Father Peter Searson as the parish priest. \nMy recommendation is, that in all the circumstances Graeme should be offered a \nwithout prejudice ex gratia payment of $150,000.00. To put it mildly, Graeme \ndisagrees with my findings that the Archdiocese was not negligent in the sense \nthat this caused Graeme's resignation, and he likewise disagrees with the \namount of the payment recommended, and contends that he should receive a \nvastly greater sum than that. I will return to this later. \nWhat I do first is to endeavour to summarise the report. It is lengthy, inter alia, \nbecause it refers to detailed correspondence between officers of the Catholic \nCTJH.221.06057.0130\n2 \nEducation Office and teachers at the school. This is done so as to illustrate the \nproblems which retained there for so long and so persistently. \nIn my report I again detail the undoubtedly bizarre and troublesome conduct of \nPeter Searson. His impact upon those around him in the parish of Sunbury, then \nat Doveton, was enormous and far reaching. \nFrom the beginning his relationship with Graeme was difficult. As was the case \ncontinuing after Graeme resigned, Searson intruded into the activities of \nteachers at the school and students in a way which could not be justified by \nreference to the normal conduct of a parish priest. These matters are detailed to \nsome extent in the report. However, in 1986 whilst strong suspicions abounded \nin relation to Searson's sexual misconduct there was no hard evidence \nestablishing that. In that context it will be appreciated that the child (called AB) \nwhom, later events demonstrated was seriously abused by Searson, was not \nprepared (nor were her parents) in 1986 to disclose the details of that abuse. It \nwas only in 1997 when AB was then twenty years of age, that she agreed to \nmeet with me and to review her complaint. \nThe report seeks to paint a full picture of the position at the school both before \nand after Graeme's resignation. This is done to illustrate the problems with \nSearson and the turmoil he created at the school. It reflects the pressures which \nGraeme was under, and to which pressure he eventually responded by \nresigning. \nAs appears in my report, I can attribute no blame to \nthe Archdiocese as at 1986. \nUndoubtedly in retrospect, Searson was engaging in conduct which was truly \nreprehensible, as later investigations revealed. In that sense Graeme's action in \nresigning was justified, but at the time he did resign it was not able to be, and \nwas not attributed to, the sexual misdemeanours of Searson. \nGraeme makes strong criticism of the Archdiocese and the Catholic Education \nOffice. I found no evidence of a black-balling process in relation to Graeme's \napplications for principalships. However the advice he had received from an \nofficer of the Catholic Education Office to state that he resigned for personal \nreasons, probably produced an insurmountable hurdle to his acceptance as a \nprincipal. To provide no explanation as to why he had resigned would have left \nthe interviewers with an unresolved doubt, such that other applicants would be \npreferred. Had the interviewers been apprised of what in retrospect can be seen \nas the intolerable situation in which Graeme found himself, no doubt things \nwould have been different. \nWhilst I have not \nfound there was any breach of the Archdiocese contractual or \ntorteous obligations, I do find that the course of Graeme's resignation was the \negregious conduct of the parish priest. It is for that reason that I recommend a \nwithout prejudice ex \ngratia payment of $150,000.00. In that context, I have had \nregard to the reports of Dr Byrne and Professor Ball, extracts of which appear in \nthe report. \nCTJH.221.06057.0131\n3 \nBecause of Graeme's disagreement with the extent of my recommendations, I \nenclose herewith relevant correspondence I have had with him in relation to the \nmatter. \nI have the greatest of sympathy for Graeme and his wife. I understand that he \nwishes to have the opportunity of meeting with you to explain and support his \nposition. I respectfully \nsuggest that this may be an appropriate course to follow. \nI have forwarded a copy of this letter to Richard Leder. \nYours sincerely, \nPeter O'Callaghan \nIndependent Commissioner "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06057.0129",
+        "CTJH.221.06057.0130",
+        "CTJH.221.06057.0131"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06057.0129",
+        "CTJH.221.06057.0130",
+        "CTJH.221.06057.0131"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred",
+        "reference",
+        "reflects"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<9BE1747930ED99F84D572676F9CDC759><575C15A814212642ABD33D7781D5CFBC>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "CTJH.221.06057.0129 Commission into Sexual Abuse"
+    ]
+  },
+  "analysis_fingerprint": "e39a9d0c51a9c266c461328a5276ca40b45047d040142b74e24c8abb17fa69a9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\63\\63aee21be8832ad103685877cc8f85546abc2860c4b93a84fe0ae8f644735076.v001.json"
+}

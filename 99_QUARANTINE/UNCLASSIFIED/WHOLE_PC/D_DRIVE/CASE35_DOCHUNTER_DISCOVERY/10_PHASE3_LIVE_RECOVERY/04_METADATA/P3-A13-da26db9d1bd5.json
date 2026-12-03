@@ -1,0 +1,36 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A13-da26db9d1bd5",
+  "action_id": "P3-A13",
+  "identifier": "VIC ST PAULS NEWHAVEN",
+  "title": "St Paul's Training School for Boys, Newhaven, Phillip Island — official guide",
+  "repository": "Victorian Government",
+  "originating_url": "https://www.vic.gov.au/st-pauls-training-school-boys",
+  "final_url": "https://www.vic.gov.au/st-pauls-training-school-boys",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "response_bytes": 174060,
+  "response_sha256": "d6432eee5a073c8f4206a16ca87fd0b1775dd6c9a13122bc5f5df3281f14e3e3",
+  "source_kind": "official_institutional_guide",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:39+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "www.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "St Paul's Training School for Boys, Newhaven, Phillip Island — official guide Official institutional guide for St Paul's/Phillip Island; separate from Newhaven Private Hospital in Kew. Victorian Government Victorian Government https://www.vic.gov.au/st-pauls-training-school-boys https://www.vic.gov.au/st-pauls-training-school-boys html"
+  }
+}

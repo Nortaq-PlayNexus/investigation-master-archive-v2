@@ -1,0 +1,151 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142800.6660724,
+  "sha256": "41192036c455c7ca4a809d854b9e49ecbad5c171c156afca6334b9e6aab62e60",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0154_R.pdf",
+    "name": "CCI.0247.00002.0154_R.pdf",
+    "size": 155928,
+    "mtime": 1795421436.4750829,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0154_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0154_R.pdf",
+      "retrieved_at": "2026-12-01T16:33:20Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0154_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0153",
+      "CCI.0247.00002.0154_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 155928,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "áﬂžh\bÂ`K¯PÜ»ì[@/",
+      "=⁄¦c$ºnJŽ€$\u0001[#ON"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151112123335+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151112123335+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/11/2015",
+      "/iCourts.Stamper.Time": "12:34 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T01:33:35",
+      "xmp_modify_date": "2015-11-12T01:33:35",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-12T01:33:35",
+      "xmpmm_document_id": "uuid:bda8ce1f-fbe0-4b4d-9d04-eee0a1dbf2cc",
+      "xmpmm_instance_id": "uuid:150fdb2e-4fd0-4d6d-ad6f-d2e363f6083b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 200,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 883.0,
+            "width": 644.0,
+            "height": 896.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.0,
+            "top": 883.0,
+            "width": 644.0,
+            "height": 896.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8dc70f1073620cc76508b7d431b1e3752ec07a396742faf1c3fe1636a9054599",
+    "text_chars": 200,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\41\\41192036c455c7ca4a809d854b9e49ecbad5c171c156afca6334b9e6aab62e60.v001.txt",
+    "text": "VIC.0026.0002.0153 \n------------. ----~-------. ~---\n·., \" . \nSaint James' Catholic Rectory \n73, NORTH ROAD · . ' . I GARDENVALE, VIC., 3185. TELEPHONE 596-1334. \nCTED \n.1 \n) \n) \nCCI.0247.00002.0154_R",
+    "text_excerpt": "VIC.0026.0002.0153 \n------------. ----~-------. ~---\n·., \" . \nSaint James' Catholic Rectory \n73, NORTH ROAD · . ' . I GARDENVALE, VIC., 3185. TELEPHONE 596-1334. \nCTED \n.1 \n) \n) \nCCI.0247.00002.0154_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0153"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0153",
+        "CCI.0247.00002.0154_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "VIC.0026.0002.0153 ------------. ----~-------. ~---"
+    ]
+  },
+  "analysis_fingerprint": "7a1cbd3d1ae254bda690b94ab24db8a99ee465fda25c286bfbabc8287aaa91cc",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\41\\41192036c455c7ca4a809d854b9e49ecbad5c171c156afca6334b9e6aab62e60.v001.json"
+}

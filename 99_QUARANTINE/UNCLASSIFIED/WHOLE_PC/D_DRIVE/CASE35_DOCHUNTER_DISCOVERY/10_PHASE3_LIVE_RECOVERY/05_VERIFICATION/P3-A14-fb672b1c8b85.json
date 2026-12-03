@@ -1,0 +1,45 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A14-fb672b1c8b85",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "Newhaven",
+      "St Paul's / Phillip Island"
+    ],
+    "hosts": [
+      "www.findandconnect.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Phillip Island, Newhaven, St Paul's Discovery Centre — Find & Connect record Institutional/property context for St Paul's, Phillip Island; not a Kew hospital link. Find & Connect Find & Connect https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/ https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/ html"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/",
+  "final_url": "https://www.findandconnect.gov.au/entity/phillip-island-newhaven-st-pauls-discovery-centre/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "94c863f949681b2f6d5d06fce0b8fedf0db57dd6271afe703df61b6826326427",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-94c863f949681b2f",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-94c863f949681b2f.html",
+  "sha256": "94c863f949681b2f6d5d06fce0b8fedf0db57dd6271afe703df61b6826326427",
+  "bytes": 86749,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-94c863f949681b2f.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [
+    "page 1: Phillip Island. Newhaven. St. Paul's Discovery Centre | Find and Connect Home About About Us Who we are State Wards Former Child Migrants Forced Adoption FAQs Child Welfare Records Policies Latest Support Services Search Photo Phillip Island. Newhaven. St. Paul's Discovery Centre Ima",
+    "page 1: Phillip Island. Newhaven. St. Paul's Discovery Centre | Find and Connect Home About About Us Who we are State Wards Former Child Migrants Forced Adoption FAQs Child Welfare Records Policies Latest Support Services Search Photo Phillip Island. Newhaven. St. Paul's Discovery"
+  ],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

@@ -1,0 +1,183 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157625.3574874,
+  "sha256": "3384f875acbf8bd3bbeba92ee35d700cd678032e63243e4809059663cf1b5909",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0063_R.pdf",
+    "name": "CTJH.222.01006.0063_R.pdf",
+    "size": 1264935,
+    "mtime": 1795424207.29716,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0063_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0063_R.pdf",
+      "retrieved_at": "2026-12-01T20:40:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0063_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01006.0063_R",
+      "CTJH.222.01006.0064_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0063_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0063_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1264935,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ñ\rÛP'ˆëC»Þvîß¹¿⁄",
+      "\u0014™\u0005Åbł–A—ßöð4zæ´"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151124164515+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151124164515+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "4:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T05:45:15",
+      "xmp_modify_date": "2015-11-24T05:45:15",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T05:45:15",
+      "xmpmm_document_id": "uuid:7d122fe8-4e16-4267-8d52-888e9566bf51",
+      "xmpmm_instance_id": "uuid:909dba26-4a84-4b88-9075-9975ab571b9f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2659,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 571,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "00cdce8f3a36f3139f25b51af54d502ffac9bc4ef8206e09d16725b5fd6d38fe",
+    "text_chars": 3231,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\33\\3384f875acbf8bd3bbeba92ee35d700cd678032e63243e4809059663cf1b5909.v001.txt",
+    "text": "2a-10-oe.•6 oq : \n2S-10-05;02:4SPM;CA1HOL IC ARCHDIOCESE OF MELB \nCEOM BRIEFING \nTO: \nFROM: \nARCHBISHOP DENIS HART \nSTEVE ELDER \n; 61 3 9639 2850 \nRE: SERIOUS CONCERN RELATED TO THE CONDUCT OF FR PAUL \nPAVLOU. ST BRIGIDS PARISH HEALESVILLE \nDATE: OCTOBER 25 2006. \n1. Purpose \nTo provide advice to the Archbishop in relation to serious allegations reported by a parent \nto the principal of St Brigid's school In Healesville in relation to the conduct and mental \nhealth of the Parish Administrator, Fr Paul Pavlou. In panicular the mother Is extremely \nconcerned about the contact and actions towards her son who Is a Year 9 student at Mt \nLilydale College and Is seeking immediate Intervention to protect her son. \n2. Background/Context \nOn October 24 2006 Mary Tobin was contacted by Anne Killeen from the Eastern area office \nto report that the principal of St Brigid's School Healesville was seeking advice following \nallegations brought to his attention by IBT J [a parent of two children, one at the \nprimary school and the other at Mt LilyOale conege. 1 ne nusband or the woman li•'4'\"!•1 \nand it was reported that Fr Paul Pavlou has been providing pastoral assistance to e family. \nThe mother is deeply concerned that the priest is now directly contacting her son, text \nmessaging him. meeting him after school and Inviting him to the presbytery. The mother has \ndirected Fr Pavlou to not contact her son and the requests have been ignored. The mother \nhas observed Fr Pavlou stroking her son's hair. In an attempt to protect her son the mother \nhas withdrawn her son from school to prevent Fr Pavlou from contacting her son. Fr Pavlou \nmet the mother at Mass and insisted that he was provided with a way of accessing her son. \nIt was also reported that Fr Pavlou broke down in front of parishioners at Mass at Yarra Glen \nand Healesville on Sunday, October 22 announcing that he was not coping through \ndifficulties of isolation and a belief that he was suffering post traumatic stress related to \nIssues which occurred In 1991. \n3. Document Summary (if applicable) \n4. Issues/Comment \nThere Is a significant need to address the protective issues In relation to the son of Mrs \nBT J as a matter of urgency. \nis seeking immediate intervention to protect her son. She has agreed that she \n'vmirrvu2rrmr' advice from this Office until the end of the day. October 25, 2006 after which she \nwill access other avenues for support and protection. \nThe other matter relates to the mental health and wellbeing of Fr Pavlou and the provision of \nrelevant support mechanisms. \n. ' ~ \n# 1/ 2 \n- · ~ --... ·-·----------------------- - ·- ---\nCTJH.222.01006.0063_R\n2 \n5. Recommendatlon(s) \n1. That Fr Pavlou Is Immediately withdrawn from Sl Brigid's Parish Healesv\"le \n2. That Fr Pavlou is directed to not contact the son of MrsiBTJlelther directly or indirectly. \n'3 . That Mrs ~nd her son are offered to opportunity 'roaneii'd counselling sessions to \ndeal with th ~ of the situation that has developed. \n4. That the matter be fully Investigated. \n4. That relevant supports are put into place to provide for the mental health and wellbeing of \nFr Pavlou. \nPrepared by: \nEndorsed by: \nCEO Briefing Paper \n.. 2/ 2 \nCTJH.222.01006.0064_R",
+    "text_excerpt": "2a-10-oe.•6 oq : \n2S-10-05;02:4SPM;CA1HOL IC ARCHDIOCESE OF MELB \nCEOM BRIEFING \nTO: \nFROM: \nARCHBISHOP DENIS HART \nSTEVE ELDER \n; 61 3 9639 2850 \nRE: SERIOUS CONCERN RELATED TO THE CONDUCT OF FR PAUL \nPAVLOU. ST BRIGIDS PARISH HEALESVILLE \nDATE: OCTOBER 25 2006. \n1. Purpose \nTo provide advice to the Archbishop in relation to serious allegations reported by a parent \nto the principal of St Brigid's school In Healesville in relation to the conduct and mental \nhealth of the Parish Administrator, Fr Paul Pavlou. In panicular the mother Is extremely \nconcerned about the contact and actions towards her son who Is a Year 9 student at Mt \nLilydale College and Is seeking immediate Intervention to protect her son. \n2. Background/Context \nOn October 24 2006 Mary Tobin was contacted by Anne Killeen from the Eastern area office \nto report that the principal of St Brigid's School Healesville was seeking advice following \nallegations brought to his attention by IBT J [a parent of two children, one at the \nprimary school and the other at Mt LilyOale conege. 1 ne nusband or the woman li•'4'\"!•1 \nand it was reported that Fr Paul Pavlou has been providing pastoral assistance to e family. \nThe mother is deeply concerned that the priest is now directly contacting her son, text \nmessaging him. meeting him after school and Inviting him to the presbytery. The mother has \ndirected Fr Pavlou to not contact her son and the requests have been ignored. The mother \nhas observed Fr Pavlou stroking her son's hair. In an attempt to protect her son the mother \nhas withdrawn her son from school to prevent Fr Pavlou from contacting her son. Fr Pavlou \nmet the mother at Mass and insisted that he was provided with a way of accessing her son. \nIt was also reported that Fr Pavlou broke down in front of parishioners at Mass at Yarra Glen \nand Healesville on Sunday, October 22 announcing that he was not coping through \ndifficulties of isolation and a belief that he was suffering post traumatic stress related to \nIssues which occurred In 1991. \n3. Document Summary (if applicable) \n4. Issues/Comment \nThere Is a significant need to address the protective issues In relation to the son of Mrs \nBT J as a matter of urgency. \nis seeking immediate intervention to protect her son. She has agreed that she \n'vmirrvu2rrmr' advice from this Office until the end of the day. October 25, 2006 after which she \nwill access other avenues for support and protection. \nThe other matter relates to the mental health and wellbeing of Fr Pavlou and the provision of \nrelevant support mechanisms. \n. ' ~ \n# 1/ 2 \n- · ~ --... ·-·----------------------- - ·- ---\nCTJH.222.01006.0063_R\n2 \n5. Recommendatlon(s) \n1. That Fr Pavlou Is Immediately withdrawn from Sl Brigid's Parish Healesv\"le \n2. That Fr Pavlou is directed to not contact the son of MrsiBTJlelther directly or indirectly. \n'3 . That Mrs ~nd her son are offered to opportunity 'roaneii'd counselling sessions to \ndeal with th ~ of the situation that has developed. \n4. That the matter be fully Investigated. \n4. That relevant supports are put into place to provide for the mental health and wellbeing of \nFr Pavlou. \nPrepared by: \nEndorsed by: \nCEO Briefing Paper \n.. 2/ 2 \nCTJH.222.01006.0064_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01006.0063_R",
+        "CTJH.222.01006.0064_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01006.0063_R",
+        "CTJH.222.01006.0064_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "October 25, 2006"
+      ],
+      "bates_or_control": [
+        "Document Summary"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "2a-10-oe.•6 oq : 2S-10-05;02:4SPM;CA1HOL IC ARCHDIOCESE OF MELB"
+    ]
+  },
+  "analysis_fingerprint": "45c34233d745ca7cdb7726a3fb12fe28861aec8a10e01fd2035d145699963c4f",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\33\\3384f875acbf8bd3bbeba92ee35d700cd678032e63243e4809059663cf1b5909.v001.json"
+}

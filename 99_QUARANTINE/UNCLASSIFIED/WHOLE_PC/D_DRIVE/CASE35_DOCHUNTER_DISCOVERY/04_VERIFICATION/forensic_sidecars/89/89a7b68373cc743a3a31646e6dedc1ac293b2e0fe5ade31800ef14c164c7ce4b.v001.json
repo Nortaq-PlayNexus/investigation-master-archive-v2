@@ -1,0 +1,164 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144576.656228,
+  "sha256": "89a7b68373cc743a3a31646e6dedc1ac293b2e0fe5ade31800ef14c164c7ce4b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0259_R.pdf",
+    "name": "COM.0078.0001.0259_R.pdf",
+    "size": 968590,
+    "mtime": 1795421679.4568758,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0259_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0259_R.pdf",
+      "retrieved_at": "2026-12-01T17:02:56Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0259_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0259_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 968590,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "f34f8dae33ecca7fd8fc1813e98d00c3",
+        "truncated": false
+      },
+      {
+        "hex": "f741fd4decf9d44c96ad3bba92906548",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151125091606+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151125091652+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0078.0001.0259.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "25/11/2015",
+      "/iCourts.Stamper.Time": "9:17 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0078.0001.0259.riv"
+      },
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T22:16:06",
+      "xmp_modify_date": "2015-11-24T22:16:52",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T22:16:52",
+      "xmpmm_document_id": "uuid:36d52d5f-123f-4d5e-b985-37fd2f01c29e",
+      "xmpmm_instance_id": "uuid:44a5dc85-8455-4d89-aff0-7225b873d7de",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2239,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 619.72,
+            "top": 864.04,
+            "width": 632.72,
+            "height": 877.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 619.72,
+            "top": 864.04,
+            "width": 632.72,
+            "height": 877.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d979737e03690ce7205e3e7ecb8d2808427e2b1f8e49e2c7e5e9e14eaed683b0",
+    "text_chars": 2239,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89a7b68373cc743a3a31646e6dedc1ac293b2e0fe5ade31800ef14c164c7ce4b.v001.txt",
+    "text": "Fax fro111 \n( ....,-- , \n.. \n--\n,.,,--\n.. I \n61 3 96087114 \nCATHOLIC EDUCATION OFFICE \nCORRESPONOENCE TO: \nMEMO TO : Monsignor Denis Harl \nFROM : Maria Kirkwood \n20/11/96  \nCATHOLIC DIOCESAN CENTRE \n3'33 AL6EAT STREET \nEAST MELBOURNE 30~ \nTerecihonc; 966S 0333 \naox 146, P.O .. EAST MEl..BOURNE 3002 \nFACSIMILE: 9663 4417 \nIN REPLY PU:AsE QUOTE: \nRE. : Issues relating to Holy Family Primary School, Doveton \nDATE : October 211996 \nDear Denis, \nOver the past twelve months a number of concerns have been raised with me by . \nthe Principal of Holy Family Primary School, Mr. Ray Adams. I recently spoke \nwith two members of the school staff who were distressed about a range of \nissues related to school/class liturgies, intimidation of staff over the renewal of \ntheir contracts and matters that could be perceived as constituting sexual \nharassment if staff chose to pursue such a line. \nI had intended to bring the specifics of these matters to your attention at a \nPastoral Response Team meeting however, given a complaint I received today I \ncannot wait until the next meeting is caJled . \nMrs.IH'M''f a parishioner and parent ot'fl!'ff'1\"(year 6 student), rang to \ncomplain that Fr. Searson had hit her son ar01.:Jnd the head following a Mass last \nweek at which 'ff'ff'f'\\vas an altar server. The matter came to light on Monday \n(21/10) when Fr. Searson sent to the school for altar servers for the morning \nMass. None of the boys wanted to go and, when Mr. Adams investigated, \"\"\"'M\"\"'• .. M\"\"'••-9~.1 \ntolq him what had happened the previous week. Mr. Adams counselled ~to \ntell his parents. Another boy was also allegedly hit at the same time. Mr~Ad'amS \nis to see this child's parents tomorrow (23/10). \n' \nAfter speaking with the principal, Mrs~\"\"'~fl\"'\"'•' .... 1\"\"\"1,,,.fwent to see Fr. Searson. He denied \nhitting : • · saying that he merely placed his hands over~·s ears. Mrs. \n• • · said that Fr. Searson called her son a liar. She was n1cl'SatiSfied with the • response she received from Fr. Searson and maintains that she believes her \nson's version of the incident. \nI would appreciate the opportunity to speak to you about this matter, as well as \nthe staff concerns, at your earliest convenience. \nCOM.0078.0001.0259_R",
+    "text_excerpt": "Fax fro111 \n( ....,-- , \n.. \n--\n,.,,--\n.. I \n61 3 96087114 \nCATHOLIC EDUCATION OFFICE \nCORRESPONOENCE TO: \nMEMO TO : Monsignor Denis Harl \nFROM : Maria Kirkwood \n20/11/96  \nCATHOLIC DIOCESAN CENTRE \n3'33 AL6EAT STREET \nEAST MELBOURNE 30~ \nTerecihonc; 966S 0333 \naox 146, P.O .. EAST MEl..BOURNE 3002 \nFACSIMILE: 9663 4417 \nIN REPLY PU:AsE QUOTE: \nRE. : Issues relating to Holy Family Primary School, Doveton \nDATE : October 211996 \nDear Denis, \nOver the past twelve months a number of concerns have been raised with me by . \nthe Principal of Holy Family Primary School, Mr. Ray Adams. I recently spoke \nwith two members of the school staff who were distressed about a range of \nissues related to school/class liturgies, intimidation of staff over the renewal of \ntheir contracts and matters that could be perceived as constituting sexual \nharassment if staff chose to pursue such a line. \nI had intended to bring the specifics of these matters to your attention at a \nPastoral Response Team meeting however, given a complaint I received today I \ncannot wait until the next meeting is caJled . \nMrs.IH'M''f a parishioner and parent ot'fl!'ff'1\"(year 6 student), rang to \ncomplain that Fr. Searson had hit her son ar01.:Jnd the head following a Mass last \nweek at which 'ff'ff'f'\\vas an altar server. The matter came to light on Monday \n(21/10) when Fr. Searson sent to the school for altar servers for the morning \nMass. None of the boys wanted to go and, when Mr. Adams investigated, \"\"\"'M\"\"'• .. M\"\"'••-9~.1 \ntolq him what had happened the previous week. Mr. Adams counselled ~to \ntell his parents. Another boy was also allegedly hit at the same time. Mr~Ad'amS \nis to see this child's parents tomorrow (23/10). \n' \nAfter speaking with the principal, Mrs~\"\"'~fl\"'\"'•' .... 1\"\"\"1,,,.fwent to see Fr. Searson. He denied \nhitting : • · saying that he merely placed his hands over~·s ears. Mrs. \n• • · said that Fr. Searson called her son a liar. She was n1cl'SatiSfied with the • response she received from Fr. Searson and maintains that she believes her \nson's version of the incident. \nI would appreciate the opportunity to speak to you about this matter, as well as \nthe staff concerns, at your earliest convenience. \nCOM.0078.0001.0259_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0259_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "20/11/96"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COM.0078.0001.0259.riv",
+      "{'x-default': 'COM.0078.0001.0259.riv'}",
+      "Fax fro111 ( ....,--"
+    ]
+  },
+  "analysis_fingerprint": "cd42c8154c462f60521bc2ec478c93a254ceefaf32a050dc62d1bf9b824a48dd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89a7b68373cc743a3a31646e6dedc1ac293b2e0fe5ade31800ef14c164c7ce4b.v001.json"
+}

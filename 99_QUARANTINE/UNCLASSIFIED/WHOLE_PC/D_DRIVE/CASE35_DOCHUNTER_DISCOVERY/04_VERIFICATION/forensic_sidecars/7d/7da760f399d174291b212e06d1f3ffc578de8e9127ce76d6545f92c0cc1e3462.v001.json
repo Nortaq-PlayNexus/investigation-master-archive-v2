@@ -1,0 +1,183 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155095.681916,
+  "sha256": "7da760f399d174291b212e06d1f3ffc578de8e9127ce76d6545f92c0cc1e3462",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06114.0058_R.pdf",
+    "name": "CTJH.221.06114.0058_R.pdf",
+    "size": 1168295,
+    "mtime": 1795423723.4025881,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06114.0058_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06114.0058_R.pdf",
+      "retrieved_at": "2026-12-01T19:58:15Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06114.0058_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06114.0058_R",
+      "CTJH.221.06114.0059_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06114.0058_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06114.0058_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1168295,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Œ\u000eçG˜†ìCœ7ãé)Îl«",
+      "é\u0015sä–}ŒC¥Í\f½Þ8\bÃ"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151118112118+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151118112118+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "18/11/2015",
+      "/iCourts.Stamper.Time": "11:21 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-18T00:21:18",
+      "xmp_modify_date": "2015-11-18T00:21:18",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-18T00:21:18",
+      "xmpmm_document_id": "uuid:f082c171-13e5-46a6-ace1-485b2cfe37a2",
+      "xmpmm_instance_id": "uuid:937a95fe-ad4f-4f4d-8a65-8e1f35e3be74",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1491,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 364,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "3df0ce5c34d4acce0638e29a8be5942c3ea0854dc21f9724527dafa248afa0e2",
+    "text_chars": 1856,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7d\\7da760f399d174291b212e06d1f3ffc578de8e9127ce76d6545f92c0cc1e3462.v001.txt",
+    "text": "(_) \nMEMORANDUM \nTO: \nFROM: \nRE: \n15th June, 1990. \nArchbishop Little. \nFather Gerard Smith. \nMRS 'di'f@H'-LETTER - ALTAR SERVERS \nAT OOVETON. \nAt your suggestion I have phoned Mrs. Ralaene McGrath, \nPrincipal of the Doveton parish primary school concerning \nthe letter of REDACTED \nFather Searson brings together all the Grade 6 boys to \ntrain as altar servers. Although this happens mainly \noutside school hours, it often happens during school \nhours. Father Searson tells the parents that if their \nsons do not become altar boys they will not get into St. \nJohn's. As there are not enough places at St. John's \nfor all the Doveton Grade 6 boys this is a powerful \npressure. \nFather Searson says to the parents that it is a CEO \npre- requisite that all Grade 6 boys learn to be altar \nservers. \nGiven the ethnic make- up of the parish, many of the \nparents are too frightened to stand up to Father. \nMrs. McGrath often receives complaints from parents that \nthe boys have no choice in this matter. She also \nregularly receives complaints that Father hits the boys, \nor \"gives them a clip over the ears\", an allegation \nFather always denies. \nMrs . McGrath feels that for those boys who, with their \nparent's consent, and who want to, learning to serve at \nMass is a good and positive thing. Generally there are \nfour boys every morning at the 8 . 3 0 a. m. Mass . \nApparently the Sunday roster is made up of many boys in \ntheir late teenage years who have stayed on. \nCTJH.221.06114.0058_R\n. . . ... \n/2. \nMrs. McGrath says she e ncour ages a l l par ents who complain \nto her about Father's insistence on compulsory altar \nserving to write to the Vicar General or the Archbishop. \nShe is concerned about the situation but stressed to me \nthat it was one of many in the parish about which she \ncould do little. \nFATHER GERARD SMITH \nCTJH.221.06114.0059_R",
+    "text_excerpt": "(_) \nMEMORANDUM \nTO: \nFROM: \nRE: \n15th June, 1990. \nArchbishop Little. \nFather Gerard Smith. \nMRS 'di'f@H'-LETTER - ALTAR SERVERS \nAT OOVETON. \nAt your suggestion I have phoned Mrs. Ralaene McGrath, \nPrincipal of the Doveton parish primary school concerning \nthe letter of REDACTED \nFather Searson brings together all the Grade 6 boys to \ntrain as altar servers. Although this happens mainly \noutside school hours, it often happens during school \nhours. Father Searson tells the parents that if their \nsons do not become altar boys they will not get into St. \nJohn's. As there are not enough places at St. John's \nfor all the Doveton Grade 6 boys this is a powerful \npressure. \nFather Searson says to the parents that it is a CEO \npre- requisite that all Grade 6 boys learn to be altar \nservers. \nGiven the ethnic make- up of the parish, many of the \nparents are too frightened to stand up to Father. \nMrs. McGrath often receives complaints from parents that \nthe boys have no choice in this matter. She also \nregularly receives complaints that Father hits the boys, \nor \"gives them a clip over the ears\", an allegation \nFather always denies. \nMrs . McGrath feels that for those boys who, with their \nparent's consent, and who want to, learning to serve at \nMass is a good and positive thing. Generally there are \nfour boys every morning at the 8 . 3 0 a. m. Mass . \nApparently the Sunday roster is made up of many boys in \ntheir late teenage years who have stayed on. \nCTJH.221.06114.0058_R\n. . . ... \n/2. \nMrs. McGrath says she e ncour ages a l l par ents who complain \nto her about Father's insistence on compulsory altar \nserving to write to the Vicar General or the Archbishop. \nShe is concerned about the situation but stressed to me \nthat it was one of many in the parish about which she \ncould do little. \nFATHER GERARD SMITH \nCTJH.221.06114.0059_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06114.0058_R",
+        "CTJH.221.06114.0059_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06114.0058_R",
+        "CTJH.221.06114.0059_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "(_) MEMORANDUM"
+    ]
+  },
+  "analysis_fingerprint": "92bd5737b8ee44955cd5e5388ce5992a7dca2aef48fb7b85e2172654f5fa0f1c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7d\\7da760f399d174291b212e06d1f3ffc578de8e9127ce76d6545f92c0cc1e3462.v001.json"
+}

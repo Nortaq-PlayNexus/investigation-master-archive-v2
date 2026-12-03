@@ -1,0 +1,219 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152257.9606092,
+  "sha256": "ea71a6846360f73642b53e1f8f08ec14e638622eabaadd6c2156e92e903b9679",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0156.pdf",
+    "name": "CTJH.221.06059.0156.pdf",
+    "size": 153607,
+    "mtime": 1795423479.4371884,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0156.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0156.pdf",
+      "retrieved_at": "2026-12-01T19:10:57Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0156.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06059.0156",
+      "CTJH.221.06059.0157",
+      "CTJH.221.06059.0158",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0156.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06059.0156.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 153607,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "b64b691e5ff51d48880ffc3badec1d16",
+        "truncated": false
+      },
+      {
+        "hex": "cea86c75269c114f9b954939161df0ba",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716092152+10'00'",
+      "/Creator": "Adobe Acrobat 9.5.5",
+      "/ModDate": "D:20151002121812+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0156",
+      "/csft_bates_NumEnd": "0158",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T23:21:52",
+      "xmp_modify_date": "2015-10-02T02:18:12",
+      "xmp_creator_tool": "Adobe Acrobat 9.5.5",
+      "xmp_metadata_date": "2015-10-02T02:18:12",
+      "xmpmm_document_id": "uuid:3d9cbd23-502b-444e-acdc-5d2947e79989",
+      "xmpmm_instance_id": "uuid:7fa0b3b9-50cb-4647-884e-b9e29cf89ac9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2198,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 846.72,
+            "width": 589.92,
+            "height": 846.72
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 846.72,
+            "width": 589.92,
+            "height": 846.72
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2423,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 846.72,
+            "width": 588.96,
+            "height": 846.72
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 846.72,
+            "width": 588.96,
+            "height": 846.72
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 923,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 847.68,
+            "width": 588.96,
+            "height": 847.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 588.96,
+            "top": 847.68,
+            "width": 588.96,
+            "height": 847.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a73d99253aaa942f482cbbf5d81647a95449d8181fbfa14136da08680222e674",
+    "text_chars": 5546,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ea\\ea71a6846360f73642b53e1f8f08ec14e638622eabaadd6c2156e92e903b9679.v001.txt",
+    "text": "CTJH.221.06059.0156\nCURIA:. ,MEETING 11/8/88 \n;;'ii l~' \nAPOLOGIES: Bishop· 0 'coriTI:~f'l \n/' -.~ \nSECTION A \n1. PROPERTY UPDATE: Report tabled \n2. OTHER PROPERTY MATTERS: \nSouth Melbourne: not ready to sell Queen Street; \nleasing lower part of presbytery. \nDoveton: nothing done. P.P. wants delegation to Bishop Pell. \nGeneral Property Matters: \n- Push in Sydney for Church to house homeless as well as aged. \nSome properties already targetted by Maj~r Superiors group and an \ninner-housing group (they attacked St. V. de P.) \n- Project Partnership: we're with it already and it is wider than \nelderly. \n-St. Joseph's, South Melbourne: proposed sale,$4m approx.; a fact­\nfinding re Title situation in progress. \nNote: Diocese needs contingency fund e.g. asbestos. \nDecision on who gets what is for Archbishop, not C.E.O. \n3. CROYDON: \n- less and less an option fo~ I.C.E. \n4. ADVOCATE MATTERS: \ndo not know the package deal for Mr. Dore; his replacement_ad. is \nfor an editor. \ncopy of Sen. McGauaran's letter to go to Mr. Frank Sweeney. \n- S.P.F. advertising - will be reinstated. \n- circulation 14,000 and declining. Audited circulation? \n5. GREENVALE: \n- \"handshake\" agreement 8 years ago by Fr. Stoney - no objection \nto a bottleshop, if hotel permit rejected .. \n6. ENDERS ESTATE: \n- solicitor on holidays \n- need for separate solicitors for conveyance and for other matters. \n7. GENAZZANO: \n- looking for hostel accommodation for boarders. \n- commercial and not just Church properties could be sought. \n- Callahan Estate could be used. \n8 CATHOLIC BOOKSHOP AND LIBRARY: \n- C.F.W.B. wants to take over bookshop and then let library ride on it. \n\" \" commercial enterprises for their financial benefit \n9. CHADSTONE: \n~ back to square one! \n10::YOUTH WORKERS' SALARIES: \n- budget_being prepared \n·Fr. :Ruys edging salaries up to award rate (currently %120,000; \nwants $20,000 mor~) \nhow to review s~ch groups? what contribution ~o they make to parishes? \nmust have places £or ~eople who want to offer voluntary.service \nif people are employed they have to be paid. \n11 C.E.O. MATTERS: \n- clear budgets for capital equipment \n- they lost $1.2m \n- grants:- some not approved as yet by Canberra. \nCTJH.221.06059.0157\nCURIA 11/8/88 (2) \n11. (cont'd) \n- long service fund $22m adequate \n12. V.C.S.A.:ELECTRONIC TRANSFER OF WAGES: \n-to P.P.? or to Pr1nc1pal who g1ves to teachers? \n- S.P.F. not alone in paying teachers. \n- if electronic transfer, the P.P. could be named as employer. \n- S.P.F. $lOOm in deposits last week. \n13. HIGHER EDUCATION: A POLICY STATEMENT \n- extract \n14. I.C.E. - CENTRE FOR PASTORAL STUDIES: \n- Paper presented by Bishop Pell \n- Bishop Connors has arranged meeting of all intetested parties, \n5th. September. \nI.C.E. has made a submission; this did not seem to address major \nquestions : Who should be trained? for what? \n- submission notes difference between formation (non-funded) \nand education (funded, possibly). \n- submission provides no staffing schedule or costing. \n- who will emplpy people after graduation? what if they are not \nemployed - a discontented, unemployed \"elite?\" \n- no reference to many vital areas e.g. Church teaching, documents; but \nmuch to homosexuality, abortion, I.V.F., birthcontrol. \n- a two-year course, without guarantee of employment. \n- does course involve some empire building? \n- Bishop Connors' group: no P.P.s or lay reps. \n- Submission envisages not-Catholics participating also. \n- Bishop Connors' points: \n- Christ Campus proposal better than I.C.E. programme. \n-would there be jobs for graduates? already, graduates \nin other courses unemployed \n- Mr. Daffey says government f11nding is possible. \n- Pirolas say let parishes look after own needs \n- Bishop D'Arcy sees older mothers as possibilities \n- priests need to face up to situation. Are they? \nSECTION B \n15. PARISH BOUNDARIES: \n- letter from Fr. Wall. \n- Bishop Perkins has seen Fr. Wall and Fr. cross. \n- Mgr. Deakin to attend to matter. \n16. FR. NOEL RYAN AND MASONS: \n-Masons want his talk at St. Paul's Cathedral published and circulated \nand also to meet with Archbishop, socially \nsome problems : danger of appearing to promote Masons in the \nCatholic Church. \nFr. Ryan feels Masons want to become more public, and more \nfriendly with Cath. Church. \nperhaps pnesent situation, with Fr. Ryan's current involvement, \nenough at present. \npsssibly unofficial converstaions could occur. \n17. SEMINARY APPLICATION FORMS: \n--Bishops Connors and Pell to check. \n18. A.I.D.S.: \nNick Tonti-Filippini spoke of an institute, with parishes funding \n19 .. CATHOLIC PRE-MARRIAGE .EDUCATION COMMITTEE: \nCTJH.221.06059.0158\nCURIA ( 3) 11/8/88 \n19. CATHOLIC PRE-MARRIAGE EDUCATION COMMITTEE: \n- Mr. Brian Lavery has' just presented. curre:pt drafts, in 6 volumes \n-still seems to· be too little on Catholic,sac'ramental 'practice \nand belief. \n- V.G. to vet submitted material; Bishop Perkins also to look \n- then pass on to Nick T-F. \n20. EPISCOPAL ENGAGEMENTS: \n-priestly ordination of Rev. F. Elvey,S.J.: Bishop Connors, 3/12/88. \n- diaconate \" : to be decided. \n23. BISHOPS' STATEMENT ON REFERENDUM: \n- faxed by Mgr. Manning \n- N.B. freedom of religion clause: fraught with problems. \n-no good to tell people to vote \"No.\" \n- very confusing e.g. confusion between \"established religion'' \nand \"freedom of religion.' \n- Bishop Perkins read a paper which he had prepared. Copies made \nfor Curia members \n- such a serious matter that another meering is called for. \n- Curia meeting scheduled for\" Tuesday, 16/8/88 at 10.00a.m. ",
+    "text_excerpt": "CTJH.221.06059.0156\nCURIA:. ,MEETING 11/8/88 \n;;'ii l~' \nAPOLOGIES: Bishop· 0 'coriTI:~f'l \n/' -.~ \nSECTION A \n1. PROPERTY UPDATE: Report tabled \n2. OTHER PROPERTY MATTERS: \nSouth Melbourne: not ready to sell Queen Street; \nleasing lower part of presbytery. \nDoveton: nothing done. P.P. wants delegation to Bishop Pell. \nGeneral Property Matters: \n- Push in Sydney for Church to house homeless as well as aged. \nSome properties already targetted by Maj~r Superiors group and an \ninner-housing group (they attacked St. V. de P.) \n- Project Partnership: we're with it already and it is wider than \nelderly. \n-St. Joseph's, South Melbourne: proposed sale,$4m approx.; a fact­\nfinding re Title situation in progress. \nNote: Diocese needs contingency fund e.g. asbestos. \nDecision on who gets what is for Archbishop, not C.E.O. \n3. CROYDON: \n- less and less an option fo~ I.C.E. \n4. ADVOCATE MATTERS: \ndo not know the package deal for Mr. Dore; his replacement_ad. is \nfor an editor. \ncopy of Sen. McGauaran's letter to go to Mr. Frank Sweeney. \n- S.P.F. advertising - will be reinstated. \n- circulation 14,000 and declining. Audited circulation? \n5. GREENVALE: \n- \"handshake\" agreement 8 years ago by Fr. Stoney - no objection \nto a bottleshop, if hotel permit rejected .. \n6. ENDERS ESTATE: \n- solicitor on holidays \n- need for separate solicitors for conveyance and for other matters. \n7. GENAZZANO: \n- looking for hostel accommodation for boarders. \n- commercial and not just Church properties could be sought. \n- Callahan Estate could be used. \n8 CATHOLIC BOOKSHOP AND LIBRARY: \n- C.F.W.B. wants to take over bookshop and then let library ride on it. \n\" \" commercial enterprises for their financial benefit \n9. CHADSTONE: \n~ back to square one! \n10::YOUTH WORKERS' SALARIES: \n- budget_being prepared \n·Fr. :Ruys edging salaries up to award rate (currently %120,000; \nwants $20,000 mor~) \nhow to review s~ch groups? what contribution ~o they make to parishes? \nmust have places £or ~eople who want to offer voluntary.service \nif people are employed they have to be paid. \n11 C.E.O. MATTERS: \n- clear budgets for capital equipment \n- they lost $1.2m \n- grants:- some not approved as yet by Canberra. \nCTJH.221.06059.0157\nCURIA 11/8/88 (2) \n11. (cont'd) \n- long service fund $22m adequate \n12. V.C.S.A.:ELECTRONIC TRANSFER OF WAGES: \n-to P.P.? or to Pr1nc1pal who g1ves to teachers? \n- S.P.F. not alone in paying teachers. \n- if electronic transfer, the P.P. could be named as employer. \n- S.P.F. $lOOm in deposits last week. \n13. HIGHER EDUCATION: A POLICY STATEMENT \n- extract \n14. I.C.E. - CENTRE FOR PASTORAL STUDIES: \n- Paper presented by Bishop Pell \n- Bishop Connors has arranged meeting of all intetested parties, \n5th. September. \nI.C.E. has made a submission; this did not seem to address major \nquestions : Who should be trained? for what? \n- submission notes difference between formation (non-funded) \nand education (funded, possibly). \n- submission provides no staffing schedule or costing. \n- who will emplpy people after graduation? what if they are not \nemployed - a discontented, unemployed \"elite?\" \n- no reference to many vital areas e.g. Church teaching, documents; but \nmuch to homosexuality, abortion, I.V.F., birthcontrol. \n- a two-year course, without guarantee of employment. \n- does course involve some empire building? \n- Bishop Connors' group: no P.P.s or lay reps. \n- Submission envisages not-Catholics participating also. \n- Bishop Connors' points: \n- Christ Campus proposal better than I.C.E. programme. \n-would there be jobs for graduates? already, graduates \nin other courses unemployed \n- Mr. Daffey says government f11nding is possible. \n- Pirolas say let parishes look after own needs \n- Bishop D'Arcy sees older mothers as possibilities \n- priests need to face up to situation. Are they? \nSECTION B \n15. PARISH BOUNDARIES: \n- letter from Fr. Wall. \n- Bishop Perkins has seen Fr. Wall and Fr. cross. \n- Mgr. Deakin to attend to matter. \n16. FR. NOEL RYAN AND MASONS: \n-Masons want his talk at St. Paul's Cathedral published and circulated \nand also to meet with Archbishop, socially \nsome problems : danger of appearing to promote Masons in the \nCatholic Church. \nFr. Ryan feels Masons want to become more public, and more \nfriendly with Cath. Church. \nperhaps pnesent situation, with Fr. Ryan's current involvement, \nenough at present. \npsssibly unofficial converstaions could occur. \n17. SEMINARY APPLICATION FORMS: \n--Bishops Connors and Pell to check. \n18. A.I.D.S.: \nNick Tonti-Filippini spoke of an institute, with parishes funding \n19 .. CATHOLIC PRE-MARRIAGE .EDUCATION COMMITTEE: \nCTJH.221.06059.0158\nCURIA ( 3) 11/8/88 \n19. CATHOLIC PRE-MARRIAGE EDUCATION COMMITTEE: \n- Mr. Brian Lavery has' just presented. curre:pt drafts, in 6 volumes \n-still seems to· be too little on Catholic,sac'ramental 'practice \nand belief. \n- V.G. to vet submitted material; Bishop Perkins also to look \n- then pass on to Nick T-F. \n20. EPISCOPAL ENGAGEMENTS: \n-priestly ordination of Rev. F. Elvey,S.J.: Bishop Connors, 3/12/88. \n- diaconate \" : to be decided. \n23. BISHOPS' STATEMENT ON REFERENDUM: \n- faxed by Mgr. Manning \n- N.B. freedom of religion clause: fraught with problems. \n-no good to tell people to vote \"No.\" \n- very confusing e.g. confusion between \"established religion'' \nand \"freedom of religion.' \n- Bishop Perkins read a paper which he had prepared. Copies made \nfor Curia members \n- such a serious matter that another meering is called for. \n- Curia meeting scheduled for\" Tuesday, 16/8/88 at 10.00a.m. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06059.0156",
+        "CTJH.221.06059.0157",
+        "CTJH.221.06059.0158"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06059.0156",
+        "CTJH.221.06059.0157",
+        "CTJH.221.06059.0158"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "11/8/88",
+        "3/12/88",
+        "16/8/88"
+      ],
+      "bates_or_control": [
+        "reference",
+        "documents",
+        "REFERENDUM"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<B64B691E5FF51D48880FFC3BADEC1D16><CEA86C75269C114F9B954939161DF0BA>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06059.0156 CURIA:. ,MEETING 11/8/88"
+    ]
+  },
+  "analysis_fingerprint": "f2d47abb13aba3af55961aae6dc3b88783c3adc0802a0c549df1dc7be215d3db",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ea\\ea71a6846360f73642b53e1f8f08ec14e638622eabaadd6c2156e92e903b9679.v001.json"
+}

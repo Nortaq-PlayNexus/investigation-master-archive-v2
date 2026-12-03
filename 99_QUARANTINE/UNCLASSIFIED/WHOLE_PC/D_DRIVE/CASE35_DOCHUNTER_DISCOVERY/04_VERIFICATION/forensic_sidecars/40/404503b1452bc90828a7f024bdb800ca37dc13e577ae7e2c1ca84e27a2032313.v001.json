@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145288.8159256,
+  "sha256": "404503b1452bc90828a7f024bdb800ca37dc13e577ae7e2c1ca84e27a2032313",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0157.pdf",
+    "name": "COM.0172.0001.0157.pdf",
+    "size": 57468,
+    "mtime": 1795421775.244918,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0157.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0157.pdf",
+      "retrieved_at": "2026-12-01T17:14:48Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0157.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0157",
+      "COM.0172.0001.0158"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 57468,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114441+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:21 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1474,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 641,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d69e7e77b02c1d7d46f7d835fbe391d4c1b3b95d5fdcea3c7f47956fde4b1805",
+    "text_chars": 2116,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\404503b1452bc90828a7f024bdb800ca37dc13e577ae7e2c1ca84e27a2032313.v001.txt",
+    "text": "1'l u e=v-\n17th November,1986.\nReverend\nCatholic\nP.O. Box\nDOVETON,\nPeter L. Searson,P.P.,\nPresbytery,\n34,\nVic.\nDear FatherSearson,\nYourletter of31stOctober,1986,speaks of thedebits and creditsof your servicetothe Lord andyour ministry toHis people.In fact,you almost drawthe financialterminology intoa poeticvision.\nbefore me,itis\nimagination which\nhelp all concerned\nHowever,astheevidenceappearsgrim realityrather than pathsofmustregulate decisionswhich bestwith the parishof Doveton.\nAlthoughinourconversationyougenerallydismissedthatlonglitanyofallegationscarefully garneredto convey anadequate spectrumofopinion, there stillremains in theminds of manypeopleperceptions whichcontinueto contribute,Isuspect,to the loss ofyour good nameamong upright and serious-minded parishionersand,supposedly ina good number,oven of aversionto you;circumstances tothis stagewould leadme to believe thatthese factors willbeunlikely tocome to an end.\nYouwillappreciatethatsuchasituation offersvalid groundsfor a ParishPriest toconsider offeringhis resignation.\nRegretfullyImustinconsciencepresent that aspectfor your consideration.\nYoucourteouslyacknowledgethatthe currentsituation is pastorallyharmful to theDovetonParish community.You adviseme that you understandthat the simplestsolution might wellbe to seekatransfer to asuitable perish.Ithank you for thatsuggestion,butfindmyself undulyhamperedinthecircumstances bythe carefulconditions associatedwiththe proposal.\nCOM.0172.0001.0157\n/2.\nRev. P. L. Searson,\nDoveton.\nYou may caretogivefurther\nconsideration to what actuallyprove moral restrictions\non me although you presumably would not haveseen themas such viewing them from your own situation.\notherwise I foresee that the situation\ncould escalate from harmful to hurtful.\nI can understand the personal demands\nthatthe present condition atDoveton make onyou.\nPlease know that you are very much inmy thoughts andprayers as I constantly consider the situationpresentlyexperienced in the parish of Doveton.\nWith cordial greetings and bestwishes,\nI remain,\nSincerely yours in Christ,\nARCHBISHOP OF MELBOURNE\nCOM.0172.0001.0158",
+    "text_excerpt": "1'l u e=v-\n17th November,1986.\nReverend\nCatholic\nP.O. Box\nDOVETON,\nPeter L. Searson,P.P.,\nPresbytery,\n34,\nVic.\nDear FatherSearson,\nYourletter of31stOctober,1986,speaks of thedebits and creditsof your servicetothe Lord andyour ministry toHis people.In fact,you almost drawthe financialterminology intoa poeticvision.\nbefore me,itis\nimagination which\nhelp all concerned\nHowever,astheevidenceappearsgrim realityrather than pathsofmustregulate decisionswhich bestwith the parishof Doveton.\nAlthoughinourconversationyougenerallydismissedthatlonglitanyofallegationscarefully garneredto convey anadequate spectrumofopinion, there stillremains in theminds of manypeopleperceptions whichcontinueto contribute,Isuspect,to the loss ofyour good nameamong upright and serious-minded parishionersand,supposedly ina good number,oven of aversionto you;circumstances tothis stagewould leadme to believe thatthese factors willbeunlikely tocome to an end.\nYouwillappreciatethatsuchasituation offersvalid groundsfor a ParishPriest toconsider offeringhis resignation.\nRegretfullyImustinconsciencepresent that aspectfor your consideration.\nYoucourteouslyacknowledgethatthe currentsituation is pastorallyharmful to theDovetonParish community.You adviseme that you understandthat the simplestsolution might wellbe to seekatransfer to asuitable perish.Ithank you for thatsuggestion,butfindmyself undulyhamperedinthecircumstances bythe carefulconditions associatedwiththe proposal.\nCOM.0172.0001.0157\n/2.\nRev. P. L. Searson,\nDoveton.\nYou may caretogivefurther\nconsideration to what actuallyprove moral restrictions\non me although you presumably would not haveseen themas such viewing them from your own situation.\notherwise I foresee that the situation\ncould escalate from harmful to hurtful.\nI can understand the personal demands\nthatthe present condition atDoveton make onyou.\nPlease know that you are very much inmy thoughts andprayers as I constantly consider the situationpresentlyexperienced in the parish of Doveton.\nWith cordial greetings and bestwishes,\nI remain,\nSincerely yours in Christ,\nARCHBISHOP OF MELBOURNE\nCOM.0172.0001.0158"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0157",
+        "COM.0172.0001.0158"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "1'l u e=v- 17th November,1986"
+    ]
+  },
+  "analysis_fingerprint": "8ec79b56e5701ef5f9267ef36f0add45d51c1085647cc43020882b8b6dfffe0b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\40\\404503b1452bc90828a7f024bdb800ca37dc13e577ae7e2c1ca84e27a2032313.v001.json"
+}

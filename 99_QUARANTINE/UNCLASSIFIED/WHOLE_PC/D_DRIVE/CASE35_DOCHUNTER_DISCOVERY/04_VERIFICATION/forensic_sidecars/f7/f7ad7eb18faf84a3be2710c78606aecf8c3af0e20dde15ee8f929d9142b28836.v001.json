@@ -1,0 +1,151 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148914.0662694,
+  "sha256": "f7ad7eb18faf84a3be2710c78606aecf8c3af0e20dde15ee8f929d9142b28836",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0260.pdf",
+    "name": "CTJH.221.06044.0260.pdf",
+    "size": 62362,
+    "mtime": 1795422606.7021296,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0260.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0260.pdf",
+      "retrieved_at": "2026-12-01T18:15:13Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0260.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0260",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0260.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0260.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 62362,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "_rõ·óV¹O¥9‰‹9ô\u0005ó",
+      "˙ré×”−\u0002I®HÎ\\ﬁÅłn"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155450+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155450+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:50",
+      "xmp_modify_date": "2015-11-10T04:54:50",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:50",
+      "xmpmm_document_id": "uuid:7d3b722e-a2ac-4437-bab8-f2a099d272bb",
+      "xmpmm_instance_id": "uuid:e3c5052e-283e-41da-9a68-9245a2ad67dd",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 223,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 838.08,
+            "width": 589.92,
+            "height": 838.08
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 838.08,
+            "width": 589.92,
+            "height": 838.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e07a461b8ba06f11670b685114a982cb28cbd4c70a2870d918519de8eea5e1b2",
+    "text_chars": 223,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f7\\f7ad7eb18faf84a3be2710c78606aecf8c3af0e20dde15ee8f929d9142b28836.v001.txt",
+    "text": "CTJH.221.06044.0260\nI~, VICTORIA POLICE /b o/ / '1'/t..Fo•m 184 \n-k~ ~ ' 'a,~~ ~, \n• \n~· ~~ ~ 4f,.q(, ~ J~ ~-\n~k ~~· u·~~-\n.fe/~ ~ ~ aA- ft;:, C1.I W~/~ fc' !cn:tJ-\n~ ~~-\n• \nB23(FB) Jean Gordon Government Printer Melbourne ",
+    "text_excerpt": "CTJH.221.06044.0260\nI~, VICTORIA POLICE /b o/ / '1'/t..Fo•m 184 \n-k~ ~ ' 'a,~~ ~, \n• \n~· ~~ ~ 4f,.q(, ~ J~ ~-\n~k ~~· u·~~-\n.fe/~ ~ ~ aA- ft;:, C1.I W~/~ fc' !cn:tJ-\n~ ~~-\n• \nB23(FB) Jean Gordon Government Printer Melbourne "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0260"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0260"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Victoria Police",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<5F72F5B7F356B94FA5398B8839F405F3><1B72E9D78E8A0249AE48CE5C93C59B6E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06044.0260 I~, VICTORIA POLICE /b o/ / '1'/t..Fo•m 184"
+    ]
+  },
+  "analysis_fingerprint": "6cc4d77dfa202e3174e71bfd66b273172575bda2927ab9555bb5ec47fcd6e043",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f7\\f7ad7eb18faf84a3be2710c78606aecf8c3af0e20dde15ee8f929d9142b28836.v001.json"
+}

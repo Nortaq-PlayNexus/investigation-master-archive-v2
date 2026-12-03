@@ -1,0 +1,181 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147725.4003694,
+  "sha256": "880afe5ddeaefb2001fd63f3746cca7a79c7580508892cfa9c6f023cb26007bf",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06038.0107_R.pdf",
+    "name": "CTJH.221.06038.0107_R.pdf",
+    "size": 172912,
+    "mtime": 1795422280.7935736,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06038.0107_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06038.0107_R.pdf",
+      "retrieved_at": "2026-12-01T17:55:25Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06038.0107_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06038.0107_R",
+      "CTJH.221.06038.0108_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06038.0107_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06038.0107_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 172912,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "21eca087cb438b44beddad73136f12b3",
+        "truncated": false
+      },
+      {
+        "hex": "98cd766b7c034b438f87c1a9467f24b1",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184352+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184352+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:52",
+      "xmp_modify_date": "2015-11-11T07:43:52",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:52",
+      "xmpmm_document_id": "uuid:4cec56d7-a2c9-4ae4-9cb5-de55f0df914a",
+      "xmpmm_instance_id": "uuid:c2a242e8-16ba-477c-aa40-08cde5c07d84",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1808,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 853.0,
+            "width": 618.0,
+            "height": 866.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 605.0,
+            "top": 853.0,
+            "width": 618.0,
+            "height": 866.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 700,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.84,
+            "top": 852.04,
+            "width": 617.84,
+            "height": 865.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.84,
+            "top": 852.04,
+            "width": 617.84,
+            "height": 865.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a776fcd76ab7cbbc6b95334e9abb4e5fce864bd426d051b1cb9d44e64aadba50",
+    "text_chars": 2509,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\880afe5ddeaefb2001fd63f3746cca7a79c7580508892cfa9c6f023cb26007bf.v001.txt",
+    "text": "INTERVIEW WITH FR. PETER SEARSON, P.P., DOVETON \non:. Friday, 25th June, 1993 \nthe Office of the Vicar General / \n.at:. the meeting was arranged for 3.00 p.m., began at 3.30 p.m. and \nconcluded at approximately 4.45 p.m. \nPresent: Monsignor G. Cudmore, V.G. \nRev. Peter Searson \nRev. T. Doyle \nDuring the discussion the following points were made: \n4L. \nMonsi nor Cudmore presented Father Searson with the complaint by \nMr. that he (Fr. Searson had defamed his son's 1l!!!l;ji!!jr-••¥1! .. d~i \nreputation be ore t e families of • • • friends and had intimidated his \nfriends in order to have them cease their relationship with l'lj•'t'til \nA letter supporting this was written by Mrs. Colleen L'Huiller, a student \nteacher. \nThe allegations against Father Searson were supported by th_e Principal of the \nparish primary school, Mr .Ray Adams. \nMr.mm, Mrs. L'Huiller, and Mr. Adams had sought and had been given \nan ~w with the Vicar General on the morning of Friday, 25th June. \nFather Searson denied the allegations, was reluctant to admit any wrong, \nthought the family were ungrateful and were part of a faction against him. \nWhen confronted with the letter and reminded of the discriminatory nature of \nhis conversation with the children and their parents, Father Searson ceased to \ndeny the facts, continued to deny any wrongdoing, eventually admitted the \ndangers to and the dislocation of other people's perceptions, and the \npossibility of legal action by Mr· li{ifil \nFather Searson denied deceit about previous incidents, and was very \ninconsistent about his previous military history. \nOn two occasions the Vicar General informed Father Searson that he was \nbeing given a formal warning in accordance with Canons 1740 and 1741, \nand that this would be confirmed in writing. \nCTJH.221.06038.0107_R\n( \n.)· \n• \n• \n-2-\nFather Searson agreed to undo any damage that he had done through these \nincidents. He did not appear to understand or seemed unwilling to \ncomprehend the seriousness of the situation. He agreed that he would not \ndiscriminate against the people who had made the complaint and would be \n\"more wary\" in the future. When pressed about this last remark he was \nunable to elucidate. \nComment \nOverall it was a very unsatisfactory interview in terms of discerning the truthfulness \nor otherwise of Father Searson's statements or an indication that he really \nunderstood the seriousness of the situation. He did recognise that he was being \ngiven a formal warning . \nCTJH.221.06038.0108_R",
+    "text_excerpt": "INTERVIEW WITH FR. PETER SEARSON, P.P., DOVETON \non:. Friday, 25th June, 1993 \nthe Office of the Vicar General / \n.at:. the meeting was arranged for 3.00 p.m., began at 3.30 p.m. and \nconcluded at approximately 4.45 p.m. \nPresent: Monsignor G. Cudmore, V.G. \nRev. Peter Searson \nRev. T. Doyle \nDuring the discussion the following points were made: \n4L. \nMonsi nor Cudmore presented Father Searson with the complaint by \nMr. that he (Fr. Searson had defamed his son's 1l!!!l;ji!!jr-••¥1! .. d~i \nreputation be ore t e families of • • • friends and had intimidated his \nfriends in order to have them cease their relationship with l'lj•'t'til \nA letter supporting this was written by Mrs. Colleen L'Huiller, a student \nteacher. \nThe allegations against Father Searson were supported by th_e Principal of the \nparish primary school, Mr .Ray Adams. \nMr.mm, Mrs. L'Huiller, and Mr. Adams had sought and had been given \nan ~w with the Vicar General on the morning of Friday, 25th June. \nFather Searson denied the allegations, was reluctant to admit any wrong, \nthought the family were ungrateful and were part of a faction against him. \nWhen confronted with the letter and reminded of the discriminatory nature of \nhis conversation with the children and their parents, Father Searson ceased to \ndeny the facts, continued to deny any wrongdoing, eventually admitted the \ndangers to and the dislocation of other people's perceptions, and the \npossibility of legal action by Mr· li{ifil \nFather Searson denied deceit about previous incidents, and was very \ninconsistent about his previous military history. \nOn two occasions the Vicar General informed Father Searson that he was \nbeing given a formal warning in accordance with Canons 1740 and 1741, \nand that this would be confirmed in writing. \nCTJH.221.06038.0107_R\n( \n.)· \n• \n• \n-2-\nFather Searson agreed to undo any damage that he had done through these \nincidents. He did not appear to understand or seemed unwilling to \ncomprehend the seriousness of the situation. He agreed that he would not \ndiscriminate against the people who had made the complaint and would be \n\"more wary\" in the future. When pressed about this last remark he was \nunable to elucidate. \nComment \nOverall it was a very unsatisfactory interview in terms of discerning the truthfulness \nor otherwise of Father Searson's statements or an indication that he really \nunderstood the seriousness of the situation. He did recognise that he was being \ngiven a formal warning . \nCTJH.221.06038.0108_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06038.0107_R",
+        "CTJH.221.06038.0108_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06038.0107_R",
+        "CTJH.221.06038.0108_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "INTERVIEW WITH FR. PETER SEARSON, P.P., DOVETON on:. Friday, 25th June, 1993"
+    ]
+  },
+  "analysis_fingerprint": "a170196bcaa90e3fefed3ef7860a145edaec9c29e7bf7e28ac519f73982c4cfd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\880afe5ddeaefb2001fd63f3746cca7a79c7580508892cfa9c6f023cb26007bf.v001.json"
+}

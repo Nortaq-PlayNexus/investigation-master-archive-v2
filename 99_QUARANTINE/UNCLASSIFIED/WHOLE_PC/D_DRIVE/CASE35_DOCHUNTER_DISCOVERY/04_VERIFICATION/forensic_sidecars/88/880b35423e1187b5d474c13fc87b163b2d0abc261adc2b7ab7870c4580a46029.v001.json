@@ -1,0 +1,148 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143447.7140749,
+  "sha256": "880b35423e1187b5d474c13fc87b163b2d0abc261adc2b7ab7870c4580a46029",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0005.pdf",
+    "name": "COM.0007.0002.0005.pdf",
+    "size": 11631,
+    "mtime": 1795421515.563601,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0005.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0007.0002.0005.pdf",
+      "retrieved_at": "2026-12-01T16:44:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0007.0002.0005.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0007.0002.0005"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 11631,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "c9682b38edb5d54ca3759fc82aaf0cf0",
+        "truncated": false
+      },
+      "ºº˛²ˆ”\u000bF…5Æ_ÐÖ7\u0013"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:856f7fcb-177a-485a-bc4d-0400475d6d49",
+      "xmpmm_instance_id": "uuid:dea58f7f-6f4f-4e89-9abb-5cb9646eac38",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 931,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "7f2c8b9cbae438c3c7f735481d0c02e6e0206950f2f445e95278cac1bc4c8f2a",
+    "text_chars": 931,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\880b35423e1187b5d474c13fc87b163b2d0abc261adc2b7ab7870c4580a46029.v001.txt",
+    "text": "COM.0007.0002.0005\nMEMORANDUM \nRE: FATHER W.N. BAKER \nThe Bishop asked me whether it would be alright for the Archbishop to write to \nBaker on the 4th June and to tell him that his tenure as Parish Priest at North \nRichmond has expired and that it is not proposed to renew that in the light of \npresent circumstances. \nDepending upon what occurs it may be that this position can be reviewed. I said \nthat I thought that was completely appropriate and informed Bishop Hart that it was \nlikely (according to Sgt Kilmartin) that Fr Baker will be charged. \nBishop Hart then went to some pains to explain to me that he was going to Jive in \nthe North Richmond presbytery because the parish is going to be taken over by \nthe Jesuits. This will save him spending \"50 minutes in the car\". I said that was \nnot a matter which concerned me but he said he was concerned to let me know \nwhat was happening. There the matter rests. \n8 May 1998 ",
+    "text_excerpt": "COM.0007.0002.0005\nMEMORANDUM \nRE: FATHER W.N. BAKER \nThe Bishop asked me whether it would be alright for the Archbishop to write to \nBaker on the 4th June and to tell him that his tenure as Parish Priest at North \nRichmond has expired and that it is not proposed to renew that in the light of \npresent circumstances. \nDepending upon what occurs it may be that this position can be reviewed. I said \nthat I thought that was completely appropriate and informed Bishop Hart that it was \nlikely (according to Sgt Kilmartin) that Fr Baker will be charged. \nBishop Hart then went to some pains to explain to me that he was going to Jive in \nthe North Richmond presbytery because the parish is going to be taken over by \nthe Jesuits. This will save him spending \"50 minutes in the car\". I said that was \nnot a matter which concerned me but he said he was concerned to let me know \nwhat was happening. There the matter rests. \n8 May 1998 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0007.0002.0005"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "8 May 1998"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<C9682B38EDB5D54CA3759FC82AAF0CF0><BABA1DB21A8E0B468335C65FD0D63713>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "COM.0007.0002.0005 MEMORANDUM"
+    ]
+  },
+  "analysis_fingerprint": "e2d537111f7690748bef73cb10e26f8e9f2ac9fbcb316e5cc1d4d93170a3ff34",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\880b35423e1187b5d474c13fc87b163b2d0abc261adc2b7ab7870c4580a46029.v001.json"
+}

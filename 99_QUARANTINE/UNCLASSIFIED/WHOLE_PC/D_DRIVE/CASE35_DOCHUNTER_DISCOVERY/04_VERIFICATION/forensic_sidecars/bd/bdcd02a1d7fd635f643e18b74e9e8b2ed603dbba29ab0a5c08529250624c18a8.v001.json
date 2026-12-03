@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147133.6758754,
+  "sha256": "bdcd02a1d7fd635f643e18b74e9e8b2ed603dbba29ab0a5c08529250624c18a8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0083.pdf",
+    "name": "CTJH.221.06005.0083.pdf",
+    "size": 25185,
+    "mtime": 1795422202.0382826,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0083.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0083.pdf",
+      "retrieved_at": "2026-12-01T17:45:33Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0083.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06005.0083",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06005.0083.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06005.0083.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 25185,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "821064fe7f60b54c95186939ac788917",
+        "truncated": false
+      },
+      {
+        "hex": "0b09e9ad32ae254aa53b38eb62c2a13b",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133202+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133202+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:02",
+      "xmp_modify_date": "2015-11-23T02:32:02",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:02",
+      "xmpmm_document_id": "uuid:3c4b4ca7-59f5-4fda-a69c-e923653af686",
+      "xmpmm_instance_id": "uuid:cb0cc3e8-f08e-4dd9-90e5-c787a4a2c562",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1442,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 848.4,
+            "width": 592.32,
+            "height": 848.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6cec23b7feb9a0451255316fe28761f8d1986746761171cd50ffd9bd130872d9",
+    "text_chars": 1442,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\bd\\bdcd02a1d7fd635f643e18b74e9e8b2ed603dbba29ab0a5c08529250624c18a8.v001.txt",
+    "text": "CTJH.221.06005.0083\nReverend W J Baker PP \nCatholic Presbytery \n23 Clifton Street \nRICHMOND VIC 3121 \nDear Father Baker, \n22 May 1997 \nYesterday at 12.30pm I received a letter from the Independent Commissioner, \nMr Peter O'Callaghan QC, outlining a number of allegations against you and \nrecommending you be· placed on administrative leave. \nThe import of this letter is to inform you that you have now been placed on \nadministrative leave. I hereby rescind all the faculties of the Archdiocese for this \nperiod of leave, including the faculty to hear confessions and the faculty to assist at \nmarriages. I also remove your faculty to preach during this time. \nYou may celebrate Mass privately, but only in circumstances that could lead \nno one to presume that you have the faculties of the Archdiocese. Should you be \nasked to supply any priestly ministry, you are to state that you are unavailable for \nsupply. \nYou may not reside in the North Richmond presbytery, nor indeed within the \nboundaries of the North Richmond parish. You are required to leave the parish \nbefore 12 noon tomorrow, Friday, May 23 1997. \nI emphasise that these actions in no way signify that there has been a decision \nas to whether or not the allegations against you have been made out. I regret that \ncircumstances require them, and pray that all these matters will be concluded in \ntruth and justice. \nYours in Christ the Lord, \nARCHBISHOP OF MELBOURNE \nNOTARY ",
+    "text_excerpt": "CTJH.221.06005.0083\nReverend W J Baker PP \nCatholic Presbytery \n23 Clifton Street \nRICHMOND VIC 3121 \nDear Father Baker, \n22 May 1997 \nYesterday at 12.30pm I received a letter from the Independent Commissioner, \nMr Peter O'Callaghan QC, outlining a number of allegations against you and \nrecommending you be· placed on administrative leave. \nThe import of this letter is to inform you that you have now been placed on \nadministrative leave. I hereby rescind all the faculties of the Archdiocese for this \nperiod of leave, including the faculty to hear confessions and the faculty to assist at \nmarriages. I also remove your faculty to preach during this time. \nYou may celebrate Mass privately, but only in circumstances that could lead \nno one to presume that you have the faculties of the Archdiocese. Should you be \nasked to supply any priestly ministry, you are to state that you are unavailable for \nsupply. \nYou may not reside in the North Richmond presbytery, nor indeed within the \nboundaries of the North Richmond parish. You are required to leave the parish \nbefore 12 noon tomorrow, Friday, May 23 1997. \nI emphasise that these actions in no way signify that there has been a decision \nas to whether or not the allegations against you have been made out. I regret that \ncircumstances require them, and pray that all these matters will be concluded in \ntruth and justice. \nYours in Christ the Lord, \nARCHBISHOP OF MELBOURNE \nNOTARY "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06005.0083"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06005.0083"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "22 May 1997"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<821064FE7F60B54C95186939AC788917><0B09E9AD32AE254AA53B38EB62C2A13B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06005.0083 Reverend W J Baker PP"
+    ]
+  },
+  "analysis_fingerprint": "56eca879fe2d84ed6a6df620bc5007f1f4daba0e31591642fa46f7ea81d6e224",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\bd\\bdcd02a1d7fd635f643e18b74e9e8b2ed603dbba29ab0a5c08529250624c18a8.v001.json"
+}

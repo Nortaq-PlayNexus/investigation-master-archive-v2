@@ -1,0 +1,40 @@
+{
+  "discovery": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\discovery.sqlite3",
+    "exists": true,
+    "bytes": 284471296,
+    "sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+    "tables": [
+      "acquisition_attempts",
+      "audit_events",
+      "checkpoints",
+      "connector_health",
+      "documents",
+      "meta",
+      "references_found",
+      "relationships",
+      "runs",
+      "search_links",
+      "search_queue",
+      "search_results",
+      "sqlite_sequence"
+    ],
+    "probe": 1,
+    "page_count": 69451,
+    "page_size": 4096
+  },
+  "relevance": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\00_CONTROL\\relevance.sqlite3",
+    "exists": true,
+    "bytes": 2060718080,
+    "sha256": "af2ee37a22fababc10740b2518c8a933702b181f298c6c143be48972364c6e94",
+    "tables": [
+      "relevance_decisions",
+      "relevance_history",
+      "sqlite_sequence"
+    ],
+    "probe": 1,
+    "page_count": 503105,
+    "page_size": 4096
+  }
+}

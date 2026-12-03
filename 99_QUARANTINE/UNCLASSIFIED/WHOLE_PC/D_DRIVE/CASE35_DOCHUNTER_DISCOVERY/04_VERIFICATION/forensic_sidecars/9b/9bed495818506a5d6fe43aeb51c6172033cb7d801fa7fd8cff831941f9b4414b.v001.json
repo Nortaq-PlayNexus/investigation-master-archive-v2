@@ -1,0 +1,193 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156220.3209968,
+  "sha256": "9bed495818506a5d6fe43aeb51c6172033cb7d801fa7fd8cff831941f9b4414b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0118_R.pdf",
+    "name": "CTJH.221.14002.0118_R.pdf",
+    "size": 1640031,
+    "mtime": 1795423815.8606644,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0118_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0118_R.pdf",
+      "retrieved_at": "2026-12-01T20:16:59Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0118_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0118_R",
+      "CTJH.221.14002.0119_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0118_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0118_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1640031,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "·-ŸAdYx˘}(H\u0005ñÀ¥\u0004",
+      "6B¦\u0001$KèIŠQ¶&æ\u0015]'"
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151130125442+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151130125610+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.14002.0118.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "30/11/2015",
+      "/iCourts.Stamper.Time": "12:56 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.14002.0118.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T01:54:42",
+      "xmp_modify_date": "2015-11-30T01:56:10",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-30T01:56:10",
+      "xmpmm_document_id": "uuid:46d63113-5e5d-43f2-87b0-bef263c26518",
+      "xmpmm_instance_id": "uuid:068285ec-38fd-4e10-98f8-2ac07754292c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2319,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2313,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "108f7f84943f742fec131d533d2f224048109ac0f566a28080841bc287d5671b",
+    "text_chars": 4633,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9b\\9bed495818506a5d6fe43aeb51c6172033cb7d801fa7fd8cff831941f9b4414b.v001.txt",
+    "text": "St. Patrick's Cathedral \nMelbourne Vic 3002 \n25th October, 1995. \nSTRICTLY PRIVATE AND CONFIDENTIAL \nNORTHBALWYN Vic 3104 \nDear Father Robinson, \nI write to advise you that under certain conditions I am prepared to \nrestore you to a limited exercise of your priestly ministry. This decision is \ntaken after wide consultation, prayer and soul-searching; it is a decision which \nin its consequences is not personal to you but it is made taking into account the \nChurch and the good of all whom you may serve with your priesthood. \nYou have known some soul-searing experiences. You have \npresented yourself honestly, frankly and with considerable candour to those \nwhom you believed could best assist you. Your own response to the various \nprovisions made by the diocese to assist you has appeared responsive and open. \nThose whose reports you have allowed me to see have acknowledged these \npositive factors. \nSome clear facts emerge from the procedures you have undertaken. \nAn appointment will not solve those basic problems which you have come to \nunderstand with new insight. The libido you have known and the sexual \norientation you experience will very likely remain; appropriate psychological \nmechanisms of control should therefore be in place. I am advised that the \npotential danger areas would be the appearance of depressive illness, a situation \nof isolation and loneliness and imprudent exposur~ to situations which \nreactivate conflict (troubled youth). These issues make it essential for you to \nremain under psychiatric supervision, to receive an appointment in tenns which \nwiH be for the good of those you serve and to receive ongoing support from \nyour f el1ow priests. I have been advised that you are not to be assigned outside \nAustralia, not be gi-ven sole responsibility in an isolated parish ministry and that \nyou remain involved with people (adults) in a creative way, while at the same \ntime having good accountability. \nA major problem is that the conscience is soluble in alcohol, \npassion and pain (both physical and psychological); an assurance from you that \nyou will be sensitive to those factors would assist you, I believe, and he \nreassuring for me. There is a relationship between depression and libido, and \nsome chemical control may prove necessary for you. \nCTJH.221.14002.0118_R\n• -=,=--\nI am prepared therefore to appoint you to some priestly ministry \nproviding: \n· 1. That it be exercised under very strict supervision and providing \nthat you are not in a parish context nor in a situation where you have access to \nyoung impressionable adults. The appointment should demonstrate that your \ncontacts are limited in time and restricted essentially of an adult nature. This \nwould mean that should you take up a place of residence in a parish presbytery \nyou may not engage in local pastoral work. Of course, an opportunity to \ninteract with mature adults should represent a safeguard for you. \n2. That you remain under supervision of my own delegated \nauthorities. That you advise me of whatever medical or psychological treatment \nyou are undergoing and that you continue attendance with your present \npsychiatrist for as long as that psychiatrist feels that it can be helpful to you. If \nit is clear that you need further counselling in relation to sexual problems, that it \nwill be for you to see someone with more particular expertise in that field for \nongoing help. \n3. That you accept that should there be any question of return of your \nlibido which could enhance any possibility of offending, that the question of \ncheini~a! control be considered for implementation under competent medical \nsuperv1s1on. \n4. That you freely sign in my presence the copy of the enclosed \nundertaking which has been prepared following consultation with highly \ncompetent medical and legal authorities. That we discuss the undertaking \ntogether to clarify and put on paper issues which can be helpful to us both. \n5. That you pledge to inform me immediately sqould anything happen \nthat would be of legitimate concern to me as Archbishop of Melbourne. One \nheartening factor which has impressed me and others is the honesty which you \nhave consistently demonstrated. \n6. That you continue in your Covenant to which you committed \nyourself at Southdown, Aurora, Ontario, Canada. \n7. That you provide me with a letter indicating your willingness to \naccept these conditions and live by them. \nThe question of your place of residence and the precise details of \nan appointment can be worked out together. I look forward to discussing the \nmatters with you. \nArchbishop of Melbourne \nCTJH.221.14002.0119_R",
+    "text_excerpt": "St. Patrick's Cathedral \nMelbourne Vic 3002 \n25th October, 1995. \nSTRICTLY PRIVATE AND CONFIDENTIAL \nNORTHBALWYN Vic 3104 \nDear Father Robinson, \nI write to advise you that under certain conditions I am prepared to \nrestore you to a limited exercise of your priestly ministry. This decision is \ntaken after wide consultation, prayer and soul-searching; it is a decision which \nin its consequences is not personal to you but it is made taking into account the \nChurch and the good of all whom you may serve with your priesthood. \nYou have known some soul-searing experiences. You have \npresented yourself honestly, frankly and with considerable candour to those \nwhom you believed could best assist you. Your own response to the various \nprovisions made by the diocese to assist you has appeared responsive and open. \nThose whose reports you have allowed me to see have acknowledged these \npositive factors. \nSome clear facts emerge from the procedures you have undertaken. \nAn appointment will not solve those basic problems which you have come to \nunderstand with new insight. The libido you have known and the sexual \norientation you experience will very likely remain; appropriate psychological \nmechanisms of control should therefore be in place. I am advised that the \npotential danger areas would be the appearance of depressive illness, a situation \nof isolation and loneliness and imprudent exposur~ to situations which \nreactivate conflict (troubled youth). These issues make it essential for you to \nremain under psychiatric supervision, to receive an appointment in tenns which \nwiH be for the good of those you serve and to receive ongoing support from \nyour f el1ow priests. I have been advised that you are not to be assigned outside \nAustralia, not be gi-ven sole responsibility in an isolated parish ministry and that \nyou remain involved with people (adults) in a creative way, while at the same \ntime having good accountability. \nA major problem is that the conscience is soluble in alcohol, \npassion and pain (both physical and psychological); an assurance from you that \nyou will be sensitive to those factors would assist you, I believe, and he \nreassuring for me. There is a relationship between depression and libido, and \nsome chemical control may prove necessary for you. \nCTJH.221.14002.0118_R\n• -=,=--\nI am prepared therefore to appoint you to some priestly ministry \nproviding: \n· 1. That it be exercised under very strict supervision and providing \nthat you are not in a parish context nor in a situation where you have access to \nyoung impressionable adults. The appointment should demonstrate that your \ncontacts are limited in time and restricted essentially of an adult nature. This \nwould mean that should you take up a place of residence in a parish presbytery \nyou may not engage in local pastoral work. Of course, an opportunity to \ninteract with mature adults should represent a safeguard for you. \n2. That you remain under supervision of my own delegated \nauthorities. That you advise me of whatever medical or psychological treatment \nyou are undergoing and that you continue attendance with your present \npsychiatrist for as long as that psychiatrist feels that it can be helpful to you. If \nit is clear that you need further counselling in relation to sexual problems, that it \nwill be for you to see someone with more particular expertise in that field for \nongoing help. \n3. That you accept that should there be any question of return of your \nlibido which could enhance any possibility of offending, that the question of \ncheini~a! control be considered for implementation under competent medical \nsuperv1s1on. \n4. That you freely sign in my presence the copy of the enclosed \nundertaking which has been prepared following consultation with highly \ncompetent medical and legal authorities. That we discuss the undertaking \ntogether to clarify and put on paper issues which can be helpful to us both. \n5. That you pledge to inform me immediately sqould anything happen \nthat would be of legitimate concern to me as Archbishop of Melbourne. One \nheartening factor which has impressed me and others is the honesty which you \nhave consistently demonstrated. \n6. That you continue in your Covenant to which you committed \nyourself at Southdown, Aurora, Ontario, Canada. \n7. That you provide me with a letter indicating your willingness to \naccept these conditions and live by them. \nThe question of your place of residence and the precise details of \nan appointment can be worked out together. I look forward to discussing the \nmatters with you. \nArchbishop of Melbourne \nCTJH.221.14002.0119_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.14002.0118_R",
+        "CTJH.221.14002.0119_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.14002.0118_R",
+        "CTJH.221.14002.0119_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "control should"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "CTJH.221.14002.0118.riv",
+      "{'x-default': 'CTJH.221.14002.0118.riv'}",
+      "St. Patrick's Cathedral Melbourne Vic 3002"
+    ]
+  },
+  "analysis_fingerprint": "10f0bf5047526a2847cd094ebbc5f80e62285d57626803c608ee280f636a13d8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9b\\9bed495818506a5d6fe43aeb51c6172033cb7d801fa7fd8cff831941f9b4414b.v001.json"
+}

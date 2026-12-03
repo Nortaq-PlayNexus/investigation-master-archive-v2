@@ -1,0 +1,37 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A25-dc3b5ea57f33",
+  "action_id": "P3-A25",
+  "identifier": "DOI 10.1525/nr.2020.24.1.31",
+  "title": "Anne Hamilton-Byrne and the Family — Nova Religio article landing route",
+  "repository": "University of California Press / Nova Religio",
+  "originating_url": "https://online.ucpress.edu/nr/article/24/1/31/111017/Anne-Hamilton-Byrne-and-the-FamilyCharisma",
+  "final_url": "https://online.ucpress.edu/nr/article/24/1/31/111017/Anne-Hamilton-Byrne-and-the-FamilyCharisma",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "response_bytes": 5858,
+  "response_sha256": "ac78a974e9cc9897d114d606f18c615f47ad55766ef350ac5ec07f279d5c846d",
+  "source_kind": "academic_landing",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:38:00+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne",
+      "The Family"
+    ],
+    "hosts": [
+      "online.ucpress.edu"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Anne Hamilton-Byrne and the Family — Nova Religio article landing route Lawful article landing route; full text remains subject to access controls. University of California Press / Nova Religio University of California Press / Nova Religio https://online.ucpress.edu/nr/article/24/1/31/111017/Anne-Hamilton-Byrne-and-the-FamilyCharisma https://online.ucpress.edu/nr/article/24/1/31/111017/Anne-Hamilton-Byrne-and-the-FamilyCharisma html 2020"
+  }
+}

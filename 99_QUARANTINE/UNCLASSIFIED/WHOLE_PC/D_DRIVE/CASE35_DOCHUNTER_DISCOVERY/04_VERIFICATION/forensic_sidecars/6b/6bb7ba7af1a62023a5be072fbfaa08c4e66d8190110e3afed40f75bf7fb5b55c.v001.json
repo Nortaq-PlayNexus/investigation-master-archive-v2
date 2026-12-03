@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144548.6381092,
+  "sha256": "6bb7ba7af1a62023a5be072fbfaa08c4e66d8190110e3afed40f75bf7fb5b55c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0246.pdf",
+    "name": "COM.0078.0001.0246.pdf",
+    "size": 18501,
+    "mtime": 1795421671.1186943,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0246.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0246.pdf",
+      "retrieved_at": "2026-12-01T17:02:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0246.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0246"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 18501,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815152536+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:22 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1232,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2c52885342a28c8e9bee195577405b60112b80b412fb62cc83c1ffc13943e572",
+    "text_chars": 1232,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6b\\6bb7ba7af1a62023a5be072fbfaa08c4e66d8190110e3afed40f75bf7fb5b55c.v001.txt",
+    "text": "HOLY FAMILY SCHOOL\nP.O. Box 34,\n100 Power Road,\nDoveton,3177\nPh.:791 1853\n23rd June. 1989.\nDear Fr. Doyle,\nWe, the staff of Holy Family School,Doveton, have signed this letter\nbecause we feel that a point has been reachedwhere for the good of the\nschool, some action must be taken.We have supplied to Mr. G. Palmer of\nthe VCPSA a list of grievances and incidentsfor your consideration.\nFollowing legal advice, we prefer Mr. Palmer tomediate in any discussions,\nbut we would individually or collectively beprepared to give personal\naccounts of the position.\nWe further declare that as a result of theseincidents morale at the\nschool is at a very low ebb and this is having asignificant effect on\nboth staff and children.In the long term the aims of the schoolwill be\nseriously disadvantaged.\nAs a staff, we are committed to CatholicEducation and hold deeply our\ndesire to provide the children of Holy FamilySchool with an effective and\nhappy education.We are unable to do this to the best of ourability under\nthe guidance of the present Parish Priest andimplore the Ecclesiastical\nAuthorities to take steps to remedy the situation.\n--sr)\nw.\nAjy .e,Siam\na h nshone\nSigned by the staff of Holy Family School,Doveton.\nCOM.0078.0001.0246",
+    "text_excerpt": "HOLY FAMILY SCHOOL\nP.O. Box 34,\n100 Power Road,\nDoveton,3177\nPh.:791 1853\n23rd June. 1989.\nDear Fr. Doyle,\nWe, the staff of Holy Family School,Doveton, have signed this letter\nbecause we feel that a point has been reachedwhere for the good of the\nschool, some action must be taken.We have supplied to Mr. G. Palmer of\nthe VCPSA a list of grievances and incidentsfor your consideration.\nFollowing legal advice, we prefer Mr. Palmer tomediate in any discussions,\nbut we would individually or collectively beprepared to give personal\naccounts of the position.\nWe further declare that as a result of theseincidents morale at the\nschool is at a very low ebb and this is having asignificant effect on\nboth staff and children.In the long term the aims of the schoolwill be\nseriously disadvantaged.\nAs a staff, we are committed to CatholicEducation and hold deeply our\ndesire to provide the children of Holy FamilySchool with an effective and\nhappy education.We are unable to do this to the best of ourability under\nthe guidance of the present Parish Priest andimplore the Ecclesiastical\nAuthorities to take steps to remedy the situation.\n--sr)\nw.\nAjy .e,Siam\na h nshone\nSigned by the staff of Holy Family School,Doveton.\nCOM.0078.0001.0246"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0246"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "HOLY FAMILY SCHOOL P.O. Box 34"
+    ]
+  },
+  "analysis_fingerprint": "9aac9a98d79846ae300470c5d550f0471a8eb456e3749b660e775b2050985f88",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6b\\6bb7ba7af1a62023a5be072fbfaa08c4e66d8190110e3afed40f75bf7fb5b55c.v001.json"
+}

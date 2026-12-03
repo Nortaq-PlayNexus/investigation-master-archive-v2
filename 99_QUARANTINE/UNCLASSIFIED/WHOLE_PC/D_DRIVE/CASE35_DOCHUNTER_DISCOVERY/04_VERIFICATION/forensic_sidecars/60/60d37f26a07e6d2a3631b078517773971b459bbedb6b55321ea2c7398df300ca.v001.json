@@ -1,0 +1,1959 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150527.4103491,
+  "sha256": "60d37f26a07e6d2a3631b078517773971b459bbedb6b55321ea2c7398df300ca",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0011_R.pdf",
+    "name": "CTJH.221.06052.0011_R.pdf",
+    "size": 37393391,
+    "mtime": 1795423166.6133254,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0011_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0011_R.pdf",
+      "retrieved_at": "2026-12-01T18:41:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0011_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06052.0011_R",
+      "CTJH.221.06052.0012_R",
+      "CTJH.221.06052.0013_R",
+      "CTJH.221.06052.0014_R",
+      "CTJH.221.06052.0015_R",
+      "CTJH.221.06052.0016_R",
+      "CTJH.221.06052.0017_R",
+      "CTJH.221.06052.0018_R",
+      "CTJH.221.06052.0019_R",
+      "CTJH.221.06052.0020_R",
+      "CTJH.221.06052.0021_R",
+      "CTJH.221.06052.0022_R",
+      "CTJH.221.06052.0023_R",
+      "CTJH.221.06052.0024_R",
+      "CTJH.221.06052.0025_R",
+      "CTJH.221.06052.0026_R",
+      "CTJH.221.06052.0027_R",
+      "CTJH.221.06052.0028_R",
+      "CTJH.221.06052.0029_R",
+      "CTJH.221.06052.0030_R",
+      "CTJH.221.06052.0031_R",
+      "CTJH.221.06052.0032_R",
+      "CTJH.221.06052.0033_R",
+      "CTJH.221.06052.0034_R",
+      "CTJH.221.06052.0035_R",
+      "CTJH.221.06052.0036_R",
+      "CTJH.221.06052.0037_R",
+      "CTJH.221.06052.0038_R",
+      "CTJH.221.06052.0039_R",
+      "CTJH.221.06052.0040_R",
+      "CTJH.221.06052.0041_R",
+      "CTJH.221.06052.0042_R",
+      "CTJH.221.06052.0043_R",
+      "CTJH.221.06052.0044_R",
+      "CTJH.221.06052.0045_R",
+      "CTJH.221.06052.0046_R",
+      "CTJH.221.06052.0047_R",
+      "CTJH.221.06052.0048_R",
+      "CTJH.221.06052.0049_R",
+      "CTJH.221.06052.0050_R",
+      "CTJH.221.06052.0051_R",
+      "CTJH.221.06052.0052_R",
+      "CTJH.221.06052.0053_R",
+      "CTJH.221.06052.0054_R",
+      "CTJH.221.06052.0055_R",
+      "CTJH.221.06052.0056_R",
+      "CTJH.221.06052.0057_R",
+      "CTJH.221.06052.0058_R",
+      "CTJH.221.06052.0059_R",
+      "CTJH.221.06052.0060_R",
+      "CTJH.221.06052.0061_R",
+      "CTJH.221.06052.0062_R",
+      "CTJH.221.06052.0063_R",
+      "CTJH.221.06052.0064_R",
+      "CTJH.221.06052.0065_R",
+      "CTJH.221.06052.0066_R",
+      "CTJH.221.06052.0067_R",
+      "CTJH.221.06052.0068_R",
+      "CTJH.221.06052.0069_R",
+      "CTJH.221.06052.0070_R",
+      "CTJH.221.06052.0071_R",
+      "CTJH.221.06052.0072_R",
+      "CTJH.221.06052.0073_R",
+      "CTJH.221.06052.0074_R",
+      "CTJH.221.06052.0075_R",
+      "CTJH.221.06052.0076_R",
+      "CTJH.221.06052.0077_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0011_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0011_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 37393391,
+    "encrypted": false,
+    "page_count": 67,
+    "pages_examined": 67,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "d232b3bbc79f04745b0dcc9818e3b069",
+        "truncated": false
+      },
+      "Åº(¥·…@AŁ/†−,Äò˘"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151201091859+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151201092717+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.221.06052.0011.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "9:28 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.221.06052.0011.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T22:18:59",
+      "xmp_modify_date": "2015-11-30T22:27:17",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-30T22:27:17",
+      "xmpmm_document_id": "uuid:95fa5509-9b90-46b0-8622-a8146b4b7897",
+      "xmpmm_instance_id": "uuid:3b2fb7ba-a483-4578-9507-9f573beee331",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 155,
+      "text_pages": 67,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 150,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1674,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1607,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1310,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 248,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1062,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 1497,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 523,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 1452,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 877,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 501,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 1152,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 1569,
+          "has_text": true,
+          "image_count": 7,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 14,
+          "text_chars": 2050,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 15,
+          "text_chars": 2011,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 644.68,
+            "top": 882.76,
+            "width": 657.68,
+            "height": 895.76
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 644.68,
+            "top": 882.76,
+            "width": 657.68,
+            "height": 895.76
+          }
+        },
+        {
+          "page": 16,
+          "text_chars": 2199,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 621.64,
+            "top": 865.0,
+            "width": 634.64,
+            "height": 878.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 621.64,
+            "top": 865.0,
+            "width": 634.64,
+            "height": 878.0
+          }
+        },
+        {
+          "page": 17,
+          "text_chars": 1372,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 18,
+          "text_chars": 482,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 19,
+          "text_chars": 211,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 20,
+          "text_chars": 788,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 614.92,
+            "top": 860.2,
+            "width": 627.92,
+            "height": 873.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 614.92,
+            "top": 860.2,
+            "width": 627.92,
+            "height": 873.2
+          }
+        },
+        {
+          "page": 21,
+          "text_chars": 1795,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          }
+        },
+        {
+          "page": 22,
+          "text_chars": 1623,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          }
+        },
+        {
+          "page": 23,
+          "text_chars": 1367,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 614.92,
+            "top": 860.2,
+            "width": 627.92,
+            "height": 873.2
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 614.92,
+            "top": 860.2,
+            "width": 627.92,
+            "height": 873.2
+          }
+        },
+        {
+          "page": 24,
+          "text_chars": 5303,
+          "has_text": true,
+          "image_count": 8,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 860.2,
+            "top": 614.92,
+            "width": 873.2,
+            "height": 627.92
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 860.2,
+            "top": 614.92,
+            "width": 873.2,
+            "height": 627.92
+          }
+        },
+        {
+          "page": 25,
+          "text_chars": 2009,
+          "has_text": true,
+          "image_count": 9,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 26,
+          "text_chars": 2926,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 27,
+          "text_chars": 1897,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 648.52,
+            "top": 884.68,
+            "width": 661.52,
+            "height": 897.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 648.52,
+            "top": 884.68,
+            "width": 661.52,
+            "height": 897.68
+          }
+        },
+        {
+          "page": 28,
+          "text_chars": 1722,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 619.72,
+            "top": 864.04,
+            "width": 632.72,
+            "height": 877.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 619.72,
+            "top": 864.04,
+            "width": 632.72,
+            "height": 877.04
+          }
+        },
+        {
+          "page": 29,
+          "text_chars": 2174,
+          "has_text": true,
+          "image_count": 8,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 625.0,
+            "top": 867.4,
+            "width": 638.0,
+            "height": 880.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 625.0,
+            "top": 867.4,
+            "width": 638.0,
+            "height": 880.4
+          }
+        },
+        {
+          "page": 30,
+          "text_chars": 1582,
+          "has_text": true,
+          "image_count": 8,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          }
+        },
+        {
+          "page": 31,
+          "text_chars": 457,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 32,
+          "text_chars": 2325,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          }
+        },
+        {
+          "page": 33,
+          "text_chars": 2878,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 616.84,
+            "top": 861.64,
+            "width": 629.84,
+            "height": 874.64
+          }
+        },
+        {
+          "page": 34,
+          "text_chars": 1716,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.28,
+            "top": 862.6,
+            "width": 631.28,
+            "height": 875.6
+          }
+        },
+        {
+          "page": 35,
+          "text_chars": 2283,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 36,
+          "text_chars": 1891,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.48,
+            "top": 859.24,
+            "width": 626.48,
+            "height": 872.24
+          }
+        },
+        {
+          "page": 37,
+          "text_chars": 1074,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 38,
+          "text_chars": 552,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 39,
+          "text_chars": 1824,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 40,
+          "text_chars": 1792,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 41,
+          "text_chars": 1170,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          }
+        },
+        {
+          "page": 42,
+          "text_chars": 320,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 43,
+          "text_chars": 1519,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 44,
+          "text_chars": 1364,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 45,
+          "text_chars": 1769,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          }
+        },
+        {
+          "page": 46,
+          "text_chars": 1629,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 677.8,
+            "top": 905.8,
+            "width": 690.8,
+            "height": 918.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 677.8,
+            "top": 905.8,
+            "width": 690.8,
+            "height": 918.8
+          }
+        },
+        {
+          "page": 47,
+          "text_chars": 1829,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 48,
+          "text_chars": 1606,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          }
+        },
+        {
+          "page": 49,
+          "text_chars": 1422,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 50,
+          "text_chars": 1549,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 673.96,
+            "top": 903.4,
+            "width": 686.96,
+            "height": 916.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 673.96,
+            "top": 903.4,
+            "width": 686.96,
+            "height": 916.4
+          }
+        },
+        {
+          "page": 51,
+          "text_chars": 1691,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 617.32,
+            "top": 861.16,
+            "width": 630.32,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 52,
+          "text_chars": 1732,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 53,
+          "text_chars": 1809,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.24,
+            "top": 872.68,
+            "width": 644.24,
+            "height": 885.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 631.24,
+            "top": 872.68,
+            "width": 644.24,
+            "height": 885.68
+          }
+        },
+        {
+          "page": 54,
+          "text_chars": 1327,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 55,
+          "text_chars": 2325,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          }
+        },
+        {
+          "page": 56,
+          "text_chars": 1091,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.96,
+            "top": 858.76,
+            "width": 626.96,
+            "height": 871.76
+          }
+        },
+        {
+          "page": 57,
+          "text_chars": 2818,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 860.2,
+            "top": 614.92,
+            "width": 873.2,
+            "height": 627.92
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 860.2,
+            "top": 614.92,
+            "width": 873.2,
+            "height": 627.92
+          }
+        },
+        {
+          "page": 58,
+          "text_chars": 1164,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 861.16,
+            "top": 617.32,
+            "width": 874.16,
+            "height": 630.32
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 861.16,
+            "top": 617.32,
+            "width": 874.16,
+            "height": 630.32
+          }
+        },
+        {
+          "page": 59,
+          "text_chars": 1585,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 60,
+          "text_chars": 2346,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 61,
+          "text_chars": 1362,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 62,
+          "text_chars": 755,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 63,
+          "text_chars": 2094,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 64,
+          "text_chars": 444,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        },
+        {
+          "page": 65,
+          "text_chars": 1300,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 66,
+          "text_chars": 1672,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 67,
+          "text_chars": 526,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 611.56,
+            "top": 857.8,
+            "width": 624.56,
+            "height": 870.8
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "97631fc1394ce7f81823469e0c2272597abb2b898783ed360acea0eb1428dc89",
+    "text_chars": 102209,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\60\\60d37f26a07e6d2a3631b078517773971b459bbedb6b55321ea2c7398df300ca.v001.txt",
+    "text": "1' . · :· \n,, .· \n\" \n• \n·\\~~ · :r; \n•'\\ \n-\nARCHDIOCESE \nOF MELBOURNE \nACTS OF THE \nPRELIMINARY \nINVESTIGATION \nFR DAVID \nDANIEL \nCTJH.221.06052.0011_R\n,. \n28 January 2011 \nIn Causa: Daniel \nIn Re: Ciraviora Dellcto \nVotum of the Archbishop of Melbourne \nMost Holy Father, \nJames Goold House \nPO Box 146 \nEast Melbourne Vic 8002 \nAustralia \nWhile presenting sentiments of the utmost fidelity to Your Holiness, may I the \nundersigned Archbishop of Melbourne strongly recommend that, because of \nthe graviora delicta which he has committed David DanieL a priest of this \nArchdiocese, be dismissed from the order of priesthood and dispensed from all \nof its responsibilities including that of celibacy. \n\" David Daniel was born on 19 September 1942 and ordained to the priesthood \non 25 May 1975. He served as Assistant Priest, Administrator and Parish Priest \nuntil removal from ministry in 1997, when the Archdiocese became aware of a \npolice Investigation. \n• \n•• \nDavid Daniel's offences against four victims, three of whom are -\n--brought a sentence of civil imprisonment of five yea~ \nmonths. \nIt is with deep regret and sadness that I indicate that extensive press coverage \nand the fact that many of his victims provides an \noccasion of grave and extensive scan I. t is nota le too t at e served as \nParish Priest in a parish where another priest also was convicted of sexual \noffences. This urges me to recommend that action by the Church should be \nprompt and definitive . \nIt is my judgement that the conduct of a penal judicial process in Melbourne is \nnot possible because of the legal and social situation In Victoria and the \nattendant publicity which I have already mentioned. \nFather Daniel also accepts that there is need for action to be ta~en because of \nthe seriousness of the matters. \nCTJH.221.06052.0012_R\nAdded to this must be the fact that he suffers from unstable hypertension and \nischaemic heart disease which requires the attention of a cardiologist To this \nmust be added angina pectoris and Paget's cancer. \nWith regret It must be said that the details of the offences given in the Court \njudgement and documentation are detailed and comprehensive. It is my \nconclusion that such behaviour is totally incompatible with a person remaining \nin the priesthood. \nThe facts are totally consistent and In the Interview with Father John Salvano, \nFather David Daniel admits his guilt, states clearly that he is not opposing \nlaiclsation and realises he cannot ever retum to ministry. \nFather Kevin Mcintosh In his brief as Advocate for the Petitioner states, \"David \nhas been reluctant to seeb laicisation earlier as he requires continuing support \nfor his living conditions\". \nDavid Daniel Is 68 years old and In poor health. It Is certainly the intention of \nthe Church to mabe provision for appropriate housing and care. \nIn conclusion, it is my judgement that the offences committed are so serious \nand repulsive and have been the occasion of wide public scandal, that there Is \nno other alternative than that David Daniel be dismissed from the priesthood. \nAccordingly., and with humble respect for you Holy Father, I recommend that \nthis dismissal tabe place and that David Daniel also be dispensed from all of \nthe obligations arising from priesthood including that of celibacy. \nWith profound respect for Your Holiness, \nYours sincerely in Christ, \n+~1 . U-\nARCHBISHOP OF MELBOURNE \nCTJH.221.06052.0013_R\nIn causa: DANIEL In re: GRA VIORA DELICTA \nINDEX OF THE ACTS OF THE PRELIMINARY INVESTIGATION \nVotum of the Archbishop of Melbourne ... \n1. Index 1 -1a \n2. Summary of the case 2-4 \n3. Decree establishing Preliminary Investigation 5 \n4. Statement regarding Personnel File 6 \n5. Note regarding Seminary File 7 \n6. Seminary reports 8-9 \n7. Psychological report 10-13 \n8. · Letter of resignation of Fr David Daniel 14-15 \n9. Letters regarding acceptance of resignation 16 - 18 \n10. Letter advising Fr Daniel of psychological help 19 \n• 11. Newspaper report of Fr Daniel's resignation 20 \n12. Medical reports of Fr Daniel 21-26 \n13. File note regarding letters of complaint 27 \n14. Letter reporting parish meeting on allegations \nof sexual abuse by Fr Daniel 28-30 \n15. Report of Rev Dr Peter Cantwell, Psychologist 31 -32 \n16. Letter from Cariss & Co, Lawyers to Vicar General 33 \n17. Response of Vicar General 34 \n18. Letter from Rev Greg Bennett regarding Fr Daniel 35 \n19. Letter from Fr Daniel to Vicar General 36 \n: 20. Response of Vicar General 37 \n21 . Sentence of Justice Kimm, 14 July 2000 on \nDavid Daniel, County Court of Victoria 38-50 \n22. Notification of result of appeal of sentence before \nJustice Buchanan, 2 August 2002 51 -52 \n23. County Court record of conviction 53 - 54 \nCTJH.221.06052.0014_R\n24. Interview with Fr David Daniel 55-58 \n25. Interview with Most Reverend Hilton Deakin 59-60 \nI \n26. Brief of Advocate for Fr David Daniel 61 \n27. Report of the Case Instructor 62 \n28 . Authentication of the Acts 63 \n... \n\\ \nCTJH.221.06052.0015_R\nDIOCESE MELBOURNE \nCDF PROT. N. (If available) \nNAME OF CLERIC DAVID DANIEL \nPERSONAL Date of Birth 19 Sept Age 68 \nDETAILS OF 1942 \nTHE Ordination 25May Years of ministry 19 \nCLERIC 1975 \nORIGINAL DIOCESE OF INCARDINATION Melbourne \nMINISTRY IN/TRANSFER TO OTHER DIOCESE NIA \nCONT ACT ADDRESS OF THE CLERIC 417 Tilba Street \nAberfeldie 3040 \nVictoria \nASSIGNMENTS \nYear Parish Location Appointment \n•• \n1975 Repatriation Hospital Heidelberg, Victoria Chaplain \n1976 - 1979 Sacred Heart Newport, Victoria Assistant Priest \nApril 1979 St James Gardenvale, Victoria Assistant Priest \nOctober l 979 - St Finbar East Brighton, Victoria Assistant Priest \nMarch 1982 \nMarch - August St Brigid Healesville, Victoria Administrator \n1982 \nAugust 1982 - St Andrew Werribee, Victoria Assistant Priest \nJuly 1983 \nJuly 1983 - Holy Family Mount Waverley, Assistant Priest \nJanuary 1987 Victoria \nJanuary 1987 - Our Lady of Victories Camberwell, Victoria Assistant Priest \nJanuary 1990 \nJanuary 1990 - St Brigid's Healesville Parish Priest \nJanuary 1995 \nCTJH.221.06052.0016_R\n·• \nACCUSATIONS AGAINST THE CLERIC \nYear \n1978 \n1980 \n1982 \n1990 \nVictim \nREDACTED \nREDACTED \nREDACTED \nREDACTED \nAge \n10 \n6 \n10 \n13 \nCIVIL PROCEEDrNGS AGAINST THE CLERIC \nYear Type/Case Conviction \n2000 9 counts of indecent All counts \nassault on a minor \n2000 2 counts of gross Both counts \nindecency \n2000 2 counts of indecent Both counts \nacts with a minor \n2000 1 count of sexual Yes \npenetration of a 16 year \nold under care \nMEASURES ADOPTED BY THE DIOCESE \nYear \nImputable Acts Denunciation \nIndecent acts with a 1988 \nminor \nIndecent acts with a 1997 \nminor \nIndecent acts with a 1994 \nminor \nIndecent acts with a 1997 \nminor \nSentence (include copies of civil \ndocuments \nSix years imprisonment in total with a \nnon- arole eriod of 4 ears 6 months \nlater reduced on appeal to 5 years 3 \nmonths with a non-parole period of 4 \nears. \n1988 No record of complaint or action taken could be found. \n1994 Complaint made by priest on behalf of complainant. No record of action taken. \n1997 Administrative leave imposed when Archdiocese became aware of a police investigation. \nSUSTENANCE PROVIDED BY THE DIOCESE TO THE CLERIC \nFr Daniel lives in a private apartment for which the rent is paid by the Archdiocese. He is in receipt of \na government pension. Thus he is also provided with full health cover. \nRESPONSE/RECOURSE MADE BY THE CLERIC \nYear \n1988 No record ofresponse. \n1994 No record ofresponse. \n2000 Initially pleads guilty. Changes plea and case goes to trial. \nCTJH.221.06052.0017_R\nBISHOP'S VOTUM \nGiven the scandal occasioned by extensive press coverage and the fact th.at many of his victims were \nREDACTED and that he served as parish priest in a parish where another priest also was \nconvicted of sexual offences, action should be prompt and definitive. In the event that a penal judicial \nprocess is initiated, the legal and social situation in Victoria makes it not feasible for the process to \ntake place here. Fr Daniel has also accepted the need for the action to be taken. \nCTJH.221.06052.0018_R\n·~~ \nARCHBISHOP OF MELBOURNE \nDECREE \nAs I have received information which appears indicative that serious \ncanonical offences have been committed by Reverend David Daniel; \nand as prior to the conclusion of Victorian Police and County Court \ninvestigations and decisions, it was not possible to undertake any \ncanonical investigation which might have - or be seen to have -\njeopardised legitimate civil law procedures; \nbut as those procedures have been completed, and on the basis of that \ninformation and other indications that have come to me, it appears that \nReverend David Daniel has been accused of delicts with a minor under \n18, with indecent acts; \ntherefore by virtue of Canon 1717 I hereby decree that the prior \ninvestigation of the penal process be opened, and that an investigation \nbe undertaken of these allegations and Reverend David Daniel's \nimputability in order to determine whether it is necessary to undertake \nfurther action. \nI appoint Reverend John Salvano to serve as auditor, and I direct him \nto conduct an appropriate investigation on my behalf into the facts and \ncircumstances of- this matter and the related question of Reverend \nDavid Daniel's imputability in accord with the law. \nGiven at James Goold House. East Melbourne on 27 July 2010. \n+~~;J> I \n...... ........................ [:~. \nMost Reverend Denis J. Hart \nArchbishop of Melbourne \n.... .... ...... /.. $~ ..... .. ... . . \nNotary \nCTJH.221.06052.0019_R\n.•.. ~­vv \nARCHDIOCESE OF MELBOURNE \nIn causa: DANIEL \nSTATEMENT REGARDING PERSONNEL FILE \nThe personnel file for Father David Daniel was searched for in the \nfollowing locations: \nArchbishop's Office; \nGeneral Clergy Files held by the Vicar General's Office; \nInactive Clergy Files in the Archdiocesan Archives; \nOffice of the Independent Commissioner. \nSome files were located, but there were clear gaps in the information \nstill held, especially relating to his seminary formation, and letters \nreceived and responded to by the Vicar General's Office in the early \n1990's. \nAt the time of the Criminal Prosecution his file was seized by the Police. \nNo copy was apparently kept by the Archdiocese, and it can only be \npresumed that parts of the file have not been returned. \n4 August 2010 \nTribunal Office \nEast Melbourne \n.J.L~ \nReverend John Salvano \nCTJH.221.06052.0020_R\nIn causa: DANIEL \nSEMINARY FILE \nThe only documents that could be found regarding David Daniel's \nseminary formation follow: \n( 1) An unsigned note regarding the candidate dated 20/10/1968, \ni.e. prior to his entry into the seminary in February 1969. \n(2) A seminary report, also unsigned, regarrding his progress, \ndated 4/12/1971. \n(3) A psychological report by Mr Ronald Conway, the seminary \npsychologist for many years, dated 28/6/197 4, prior to his \ndiaconate ordination. \nCTJH.221.06052.0021_R\n1;~!_~:::~:7~~~~~.- ... \n-;.;F--:. : · ·· . .__, . .. \ni.•. ·, \n\\ \n\\ \n. - l t1 \n. 4~ \nDavid John Deniel \n~~is oa..Tldidate seems ~o me suitable. \nH.e has had littJ.e schooling and <ices not seem particularly \nclever. ·iat his speech and manner suggest t..1at he would be \nable tc cope. S\"~:ffic:Lently wit.(! the stu.dies fer tl:e priesthcod .• \nThe endeavours he has made since leaving ~ohocl to im~rove his \ned.ucati~n • thoug!l they have had very lblited succsss, support \nthe view that he c0~d get thro<.~ gl1, if o\"£i\"1.y e:t a ~<.ni academic \nlevel. \nIn vieu of his having beea in the uovitiate of tne Salesians, \nI presume that ·the Decree of the Sacred CongL\"egation of Seminaries \na.n.d Univer$ities dated 25 J·.;J.:,y 1941 would apply to ti1is ~andidate: \nup,,afore a perso~ who 1w.a ·belo11ged by E:..n.Y title to a religiov.s \nf <;-:.1ily, ia ~.:.d::li t-terl ~ ::; a se~dr.2.ry , the O:rd.inc..ry m.u.st he.va reco:;.rse \ntn the Sacr-~d. C011e;xct,;atio.n at SemL.7!.a.ries and uni ver.-ait ies, which,. \na!t~r all that the case re.q:l.!1::-es has bP.en done, will in.fom the \nOrdinary of its judgment in the case. w \nCTJH.221.06052.0022_R\n;;\":.· . \ne \n( \n(>.9 .... '.:: \n..... :· :.- ·.:.-... -:: ...... . :.;_ . . ~ .. :·. ~ \n=?.3::· ·~.-.:.~;:·::. ~ - ~: . ~ : : ... . -· ., \n~...:~=·~.-: ---· :._ .... ·- . . ·---··- -;---·--.. ·-----··:.:- . ·. :. \n. David.. Job.n Daniel \nVer.; good in his. attitude and in his conduet. Qui te !ait.'llul \nto prav-~r and. hia spiritull ::ht:ties. T~1.ded to b~? cenaorious of \nothers in these ::na,ttars Dm: but has le2X!!t to cont-~· ol this. at l east \nexterni:>..lly. . V-eq eo<~'.!)e:retive :vi th those in autho·ci ty. \nGe.n.erm.;.3 iI: givi.~ ti=c ar;:Z!. ene-z:a to m:irk.. f or the co:::nnon good. \nDull. of intellec~ , out wo.r:ics :tLc:rC. a..\"1.d thus makes up for his dullness \nTends to \"'-= '1.l~~·:J · ~:::-1g~d ~Y ·.11hat be eo:l~ide?.'S his l:..ck of success. \na.r..d he.s to b~ J;i:r;sua.0.ed tr ... c.t t:t0ugh ~e is n.')f, genius 1:'..e is acquiri ng \ne:.11.c·;_; @l f\"'.>r the .?1l.\"\"'..'\"?~;!e3 Of th~ ~.rriest~'lO'.'>d . \nK!:f.1~ u:n.amirncus i:n. . -r·eea:!mcnding \nopini on that he ·3!..iou.ld net be \nh~ fuils in ~.;h~ exa:uii.na.tiona. u:i.uass of co~:i.rse h.s wishes to «lo so. \n'!:hey believe t:h.i.G \"'o:A\"...·i ii ~ ·:~o '> ~i~c.~»;.:r~ .... :_::'.:1:.::; to hi::·. , co:.tld take up \na lot o:C tirr:r; , ~n:'? ··;.:o·J::.r: not i:> ::! ~~ce5sar.f :t:&. f::ir ·f:l:.c :prepa.ri;n.,.~ of \nhi.Iii for ·the r-ri~s1;}'100d,, .i?l v~ ·~ .,,.. o=: hi;;; ~oQ(i.noss , in.J.ustrJ• h:umble \nOn \"\"'°'O,,., .L . .f!' '· .£..,,~,,. - ·\" ···-rl .l:\"i~ . ··~P IJ.i. 11..L\"'::> ::-..;. ii :.:.....!.-. \nand to eeek t]td.da,;ice. \nr \nCTJH.221.06052.0023_R\n• \n_, \n• \nCONSULTING ROOMS M.A.PS.S.. M.A_C.E. \nCONSULTANT PSYCHOLOGIST \nCORRESPONDENCE TO CANTERBURY: \nAPPOINTMENTS AT MORELAND. \nR E P O rt T on \nSACRED HEART HOSPITAL \n267 MORELAND ROAD \nMORELAND. 3058· \nTELEPHONE: !!6 0010 \nAND AT \n13 TORRINGTON STREET \nCANTERBURY, 3126 \nTELEPHONE : 82 6694 \nDAVID D:0JIEL. ~~ed 32 years. \nTested - 28 .6 . 74. \nThis 91. e::i.sa:.'lt but somewb.a t rigid yo'J-11€' man is presenting \nfor :linor orde:·s shortly. He s pent 8 ye8.rs 8.s ::>. P.J.blic Serv-=i.nt, \nat .EBA , but felt ~e was st8..,gnRtin~ in the job ~nd wanted to \nhel9 ?eo.;_\"il e ir.. a ::ore «.ctive •,-iay. In so roe ways the job suited \n~:iA liki~· for structures and for predic-;;l3.ble orderly situations, \n'.vher.::>.?..8 i :-1 others he fou...'1.d. it exceedhigly tedious. He had the \nidea of 8. religious vocation at the oq,ck of his mind since he Wl'ls \n.a. si:::all bey B.h.d he feels tha.t the call ultilnately became mo \nstron;. !t ;.;~s no·~ m<:-rely the ne~at iv e >\"'.:.S~ects of his work \nwhich ;irovided t'.'.le ~ i n motiv::a.tion. :-ie i.s the t::.ird eldest \nof 8 sibliJ1€S ~1:n. d he is ti.1e eldest son. He descr ibes his ;,other \n.:i.s ro '!!ethirJ.?; of \"'=· worrier who tends to ta.k..e ?.].. manner of problems \nof other ~ eo~le in her envir0n.~ent on her ownmoulders--this \ndesr>i ta t '.1e f.::..ct t 'c\"la t her f!:l2nily should have been (1ui te l:arge \nenou~h to wcrry about as it is. 3:is relationship ·w\"i. th his f~tner \nw.:a.s so:ri.ewhat ups et by the f::\\ct that the l~tter w?..s away at the \nwar until he W<'l.S 3. E-ven a.p8.rt frorn tb.~t the father is a very \n;;.uiet; :;;an who i s very difficult to reach, a not uncouunon pattern \nin the \\u6trelian rr:.iddle- class home. :-:.; r. Daniel left school ::i.t \n14 ~nd fin ished his s~h oo li ng ~t n i ght schoo~. Ee seems to have \nled. a f8.irly careful, CJ?.utious and uneventful life, punctuated \nonly by one very V;vio outlet , dancing. He C:S.ims to miss this \nactivity mos t of B.11 and he 8.1.so misses the cornpar?yf girls, and \nCTJH.221.06052.0024_R\nCT JH.221.06052.0025 \nl l ~ .. 2 \n\\ad he not chos en \nt o enter the 9 ries\"';'hood. I ::.;ot +,h~ b:::_~ress i·'.)!~ w~en l.:le .,,.,_s taliri!)€ \nthat he !'las ~ somewhat o'Ver- convent i cr...al ide:.;. of wh \"'.t a hi;.:~·PY mar­\nri ~.g e would h g ve bei=!~. lik?. \"'~d tC. ~t 2.n f :; ct ~E> ;,r1:ul d :iot i°2P..ve been \n~.s si,; i t P..ble f o r m;::irri a~e in ~i3 ?resent te '.l)e r::i..\\7,. e~ tal s t-;.te ~.s he \n~:ight i~ ~.g ine. ~-ie :: ce , I wo ~d respec~f·.; :.ly su-£~ e s t tt.cit \"'.ny \nreflections o·:l '.-ih::>t r.-::.. .. ,-::t h\"l.Ve 'been ::.:r e :~or e ~· o intl ~ss \n:ie r~ !tl ises . \n:Ie finds study ra:::sonatl:i C..i. . .f f' icul t, ~ut i:':e is e::joyi!\"-€ ..... l. t,, , \nlikeable man with .iu~t A. to·...;,cn of 3t;::i i d~e~s -:i.rid sti ffness l?.b,·;ut \n:-:e see:ns to be ;:...':;l e to do t :1is well e D 0 1~h or. foe d.anc e - fl·:)Orr bu~ \nI d') not :fe-el t h.~. t t ·iis is 8 ::.· :.: ~~i.\". the \n-:, .re~ whe:-e he i. e l ess fl eY.iol e t h.:3.?: he \".!).if.'.l:t be. \nYr. 'JB.nieJ. g :;i.ve a :Rorsch ach Record of ~- m~r:i':)e r o-f re~;ons es, \nbut tco m.:::i.ny ir:. i ti?l responses were co:r..necteC. wi t rJ. ::>_,_\"lqtomy ~!! :I I \nwo ndered if t h e·ce is not a 111.te:it \"\".Je i n of :1) i:·o c hondrie. i n :;i, persor, \nd i splayi n{; th. is kin~ o f interest. :fo·11ever, --~ ~ tl\".e Record :rr·oceedetl \nit bec a'!le :;. li t tl~ .ilo:r·e livel y, less w ell -articul~t e d. 1'here i s \n~' ~:..~ti·::ul~.r ccmbi nr.i.t i ·; n su::;;g es t e q_ re ri:;on with f P.irl:-· bro ad 6ur.io8ity \n'cut wi th not l!!. ::?,re!?..t delill of de:;:.itr1 or <l-YJ Y .ri r o:f :·und c::-.p:::i.c i t y f e r \ni de!1tific'3. tio:n w i t~ others. It is :a lon~ e ly 0'bs e ~s ion.r.i.l ty:;:e of \np i ctur e con!?.isi;ent with 9. yerson wt:'~') :3eer::is t0 21 +,ern ~ t e b etw ~en \n1~:i.nting n so::ue:..rhei; 0'1er- structured ~nd pr3dict 1:tble wo rld, but ·-.rho \noccasionally be c o~ee t ired of t his s~lf- cr eqt ed fr~me of Yeferenc e \nCTJH.221.06052.0025_R\n•• ~ \nI \n• •• 3 \n( \n~.nd w-ants t o br~ak out 0f it. \nGt~A r 'tests i ndi ·:a ta th-9.t there is s. tendency to ~i thdrqw \n:frmn A-:ffec tion.'3.te indivi ducil. !'l.tt~.:tn;ents . ..:i.t its best, hoTxever, \n>?it u~ti::>!:l ::-.nd )!\": . .:;o~e q gener\"l.l s;::nse o.f f~irness in ac· ~ i <tl s e rv::..ce \n~: r. D::..!2i~ l is ~AC~edL~ly i d e tliEtic \"'nd :pe1·.1::i.ps t::e rar:tc~1 is l on:f.e r \nt h~n the g ·:-i<.S:f' \"lt t i~es 0 ..r.d h i s i deal i s·.!l tends t o JTO~Ote build.in~ \nc lov.:i-ci:i.s tles i n t:-:.e 'iir . ~~t ti;nea he h8.s \"l. n<?o.? d for :;i. he~lthy \n~s \" r~l'3 r-: i-i<? C.isc'n:.>.!\"::s by m~:;c..s of p~ysic~l <:i.ctiv i +,;1, but, the1·~ is \nno p9.rt i.~i.ll 'ir ::.o !': tili ty tow»rds9er210YJ.s or e:Tou~:s. I th ir. ~ ~-= \nwithout ~~~lly b~ing able to penatrl?.t e \"'lr.y r-iarticul~r :; er so~ in \nde_pth. Tuis i s t he eo r t of ch ~.r '3.ct er i stic whL::h will ra~rl:e hiiI! a \nu~ e ful organiser, a go od 9~s t or ~nd \"I. kindl y conductor of gro u~­\nJ.ife. :~ i..~ c 0. ::'~.ci.ty to c onfront deep mentz.l anguish in an inliividu~l, \nno~f ev .::;r , ;:na~' b e O!?~n to so!ll e .icubt. I t :1ink he h?s suffered the \ndi8°.bi J. 1+,y which ia not uncommon in child r en f-rom b.rge fg;-:ili es, \nn~:m ely th~t n e h!3.S r ec eived a lot of coma.:o nsense from the ••university \nof hsird knocks\", but t~ ere has not been much tine for profound soul ­\nse-a.rching or deep cont eLn:pl:;l. tion. Despite t~~ is , h~7st i l l som~wha. t \nnervo•;s in f r ont of '3. l.ar.§::e crowd .::md finds g i vi~ ser.;ions a trifle \ndifficul-t. \nThe Sentence Gompletions t est co nfir!r.s t h!'Jt ~-~ r. Daniel does \nat t i mes find it dif'ficul t to underst~nd people . :Ie has a nU!llber \n• o f pho'b i:::i.s of ~ not very severe kind , sudden death , the dark 8.nd \npr0b9.bly t he f e~ r o f ~o ther c a r accident, s i nci:> he wi:i.s i n su0h an \na.cci den t at one time. Re a.draits t hat he suffers fro~ a bad temper \nat tirr.es , but he is usua.lly good nqtured ~:md a good mixAr in -a \ngro~p . \nThe subj€ct has q fairly ~. ctiv e super- ego Md his :nora l con­\nscience is quit e sens itive, ~erhap s to the ~oint of :?.nxiety a t t im es \nCTJH.221.06052.0026_R\nI \n1 \n' \n{ \n( \n••• 4. \n:. hen !le feels he has failed in a social or pastoral objective • \n...... . . .. .,4 • • , • . ... . ..... . •• • • • •• --\niiis chief regret was having not h&d more original schooling, and \nhe does not feel th2.t his teachers were very good for the time \nthat he was at school. \nEvaluation of intell~ence -~ ives Mr. Da.niel ~ Verbal IQ \nof 113 to 120 but tension.- and confusion on A.bstract pro bl em \nsolving produces a much lower result on the non- verbal side. \nI thiri...k th ere is a tendency to~·:8. rds tension <:!.nd mental blocking \nin some e.reas and I doubt if he would mak~ a very good financial \nmanager in his p::1.rish d~spi te the f\"lct that he has h8.d biJ.siness \nexperience in HBA. \nCO NCL US IO N'S: \nMr. Da.Yliel is a good .iiixer, h;a.s the common touch '.'llld he is \nwell suited for his p ~ storBl vocation. _;\\.lt h o~6 h this i s largely \nout of ny area, I felt that 9erhaps fuere is a touch of the \nplatitudinous and. the slightly shP.llo~i about his spiritual \noutlook but this could be an unfair· judgmen\\; which his .Directors \na.nd helpers could refute. The impression is of a personality \nwith breadth but without great de9th. Nevertheless h~ is \nsensiti ve to the human condition and the signs are that he will \nm~ke ~ quite effective pastor . \nYours sincerely, \nROIO.LD CCHIWAY . \nRC/LB . \nCTJH.221.06052.0027_R\nPhone: (059) 62 4026 \nFax: (059) 62 2028 \n3rd January, 1995. \n14 \nThe Most Rev. Sir T. F. Little, D.D., K.B.E., \nP.O. Box 146, \nEAST MELOOURNE . 3002 \nYour Grace, \ndi. rJ31·i9iJ 's 4esbpl:er,v \n(J{igh aHreet, \ng{ealesville 3777. \nBy virtue of this l etter, I resign my position as Parish Priest of \nSt. Brigid's Church Healesville i.nmediately, due to the fact of \ncontinuing ill heal th, pl ease see attached letter from my doctor. \nRev. David Daniel. \nEncl. \nCTJH.221.06052.0028_R\n. ·-OR-p!µEME WILLIAMS \nREDACTED \nFAMil.. Y and SPORTS MEDICINE \nPROVIDER NO : 30078KF \n~ G.:i.~\\\\c ~b\\s.~p ~rre_ \n<;,, ttnl\\\\::. LH\\\\e \n~~Tl\\€ ~~d.\\oces.e. \nS\\- fu'\"'\"'c~~ Ca. \\'ne:iro. \\ \nCTJH.221.06052.0029_R\n( \nDear Doctor Williams, \n10 \nSt. Patrick's Cathedral \nMelbourne Vic 3002 \n6th January, 1995 • \n• Sc., B.Sc., M.B.B.S., \nIt was helpful indeed to receive your letter of \n30th December, 1994, in which you reconmended the \nretirement, from his office as Parish Priest of \nHealesville, of Father David Daniel. \nI am grateful for the regular medical attention \nthat you have given to Father Daniel and trust that his \ncondition is one which can find a satisfactory remedy. \nFollowing consideration by my advisers, I have \nadopted your recommendation and have accepted the \nresignation submitted to me by Father Daniel. \nOngoing therapy will no doubt be a challenge. \nWith cordial greetings and best wishes, I remain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nCTJH.221.06052.0030_R\n( \n( \n\" \nReverend David DANIEL \nP 0 Box 127 \nOLINDA VIC 3788 \nDear Father Daniel, \n1 '7 \n16 January 1995 \nAs explained to you on the occasion of your visit \nto me on Tuesday, 10th January, 1995, I had already \nreceived prior to the meeting of the Personnel Advisory \nBoard on 4th January, 1995, your lett er of 3rd Januar y, \n1995, in which you submitted your resignation for \ninunediate acceptance, due to the fact of continuing ill \nhealth, from the Office of Parish Priest of St. Brigid's \nChurch, Healesville. I had also received from Dr. Graeme \nWilliams a letter, dated 30th December, 1994, reconunending \nyour retirement because he judges you medically unfit to \ncontinue in your office as Parish Priest. \nGood health is a gift to enjoy from the good Lord \nwhen we are so graced. However, when in God's loving \nprovidence another path must be grasped as an expression \nof His will, then we must seek to recognise and accept \nGod's call to be workers of peace through the offering of \npain. That special call has now been made to you. I \nrecall the dreams that you had when that happy celebration \nof your induction as Parish Priest was experienced. Now \nyou ask me to accept your resignation from that post. \nGiven the circumstances and adopting the advice of \nthe Personnel Advisory Board, I can do nothing else but \nfollow the recommendation of your doctor. Herewith I \nadvise you of my formal acceptance of your resignation \nfrom the office of Parish Priest of Healesvil le effective \nfrom 4th January, 1995. Meantime I direct you not to \nexercise priestly ministry until such time, as f ollowing \nreceipt of adequate advice, I or my successor appoint you \nto do so. You may celebrate Mass privately in \ncircumstances which would not lead anyone to conclude that \nCTJH.221.06052.0031_R\n( \nReverend W Daniel \nOLINDA VIC 3788 \nl , .... 0 \n/ 2. \nyou have any current priestly appointment. We agreed that \nyou would advise anyone requesting supply assistance that \nyour heal th is such that you are not available for . any \npriestly activities. \nDUring our conversation I asked you to speak with \nFather Gerry Beasley to determine the sources of your \nremuneration particularly your health insurance. I also \nasked you to speak with your doctor to determine how your \nmedical condition can achieve the benefit of a pension \nwhich should be available in such circumstances. Once \nagain, Father Beasley should be knowledgeable in t his \nregard. I also agreed to contact on your behalf Father \nPeter Cantwell to ensure that competent counselling was \navailable to you. I have also commenced inquiry regarding \na suitable place for that medical procedure which should \nlead you to assuming responsibility for your own welfare \nin the area of alcoholic dependency. \nI was greatly heartened by your wish to embark \nboldly on those procedures which can determine as qui ckly \nas possible how best you can serve the Church in priestly \nministry. I can only encourage you to persevere in that \nregard. My own prayers accompany you as you launch out on \nthis new and critical chapter in your personal history. \nI was pleased to learn from you that your mother \nis happy to accommodate you at your family home. No \ndoubt that will be a bonus for you, one that few of you in \npriesthood experience. \nWith cordial greetings and best wishes, I remain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOYRNE \nCTJH.221.06052.0032_R\n( \nRev. David DANIEL \nP.O. Box 127 \nOLINDA Vic 3788 \nDear Father Daniel, \nSt Patrick's Cathedral \nMelbourne Vic 3002 \n23rd February, 1995. \nI t rust that the birds twittering in the trees, that the \nclear and pleasant air, and the repose from the rigours of being a \nparish priest have all helped to restore you to a tranquillity of \nwell-being. \nNo doubt you have known some grieving following your \ndeparture from the parish. That also carries with it certain \nemotional reactions that need to be recognised. \nHowever, you should now be eminently open to whatever \ntherapeutic paths are necessary for you. \nOn the occas ion of your visit to me on 10th January, 1995 , \nwe talked about your working through your situation with some \nspecialised in psychology. You expressed strongly your wish that any \nsuch person be a priest. You indicated that you would be pleased if I \nbroached the situati on with Father Peter Cantwell. O. F.M. \n( You will be pleased to learn that Father Cantwell has \nindicated bis readiness to commence consultation. \nFather Cantwell works out of \nphone no.: Bis res idence is \nMelbourne, p one REDACTED \nKew , \nEast \nI wish you well in this path towards your personal well­\nbeing. You are in my prayers. \nWith cordial greetings and best wishes, \nI remain, \nSincerely yours in Christ, \n. 2, \nARCHBISHOP cer--MELBOURNE. \nCTJH.221.06052.0033_R\n. ! \n'· \n.·: ' \n.. . \n:f,:rlil~Et'IJAL~ 'l·v ~~l<Vll,.;~~ \nJ 6i.6~~teed worl{ on r.4, VCR's & Antennas \nFREE QUaJ'ES \nCall Bob \n·* Video head clean $20 \n·* Full overhaul kit $80 \n. * All work $45 plus parts \n* No service call fee 735 4094 \n. i \nI \nSHIRE OF MURRINDINDI \nVisiting Services \nKlngllke/YeiVAlexandra offices \nMendiy \n\" I ! \nKint lake \nT1181Py Acting Director Technical SeMoes \n• Rod Sloan - 2.00pm-4.00pm \nActing· Community Sevlces \nOlllcer• • · \n:·\" I·;. ·. i: . \nHeather Goodman \n9.00am- 11 .00em · \nDevelopment Co-ordinator • l11n \nPridgeon • all day \nBuilding Surveyor· Neil Hayden • \nall day \nFamlly care Co-ordinator• \n1,0.30am- 12.30pm \nctlng Director Planning & Eco­\nmic Oevelopmnent • Ian Aberne­\nhy - au. day \n· cling Director Community \nhtk:ea• • \ncihn Woollard · 2.00pm-'4.00pm \nc\\lngj. C~mmunlty Services \ntncer · • \narj Hamlllon 9.00-f1 .ooam · \nYea \nuildlng Inspector· L Mcintosh -\nI day \nBu~dlng Inspector . Lindsay Mein· \ntosh ·au day \nDevelopment Co-ordinator • Ian \nPridgeon- all day \nBuRdlng Inspector • Lindsay Mein· \ntosh • a• day · \n·ng Director Planning & De­\nlopment - IM Abernethy · all day \nAlexandra \ncling Community Services· \nfflcer* \narj Hamlllon 9.00am-11.00am \ncling Director Community \nefllices• • \nohn Woollard · 9.00-11.00am \namlly Day Care Co-ordinator• • \n1.00pm- 3.00pm \ncting Community Services \ntficer• -\neather Goodman· \n2.00pm-4.00pl,ll \n!.:.:ti;. eommunliy Services Department has a full·tlma presente in the Yea office. . : , \n·,..... the.T!IC\".wiio•I Services and Plannlng & Economic Development Departments have a fUll·ttme pres~ In Ille . \n·Alekandra Office. , • \n!L· RecaptlOnlst, rating, cashief and general enquiries may ba made at all locations during offlca holKS. · \n;i.....: ~ppolnt111e ri ts may be mad• with the relevant officer outside these hours/days at all offices. \n• n\\.at r~fflrig terYlcts will be •~altabte by appo1n1ment only. . . ......... \nCT JH.221 .06052.0034 \nTWO popular Ht.ie.vtlle llbrartane are IMV.;g ua. Ltaley Conway h .. •l,.ady gone. \nShe hu been Branch librarian for 4 ¥1 years and hM resigned In order to pursu. \nother Interest .. \nAnd our popular Julie at the Heatesvllle Library, reviews and restructures \nBailey, who t.• been at working part time. being carried out, related to \nHealesvllle Library for 17'h Given that the libnuy is enterprise bargain ing, \nyears Is transftfl'ing to the well patronised by local productivity and d those \nCroydon Ubrary (stlll within people our readers may be things which, we can't help \nthe Eastern Regional intarested to know of thase thinking, are not really \nLibraries famlly). . moves. They seem to have neriessary If officlaldom \nChris Matthews remains arisen out of the current maraly wante to know if a \ni------'-------~'·~- ,..- _:· ---=----- ~ nbrary Is keenly used, and \nwtll-served by excallent \nFr Dani'el. resigns \nWe were •hocked to learn at the weetiend thtlt, on \ndoctor'• orders, Fr David Daniel ha had to 19elgn. \n.Fr David sent this message to his flock In the Heales· \nviKe and Yarra Glen parish: \" All many of you may know \nI have suffertd very high blood pressure, or hypertension, \nfor many years and, acting on advice from my doctor, I \nhave reluctantly handed my relignation to the Archbishop \nwho has accepted it.\" \nFr Daniel Is only 52 - much too young to have to re· \ntire, we IHI. I remember When he came to Healesvllle as \nadministrator after Fr Mccarter's ratirement, due to Ill \nhealth. In 1982. David made n6 secret of the fact that he \nloved HeaJesvllle and wanted very much t~ return hara. \nWell. he realisad his wish to return when Fr Gerard \nLoughnan retired. He became the parish priest of St \nBrigid's In Healeaville and St AIOyslus Jn Yarra Olen In \nFebruary 1989. \nHe says to us all: \"A btg thank you to all my friends -\nnot only that• In the Catholic parish but to all my friends \nin the other local churches. \n\"The ecumenical spirit in this community Is wonder­\nlul\" .(And we would hall& to say that a great deal ot tllat \necumenical spirit stemmed from David's own enthusiasm.) \nHe says, \" I wish you all God spaed and pleaso remem­\nber me in your prayers as I wlll remember you In mine. \nGod bla88 you all.\" \n(We know Fr David will miss Heal9svifla as much as we \nWill miss him and we think we speak for 8\\1'8tyone In rhls \ncommunity when we aay: \"Don't forget us. Come back end \nsee us, 1111d •t•y as long and as often as you csn. We f/lenk \nyou, David, for the goodn&M and chffrfu/nes$ you brought \nwith you. Tai •re of your self. Wt hope that your health \nImproves es ,.,.., work load Hsesl\" M•rdl& Lambert \nlilitafians. Healesvifle cer­\ntainly has been, since the \nviify beglnnlng.(Ed.) \nHealesville \n~ Rainfall .. .. ' ·,. \n. ... like most ol Victor&? \nwe had a very dry Decem­\nber, haVtng had rain on only \ntwo occasions. \n' · On the 9th I.here was a \nsPrlnkllng of Just 2 mm (8 \npoints) then on 22nd thefe \nwas a further fall of 8 mm \n(31 points) which brought \nthe year's totalto 742 mm \n(2922 points). \n.\" This mean• we had 76fol \nciilr 29 year average. \n·: I had to go back to 1972 \nto find a drier December \n: when there were only 2 mm \n. recorded. It was an even \n.' drier year with only 703 mm \n; (2:1f!l points) and ony 7'l/ol \n· the annual average rai:lfaH. \nFrank Foxcroft, \nHNlesvllle. \nCTJH.221.06052.0034_R\n·atient details \niurna:1'1e \nSickness Allowance \nrJi e dica! Certificate \n.Jl \nConfidentiality \nc,·sc.r.a. :::~orrnau!l\"l •S :rea:ec as c.o:--!.aer.:.a . a:-::: car \n:!:' }\"'1C\"\\ :~ s:-:eo~ eise ?r ·:er:• s~:.a· ;;:-::..-~:ar:~~ \n~\"\" . ,,-r.i.:re :~e Soc;a! Sec-..;n:;: kc: '!'S;: o· .:::-.e· \n.e:is:2 11~ aacvtS 01 ... ~,,,res.. \n- he ..:-~Ct \"\":\".a'1~ on l:l:S t~rm is n e~'~: :or ire \n~: :; .... .:s:·a:.c.\"': of,,: O.sabi ili~ Re'o:r:: =>ac!\\O;: \n.t;i\\)r::,e;:c\"\" •t:iat·n~ to ::>rogra:n~ :o•n::·,, acrri..n.s:er&c \nyr;h cr.c:ne· :>s~nmen i may c: :essi:; !Or,, ~ \nCece:-:1\":\\e:-.~ o· :~::>!oyme :i~. Ecuca;:o.\": ar.c ira1~r:; \nano :ne De~a r. men1 ol Hear.h. Ho~sini;; . Local \n:i:>Vernr:'le:\"': an::! Co:nmuntty SerJ1Ce!I. \nPatient's Request \nI !\":ave asKec my Deeter to com::i:e1e 1his fc:m sc \ntncl I car. c!a1m Sickness Allowance. \n~·. n o s i s \nt;ie diagnosis is not knowr .. p<eai>\"' s::ie~'.!y lhe nature of :he prese:\"l t :n~ o~c\"::llem . \n=itness for work \na) Can the patient currently ~ :) ilis o: har u!iual work? '. v \n.--, \nNo Yes '._J \nb) Can the patient currently oc· ar1y wori< for 8 hours or more a week? No 1......- Yes fi '----' \n)rognosis \nN hen is the patient likely tc bi? a!:>le to work lf:.Jll-time or part·frne)? \n:n 3 months D 3-o months ·~ 6· 12 months '. ! , 2·24 months 'I more than 2 years - , \n>.re there likely tc be long :er~ ;!-::i:a11o:is on the patienrs abiHty to v:orr. \n-~ilil1'f to Iii! hea,~· , .. ,,,..,..,.::: ·r r ·• 'o· Ion- ... ,,,;o\"'s tc -o~-e-··-·--T . . : .. -... ··- -~ .... . \"' .,_ .. '\" . . ... ..... ... c:.= \n! Yc:S. ;>tease cesc r. ~~ ~f\\ \\10.. J > \" >h:~<;.SQ \nI \nCertification by Medical Practitioner \n- -------\nexamined the person na\"\"ec a::>ove or. . ~! ')_:'q\\L...'. \nn m}' opinion this psrsor: :s·r.as oean \nmfit for work from \nName !?tease print• \nSurge')• aodress .. \nSigna1ure If \n- · \nNo Yes ' / \n~ 9SJ inclusive. \n:i.,2;0fications ~~~~ fS.5<:;~Q..-() ! . ... -··~ - . i \n. Pcstcode ! \n! \n( .' '15 \nSU.:15 !>4Cl \nr \nCTJH.221.06052.0035_R\nj \nI Patient's Authority for Doctor.to R ~~ase Medical Details , ... - ---- -· --·· -·-- ---·-·-- ... _____ _ ·---- -··-- --\np 91 \n'-\nP Gl \n• I give permission for medical cJetails and clinical notes about me to be supplied to the Department of Social \nSecurity . \n. i understand that this report will be used to assist in assessing my eligibility for Disability Support Pension or \nSickness Allowance. \n• tunderstand that this report may be used to assist a Disability Panel, Including officers from the Department \nof Employment, Education and Training and the Department of Health. Housing, Local Government and \nCommunity Services. to assess my suitability for vocational training or rehabilitatlon. \n• If I am required to undergo a medical examination in addi1ion to that conducted by the Commonwealth \nMedical Officer. I authorise the Department of Social Security to release this medical report and other \nrelevant documents to the examining practitioner or agency. \nSignature AY .. LJ. ....... .... . . Date / 7 I I . I t.{ - - --· - ··- - ·- ---· -·------------ ------· . \".:: .. t1 . \n~· 'OIJabllity Support Pension/Sickness Allowance \nDoctor's Report \nI \n\" \n. Olagnoses · please list all physical. psychiatnc and intell.ectual conditions. D.ate of onset . \n~ .0· ·- ~tl:- -t; :·~·~;.-~ - -- ~ · ·· ·-· -. -··- ------·-··- -- .. . -·····-·-- ·- ---1' \n\" ·· ·-~- . ~ - ~- J.~. \" - ~~... . . .... ... . . . .. . . .. .... ... .... ... .......... . .. r -- ~~~- .... .i \n· --'~~-,~ .·b &.:.: :~~\\.· :· .. ·· · < .....•..• -• ]Qsmc.. .· : \n. . . ... . ~C<tt ~,9- ~.s.\\- .... . .. . \nL~\\: ~--~~\\ o~/~~~~~· < . > -: . ~ \n--·-- -----···-·- --~---- -----......... --\n-. :· ·~~~ ~ -~~~~~!~~-i:~~ ~~ c1~~!1_ 1!:~t-~re s _o!!ac~ .~-ndlt io~ ns:~.!~~~-'-- ---'- - ----~-- - -~ · ·· _____ .. ..;.. ____ _ \n. ·. &-. -. cks.~ ...... ·.. . . . . . . . ... . ... . . . . . .... . . ~ . :.· \n..... .. ······:····\"\"' .. ......... ' ..... . ..... ····· .. ... .... ·· ·::· .. ··:··· :··: ....... ....... .. . ......... q \nI '/ \n. ~ •• Gllrd@,< t~~.lj • ·• ~~ \\\\:;fl;i ~ :dd_tfi~\\ \"'. \n• • • o \" o ., • ' ' \" • ' '• • • o • • • • + • •• •• o ' o \"' \"' • 'oo • ''''' o., •• ' o ••• ' \" • •••>• I •'••'''\" ' ' ' ' o o , f ,o o\" \" \\ ' ,., , .. , o • o • • \" • • • '•-i: '\" •• ' o / , , : . \"\" • ~ o • ' '•• Oo • o • ''\" • ' ' ' •' ' '''' • • >• ' ' ~ ... \n............ ·: ......................... :··· \n. , .......... ;·· ................. , ··· ·· .. (: . \n• .. • ••·••• ••• ·· ··~· ·· · · .. • • • .• • · ~·' · . .>:.. .. • •••• • • .. t . :-\n, . . .. ... .. ... ....... ....... .. ... ...... . .. . . ... ...... ..... . \n; I' . jl \n. --.,-·-·----- ·. \nInvestigations carried out to support diagnoses. Results and dates. \n(e.g. specialist examinations, x-rays, pathology, audiology, lung ~u nc ti on te~ ts. etc.) \n1-~~~~· ~ij~j~!~~~. ~~; · · ~··:·· · ~ \n. .... ········ ....... . \n: ' !. \nII \n.r, \nT \n· .\\ \n... \n' \nCTJH.221.06052.0036_R\n2.0037 \n• _:,7 I . P 01 • \nI I i: J \n--1.ment -pleas• out.! e pre8e!1t and planned treatment including medk:alloo. ln<iicate whether !ho current \nL treatment a~ects your patient's ability to work. \nl :fi.~l~ ::::::_ ::rn~ i - : : : :::: :::] \nI ..... ................... ·.:;.!· . ....... . ... . ... .. . ... .. . .... .. ... . . . .. ..... . ...... . .. . . ........ ...... . . ... ............ ... .. ......... ... . .. .... .... ...... ..... . ... .... .............. :1J:· .. \nL_ /~~-· \n' • Number of times hospitali$ed in the r--\n1\n1 -· \nlast 5 years (if known) . \"J \\ L )! .. ~·~~ t\"'<;),..~ S'~'t) \nPeriod of most recent hospitalisationl ._ __ 1 __ 1 __ t~ ' to C I I ] :. \nl ~\" • • •••• •• •••••••••• •• •••••••••• rn ••••• •• ••••• •••••••••••••rn rn m ] \nS. Please list the conditions that are long term (i.e. those likely to last for at least another two years). \n······ . ~ ......... ...... ..................................................................................................... ................ . \nPlease list the conditions that are tem~rary Q.e. those llkely to last for less than another two years). \nI (!J~n.%~~ fdrtJ.VlSA ''''• •••• • •••• • \"• '\" \"' m• m • • • ••• ••• •••••• ••••• \" \nI·· ········ ········ .......... .............. \" ........................................................................................... .............. .................................. ...... .... . \n1. r·· ~~:[;p:;;;~'' ~ndlllon.~~ ·· =~h·v~ .':~·· ~\"\".~ :n~? . ······ m •• = =-i \n. .. @~,. b;t: ~fP~Ji .... ·.:::.:.:.:::: .. :.·:.· ::.·::.:::·:: .. f \n! . .. ...... ... ..... ..... ..................... .. .... ... ................... ....... ............................. ...................................... ................... ~. \n·,. '«1u1· patient's functional capacity .. . \nr \nimproving? lJ \n,. r \n•table? ~ deteriorating? 0 \nnc:i.,._.) \nCTJH.221.06052.0037_R\n• : \n~ on you< patient'• medlc•I ~ndl tlon alone' \n: 11 he/she fit for his/her usual worl< for Yes~ \nat least 30 hours a week? 1.1/ \nNo~ \n• Is he/she frt tor any other work that \nhelshe could reasonably be expect&d \n10 do for at leest 30 hours a week? y: ~ r==~=~·-=~ =·=;] c················ ...... ................. ... ..... .......................... . \n· Is he/she fit for part-ti me work? \nPan-ti~ wori< 1$ any worl< of at ~ast \n8 hours a wHk, that the parson could \nreasonably be • rpected to do. \nv: ~ r.==~·==~=,· :: · =1 c ................................................................. =J \n· If he/she is unfit for worl<. \nwhen will he/she be til for . .. \n~· \nany full-time work? r?:\".~ ·--=.-I~~\"\"_ ~\\:n\\:,~ \n(al least 30 hours,,_, w.•k) L.l.QS(u= ~~ t . - ~ \nanypart-tlmewo<k? [ ~~~~~ \n~eas ons for opinion - Please give the reasons for your opinion that your patient is flt or unfit for work. \n___ .. _ - ···-- · -·· · .. - - · -- ----- --·--- -\n..... . .. \\Q.f> ...... .. ....... . ........... .............. .... ........ .... . .. ········· ...................... .......... .. \n,..... ............. ............. .... ............................. . ........... ........ ....................... ......... .......................... . \n~ · ····· : : . · ::: : ·· . ::·::: : ·::·: · · · : · · -.-.· : · :: : ·::··::·: : · ·: : . : ·· : · :· : : · · · : :: :.: ::: :: :··:::: :: : · : : ·:::: : :· : : : :: :::· : : : · ··::·::: ::: : : : : : . : ·: :· :: · :::: · :: : · ::::: :: : · : :: : : : : : : :·: :: :: : :: : ::: : :·:: : :: :: :· : : ::·: :: :: :·· : \n- - - - ··- .... ·- ··· -·- ·· ·---· ·---- ---\now Jong have you been the patient's \n~ating doctor? \niono No \n) ~I 'l. I \nCTJH.221.06052.0038_R\n----- ---- ---- ---- -- ··------ ----- --------------------------------------- ---- ---- ---------- p 01 \n. ..... -......... ---.... --.... .. ... .. .... .. --.. ----... ---·-.. --... ..... .. -...... --. -.. --... --... ... -.. --.. --- -..... ... -·- ... ... -.......... - ....... ---... ---\n... ------ --.. -... -... ---.... -... - ....... -...... ... - ..... .. --.......... ----... -.. ... --... -... -- .......... ------... - ...... .. --.. -.. .. -.. .. .. --- --- -...... --... - .. -.. -\nPatienra Request \nI ha \n11'1 \n'· -~~ tr e'11 s s goature \n.. \n! \ni \nI \nI \nj \nj \nI \nSickness Allowance \nMedleat Certificate \n1 Patient details \n~~ .~ ~·~~ · · =~ it\\N \\~ ··-···. -· .. - . . . . \n()\\\"C?'1r.an1c-s ~\\l ~ .. \nt\n;e t:.~ · ~ O\\\\td~· ~Ykjl_ td \n_.O\\\\rdo \n2 Diagnosis \np at \n~- -· \nConil dentialily \nThe conti<lent•airly of 1nlo<mat1on p ro~id ed oo this \ntorm rs pro1ec111d under Sec11op 1312 ot th!: Soo.at \nSecur;ty Act. Off1Ce<S who are convicted of an \nof1erce against Secliori 1312 are liable for heavy \nfines or 1mpr.sonmenr \nL__ - - · • • \n... -.I \n11 lhe diagnosis is not known. ple ase specify the nature ol tile preserit:ng prOOlem \nj 0·~~ ~ di~- . . - ·: ... . . . . \nt____@._ ... ~ \\e.. .. ~ ~t\"~CY.\\tt\\~ ~\\'1\\~ I \n3 Prognosis ~\\~ ~ \nts the patren~ likely 10 be able to re turn to work (lull or part·time) tn the next. ~~~ '°' \n3 month!. 10\" \"O~monll 1 s ~ 12 nionlhl' or ronger? n \n4 Fitness for work \n(a1 Can the patient do h rs or her usual type of work? No Q-'?esQ \n(b; Can the patient do any other type of work? Nol.YrYes8 \nle) Are !here likely 10 be long term limitations on the pahenrs aoi111y to wor1<. \\,,- ~ CR~ o~Yesl \neg. ability to hft .h.ea~y weights. to sit for long periods. lo concentra1e? Of\"\"'~ ·· \nII YES. please list ; ...__. __ ·-\n5 Certification by Medical Practitioner ... - -· · •· -\n1 ea:iniu•<·d the person nomeo above on ·--·· .. . • l . ~ / Ir.--~')\" \nln n•)op,·1t0nll>.$pe1wn1s· r.;··· ·· ~ 1 .-·\\-· b··- · 1 ha~ t:>een u'll •t lo• work lrom LL ... ( k-. I -µ , to 1. . / I ~ tnclusrve. \nOua·l~g~ fw(t.~ I \nI \nName i P le a s ~ pnnt: OR. GRAEME WILLIAMS \nSu•gt:ry address \nPosrcooe \n1 ~leph;ir:o Numoer \nCTJH.221.06052.0039_R\n~ --~,_ __ ,c-!:_£;.-_ _ -------------- -\"~ - ---------------~ -_.,._ -_Q _ - - - _.-,_. -- - -- -- - u - -\n/ \n------ ------- - - ----- ·- --- ---- -- ... -- - - ... -... ------.. -------.. --.. ------..... - - ----.. ---\np 01 \n' P alie~t's Request ·-···-1 \nj ·1 have askeo my Ooc:or !') cc....,ple1e tll•S lo:m so ' \n: 1raat I can cta1:n S1ci-n,;ss Allowar1.e \n----- - ......... ---·-·- ~· \nContlaenUalhy ! f I \nThe confi<!t<•ll ahty of 1r>lorma11on provided or 1h1 U A S \nform 1s protected under Section ~312 ot the Socia;-· - - •• \nSec1.>rily Ac! Officers wno are convicted ot an \n•• ( \n. _J \nSickness Allowance \nMedical Certificate \noftence aga•nst Sec11or. 1312 are liable for heavy \n, lines or imprisonment. L._ _ _ _ . \n2 Diagnosis \n:1 1r:11 c · agnf\\~ 1 s •S not 1<nc0wri plPA<;<i sp11c1ly the na1ure ol the prf!i;entino problem \n---- - -©~le~- \\~-~ · -.-~ ~ - -- - ~ -- - --------·--·----. \n(}) ('~~Yl\\l~5 \\~ ~~- & ~ ~~)(J \n3 Prognosis \nt : \n\\ \nIs the patient likely to be able to return 10 work (lull or part·tJme) in the next: \n---3 .-onths ~-• 6 mor.thS ~ 12 morlhs o: tonger? J \nFitness for work \n1a} Ca:-i the patient do l'•S or her usual type of work? \nlb) Can the pattent do any other type of work? \n~ CJ Are there likely to be Jong term Jimita1tons on the patient's ability to work \neg. abili1y to hit heavy weights. to sit lor long per;ods. to concentrate? \n- ·· ···- -\nIf VES. please list 1 \nNarr\"\" :P1ease pr1rt1 \nI l S•9na1:.:re \nL \nOR. GRAEME W\\\\.LIAMS \n-· . -- ····-· -r. . ·---1 \nOuaJs (?& .S?flfJf ~,? • \nPostcode l I i \nr . \n/I/ \nl . \nCTJH.221.06052.0040_R\nIn re: DANIEL \nFILE NOTE REGARDING LETIERS OF COMPLAINT \nNone of the files relating to Fr David Daniel or the Parish of Healesville \ncontain letters of complaint regarding Fr Daniel's conduct, except for \none letter concerning his management of the parish fete. \nHowever, there are references to letters of complaint in both the \nfollowing report, and the letter from Cariss & Company, lawyers. \nReverend John Salvano \nCase Instructor \nCTJH.221.06052.0041_R\n( \n\\. \nCATHOLIC PARISH OF 11EALESWJL YARRA tlLEN cl llARYS\\l'ILLE \nSt Brigid's Healesville \nSt Aloysius Yarra Glen \nOur Lady of the Snows Marysville \nStreet address \nPostal address \nE-Mail \nOffice Ph: 03-5962-4026 \n29-Mar-05 \nBishop Hilton Deakin \n'Mortlach' \n16 Parkside Street \nBLACKBURN 3130 \n13 High Street, Healesville, Victoria 3777 \nPO BOX 73 Healesville, Victoria 3777 \nbrigids@internode. on. net \nFax: 03-5962-2028 \nMeeting Pertaining To Sexual Abuse Issues \n+ \nThe meeting began at 8.00pm on March s th 2005 and concluded at 10.30pm. \nThere were eight at the meeting including myself. \nI began the evening by expressing the hope that it would be a meeting of healing \nand hope. People agreed saying that they too wished that the situation might be \nresolved and to date felt psychologically harmed by the institutional church. \nIt was a very amicable meeting and people spoke honestly and openly about \ntheir experience of what had happened. One of their main criticisms was against \nthe institutional Church which they felt did not 'listen' and was afraid to act in a \npastoral and healing manner. Some went so far as to say that they felt just as \n'abused' by the hierarchy who only wanted to shut people up and the problem to \ngo away. \nI began the meeting by unreservedly apologizing for what had happened to which \nMrs. replied that ·she had waited ten years to hear someone say \nsorryn. This almost brought everyone in the room together as people expressed \nsimilar sentiments. I said I offered neither excuses nor explanations but was \nthere to help and support them as their Parish Priest. \n- was the parish accountant while Fr. Daniel was here and said that \nhe sometimes suffers from what he calls 'post traumatic stress'. He went on to \nexplain that Fr. Daniel treated him 'abominably' accusing him of gross \nincompetence and of errors in preparation of the financia.lof parish to his \nown end. He did this in the public forum and caused Mr. • • · considerable \nembarrassment both professionally and personally. Mr. • • · till has flash-\nbacks and wonders why he did not sue Fr. Daniel in order to clear his name. He \nstill feels psychologically abused by what has happened and by the inappropriate \nresponse of the hierarchy especially by the local Bishop of the area. \nJM: Page 1 \nCTJH.221.06052.0042_R\nc. \n( \nwas sexually abused by Fr. Daniel. He was ten years \nold. he stated that her concerns and complaints fell on deaf ears and that the \nChurch responded with complete incompetence and just wanted the problem to \ndisappear. She now lives in constant fear for the future hoping that her son may \nnot harm himself or others as a consequence of the abuse he has received. \nShe also stated that when letters were sent to the Archbishop complaining of Fr. \nDaniel behavior and how he constantly yelled at the people during Mass and was \nalways putting them down, people's concerns were ignored. She said that \npeople felt totally powerless and that there was a total lack of response from the \nhierarchy. When he was finally removed people were told lies by the hierarchy \nsaying that \"Fr. Daniel was leaving because he was sick and had high blood \npressure.\" \nThe consensus from the group was that the whole parish is still a victim and that \nthe Archdiocese especially the bishops did very little even when the police were \ninvolved . They just want the problem to go away. \nMr. Peter Scheggia a forty five year old parishioner was a friend of Fr. Daniel and \nhe expressed his feelings of betrayal. He wondered what people thought of him \nas he was a friend and spent a bit of time in the presbytery with Fr. Daniel. He \napologized to all present saying that ·initially he did not believe the accusations \nand that this now contributed to his feelings of betrayal.\" At this the tension in the \nroom eased and people expressed their feeling of betrayal also asking how they \ncould have been so blind of the real situation? People again asked how a Priest \ncould constantly berate people from the altar and the diocese did nothing about \nit. People expressed that they felt that they were of no consequence and had \nlittle value in the eyes of the Archbishop and Bishops alike. \nREDACTED expressed her concern about her son being molested by Fr. Daniel \nand how this had affected the family. She and her family still feel angry that \ninitially the parish would not believe her as to what was taking place. \nThe focus of the evening then turned to Bishop Deakin and people asked why he \nsided with Fr. Daniel? Why did Bishop Deakin act as a character witness for Fr. \nDaniel and not support a ten year old boy who was sexually abused?\" Mr. g \niliBlsaid he believed there was a cover up and that the Archdiocese gave \n~~rong advice .... · • their son, is not to blame but no one stood up for \nhim. iii stated that • • · • is a very angry young man who was sexually \nabused by Fr. Daniel and emotionally raped by the institutional Church.\" Again \nthe question was asked why did Bishop Deakin side with Fr. Daniel but gave no \nsupport to the abused victims? Most importantly the group estimated that over \n20 boys may have been abused by Fr. Daniel. \nJM: Page 2 \nCTJH.221.06052.0043_R\n( \nIn conclusion the group felt that this community is sitting on a time bomb because \nmany of the issues have never been addressed. What if those some of the \nyoung men who had been abused get into trouble with the law as a consequence \nof unresolved anger towards the Church? What if those who were abused begin \nto abuse others, physically or sexually, as a consequence of the Church not \ndealing adequately with the problem? The overall consensus was that the issue \nof sexual abuse has not gone away; the church has merely buried it. \nFinally the issue of Bishops, and their response to sexual abuse. was raised once \nmore. The group felt that Bishops and especially Bishop Deakin has a lot to \nanswer for in this regard. •He is supposed to be our bishop defending us but \ninstead he acts as a character witness for Fr. Daniel.• They want to know why? \nIn response to this sticking point the group has decided to draft a letter to Bishop \nDeakin asking for a meeting to discuss his actions in this matter. I believe that if \nit is handled sensitively them true healing can occur. I found that the people \npresent were not negative but were just seeking answers that they could \nunderstand. \nThe meeting finished at 10.30pm and people felt m .. st ositive and supported by \nwhat had occurred. Consequently liiil and • • · • have agreed to \ncounselling which I will organize in the near future. ey ave also asked that \ntheir daughter be allowed to take music lessons which they can not afford as Mr. \nIM•M'''has lost vision in one eye as a consequence of stress experienced by \nwhat has happened and is unable to work. \nSincerely yours \nFr John Madden P .P. \ncc: Archbishop Hart \nJM: Page 3 \nCTJH.221.06052.0044_R\nI>ANt£L fJ , \nl \nRev. Dr. Peter W. Cantwell \nM.A., Pb.D., M.A.P .S., M.A.S.B., M.V.A.F.T. \nPsycliCJloclst \nMost Rev. Frank Little. \nSt. Patrick's Cathedral, \nAlbert St, \nE. Melbourne Vic 3002 \nDear Frank, \n-REDACTED \nGreetings for the Easter Season. I hope the blessings of new life and resurrection are \nyours in abundance. \nI write in reference to Father David Daniel. We have had two sessions, mainly in \nreference to the public implications of the incidents which have occurred, and the effect on \nwhat ministry he can do. I have discussed the contents of this letter with him and I have \nsent him a copy. \nREDACTED The first incident involves more immediately The complaint \nis that when as twelve (some eight to ten years ago) he was drunk and \nfondled her reasts. spoke to Father Erni Smith and he wrote to Gerry \nCudmore who brought e matter to your attention. David Daniel denies that this incident \noccurred. He has not spoken with 'MU,1'' for over five years, and has no desire to \nmediate with them as to their version of w at occurred. So this issue remains unresolved. \nHe is convinced that')/tf'H•lwon't take any legal action, if for no other reason than the \npublic shame that wou d accrue to them. He feels they have ' had their pound of flesh'. \nThe other two incidents occurred at the parish of Healesville, one four years ago and the \nother last Christmas. Each occasion involved a different adult male (around early \ntwenties), where there was drinking and touching. When I questioned David as to what \nhappened he said cannot really remember. The most recent incident came to the attention \nof a catholic who is active in CARE. David feels that ~ will \ncertainly take public action if he bears that David has returned to active ~vid's \ncomment was that 'the Archbishop, Hilton Deacon, the catholic church of Melbourne, and \nI myself will receive very bad press.' In my view the possible public implications of these \nissues are serious. As ~will be around for the foreseeable future, any return to \npublic ministry by Da~dowed by the likelihood of public action. \nAnother unrelated issue is David's health. The doctor has declared David unfit for active \nministry for now and has recently extended the time frame to June. The doctor knows \nCTJH.221.06052.0045_R\n( \n~;;_ \nnothing of the other issues. This medical reason has also given David a communicable \nreason for not being active in ministry. \nMy conclusions from this data are as follows: \n1. David feels that, though 'Q#iMtt'@'' issue is potentially dangerous,liiliiiilare most \nunlikely to follow through with any action. They would be as embarr~y public \noutcry as he would be. \n2. The incidents I are of a different calibre. There are factual legal complaints \nwhich could well be taken up if David returns to ministry. It would seem that liJm \nll':f@'s goal is to keep David out of active ministry. David Summed up his situation in \nHilton Deacon's words: 'It looks like you are finished in ministry.' \n3. For the above reasons David feels that to undertake active ministry in the near future \nwould be 'absolutely crazy', for medical but especially for legal reasons. He therefore \nwishes to retire from active ministry. If the right circumstances prevail in the future he \nwould see himself doing parish supplies, but even this work would pose a threat at this \ntime. \nHaving helped David come to some clarity about his ministry, I asked him if he wished to \ncontinue to talk about some of the personal aspects of the problems. He replied that at \nthis moment he is in a state of shock, he is learning to cope with a change of lifestyle \nwhich will involve little if any ministry, and that he does not wish to continue therapy now. \nHe said he will contact me when he does. I told him I would make myself available as \nsoon as I could after his contact, and strongly emphasised the need for a profound desire \nto change if therapy is to be effective. \nI hope these reflections are helpful for your pastoral planning, and I also hope that the \nplanned holiday in September is still on track! \nSincerely Yours in Christ, \nI~ lAI c~~i(Q \nPeter W. Cantwell, 0.F.M., Ph.D. \nCTJH.221.06052.0046_R\nCariss <.'k) Company \nLAWYERS &NOTARIES \nPaul J. Cariss Principal \nOur Ref : P JC:DE \nYour Ref : \n21 September, 1999 \nPRIVATE & CONFIDENTIAL \nVicar General \nCatholic Archdiocese of Melbourne \n228 Victoria Parade \nMELBOURNE 3000 \nDear Sir, \nJJ \nWe act for Mr. David Daniel, a former Parish Priest ofHealsville. \n290 High Street \nKEW VIC 3101 \nP.O. Box 2345 \nKID¥ 3101 \nTelephone (03) 9853 3999 \nFax (03) 9853 3948 \nemail: paul@pageup.com.au \nOur client is sh rtl t face charges in the County Court arising out of allegations by liJ1'1jfi1 \nIn preparing Mr. Daniel's case for trial, we have discovered that a letter \ny ather Ernie Smith in early 1994 on behalf of our client's sister Mrs. r:=J \nrelating to Mu. IBTG is daughter (one of the Complainants). \nWe request that you forward to us a copy of the letter referred to above to avoid the need for us to \nSubpoena the letter for production at trial. \nIf you have any queries in this matter, please do not hesitate to contact Mr. Paul Cariss of ou~ \noffice. \nYours faithfully \nCARI SS & COMP ANY \nPer: \nCTJH.221.06052.0047_R\n( \n30 September 1999 \nMr Paul Cariss \nCariss & Company \nPO Box 2345 \nKEW VIC 3101 \nDear Sir, \nRe: David Daniel \nThank you for your letter of 21 September concerning a letter in the above \nmatter. I am uncertain whether such a letter is in existence as the file· concerning \nDavid Daniel is with the Church's Independent Commissioner, Mr Peter \nO'Callaghan QC~ who can be contacted at Owen Dixon Chambers. \nWith every best wish, \nYours sincerely in Christ, \n~ \nMost Reverend Denis J Han DD \nTitular Bishop of Vagada \nVICAR GENERAL \nCTJH.221.06052.0048_R\n9 \n3- 6- 04 ; 4: 03PM.; \nJS MINISTRY TO PRIESTS \n;9650 5066 \nARCHDIOCESE OF' MELBOURNE \nTl>at lbeY ~J t.. on. in ChMt -\nPrt .. ~ Prophet, litlg, \n03,06.2004 \nMons. L. Tomlinson VG \nCatholic Archdiocese ofMelboume \nBY FAX 9926 5698 \nDear Les, \n199 Rathdowne Street \nCARLTON. VIC. 3053 \nTelephone: 9650 5055 \nFacsimile: 9650 5065 \nI spoke with D. Daniel this morning. David infonned me that he has a serious cancerous \ngrowth on his leg which is being attended to and will undergo further investigation. He \nex\"Plained that the leg is very painful and that he is struggling to walk due to the level of \npain and irritation from 1he weeping wound. He has to attend regular meetings in Carlton \nto meet conditions of parole, and also appointments with doctors and in the near future an \noncologist. David has requested the assistance of Cab Charge, as he suggests he in \nnecessitous circumstances and cannot afford the costs of a cab, nor the cost running a car. \nDavid has also spoken with Bishop Deakin. Hilton and I have spoken today. Hilton \nwould support assistanc.e toward travel costs on the pastoral care of David. \nNow. I know David is pretty savvy and I also know that he is speaking with Des G. who \nhas informed him that he ~ cab-charge. There is always a level of sifting to be done, \nand of course my \"manipulative radar\" is always on the look out on one hand, and the \necho of the gospels on the other. \nI would suggest that David be reimbursed for taxi fares which relate to his medical \nattention, and that we would monitor further assistance dependin& on the outcomes of the \noncologists report This would be easier than handing over the cab-charge. What do you \nthink? \nI said that I would take his case to those responsible for such decisions and that I would \nget back to him. \nI 11 1 \nCTJH.221.06052.0049_R\n( \n' \nDear Vicar General, \nJi) \nI \n'i1?3 tr:i ff.:\\~? r:;:;,.7·':';r.tD L!::! ~i:.!.::::·8 ~ & \nI \n. . \nUnit 9196 Dover Street \nFlemington 3013 \n23 January 2005 \nIn view of recent events regarding my health I thought it may be \ntimely t.o let you know just how ill I am at the present The reason I am doing this is let \nyou know of my wishes when I die, and I don't when that will be of course \nI have Pagets Cancer and have had Chemo. Treatment and still have \nmore tests to determine the state of it. \nIn addition to the above I also suffer from Arterial Fibulation, a \ncondition of the heart where the beat goes out of rhythm, and I have recently had shock \ntreatment t.o put it back into sinus rhythm, not a pleasant procedure especially being told \nthat a stroke could happen or a heart attack or even death. I spent last Wed. night in \nhospital with another attack but it reverted by itself and further shock was not necessary \nNow when I die I would like a Requiem Mass. I don't want any \nnotices of my death or burial in any newspapers. I want to be cremated and my ashes \nplaced in my parents grave at Springvale Mathews Lawn Cemetery AB Al 8.I have \nchecked with Springvale and my ashes can be interred there \nMy Sister \nand is aware of my wishes and \nenduring power of attorney \ns letter. Her address is liid \nI have nothing of value to leave as I spent all my money on my trail \nall those years ago. I must say how grateful l am for the assistance given by the Cathedral \nauthorities in paying my rent and private health coverage. \nFinally I do have one last concern, and that is if I do need to go into \ncare either for sicko~ or if I should grow old or older where will l go? \nThank you for reading this and I look forward to your reply. \nYours Sincerely. \nCTJH.221.06052.0050_R\n25th January, 2005 \nDavid Daniel \nUnit 9 \n96 Dover Street \nFLEMINGTON VIC 3013 \n( Dear David, \nThank you for your letter of the 23rd January, 2005, concerning your \nwishes in the event of your death. I have noted them and will seek to fulfill \nthem in such an event. \nI am very sorry to see by your letter how precarious your health is and \nam happy to assist you at this time in whatever manner I am able. In the \nevent of you needing care in your illness or advancing age, we will certainly \nexplore what avenues are available in and how we might assist, in your \nadmittance to such care. With our elderly priests who are now needing a \nhigher level of care, we experience some difficulty in placing them \nappropriately, as admittance to such places at Nazareth House and the Little \nSisters of the Poor is now controlled by committees. Usually this means \ntaking a place in the queue \nYou might p~r sister my name and 'phone number (my \nmobile number is: - and my assurance that she can contact at \nanytime she has concerns. \nBe assured of my prayers and best wishes. \nYours sincerely in Christ, \nReverend Monsignor Les Tomlinson \nVICAR GENERAL \nCTJH.221.06052.0051_R\nit ·~ \n'it'°' TRANSCRIPT OF ~ROCEEDINGS \nCOUNTY COURT \nCRIMINAL JURISDICTION \nMELBOURNE \nFRIDAY 14 JULY 20.00 \nBEFORE HIS HbNOUR JUDGE KIMM \n; \nTHE Q.~EEN v . DAVID DANl:EL \n.. -·'\" \nS ·E N T E N C E \nVICTORIAN GOVERNMENT REPORTING SERVICE \n167 Queen Street, Melbourne - Telephone 9603 2403 \n44868 \nCTJH.221.06052.0052_R\nHIS HONOUR: J9 David Daniel, you have been found guilty of nine \ncounts of indecent assault, two counts of gross \nindecency, two counts of indece~t act with a · child under \n16, two counts of indecent act with a 16 year old child, \n' one count of sexual penetration with a 16 year old child \nunder care, supervision or authority. You have also \npleaded guilty to one count of indecent act with a child \nunder 16 and one count of indecent assault. A conviction \non each of those crimes is to be recorded against you. \nIt is, I think, appropriate that I should describe, \nalbeit briefly, each of you·r offences. REDACTED \nYou fondled his chest with one \nhand and you placed your other hanq inside his pyjama \npants and fondled, played with, his penis. You did that \nfor about 10 minutes . After you had finished you told \nI \nhim not to tell anybody or something would happen to him . \n. what I have just described is that crime of indecent \nassault which is the subject of Count 1 on the \npresentment . The following morning you entered the \n-\"\"\"'' \nbathroom as he was showering . You commenced washing his \nback with one hand and you played with his penis with \nyour other hand. You did that for several minutes. That \noffence is the subject of \nyou again played with his penis . That offence \nis the subject of Count 3. Again, after those incidents \nREDACTED REDACTED you told not· to tell anybody \nor something would happen, presumably to him . \n. CEM:JMCD 14/07/00 T02180A \n. Daniel \nl SENTENCE \nCTJH.221.06052.0053_R\nCount 4 also concerr!Oconduct by you against that \nREDACTED \nOn this occasion he was REDACTED \nREDACTED watching \ntelevision. He was about 10 or 11 years of age . You \n'ntered the room, sat in a chair, took off your pants, \nand began, in the presence and view of that child, \nplaying with your own penis. You were, so it wou l d seem, \nmasturbating. After a time you walked towards him s~ill \nplaying with or masturbating your penis, and you left the \nroom. \nCounts 5 and 6 on the presentment concern o£fences \nREDACTED conunitted by you against \naged about six years . REDACTED \nREDACTED \nhe then being \nand he Wqs seated o~ a foot stool in front of you . You \nplaced his hand on your erect penis and you told him to \nplay with your penis ~ You lifted his hand up and down on \nyour penis. That victim said in evidence that that \nactivity seemed to go on for \"A fairl y long time\", to us-e \nhis w9rds. After it concluded, you were touching hi s \n.. -H\"· \nbody and placed your hand, or perhaps hands, inside his \npyjama pan~s anct _played with his penis. Your victim said \n- -. ___ _ _ ___ _ t ...... ha-t tha t was no.t-f.o~ .. :i;:'--¥-y_.....1...,0.,...n\"\"g- ------\nliWlii1.iWI Count 7 concerns an ........ your \naged about 10 years REDACTED \nREDACTED you asked her to sit on your lap. You \n.CEM:JMCD 14 / 07/00 T02180A \nDaniel \n2 SENTENCE \nCTJH.221.06052.0054_R\n\\ \n' \n \n41 \nrubbed her upper body under her clothing with your hand \nand you then proceeded to put a hand down the inside of \nher shorts. Your fingertips· only went underneath the \nelastic waist of her shorts as she then got off your lap \nand left the room. \nCounts 8 to 16 on the presentment each relate to an \nBTI \noffence committed by you against that is \n. BTI \nnine separate offences against which were \ncommitted by you on various occasions between November \n1989 and february 1994. At that time you held the \nposition of Catholic priest at St Brigid' s Church in \nHealesville. In about 1990, when he was aged about 13 \nyears, \n'\"=[BT~l------.1 \nstayed for ab.out a week, during school \nholidays, with you at the presbytery where you, as the \nparish priest, resided. On one evening during that week, \nafter you had been playing cards at the kitchen table and \nafter you had consumed a quantity of beer, estimated by \nyour victim to be in excess of ten cans, you sug9ested to \nREDACTED ' that you each the other a massage. In the \n.course of your doing so, you, after you had been \nmassaging his buttocks over his j eans, asked to see his \nunderpants. [BTI ] undid the top of his jeans, you \npulled his jeans down halfway to his knees and you \nfondled his'penis through, that is over, his underpants. \nWhat I have just described is that offence which i~ the \nsubject of Count 8. _fs_r ' _____ ~l very shortl y after \nthat, said he was tired and he went to his downstairs \nbedroom. You followed him. You massaged his back as he \nlay on his bed for some time, you then had him roll over \nand you massaged his front. You undid his pants and you \nthen massaged his genital area which included the \n.CEM:JMCD 14/07/00 T02180A 3 SENTENCE \n· Daniel \nCTJH.221.06052.0055_R\n\\ \nCT JH.221.06052.0056 \n42 \ntouching of his penis through his underpants. That \nconduct is the subject of Count 9. The next day you told \nhim, amongst other thi~gs, not to tell anybody what had \ntaken • • • . - • • trouble, including \nREDACTED • . . • • • \nI' ''-Vr\" ...... I \\,...\\..I \nREDACTED \n• • • . .. stayed with \nyou during school holidays. Again on one evening the \nsame ty.pe of conduct occurred in the kitchen after you \n• \nhad drunk a quantity of beer . Again \n'BTI I \nyou followed -\nl J to his bedroom and again you massaged his body \nL \nand \nthen began rubbing his penis through his underpants. \nThat conduct is the subject of Counts 10 and 11. \nThe following year, being now 1992, ~-~-,---------]' \nagain stayed with you at the presbytery. Again one \nevening you drank a number of cans of beer, 10 or so, \nwhile i n the kitchen and much the same conduct took \nI \nplace-. Again you massaged or rubbed h.is penis over or \nthrough his underpants. Again you followed him to his \nbedroom where he went after saying that he was tired. \nYou massaged his bo~ and you fondled or rubbed his \npenis although ou~side his underpants . You asked IBil \n~ wh~ was nOw about 15 years, if you could, . ~nd I \nuse the word of your victim, \"suck\" him off. He refused, \nbut you continued to fondle or touch his penis. That \nconduct I have just described is the subject of Counts 12 \nand 13 . \n;s11 J The following year, 1993, LL----- again came to \nstay with you at the presbytery at Healesville. Again on \none evening, after you had consumed a quantity of beer, \n.CEM:JMCO ·l4/01/00 T021BOA \nDaniel \n4 SENTENCE \nCTJH.221.06052.0056_R\n.. \n\\ \nI. \nyou massaged his body and y~J.were touching his penis \nthrough his underpants . You also pulled his underpants \ndown to look at his penis. Again you foll.owed -\nIBTI ~hen he went to his bedroom and you massaged his \nbody there, including his genit.als. '(ou then pulled r::.s \nunderpants down and you performed fellatio upon him fc: \nabout five minutes. When he did not ejaculate, as he ~ad \nalready ejaculated when upstairs in the kitchen, you \nbecame annoyed and you left the room, although I shoulj \nadd not before asking IBTI !several times if he \n~----~ \nwould like to fellate you. You did not, of course, us: \nthe word \"fellate\". That c-onduct by you which I have \njust described constitutes those offencErs which are ti::e \nsubject of Counts 14, 15 and 16 respectively. \nYou pleaded guilty to Count 17 as you did to tha~ \ncount of indecent assault on the other presentment anc \nthose pleas must be taken into account, at least to sc~e \nextent, in your favour. So far as Count 17 is concerr.ed \nyour victi~ was, at the rel~vant time in November 199~, a \n14 year old boy who was a member of the church \ncongregation. You put your hand down the inside of tr.e \ntrack suit pants he was wearing and you rubbed his \n, ~H\"· \ngenitals. That conduct by you took place in the church \npremises. !hat offence of indecent assault on the other \npresentment was also committed by yo.u against a membe:::: of \nyour parish, a young man aged about 24 or 25 years. ?~at \noffence was corcunitted by you in December 1994. While \nthat ~iB-VA~~---'l was visiting you at the presbytery at \nHealesville you hugged him in apparent greeting and ye~, \noutside his clothing, rubbed his penis and groin area \nwith one hand while grabbing his buttocks with your oi::.,er \n.CEM:JMCO 14/07/00 T02180A \nDaniel \n5 SENT::~CE \nCTJH.221.06052.0057_R\n·. \n \nhand. Again, you had~!parently been drinking. Some \ndays later you telephoned him and apologised. You said \nthat .you needed .help. \nApart from that possible indication of remorse I do \nriot think tha·t any question of remorse arises for \nconsideration. You are not, of course, to be punished \nfor defending those charges which you did contest, but \nthe nature of your defence does, in my view, show a lack \nof remorse as does the substance of that recorded \n~BTI J telephone conversation between you and[ who is \nthe victim named in Counts 8 to 16. In all the \ncircums·tances I am of opinion that you have, save for the \npossible of remorse I have mentioned, exhibited a \ncomplete lack of remorse. \nYou were ordained a Catholic priest i n 1975 and uttimately, in \nabout 1990, you became the parish priest at St Brigid's \nin Healesville. Each of your crimes was committed by you \nwhen you had the status and office of a Catholic priest \nan<l the respect and ~uthori~y which attaches to, and \nflows from, that office. I·have no doubt that your \nstatus and authority as a Catholic priest assisted you in \nthe c9mrnission of your crimes. Indeed, as I have already \nsaid, many of your crimes took place in the presbytery at \nHeale5ville. further, in respect of Counts 1 to 16 on \nthe presentment on which you stood trial, REDACTED \nI \nREDACTED \nI have no doubt that \nyou , REDACTED Catholic priest, had very \nconsiderable authority over each of those victims. It is \nalso to be noted that you committed many of these crimes \nREDACTED \n.CEM:JMCD 14/07/00 T02180A \nDaniel \n6 SENTENCE \nCTJH.221.06052.0058_R\nI • \nI \n}. \nL \nJ \nREDACTED \nREDACTED I should say that I am unable \nin all the circumstances to take the view that each of \nyour crimes may be properly described as \"opportunistic\". \nNor do I take the view that the circumstance that most, \nperhaps each, of your crimes took place after you had \nconsumed a quantity of alcohol is a mitigatory factor. \nYou were well aware of your conduct which might occur \nafter drinking, yet you continued to place yourself in \nsituations where you were alone with a child and, \nnotwithstanding, you consumed aLcohol. \nEach of your victims named in Counts 1 to 17 in the \npresentment, on Coun£3 1 to 16 of which you stood trial, \nhas filed a victim impact statement. You emotionally \ndamaged each of those victims, although I think it is \nclear, in varying degrees, and each of their lives has \n.--been affected, again to a varying extent, by your crime \nor crimes a-gainst ··that particular victim. I do not think \nit necessary to refer specifically to any part of any of \nthose statements. It may be, as your counsel submitted, \nthat some of those matters about which your victims have \ncomplained as attributable to your con.duct may have \nhappened i n any event, but I have no doubt, as I have \nalready indicated, that your crime or crimes against each \nvictim who has filed a statement d i d emotionally damage \n.CEM:JMCO 14/07/00 T02180A \nDan i el \n7 SENTENCE \nCTJH.221.06052.0059_R\n• \n\\ \n\\ \n\\ \n\\ \n\\ \nCT JH.221.06052.0060 \nthat person and has had a detrimental effect, no doubt, \nas I have already said, in varying degrees, upon the lif€ \nof that person. \nYou are 57 years of age. As is usually the \nsituation in these matters have no criminal hi story \nme \nbefore you decided to join the \npriesthood and it is not ·necessary to recite those \ndetails. As I ha,,e already mentioned, you became \nordained as a Catholic priest in 1975. \nYou resigned as a priest in, according to your \ncounsel, 1994, although I note that one of your character \nreferences puts the date as January 1995. Your counsel \nsaid that you resigned because of medical problems, and I \nnote the contents of Exhibits 1 and 2 being medical \nreports from a Dr Symons and a Dr Willi-ams respectively. \nI \nYour problem then was, so· it wa~ reported, uncontrollable \nhigh blood pressure. Exhibit 3 is a report dated April \nof this year by a Or Lipp in which it said that you nave \nhad r ecurrent atr ~~ fibrillation for which you require \nmedication, and reference is also made in that report to \npoorly conttolled blood pressure. It does not ap~ear \n~ \nfrom those reports, however, that your state of health is \nsuch as to make it inappropriate to impose custodial \nsentences upon you. \nSeveral character references have been tendered \ninto evidence, one from a Bishop Deakin and two from \npersons who were, it appears, parishioners of the \nHealesville parish. 1 accept that, no doubt, you were \n.CSM:JMCD 14/07/00 T02180A \nDaniel \n8 SENTE:~CE: \nCTJH.221.06052.0060_R\n• \nI ! \nI \n: . \ni \nI \n \n4·7 \ndiligent in carrying out your past.oral duties. \nNevertheless, you conunitted these crimes on various \noccasions over a period conunencing in 1978 and continui~g \ninto December 1994. That is, on occasions virtually \nthroughout the whole time that you held off ice as a \npriest. \nYou have been found guilty of serious offences, \nindeed, most of those offences may be properly described \nas very serious offences. I am of opinion that in the \ndetermination of the sentences to be imposed on you \ngeneral deterrence must be fully taken in·to account. ! \nam also of the view that, notwithstanding submissions o: \nyour counsel, consideration must also be given to the \nfactor of specific deterrence. I do not regard the \nlikelihood of your re-offending, to use the word of you r \ncounsel, as \"minimal\". As I intend to sentence you to a \nterm of imprisonment in respect of each of your crimes \nyou will fall to be treated as a serious sexual offender \nin respect of some 9f those crimes. Counsel for the \nDirector of Public l?rosecutions informed me that Counts \n1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13 and 17 is each a \nseKual offence within the meaning of Part 2A of the \n,,, _ ... .,. \nSentencing Act, and that is not disputed by your counsel. \nAccordinglyv you will fall to be sentenced as a s erious \nsexual offender in respects of Counts 3, 6, 7, 8, 9, 10, \n11, 12, 13 and 17 . \nA section of the Sentencing Act provides that in \nsentencing a serious offender, as you are in respect of \nthose counts, for a relevant offence, the court in \ndetermining the length of the sentence of. imprisonment. \n.CEM:JMCD 14/07/00 T02180A \nDaniel \n9 SENTE1'CE \nCTJH.221.06052.0061_R\n\\ \n~. \n.. \n\"(a) must regard the protection of the community from the \noffender as the principal purpose for which the sentence \nis imposed\" ; and -\n\" (b) may in order to achieve that purpose, impose a \nsentence longer than that which is proportionate to the \ngravity of the offence considered in the light of its \nobjective circumstances .\" \nI am of opinion that it neither necessary nor \nappropriate, in order to achieve that purpose, to impose \non you a sentence for any of fence other than that which \nis proportionate to that offence. \nI should add that in the determination of ·the \nsentences to be imposed on you I have borne in mind the \ndiffering lapses of time since each offence was \ncommitted, but as I have already said, you committed \nthese offences at vafious times virtually throughout the \nwhole time you held office as a priest, although, of \ncourse, your last offence was in December 1994. The \nsituation is not one, therefore, where any of your \nof fences may be said to be stale. \n( \nThe order of the court is i~ respect of Count 1 on \n·the presentment you are . sentenced to a term of 18 months' \nimprisonment; in respect of Count 2, you are sentenced \nto a term of 18 mon~~s· imprisonment; in respect of \nCount 3, you are sentenced to a term of 18 months' \nimprisonment; in respect of Count 4 , you are sentenced \nto a term of 12 months' imprisonment; in respect 6f \nCount 5 , you are sentenced to a term of 12 months' \nimprisonment; in respect of Count 6, you are sentenced \nto a term of 18 months' imprisonment; in respect of \nCount 7, you are sentenced to a term of eight months' \nimprisonment; in respect of Count 8, you are sentenced \n.CEM:JMCD 14/07/00 T02180A \nDaniel \n10 SENTENCS \nCTJH.221.06052.0062_R\n\\ l . . • \nCT JH.221 .06052.0063 \nf 8 h .49 . /: to a term o l mont s' imprisonment; in respect OL \nCount 9, you are sentenced to a term of 18 months' \nimprisonment; in respect of Count .10, you are sentenced \nto a term of 18 months' imprisonment; in respect of \n. Count 11, you are sentenced to a term of 18 months' \nimprisonment; in respect of Count 12, you are sentenced \nto a term of three years' imprisonment; in respect of \nCount 13, you are sentenced to a term of three years' \nimprisonment; in respect of Count 14, you are sentenced \nto a term of 18 months' imprisonment; in respect of \nCount 15, you are sentenced to a term of 18 months ' \nimprisonment; in respect of Count 16, you are sentenced \nto a term of 18 months' imprisonment; in respect of \nCount 17, you are sentenced to a term of 15 months' \nimprisonment. In respect of the count on the presentment \nfiled on 20 June, you are sentenced to a term of 12 \nmonths' imprisonment . \nA further section of the Sentencing Act provides \nthat \"every te.i;m of 'imprisonment imposed by a court on a \nserious offende~ for a relevant offence must, unless \notherwise directed by the court, be served cumulatively \non any uncompleted sentence or sentences of imprisonment \n,-~ \nimposed on that offender whet·her before or at the same \ntime as tha..t termu. I am of opinion, however, that \nunless partial concurrency is ordered there would ~esult \na crushing sentence. It is ordered, therefore, that \nthree months of each of the sentences imposed in respect \nof Counts 1, 2, 3, 5, 6, B, 9, 10, 11, 13 and 17 and six \nmonths of the sentence imposed in respect of Count 16 be \nserved cumulatively upon the sentence imposed in respect \nof Count 12 and upon each other. The period of four \n.CEM:JMCD 14/07/00 T02180A \nDaniel \n11 SENTENCE \nCTJH.221.06052.0063_R\n50 \nyears and six months is fixed as the period to be served \nbefore you become eligible to be released on parole. \nThat is a ~otal effective sentence of six years• \nimprisonment with a non parole period of four years and \nsix months. The period of 93 days is declared to be the \nperiod to be reckoned as already served under the \nsentence and it is directed that that declaration and its \ndetails be noted in the records of the court. \nFinally, application has been made to the court \nthat you be ordered to undergo a forensic procedure for \nthe taking of an intimate sample. Your counsel has said \nthat you have no objection to the making of such an \norder. I am quite satisfied in view of the nature and \nextent of your offences that it is appropriate that such \norder be made. Accordingly, it is ordered that you \nundergo a forensic procedure for the taking of an \nintimate sample. I am required to iQform you t hat \nreasonable force may be used to enable such forensic \nprocedure to be c~rrled out. \nDoes that deal with everything? \nMS SMITH : Yes, Your Honour . May I just hand a copy of that \norder .up for your signature. \nHIS HONOUR : Yes, r sign t hat order for the undergoing of a \nforensic pr~cedure. \nThe prisoner may be removed . \n· .. \n. CEM:JMCD 14/07/00 T02180A \nDaniel \n12 \n,. \nSENTENCE \nCTJH.221.06052.0064_R\nAMENDED ~ . \n;;).L \nSUJl>REl\\1E COURT (CRIMINAL PROCEDJJRE) RULES 1998 \nCrimes Act 1958 \nForm 6-2L Rule 2.30 \n \nNOTIFICATION OF RESULT OF APPEAL OR APPLICATION \nTO THE APPELLANT \nTO THE DIRECTOR OF PUBLIC PROSECUTIONS \nTO THE EXECUTIVE OFFICER, ADULT PAROLE BOARD \nTO THE PUBLIC CORRECTIONAL ENTERPRISE COMMISSIONERS OFFICE/CENTRAL PRISON \nRECORDS, MELBOURNE ASSESSMENT PRISON \nTO THE GOVERNOR OF HER MAJESTY'S MELBOURNE ASSESSMENT PRISON \nTO THE REGISTRAR OF THE COUNTY COURT AT MELBOURNE \nIn the case of R. v. DAVID DANIEL \nTAKE NOTICE that on 221912002 The Honourable Justice Buchanan of the Court \nof Appeal granted Application for Leave to Appeal pursuant to Section 582 of the Crimes Act \n1958 and that on 13/3/2001 the Court of Appeal granted Application for Extension of Time \nwithin which to Lodge Notice of Application for Leave to Appeal against Conviction by \nDAVID DANIEL \nfor the offences of Presentment No. L02373285.1 - Indecent Assault - 9 Counts (Counts 1, 2, \n3, 6, 7, 8, 9, 10 and 11 ), Gross Indecency - 2 Counts (Counts 4 and 5), Indecent Act with a \nChild under 16 - 3 Counts (Counts 12, 13 and 17), Indecent Act with a 16 Year Old Child - 2 \nCounts (Counts 14 and 15), Sexual Penetration of a 16 Year Old Child under Care, \nSupervision or Authority - 1 Count (Count 16) and Presentment No. L02373285.2 - Indecent \nAssault - 1 Count (Count 1) \nat the Court of County Court Melbourne (Judge Kim m) \nand that the Court of Appeal determined the appeals as follows: \nApplication for Leave to Appeal against Conviction dismissed. \nThe appeal against sentence is allowed. \nThe sentence imposed on the Appellant in the Court below is quashed and in lieu thereof he \nis sentenced as follows: \nTo be imprisoned for 18 months on each of Counts 1, 2, 3, 6, 8, 9, 10 and 11 (Indecent \n.Assault), Counts 12 and 13 (Indecent Act with a Child under 16) and Counts 14 and 15 \n(Indecent Act with a 16 Year Old Child). \nTo be imprisoned for 12 months on Counts 4 and 5 (Gross Indecency), Count 17 (Indecent \nAct with a Child under 16) and Count 18 (Indecent Assault ·- Count 1 on Presentment No. \nL02373285.2). \nTo be imprisoned for 8 months on Count 7 (Indecent Assault). \nTo be imprisoned for 3 years on Count 16 (Sexual Penetration of a 16 Year Old Child under \nCare, Supervision or Authority). \nCTJH.221.06052.0065_R\n \n- 2 -\n~. \nThe Court directs that sentences be served concurrently with each other save for the \nfollowing. \nThe Court directs that 6 months of the sentence on Count 1 (Indecent Assault), 6 months of \nthe sentence on Count 4 (Gross Indecency), 3 months of the sentence on Count 7 (Indecent \nAssault), 6 months of the sentence on Count 8 (Indecent Assault) and 3 months of each of \nthe sentences on Count 17 (Indecent Act with a Child under 16) and Count 18 (Indecent \nAssault - Count 1 on Presentment No. L02373285.2) be served cumulatively upon each \nother and cumulatively upon the sentence on Count 16, making for a total effective sentence \nof 5 years and 3 months. \nThe Court fixes a non-parole period of 4 years. \nThe Court declares that the period of 842 days is the period of pre-sentence detention \nalready served by the Appellant as part of the above sentence and directs that this \ndeclaration and its contents be entered in the records of the Court. \nCourt of Appeal - 2/8/2002 \nDated this 6th day of September, 2002. \n(Signed) \nREGISTRAR, COURT OF APPEAL \nCTJH.221.06052.0066_R\nName of Prisoner \n.. VICTORIA \nA Return of Prisoners Convicted at the Sittings of the County Court held at Melbourne \nSentenced on the 14th day of July 2000 \nOffence of which Convicted Sentence \nDavid DANIEL Presentment L0237328S.1: Convicted and Sentenced: \nDate of Birth: \n19-9-1942 \n0 ') \n•t') \nIndecent Assault: \n9 counts - Counts 1-3, 6-11. \nGross Indecency: \n2 counts - Counts 4 and 5. \nIndecent Act with a Child under 16: \n3 counts - Counts 12, 13 and 17. \nIndecent Act with a 16-year-old Child: \n2 counts - Counts 14 and 15. \nSexual penetration with a 16-year-old \nChild under care, supervision or \nauthority: \n1 count - Count 16. \nPresentment L02373285.2: \nIndecent Assault: \n1 count - Count l . \nm\\. •U-r ~ ·-- -:;:;:.'· \n.'\":\\.'~ ... .......................... ~ ........................... . \n.Judge Kimm \nCount 1: Eighteen (18) months' imprisonment. \nCount 2: Eighteen (18) months' imprisorunent. \nCount 3: Eighteen (18) months' imprisonment. \nCount 4: Twelve (12) months' imprisonment. \nCount 5: TWelve (12) months' imprisonment. \nCount 6: Eighteen (18) months' imprisonment. \nCount 7: Eight (8) months' imprisonment. \nCount 8: Eighteen (18l months' imprisonment. \nCount 9: Eighteen (18 months' imprisonment. \nCount 10: Eighteen (18 months' imprisonment. \nCount 11: Eighteen ( 18) months' imprisonment. \nCount 12: Three (3) years' imprisonment. \nCount 13: Three (3) years' iinprisonroent. \nCount 14: Eighteen (18l months' imprisonment. \nCount 15: Eighteen (18 months' imprisonment. \nCount 16: Ei~teen (i8 months' imprisorunent. \nCount 17: Fifteen (15) months' impnsonment. \nPresentment.No.L02373285.2 .. · \nCount l :.\" Twelve'(12) months! imprisoruiient. \nDirect that Three (3) months of each of the sentences imposed in respect \nof Counts 1, 2, 3, 5;6, 8, 9, 10, 11, 13 and 17, and Six (6) months of the \nsentence imposed in respect ofCoµ,nt 16 be served cumulatively upon the \nsentence imposed in respect of Count 12 and upon each other. \nFix a period of Four ( 4) years Six (6) months' imprisonment during which \nhe shall not be eligible for parole. \nTotal Effective Sentence: Six (6) years' imprisonment with a non-parole \nperiod of Four (4) years Six (6) months' imprisonment. \nDeclare that the period to be reckoned as already served under the \nsentence is Ninety-Three (93) days. \nDavid DANIEL is sentenced as a Serious Sexual Offender on Counts 3, 6, \n7, 8;9, 10, 11, 12, 13 and 17. \nOrder pursuant to s.464ZF(2) of the Crimes Act 1958 that David DANIEL \nundergo a forensic procedure for the taking of an intimate sample in \naccordance with Subdivision 30A of Part 3 of the Crimes Act 1958 limited \nto a blood samole. \n.. . i' ) d:it r..-.. <..ft-~ \nI ............................................... . \nRegistrar \nCT JH.221 .06052.0067 \nApproval or Commutation \nof Governor \nCTJH.221.06052.0067_R\nVICTORIA \nA Return of Prisoners Convicted at the Sittings of the County Court held at Melbourne \nSentenced on the 14th day ofJuly 2000 \nName of Prisoner Offence of which Convicted \nDavid DANIEL Presentment L02373285.1: \nDate of Birth: \n19 -9-1942 \nIndecent Assault: \n9 counts - Counts 1-3, 6-11. \nGross Indecency: \n. . \n2 counts - Counts 4 and 5. \nIndecent Act with a Child under 16: \n3 counts - Counts 12, 13 and 17. \nIndecent Act with a 16-year-old Child: \n2 counts - Counts 14 and 15. \n·· ')t Sexual penetration with .a 16-year-old \nI ~ Child under care, supervision or \nauthority: \n1 count - Count 16. \nPresentment L02373285.2: \nIndecent Assault: \n1 count - Count 1. \n~c,) ~ ¢,:. ............ ~ ........... . \nJudge Kimm \n\\. ; \nSentence \nOrders made this day 11 August 2000 amending the cumulacy direction \nof the sentence of 14 July 2000. \nDirect that Three (3) months of each of the sentences imposed in respect \nof Counts 1, 2, 3, 5, 6, 8, 9, 10, 11, 13, 16 and 17 be served cumulatively \nupon the sentence imposed in respect of Count 12 and upon each other. \n'. \nRegistrar \nCT JH.221 .06052.0068 \nApproval or Commutation \nof Governor \nCTJH.221.06052.0068_R\nARCHDIOCESE OF MELBOURNE \nIn Causa: DANIEL In Re: SACRAE ORDINATIONIS \nINTERVIEW WITH REVEREND DAVID DANIEL ON THURSDAY, 19 \nAUGUST 2010AT11.00AM BEFORE REVEREND JOHN SALVANO, CASE \nINSTRUCTOR \nName: David Daniel \nAddress: REDACTED \nBirth: 19 September 1942 \nOrdination: 25 May 1975 \nTHE OATH WAS TAKEN. \nPlease tell me about your background prior to the seminary? \nI was one of eight children and was the third child born to my parents. They \nwere first cousins. I came from a happy home and attended St Patrick's \nPrimary School, Murrumbeena and De La Salle College, Malvern. \nAfter completing my schooling, I joined the Commonwealth Public Service as \na clerk in the Department of Air. When promotion was denied I then went to \nHBA (Health Insurance) as an executive. Then I went off to the seminary. \nI thought I had a calling . I had a girlfriend and I broke off the relationship - my \ndecision, not regretted by me. The girl's heart was broken after the break up. \nShe was my secretary in Horsham in HBA. \nIn 1969 I went to Werribee. I enjoyed three years at Werribee. I missed my \nfamily and friends. Then one year at Glen Waverley and three at Clayton. \nWere there any misgivings or doubts prior to ordination? \nNone at all. \nSummarise your appointments for me? \nI had a Christmas appointment at the Repatriation Hospital, Heidelberg which \nI enjoyed and would have liked to have stayed there. \nMy first appointment was with Des Cameron at Newport. It was good. Des \nwas easy to get on with and we had a good housekeeper. I was there for \nthree years. \n1 \nCTJH.221.06052.0069_R\n56 \nThen I went to Gardenvale with Ronald Pickering - quite horrible. I had a \nbreakdown. I observed a few things (with boys) - I didn't know what to do. I \nhit the bottle. I drank heavily and I couldn't sleep; couldn't operate; shaking at \nMass - I was really scared. \nI went to my GP (medical doctor) then to a specialist and was on drugs to \ncalm me down. I was put on medication. He pulled me out of work. Peter \nConnors, Vicar General, visited me and was angry with me. He walked in and \nI more or less went out the door. I was off work for three months and returned \nto my family home. \nI went back to ministry in a new appointment at St Finbar's, East Brighton, \nwith Father John Ashe - he was very welcoming and got me back going. \nFr Ashe died and Fr John Daly, another Irishman came. After a few months I \nwas moved to Healesville as the Administrator - as Fr John Mccarter, PP, \nwas very ill. I was there for eight months. \nThen I went to Holy Family, Mount Waverley with Fr Kevin Sweeney. It was \none of my best appointments. The people were young and vibrant. The \npeople liked both of us priests - I had about three years there. \nThen I went onto Our Lady of Victories, Camberwell and had one year with Fr \nBill O'Driscoll - he was good. It was a good year. Then Monsignor Walsh \nand Joan, the housekeeper, turned up - these two years were the worst of my \npriesthood. Walsh presided over everything - he dictated, and didn't consult. \nI told the regional bishop, Hilton Deakin, that I couldn't stand it anymore - he \npulled me out of this parish and he let me go home to my family. I was not \ngoing to leave the priesthood. \nI was appointed to Healesville as parish priest and I replaced Fr Gerry \nLoughnan. I retired from Healesville due to medical conditions - heart \ndisease - not sure of the dates. \nI returned to my family home with my mother in Olinda and she died a few \nyears later. \nWhen did the police~ \nI heard a rumour that -ent to the Police. I left Olinda and \nwent to Upwey where I spent two years. It was two years before the court \ncase - in which I received four years two months as a prison term which was \nreduced on appeal. \nThe diocese got a very secure place in Parkville for me. Then a place in \nNewport. Hilton Deakin told me to get a better place - so I found one in \nAberfeldie. \n2 \nCTJH.221.06052.0070_R\n• \n57 \nBishop Deakin has been very supportive throughout this time. \nI get irregular heart beats and I am under a cardiologist. \nI am now work~ ng as a volunteer at Victoria Aids Council driving people to \nhospitals, dentists, etc. \nI am happy at my present unit rented by the Archdiocese. \nIs there anyone who might be a witness in the case? \nA possible witness might be Bishop H. Deakin, auxiliary bishop emeritus. \nMost of my ordination year have left the priesthood. 24 entered the seminary \nand 12 were ordained. \nDo you have any contact with family? \nMy mother died 13 years ago and my family thought that I was left everything \n- in fact my sister had the title for her unit. \nI have not seen my siblings for 13 years. Not since my mother's funeral. My \nsister 'ilpm·ras stood by me but I don't want to ask her as she works and \nlives in on u . I have no other possible witnesses. \nI had therapy in gaol. I did some months of therapy after gaol. \nTwo psychologists at Ararat gaol were brutal - hard to admit one's guilt in \nfront of others. They were good and dragged out the truth. I was never on \nmedication for that. \nAt 68 years of age, I have no desire to be married. I realise I will never return \nto ministry as a Priest. \nAberfeldie, Victoria \n3 \n(Signed) David Daniel \nciLS~ \n(Before) Reverend John Salvano \nCase Instructor \nCTJH.221.06052.0071_R\n• \n58 \nASSESSMENT OF DAVID DANIEL \nDavid Daniel is not opposing laicisation, and is quite realistic that he can never \nreturn to ministry, given his criminal conviction . \nHe has been very worried that the Archdiocese would not provide any further \nassistance with housing. Before the interview I sought clarification from the \nArchdiocesan finance office on this. They act under instruction from the \nArchbishop that he can continue to live at Aberfeldie and the Archdiocese will \ncover the rent. David was very relieved when informed of this. \nHe can be a bit brusque, but there was some humour. He was very poor at \nremembering dates, and his thought processes are somewhat disconnected. \nReverend John Salvano \n19 August 2010 \n4 \nCTJH.221.06052.0072_R\n• \n~9 \nARCHDIOCESE O~ MELBOURNE \nIn causa: DANIEL In re: SACRAE ORDINATIONIS \nINTERVIEW WITH MOST REVEREND HILTON DEAKIN, AUXILIARY \nBISHOP EMERITUS, ON 1SEPTEMBER2010AT1.30PM BEFORE \nREVEREND JOHN SALVANO, CASE INSTRUCTOR \nName: Most Reverend Hilton Deakin \nAddress: REDACTED Brunswick, Victo1Tia \nTHE OATH WAS TAKEN \nWhat do you know of David Daniel's family? \nI knew and met his mother at Healesville and she was a typical \ntraditional Catholic. I met her a few times when she was in aged care. \nShe was very proud of her son: they were very fond of each other. \nI was p~storally interested in David. He was in my episcopal region . ,. \nI don't know anything of his seminary years, except from him. \nHow would you characterise his personality? \nDavid is psychologically very immature. He has never had advice from \nothers or formation to form mature relationships. He is often very rude \nwith people. He is very impulsive in judging others negatively. \nHe has always been psychologically immature. The seminary should \nhave assessed him more accurately for his inability to relate to others. \nTh~re is another side to him where he is very kind and s.oft, for \nexample, he gives a day a week to men who are very sick with \nHIV/AIDS and takes them out to picnics, to doctors and dentists. He is \nnow reaching out to others. He is very kind to these men. \nHe never reveals he is a priest or an abuser. \nAny other comments on his personality? \nHe fell out with others in gross ways. He has fallen out with his sister, \nBarbara (Religious Sister of the PBVM). He can't cope - he has \ndestructive reactions with his sister, these reactions are uncontrollable. \nHe becomes physically affected when psychologically affected. \nHe is very violent with three parishioners of Healesville: REDACTED \n(who was the accountant); a vicious anti-clerical woman (ex-Catholic); \nand a man. All were involved in revealing another priest from the parish \nas a paedophile. David goes ballistic when these names are mentioned \nto him. He becomes very tense- he has no control of his feelings. \nCTJH.221.06052.0073_R\n\\.J \nARCHDIOCESE OF J_ilBOURNE \nIn causa: DANIEL In re: SACRAE ORDINATIONIS \nDid he retire due to ill-health before he was stood down? \nI don't remember. I think the accusations came first. \n• At the court hearing, he told me that he did no wrong. While in gaol, he \nlearned how rotten he had been to other people. He now admits he did \n\" wrong. \nBrunswick, Victoria \n(jeki !~-in-==--\n(Before) Reverend John Salvano \n• \n2 \nCTJH.221.06052.0074_R\n• \n• \n• \nARCHDIOCESE OF MELBOURNE \nIn Causa: DAVID DANIEL \nBRIEF OF THE ADVOCATE FOR DAVID DANIEL \nDavid Daniel pleaded guilty in the County Court of Victoria to the charges of \nsexual abuse . of minors and was sentenced to imprisonment. · Since the \naccusations became public, his family has disowned him except for one of his \nsisters such is their disgust REDACTED \nAt David's interview with me, his Advocate, he conceded that he had done \nwrong against his priestly vows. He said he came to this awareness of guilt \nduring some \"brutally frank\" psychological therapy while in Prison. \nDavid has been reluctant to seek laicisation earlier as he requires continuing \nsupport from the Church for his living conditions. He lost all his savings in \ndefending himself at the civil trial . \nSince the Archdiocese as promised to maintain his minimum living conditions \nby providing for simple rental accommodation and health insurance, David, \naged 68 years and with some health problems is now happy to proceed with \nthis application. \nDavid had expressed remorse for his criminal activity and now is making \namends by doing regular volunteer work for those on the margins of our \nsociety . \nTribunal Offices, \nEast Melbourne. \n27 January 2011 . \nREV. KEVIN W. MclNTOSH \nAdvo.cate \nCTJH.221.06052.0075_R\n• \n• \n.. \n• \nArchdiocese of Melbourne \nIn causa: DANIEL In re: GRAVIORA DELICTA \nOBSERVATIONS OF THE AUDITOR \nThis case is characterized both by the particular tragedy of abuse by a \npriest and also his cooperation and sense of \nremorse. e as appointed an Advocate not so much for reasons of \nargumentation but because of a deep-seated anxiety as to his future. \nDiscussions both with this Auditor and with his Advocate have alleviated \nthis level of anxiety (pp.58, 61 ). Beyond that, he has no objections to \nthe investigation. \nThe facts are clear: David Daniel has been found guilty in a civil criminal \ncourt of having sexually molested both young parishioners lil1! \n';'j'j''j'A!He did originally plead guilty to all charges, but later withdrew \nsome o these pleas and contested some charges. He was found guilty \nof these. \nA psychological report given in 197 4 does observe a level of anxiety, ill­\ntemper and rigidity (pp.11-12). This is also noted in reports from his last \nparish (pp.28-30). \nThe County Court decision did not see his risk of reoffending as \n\"minimal\" (pg.47) and in the social and legal climate of Australia that \nmeans no possibility of readmission to minist . David Daniel is realistic \nabout this. The added factor of abuse and the \nconsequent rending of the extended family 1 \nThe preliminary investigation establishes that the case is one to be \nreferred to the Congregation for the Doctrine of the Faith. In referring \nthe case, the practical impossibility of holding a canonical trial in \nAustralia needs to be plainly stated. \n28 January 2011 \nCardinal Knox Centre \nEast Melbourne \nReverend John Salvano \nAuditor \nCTJH.221.06052.0076_R\nII \n.. \n• \n• \n., \nIn Causa: DANIEL In re: GRA VIORA DELICTA \nDECLARATION OF AUTHENTICITY \nI, the undersigned duly appointed Notary in the above-named case, attest to \nthe authenticity of original documents and true photocopies contained in this \ndossier. \nThe Acts are preserved in the archives of the Archdiocese of Melbourne. \nDate: ·---·-···rl.~.: .. .l...: .. ~Il... ...... -.......... . \nCardinal Knox Centre \nEast Melbourne \nVictoria 3002 \nNotary: ................... t/ .. S.~- ---······ ····-· · \nCTJH.221.06052.0077_R",
+    "text_excerpt": "1' . · :· \n,, .· \n\" \n• \n·\\~~ · :r; \n•'\\ \n-\nARCHDIOCESE \nOF MELBOURNE \nACTS OF THE \nPRELIMINARY \nINVESTIGATION \nFR DAVID \nDANIEL \nCTJH.221.06052.0011_R\n,. \n28 January 2011 \nIn Causa: Daniel \nIn Re: Ciraviora Dellcto \nVotum of the Archbishop of Melbourne \nMost Holy Father, \nJames Goold House \nPO Box 146 \nEast Melbourne Vic 8002 \nAustralia \nWhile presenting sentiments of the utmost fidelity to Your Holiness, may I the \nundersigned Archbishop of Melbourne strongly recommend that, because of \nthe graviora delicta which he has committed David DanieL a priest of this \nArchdiocese, be dismissed from the order of priesthood and dispensed from all \nof its responsibilities including that of celibacy. \n\" David Daniel was born on 19 September 1942 and ordained to the priesthood \non 25 May 1975. He served as Assistant Priest, Administrator and Parish Priest \nuntil removal from ministry in 1997, when the Archdiocese became aware of a \npolice Investigation. \n• \n•• \nDavid Daniel's offences against four victims, three of whom are -\n--brought a sentence of civil imprisonment of five yea~ \nmonths. \nIt is with deep regret and sadness that I indicate that extensive press coverage \nand the fact that many of his victims provides an \noccasion of grave and extensive scan I. t is nota le too t at e served as \nParish Priest in a parish where another priest also was convicted of sexual \noffences. This urges me to recommend that action by the Church should be \nprompt and definitive . \nIt is my judgement that the conduct of a penal judicial process in Melbourne is \nnot possible because of the legal and social situation In Victoria and the \nattendant publicity which I have already mentioned. \nFather Daniel also accepts that there is need for action to be ta~en because of \nthe seriousness of the matters. \nCTJH.221.06052.0012_R\nAdded to this must be the fact that he suffers from unstable hypertension and \nischaemic heart disease which requires the attention of a cardiologist To this \nmust be added angina pectoris and Paget's cancer. \nWith regret It must be said that the details of the offences given in the Court \njudgement and documentation are detailed and comprehensive. It is my \nconclusion that such behaviour is totally incompatible with a person remaining \nin the priesthood. \nThe facts are totally consistent and In the Interview with Father John Salvano, \nFather David Daniel admits his guilt, states clearly that he is not opposing \nlaiclsation and realises he cannot ever retum to ministry. \nFather Kevin Mcintosh In his brief as Advocate for the Petitioner states, \"David \nhas been reluctant to seeb laicisation earlier as he requires continuing support \nfor his living conditions\". \nDavid Daniel Is 68 years old and In poor health. It Is certainly the intention of \nthe Church to mabe provision for appropriate housing and care. \nIn conclusion, it is my judgement that the offences committed are so serious \nand repulsive and have been the occasion of wide public scandal, that there Is \nno other alternative than that David Daniel be dismissed from the priesthood. \nAccordingly., and with humble respect for you Holy Father, I recommend that \nthis dismissal tabe place and that David Daniel also be dispensed from all of \nthe obligations arising from priesthood including that of celibacy. \nWith profound respect for Your Holiness, \nYours sincerely in Christ, \n+~1 . U-\nARCHBISHOP OF MELBOURNE \nCTJH.221.06052.0013_R\nIn causa: DANIEL In re: GRA VIORA DELICTA \nINDEX OF THE ACTS OF THE PRELIMINARY INVESTIGATION \nVotum of the Archbishop of Melbourne ... \n1. Index 1 -1a \n2. Summary of the case 2-4 \n3. Decree establishing Preliminary Investigation 5 \n4. Statement regarding Personnel File 6 \n5. Note regarding Seminary File 7 \n6. Seminary reports 8-9 \n7. Psychological report 10-13 \n8. · Letter of resignation of Fr David Daniel 14-15 \n9. Letters regarding acceptance of resignation 16 - 18 \n10. Letter advising Fr Daniel of psychological help 19 \n• 11. Newspaper report of Fr Daniel's resignation 20 \n12. Medical reports of Fr Daniel 21-26 \n13. File note regarding letters of complaint 27 \n14. Letter reporting parish meeting on allegations \nof sexual abuse by Fr Daniel 28-30 \n15. Report of Rev Dr Peter Cantwell, Psychologist 31 -32 \n16. Letter from Cariss & Co, Lawyers to Vicar General 33 \n17. Response of Vicar General 34 \n18. Letter from Rev Greg Bennett regarding Fr Daniel 35 \n19. Letter from Fr Daniel to Vicar General 36 \n: 20. Response of Vicar General 37 \n21 . Sentence of Justice Kimm, 14 July 2000 on \nDavid Daniel, County Court of Victoria 38-50 \n22. Notification of result of appeal of sentence before \nJustice Buchanan, 2 August 2002 51 -52 \n23. County Court record of conviction 53 - 54 \nCTJH.221.06052.0014_R\n24. Interview with Fr David Daniel 55-58 \n25. Interview with Most Reverend Hilton Deakin 59-60 \nI \n26. Brief of Advocate for Fr David Daniel 61 \n27. Report of the Case Instructor 62 \n28 . Authentication of the Acts 63 \n... \n\\ \nCTJH.221.06052.0015_R\nDIOCESE MELBOURNE \nCDF PROT. N. (If available) \nNAME OF CLERIC DAVID DANIEL \nPERSONAL Date of Birth 19 Sept Age 68 \nDETAILS OF 1942 \nTHE Ordination 25May Years of ministry 19 \nCLERIC 1975 \nORIGINAL DIOCESE OF INCARDINATION Melbourne \nMINISTRY IN/TRANSFER TO OTHER DIOCESE NIA \nCONT ACT ADDRESS OF THE CLERIC 417 Tilba Street \nAberfeldie 3040 \nVictoria \nASSIGNMENTS \nYear Parish Location Appointment \n•• \n1975 Repatriation Hospital Heidelberg, Victoria Chaplain \n1976 - 1979 Sacred Heart Newport, Victoria Assistant Priest \nApril 1979 St James Gardenvale, Victoria Assistant Priest \nOctober l 979 - St Finbar East Brighton, Victoria Assistant Priest \nMarch 1982 \nMarch - August St Brigid Healesville, Victoria Administrator \n1982 \nAugust 1982 - St Andrew Werribee, Victoria Assistant Priest \nJuly 1983 \nJuly 1983 - Holy Family Mount Waverley, Assistant Priest \nJanuary 1987 Victoria \nJanuary 1987 - Our Lady of Victories Camberwell, Victoria Assistant Priest \nJanuary 1990 \nJanuary 1990 - St Brigid's Healesville Parish Priest \nJanuary 1995 \nCTJH.221.06052.0016_R\n·• \nACCUSATIONS AGAINST THE CLERIC \nYear \n1978 \n1980 \n1982 \n1990 \nVictim \nREDACTED \nREDACTED \nREDACTED \nREDACTED \nAge \n10 \n6 \n10 \n13 \nCIVIL PROCEEDrNGS AGAINST THE CLERIC \nYear Type/Case Conviction \n2000 9 counts of indecent All counts \nassault on a minor \n2000 2 counts of gross Both counts \nindecency \n2000 2 counts of indecent Both counts \nacts with a minor \n2000 1 count of sexual Yes \npenetration of a 16 year \nold under care \nMEASURES ADOPTED BY THE DIOCESE \nYear \nImputable Acts Denunciation \nIndecent acts with a 1988 \nminor \nIndecent acts with a 1997 \nminor \nIndecent acts with a 1994 \nminor \nIndecent acts with a 1997 \nminor \nSentence (include copies of civil \ndocuments \nSix years imprisonment in total with a \nnon- arole eriod of 4 ears 6 months \nlater reduced on appeal to 5 years 3 \nmonths with a non-parole period of 4 \nears. \n1988 No record of complaint or action taken could be found. \n1994 Complaint made by priest on behalf of complainant. No record of action taken. \n1997 Administrative leave imposed when Archdiocese became aware of a police investigation. \nSUSTENANCE PROVIDED BY THE DIOCESE TO THE CLERIC \nFr Daniel lives in a private apartment for which the rent is paid by the Archdiocese. He is in receipt of \na government pension. Thus he is also provided with full health cover. \nRESPONSE/RECOURSE MADE BY THE CLERIC \nYear \n1988 No record ofresponse. \n1994 No record ofresponse. \n2000 Initially pleads guilty. Changes plea and case goes to trial. \nCTJH.221.06052.0017_R\nBISHOP'S VOTUM \nGiven the scandal occasioned by extensive press coverage and the fact th.at many of his victims were \nREDACTED and that he served as parish priest in a parish where another priest also was \nconvicted of sexual offences, action should be prompt and definitive. In the event that a penal judicial \nprocess is initiated, the legal and social situation in Victoria makes it not feasible for the process to \ntake place here. Fr Daniel has also accepted the need for the action to be taken. \nCTJH.221.06052.0018_R\n·~~ \nARCHBISHOP OF MELBOURNE \nDECREE \nAs I have received information which appears indicative that serious \ncanonical offences have been committed by Reverend David Daniel; \nand as prior to the conclusion of Victorian Police and County Court \ninvestigations and decisions, it was not possible to undertake any \ncanonical investigation which might have - or be seen to have -\njeopardised legitimate civil law procedures; \nbut as those procedures have been completed, and on the basis of that \ninformation and other indications that have come to me, it appears that \nReverend David Daniel has been accused of delicts with a minor under \n18, with indecent acts; \ntherefore by virtue of Canon 1717 I hereby decree that the prior \ninvestigation of the penal process be opened, and that an investigation \nbe undertaken of these allegations and Reverend David Daniel's \nimputability in order to determine whether it is necessary to undertake \nfurther action. \nI appoint Reverend John Salvano to serve as auditor, and I direct him \nto conduct an appropriate investigation on my behalf into the facts and \ncircumstances of- this matter and the related question of Reverend \nDavid Daniel's imputability in accord with the law. \nGiven at James Goold House. East Melbourne on 27 July 2010. \n+~~;J> I \n...... ........................ [:~. \nMost Reverend Denis J. Hart \nArchbishop of Melbourne \n.... .... ...... /.. $~ ..... .. ... . . \nNotary \nCTJH.221.06052.0019_R\n.•.. ~­vv \nARCHDIOCESE OF MELBOURNE \nIn causa: DANIEL \nSTATEMENT REGARDING PERSONNEL FILE \nThe personnel file for Father David Daniel was searched for in the \nfollowing locations: \nArchbishop's Office; \nGeneral Clergy Files held by the Vicar General's Office; \nInactive Clergy Files in the Archdiocesan Archives; \nOffice of the Independent Commissioner. \nSome files were located, but there were clear gaps in the information \nstill held, especially relating to his seminary formation, and letters \nreceived and responded to by the Vicar General's Office in the early \n1990's. \nAt the time of the Criminal Prosecution his file was seized by the Police. \nNo copy was apparently kept by the Archdiocese, and it can only be \npresumed that parts of the file have not been returned. \n4 August 2010 \nTribunal Office \nEast Melbourne \n.J.L~ \nReverend John Salvano \nCTJH.221.06052.0020_R\nIn causa: DANIEL \nSEMINARY FILE \nThe only documents that could be found regarding David Daniel's \nseminary formation follow: \n( 1) An unsigned note regarding the candidate dated 20/10/1968, \ni.e. prior to his entry into the seminary in February 1969. \n(2) A seminary report, also unsigned, regarrding his progress, \ndated 4/12/1971. \n(3) A psychological report by Mr Ronald Conway, the seminary \npsychologist for many years, dated 28/6/197 4, prior to his \ndiaconate ordination. \nCTJH.221.06052.0021_R\n1;~!_~:::~:7~~~~~.- ... \n-;.;F--:. : · ·· . .__, . .. \ni.•. ·, \n\\ \n\\ \n. - l t1 \n. 4~ \nDavid John Deniel \n~~is oa..Tldidate seems ~o me suitable. \nH.e has had littJ.e schooling and <ices not seem particularly \nclever. ·iat his speech and manner suggest t..1at he would be \nable tc cope. S\"~:ffic:Lently wit.(! the stu.dies fer tl:e priesthcod .• \nThe endeavours he has made since leaving ~ohocl to im~rove his \ned.ucati~n • thoug!l they have had very lblited succsss, support \nthe view that he c0~d get thro<.~ gl1, if o\"£i\"1.y e:t a ~<.ni academic \nlevel. \nIn vieu of his having beea in the uovitiate of tne Salesians, \nI presume that ·the Decree of the Sacred CongL\"egation of Seminaries \na.n.d Univer$ities dated 25 J·.;J.:,y 1941 would apply to ti1is ~andidate: \nup,,afore a perso~ who 1w.a ·belo11ged by E:..n.Y title to a religiov.s \nf <;-:.1ily, ia ~.:.d::li t-terl ~ ::; a se~dr.2.ry , the O:rd.inc..ry m.u.st he.va reco:;.rse \ntn the Sacr-~d. C011e;xct,;atio.n at SemL.7!.a.ries and uni ver.-ait ies, which,. \na!t~r all that the case re.q:l.!1::-es has bP.en done, will in.fom the \nOrdinary of its judgment in the case. w \nCTJH.221.06052.0022_R\n;;\":.· . \ne \n( \n(>.9 .... '.:: \n..... :· :.- ·.:.-... -:: ...... . :.;_ . . ~ .. :·. ~ \n=?.3::· ·~.-.:.~;:·::. ~ - ~: . ~ : : ... . -· ., \n~...:~=·~.-: ---· :._ .... ·- . . ·---··- -;---·--.. ·-----··:.:- . ·. :. \n. David.. Job.n Daniel \nVer.; good in his. attitude and in his conduet. Qui te !ait.'llul \nto prav-~r and. hia spiritull ::ht:ties. T~1.ded to b~? cenaorious of \nothers in these ::na,ttars Dm: but has le2X!!t to cont-~· ol this. at l east \nexterni:>..lly. . V-eq eo<~'.!)e:retive :vi th those in autho·ci ty. \nGe.n.erm.;.3 iI: givi.~ ti=c ar;:Z!. ene-z:a to m:irk.. f or the co:::nnon good. \nDull. of intellec~ , out wo.r:ics :tLc:rC. a..\"1.d thus makes up for his dullness \nTends to \"'-= '1.l~~·:J · ~:::-1g~d ~Y ·.11hat be eo:l~ide?.'S his l:..ck of success. \na.r..d he.s to b~ J;i:r;sua.0.ed tr ... c.t t:t0ugh ~e is n.')f, genius 1:'..e is acquiri ng \ne:.11.c·;_; @l f\"'.>r the .?1l.\"\"'..'\"?~;!e3 Of th~ ~.rriest~'lO'.'>d . \nK!:f.1~ u:n.amirncus i:n. . -r·eea:!mcnding \nopini on that he ·3!..iou.ld net be \nh~ fuils in ~.;h~ exa:uii.na.tiona. u:i.uass of co~:i.rse h.s wishes to «lo so. \n'!:hey believe t:h.i.G \"'o:A\"...·i ii ~ ·:~o '> ~i~c.~»;.:r~ .... :_::'.:1:.::; to hi::·. , co:.tld take up \na lot o:C tirr:r; , ~n:'? ··;.:o·J::.r: not i:> ::! ~~ce5sar.f :t:&. f::ir ·f:l:.c :prepa.ri;n.,.~ of \nhi.Iii for ·the r-ri~s1;}'100d,, .i?l v~ ·~ .,,.. o=: hi;;; ~oQ(i.noss , in.J.ustrJ• h:umble \nOn \"\"'°'O,,., .L . .f!' '· .£..,,~,,. - ·\" ···-rl .l:\"i~ . ··~P IJ.i. 11..L\"'::> ::-..;. ii :.:.....!.-. \nand to eeek t]td.da,;ice. \nr \nCTJH.221.06052.0023_R\n• \n_, \n• \nCONSULTING ROOMS M.A.PS.S.. M.A_C.E. \nCONSULTANT PSYCHOLOGIST \nCORRESPONDENCE TO CANTERBURY: \nAPPOINTMENTS AT MORELAND. \nR E P O rt T on \nSACRED HEART HOSPITAL \n267 MORELAND ROAD \nMORELAND. 3058· \nTELEPHONE: !!6 0010 \nAND AT \n13 TORRINGTON STREET \nCANTERBURY, 3126 \nTELEPHONE : 82 6694 \nDAVID D:0JIEL. ~~ed 32 years. \nTested - 28 .6 . 74. \nThis 91. e::i.sa:.'lt but somewb.a t rigid yo'J-11€' man is presenting \nfor :linor orde:·s shortly. He s pent 8 ye8.rs 8.s ::>. P.J.blic Serv-=i.nt, \nat .EBA , but felt ~e was st8..,gnRtin~ in the job ~nd wanted to \nhel9 ?eo.;_\"il e ir.. a ::ore «.ctive •,-iay. In so roe ways the job suited \n~:iA liki~· for structures and for predic-;;l3.ble orderly situations, \n'.vher.::>.?..8 i :-1 others he fou...'1.d. it exceedhigly tedious. He had the \nidea of 8. religious vocation at the oq,ck of his mind since he Wl'ls \n.a. si:::all bey B.h.d he feels tha.t the call ultilnately became mo \nstron;. !t ;.;~s no·~ m<:-rely the ne~at iv e >\"'.:.S~ects of his work \nwhich ;irovided t'.'.le ~ i n motiv::a.tion. :-ie i.s the t::.ird eldest \nof 8 sibliJ1€S ~1:n. d he is ti.1e eldest son. He descr ibes his ;,other \n.:i.s ro '!!ethirJ.?; of \"'=· worrier who tends to ta.k..e ?.].. manner of problems \nof other ~ eo~le in her envir0n.~ent on her ownmoulders--this \ndesr>i ta t '.1e f.::..ct t 'c\"la t her f!:l2nily should have been (1ui te l:arge \nenou~h to wcrry about as it is. 3:is relationship ·w\"i. th his f~tner \nw.:a.s so:ri.ewhat ups et by the f::\\ct that the l~tter w?..s away at the \nwar until he W<'l.S 3. E-ven a.p8.rt frorn tb.~t the father is a very \n;;.uiet; :;;an who i s very difficult to reach, a not uncouunon pattern \nin the \\u6trelian rr:.iddle- class home. :-:.; r. Daniel left school ::i.t \n14 ~nd fin ished his s~h oo li ng ~t n i ght schoo~. Ee seems to have \nled. a f8.irly careful, CJ?.utious and uneventful life, punctuated \nonly by one very V;vio outlet , dancing. He C:S.ims to miss this \nactivity mos t of B.11 and he 8.1.so misses the cornpar?yf girls, and \nCTJH.221.06052.0024_R\nCT JH.221.06052.0025 \nl l ~ .. 2 \n\\ad he not chos en \nt o enter the 9 ries\"';'hood. I ::.;ot +,h~ b:::_~ress i·'.)!~ w~en l.:le .,,.,_s taliri!)€ \nthat he !'las ~ somewhat o'Ver- convent i cr...al ide:.;. of wh \"'.t a hi;.:~·PY mar­\nri ~.g e would h g ve bei=!~. lik?. \"'~d tC. ~t 2.n f :; ct ~E> ;,r1:ul d :iot i°2P..ve been \n~.s si,; i t P..ble f o r m;::irri a~e in ~i3 ?resent te '.l)e r::i..\\7,. e~ tal s t-;.te ~.s he \n~:ight i~ ~.g ine. ~-ie :: ce , I wo ~d respec~f·.; :.ly su-£~ e s t tt.cit \"'.ny \nreflections o·:l '.-ih::>t r.-::.. .. ,-::t h\"l.Ve 'been ::.:r e :~or e ~· o intl ~ss \n:ie r~ !tl ises . \n:Ie finds study ra:::sonatl:i C..i. . .f f' icul t, ~ut i:':e is e::joyi!\"-€ ..... l. t,, , \nlikeable man with .iu~t A. to·...;,cn of 3t;::i i d~e~s -:i.rid sti ffness l?.b,·;ut \n:-:e see:ns to be ;:...':;l e to do t :1is well e D 0 1~h or. foe d.anc e - fl·:)Orr bu~ \nI d') not :fe-el t h.~. t t ·iis is 8 ::.· :.: ~~i.\". the \n-:, .re~ whe:-e he i. e l ess fl eY.iol e t h.:3.?: he \".!).if.'.l:t be. \nYr. 'JB.nieJ. g :;i.ve a :Rorsch ach Record of ~- m~r:i':)e r o-f re~;ons es, \nbut tco m.:::i.ny ir:. i ti?l responses were co:r..necteC. wi t rJ. ::>_,_\"lqtomy ~!! :I I \nwo ndered if t h e·ce is not a 111.te:it \"\".Je i n of :1) i:·o c hondrie. i n :;i, persor, \nd i splayi n{; th. is kin~ o f interest. :fo·11ever, --~ ~ tl\".e Record :rr·oceedetl \nit bec a'!le :;. li t tl~ .ilo:r·e livel y, less w ell -articul~t e d. 1'here i s \n~' ~:..~ti·::ul~.r ccmbi nr.i.t i ·; n su::;;g es t e q_ re ri:;on with f P.irl:-· bro ad 6ur.io8ity \n'cut wi th not l!!. ::?,re!?..t delill of de:;:.itr1 or <l-YJ Y .ri r o:f :·und c::-.p:::i.c i t y f e r \ni de!1tific'3. tio:n w i t~ others. It is :a lon~ e ly 0'bs e ~s ion.r.i.l ty:;:e of \np i ctur e con!?.isi;ent with 9. yerson wt:'~') :3eer::is t0 21 +,ern ~ t e b etw ~en \n1~:i.nting n so::ue:..rhei; 0'1er- structured ~nd pr3dict 1:tble wo rld, but ·-.rho \noccasionally be c o~ee t ired of t his s~lf- cr eqt ed fr~me of Yeferenc e \nCTJH.221.06052.0025_R\n•• ~ \nI \n• •• 3 \n( \n~.nd w-ants t o br~ak out 0f it. \nGt~A r 'tests i ndi ·:a ta th-9.t there is s. tendency to ~i thdrqw \n:frmn A-:ffec tion.'3.te indivi ducil. !'l.tt~.:tn;ents . ..:i.t its best, hoTxever, \n>?it u~ti::>!:l ::-.nd )!\": . .:;o~e q gener\"l.l s;::nse o.f f~irness in ac· ~ i <tl s e rv::..ce \n~: r. D::..!2i~ l is ~AC~edL~ly i d e tliEtic \"'nd :pe1·.1::i.ps t::e rar:tc~1 is l on:f.e r \nt h~n the g ·:-i<.S:f' \"lt t i~es 0 ..r.d h i s i deal i s·.!l tends t o JTO~Ote build.in~ \nc lov.:i-ci:i.s tles i n t:-:.e 'iir . ~~t ti;nea he h8.s \"l. n<?o.? d for :;i. he~lthy \n~s \" r~l'3 r-: i-i<? C.isc'n:.>.!\"::s by m~:;c..s of p~ysic~l <:i.ctiv i +,;1, but, the1·~ is \nno p9.rt i.~i.ll 'ir ::.o !': tili ty tow»rds9er210YJ.s or e:Tou~:s. I th ir. ~ ~-= \nwithout ~~~lly b~ing able to penatrl?.t e \"'lr.y r-iarticul~r :; er so~ in \nde_pth. Tuis i s t he eo r t of ch ~.r '3.ct er i stic whL::h will ra~rl:e hiiI! a \nu~ e ful organiser, a go od 9~s t or ~nd \"I. kindl y conductor of gro u~­\nJ.ife. :~ i..~ c 0. ::'~.ci.ty to c onfront deep mentz.l anguish in an inliividu~l, \nno~f ev .::;r , ;:na~' b e O!?~n to so!ll e .icubt. I t :1ink he h?s suffered the \ndi8°.bi J. 1+,y which ia not uncommon in child r en f-rom b.rge fg;-:ili es, \nn~:m ely th~t n e h!3.S r ec eived a lot of coma.:o nsense from the ••university \nof hsird knocks\", but t~ ere has not been much tine for profound soul ­\nse-a.rching or deep cont eLn:pl:;l. tion. Despite t~~ is , h~7st i l l som~wha. t \nnervo•;s in f r ont of '3. l.ar.§::e crowd .::md finds g i vi~ ser.;ions a trifle \ndifficul-t. \nThe Sentence Gompletions t est co nfir!r.s t h!'Jt ~-~ r. Daniel does \nat t i mes find it dif'ficul t to underst~nd people . :Ie has a nU!llber \n• o f pho'b i:::i.s of ~ not very severe kind , sudden death , the dark 8.nd \npr0b9.bly t he f e~ r o f ~o ther c a r accident, s i nci:> he wi:i.s i n su0h an \na.cci den t at one time. Re a.draits t hat he suffers fro~ a bad temper \nat tirr.es , but he is usua.lly good nqtured ~:md a good mixAr in -a \ngro~p . \nThe subj€ct has q fairly ~. ctiv e super- ego Md his :nora l con­\nscience is quit e sens itive, ~erhap s to the ~oint of :?.nxiety a t t im es \nCTJH.221.06052.0026_R\nI \n1 \n' \n{ \n( \n••• 4. \n:. hen !le feels he has failed in a social or pastoral objective • \n...... . . "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06052.0011_R",
+        "CTJH.221.06052.0012_R",
+        "CTJH.221.06052.0013_R",
+        "CTJH.221.06052.0014_R",
+        "CTJH.221.06052.0015_R",
+        "CTJH.221.06052.0016_R",
+        "CTJH.221.06052.0017_R",
+        "CTJH.221.06052.0018_R",
+        "CTJH.221.06052.0019_R",
+        "CTJH.221.06052.0020_R",
+        "CTJH.221.06052.0021_R",
+        "CTJH.221.06052.0022_R",
+        "CTJH.221.06052.0023_R",
+        "CTJH.221.06052.0024_R",
+        "CTJH.221.06052.0025_R",
+        "CTJH.221.06052.0026_R",
+        "CTJH.221.06052.0027_R",
+        "CTJH.221.06052.0028_R",
+        "CTJH.221.06052.0029_R",
+        "CTJH.221.06052.0030_R",
+        "CTJH.221.06052.0031_R",
+        "CTJH.221.06052.0032_R",
+        "CTJH.221.06052.0033_R",
+        "CTJH.221.06052.0034_R",
+        "CTJH.221.06052.0035_R",
+        "CTJH.221.06052.0036_R",
+        "CTJH.221.06052.0037_R",
+        "CTJH.221.06052.0038_R",
+        "CTJH.221.06052.0039_R",
+        "CTJH.221.06052.0040_R",
+        "CTJH.221.06052.0041_R",
+        "CTJH.221.06052.0042_R",
+        "CTJH.221.06052.0043_R",
+        "CTJH.221.06052.0044_R",
+        "CTJH.221.06052.0045_R",
+        "CTJH.221.06052.0046_R",
+        "CTJH.221.06052.0047_R",
+        "CTJH.221.06052.0048_R",
+        "CTJH.221.06052.0049_R",
+        "CTJH.221.06052.0050_R",
+        "CTJH.221.06052.0051_R",
+        "CTJH.221.06052.0052_R",
+        "CTJH.221.06052.0053_R",
+        "CTJH.221.06052.0054_R",
+        "CTJH.221.06052.0055_R",
+        "CTJH.221.06052.0056_R",
+        "CTJH.221.06052.0057_R",
+        "CTJH.221.06052.0058_R",
+        "CTJH.221.06052.0059_R",
+        "CTJH.221.06052.0060_R",
+        "CTJH.221.06052.0061_R",
+        "CTJH.221.06052.0062_R",
+        "CTJH.221.06052.0063_R",
+        "CTJH.221.06052.0064_R",
+        "CTJH.221.06052.0065_R",
+        "CTJH.221.06052.0066_R",
+        "CTJH.221.06052.0067_R",
+        "CTJH.221.06052.0068_R",
+        "CTJH.221.06052.0069_R",
+        "CTJH.221.06052.0070_R",
+        "CTJH.221.06052.0071_R",
+        "CTJH.221.06052.0072_R",
+        "CTJH.221.06052.0073_R",
+        "CTJH.221.06052.0074_R",
+        "CTJH.221.06052.0075_R",
+        "CTJH.221.06052.0076_R",
+        "CTJH.221.06052.0077_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06052.0011_R",
+        "CTJH.221.06052.0012_R",
+        "CTJH.221.06052.0013_R",
+        "CTJH.221.06052.0014_R",
+        "CTJH.221.06052.0015_R",
+        "CTJH.221.06052.0016_R",
+        "CTJH.221.06052.0017_R",
+        "CTJH.221.06052.0018_R",
+        "CTJH.221.06052.0019_R",
+        "CTJH.221.06052.0020_R",
+        "CTJH.221.06052.0021_R",
+        "CTJH.221.06052.0022_R",
+        "CTJH.221.06052.0023_R",
+        "CTJH.221.06052.0024_R",
+        "CTJH.221.06052.0025_R",
+        "CTJH.221.06052.0026_R",
+        "CTJH.221.06052.0027_R",
+        "CTJH.221.06052.0028_R",
+        "CTJH.221.06052.0029_R",
+        "CTJH.221.06052.0030_R",
+        "CTJH.221.06052.0031_R",
+        "CTJH.221.06052.0032_R",
+        "CTJH.221.06052.0033_R",
+        "CTJH.221.06052.0034_R",
+        "CTJH.221.06052.0035_R",
+        "CTJH.221.06052.0036_R",
+        "CTJH.221.06052.0037_R",
+        "CTJH.221.06052.0038_R",
+        "CTJH.221.06052.0039_R",
+        "CTJH.221.06052.0040_R",
+        "CTJH.221.06052.0041_R",
+        "CTJH.221.06052.0042_R",
+        "CTJH.221.06052.0043_R",
+        "CTJH.221.06052.0044_R",
+        "CTJH.221.06052.0045_R",
+        "CTJH.221.06052.0046_R",
+        "CTJH.221.06052.0047_R",
+        "CTJH.221.06052.0048_R",
+        "CTJH.221.06052.0049_R",
+        "CTJH.221.06052.0050_R",
+        "CTJH.221.06052.0051_R",
+        "CTJH.221.06052.0052_R",
+        "CTJH.221.06052.0053_R",
+        "CTJH.221.06052.0054_R",
+        "CTJH.221.06052.0055_R",
+        "CTJH.221.06052.0056_R",
+        "CTJH.221.06052.0057_R",
+        "CTJH.221.06052.0058_R",
+        "CTJH.221.06052.0059_R",
+        "CTJH.221.06052.0060_R",
+        "CTJH.221.06052.0061_R",
+        "CTJH.221.06052.0062_R",
+        "CTJH.221.06052.0063_R",
+        "CTJH.221.06052.0064_R",
+        "CTJH.221.06052.0065_R",
+        "CTJH.221.06052.0066_R",
+        "CTJH.221.06052.0067_R",
+        "CTJH.221.06052.0068_R",
+        "CTJH.221.06052.0069_R",
+        "CTJH.221.06052.0070_R",
+        "CTJH.221.06052.0071_R",
+        "CTJH.221.06052.0072_R",
+        "CTJH.221.06052.0073_R",
+        "CTJH.221.06052.0074_R",
+        "CTJH.221.06052.0075_R",
+        "CTJH.221.06052.0076_R",
+        "CTJH.221.06052.0077_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "28 January 2011",
+        "19 September 1942",
+        "25 May 1975",
+        "14 July 2000",
+        "2 August 2002",
+        "27 July 2010",
+        "4 August 2010",
+        "20/10/1968",
+        "4/12/1971",
+        "28/6/197",
+        "16 January 1995",
+        "30 September 1999",
+        "23 January 2005",
+        "14/07/00",
+        "13/3/2001",
+        "2/8/2002",
+        "19-9-1942",
+        "11 August 2000",
+        "19 August 2010",
+        "27 January 2011"
+      ],
+      "bates_or_control": [
+        "documentation",
+        "File note",
+        "documents",
+        "record ofresponse",
+        "file have",
+        "reflections",
+        "Doctor.to",
+        "references",
+        "reference",
+        "referred",
+        "doctors",
+        "refused",
+        "Doctrine",
+        "referring"
+      ],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Archbishop of Melbourne",
+        "Personnel Advisory Board",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED",
+        "Daniel",
+        "Yours sincerely in Christ",
+        "minor",
+        "Reverend John Salvano",
+        "CEM:JMCD 14/07/00 T02180A",
+        "to a term of 18 months' imprisonment; in respect of",
+        "Indecent Assault:",
+        "ARCHBISHOP OF MELBOURNE",
+        "Year",
+        "10",
+        "ARCHDIOCESE OF MELBOURNE",
+        "East Melbourne",
+        "Sickness Allowance",
+        "28 January 2011",
+        "••",
+        "1982",
+        "Indecent acts with a 1997",
+        "In causa: DANIEL",
+        "Melbourne Vic 3002",
+        "With cordial greetings and best wishes, I remain",
+        "OLINDA VIC 3788",
+        "Dear Father Daniel",
+        "II",
+        "2 Diagnosis",
+        "Case Instructor",
+        "Dear Sir"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "classified",
+        "confidential",
+        "pii",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "classified",
+      "confidential",
+      "pii",
+      "redacted"
+    ],
+    "title_candidates": [
+      "CTJH.221.06052.0011.riv",
+      "{'x-default': 'CTJH.221.06052.0011.riv'}",
+      "1' . · :· ,, .·"
+    ]
+  },
+  "analysis_fingerprint": "fddcd8bdb95e57ceaf7922a4bc98be2a603131409263634c9170e3641565c5a4",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\60\\60d37f26a07e6d2a3631b078517773971b459bbedb6b55321ea2c7398df300ca.v001.json"
+}

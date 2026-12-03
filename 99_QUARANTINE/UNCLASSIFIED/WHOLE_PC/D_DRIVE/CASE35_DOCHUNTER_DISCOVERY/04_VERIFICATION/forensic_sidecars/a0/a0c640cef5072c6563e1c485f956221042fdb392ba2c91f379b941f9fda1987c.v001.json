@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152048.6108134,
+  "sha256": "a0c640cef5072c6563e1c485f956221042fdb392ba2c91f379b941f9fda1987c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0041.pdf",
+    "name": "CTJH.221.06054.0041.pdf",
+    "size": 22262,
+    "mtime": 1795423464.6218379,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0041.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0041.pdf",
+      "retrieved_at": "2026-12-01T19:07:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0041.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06054.0041",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0041.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0041.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 22262,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "90adf3653c7845479c5dd74c66b20f67",
+        "truncated": false
+      },
+      ".]†ä˘>¹C»™ÖM%s_]"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095458+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124154310+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0041",
+      "/csft_bates_NumEnd": "0041",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2012-11-22T22:54:58",
+      "xmp_modify_date": "2015-11-24T04:43:10",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:43:10",
+      "xmpmm_document_id": "uuid:667cb4f2-0a0b-4c99-a936-83466e345e7d",
+      "xmpmm_instance_id": "uuid:b4ceb4fa-ce74-4d58-97c9-535461e8c837",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 502,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.08,
+            "top": 847.2,
+            "width": 598.08,
+            "height": 847.2
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.08,
+            "top": 847.2,
+            "width": 598.08,
+            "height": 847.2
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "5e13e07337f683216d4388845b513b65481d785e6d3f074a9e7003a379acef22",
+    "text_chars": 502,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a0\\a0c640cef5072c6563e1c485f956221042fdb392ba2c91f379b941f9fda1987c.v001.txt",
+    "text": "CTJH.221.06054.0041\n• \n• \nPage 2 \nRev Fr Paul Pavlou 8 February 2007 \nAgain I would counsel you not to be in contact with parishioners in \neither Croydon or Healesville Parishes to discuss matters that are before the \nIndependent Commissioner and to make no contact with the family who \nbrought the complaint. \nBe sure none of us feel that this situation is ideal and I wish you to know \nthat you have my support and prayers. \nWith every good wish, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE ",
+    "text_excerpt": "CTJH.221.06054.0041\n• \n• \nPage 2 \nRev Fr Paul Pavlou 8 February 2007 \nAgain I would counsel you not to be in contact with parishioners in \neither Croydon or Healesville Parishes to discuss matters that are before the \nIndependent Commissioner and to make no contact with the family who \nbrought the complaint. \nBe sure none of us feel that this situation is ideal and I wish you to know \nthat you have my support and prayers. \nWith every good wish, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06054.0041"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06054.0041"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "8 February 2007"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<90ADF3653C7845479C5DD74C66B20F67><2E5D81E4183EB943BB92D64D25735F5D>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06054.0041 •"
+    ]
+  },
+  "analysis_fingerprint": "f6aee4a5f2d5777a8f07a9b2d91815be530176d69c5830ab6174a52bdb52ee31",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\a0\\a0c640cef5072c6563e1c485f956221042fdb392ba2c91f379b941f9fda1987c.v001.json"
+}

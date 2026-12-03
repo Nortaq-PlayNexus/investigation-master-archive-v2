@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142869.3350484,
+  "sha256": "15d446639284277b204d38484c0b6bef778ff9140ad6e82870eba3e9e4f0787d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0256.pdf",
+    "name": "CCI.0247.00002.0256.pdf",
+    "size": 36264,
+    "mtime": 1795421448.2967188,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0256.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0256.pdf",
+      "retrieved_at": "2026-12-01T16:34:29Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0256.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0023",
+      "CCI.0247.00002.0256"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 36264,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u000b,³¶óÕ'x]˛¼ªå\u0002Jñ",
+      {
+        "hex": "cdf23c75dc638b4bbac846ccad754fbd",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201313-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172740+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:13",
+      "xmp_modify_date": "2015-06-30T07:27:40",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:27:40",
+      "xmpmm_document_id": "uuid:ddf42c57-e830-438f-a1df-ae6853a866c2",
+      "xmpmm_instance_id": "uuid:94d221e5-ef83-4eec-b6ae-d96c79b38e6b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1412,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 617.52,
+            "top": 870.0,
+            "width": 617.52,
+            "height": 870.0
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.92,
+            "right": 614.88,
+            "top": 868.32,
+            "width": 612.48001,
+            "height": 866.4000000000001
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d43ce48d52eeab5a334d2a3511f4179a83f1ff40a0340ad3fd18ca27d0335140",
+    "text_chars": 1412,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\15\\15d446639284277b204d38484c0b6bef778ff9140ad6e82870eba3e9e4f0787d.v001.txt",
+    "text": "CCI.024 7.00002.0256 \nVIC.0026.0001.0023 \nFILE NOTE - FR RONALD PICKERING \nToday I have spoken with Mr Peter O'Callaghan QC, Mr Richard Leder \nand Archbishop Hart regarding recent correspondence from the Priests' \nRetirement Foundation regarding Father Pickering. \nBy phone Father Beasley from the Priests' Retirement Foundation has \nadvised me in recent weeks that monies directed. towards Father Pickering will \nbe hecefoth suspended. I checked with Archbishop Hart about this matter and \nhe has approved such action. \nI have spoken to Mr O'Callaghan and Mr Leder regarding particulars of \na bank account in Sleaford, Lincolnshire UK which is the contact number \nwhere monies in the past have been channelled to Father Pickering. \nHence I have now written today to the Bishop of Nottingham, in which \nSleaford is located, and indicated to him our desire to locate Father Pickering. \nI have also indicated to the Bishop the serious allegations of sexual \nimpropriety with minors that cloud Father Pickering's reputation. I have \nindicated to the Bishop that if he knows of the whereabouts of Father \nPickering, I would be grateful for the information. I have also asked him to let \nhis bishop colleagues know of our desire to locate Father Pickering. \nBoth Mr O'Callaghan and Mr Leder confirm that such a response is \nreasonable given the situation. \n25th June 2002 \nMonsignor Christopher Prowse \nVICAR GENERAL ",
+    "text_excerpt": "CCI.024 7.00002.0256 \nVIC.0026.0001.0023 \nFILE NOTE - FR RONALD PICKERING \nToday I have spoken with Mr Peter O'Callaghan QC, Mr Richard Leder \nand Archbishop Hart regarding recent correspondence from the Priests' \nRetirement Foundation regarding Father Pickering. \nBy phone Father Beasley from the Priests' Retirement Foundation has \nadvised me in recent weeks that monies directed. towards Father Pickering will \nbe hecefoth suspended. I checked with Archbishop Hart about this matter and \nhe has approved such action. \nI have spoken to Mr O'Callaghan and Mr Leder regarding particulars of \na bank account in Sleaford, Lincolnshire UK which is the contact number \nwhere monies in the past have been channelled to Father Pickering. \nHence I have now written today to the Bishop of Nottingham, in which \nSleaford is located, and indicated to him our desire to locate Father Pickering. \nI have also indicated to the Bishop the serious allegations of sexual \nimpropriety with minors that cloud Father Pickering's reputation. I have \nindicated to the Bishop that if he knows of the whereabouts of Father \nPickering, I would be grateful for the information. I have also asked him to let \nhis bishop colleagues know of our desire to locate Father Pickering. \nBoth Mr O'Callaghan and Mr Leder confirm that such a response is \nreasonable given the situation. \n25th June 2002 \nMonsignor Christopher Prowse \nVICAR GENERAL "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0023"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0023"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [
+        "Pickering"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<0B2CB3B6F3D527785D1DBCAAE5024AF1><CDF23C75DC638B4BBAC846CCAD754FBD>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CCI.024 7.00002.0256 VIC.0026.0001.0023"
+    ]
+  },
+  "analysis_fingerprint": "95c02743f5971f92f4d17f6953db9b81f83675776bfd892f1410564cbeffe640",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\15\\15d446639284277b204d38484c0b6bef778ff9140ad6e82870eba3e9e4f0787d.v001.json"
+}

@@ -1,0 +1,215 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796159845.453732,
+  "sha256": "ce870c0399bdf7ac8b6dfe3c0912840dff6b91197e66ab5abf742a9d55358db5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.72001.0001.pdf",
+    "name": "CTJH.500.72001.0001.pdf",
+    "size": 577266,
+    "mtime": 1795424676.3971837,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.72001.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.72001.0001.pdf",
+      "retrieved_at": "2026-12-01T21:17:25Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.72001.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.500.72001.0001",
+      "CTJH.500.72001.0002",
+      "CTJH.500.72001.0003",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.500.72001.0001.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.500.72001.0001.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 577266,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Æw'\u0003w)SH‰8«˘h=ÔN",
+      "É@ßÊšó/C¯CBÒg“=q"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20160318132214+10'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20160321142805+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0001",
+      "/csft_bates_NumEnd": "0003"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2016-03-18T03:22:14",
+      "xmp_modify_date": "2016-03-21T03:28:05",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2016-03-21T03:28:05",
+      "xmpmm_document_id": "uuid:1fb8ba6b-366c-418c-b071-984ce344e1f2",
+      "xmpmm_instance_id": "uuid:fca5d47c-687b-487f-9c28-ae9c3f35d4e3",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2069,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 596.88,
+            "height": 843.84
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2457,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 596.88,
+            "height": 843.84
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1755,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.84,
+            "width": 596.88,
+            "height": 843.84
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "3fe5f7aec192c47184125ad8d115b37c87d4061144797cccda30dd3e190e0cf4",
+    "text_chars": 6283,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ce\\ce870c0399bdf7ac8b6dfe3c0912840dff6b91197e66ab5abf742a9d55358db5.v001.txt",
+    "text": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 1 Witness Statement of Catherine Agnes Briant \nWitness Statement of Catherine Briant \nName Catherine Agnes Briant \nAddress An address known to the Commission \nOccupation Retired \nDate 18 March 2016 \nMy name is Catherine Agnes Briant. I am 72 years old. I am a retired Educational Consultant. \n2 By letter dated 1 0 March 2016, the Royal Commission has asked me to prepare a statement \naddressing four specific matters. This statement has been prepared in response to that request. \n3 Unless I state otherwise, I have set out in this statement my independent recollection of the subject \nof the statement. \n4 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and Counsel in \nresponse to and compliance with a Notice or Summons issued by the Royal Commission in \nconnection with a hearing into Case Study 35. lt is produced to the Royal Commission on the basis \nthat it will be tendered and treated as evidence pursuant to the Commonwealth or State legislation \napplicable to this Royal Commission case study. \nBackground \n5 I hold the following educational qualifications: \n(a) Primary Teaching Certificate (O'Neill College, Elsternwick); \n(b) Bachelor of Education in School Administration (University of New England); \n(c) Diploma in Speech and Drama (Trinity College, London); \n(d) Graduate Diploma in Religious Education (Australian Catholic University); and \n(e) Graduate Diploma in Industrial and Adult Education (Deakin University). \n6 I commenced teaching in the Catholic education system in the Archdiocese of Melbourne \n(Archdiocese) in 1962. I held various appointments as a teacher in Archdiocesan schools from that \ntime until I was appointed as the Principal of Holy Eucharist School in Chadstone in 1973. \n7 In 1975 I was appointed the Principal at St James Primary Catholic School in Nar Nar Goon in the \nDiocese of Sale and I remained in that role until 1982. \nW1tness 36540382_ 4_Draft statement of Cathenne Bnant 18 rv CTJH.500.72001.0001\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nDoveton Parish I Witness Statement of Catherine Agnes Briant \n8 In 1982 I joined the Catholic Education Office (CEO) in the Archdiocese as an Educational \nConsultant. I worked as the Educational Consultant for the Peninsula Zone from 1982 to 1988 and \nfor the Outer Eastern Zone from 1989 to 1990. I was then appointed Zone Educational Services \nCoordinator for the East Central Zone from 1991 until 1992. \n9 In 1993 I commenced working in the Catholic Education Office of the Diocese of Lismore as an \nEducational Consultant. I worked in that role from 1993 to 2003. In 2004 and 2005 I was the Deputy \nDirector of the Lismore Diocese Catholic Education Office. \n10 From 2006 to 2014 I worked as a part time consultant working with education offices, principals and \nschools on various matters. \nRoyal Commission's request \n11 The Royal Commission has asked me to address the following matters: \n(a) Any discussion or briefing provided by any officer of the CEO to then Bishop Pell in relation to \na meeting between Mr Lalor, Bishop Pell and staff representatives of the Holy Family Primary \nSchool Doveton in or around November 1989. \n(b) The content of the discussion or briefing. \n(c) Any other discussion between Bishop Pell and me regarding Father Searson and the content \nof the discussion. \n(d) My response to the evidence given by Cardinal Pell at T16371-T16390 including specifically: \n(i) the evidence that representatives of the CEO failed to provide Bishop Pell with an \nadequate briefing in relation to problems with Father Searson, despite Bishop Pell \nasking for such a briefing; \n(ii) the evidence that in the circumstances the CEO deceived Bishop Pell; \n(iii) the explanation given in his evidence that representatives of the CEO were reluctant to \nbe frank with Bishop Pell because they were 'keen to keep the lid on the situation' and \nfearful of the line that Bishop Pell might take, including that he might take decisive \naction; \n(iv) the evidence that the CEO advised Bishop Pell that previous allegations of sexual \nmisconduct against Father Searson had already been satisfactorily investigated and \ndealt with appropriately, which resulted in Bishop Pell being deceived; and \n(v) the explanation given by Bishop Pell in his evidence that the CEO kept information from \nhim because the CEO was acting to protect the Archbishop. \nW•tness Page 2 CTJH.500.72001.0002\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nDoveton Parish I Witness Statement of Catherine Agnes Briant \n12 I set out my response to these matters below. \n13 I had no involvement in any meeting or briefing with Bishop Pell in 1989, in relation to the Holy \nFamily School at Doveton. \n14 I have no knowledge of the content of any such briefing or meeting. \n15 To the best of my knowledge, I have never met Cardinal Pell nor ever attended any meeting or \nbriefing at which he was present. \n16 In respect of the matters listed at paragraph 11 (d) above: \nName \nDate \n(a) as I have no knowledge of any briefing provided to Bishop Pell, I cannot comment on any \nbriefing he received in respect of Father Searson; \n(b) as an employee of the CEO, I was never told by anyone that I should withhold information \nabout any matter from Bishop Pell; \n(c) I am not aware of anyone from the CEO being told to withhold, or deliberately withholding any \ninformation from Bishop Pell, about Father Searson or any other matter; \n(d) as I was not present at any briefing or meeting, I am unable to comment on what Bishop Pell \nwas told; \n(e) although I understood there were many problems with Father Searson at Doveton, during my \nperiod at the CEO I was not aware that those problems included allegations or complaints of \nsexual abuse or misconduct made against him; and \n(f) as a CEO employee, I was never instructed to do anything or withhold any information in order \nto protect Archbishop Little, and I am not aware of anyone else in the CEO having been told to \ndo so. \nWitness / tJ :J ~ \nCatherine Agnes Briant Name /~TteiCI< /),41//LJ vA\"\"eJ 01li~LIIIJttN \n18 March 2016 Date 18 March 2016 \nI S•gnature Witness Page 3 CTJH.500.72001.0003\n",
+    "text_excerpt": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 1 Witness Statement of Catherine Agnes Briant \nWitness Statement of Catherine Briant \nName Catherine Agnes Briant \nAddress An address known to the Commission \nOccupation Retired \nDate 18 March 2016 \nMy name is Catherine Agnes Briant. I am 72 years old. I am a retired Educational Consultant. \n2 By letter dated 1 0 March 2016, the Royal Commission has asked me to prepare a statement \naddressing four specific matters. This statement has been prepared in response to that request. \n3 Unless I state otherwise, I have set out in this statement my independent recollection of the subject \nof the statement. \n4 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and Counsel in \nresponse to and compliance with a Notice or Summons issued by the Royal Commission in \nconnection with a hearing into Case Study 35. lt is produced to the Royal Commission on the basis \nthat it will be tendered and treated as evidence pursuant to the Commonwealth or State legislation \napplicable to this Royal Commission case study. \nBackground \n5 I hold the following educational qualifications: \n(a) Primary Teaching Certificate (O'Neill College, Elsternwick); \n(b) Bachelor of Education in School Administration (University of New England); \n(c) Diploma in Speech and Drama (Trinity College, London); \n(d) Graduate Diploma in Religious Education (Australian Catholic University); and \n(e) Graduate Diploma in Industrial and Adult Education (Deakin University). \n6 I commenced teaching in the Catholic education system in the Archdiocese of Melbourne \n(Archdiocese) in 1962. I held various appointments as a teacher in Archdiocesan schools from that \ntime until I was appointed as the Principal of Holy Eucharist School in Chadstone in 1973. \n7 In 1975 I was appointed the Principal at St James Primary Catholic School in Nar Nar Goon in the \nDiocese of Sale and I remained in that role until 1982. \nW1tness 36540382_ 4_Draft statement of Cathenne Bnant 18 rv CTJH.500.72001.0001\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nDoveton Parish I Witness Statement of Catherine Agnes Briant \n8 In 1982 I joined the Catholic Education Office (CEO) in the Archdiocese as an Educational \nConsultant. I worked as the Educational Consultant for the Peninsula Zone from 1982 to 1988 and \nfor the Outer Eastern Zone from 1989 to 1990. I was then appointed Zone Educational Services \nCoordinator for the East Central Zone from 1991 until 1992. \n9 In 1993 I commenced working in the Catholic Education Office of the Diocese of Lismore as an \nEducational Consultant. I worked in that role from 1993 to 2003. In 2004 and 2005 I was the Deputy \nDirector of the Lismore Diocese Catholic Education Office. \n10 From 2006 to 2014 I worked as a part time consultant working with education offices, principals and \nschools on various matters. \nRoyal Commission's request \n11 The Royal Commission has asked me to address the following matters: \n(a) Any discussion or briefing provided by any officer of the CEO to then Bishop Pell in relation to \na meeting between Mr Lalor, Bishop Pell and staff representatives of the Holy Family Primary \nSchool Doveton in or around November 1989. \n(b) The content of the discussion or briefing. \n(c) Any other discussion between Bishop Pell and me regarding Father Searson and the content \nof the discussion. \n(d) My response to the evidence given by Cardinal Pell at T16371-T16390 including specifically: \n(i) the evidence that representatives of the CEO failed to provide Bishop Pell with an \nadequate briefing in relation to problems with Father Searson, despite Bishop Pell \nasking for such a briefing; \n(ii) the evidence that in the circumstances the CEO deceived Bishop Pell; \n(iii) the explanation given in his evidence that representatives of the CEO were reluctant to \nbe frank with Bishop Pell because they were 'keen to keep the lid on the situation' and \nfearful of the line that Bishop Pell might take, including that he might take decisive \naction; \n(iv) the evidence that the CEO advised Bishop Pell that previous allegations of sexual \nmisconduct against Father Searson had already been satisfactorily investigated and \ndealt with appropriately, which resulted in Bishop Pell being deceived; and \n(v) the explanation given by Bishop Pell in his evidence that the CEO kept information from \nhim because the CEO was acting to protect the Archbishop. \nW•tness Page 2 CTJH.500.72001.0002\n\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nDoveton Parish I Witness Statement of Catherine Agnes Briant \n12 I set out my response to these matters below. \n13 I had no involvement in any meeting or briefing with Bishop Pell in 1989, in relation to the Holy \nFamily School at Doveton. \n14 I have no knowledge of the content of any such briefing or meeting. \n15 To the best of my knowledge, I have never met Cardinal Pell nor ever attended any meeting or \nbriefing at which he was present. \n16 In respect of the matters listed at paragraph 11 (d) above: \nName \nDate \n(a) as I have no knowledge of any briefing provided to Bishop Pell, I cannot comment on any \nbriefing he received in respect of Father Searson; \n(b) as an employee of the CEO, I was never told by anyone that I should withhold information \nabout any matter from Bishop Pell; \n(c) I am not aware of anyone from the CEO being told to withhold, or deliberately withholding any \ninformation from Bishop Pell, about Father Searson or any other matter; \n(d) as I was not present at any briefing or meeting, I am unable to comment on what Bishop Pell \nwas told; \n(e) although I understood there were many problems with Father Searson at Doveton, during my \nperiod at the CEO I was not aware that those problems included allegations or complaints of \nsexual abuse or misconduct made against him; and \n(f) as a CEO employee, I was never instructed to do anything or withhold any information in order \nto protect Archbishop Little, and I am not aware of anyone else in the CEO having been told to \ndo so. \nWitness / tJ :J ~ \nCatherine Agnes Briant Name /~TteiCI< /),41//LJ vA\"\"eJ 01li~LIIIJttN \n18 March 2016 Date 18 March 2016 \nI S•gnature Witness Page 3 CTJH.500.72001.0003\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.500.72001.0001",
+        "CTJH.500.72001.0002",
+        "CTJH.500.72001.0003"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.500.72001.0001",
+        "CTJH.500.72001.0002",
+        "CTJH.500.72001.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "18 March 2016",
+        "0 March 2016"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Melbourne"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Doveton Parish I Witness Statement of Catherine Agnes Briant"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<C6772703772953488B38AB18683DD44E><C940DFCA9DF32F43AF4342D2678D3D71>",
+        "/ID [<C6772703772953488B38AB18683DD44E> <C940DFCA9DF32F43AF4342D2678D3D71>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Royal Commission into Institutional Responses to Child Sexual Abuse Case Study 35 1 Witness Statement of Catherine Agnes Briant"
+    ]
+  },
+  "analysis_fingerprint": "a38fc05710c40ee208f6cbe9d3eb21d0fa08d63623773b68fa762decff6640bd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ce\\ce870c0399bdf7ac8b6dfe3c0912840dff6b91197e66ab5abf742a9d55358db5.v001.json"
+}

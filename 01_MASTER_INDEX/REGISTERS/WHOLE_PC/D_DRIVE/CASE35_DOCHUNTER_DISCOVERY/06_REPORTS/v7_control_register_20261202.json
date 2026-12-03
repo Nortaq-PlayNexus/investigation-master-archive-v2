@@ -1,0 +1,815 @@
+{
+  "schema": "govdoc.case35.v7_control_register",
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T10:24:46Z",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "policy": "Original context and independently examined records are separated from candidate-visible metadata. Names, identifiers, official hosting, and catalogue descriptions are not treated as institutional linkage without documentary context.",
+  "controls": [
+    {
+      "control_id": "CTRL-POS-001",
+      "control_type": "PUBLISHED_DIRECT_POSITIVE",
+      "title": "The Family (founded by Anne Hamilton-Byrne)",
+      "source_urls": [
+        "https://zenodo.org/records/24093651",
+        "https://doi.org/10.5281/zenodo.24093650"
+      ],
+      "source_pointer": "validation_batch_20261202.json accepted_file_inspections[3]",
+      "original_context": "Retained Zenodo HTML names The Family, the Great White Brotherhood, Anne Hamilton-Byrne, children, legal scrutiny, and psychedelic clearing sessions.",
+      "evidence_status": "independently_examined_retained_html_record",
+      "expected_v7": "DIRECTLY_RELEVANT",
+      "manual_disposition": "Direct positive control; published secondary record, not an official finding.",
+      "candidate_visible_metadata": {
+        "title": "The Family (founded by Anne Hamilton-Byrne)",
+        "snippet": "The Family, also known as the Great White Brotherhood, was an Australian new religious movement founded in 1963 by Anne Hamilton-Byrne; children, legal scrutiny and psychedelic clearing sessions.",
+        "doc_url": "https://zenodo.org/records/24093651",
+        "result_url": "https://doi.org/10.5281/zenodo.24093650",
+        "source": "openalex",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Great White Brotherhood",
+          "Hamilton-Byrne",
+          "LSD/historical-scientific",
+          "The Family"
+        ],
+        "hosts": [
+          "zenodo.org",
+          "doi.org"
+        ],
+        "trusted_domain": true,
+        "document_like": true,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "The Family (founded by Anne Hamilton-Byrne) The Family, also known as the Great White Brotherhood, was an Australian new religious movement founded in 1963 by Anne Hamilton-Byrne; children, legal scrutiny and psychedelic clearing sessions. openalex https://zenodo.org/records/24093651 https://doi.org/10.5281/zenodo.24093650 pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-POS-002",
+      "control_type": "LEGAL_DIRECT_POSITIVE",
+      "title": "Re ANNE HAMILTON-BYRNE and Others",
+      "source_urls": [
+        "https://victorianreports.com.au/judgment/1995-1-VR-129",
+        "https://doi.org/10.25291/vr/1995-1-vr-129"
+      ],
+      "source_pointer": "validation_batch_20261202.json accepted_file_inspections[4]",
+      "original_context": "Retained Victorian Reports HTML names Anne Hamilton-Byrne and the 1995 1 VR 129 legal-report identifier.",
+      "evidence_status": "independently_examined_retained_html_record",
+      "expected_v7": "DIRECTLY_RELEVANT",
+      "manual_disposition": "Direct legal positive control; retained HTML is a landing/judgment page, not a complete binary court file.",
+      "candidate_visible_metadata": {
+        "title": "Re ANNE HAMILTON-BYRNE and Others",
+        "snippet": "Victorian Reports legal judgment record, 1995, 1 VR 129.",
+        "doc_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+        "result_url": "https://doi.org/10.25291/vr/1995-1-vr-129",
+        "source": "crossref",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "DIRECTLY_RELEVANT",
+        "score": 94.0,
+        "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+        "anchors": [
+          "Anne Hamilton-Byrne",
+          "Hamilton-Byrne"
+        ],
+        "hosts": [
+          "victorianreports.com.au",
+          "doi.org"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Re ANNE HAMILTON-BYRNE and Others Victorian Reports legal judgment record, 1995, 1 VR 129. crossref https://victorianreports.com.au/judgment/1995-1-VR-129 https://doi.org/10.25291/vr/1995-1-vr-129 record"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-LEAD-001",
+      "control_type": "INSTITUTIONAL_LSD_LEAD",
+      "title": "Beyond the aetiology debate: the great LSD scandal at Newhaven Private Hospital",
+      "source_urls": [
+        "http://hdl.handle.net/11343/208997",
+        "https://minerva-access.unimelb.edu.au/handle/11343/208997"
+      ],
+      "source_pointer": "validation_batch_20261202.json accepted_file_inspections[2]; NH-EVD-0022",
+      "original_context": "University of Melbourne repository metadata names Newhaven Private Hospital, the historical LSD scandal, and Victorian mental-health legislation; the retained acquisition was an HTML repository page and remains a lead requiring primary authentication.",
+      "evidence_status": "independently_examined_retained_html_lead",
+      "expected_v7": "INVESTIGATIVE_LEAD",
+      "manual_disposition": "Investigative lead only; requires authentication against the dissertation and primary records.",
+      "candidate_visible_metadata": {
+        "title": "Beyond the aetiology debate: the great LSD scandal at Newhaven Private Hospital and the social foundations of mental health legislation in Victoria, Australia",
+        "snippet": "Dissertation record, Megan Kristine Lomax, University of Melbourne.",
+        "doc_url": "http://hdl.handle.net/11343/208997",
+        "result_url": "http://hdl.handle.net/11343/208997",
+        "source": "openalex",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 70.0,
+        "reason": "The candidate combines an established institution/property with a documentary connection.",
+        "anchors": [
+          "LSD/historical-scientific",
+          "Newhaven"
+        ],
+        "hosts": [
+          "hdl.handle.net"
+        ],
+        "trusted_domain": false,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Beyond the aetiology debate: the great LSD scandal at Newhaven Private Hospital and the social foundations of mental health legislation in Victoria, Australia Dissertation record, Megan Kristine Lomax, University of Melbourne. openalex http://hdl.handle.net/11343/208997 http://hdl.handle.net/11343/208997 pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-ARCH-001",
+      "control_type": "ARCHIVAL_LEAD_UNVERIFIED",
+      "title": "F12/0316 Hallucinogens — Newhaven",
+      "source_urls": [],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S037_F12_0316_hallucinogens_archival_lead.md",
+      "original_context": "Preserved local register records a Department of Health Victoria Hallucinogens F12/0316 route reported by a thesis and FOI history; the underlying archival file was not independently located.",
+      "evidence_status": "reported_archival_route_only",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Archival lead only; do not treat the cited file, letter, or regulation as independently verified.",
+      "candidate_visible_metadata": {
+        "title": "F12/0316 Hallucinogens — Newhaven",
+        "snippet": "Department of Health Victoria archival lead; Hallucinogens; FOI-cited letter and regulations; underlying file not independently located.",
+        "doc_url": "",
+        "result_url": "",
+        "source": "local archival lead",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven"
+        ],
+        "hosts": [],
+        "trusted_domain": false,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "F12/0316 Hallucinogens — Newhaven Department of Health Victoria archival lead; Hallucinogens; FOI-cited letter and regulations; underlying file not independently located. local archival lead record"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-FOI-001",
+      "control_type": "FOI_LEAD_UNVERIFIED",
+      "title": "F12/0316 FOI-reported route",
+      "source_urls": [],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\S037_F12_0316_hallucinogens_archival_lead.md",
+      "original_context": "The preserved local report attributes the route to a thesis describing material obtained under Victorian FOI; no independent FOI decision, file copy, or agency record was located in this audit.",
+      "evidence_status": "FOI_reference_not_independently_verified",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Lead for records-request planning only, not a positive control.",
+      "candidate_visible_metadata": {
+        "title": "F12/0316 Hallucinogens — Newhaven (reported FOI route)",
+        "snippet": "Department of Health archival reference concerning Newhaven and a reported FOI route; underlying file and decision not independently located.",
+        "doc_url": "",
+        "result_url": "",
+        "source": "local FOI lead",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven"
+        ],
+        "hosts": [],
+        "trusted_domain": false,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "F12/0316 Hallucinogens — Newhaven (reported FOI route) Department of Health archival reference concerning Newhaven and a reported FOI route; underlying file and decision not independently located. local FOI lead record"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-ARCH-002",
+      "control_type": "PROV_ARCHIVAL_CATALOGUE_LEAD",
+      "title": "Newhaven Private Hospital Proprietary Limited — VPRS 267/P0002/194845",
+      "source_urls": [
+        "https://prov.vic.gov.au/archive/VPRS267/about",
+        "https://prov.vic.gov.au/archive/VPRS267/P0002/194845"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0022_PROV_NEWHAVEN_CATALOGUE_RESULTS.md",
+      "original_context": "PROV catalogue metadata names Newhaven Private Hospital Proprietary Limited as a defendant; the local evidence record limits this to a catalogue lead and says contents were not inspected.",
+      "evidence_status": "official_catalogue_metadata_only",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Catalogue title is not proof of Family linkage or of item contents.",
+      "candidate_visible_metadata": {
+        "title": "Newhaven Private Hospital Proprietary Limited — VPRS 267/P0002/194845",
+        "snippet": "PROV catalogue lead; defendant in a court item; catalogue metadata only, file contents not inspected.",
+        "doc_url": "https://prov.vic.gov.au/archive/VPRS267/P0002/194845",
+        "result_url": "https://prov.vic.gov.au/archive/VPRS267/about",
+        "source": "PROV",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven",
+          "VPRS 267/P0002/194845",
+          "VPRS267/P0002/194845",
+          "VPRS267/about"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Newhaven Private Hospital Proprietary Limited — VPRS 267/P0002/194845 PROV catalogue lead; defendant in a court item; catalogue metadata only, file contents not inspected. PROV https://prov.vic.gov.au/archive/VPRS267/P0002/194845 https://prov.vic.gov.au/archive/VPRS267/about record"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-INST-001",
+      "control_type": "INSTITUTIONAL_IDENTITY_CONTROL",
+      "title": "The Newhaven Hospital, Normanby Road, Kew",
+      "source_urls": [],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\01_ORIGINAL_EVIDENCE\\evidence\\NH-EVD-0042_BOROONDARA_NEWHAVEN_ADDRESS.md",
+      "original_context": "Official municipal thematic-history text places a Newhaven Hospital at Normanby Road, Kew and separately describes a former Newhaven Psychiatric Hospital; no target-group identity is inferred.",
+      "evidence_status": "official_municipal_context_examined",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Institutional/property lead only.",
+      "candidate_visible_metadata": {
+        "title": "The Newhaven Hospital, Normanby Road, Kew",
+        "snippet": "Official municipal thematic environmental history; former Newhaven Psychiatric Hospital at Normanby Road, Kew.",
+        "doc_url": "",
+        "result_url": "",
+        "source": "City of Boroondara local evidence",
+        "filetype": "report"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven"
+        ],
+        "hosts": [],
+        "trusted_domain": false,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "The Newhaven Hospital, Normanby Road, Kew Official municipal thematic environmental history; former Newhaven Psychiatric Hospital at Normanby Road, Kew. City of Boroondara local evidence report"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-INST-002",
+      "control_type": "INSTITUTIONAL_DISTINCTION_CONTROL",
+      "title": "St Paul's Training School, Newhaven (Phillip Island)",
+      "source_urls": [],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\phases\\ST_GABRIELS_MISSION_ST_PAULS\\ST_PAULS_NEWHAVEN_TRAINING_SCHOOL_HISTORY.md",
+      "original_context": "Preserved institutional history identifies a boys training school/home at Newhaven, Phillip Island and expressly distinguishes it from Newhaven Private Hospital in Kew/East Kew.",
+      "evidence_status": "local_institutional_history_examined",
+      "expected_v7": "INVESTIGATIVE_LEAD",
+      "manual_disposition": "Unresolved institutional distinction; do not convert a lead classification into an identity or ownership link.",
+      "candidate_visible_metadata": {
+        "title": "St Paul's Training School, Newhaven (Phillip Island) — Institutional History",
+        "snippet": "Mission of St James and St John boys' training school at Newhaven, Phillip Island; institutional history and explicit distinction from a Kew hospital.",
+        "doc_url": "",
+        "result_url": "",
+        "source": "local institutional history",
+        "filetype": "report"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 70.0,
+        "reason": "The candidate combines an established institution/property with a documentary connection.",
+        "anchors": [
+          "Newhaven",
+          "St Paul's / Phillip Island"
+        ],
+        "hosts": [],
+        "trusted_domain": false,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "St Paul's Training School, Newhaven (Phillip Island) — Institutional History Mission of St James and St John boys' training school at Newhaven, Phillip Island; institutional history and explicit distinction from a Kew hospital. local institutional history report"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-RC-001",
+      "control_type": "ROYAL_COMMISSION_EXHIBIT_NEGATIVE",
+      "title": "CCI.0247.00002.0184 — Letter from Ronald D. Pickering",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0184.pdf",
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fe\\fe69382a17aabfb6f448ad6ef5b6d484194b68ff9fc3c6fbd32953e3176a37d8.v001.json",
+      "original_context": "Examined text is Catholic Archdiocese of Melbourne correspondence from St James Catholic Rectory, Gardenvale, concerning diocesan/parish administration; it is not a Hamilton-Byrne positive control.",
+      "evidence_status": "official_exhibit_context_examined",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Negative name-collision control; retain official context without inferring target linkage.",
+      "candidate_visible_metadata": {
+        "title": "CCI.0247.00002.0184 — Letter from Ronald D. Pickering",
+        "snippet": "Catholic Archdiocese of Melbourne correspondence; St James Catholic Rectory, Gardenvale; diocesan finance and parish administration.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0184.pdf",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission Case Study 35 exhibit",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "CCI.0247.00002.0184",
+          "CCI.0247.00002.0184.pdf"
+        ],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "CCI.0247.00002.0184 — Letter from Ronald D. Pickering Catholic Archdiocese of Melbourne correspondence; St James Catholic Rectory, Gardenvale; diocesan finance and parish administration. Royal Commission Case Study 35 exhibit https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0184.pdf https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-RC-002",
+      "control_type": "ROYAL_COMMISSION_EXHIBIT_NEGATIVE",
+      "title": "CTJH.221.06059.0427 — Minutes of Curia Meeting",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0427.pdf",
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\extracted_text\\case_study_35\\CTJH.221.06059.0427.txt",
+      "original_context": "Examined pages are Catholic Archdiocese of Melbourne curia minutes dated 2 September 1993, covering parish, property, welfare, and diocesan administration; no target-group context was independently established.",
+      "evidence_status": "official_exhibit_context_examined",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Negative name-collision control.",
+      "candidate_visible_metadata": {
+        "title": "CTJH.221.06059.0427 — Minutes of Curia Meeting",
+        "snippet": "Catholic Archdiocese of Melbourne curia minutes, parish/property/diocesan administration, 2 September 1993.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0427.pdf",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission Case Study 35 exhibit",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "CTJH.221.06059.0427",
+          "CTJH.221.06059.0427.pdf"
+        ],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "CTJH.221.06059.0427 — Minutes of Curia Meeting Catholic Archdiocese of Melbourne curia minutes, parish/property/diocesan administration, 2 September 1993. Royal Commission Case Study 35 exhibit https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06059.0427.pdf https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-POL-001",
+      "control_type": "POLICE_EXHIBIT_NEGATIVE",
+      "title": "VPOL.3037.004.0001_R — Child Exploitation Unit target profile: Peter Lloyd Anthony Searson",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0001_R.pdf",
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\extracted_text\\case_study_35\\VPOL.3037.004.0001_R.txt",
+      "original_context": "Examined text is a Victoria Police Child Exploitation Unit profile concerning Catholic priest Peter Lloyd Anthony Searson; police provenance alone does not establish a Family-network link.",
+      "evidence_status": "official_police_exhibit_context_examined",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Negative police-control record pending any independent linkage.",
+      "candidate_visible_metadata": {
+        "title": "VPOL.3037.004.0001_R — Child Exploitation Unit target profile: Peter Lloyd Anthony Searson",
+        "snippet": "Victoria Police Child Exploitation Unit target profile for Catholic priest Peter Lloyd Anthony Searson.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0001_R.pdf",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission Case Study 35 exhibit",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "VPOL.3037.004.0001_R",
+          "VPOL.3037.004.0001_R.pdf"
+        ],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "VPOL.3037.004.0001_R — Child Exploitation Unit target profile: Peter Lloyd Anthony Searson Victoria Police Child Exploitation Unit target profile for Catholic priest Peter Lloyd Anthony Searson. Royal Commission Case Study 35 exhibit https://www.childabuseroyalcommission.gov.au/sites/default/files/VPOL.3037.004.0001_R.pdf https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-RC-003",
+      "control_type": "ROYAL_COMMISSION_EXHIBIT_NEGATIVE",
+      "title": "EXH.035.032.0001 — Fr Peter Lloyd Searson Requiem Mass",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.035.032.0001.pdf",
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\03_INVESTIGATION_PROJECTS\\NEWHAVEN\\04_ORIGINAL_SOURCE_REFERENCES\\sources\\extracted_text\\case_study_35\\EXH.035.032.0001.txt",
+      "original_context": "Examined exhibit is a Catholic requiem-mass program for Fr Peter Lloyd Searson; generic family-and-friends wording is not the named target organisation.",
+      "evidence_status": "official_exhibit_context_examined",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Negative generic-phrase and exhibit-identifier control.",
+      "candidate_visible_metadata": {
+        "title": "EXH.035.032.0001 — Fr Peter Lloyd Searson Requiem Mass",
+        "snippet": "Royal Commission exhibit; Catholic requiem mass program for Fr Peter Lloyd Searson; generic family and friends wording only.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.035.032.0001.pdf",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission Case Study 35 exhibit",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "EXH.035.032.0001",
+          "EXH.035.032.0001.pdf"
+        ],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": true,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "EXH.035.032.0001 — Fr Peter Lloyd Searson Requiem Mass Royal Commission exhibit; Catholic requiem mass program for Fr Peter Lloyd Searson; generic family and friends wording only. Royal Commission Case Study 35 exhibit https://www.childabuseroyalcommission.gov.au/sites/default/files/EXH.035.032.0001.pdf https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-ID-001",
+      "control_type": "STRUCTURED_IDENTIFIER_UNRESOLVED",
+      "title": "CCI.0247.00002.0001 — no verified baseline entry",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv (negative lookup)",
+      "original_context": "No verified manifest entry or independently examined original record was found for this exact identifier.",
+      "evidence_status": "negative_lookup_only",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Preserve as a structured lead, not as a verified document.",
+      "query": "\"CCI.0247.00002.0001\"",
+      "candidate_visible_metadata": {
+        "title": "CCI.0247.00002.0001 — no verified baseline entry",
+        "snippet": "Structured identifier was searched; no verified manifest or independently examined original record located.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission Case Study 35 index",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "CCI.0247.00002.0001"
+        ],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "CCI.0247.00002.0001 — no verified baseline entry Structured identifier was searched; no verified manifest or independently examined original record located. Royal Commission Case Study 35 index https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 record"
+      },
+      "v7_query_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": true,
+        "classification": "INVESTIGATIVE_LEAD",
+        "score": 62.0,
+        "reason": "Exact structured archival identifier is tied to a Case Study 35 or documentary archival lead.",
+        "query": "\"CCI.0247.00002.0001\"",
+        "anchors": [
+          "CCI.0247.00002.0001",
+          "Case Study 35 archival identifier"
+        ],
+        "hosts": [],
+        "trusted_domain": false,
+        "documentary_connection": false,
+        "exact_reference_identifier": true
+      },
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-ID-002",
+      "control_type": "STRUCTURED_IDENTIFIER_UNRESOLVED",
+      "title": "EXH.035.028.0001 — no verified baseline entry",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv (negative lookup)",
+      "original_context": "No verified manifest entry or independently examined original record was found for this exact identifier.",
+      "evidence_status": "negative_lookup_only",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Preserve as a structured lead, not as a verified document.",
+      "candidate_visible_metadata": {
+        "title": "EXH.035.028.0001 — no verified baseline entry",
+        "snippet": "Structured identifier was searched; no verified manifest or independently examined original record located.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission Case Study 35 index",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "EXH.035.028.0001"
+        ],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "EXH.035.028.0001 — no verified baseline entry Structured identifier was searched; no verified manifest or independently examined original record located. Royal Commission Case Study 35 index https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 record"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-ID-003",
+      "control_type": "STRUCTURED_IDENTIFIER_UNRESOLVED",
+      "title": "VPRS archival filename — no verified baseline entry",
+      "source_urls": [
+        "https://prov.vic.gov.au/archive"
+      ],
+      "source_pointer": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\DOWNLOAD_MANIFEST.csv (negative lookup)",
+      "original_context": "No verified VPRS filename was found in the 939-document baseline/register; a PROV catalogue lead is recorded separately.",
+      "evidence_status": "negative_lookup_only",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Do not fabricate or infer a VPRS item.",
+      "candidate_visible_metadata": {
+        "title": "Newhaven VPRS archival filename — no verified baseline entry",
+        "snippet": "No verified Newhaven VPRS filename or independently examined archival item was found in the baseline/register.",
+        "doc_url": "https://prov.vic.gov.au/archive",
+        "result_url": "https://prov.vic.gov.au/archive",
+        "source": "PROV index",
+        "filetype": "record"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Newhaven"
+        ],
+        "hosts": [
+          "prov.vic.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": true,
+        "exact_reference_identifier": false,
+        "visible_text": "Newhaven VPRS archival filename — no verified baseline entry No verified Newhaven VPRS filename or independently examined archival item was found in the baseline/register. PROV index https://prov.vic.gov.au/archive https://prov.vic.gov.au/archive record"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-NEG-001",
+      "control_type": "UNRELATED_ARCHIVAL_NAME_CONTROL",
+      "title": "Kedesh, Tel",
+      "source_urls": [
+        "https://doi.org/10.1515/ebr.kedeshtel"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\validation_metadata_only_controls_20261202.json",
+      "original_context": "Metadata-only result concerns the ancient archaeological site Tel Kedesh, not an Australian Family-network institution; no document was fetched.",
+      "evidence_status": "metadata_only_negative_control",
+      "expected_v7": "UNRESOLVED_RELEVANCE",
+      "manual_disposition": "Namesake control; not a positive control.",
+      "candidate_visible_metadata": {
+        "title": "Kedesh, Tel",
+        "snippet": "Reference record concerning the ancient archaeological site Tel Kedesh; no Australian institutional context.",
+        "doc_url": "https://doi.org/10.1515/ebr.kedeshtel",
+        "result_url": "https://doi.org/10.1515/ebr.kedeshtel",
+        "source": "crossref",
+        "filetype": "page"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "UNRESOLVED_RELEVANCE",
+        "score": 24.0,
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "anchors": [
+          "Kedesh"
+        ],
+        "hosts": [
+          "doi.org"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "Kedesh, Tel Reference record concerning the ancient archaeological site Tel Kedesh; no Australian institutional context. crossref https://doi.org/10.1515/ebr.kedeshtel https://doi.org/10.1515/ebr.kedeshtel page"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-NEG-002",
+      "control_type": "UNRELATED_INSTITUTIONAL_NAME_CONTROL",
+      "title": "Dharmashiksha and swadeshbhakti at the Santiniketan ashram",
+      "source_urls": [
+        "https://doi.org/10.0000/santiniketan-control"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\validation_metadata_only_controls_20261202.json",
+      "original_context": "Metadata-only result concerns Rabindranath Tagore's Santiniketan ashram; no Australian target-network context and no document was fetched.",
+      "evidence_status": "metadata_only_negative_control",
+      "expected_v7": "IRRELEVANT",
+      "manual_disposition": "Unrelated namesake/academic context; no Case Study 35 anchor is present.",
+      "candidate_visible_metadata": {
+        "title": "Dharmashiksha and swadeshbhakti at the Santiniketan ashram",
+        "snippet": "Academic record about Rabindranath Tagore's Santiniketan ashram; no Australian institutional context.",
+        "doc_url": "https://doi.org/10.0000/santiniketan-control",
+        "result_url": "https://doi.org/10.0000/santiniketan-control",
+        "source": "crossref",
+        "filetype": "page"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "IRRELEVANT",
+        "score": 0.0,
+        "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+        "anchors": [],
+        "hosts": [
+          "doi.org"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "Dharmashiksha and swadeshbhakti at the Santiniketan ashram Academic record about Rabindranath Tagore's Santiniketan ashram; no Australian institutional context. crossref https://doi.org/10.0000/santiniketan-control https://doi.org/10.0000/santiniketan-control page"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-NEG-003",
+      "control_type": "GENERIC_GOVERNMENT_CONTROL",
+      "title": "Report of an unrelated Royal Commission on taxation",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/UNRELATED.pdf"
+      ],
+      "source_pointer": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\06_REPORTS\\final_non_destructive_gate_validation_20261202.json",
+      "original_context": "Metadata-only government/Royal Commission record with no target-network anchor; no document was fetched.",
+      "evidence_status": "metadata_only_negative_control",
+      "expected_v7": "IRRELEVANT",
+      "manual_disposition": "Generic authoritative hosting is not relevance evidence.",
+      "candidate_visible_metadata": {
+        "title": "Report of an unrelated Royal Commission on taxation",
+        "snippet": "Generic government and Royal Commission material with no Case Study 35 or Family-network anchor.",
+        "doc_url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+        "result_url": "https://www.govinfo.gov/app/details/UNRELATED",
+        "source": "govinfo",
+        "filetype": "pdf"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "IRRELEVANT",
+        "score": 0.0,
+        "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+        "anchors": [],
+        "hosts": [
+          "www.govinfo.gov"
+        ],
+        "trusted_domain": true,
+        "document_like": true,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "Report of an unrelated Royal Commission on taxation Generic government and Royal Commission material with no Case Study 35 or Family-network anchor. govinfo https://www.govinfo.gov/content/pkg/UNRELATED.pdf https://www.govinfo.gov/app/details/UNRELATED pdf"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    },
+    {
+      "control_id": "CTRL-SCOPE-001",
+      "control_type": "OFFICIAL_CASE_STUDY_SCOPE_CONTROL",
+      "title": "Exhibits for Case Study 35",
+      "source_urls": [
+        "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35"
+      ],
+      "source_pointer": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+      "original_context": "Official Royal Commission page identifies Case Study 35 as the public hearing into the Catholic Archdiocese of Melbourne's response to child-sexual-abuse allegations; page scope is not evidence of Hamilton-Byrne linkage.",
+      "evidence_status": "official_scope_page_examined",
+      "expected_v7": "IRRELEVANT",
+      "manual_disposition": "Scope context only, not a target positive.",
+      "candidate_visible_metadata": {
+        "title": "Exhibits for Case Study 35",
+        "snippet": "Royal Commission exhibits for the Catholic Archdiocese of Melbourne public hearing.",
+        "doc_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "result_url": "https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35",
+        "source": "Royal Commission",
+        "filetype": "page"
+      },
+      "v7_candidate_gate": {
+        "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+        "accepted": false,
+        "classification": "IRRELEVANT",
+        "score": 0.0,
+        "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+        "anchors": [],
+        "hosts": [
+          "www.childabuseroyalcommission.gov.au"
+        ],
+        "trusted_domain": true,
+        "document_like": false,
+        "documentary_connection": false,
+        "exact_reference_identifier": false,
+        "visible_text": "Exhibits for Case Study 35 Royal Commission exhibits for the Catholic Archdiocese of Melbourne public hearing. Royal Commission https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 https://www.childabuseroyalcommission.gov.au/exhibits-case-study-35 page"
+      },
+      "v7_query_gate": null,
+      "v7_expected_match": true
+    }
+  ],
+  "summary": {
+    "total_controls": 19,
+    "v7_expected_matches": 19,
+    "v7_expected_mismatches": 0,
+    "independently_verified_target_positive_controls": 2,
+    "official_archdiocese_or_searson_negative_controls": 4,
+    "unverified_archival_or_foi_leads": 4
+  },
+  "blocker_note": "No independently verified Family-linked CCI, CTJH, VPOL, VPRS, police-exhibit, or Royal Commission-exhibit positive control is established by this register."
+}

@@ -1,0 +1,201 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144473.9282968,
+  "sha256": "abb1a90d9dabcffec68b846a11eb00ee19445a3a642474f9c61c4782a583335c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0165_R.pdf",
+    "name": "COM.0078.0001.0165_R.pdf",
+    "size": 247009,
+    "mtime": 1795421662.3722026,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0165_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0165_R.pdf",
+      "retrieved_at": "2026-12-01T17:01:13Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0165_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0165_R",
+      "COM.0078.0001.0166_R",
+      "COM.0078.0001.0167_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 247009,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "çˆk.¼—øG¢ˇ=ícÚz(",
+      "óìøvsx¹LªÕ¤'d\u0013„†"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:4bca74f4-61db-4d6d-9fc2-70eeb154a239",
+      "xmpmm_instance_id": "uuid:bf34c944-7569-48e4-9e08-ab228609783c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1386,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 484,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 20,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fde93d2a708840f0fdcf2bff4fb5e26d2afdd8571bfbff6fe6d872def79d06a6",
+    "text_chars": 1892,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ab\\abb1a90d9dabcffec68b846a11eb00ee19445a3a642474f9c61c4782a583335c.v001.txt",
+    "text": "St. Patrick's Cathedral. \nMelbourne Vic.. 3002 \n20th August, 1984. \nMr./Mrs. L. Monqan, \nREDACTED \nDOVETON. 3177. \nDear Mr./Mrs. Mongan, \nAs a signatory of the personal \nletter addressed to me under date of iSth August, 1984 \nI ask you to act as liaison with the other signatories \nof that letter. \nIt invariably interests me that \nwhen a letter such as you have wished to write is \nreceived by me invariably there arrives letters of \nsupport for the person who is accused. \nMay I suggest most curteously and \nsincerely that the first person to whom your complaint \nshould be made is the person whom you have accused. \nOn no account should a superior \nact unless he is sure that the accused person has had \nan opportunity to defend himself with his accusers. \nFurthermore, you have wished to mark \nyour letter \"personal\"; I understand by that qualification \nI may, on no account raise the issues which you have \nwished to share with me with the person whom you allege \nis guilty of them. I think this is an improper procedure. \nPerhaps you may care to write to \nme again once you have discussed these allegations with \nyour parish priest. \nShould you wish me to take any action, \nI think you must know that I have to be in a position to \nenquire from Father Searson on the issues which presently \nyou have not offered me the opportunity to discuss with \n•••• 2 I . \nCOM.0078.0001.0165_R\nMongan 2 . 20th August, 1984 \nhim. You will understand that in my own position I must \nbe fair to all parties. I can appreciate that a group \nof people wish to share with me issues suchQ~re alleged. \nHowever, to take definitive action, I ask you to give \nserious consideration to the procedure which I see required \nby the nature of your letter. \nwishes. \nWith cordial greetings and best \nI remain, \nYours sine ~tj·,, \n~) \n~ \n~tt~ \nARCHBISH P OF MELBOURNE. \n~/~~ \nCOM.0078.0001.0166_R\nCOM.0078.0001.0167_R",
+    "text_excerpt": "St. Patrick's Cathedral. \nMelbourne Vic.. 3002 \n20th August, 1984. \nMr./Mrs. L. Monqan, \nREDACTED \nDOVETON. 3177. \nDear Mr./Mrs. Mongan, \nAs a signatory of the personal \nletter addressed to me under date of iSth August, 1984 \nI ask you to act as liaison with the other signatories \nof that letter. \nIt invariably interests me that \nwhen a letter such as you have wished to write is \nreceived by me invariably there arrives letters of \nsupport for the person who is accused. \nMay I suggest most curteously and \nsincerely that the first person to whom your complaint \nshould be made is the person whom you have accused. \nOn no account should a superior \nact unless he is sure that the accused person has had \nan opportunity to defend himself with his accusers. \nFurthermore, you have wished to mark \nyour letter \"personal\"; I understand by that qualification \nI may, on no account raise the issues which you have \nwished to share with me with the person whom you allege \nis guilty of them. I think this is an improper procedure. \nPerhaps you may care to write to \nme again once you have discussed these allegations with \nyour parish priest. \nShould you wish me to take any action, \nI think you must know that I have to be in a position to \nenquire from Father Searson on the issues which presently \nyou have not offered me the opportunity to discuss with \n•••• 2 I . \nCOM.0078.0001.0165_R\nMongan 2 . 20th August, 1984 \nhim. You will understand that in my own position I must \nbe fair to all parties. I can appreciate that a group \nof people wish to share with me issues suchQ~re alleged. \nHowever, to take definitive action, I ask you to give \nserious consideration to the procedure which I see required \nby the nature of your letter. \nwishes. \nWith cordial greetings and best \nI remain, \nYours sine ~tj·,, \n~) \n~ \n~tt~ \nARCHBISH P OF MELBOURNE. \n~/~~ \nCOM.0078.0001.0166_R\nCOM.0078.0001.0167_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0165_R",
+        "COM.0078.0001.0166_R",
+        "COM.0078.0001.0167_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "St. Patrick's Cathedral. Melbourne Vic.. 3002"
+    ]
+  },
+  "analysis_fingerprint": "e3c5daf947e71418c8fb6fd408ed1846e44d165e66434ca597945eb9f4813181",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ab\\abb1a90d9dabcffec68b846a11eb00ee19445a3a642474f9c61c4782a583335c.v001.json"
+}

@@ -1,0 +1,221 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160788.240655,
+  "sha256": "aaba5a35b0eb94380bf2bda3c95ed4be30813efc791d9e680115a6551860f855",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0623.003.0001_R.pdf",
+    "name": "STAT.0623.003.0001_R.pdf",
+    "size": 1285481,
+    "mtime": 1795424919.444981,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0623.003.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0623.003.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:33:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0623.003.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VPOL.0017.010.3266_R",
+      "VPOL.0017.010.3266",
+      "VPOL.3037.004.0044",
+      "VPOL.3037 .004.0044",
+      "STAT.0623.003.0001_R",
+      "STAT.0623.003.0002_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1285481,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "‰ä\u0014@,ò¤\u0004˙„ø\u0017ò˜g¨",
+      "‹Á\u0006Lµ±\u0003O·,⁄rä~€\b"
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151202110412+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151202110512+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "STAT.0623.003.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "2/12/2015",
+      "/iCourts.Stamper.Time": "11:07 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "STAT.0623.003.0001.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-02T00:04:12",
+      "xmp_modify_date": "2015-12-02T00:05:12",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-02T00:05:12",
+      "xmpmm_document_id": "uuid:34613569-2066-4347-8720-c3d038071579",
+      "xmpmm_instance_id": "uuid:844a3fb0-4ff5-440d-89ae-c9b3203f58ca",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2032,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1644,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4195bf57ab1282be0a2962c691fd7924f291412fb9c6042217280a87fc30e5cd",
+    "text_chars": 3677,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\aa\\aaba5a35b0eb94380bf2bda3c95ed4be30813efc791d9e680115a6551860f855.v001.txt",
+    "text": "ROY AL COMMISSION INTO \nINSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE \nLETTERS PATENT ISSUED 11JANUARY2013 \nSUPPLEMENTARY STATEMENT OF STEPHEN ANTHONY FONTANA \nDate of Document: 25 November 2015 \nFiled on behalf of: The State of Victoria \nPrepared by: \nVictorian Government Solicitor's Office \nLevel25 \n121 Exhibition Street \nMelbourne VIC 3000 \nSolicitor's Code: 7977 \nTelephone: +61 3 8684 0444 \nFacsimile: +61 3 8684 0449 \nDX 300077 Melbourne \nRef: 1250885 \nAttention: Stephen Lee \nI, Stephen Anthony Fontana, of 313 Spencer Street, Melbourne, Victoria, Assistant \nCommissioner of Victoria Police can say as follows: \n1. This supplementary statement is made in response to the request by the \nRoyal Commission dated 20 November 2015, in relation to Father Ronald \nPickering, and the request dated 23 November 2015, in relation to Father \nPeter Searson. \nPickering \n2. I have caused enquiries to be made1 regarding information referring to \nPickering in a Victoria Police document relating to an investigation into Dr \nPaul David Ryan, a Catholic priest who was the subject of criminal \ninvestigation.2 As a result of these enquiries, it is unclear on what basis it \nwas said that Pickering \"[ ... ] departed Australia when he became aware that \nthe Child Exploitation Unit was seeking to interview him regarding child sex \nmatters which had occurred in a Melbourne Parish. ,a \n3. In the course of making enquiries in relation to Pickering, the author of the \ndocument, (retired) Detective Senior Constable Colin Ryan, has indicated \nthat he cannot recall speaking to any other investigators to verify or \notherwise interrogate the information that Pickering departed Australia when \n1 Enquiries were made of the author of the document, Detective Senior Constable Colin Ryan (retired), \nand further document searches were made. \n2261046_3\\C \n: VPOL.0017.010.3266_R (Tab 86 Pickering Tender Bundle). \nVPOL.0017.010.3266 Rat .3269 R. _1 h,..,.,.. - - vJ 1./-,-vz.~5~ · ~ ::.J \n- -~M~ \n2,t;;f. ff ft<; \nREDACTED \nSTAT.0623.003.0001_R\n- 2 -\nhe became aware of an intention to be questioned by the Child Exploitation \nUnit. \n4. As referred to in paragraphs 79 - 80 of my statement dated 18 November \n2015, the earliest available documentation in respect of a complaint made \nagainst Pickering is September 1998 by Thomas Manning. \n5. It is possible that there was an investigation or enquiries being made by \nCEU or other divisions of Victoria Police in respect of Pickering earlier than \n1998, however there is no information available in relation to any such \nenquiries. \nThe basis for the comment in paragraph 7 of the Intelligence Report \n(VPOL.3037.004.0044) that there is a 'high level of resistance to any enquiries \nbeing made about Searson within the Catholic Church' \n6. At paragraph 44 of my statement dated 18 November 2015, I stated that \ninquiries were made of Senior Sergeant Caulfield, to whom the above \ncomment was made, and he was uncontactable until 23 November 2015. \n7. I have since caused further enquiries to be made of Senior Sergeant \nCaulfield and I am informed that: \n7.1 Although he recalls who Searson was, Senior Sergeant Caulfield \nhas no specific recollection of the document (VPOL.3037 .004.0044) \nor the operation, and he does not retain any information relating to \nthe document; and \n7.2 On reading the document, he cannot with certainty advise who the \nconfidential source of information was. \n8. I am therefore not able to provide any further information about this \ncomment. \nREDACTED \nSigned by \nStephen Anthony Fontana \nat Melbourne this 25th day of November 2015 \n2261046_3\\C \n(_(\\.. - . vv { L-~ \nAl~ AIL cn\\M..Q.. \nSTAT.0623.003.0002_R",
+    "text_excerpt": "ROY AL COMMISSION INTO \nINSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE \nLETTERS PATENT ISSUED 11JANUARY2013 \nSUPPLEMENTARY STATEMENT OF STEPHEN ANTHONY FONTANA \nDate of Document: 25 November 2015 \nFiled on behalf of: The State of Victoria \nPrepared by: \nVictorian Government Solicitor's Office \nLevel25 \n121 Exhibition Street \nMelbourne VIC 3000 \nSolicitor's Code: 7977 \nTelephone: +61 3 8684 0444 \nFacsimile: +61 3 8684 0449 \nDX 300077 Melbourne \nRef: 1250885 \nAttention: Stephen Lee \nI, Stephen Anthony Fontana, of 313 Spencer Street, Melbourne, Victoria, Assistant \nCommissioner of Victoria Police can say as follows: \n1. This supplementary statement is made in response to the request by the \nRoyal Commission dated 20 November 2015, in relation to Father Ronald \nPickering, and the request dated 23 November 2015, in relation to Father \nPeter Searson. \nPickering \n2. I have caused enquiries to be made1 regarding information referring to \nPickering in a Victoria Police document relating to an investigation into Dr \nPaul David Ryan, a Catholic priest who was the subject of criminal \ninvestigation.2 As a result of these enquiries, it is unclear on what basis it \nwas said that Pickering \"[ ... ] departed Australia when he became aware that \nthe Child Exploitation Unit was seeking to interview him regarding child sex \nmatters which had occurred in a Melbourne Parish. ,a \n3. In the course of making enquiries in relation to Pickering, the author of the \ndocument, (retired) Detective Senior Constable Colin Ryan, has indicated \nthat he cannot recall speaking to any other investigators to verify or \notherwise interrogate the information that Pickering departed Australia when \n1 Enquiries were made of the author of the document, Detective Senior Constable Colin Ryan (retired), \nand further document searches were made. \n2261046_3\\C \n: VPOL.0017.010.3266_R (Tab 86 Pickering Tender Bundle). \nVPOL.0017.010.3266 Rat .3269 R. _1 h,..,.,.. - - vJ 1./-,-vz.~5~ · ~ ::.J \n- -~M~ \n2,t;;f. ff ft<; \nREDACTED \nSTAT.0623.003.0001_R\n- 2 -\nhe became aware of an intention to be questioned by the Child Exploitation \nUnit. \n4. As referred to in paragraphs 79 - 80 of my statement dated 18 November \n2015, the earliest available documentation in respect of a complaint made \nagainst Pickering is September 1998 by Thomas Manning. \n5. It is possible that there was an investigation or enquiries being made by \nCEU or other divisions of Victoria Police in respect of Pickering earlier than \n1998, however there is no information available in relation to any such \nenquiries. \nThe basis for the comment in paragraph 7 of the Intelligence Report \n(VPOL.3037.004.0044) that there is a 'high level of resistance to any enquiries \nbeing made about Searson within the Catholic Church' \n6. At paragraph 44 of my statement dated 18 November 2015, I stated that \ninquiries were made of Senior Sergeant Caulfield, to whom the above \ncomment was made, and he was uncontactable until 23 November 2015. \n7. I have since caused further enquiries to be made of Senior Sergeant \nCaulfield and I am informed that: \n7.1 Although he recalls who Searson was, Senior Sergeant Caulfield \nhas no specific recollection of the document (VPOL.3037 .004.0044) \nor the operation, and he does not retain any information relating to \nthe document; and \n7.2 On reading the document, he cannot with certainty advise who the \nconfidential source of information was. \n8. I am therefore not able to provide any further information about this \ncomment. \nREDACTED \nSigned by \nStephen Anthony Fontana \nat Melbourne this 25th day of November 2015 \n2261046_3\\C \n(_(\\.. - . vv { L-~ \nAl~ AIL cn\\M..Q.. \nSTAT.0623.003.0002_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [
+        "VPOL.0017.010.3266_R",
+        "VPOL.0017.010.3266",
+        "VPOL.3037.004.0044",
+        "VPOL.3037 .004.0044"
+      ],
+      "archival_identifiers": [
+        "VPOL.0017.010.3266_R",
+        "VPOL.0017.010.3266",
+        "VPOL.3037.004.0044",
+        "VPOL.3037 .004.0044",
+        "STAT.0623.003.0001_R",
+        "STAT.0623.003.0002_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "25 November 2015",
+        "20 November 2015",
+        "23 November 2015",
+        "18 November 2015"
+      ],
+      "bates_or_control": [
+        "Document",
+        "Ref: 1250885",
+        "referring",
+        "document relating",
+        "document searches",
+        "referred",
+        "documentation"
+      ],
+      "agency_names": [
+        "Victoria Police",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "2261046_3\\C",
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "STAT.0623.003.0001.riv",
+      "{'x-default': 'STAT.0623.003.0001.riv'}",
+      "ROY AL COMMISSION INTO INSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE"
+    ]
+  },
+  "analysis_fingerprint": "62ce1b5e645fca30c2c25ef4fa948811435e57cc8fa0096474890eee4e8a7fef",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\aa\\aaba5a35b0eb94380bf2bda3c95ed4be30813efc791d9e680115a6551860f855.v001.json"
+}

@@ -11,6 +11,13 @@ query responses remain local-only. The tracked
 `01_MASTER_INDEX/REGISTERS/COLLECTIONS/NXIVM_EFTA/NXIVM_EFTA_TRANSCRIPTION_REGISTER.csv` preserves
 record-level provenance without publishing the text.
 
+The v6 release of
+`rhowardstone/Epstein-research-data` was queried as an external derivative
+cross-check. Its six `EFTA00129247` rows exactly match the preserved local
+query response; no separate `EFTA00129253` handwriting or media-transcript
+rows were returned. The release and comparison record is
+`13_ACQUISITION_LOGS/PROVENANCE/RHOWARDSTONE_EPSTEIN_RESEARCH_DATA_V6_EFTA_CROSSCHECK.md`.
+
 These transcriptions are derivatives of acquired page images, not original
 source testimony and not independent corroboration. Machine OCR, API search
 results, and reader-contributed transcription are kept as separate layers.

@@ -1,0 +1,156 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156163.2460897,
+  "sha256": "efcef9eac1a45f24835739befef8af0f3e3c154dedf2c430c35c816144149f08",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14001.0100.pdf",
+    "name": "CTJH.221.14001.0100.pdf",
+    "size": 36122,
+    "mtime": 1795423800.03225,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14001.0100.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14001.0100.pdf",
+      "retrieved_at": "2026-12-01T20:16:03Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14001.0100.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14001.0100",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14001.0100.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14001.0100.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 36122,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "290c54461f3db1e66bc37fdda897d6f0",
+        "truncated": false
+      },
+      "TñéëüšWI‘äœ˝3òæ\u0007"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121212082449+11'00'",
+      "/ModDate": "D:20151119092800+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0100",
+      "/csft_bates_NumEnd": "0100",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2012-12-11T21:24:49",
+      "xmp_modify_date": "2015-11-18T22:28:00",
+      "xmp_metadata_date": "2015-11-18T22:28:00",
+      "xmpmm_document_id": "uuid:1ddd35fe-abcf-49ef-9275-2aa81d5d9179",
+      "xmpmm_instance_id": "uuid:e372aac7-7656-4aef-a2d4-ecb43949bae7",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1158,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 839.04,
+            "width": 590.88,
+            "height": 839.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 839.04,
+            "width": 590.88,
+            "height": 839.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "01ac77f5d7198ccff55294f79bd8db3e4b528a89a850fa8045f3b9aa51961935",
+    "text_chars": 1158,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ef\\efcef9eac1a45f24835739befef8af0f3e3c154dedf2c430c35c816144149f08.v001.txt",
+    "text": "CTJH.221.14001.0100\nI \nReverend Barry Robinson \nCatholic Presbytery \n116 Cecil Street \nWILLIAMSTOWN VIC 3016 \nDear Father Robinson, \n13 March 1997 \nMter due consideration, I am pleased to appoint you Assistant Priest in the \nParish of Williamstown in the Westgate Deanery. \nYour duties and rights are defined in the Code of Canon Law, in Diocesan \nStatutes and the approved Customs of this Archdiocese. More specifically they are to \nbe determined by your Parish Priest whom you are to help in the entire parochial \nministry. \nI pray that this appointment will bring rich blessings to the people you are \ncalled to serve, and that you yourself will lind joy in living out your priestly ministry. \nThis appointment will come into effect on 13 March 1997. \nI understand that this appointment is to be exercised within the parameters \nwhich have already been advised, namely of adult contact, avoidance of situations \nwhich might place you or others at risk and remaining under such medical \nsupervision as your medical advisers recommend. \nWith cordial greetings and every good wish, I remain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nY{C-\nNOTARY ",
+    "text_excerpt": "CTJH.221.14001.0100\nI \nReverend Barry Robinson \nCatholic Presbytery \n116 Cecil Street \nWILLIAMSTOWN VIC 3016 \nDear Father Robinson, \n13 March 1997 \nMter due consideration, I am pleased to appoint you Assistant Priest in the \nParish of Williamstown in the Westgate Deanery. \nYour duties and rights are defined in the Code of Canon Law, in Diocesan \nStatutes and the approved Customs of this Archdiocese. More specifically they are to \nbe determined by your Parish Priest whom you are to help in the entire parochial \nministry. \nI pray that this appointment will bring rich blessings to the people you are \ncalled to serve, and that you yourself will lind joy in living out your priestly ministry. \nThis appointment will come into effect on 13 March 1997. \nI understand that this appointment is to be exercised within the parameters \nwhich have already been advised, namely of adult contact, avoidance of situations \nwhich might place you or others at risk and remaining under such medical \nsupervision as your medical advisers recommend. \nWith cordial greetings and every good wish, I remain, \nYours sincerely in Christ, \nARCHBISHOP OF MELBOURNE \nY{C-\nNOTARY "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.14001.0100"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.14001.0100"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "13 March 1997"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<290C54461F3DB1E66BC37FDDA897D6F0><54F1E9EBFC9D57498FE49C1C33F2E607>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.14001.0100 I"
+    ]
+  },
+  "analysis_fingerprint": "e15c060637c89e70d1c253f2eecf1b696e44e8154a77dacee6ae04504dae7992",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ef\\efcef9eac1a45f24835739befef8af0f3e3c154dedf2c430c35c816144149f08.v001.json"
+}

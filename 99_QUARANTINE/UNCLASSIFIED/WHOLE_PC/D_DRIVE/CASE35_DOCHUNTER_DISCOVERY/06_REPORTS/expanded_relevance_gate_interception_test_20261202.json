@@ -1,0 +1,490 @@
+{
+  "schema": "govdoc.case35.expanded_relevance_gate_interception_test",
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T10:24:58Z",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "production_method": "RecursiveDiscovery._acquire_candidate",
+  "production_source": "C:\\Users\\PlayNexus\\govdoc-harvester\\govdoc\\discovery.py",
+  "mocked_network_only": true,
+  "real_http_calls": false,
+  "temporary_workspace": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-expanded-v7-qa2lrz49",
+  "case_count": 8,
+  "mock_fetch_call_count": 5,
+  "mock_fetch_urls": [
+    "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+    "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+    "https://example.edu/invalid-family-record.pdf",
+    "https://example.edu/redirected-family-record.pdf",
+    "https://example.edu/unavailable-family-record.pdf"
+  ],
+  "assertions": {
+    "status_paths_pass": true,
+    "gate_classifications_pass": true,
+    "invalid_pdf_validation_path_pass": true,
+    "rejected_and_blocked_paths_never_fetched": true,
+    "all_temp_files_inside_isolated_workspace": true,
+    "all_pass": true
+  },
+  "cases": [
+    {
+      "label": "direct",
+      "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "observed_gate": "DIRECTLY_RELEVANT",
+      "expected_status": "downloaded",
+      "observed_status": "downloaded",
+      "expected_classification": null,
+      "observed_classification": "SECONDARY_SOURCE",
+      "download_started": true,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-1",
+        "reference_key": null,
+        "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+        "status": "downloaded",
+        "http_status": 200,
+        "final_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+        "content_type": "text/html",
+        "filetype": "html",
+        "sha256": "3b3c57a660aaca882cc87912e1a1d2beb665920be62129ebd12387517099756c",
+        "size": 141,
+        "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-expanded-v7-qa2lrz49\\03_ACQUIRED_DOCUMENTS\\court_records\\3b3c57a660aaca882cc87912e1a1d2beb665920be62129ebd12387517099756c__129.html",
+        "classification": "SECONDARY_SOURCE",
+        "reason": "A public landing or catalogue page was retrieved; it is not the referenced binary record.",
+        "started_at": 1796207097.692207,
+        "finished_at": 1796207098.11552,
+        "payload": {
+          "result": {
+            "label": "direct",
+            "url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+            "title": "Re Anne Hamilton-Byrne [1995] 1 VR 129",
+            "snippet": "Judgment and court exhibits.",
+            "filetype": "record",
+            "result_key": "mock-result-1",
+            "doc_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html",
+            "result_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VR/1995/129.html"
+          },
+          "title_match": 0.0,
+          "text_match": false,
+          "identity_match": false,
+          "invalid": false,
+          "html_restricted": false
+        }
+      }
+    },
+    {
+      "label": "indirect",
+      "url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+      "expected_gate": "INVESTIGATIVE_LEAD",
+      "observed_gate": "INVESTIGATIVE_LEAD",
+      "expected_status": "downloaded",
+      "observed_status": "downloaded",
+      "expected_classification": null,
+      "observed_classification": "IDENTITY_MATCH_PENDING",
+      "download_started": true,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-2",
+        "reference_key": null,
+        "url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+        "status": "downloaded",
+        "http_status": 200,
+        "final_url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+        "content_type": "application/pdf",
+        "filetype": "pdf",
+        "sha256": "006cff5e53e83d32bfe05706758253f2e6eed3d863c8e925727a8414eca4ce45",
+        "size": 470,
+        "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-expanded-v7-qa2lrz49\\03_ACQUIRED_DOCUMENTS\\historical_archives\\006cff5e53e83d32bfe05706758253f2e6eed3d863c8e925727a8414eca4ce45__newhaven-eildon-records.pdf",
+        "classification": "IDENTITY_MATCH_PENDING",
+        "reason": "A candidate was acquired, but its title, identifier, and content have not established identity with the lead.",
+        "started_at": 1796207098.117035,
+        "finished_at": 1796207098.2850773,
+        "payload": {
+          "result": {
+            "label": "indirect",
+            "url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+            "title": "Newhaven children placement records near Lake Eildon",
+            "snippet": "Victoria Police FOI records and placement history.",
+            "filetype": "pdf",
+            "result_key": "mock-result-2",
+            "doc_url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf",
+            "result_url": "https://www.prov.vic.gov.au/archive/newhaven-eildon-records.pdf"
+          },
+          "title_match": 0.0,
+          "text_match": false,
+          "identity_match": false,
+          "invalid": false,
+          "html_restricted": false
+        }
+      }
+    },
+    {
+      "label": "irrelevant",
+      "url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+      "expected_gate": "IRRELEVANT",
+      "observed_gate": "IRRELEVANT",
+      "expected_status": "relevance_skipped",
+      "observed_status": "relevance_skipped",
+      "expected_classification": null,
+      "observed_classification": "IRRELEVANT",
+      "download_started": false,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-3",
+        "reference_key": null,
+        "url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+        "status": "relevance_skipped",
+        "classification": "IRRELEVANT",
+        "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+        "started_at": 1796207098.2850773,
+        "finished_at": 1796207098.287706,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "IRRELEVANT",
+            "score": 0.0,
+            "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+            "anchors": [],
+            "hosts": [
+              "www.govinfo.gov"
+            ],
+            "trusted_domain": true,
+            "document_like": true,
+            "documentary_connection": false,
+            "exact_reference_identifier": false,
+            "visible_text": "Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf https://www.govinfo.gov/content/pkg/UNRELATED.pdf pdf"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "mock-result-3",
+            "classification": "IRRELEVANT",
+            "score": 0.0,
+            "auto_acquire": false,
+            "queue_for_review": false,
+            "investigate_further": false,
+            "connection_type": "none",
+            "investigation_categories": [
+              "children_and_alleged_abuse"
+            ],
+            "relevant_people_entities": [],
+            "matched_terms": [],
+            "exact_passage": "Government annual report Unrelated Royal Commission child-welfare administration. Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+            "page": "",
+            "title": "Government annual report",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://www.govinfo.gov/content/pkg/UNRELATED.pdf",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "IRRELEVANT",
+              "score": 0.0,
+              "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+              "anchors": [],
+              "hosts": [
+                "www.govinfo.gov"
+              ],
+              "trusted_domain": true,
+              "document_like": true,
+              "documentary_connection": false,
+              "exact_reference_identifier": false,
+              "visible_text": "Government annual report Unrelated Royal Commission child-welfare administration. https://www.govinfo.gov/content/pkg/UNRELATED.pdf https://www.govinfo.gov/content/pkg/UNRELATED.pdf pdf"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:mock-result-3",
+            "input_fingerprint": "b807b0ea7ea5c6ce5d03483cb334a08fcbe43f93b3f351f21bbf9f7b4257dd02",
+            "revision": 1,
+            "observed_at": 1796207098.287706
+          },
+          "download_started": false
+        }
+      }
+    },
+    {
+      "label": "ambiguous_newhaven",
+      "url": "https://www.gov.uk/newhaven-annual-report.pdf",
+      "expected_gate": "UNRESOLVED_RELEVANCE",
+      "observed_gate": "UNRESOLVED_RELEVANCE",
+      "expected_status": "relevance_skipped",
+      "observed_status": "relevance_skipped",
+      "expected_classification": null,
+      "observed_classification": "UNRESOLVED_RELEVANCE",
+      "download_started": false,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-4",
+        "reference_key": null,
+        "url": "https://www.gov.uk/newhaven-annual-report.pdf",
+        "status": "relevance_skipped",
+        "classification": "UNRESOLVED_RELEVANCE",
+        "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+        "started_at": 1796207098.2894766,
+        "finished_at": 1796207098.2894766,
+        "payload": {
+          "gate": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "accepted": false,
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "anchors": [
+              "Newhaven"
+            ],
+            "hosts": [
+              "www.gov.uk"
+            ],
+            "trusted_domain": true,
+            "document_like": true,
+            "documentary_connection": false,
+            "exact_reference_identifier": false,
+            "visible_text": "Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf https://www.gov.uk/newhaven-annual-report.pdf pdf"
+          },
+          "classifier": {
+            "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+            "subject_type": "search_result",
+            "subject_id": "mock-result-4",
+            "classification": "UNRESOLVED_RELEVANCE",
+            "score": 24.0,
+            "auto_acquire": false,
+            "queue_for_review": true,
+            "investigate_further": true,
+            "connection_type": "none",
+            "investigation_categories": [
+              "institutions"
+            ],
+            "relevant_people_entities": [
+              "Newhaven"
+            ],
+            "matched_terms": [
+              "Newhaven"
+            ],
+            "exact_passage": "Newhaven annual meeting Local fundraising report. Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf https://www.gov.uk/newhaven-annual-report.pdf",
+            "page": "",
+            "title": "Newhaven annual meeting",
+            "original_filename": "",
+            "repository": "",
+            "source_url": "https://www.gov.uk/newhaven-annual-report.pdf",
+            "sha256": "",
+            "document_date": "",
+            "author_or_originating_organisation": "",
+            "source_doc_key": "",
+            "source_reference_key": "",
+            "source_lead": {
+              "source_doc_key": "",
+              "source_reference_key": "",
+              "reference_raw_text": "",
+              "reference_identifier": "",
+              "reference_url": "",
+              "source_document_title": ""
+            },
+            "rationale": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+            "gate": {
+              "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+              "accepted": false,
+              "classification": "UNRESOLVED_RELEVANCE",
+              "score": 24.0,
+              "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+              "anchors": [
+                "Newhaven"
+              ],
+              "hosts": [
+                "www.gov.uk"
+              ],
+              "trusted_domain": true,
+              "document_like": true,
+              "documentary_connection": false,
+              "exact_reference_identifier": false,
+              "visible_text": "Newhaven annual meeting Local fundraising report. https://www.gov.uk/newhaven-annual-report.pdf https://www.gov.uk/newhaven-annual-report.pdf pdf"
+            },
+            "evidence_quality": "insufficient",
+            "subject_key": "search_result:mock-result-4",
+            "input_fingerprint": "7901c493ace2fb0ed357e378e1e14517cd260059992509d00297f09086c66125",
+            "revision": 1,
+            "observed_at": 1796207098.2894766
+          },
+          "download_started": false
+        }
+      }
+    },
+    {
+      "label": "blocked_private_url",
+      "url": "http://127.0.0.1:9/private-record.pdf",
+      "expected_gate": null,
+      "observed_gate": null,
+      "expected_status": "blocked",
+      "observed_status": "blocked",
+      "expected_classification": null,
+      "observed_classification": "ACCESS_RESTRICTED",
+      "download_started": false,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-5",
+        "reference_key": null,
+        "url": "http://127.0.0.1:9/private-record.pdf",
+        "status": "blocked",
+        "classification": "ACCESS_RESTRICTED",
+        "reason": "private/local IP blocked: 127.0.0.1",
+        "started_at": 1796207098.2905128,
+        "finished_at": 1796207098.2905128
+      }
+    },
+    {
+      "label": "invalid_pdf",
+      "url": "https://example.edu/invalid-family-record.pdf",
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "observed_gate": "DIRECTLY_RELEVANT",
+      "expected_status": "downloaded",
+      "observed_status": "downloaded",
+      "expected_classification": "INVALID_OR_CORRUPT",
+      "observed_classification": "INVALID_OR_CORRUPT",
+      "download_started": true,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-6",
+        "reference_key": null,
+        "url": "https://example.edu/invalid-family-record.pdf",
+        "status": "downloaded",
+        "http_status": 200,
+        "final_url": "https://example.edu/invalid-family-record.pdf",
+        "content_type": "application/pdf",
+        "filetype": "pdf",
+        "sha256": "db76cba04a41a8b3fd72e3612670fa8be6f1aac4c20fe6e48df81fc91fb5dfbf",
+        "size": 39,
+        "local_path": "C:\\Users\\PlayNexus\\AppData\\Local\\Temp\\opencode\\case35-gate-expanded-v7-qa2lrz49\\04_VERIFICATION\\failed_verification\\db76cba04a41a8b3fd72e3612670fa8be6f1aac4c20fe6e48df81fc91fb5dfbf__invalid-family-record.pdf",
+        "classification": "INVALID_OR_CORRUPT",
+        "reason": "The downloaded bytes failed format or parser validation.",
+        "started_at": 1796207098.2905128,
+        "finished_at": 1796207098.329034,
+        "payload": {
+          "result": {
+            "label": "invalid_pdf",
+            "url": "https://example.edu/invalid-family-record.pdf",
+            "title": "Anne Hamilton-Byrne court record",
+            "snippet": "Judgment record.",
+            "filetype": "pdf",
+            "result_key": "mock-result-6",
+            "doc_url": "https://example.edu/invalid-family-record.pdf",
+            "result_url": "https://example.edu/invalid-family-record.pdf"
+          },
+          "title_match": 0.0,
+          "text_match": false,
+          "identity_match": false,
+          "invalid": true,
+          "html_restricted": false
+        }
+      }
+    },
+    {
+      "label": "redirect_blocked",
+      "url": "https://example.edu/redirected-family-record.pdf",
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "observed_gate": "DIRECTLY_RELEVANT",
+      "expected_status": "blocked",
+      "observed_status": "blocked",
+      "expected_classification": null,
+      "observed_classification": "ACCESS_RESTRICTED",
+      "download_started": false,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-7",
+        "reference_key": null,
+        "url": "https://example.edu/redirected-family-record.pdf",
+        "status": "blocked",
+        "http_status": null,
+        "final_url": "http://127.0.0.1:9/private-record.pdf",
+        "content_type": "text/html",
+        "classification": "ACCESS_RESTRICTED",
+        "reason": "redirect destination rejected: private/local IP blocked: 127.0.0.1",
+        "started_at": 1796207098.329034,
+        "finished_at": 1796207098.330554
+      }
+    },
+    {
+      "label": "fetch_error",
+      "url": "https://example.edu/unavailable-family-record.pdf",
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "observed_gate": "DIRECTLY_RELEVANT",
+      "expected_status": "failed",
+      "observed_status": "failed",
+      "expected_classification": null,
+      "observed_classification": "UNABLE_TO_VERIFY",
+      "download_started": true,
+      "outcome": {
+        "run_id": "case35-expanded-gate-v7-test",
+        "result_key": "mock-result-8",
+        "reference_key": null,
+        "url": "https://example.edu/unavailable-family-record.pdf",
+        "status": "failed",
+        "classification": "UNABLE_TO_VERIFY",
+        "error": "RuntimeError: mocked upstream fetch failure",
+        "started_at": 1796207098.332085,
+        "finished_at": 1796207098.3331087
+      }
+    }
+  ],
+  "live_database_snapshot_before": {
+    "database_sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+    "documents": 1014,
+    "acquisition_attempts": 269,
+    "audit_events": 76647,
+    "checkpoints": 100,
+    "search_queue": 193793,
+    "search_results": 9603,
+    "documents_status": {
+      "processed": 1014
+    },
+    "acquisition_status": {
+      "downloaded": 93,
+      "duplicate": 3,
+      "failed": 173
+    },
+    "latest_run": {
+      "run_id": "case35-discovery-20261202",
+      "status": "paused",
+      "finished_at": 1796199668.8552456,
+      "stop_reason": "operator paused for critical relevance-gate repair; acquired outputs preserved until explicit deletion audit"
+    }
+  },
+  "live_database_snapshot_after": {
+    "database_sha256": "91153fcb802a05592ecd22f649ff6642a142c86a55a7b278b0afaa340e12c0f7",
+    "documents": 1014,
+    "acquisition_attempts": 269,
+    "audit_events": 76647,
+    "checkpoints": 100,
+    "search_queue": 193793,
+    "search_results": 9603,
+    "documents_status": {
+      "processed": 1014
+    },
+    "acquisition_status": {
+      "downloaded": 93,
+      "duplicate": 3,
+      "failed": 173
+    },
+    "latest_run": {
+      "run_id": "case35-discovery-20261202",
+      "status": "paused",
+      "finished_at": 1796199668.8552456,
+      "stop_reason": "operator paused for critical relevance-gate repair; acquired outputs preserved until explicit deletion audit"
+    }
+  },
+  "live_database_unchanged": true,
+  "live_database_mutation_detected": false,
+  "production_acquisition_resumed": false
+}

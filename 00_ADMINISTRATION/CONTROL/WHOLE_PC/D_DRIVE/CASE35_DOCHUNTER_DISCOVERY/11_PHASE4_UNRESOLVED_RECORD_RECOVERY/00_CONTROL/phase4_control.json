@@ -1,0 +1,31 @@
+﻿{
+    "schema":  "case35.phase4.control",
+    "schema_version":  1,
+    "phase":  "PHASE4_UNRESOLVED_RECORD_RECOVERY",
+    "created_at_utc":  "2026-12-02T13:59:13.9033631Z",
+    "status":  "ACTIVE_DOCUMENTARY_RECOVERY",
+    "phase3_status":  "CLOSED_IMMUTABLE_REFERENCE",
+    "phase3_workspace":  "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY",
+    "phase3_manifest":  "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\11_PHASE4_UNRESOLVED_RECORD_RECOVERY\\00_CONTROL\\phase3_immutable_evidence_manifest.csv",
+    "phase3_file_count":  187,
+    "phase3_total_bytes":  6074041,
+    "authorization_boundary":  {
+                                   "phase1_resume_authorized":  false,
+                                   "phase2_outputs_modification_authorized":  false,
+                                   "phase2_mass_acquisition_authorized":  false,
+                                   "phase4_target_specific_acquisition_authorized":  true,
+                                   "physical_or_restricted_record_access_authorized":  false,
+                                   "access_control_bypass_authorized":  false,
+                                   "broad_discovery_authorized":  false,
+                                   "commit_authorized":  false,
+                                   "push_authorized":  false
+                               },
+    "controls":  [
+                     "Apply case35-relevance-gate-2026-12-02.v7 before each target-specific acquisition.",
+                     "Treat PROV HTTP 202 WAF shells as unavailable acquisition attempts, never catalogue evidence.",
+                     "Keep Kew/East Kew Newhaven Private Hospital separate from St Pauls/Newhaven, Phillip Island.",
+                     "Do not modify Phase 3, Phase 2, baseline, originals, protected databases, or restricted-record boundaries.",
+                     "Document metadata and source-linked records separately from examined record contents.",
+                     "No mass acquisition, access-control bypass, or network route outside documented public interfaces."
+                 ]
+}

@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155289.4042902,
+  "sha256": "467764e949c6b7a5ff62cba5f500cdcebd6cfa9299a495063d0279f20fcb1e4d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0200.pdf",
+    "name": "CTJH.221.10004.0200.pdf",
+    "size": 84054,
+    "mtime": 1795423745.1044686,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0200.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0200.pdf",
+      "retrieved_at": "2026-12-01T20:01:29Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0200.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10004.0200",
+      "CTJH.221.10004.0201",
+      "CTJH.221.10004.0202",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0200.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0200.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 84054,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "†˛ÓI‚ﬁ®H”46PÿÜgÏ",
+      "øušå\f@/A·×èÖèD†'"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155452+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155452+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:52",
+      "xmp_modify_date": "2015-11-10T04:54:52",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:52",
+      "xmpmm_document_id": "uuid:130601e4-7488-481c-b879-2a69486e6e8f",
+      "xmpmm_instance_id": "uuid:b7447455-fc80-4128-8396-bfdf205cf9df",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1471,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1420,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 797,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e479a9e9d0477f210be143ab0abfdf15a61447cf3fd755646065b20f300ff44c",
+    "text_chars": 3690,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\46\\467764e949c6b7a5ff62cba5f500cdcebd6cfa9299a495063d0279f20fcb1e4d.v001.txt",
+    "text": "CTJH.221.10004.0200\n( \nMEETING OF THE DIOCESAN CONSULTORS \nat Raheen \non 17th, 18th, and 22nd February, 1972 \nPresent: Most Rev, J, R. Knox, D.D. \nMinutes: \nMost Rev, J, Cullinane, D,D.~,G,,E,V, P,P,, \nRt, Rev, Mgr, L, Clarke, V,G,,E,V, \nRt, Rev, Mgr, J, Murray, E,V,,P,P, \nRt, Rev, Mgr, E, Fennessy, P,P,, \nRt, Rev, Mgr, D. O'Callaghan, P,P,, \nVery Rev, J,A, Kelly, E,V,,P,P, \nVery Rev, E, Perkins, E,V,,P,P., \nVery Rev, M, Ra£ter, E,V,,P,P, \nVery Rev. J, O'Connell, E,V, \nRev, D. Conquest, P,P, \nRev, W, 0 1 Driscoll, P.P. \nRev, M. Fitzpatridk, \nminutes 0£ meeting 0£ lst February, 1972 read and \ncon£irmed \nCorrespondence: read and accepted, \nAppointments: \nPA.STORES EMERITI \nRev. T, Considine •••••••••••••• East Malvern \nRev. D, Daly •••••••••.••• • Morelan.d \nRev, w. Ebsworth •••••••••••••• Toorak \nRev. p, Fennessy ••••••••••••• • Brighton \nRev. B. Geoghegan .••.•••.....•. Ivanhoe \nRev. J, Lande •••••••••••••• Gordon \nRev. J, Norris •••••••••••••• Co burg \nPArish priests \nAshburton \nBrighton \nCo burg \nDromana \nFawkner North \nGordon \nIvanhoe \nMalvern East \nMelbourne North \nMooroolbark \nMoreland \nPreston West \nRingwood East \nRingwood North \nst. Albans South \nSpotswood \nRev, P, Smith \nRev, J, J, Murphy \nRev, B. Wallis \nRev, J, Woodcock (New parish) \nRev. P. Kane \nRev, Ii, J, Hayes \nRev, J, Connellan \nRev, F. Doolan \nRev. C. Ca£arella \nRev, K, Manning \nRev. M, L, Long \nRev. T. White \nRev, M, Kelleher \nRev, J, Nippard \nRev, A, Guelen \nRev, J, O'Callaghan \nCTJH.221.10004.0201\n( \n2 \nParish Priests (con'd) \nThornbury \nToorak \nRev, A, K, Ryan \nRev. H. Leonard \nADMINISTRATOR \nBrunswick North Rev. S, Dimattina \nASSISTANT PRIESTS \nSt, Patrick's Cathedral \nMelbourne (Bourke St, West) \nAl tona \nBacchus Marsh \nBalwyn North \nBentleigh \nBlackburn \nBornnia \nBox Hill North \nBroadmeadows \nCaul:field South \nCheltenham \nCollingwood \nDallas \nFawkner \nGarden vale \nGeelong \nGeelong North \nGlenhuntly \nMaidstone \nMani:fold \nMoonee Ponds \nMoreland \nMount Waverley \nParkville \nPreston \nSt. Albans \nSandringham \nThornbury East \nWattle Park \nWerribee \nWilliams town \nYarraville \nRev, B. Dillon \nRev, P. Wintle \nRev. P. Searson \nRev, F. Milburn \nRev. T. Pidoto \nRev. P. Connell \nRev, R. Pitts \nRev. F. Bellett \nRev, F. x. Ellul \nRev, E. Teal \nRev. J. Mc En tee \nRev, P. Gurry \nRev, A. Spierings \nRev, K. Cronan \nRev. M. Wheel er \nRev. P. James \nRev, S. Chao \nRev, I, Waters \nRev. T. Kean \nRev. L. \nRev. E. \nRev. M. \nVan der Geest \nSmith \nLeahy \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev, \nRev, \nRev. \nRev. \nRev. \nRev. \nRev, \nB. Glasheen \nM, Craw.ford \nG. Medici \nB. Brophy \nB. Donohue \nK. Larkins \nJ, Van Suylen \np, Priestley \nM. \nL. \nGlennon \nSaleeba \nG, McKernan \nN, Fasciale \nG, Baron \nRev. s. Sas \nCORPUS CHRISTI COLLEGE, GLEN WAVERLEY \nRector \nVice Rector, Director \no:f Spiritual Formation -\nModerator and Pre:fect \nin Charge o:f House \nRev, K. Mogg \nRev. B. M, Fitzpatrick \nRev, T, Furey \nCTJH.221.10004.0202\n( \n( \n' \nCorpus Christi College, Glen Waverley (con1 d) \nModerator and Prefect \np£ Studies \nDIOCESAN CHAPLAINS \nChrist College, Chadstone \nYoung Christian Workers (Girls) \nYoung Christian Students \n\" \" \" \nCatholic Dea£: (part time) \n\"' .. .. .. \" .. \" \" \nRev, K, Eaton \nRev. J, Nicholson \n- Rev. M. Casey \n- Rev. M. Morgan (Part \n- Rev. E, Smith \"' \n- Rev • P. Robinson \n- Rev. M. Richardson \n- Rev. w. Wilson \ntime) \n\"' \nCatholic Relief (Melbourne) - Rev. L, Thomas (Assistant \nRESIDENCES OF PRIESTS ON SPECIAL DUTIES \nOzanam House (Nth Melb) Rev. F. Martin \nCamberwell South Rev. J, B. Gwillim \nMoreland Rev. B. Bainbridge \nBrunswick West Rev, B, McMahon \nDoncaster Rev. P. Garland \nDirector: \nThese appointments become effective as from midday on Saturday \n4th March, 1972, ",
+    "text_excerpt": "CTJH.221.10004.0200\n( \nMEETING OF THE DIOCESAN CONSULTORS \nat Raheen \non 17th, 18th, and 22nd February, 1972 \nPresent: Most Rev, J, R. Knox, D.D. \nMinutes: \nMost Rev, J, Cullinane, D,D.~,G,,E,V, P,P,, \nRt, Rev, Mgr, L, Clarke, V,G,,E,V, \nRt, Rev, Mgr, J, Murray, E,V,,P,P, \nRt, Rev, Mgr, E, Fennessy, P,P,, \nRt, Rev, Mgr, D. O'Callaghan, P,P,, \nVery Rev, J,A, Kelly, E,V,,P,P, \nVery Rev, E, Perkins, E,V,,P,P., \nVery Rev, M, Ra£ter, E,V,,P,P, \nVery Rev. J, O'Connell, E,V, \nRev, D. Conquest, P,P, \nRev, W, 0 1 Driscoll, P.P. \nRev, M. Fitzpatridk, \nminutes 0£ meeting 0£ lst February, 1972 read and \ncon£irmed \nCorrespondence: read and accepted, \nAppointments: \nPA.STORES EMERITI \nRev. T, Considine •••••••••••••• East Malvern \nRev. D, Daly •••••••••.••• • Morelan.d \nRev, w. Ebsworth •••••••••••••• Toorak \nRev. p, Fennessy ••••••••••••• • Brighton \nRev. B. Geoghegan .••.•••.....•. Ivanhoe \nRev. J, Lande •••••••••••••• Gordon \nRev. J, Norris •••••••••••••• Co burg \nPArish priests \nAshburton \nBrighton \nCo burg \nDromana \nFawkner North \nGordon \nIvanhoe \nMalvern East \nMelbourne North \nMooroolbark \nMoreland \nPreston West \nRingwood East \nRingwood North \nst. Albans South \nSpotswood \nRev, P, Smith \nRev, J, J, Murphy \nRev, B. Wallis \nRev, J, Woodcock (New parish) \nRev. P. Kane \nRev, Ii, J, Hayes \nRev, J, Connellan \nRev, F. Doolan \nRev. C. Ca£arella \nRev, K, Manning \nRev. M, L, Long \nRev. T. White \nRev, M, Kelleher \nRev, J, Nippard \nRev, A, Guelen \nRev, J, O'Callaghan \nCTJH.221.10004.0201\n( \n2 \nParish Priests (con'd) \nThornbury \nToorak \nRev, A, K, Ryan \nRev. H. Leonard \nADMINISTRATOR \nBrunswick North Rev. S, Dimattina \nASSISTANT PRIESTS \nSt, Patrick's Cathedral \nMelbourne (Bourke St, West) \nAl tona \nBacchus Marsh \nBalwyn North \nBentleigh \nBlackburn \nBornnia \nBox Hill North \nBroadmeadows \nCaul:field South \nCheltenham \nCollingwood \nDallas \nFawkner \nGarden vale \nGeelong \nGeelong North \nGlenhuntly \nMaidstone \nMani:fold \nMoonee Ponds \nMoreland \nMount Waverley \nParkville \nPreston \nSt. Albans \nSandringham \nThornbury East \nWattle Park \nWerribee \nWilliams town \nYarraville \nRev, B. Dillon \nRev, P. Wintle \nRev. P. Searson \nRev, F. Milburn \nRev. T. Pidoto \nRev. P. Connell \nRev, R. Pitts \nRev. F. Bellett \nRev, F. x. Ellul \nRev, E. Teal \nRev. J. Mc En tee \nRev, P. Gurry \nRev, A. Spierings \nRev, K. Cronan \nRev. M. Wheel er \nRev. P. James \nRev, S. Chao \nRev, I, Waters \nRev. T. Kean \nRev. L. \nRev. E. \nRev. M. \nVan der Geest \nSmith \nLeahy \nRev. \nRev. \nRev. \nRev. \nRev. \nRev. \nRev, \nRev, \nRev. \nRev. \nRev. \nRev. \nRev, \nB. Glasheen \nM, Craw.ford \nG. Medici \nB. Brophy \nB. Donohue \nK. Larkins \nJ, Van Suylen \np, Priestley \nM. \nL. \nGlennon \nSaleeba \nG, McKernan \nN, Fasciale \nG, Baron \nRev. s. Sas \nCORPUS CHRISTI COLLEGE, GLEN WAVERLEY \nRector \nVice Rector, Director \no:f Spiritual Formation -\nModerator and Pre:fect \nin Charge o:f House \nRev, K. Mogg \nRev. B. M, Fitzpatrick \nRev, T, Furey \nCTJH.221.10004.0202\n( \n( \n' \nCorpus Christi College, Glen Waverley (con1 d) \nModerator and Prefect \np£ Studies \nDIOCESAN CHAPLAINS \nChrist College, Chadstone \nYoung Christian Workers (Girls) \nYoung Christian Students \n\" \" \" \nCatholic Dea£: (part time) \n\"' .. .. .. \" .. \" \" \nRev, K, Eaton \nRev. J, Nicholson \n- Rev. M. Casey \n- Rev. M. Morgan (Part \n- Rev. E, Smith \"' \n- Rev • P. Robinson \n- Rev. M. Richardson \n- Rev. w. Wilson \ntime) \n\"' \nCatholic Relief (Melbourne) - Rev. L, Thomas (Assistant \nRESIDENCES OF PRIESTS ON SPECIAL DUTIES \nOzanam House (Nth Melb) Rev. F. Martin \nCamberwell South Rev. J, B. Gwillim \nMoreland Rev. B. Bainbridge \nBrunswick West Rev, B, McMahon \nDoncaster Rev. P. Garland \nDirector: \nThese appointments become effective as from midday on Saturday \n4th March, 1972, "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10004.0200",
+        "CTJH.221.10004.0201",
+        "CTJH.221.10004.0202"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10004.0200",
+        "CTJH.221.10004.0201",
+        "CTJH.221.10004.0202"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Rev",
+        "Moreland"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<811DD3499193AE488E343650FFDC67CF><F8759DE50C402F41B7D7E8D6E8448127>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10004.0200 ("
+    ]
+  },
+  "analysis_fingerprint": "cee42618331e04eba4001ac63fbe797d71f31a68e3d5bf9a400676e4d9552862",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\46\\467764e949c6b7a5ff62cba5f500cdcebd6cfa9299a495063d0279f20fcb1e4d.v001.json"
+}

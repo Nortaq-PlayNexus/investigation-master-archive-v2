@@ -1,0 +1,134 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145299.2758229,
+  "sha256": "dbebe17e654ad11e047909c9c622a5a1d12dac83f1e231f8ce535ecc7efc3509",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0159.pdf",
+    "name": "COM.0172.0001.0159.pdf",
+    "size": 11599,
+    "mtime": 1795421776.2302153,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0159.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0159.pdf",
+      "retrieved_at": "2026-12-01T17:14:59Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0159.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0159"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 11599,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114429+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:21 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1186,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "d9c05b4cf1a719bb44a1bbf30aa2392ed4795370ffeda1172bbccd8c03462178",
+    "text_chars": 1186,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\db\\dbebe17e654ad11e047909c9c622a5a1d12dac83f1e231f8ce535ecc7efc3509.v001.txt",
+    "text": "P.O. Box 34,\nDoveton. 3177\nPhone: 7424317\nMost RevT F Little,S T DArchbishop ofMelbourne,CatholicDiocesanCentre,EAST MELBOURNE.\nYour Grace,\nHolyFamilyParish\nDOVETON\nPresbytery:\n21 BottlebrushDrive,\nDoveton\n31st October,1986.\nA thousanddays in theservice ofthe Lordand ministryof Hispeople here atDoveton hasresulted ina number ofdebits whichyou listed forme. The credits inthat periodare eternallyrecorded, butmostly unlistedas testimony in my regard.\nThe debitsare largelyeithertrivial,unfoundedor unableto be easily refuted.Undoubtedlythere havebeen mistakesanderrors ofjudgment, but these donot amountto a validreason formy resignation.Thus I haveno intention --f doingso, nor do Iconsideryou would wishthis.\nNevertheless,in view ofthe currentsituation,which ispastorally harmful toour ParishCommunity, thesimplestsolution mightwell beto seek a transferto a suitableParish, whereI cancontinuemy priestlyministry in a more harmonious environment.This couldalso defusethe localantipathy,being instigated byso smalla percentageof people.\nYour prayerfulsupport isdeeplyappreciated,\nWithevery Blessingand goodwishes,\nSincerely inChrist,\n6. sd-ene\nPeter LSearson\nPASTOR.\nCOM.0172.0001.0159",
+    "text_excerpt": "P.O. Box 34,\nDoveton. 3177\nPhone: 7424317\nMost RevT F Little,S T DArchbishop ofMelbourne,CatholicDiocesanCentre,EAST MELBOURNE.\nYour Grace,\nHolyFamilyParish\nDOVETON\nPresbytery:\n21 BottlebrushDrive,\nDoveton\n31st October,1986.\nA thousanddays in theservice ofthe Lordand ministryof Hispeople here atDoveton hasresulted ina number ofdebits whichyou listed forme. The credits inthat periodare eternallyrecorded, butmostly unlistedas testimony in my regard.\nThe debitsare largelyeithertrivial,unfoundedor unableto be easily refuted.Undoubtedlythere havebeen mistakesanderrors ofjudgment, but these donot amountto a validreason formy resignation.Thus I haveno intention --f doingso, nor do Iconsideryou would wishthis.\nNevertheless,in view ofthe currentsituation,which ispastorally harmful toour ParishCommunity, thesimplestsolution mightwell beto seek a transferto a suitableParish, whereI cancontinuemy priestlyministry in a more harmonious environment.This couldalso defusethe localantipathy,being instigated byso smalla percentageof people.\nYour prayerfulsupport isdeeplyappreciated,\nWithevery Blessingand goodwishes,\nSincerely inChrist,\n6. sd-ene\nPeter LSearson\nPASTOR.\nCOM.0172.0001.0159"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0159"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refuted.Undoubtedlythere"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "P.O. Box 34, Doveton. 3177"
+    ]
+  },
+  "analysis_fingerprint": "677bec41cbf4f865a91bb5b5b87d27a44ababb53336418708e0ef0a29cd01baa",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\db\\dbebe17e654ad11e047909c9c622a5a1d12dac83f1e231f8ce535ecc7efc3509.v001.json"
+}

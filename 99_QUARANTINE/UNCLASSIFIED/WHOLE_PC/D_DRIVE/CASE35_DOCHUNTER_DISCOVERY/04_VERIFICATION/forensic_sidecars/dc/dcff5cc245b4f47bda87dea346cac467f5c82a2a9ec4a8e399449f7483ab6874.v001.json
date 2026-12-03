@@ -1,0 +1,187 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796147738.0384245,
+  "sha256": "dcff5cc245b4f47bda87dea346cac467f5c82a2a9ec4a8e399449f7483ab6874",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06038.0126_R.pdf",
+    "name": "CTJH.221.06038.0126_R.pdf",
+    "size": 225566,
+    "mtime": 1795422282.321535,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06038.0126_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06038.0126_R.pdf",
+      "retrieved_at": "2026-12-01T17:55:37Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06038.0126_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06038.0126_R",
+      "CTJH.221.06038.0127_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06038.0126_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06038.0126_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 225566,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "6efaa204b1b58249a98bff82122efe7f",
+        "truncated": false
+      },
+      {
+        "hex": "6b4faec016ca604486d6ad414bc3acef",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184353+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184353+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:53",
+      "xmp_modify_date": "2015-11-11T07:43:53",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:53",
+      "xmpmm_document_id": "uuid:f74579b0-a12e-4fbc-a79e-4b288794c9fa",
+      "xmpmm_instance_id": "uuid:61b0abf9-5952-427e-8668-f4c7472ed670",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2542,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.0,
+            "top": 852.0,
+            "width": 617.0,
+            "height": 865.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.0,
+            "top": 852.0,
+            "width": 617.0,
+            "height": 865.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2195,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.84,
+            "top": 851.08,
+            "width": 617.84,
+            "height": 864.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.84,
+            "top": 851.08,
+            "width": 617.84,
+            "height": 864.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "7f4f8ec8d8d549a591662aba91fdb71dcf6d1e17782bedb60879b97fff01f3b1",
+    "text_chars": 4738,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\dc\\dcff5cc245b4f47bda87dea346cac467f5c82a2a9ec4a8e399449f7483ab6874.v001.txt",
+    "text": "REDACTED \nVERMONT VIC 3133 \n2nd Deeember 1992 \nMr R Adams \nPrincipal \nHoly Family School \nDOVETON VIC 3177 \nDear Mr Adams \nYour letter dated 24th November, 1992, came as quite a shock, as you had previously given no indication of listed grievances. \nFollowing our discussion on 25th November, 1992, in which you gave examples of your grievances, I have given them thought, and present clarification for the record. \n1. If parents have complained, they have not been referred to me, and as you have not disclosed who they are, there is not much I can say. \nEarly in the year, one parent requested transfer of her ~hild to another class when her child had been behaving inappropriately throughout the school environment and particularly in class. This was a most suitable request, due to the clash between two children who were vying for the position of \"top-dog\" in the classroom. I, too, have had complaints from parents gravely concerned about their children suffering, because of disruptive and aggressive behaviour, in the classroom and on the playground, from certain children with difficult problems. \n2. I did not refuse to discuss a child's inappropriate behaviour with the child's parent. I expressed to you a reluctance to do so, and asked if you would consider attending to the matter. I received no indication that you would not. There were two reasons for my request. The first one is that this parent is the one most notorious in the school for confronting teachers, and often not in a pleasant way. Secondly, her child was not a member of my class, but of a class 1 was requested to oversee whilst a teacher was on an RE inservice for the afternoon. However, the following day when you asked me to see her I did so. \n3. I did not name the child nor discuss the incident in front of the parent. Colleagues attest to this. After speaking with you about it after school, I went to the staff room and reported that you would deal with it in the morning. Unbeknown to me, the parent was sitting in the staff room, not the waiting area in· th~ office. Colleagues indicated to me that she was present, and I quickly picked up their ·cue and entered into a brief discussion on a totally different topic. I then left the room after a few minutes, as I had night school to attend. If the mother intuitively sensed it was her child, I am not surprised, in view of the sequence of events surrounding this child's problem at the time. I understand your concern at potential for what you allege to have happened. \n.../2 \nCTJH.221.06038.0126_R\n• \n• \n-2-\n4. A certain child was removed and sent to you more than once earlier in the year. Once a policy was developed between the Social Worker, yourself and myself of putting the onus on him, that policy was followed to the best of my ability thereafter. \n5. \nThe example given to me in our discussion on 2Sth November, 1992 was something another colleague organised, and as far as I knew, in conjunction with you. \nThe incident you mentioned in the above discussion also was being on the telephone after the bell at lunch time. \nIn response to requests from colleagues that as their Union Representative I contact the Union, before the first of recent industrial action. Colleagues had previously arranged to cover my classroom situation should the return call continue a little past bell time. I was not aware at the time that this was inappropriate, but will see that this does not need to happen again. \nIt has been a difficult year with problems both in school and out, bringing varied stresses, and with the many and varied demands of daily life it is not always possible to get everything right. \nIn my view, many of these stresses have their origin in our difficult economic times which often place an intolerable burden on many families. I believe also ·that these stresses are too often projected onto teachers, impacting ultimately on all of us in the school system. I admit finding this very difficult at times, however, I believe that we can and must work together to address these issues. \nTo achieve this, I believe we need to work harder together which means more open communication and co-operation. In our discussion on 25th November, 1992, you also alluded to communication problems in the school which need to be addressed. As I see the grievances in your letter pr~ominantly in terms of communication problems, I am keen to find more effective ways of communicating expectations, developing clearer guidelines, problem solving and planning. I am looking forward with optimism to working together even more effectively towards common goals of excellence in Catholic education at Holy Family School in the future. \nYours sincerely \nCARMEL M GIDDINGS \nCTJH.221.06038.0127_R",
+    "text_excerpt": "REDACTED \nVERMONT VIC 3133 \n2nd Deeember 1992 \nMr R Adams \nPrincipal \nHoly Family School \nDOVETON VIC 3177 \nDear Mr Adams \nYour letter dated 24th November, 1992, came as quite a shock, as you had previously given no indication of listed grievances. \nFollowing our discussion on 25th November, 1992, in which you gave examples of your grievances, I have given them thought, and present clarification for the record. \n1. If parents have complained, they have not been referred to me, and as you have not disclosed who they are, there is not much I can say. \nEarly in the year, one parent requested transfer of her ~hild to another class when her child had been behaving inappropriately throughout the school environment and particularly in class. This was a most suitable request, due to the clash between two children who were vying for the position of \"top-dog\" in the classroom. I, too, have had complaints from parents gravely concerned about their children suffering, because of disruptive and aggressive behaviour, in the classroom and on the playground, from certain children with difficult problems. \n2. I did not refuse to discuss a child's inappropriate behaviour with the child's parent. I expressed to you a reluctance to do so, and asked if you would consider attending to the matter. I received no indication that you would not. There were two reasons for my request. The first one is that this parent is the one most notorious in the school for confronting teachers, and often not in a pleasant way. Secondly, her child was not a member of my class, but of a class 1 was requested to oversee whilst a teacher was on an RE inservice for the afternoon. However, the following day when you asked me to see her I did so. \n3. I did not name the child nor discuss the incident in front of the parent. Colleagues attest to this. After speaking with you about it after school, I went to the staff room and reported that you would deal with it in the morning. Unbeknown to me, the parent was sitting in the staff room, not the waiting area in· th~ office. Colleagues indicated to me that she was present, and I quickly picked up their ·cue and entered into a brief discussion on a totally different topic. I then left the room after a few minutes, as I had night school to attend. If the mother intuitively sensed it was her child, I am not surprised, in view of the sequence of events surrounding this child's problem at the time. I understand your concern at potential for what you allege to have happened. \n.../2 \nCTJH.221.06038.0126_R\n• \n• \n-2-\n4. A certain child was removed and sent to you more than once earlier in the year. Once a policy was developed between the Social Worker, yourself and myself of putting the onus on him, that policy was followed to the best of my ability thereafter. \n5. \nThe example given to me in our discussion on 2Sth November, 1992 was something another colleague organised, and as far as I knew, in conjunction with you. \nThe incident you mentioned in the above discussion also was being on the telephone after the bell at lunch time. \nIn response to requests from colleagues that as their Union Representative I contact the Union, before the first of recent industrial action. Colleagues had previously arranged to cover my classroom situation should the return call continue a little past bell time. I was not aware at the time that this was inappropriate, but will see that this does not need to happen again. \nIt has been a difficult year with problems both in school and out, bringing varied stresses, and with the many and varied demands of daily life it is not always possible to get everything right. \nIn my view, many of these stresses have their origin in our difficult economic times which often place an intolerable burden on many families. I believe also ·that these stresses are too often projected onto teachers, impacting ultimately on all of us in the school system. I admit finding this very difficult at times, however, I believe that we can and must work together to address these issues. \nTo achieve this, I believe we need to work harder together which means more open communication and co-operation. In our discussion on 25th November, 1992, you also alluded to communication problems in the school which need to be addressed. As I see the grievances in your letter pr~ominantly in terms of communication problems, I am keen to find more effective ways of communicating expectations, developing clearer guidelines, problem solving and planning. I am looking forward with optimism to working together even more effectively towards common goals of excellence in Catholic education at Holy Family School in the future. \nYours sincerely \nCARMEL M GIDDINGS \nCTJH.221.06038.0127_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06038.0126_R",
+        "CTJH.221.06038.0127_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06038.0126_R",
+        "CTJH.221.06038.0127_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "REDACTED VERMONT VIC 3133"
+    ]
+  },
+  "analysis_fingerprint": "a5629eda01f3ed74d0b33a1e67f3ae73b3c97e4af0caeab2835f35f49b672247",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\dc\\dcff5cc245b4f47bda87dea346cac467f5c82a2a9ec4a8e399449f7483ab6874.v001.json"
+}

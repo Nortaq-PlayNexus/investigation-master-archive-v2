@@ -1,0 +1,188 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155027.3529851,
+  "sha256": "6959bb978bd73a7e4312d295a95d79af957add41209d14187005b2b75c11d5e3",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06064.0175_R.pdf",
+    "name": "CTJH.221.06064.0175_R.pdf",
+    "size": 1212056,
+    "mtime": 1795423707.7219696,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06064.0175_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06064.0175_R.pdf",
+      "retrieved_at": "2026-12-01T19:57:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06064.0175_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06064.0175_R",
+      "CTJH.221.06064.0176_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06064.0175_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06064.0175_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1212056,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ª}ÓMÍ\u0005²A−séIðt+Ò",
+      "•aç\u0003*ô4I‰eÑÈ·\râw"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151120151126+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120151126+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "20/11/2015",
+      "/iCourts.Stamper.Time": "3:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T04:11:26",
+      "xmp_modify_date": "2015-11-20T04:11:26",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T04:11:26",
+      "xmpmm_document_id": "uuid:1bb1dfe0-ecf3-46a6-920c-18936dab3367",
+      "xmpmm_instance_id": "uuid:5db124f2-d40c-4f73-adb2-9cafd1520870",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2679,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 612.04,
+            "top": 857.32,
+            "width": 625.04,
+            "height": 870.32
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 23,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 855.4,
+            "top": 608.68,
+            "width": 868.4,
+            "height": 621.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 855.4,
+            "top": 608.68,
+            "width": 868.4,
+            "height": 621.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6eafae5b69fa1d5d90e184f6c885ccd49230d0ae4eecc7d415fdbbca3d697020",
+    "text_chars": 2703,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\69\\6959bb978bd73a7e4312d295a95d79af957add41209d14187005b2b75c11d5e3.v001.txt",
+    "text": "FATHER RONALD PICKERING STATEMENT \n1. On 12 January 1978, Father Ronald Pickering was appointed pari.sh priest of St James' Parish, \nGardenvale. In May 1993, Father Pickering sought to retire as parish priest and to move to \nTasmania . His request was granted and he ceased to be a parish priest, but on condition that he \nwas to be the administrator of the parish until 30 June 1993. In late May 1993, without warning \nor notice, Father Pickering left the parish for England and according to our records never \nreturned to Australia. At no time prior to this had there been any complaints made to the \nArchbishop about alleged sexual abuse by Father Ronald Pickering. \n2. In late December 1993, the Archdiocese received a letter from solicitors acting for a person who \nalleged he had been sexually abuse by Father Pickering. \n3. In early January 1994, the Archbishop wrote to Father Pickering in the UK removing his faculties \nto act as a priest. \n4. The Archdiocese received a request from a Bishop in England for information concerning the \nstatus of Father Pickering, who w.as offering to act as a priest. This Bishop was provided with a \ncopy of the Archbishop's January 1994 letter to Father Pickering and the Archbishop indicated \nthat the letter could also be provided to any other Bishop in the UK seeking information as to \nthe status of Father Pickering. \n5. Father Pickering died in England on 16 June 2009. \n6. Following the appointment on 30 October 1996 of Mr Peter O'Callaghan QC as the Independent \nCommission appointed by th~ Archbishop to investigate allegations of sexual abuse within the \nMelbourn.e Archdiocese, the Commissioner has received complaints from fi/iee~ictims who \nallege that they were abused by Ronald Pickering. \n7. .The Commissioner was satisfied that abuse had occurred in each case. ~en..o£-ttle victims \nhave received ex gratia com~.ensation · . .JtJJ (INSERT~ \n(!}:!.E-5€_YJC1~.£~~P~-I£-Er. \n8. The Archdiocese would encourage any person with knowledge concerning misconduct by Father \nPickering to contact the Independent Commissioner. \n9. As Archbishop, I acknowledge the hurt and distress of all victims of clergy abuse. I remain \ncommitted to the measures that have been in place in the Melbourne Archdiocese since October \n1996 to investigate allegations of abuse and to provide assistance to victims. These include the \nappointment of the Independent Commissioner, access to the Compensation Panel and to the \nprovision of counselling and assistance for victims through Carelink. The Archdiocese is totally \ncommitted to continuation of this work to address allegations of sexual abuse by Church \npersonnel. \nCTJH.221.06064.0175_R\n \nCTJH.221.06064.0176_R",
+    "text_excerpt": "FATHER RONALD PICKERING STATEMENT \n1. On 12 January 1978, Father Ronald Pickering was appointed pari.sh priest of St James' Parish, \nGardenvale. In May 1993, Father Pickering sought to retire as parish priest and to move to \nTasmania . His request was granted and he ceased to be a parish priest, but on condition that he \nwas to be the administrator of the parish until 30 June 1993. In late May 1993, without warning \nor notice, Father Pickering left the parish for England and according to our records never \nreturned to Australia. At no time prior to this had there been any complaints made to the \nArchbishop about alleged sexual abuse by Father Ronald Pickering. \n2. In late December 1993, the Archdiocese received a letter from solicitors acting for a person who \nalleged he had been sexually abuse by Father Pickering. \n3. In early January 1994, the Archbishop wrote to Father Pickering in the UK removing his faculties \nto act as a priest. \n4. The Archdiocese received a request from a Bishop in England for information concerning the \nstatus of Father Pickering, who w.as offering to act as a priest. This Bishop was provided with a \ncopy of the Archbishop's January 1994 letter to Father Pickering and the Archbishop indicated \nthat the letter could also be provided to any other Bishop in the UK seeking information as to \nthe status of Father Pickering. \n5. Father Pickering died in England on 16 June 2009. \n6. Following the appointment on 30 October 1996 of Mr Peter O'Callaghan QC as the Independent \nCommission appointed by th~ Archbishop to investigate allegations of sexual abuse within the \nMelbourn.e Archdiocese, the Commissioner has received complaints from fi/iee~ictims who \nallege that they were abused by Ronald Pickering. \n7. .The Commissioner was satisfied that abuse had occurred in each case. ~en..o£-ttle victims \nhave received ex gratia com~.ensation · . .JtJJ (INSERT~ \n(!}:!.E-5€_YJC1~.£~~P~-I£-Er. \n8. The Archdiocese would encourage any person with knowledge concerning misconduct by Father \nPickering to contact the Independent Commissioner. \n9. As Archbishop, I acknowledge the hurt and distress of all victims of clergy abuse. I remain \ncommitted to the measures that have been in place in the Melbourne Archdiocese since October \n1996 to investigate allegations of abuse and to provide assistance to victims. These include the \nappointment of the Independent Commissioner, access to the Compensation Panel and to the \nprovision of counselling and assistance for victims through Carelink. The Archdiocese is totally \ncommitted to continuation of this work to address allegations of sexual abuse by Church \npersonnel. \nCTJH.221.06064.0175_R\n \nCTJH.221.06064.0176_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06064.0175_R",
+        "CTJH.221.06064.0176_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06064.0175_R",
+        "CTJH.221.06064.0176_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12 January 1978",
+        "30 June 1993",
+        "16 June 2009",
+        "30 October 1996"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "FATHER RONALD PICKERING STATEMENT 1. On 12 January 1978, Father Ronald Pickering was appointed pari.sh priest of St James' Parish"
+    ]
+  },
+  "analysis_fingerprint": "7cf9b75bde0e78e4b0051acd3b7624d014af3f3fb1d83b9d22e436c9dd57c046",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\69\\6959bb978bd73a7e4312d295a95d79af957add41209d14187005b2b75c11d5e3.v001.json"
+}

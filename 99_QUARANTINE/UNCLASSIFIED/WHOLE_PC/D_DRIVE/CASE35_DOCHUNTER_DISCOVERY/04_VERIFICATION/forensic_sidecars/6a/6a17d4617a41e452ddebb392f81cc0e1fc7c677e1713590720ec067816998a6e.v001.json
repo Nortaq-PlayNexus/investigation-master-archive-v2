@@ -1,0 +1,286 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144452.4942505,
+  "sha256": "6a17d4617a41e452ddebb392f81cc0e1fc7c677e1713590720ec067816998a6e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0149.pdf",
+    "name": "COM.0078.0001.0149.pdf",
+    "size": 113168,
+    "mtime": 1795421661.1447875,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a35"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0149.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0149.pdf",
+      "retrieved_at": "2026-12-01T17:00:52Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0149.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0149",
+      "COM.0078.0001.0150",
+      "COM.0078.0001.0151",
+      "COM.0078.0001.0152",
+      "COM.0078.0001.0153",
+      "COM.0078.0001.0154",
+      "COM.0078.0001.0155"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 113168,
+    "encrypted": false,
+    "page_count": 7,
+    "pages_examined": 7,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815151545+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:18 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 7,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 153,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1140,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 279,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1144,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 114,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 408,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 59,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "f52e82deb5b5093d4c967803c2b909f7389999209d6cc3ba8a44d88cc1ee5ba4",
+    "text_chars": 3303,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6a\\6a17d4617a41e452ddebb392f81cc0e1fc7c677e1713590720ec067816998a6e.v001.txt",
+    "text": "Fax from: 61 3 9760\nik.\n2772 31/03/9712:46Pg:2\ni'\"-(1\"4401e-deal0.414tCr.«:.crv(Ad 14C\n-P,Thiu:t Gt c,97-mcaAte-24-4-4-14 titty ter-00\nCOM.0078.0001.0149\nFax from: 61 3 9700 2772\nFROM :HOUNSOME PTY LTD\n31/83/9712:46Pg:3\nPHONE NO.:61 3 9700 2772Mar. 31 1997 11:46AMPO3\nó05E-724367 ST .7OS F'/SWONTHHGGI\nG.l 435 PO3MAR 24 '9708:14\nrr!!\n,r..< 4,uni,k(i.51/-tusGran a_dz. !tau('cz tezaca{.- t44 Gvlilf\nC\nV\nim.^,*',,Lf\ntlrif\n/4.1r4,-)ciakfrp7n.rhzel- 5-a -ezt-l.(V\npicilkefit(;uhecE4.4(54-71.----ateLozcsav,ta044\nSEcck.ix.7-,..024 eiM atuftcite:62-,/LeS/zuqVia 94410 6rty\n14-1SQ. fiat,rati4 d4-64:o jet..p;t02y\nrramIt\"é,hecr-a-em it-tcaf.e-e-01 Vita (1441-tt..,!l\n(,oC ) 1n[c.o^é-t pa\nv-Sei:ti/\nPieutdieica, k M:9464.0-0-e\nf\n1 G °'GLC,G11G.6G\nc2tr(rah GuaruurG¡-(d\n)\n( Ze. :\n~n¡ (µ L-lic ïUIX.t,4}YX.IZ..îG/Yt( rl...tr\"''f}\nchef\nn )..Ge cGI' r/!U buidvi IeC.Ac!\nea.ae e tia214)01-EdGe. 01t-9Litifr eu.iciidVe.et c.h'rutc\n,.é .ce.r/t.s GÌa`t/tz u. S ce..c.a/,: c'IC- .,tt-c.ct\n0,4 Gi cinc»C: cnc 02_9(.4 vu4.rt 8»U9ailock &crz......\nt;,(l9u614\"utisi-üjaA.A\nc\n/^nn, ,.(,/ ¡ z! . lnvzKG STE^7 :-.(f`\" \"` `-1 ',.t.-c^t.,z_ Jt(.1. feticR.44.tateiutt,\ntroirC-trC9P.E. CE G ,, L(,tL.r/lYtnLL yC tJPh°t\naC/ZZt?. VA UG7Z.c2cz¢cadz{,-t'.d'{.{¢.112k!'1'tçi-o\n1.D-'i!.. An. i ii ... c....r.n.\nCOM.0078.0001.0150\nFax from:61 3 9700 277231/03/9712:46Pg:3\nQ!(.R./(.-I/Z i7Yr' ( /?J't.t-tiaw\nl\nttjC Cl'4. [n.\n¡\n..4G-Yi%-E1'ZGd\".t'Y0,CP_9C.C?¡7.._V j1/2Ct,c, LLX C.G..\n//¡ ¡\n.,\ndlc !2cni..-vi!`L-Z.- U`Y^'LRL-tXAlana.cl'ul.d/t4.P tkC.\n5 the tre, >G.ì, a i>.f 4- Y r.- ePr r...e\nCOM.0078.0001.0151\nFax from:61 3 9700 2772\nFROM :HOUNSOME PTY LTDPHONE\n31/03/9712:46Pg:4\nNO.:61 3 9700 2772Mar. 31 1997 11:47AM\n+05E-724357ST JOS P/S WONTIIWGGI\n3'1//\na.!tC[to((/l/Í.(C.Gt..L(\n(C.f..lZ'(.,t,-.\n,,,, , ,,,,¡n% /e., /...f[.% L%C, /L't.,`°(: ifG..-1cot\n(/l-r\nPO4\n435 PO4MAR 24 '9708:15\ndcef-C?_\nc:c,../LP.c°..->\n,\n'-u<c.kn/c.'cß.zr',;L u_..,t'c.1vt- 1-2\nl,,.) 6?C.y. JA. , . 7{,\nI\nt.o kt(/ 9lr.Lu. LC , GC...7 - ;\nq,%!`p,,¡/\n'\\;tït.( ltiGY- L Gir ¿ d\n,1,>.ck./tt4.r.cR_-c.,--,.t-c.ec\ny%,/,2Z.L.,-GL c.e.,t.f...G2t... hkJ)c-e-r.é.,\nl7\n...\nÌ' r';di !-\n'//j.^-L/la¿cy,tile\nfr-O-L.ti4144--\nt .-cr... .lee c,\n(cgt..t< ,r_.C[.c, \"L.Q/¿-t\n._JUL{.-4.14.nrY/Z'..Z-c1%i.2a..V`.\nC..'.r6t., <.\n.E'.ic\nJr*W L7/r¡''Z,%(.! -t..Lv\nrN'\"i //)14Q-1-04.4,10. IF]\n.--t\nc-vs r4c...,7LA1z..Q-r.-4.- ¡°*_. i\n%.ec.1..L.iGU!°,t.G'jC..>t,,\n()'GF` df i\n1\nVÙi.\nr\n/\nr-%/t.(ccc.rt;,\nyI,a'/¿IC-9/tc/AL.41\n./1 oj t...C,Cñ,.r'Zh.P.d\nIz.aac teivc,..wir ipir.,,,\nr'7\nt//.1'\nl.:t`.J1/. C C(lC.rr'2t1'-: d'lC-.l. .\nC i+- nhr(.Qcry-tic\n,ÿ,r,tet...b2L/(ll'14%rtyi¿,t.¡.LA/\"\nI\nßpIInnJ\n1\"'ti%Cn\n(.1/.\nI\nr,1.7.4 c1.111.\"fr.\nck-(.c-trft.44.\n<.P.4.çtaLt1L\n(.,L.0[(Jtad--\n.47 b.\nCOM.0078.0001.0152\nFax from:61 3 9788 2772\nj7/'ÿ1.i( 13+,vtC L.K4Lt.v,..!h-r.\n31/83/9712:46Pg:4\n.w--.r,{}_,z(M1.g,\nCOM.0078.0001.0153\nFax from: 61 3 9700 2772\nFROM:HOUNSOME PTY LTD\n31/03/9712:46Pg:5\nPHONE NO.:61 3 9700 2772Mar. 31 1997 11:48AMPO5\n+039-724367ST JOS P/S WONTHAWI\nLiAtikvw-\nci..0 '64x/tick.\n435 P05MAR 24 '9709:15\n¿.?-Sflt6/76.etelet\n/04kack):Lc61:9eCLANI.g 64-1,\nOccu.44 di9a04.0,1<4. -\"ICAOcfa\n1,9/7.1,k242ciWe.4fél «j 44\nclt-7(46-s-042.evivzta,-)4\nc11/644--t-1,./242 ke,Wite7,12eitta\nI/Vic:led41\nirtote e'L\nCOM.0078.0001.0154\nFax from:61 3 9788 277231/03/9712:46Pg:5\nCOM.0078.0001.0155",
+    "text_excerpt": "Fax from: 61 3 9760\nik.\n2772 31/03/9712:46Pg:2\ni'\"-(1\"4401e-deal0.414tCr.«:.crv(Ad 14C\n-P,Thiu:t Gt c,97-mcaAte-24-4-4-14 titty ter-00\nCOM.0078.0001.0149\nFax from: 61 3 9700 2772\nFROM :HOUNSOME PTY LTD\n31/83/9712:46Pg:3\nPHONE NO.:61 3 9700 2772Mar. 31 1997 11:46AMPO3\nó05E-724367 ST .7OS F'/SWONTHHGGI\nG.l 435 PO3MAR 24 '9708:14\nrr!!\n,r..< 4,uni,k(i.51/-tusGran a_dz. !tau('cz tezaca{.- t44 Gvlilf\nC\nV\nim.^,*',,Lf\ntlrif\n/4.1r4,-)ciakfrp7n.rhzel- 5-a -ezt-l.(V\npicilkefit(;uhecE4.4(54-71.----ateLozcsav,ta044\nSEcck.ix.7-,..024 eiM atuftcite:62-,/LeS/zuqVia 94410 6rty\n14-1SQ. fiat,rati4 d4-64:o jet..p;t02y\nrramIt\"é,hecr-a-em it-tcaf.e-e-01 Vita (1441-tt..,!l\n(,oC ) 1n[c.o^é-t pa\nv-Sei:ti/\nPieutdieica, k M:9464.0-0-e\nf\n1 G °'GLC,G11G.6G\nc2tr(rah GuaruurG¡-(d\n)\n( Ze. :\n~n¡ (µ L-lic ïUIX.t,4}YX.IZ..îG/Yt( rl...tr\"''f}\nchef\nn )..Ge cGI' r/!U buidvi IeC.Ac!\nea.ae e tia214)01-EdGe. 01t-9Litifr eu.iciidVe.et c.h'rutc\n,.é .ce.r/t.s GÌa`t/tz u. S ce..c.a/,: c'IC- .,tt-c.ct\n0,4 Gi cinc»C: cnc 02_9(.4 vu4.rt 8»U9ailock &crz......\nt;,(l9u614\"utisi-üjaA.A\nc\n/^nn, ,.(,/ ¡ z! . lnvzKG STE^7 :-.(f`\" \"` `-1 ',.t.-c^t.,z_ Jt(.1. feticR.44.tateiutt,\ntroirC-trC9P.E. CE G ,, L(,tL.r/lYtnLL yC tJPh°t\naC/ZZt?. VA UG7Z.c2cz¢cadz{,-t'.d'{.{¢.112k!'1'tçi-o\n1.D-'i!.. An. i ii ... c....r.n.\nCOM.0078.0001.0150\nFax from:61 3 9700 277231/03/9712:46Pg:3\nQ!(.R./(.-I/Z i7Yr' ( /?J't.t-tiaw\nl\nttjC Cl'4. [n.\n¡\n..4G-Yi%-E1'ZGd\".t'Y0,CP_9C.C?¡7.._V j1/2Ct,c, LLX C.G..\n//¡ ¡\n.,\ndlc !2cni..-vi!`L-Z.- U`Y^'LRL-tXAlana.cl'ul.d/t4.P tkC.\n5 the tre, >G.ì, a i>.f 4- Y r.- ePr r...e\nCOM.0078.0001.0151\nFax from:61 3 9700 2772\nFROM :HOUNSOME PTY LTDPHONE\n31/03/9712:46Pg:4\nNO.:61 3 9700 2772Mar. 31 1997 11:47AM\n+05E-724357ST JOS P/S WONTIIWGGI\n3'1//\na.!tC[to((/l/Í.(C.Gt..L(\n(C.f..lZ'(.,t,-.\n,,,, , ,,,,¡n% /e., /...f[.% L%C, /L't.,`°(: ifG..-1cot\n(/l-r\nPO4\n435 PO4MAR 24 '9708:15\ndcef-C?_\nc:c,../LP.c°..->\n,\n'-u<c.kn/c.'cß.zr',;L u_..,t'c.1vt- 1-2\nl,,.) 6?C.y. JA. , . 7{,\nI\nt.o kt(/ 9lr.Lu. LC , GC...7 - ;\nq,%!`p,,¡/\n'\\;tït.( ltiGY- L Gir ¿ d\n,1,>.ck./tt4.r.cR_-c.,--,.t-c.ec\ny%,/,2Z.L.,-GL c.e.,t.f...G2t... hkJ)c-e-r.é.,\nl7\n...\nÌ' r';di !-\n'//j.^-L/la¿cy,tile\nfr-O-L.ti4144--\nt .-cr... .lee c,\n(cgt..t< ,r_.C[.c, \"L.Q/¿-t\n._JUL{.-4.14.nrY/Z'..Z-c1%i.2a..V`.\nC..'.r6t., <.\n.E'.ic\nJr*W L7/r¡''Z,%(.! -t..Lv\nrN'\"i //)14Q-1-04.4,10. IF]\n.--t\nc-vs r4c...,7LA1z..Q-r.-4.- ¡°*_. i\n%.ec.1..L.iGU!°,t.G'jC..>t,,\n()'GF` df i\n1\nVÙi.\nr\n/\nr-%/t.(ccc.rt;,\nyI,a'/¿IC-9/tc/AL.41\n./1 oj t...C,Cñ,.r'Zh.P.d\nIz.aac teivc,..wir ipir.,,,\nr'7\nt//.1'\nl.:t`.J1/. C C(lC.rr'2t1'-: d'lC-.l. .\nC i+- nhr(.Qcry-tic\n,ÿ,r,tet...b2L/(ll'14%rtyi¿,t.¡.LA/\"\nI\nßpIInnJ\n1\"'ti%Cn\n(.1/.\nI\nr,1.7.4 c1.111.\"fr.\nck-(.c-trft.44.\n<.P.4.çtaLt1L\n(.,L.0[(Jtad--\n.47 b.\nCOM.0078.0001.0152\nFax from:61 3 9788 2772\nj7/'ÿ1.i( 13+,vtC L.K4Lt.v,..!h-r.\n31/83/9712:46Pg:4\n.w--.r,{}_,z(M1.g,\nCOM.0078.0001.0153\nFax from: 61 3 9700 2772\nFROM:HOUNSOME PTY LTD\n31/03/9712:46Pg:5\nPHONE NO.:61 3 9700 2772Mar. 31 1997 11:48AMPO5\n+039-724367ST JOS P/S WONTHAWI\nLiAtikvw-\nci..0 '64x/tick.\n435 P05MAR 24 '9709:15\n¿.?-Sflt6/76.etelet\n/04kack):Lc61:9eCLANI.g 64-1,\nOccu.44 di9a04.0,1<4. -\"ICAOcfa\n1,9/7.1,k242ciWe.4fél «j 44\nclt-7(46-s-042.evivzta,-)4\nc11/644--t-1,./242 ke,Wite7,12eitta\nI/Vic:led41\nirtote e'L\nCOM.0078.0001.0154\nFax from:61 3 9788 277231/03/9712:46Pg:5\nCOM.0078.0001.0155"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0149",
+        "COM.0078.0001.0150",
+        "COM.0078.0001.0151",
+        "COM.0078.0001.0152",
+        "COM.0078.0001.0153",
+        "COM.0078.0001.0154",
+        "COM.0078.0001.0155"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "31/03/9712",
+        "4-4-14",
+        "31/83/9712"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "Fax from: 61 3 9700 2772"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Fax from: 61 3 9760 ik"
+    ]
+  },
+  "analysis_fingerprint": "f478d03c6c6bf5d3be0561f314fbd8416fa0ef0e2be9bfb4217da9787d5f71f3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6a\\6a17d4617a41e452ddebb392f81cc0e1fc7c677e1713590720ec067816998a6e.v001.json"
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145482.8314247,
+  "sha256": "527667975ed4bcd13b826e6e716bd4df3a54289efc260b6e0035e93f9b5f0749",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0221_R.pdf",
+    "name": "COM.0172.0001.0221_R.pdf",
+    "size": 599662,
+    "mtime": 1795421849.3579583,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0221_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0221_R.pdf",
+      "retrieved_at": "2026-12-01T17:18:02Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0221_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0221_R",
+      "COM.0172.0001.0222_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 599662,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0012ˆhå˚›ýJ»ôvœV2\b˘",
+      "˙§ý£\tˆÎ@š@Ñ)ý\rò€"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184352+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184352+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:52",
+      "xmp_modify_date": "2015-11-11T07:43:52",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:52",
+      "xmpmm_document_id": "uuid:a7e7cfce-8b96-4f85-9bcf-25742705ff31",
+      "xmpmm_instance_id": "uuid:6c8a08c3-c603-4bdc-86db-ca816c39f8cf",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2880,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1268,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "938d025a5d9d8393232fb00a53c705e4e771d4bf034eece3ede6b60bb491e14a",
+    "text_chars": 4149,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\52\\527667975ed4bcd13b826e6e716bd4df3a54289efc260b6e0035e93f9b5f0749.v001.txt",
+    "text": "Very Reverned Archbishop T.F. Little Archbishop House \nCathedral Place \nro Box 146 \nEAST MELBOUfil'.l\"E. VIC. 3002. \nYour Grace, \nI have, after much prayer and personal conflict, made this decision to write to you explainipg my concern at the intolerable situation that prevails in our Parish, at Sunbury, with respect to the spiritual conflict that exists and doubt as to the integrity of the Churchs 1 intentions. \nI was raised a Catholic and have, all my adult life, been actively involved in the support of and concern for the well being of the Church. \nWe (myself and family) first arrived in Sunbury in 1975 and left in 1977 for a stay in New Guinea, returning to Sunbury in 1979. During this period the parish priest Fr Feenhan was replaced by Fr. P. Searson. On our return we were appalled by the dramatic change which had occured in the parish. Friends we had known, who had previously been 11 pillars11 of our community, were not only no longer involved in the parish, but attended Mass at other areas, and in a few extreme cases attended Mass sporadically or not at allo We accepted this situation in the spirit that maybe Fr Searson, who was being blamed, was in fact being used as an excuse and perhaps the people involved lacked spiritual strength and guidance. \nWe therefore approached our Parish activities and responsibilities with an open mind and tried very hard to ignore the personal judgements being 'aired' around us. Much to our concern we were coming to the same conclusions, and an emotion of distrust and questioning of the integrity of Fr. Searson, and repulsion towards the Parish community, eventually existed within us. This emotion became so strong that it affected our lives at home and our marriage was threatened; thank God we have overcome this. \nA number of marriages have dissolved in our community and although the blame for this cannot and must not be placed wholly on the atmosphere existing in the Parish, I do feel that this atmosphere did. not and still does not support those of us who are needing spiritual comfort and support in our marital and family life. \nFrom personal experience I lmow that the principals and staff of our schools are working under extreme provocation from autocratic decisions and lack of sincere communication from Fr. Searson and we as parents have no trust in his decisions or his person. \nI have, much xo my spiritual discomfort, instructed my children to refuse to be called to Fr. Searson's office unless accompanied by an other child or adult. \nOur Parish publishes a newsletter called 'Pastoral Contact'. The issue for Holy Week contained an article which appears to be written for members of CARE an organisation whose philosophy Your Grace expressly disagreed with in a written condemnation in the Advocate Newspaper. A copy of the Pastoral Contact article is enclosed. \n• •• 2/ \nCOM.0172.0001.0221_R\nn \n-2-\nYour Grace must be aware of the serious problems existing in the Parish of Sunbury and I am conscious of the great responsibilities \nyour office has to bear and the sincere deliberations that must precede decision of grave concern. \nI think I am a person who requires constant provocation \nresulting in sincere concern and deliberation before I would react in the manner I have in this letter. \nIt is only due to the faith of your people and in spite of Fr. Searson that our community has survived. \nCan we accept and trust the theology presented to us by Fr. Searson? By my children re~ctions and our recent marital uneasiness I am of the sincere opinion that Fr. Searson must be removed from Parish \nduties. I was willing to accept, albeit with reservations, distrust in some areas, but with regards to my family and faith I will not and my conscience dictates to me that I would be quite correct in severing \nmy relationship with the parish and school. \nMy faith in the integrity of the Church is being sorely \ntried when it appears this intolerable situation is allowed to remain, with apparent unconcern. \nI pray that God will, through Xour Grace, come to our assistance, and comfort Fr. Searson whatever the outcome. \nYours in Faith, \nCOM.0172.0001.0222_R",
+    "text_excerpt": "Very Reverned Archbishop T.F. Little Archbishop House \nCathedral Place \nro Box 146 \nEAST MELBOUfil'.l\"E. VIC. 3002. \nYour Grace, \nI have, after much prayer and personal conflict, made this decision to write to you explainipg my concern at the intolerable situation that prevails in our Parish, at Sunbury, with respect to the spiritual conflict that exists and doubt as to the integrity of the Churchs 1 intentions. \nI was raised a Catholic and have, all my adult life, been actively involved in the support of and concern for the well being of the Church. \nWe (myself and family) first arrived in Sunbury in 1975 and left in 1977 for a stay in New Guinea, returning to Sunbury in 1979. During this period the parish priest Fr Feenhan was replaced by Fr. P. Searson. On our return we were appalled by the dramatic change which had occured in the parish. Friends we had known, who had previously been 11 pillars11 of our community, were not only no longer involved in the parish, but attended Mass at other areas, and in a few extreme cases attended Mass sporadically or not at allo We accepted this situation in the spirit that maybe Fr Searson, who was being blamed, was in fact being used as an excuse and perhaps the people involved lacked spiritual strength and guidance. \nWe therefore approached our Parish activities and responsibilities with an open mind and tried very hard to ignore the personal judgements being 'aired' around us. Much to our concern we were coming to the same conclusions, and an emotion of distrust and questioning of the integrity of Fr. Searson, and repulsion towards the Parish community, eventually existed within us. This emotion became so strong that it affected our lives at home and our marriage was threatened; thank God we have overcome this. \nA number of marriages have dissolved in our community and although the blame for this cannot and must not be placed wholly on the atmosphere existing in the Parish, I do feel that this atmosphere did. not and still does not support those of us who are needing spiritual comfort and support in our marital and family life. \nFrom personal experience I lmow that the principals and staff of our schools are working under extreme provocation from autocratic decisions and lack of sincere communication from Fr. Searson and we as parents have no trust in his decisions or his person. \nI have, much xo my spiritual discomfort, instructed my children to refuse to be called to Fr. Searson's office unless accompanied by an other child or adult. \nOur Parish publishes a newsletter called 'Pastoral Contact'. The issue for Holy Week contained an article which appears to be written for members of CARE an organisation whose philosophy Your Grace expressly disagreed with in a written condemnation in the Advocate Newspaper. A copy of the Pastoral Contact article is enclosed. \n• •• 2/ \nCOM.0172.0001.0221_R\nn \n-2-\nYour Grace must be aware of the serious problems existing in the Parish of Sunbury and I am conscious of the great responsibilities \nyour office has to bear and the sincere deliberations that must precede decision of grave concern. \nI think I am a person who requires constant provocation \nresulting in sincere concern and deliberation before I would react in the manner I have in this letter. \nIt is only due to the faith of your people and in spite of Fr. Searson that our community has survived. \nCan we accept and trust the theology presented to us by Fr. Searson? By my children re~ctions and our recent marital uneasiness I am of the sincere opinion that Fr. Searson must be removed from Parish \nduties. I was willing to accept, albeit with reservations, distrust in some areas, but with regards to my family and faith I will not and my conscience dictates to me that I would be quite correct in severing \nmy relationship with the parish and school. \nMy faith in the integrity of the Church is being sorely \ntried when it appears this intolerable situation is allowed to remain, with apparent unconcern. \nI pray that God will, through Xour Grace, come to our assistance, and comfort Fr. Searson whatever the outcome. \nYours in Faith, \nCOM.0172.0001.0222_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0221_R",
+        "COM.0172.0001.0222_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Very Reverned Archbishop T.F. Little Archbishop House Cathedral Place"
+    ]
+  },
+  "analysis_fingerprint": "d51d2b7923e9c3f163ea2927800085f05364cbbbbb08e8b285b9e23b7b732204",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\52\\527667975ed4bcd13b826e6e716bd4df3a54289efc260b6e0035e93f9b5f0749.v001.json"
+}

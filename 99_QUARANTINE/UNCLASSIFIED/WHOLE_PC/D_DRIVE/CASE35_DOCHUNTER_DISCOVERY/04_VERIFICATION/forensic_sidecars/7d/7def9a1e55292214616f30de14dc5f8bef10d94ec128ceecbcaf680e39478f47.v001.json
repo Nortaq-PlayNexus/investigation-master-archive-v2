@@ -1,0 +1,598 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143683.7066038,
+  "sha256": "7def9a1e55292214616f30de14dc5f8bef10d94ec128ceecbcaf680e39478f47",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0034.0001.0057_R.pdf",
+    "name": "COM.0034.0001.0057_R.pdf",
+    "size": 2494564,
+    "mtime": 1795421585.423199,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0034.0001.0057_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0034.0001.0057_R.pdf",
+      "retrieved_at": "2026-12-01T16:48:01Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0034.0001.0057_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0034.0001.0057_R",
+      "COM.0034.0001.0058_R",
+      "COM.0034.0001.0059_R",
+      "COM.0034.0001.0060_R",
+      "COM.0034.0001.0061_R",
+      "COM.0034.0001.0062_R",
+      "COM.0034.0001.0063_R",
+      "COM.0034.0001.0064_R",
+      "COM.0034.0001.0065_R",
+      "COM.0034.0001.0066_R",
+      "COM.0034.0001.0067_R",
+      "COM.0034.0001.0068_R",
+      "COM.0034.0001.0069_R",
+      "COM.0034.0001.0070_R",
+      "COM.0034.0001.0071_R",
+      "COM.0034.0001.0072_R",
+      "COM.0034.0001.0073_R",
+      "COM.0034.0001.0074_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2494564,
+    "encrypted": false,
+    "page_count": 18,
+    "pages_examined": 18,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\u0002ß•éñM\u0010D¤ÿ˘Z|Ły«",
+      "¦†i)“Á-F•ÂòW»<?Ý"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130105801+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130105801+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "30/11/2015",
+      "/iCourts.Stamper.Time": "10:58 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-29T23:58:01",
+      "xmp_modify_date": "2015-11-29T23:58:01",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-29T23:58:01",
+      "xmpmm_document_id": "uuid:0135f80c-797d-408d-a28e-66ea79282c66",
+      "xmpmm_instance_id": "uuid:b4894484-0f7c-4c2c-a6bc-2591113131c5",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 33,
+      "text_pages": 18,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1216,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.96,
+            "top": 842.68,
+            "width": 614.96,
+            "height": 855.68
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 601.96,
+            "top": 842.68,
+            "width": 614.96,
+            "height": 855.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 838,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1113,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 898,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1167,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 931,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.16,
+            "top": 839.08,
+            "width": 610.16,
+            "height": 852.08
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 999,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.28,
+            "width": 611.6,
+            "height": 853.28
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.28,
+            "width": 611.6,
+            "height": 853.28
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 577,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.28,
+            "top": 841.24,
+            "width": 613.28,
+            "height": 854.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.28,
+            "top": 841.24,
+            "width": 613.28,
+            "height": 854.24
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 830,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 1023,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 856,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 768,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 814,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 14,
+          "text_chars": 1178,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.04,
+            "width": 611.6,
+            "height": 853.04
+          }
+        },
+        {
+          "page": 15,
+          "text_chars": 1018,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.28,
+            "width": 611.6,
+            "height": 853.28
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 598.6,
+            "top": 840.28,
+            "width": 611.6,
+            "height": 853.28
+          }
+        },
+        {
+          "page": 16,
+          "text_chars": 1182,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.28,
+            "top": 841.48,
+            "width": 613.28,
+            "height": 854.48
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.28,
+            "top": 841.48,
+            "width": 613.28,
+            "height": 854.48
+          }
+        },
+        {
+          "page": 17,
+          "text_chars": 740,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.28,
+            "top": 841.48,
+            "width": 613.28,
+            "height": 854.48
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.28,
+            "top": 841.48,
+            "width": 613.28,
+            "height": 854.48
+          }
+        },
+        {
+          "page": 18,
+          "text_chars": 562,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.4,
+            "top": 843.64,
+            "width": 616.4,
+            "height": 856.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.4,
+            "top": 843.64,
+            "width": 616.4,
+            "height": 856.64
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6804a785047d2b4fc0e0b7cde13954d9748aefc0f90bcb9cd7a131c42de75d45",
+    "text_chars": 16727,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7d\\7def9a1e55292214616f30de14dc5f8bef10d94ec128ceecbcaf680e39478f47.v001.txt",
+    "text": "A. ABOUT YOU SEXUAL ABUSE QUESTIONNAIRE \n1. Full name: \n· .... ~l sTs ______ ___,f ...... .. .... .... . \n2. Address: \nREDACTED .. . 1'3.R-~l~ .......... . \n3. Occupation: \n.... av~,.~~ ........ ~· eY.v.J~ ... 'Di'<J~ ............. . \n4. Employer's address: \n5. Telephone number: (h) . . . . . . . . . . . . . . (w) ............... . \n6. Date of Birth: REDACTED ~..2 ..... \n7. Next of kin: \nB. \n8. \n9. \n10. \nName: REDACTED .. C 110.-r. ~) . ..................... . \nREDACTED t)<;J !3?f: . . r~~~ ... w.,M..--.. . Address: \nABOUT THE OFFENDER(S) \nName of Offender (s) .F.,:::r(~-JfZi? ... f?GSt:JPNS> ... ~P.J. .. \nDenomination: Catholic ~Uniting [] Anglican CJ \nBaptist [] Pentecostal [] \nIf Catholic, \nOther (please name) ) £ ............... ·> \nwhich order ...... ~;'-'(?, · ····· · ......... . \n11. \n:.:· . \n~ge of t~~ -~f~ender at the time of the assault/abuse (if \nknown) ~rJ: :::,0 ~ • \n12. What was your relationship to the off ender? Was he/~ \ndeacon CJ parish priest d \nbishop CJ archbishop [] \ncardinal [] minister of religion [] \nstranger D friend of family D \nfamily member [] youth group leader [] \nSunday school teacher [] - school teacher [] \nmember of a religious order CJ other \nCOM.0034.0001.0057_R\nA. ABOUT YOU SEXUAL ABUSE QUESTIONNAIRE \n2. Address: \n3. Occupation: \n4. Employer's address: \n5. Telephone number: (h) . . . . . . . . . . . . . . (w) ............... . \n6. Date of Birth: \n7. Next of kin: \nName: \nAddress: \nB. ABOUT THE OFFENDER(S) \n8. Name of Offender(s) ................................... . \n9. Denomination: Catholic \nBaptist \nD \nD \nUniting D \nPentecostal \nOther (please name) \n10. If Catholic, which order \nAnglican D \nD \n11. ? Age of the offender at the time of the assault/abuse (if \nknown) ...... . \n12. What was your relationship to the offender? Was he/she: \ndeacon D parish priest D \nbishop D archbishop D \ncardinal D minister of religion D \nstranger D friend 0f family D \nfamily member D youth group leader D \nSunday school teacher D -school teacher D \nmember of a religious order D other \nCOM.0034.0001.0058_R\n2 \nC. ABOUT THE ABUSE \n13. Explain when and in what circumstances, the victim made \ntheir first complaint/report or expressed concern or \nsuspicion, to a member of the Church. Describe in detail. \nHo-fied.. rr:i~ .. -~~ .. . Je.>. ~k. -r-~:G. -~~t \n~~ .. . ~D~~ .... . C: PY?-.e-~) .. /)e.. ~~~ \nLJ-~-~- .0:=: .ofl. -~ .k~ .. L.. -~- -~-. ~ \n~- -~ .. -~-. kd-.: . .. ~- ... -~- .. bk-\n~- .k .. ~1:2.J~.\\(.PflVM .. ~. -~. -~~P.~A .l~~~ . . -..-.-.0 ~-e_.. 'k; be -ex::Cl-.-.'-· \n14. Did you report the assault/abuse to anyone? ~Jk5 \nIf not, why not? .................................. . \n15. If yes, who to? \nChurch official \nLay person in the church \nFamily member \nFriend REDACTED \n/ - .. • \nPolice \nSexual assault centre \nJio~pit:-ctl/Doctor \nChurch agency \nOther (please specify) \n16. Explain what response was received or what action was \ntaken as a result of the above complaint or query: \nlli~ .. ~eS\\--\\:y~~~d .. -~~-~-~ .. lY'.C:.~cJ~+: .. !+?0\\c) .. b.-eeoY>-'e­\n~:() _',)_~0 .. ~ .. oh~ .. -~~ .. ~ .. ?1'nvl.e .. w.~V'~. \n~~-. -~~~- .. -~-~~~-. ;+ .............................. . \nCOM.0034.0001.0059_R\n3 \n17. How long after the assault/abuse did you make your first \nreport? \n.. .:t .. ~·············································· \n18. Where did the assault/abuse occur? (Tick as many places \nas applicable) \nin own home \nat school \nat church \nin presbytery/manse \nin a car \nat a youth group \non a camping trip \nother (please specify) \n8 \nD \nD \nD \nD \nD \n19. Describe events prior to assault/abuse? \nthreatened physically \nthreatened verbally \noffered money/gifts \nD \nD \nD \n' \nother (please specify) ~ .. hCY\\J.\\Y:<D . .r~\\.\\151o~'S:. \n\\ ~sH..v~\\ ~ ... <1-... %~\")!. .. -~-~~ ~- . , ...... . \n20. If penetrated, where was it and with \n21. \n~\\Q~6 0-&n~~. wlhere: ~ anus ~- mouth \nwhat: penis finger \nWere you fo~ to perform sexual \nperson? Ye~ Please explain: \nwhat? \nD vagina D \nD object D \nacts on the other \n22. Were~u filmed, \nYes~ \ninvolved in pornography or prostitution? \nCOM.0034.0001.0060_R\n4 \n23. What other sexual acts were you forced to engage in? \n24. \n25. \nWere \nsame \nheavy petting \noral sex by off ender \noral sex given to offender \nsado masochistic acts (giving and \nreceiving pain for pleasure) \nnothing \nother (please specify) ............... . \nD \nD \nD \nD \n. . . . . . . . . . . . . . • ..................................... . \nyou assauitea/abused on a number of occasions by the \n:::son~ \nNo D (go to question 19) \nIf yes, over what period of time? ... ~ :-.. '!t ... ~1i$. : . \nD. REPORTING \n26. When was a complaint or query first made to a member of \nthe Church regarding the offender by a person other than \nthe victim? Describe in detail. Give names, addresses \nand phone numbers of person making complaint and to whom. \n27. \nSpecifying times and dates to your best ability. -\n-~. 0\":~ .. . b~.: .................................. . \n./ \nDid you report the abuse to the police? ~No \nIf yes, to whom was it reported? .... J10r.Jv.edn .. plt£.-.sJq/0J--. \nHave you discussed \nprofessional carers \nprofessional people) \nwith any relatives, \n(including nurses, \nwhether they made a \nfriends \ndoctors \ncomplaint \nor \nor \nor \nCOM.0034.0001.0061_R\n9 \nWhat other action (if any) was taken? \n... ~ ............................................... . \n46. Explain what explanation was given to you in the case of \na priest being suddenly removed. Detail excuses given . \n. h0t-i.....e_. ~ ................................................ . \n47. What instructions were given, to your knowledge, to the \nabuser after his removal as to further contact with you? \n48. \n.1 .. ~·-·1-()..AJ····~---~···~--~-\n:t:oj.&.) q 7 ... -~- .. -~~- .· ............................. . \n/ \nWhat explanations were given to members of \ncommunity where the abuse occurred, either \noffender was removed or subsequently over time? \nthe Church \nwhen the \n~--~~--~.: .................................... . \n49. Were there any financial benefits provided to the \noffender by the Church to assist the off ender in avoiding \nresponsibility? Did you receive offers to remain silent? \nDescribe. \nCOM.0034.0001.0062_R\n13 \n59. It is important where another person can provide a \nstatement as a witness supporting your version of events \nof what a member of the Church said that you provide \nnames, addresses and details. \n~ ./.~., EJ .c1- .. ~,«. ~-~- . . -~· .. Cl. l'.3 . \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . · .... \n0 - - 60. Did another member of the clergy or religiotl-s person \nassist you in bringing matter to attenti9n of Church in \nany way. If so, so describe. \n61. Did a Church tribunal involve itself in your case in -any \nway. If so, please explain. \nV\\._ai> ' ·; · .......................... ........................... . \n. . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . \n62. Explain in full any Church processes to investigate a \ncomplaint used in your case. Detail what was wrong, \nbiased or involved in hiding incriminating evidence. \n-~·-··· \nCOM.0034.0001.0063_R\n14 \n'• ....................................................... . \nExplain in detail how the victim or secondary victim, \nsuffered psychological injury as a result of the abuse. \nF. ABOUT YOUR HEALTH \n64. Did you suffer any physical injury as a result of the \nabuse? \nbruises \nscratches/cuts \ntearing \nabrasions \nbroken bones \nbleeding \nhead injuries \npregnancy \nsexually transmitted disease \nnone \nother \nD \nD \nD \nD \nD \nD \nD \nD \nD \n~ \nD \n65. Did any of the following responses occur during the \nassault/abuse? \nsexual excitement \nerection \norgasm \nD \nD \nD \nCOM.0034.0001.0064_R\n15 \nejaculation \nnothing \n66. How did you fee about this response? \nhorrified \nconfused \nguilty \ncomfortable \nnothing \nother \nD \n0 \nD \nD \nD \nD \n67. Did you have children due to abuse. If yes, provide full \nnames, date of birth and current addresses . \n. M· .................................................... . \nG. MENTAL HEALTH \nParticulars of injuries. \n:7 \n68. Had you suffered any type of mental illness prior to \nbeing assaulted/abused? \nYes \n69. Have you suffered any type of mental illness since the \nassault/abuse? \nNo \n70. Had you had any form of psychological treatment or \ncounselling prior to the assault/abuse? \nYes \n71. Have you had any form of psychological treatment or \ncounselling since the assault/abuse? \n(!Y No \n72. Did you have a problem with drugs/alcohol before the \nassault/abuse? ~ \nCOM.0034.0001.0065_R\n16 \nYes \n73. Have you had a problem with drugs/alcohol since the \nassault/abuse? \nYes \nH. SEXUAL IDENTITY \n74. How would you label your sexual orientation? \nhomosexual bisexual asexual \n75. Do you ever feel uncertain about your labelled identity? \n.• \nYes \n76. Do you feel your sexuality is an important part of your \nlife? \nYes \n77. Listed below are numerous medical conditions common to \nsexual assault victims. Please comment on each one. \nCondition: \n(a) Sleep disturbances \n:--:J~. ~ .. ~~~~~\\.~.~ ... ~.Q-:-1.1~ , ......... . \n(b) Nervousness \niG.'i> : .. .... SP j . -~ .. \\:w.e; . -~ .,,,_~. 0. .. y.>¢-:t, :.% , \nS.~~- _())_\\~~ .... CciP.S.~ ... i-9(:y . -~-~~- ........ . \nAddiction to alcohol \n.~<2;::>;;'\" ••••••••••••••••••••••••••••••••••••••••••••••• \n(d) Addiction to cigarettes \n.!\\).O ............................................. : .. . \n(e) Tiredness \n:-}~-- .... o\\w~. -~~- ...................... . \n(f) Depression \n+· : .. .... ~ .... _q-,\\~~ ... &.,·.r~2> . .' ............... . \nCOM.0034.0001.0066_R\n·, \n17 \n(g) Hypertension \n... 00: ............................................ . \n(h) Heart attack \n.~: ............................................. . \n....-- (i) Pre-occupation with the sexual assault \n....................................................... \n(j) Avoidance phenomenon \no~~ ... ~:4-:<'?>.\\-~~ ............................ . \n(k) Obesity \n.':-)~ ...... . 30. .~ .. . ~.~~.: .............. . \n(1) Ulcers \n.~.~ .......................................... . \n(m) Stroke \n/ . 1:\\-e? . •.........•................•................... \n(n) Crying fits \n}\\J2>. · ............................................... . \n(o) Recurrent and distressing recollection of the \nassault \n~~-· .... Y\\W.~ ... ~ ... ~ .. b .. -~~Ji \n~-. -~. kr-.. . 4. -4u .. _ _).~.-~hr \n(p) Headaches \nI ' - .---:~ ...... ~¥~: ............................ . \nCOM.0034.0001.0067_R\n18 \n(q) Diarrhoea \n.--:-J~.· ..... s ~.CQ.., .. -~k ... ~~- .· .......... . \n(r) Exacerbation of diabetes \n(s) Panic attacks \n... ~O.;'- ............................................ . \n(t) Migraines \n.. -:--J0: .... -. '%.~CJ<-, ... -~~~- . · ............. . \n(u) Vomiting \n.. ~9:-- ............................................ . \n(v) Weight loss \n--~~.: ........................................... . \n(w) Claustrophobia \n.. 0.0.: ............................................ . \n7 \n(x) Fear of crowds \n.. ~C?.-: ............................................ . \n(y) Fear of similar attacks \n.'-:-\\~ ............................................. . \n(z) Diminished sexual libido. \n~~-..... ~ .. -~- ... UJ,::J,(). ................. . \n(aa) Flashbacks \nCOM.0034.0001.0068_R\n19 \n:-~ : .... ~ . J-~. -l2. .. (.,k,_ . ~- .. :r:: J: .. ~:s \n~b~· ... J~\\-4.. ·f · ....................... . \n(bb) Dizziness \nrs.: ..... -~- -~~~t- .~J .. -~·. ·f·\\\\\\D~ .. \n(cc) Fear of men \n.N.O ............................................... . \n(dd) Fear of women \n':-~S ..... U..Y.\\~. ~ .. '53.~ .. -~~- ...... . \n(ee) Reclusiveness \n~-.......... ~ .................................... . \nI. MEDICAL HISTORY \n78. It is essential to have full details of medical \ntreatments since the assault. This includes medical \ndoctors, psychiatrists and psychologists. Could you list \nthe treating doctors since the abuse, including name, \naddress and what treated for. \n1. \n2. \n3 . \n4. \n5. \n6. \nName: \nAddress: \n? \nName: \nAddress: \nName: \nAddress: \nName: \nAddress: \nName: \nAddress: \nName: \nAddress: \nCOM.0034.0001.0069_R\n20 \n-· \nJ. PRIOR LIFE CHANGES \n79. Before the assault/abuse did any of the following events \nhappen in your life which really upset you? \nsevere illness [] had operation \ndeath of sibling [] had no job \ndeath of a close family member [] had no friends \ndeath of a close friend [] pregnancy \nmoved residence frequently [] abortion \nkicked out of home D was in jail ·-\nfamily violence [] left school early \nattempted suicide [] none of these \nvictim of crime [] suddenly retrenched \ndivorce D in trouble with the police \nother ..................... . \n[] \n[] \n[] \n[] \n[] \n[] \n[] \n[] \n[] \nD \nK. LEGAL QUESTIONS \n80. You have a period of six years \npsychiatric injury such as post \ncourt proceedings. Describe \nbTcame aware you suffered a \nresult of the assault. \nonce becoming aware of a \ntraumatic stress to issue \nin detail when you first \npsychiatric injury as> a \n~W .. . ~~+t-~. & .. ~ ... . u...ntJ,, .. ~· .J ~ .. . \n'3t?iid. .. ~Ji. f\"\"\"k .. C?~ .. ~\"'- .. ~l-k.: ..... . \nY01.~ ... J.O .. ·.~ ... d~ ... ~ .. ~~ ... b~. \n81. Describe in full your state of health prior to the abuse \ntaking place. \n{)rYf~ ... ~· .. <?1-..~.~ ....................... . \nCOM.0034.0001.0070_R\n21 \n'\\ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... . \n82. Explain in full why you say you did not consent to the \nsexual abuse. Abusers frequently argue at court that it \nwas by consent . \n. . be.r:<<;!AJ~ ..... !. . . ~0-. . . ~\"\". . ao.u ·'CJ .. Je, ... 6....0 ,,J \n. 0-.~ .... 'a-. ~';s-:-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .......... . \n(~ 83. Explain in detail the abuser's behaviour shortly prior to \nthe abuse. \n~::::::::::::::::::::::::::::::::::::::::::::::: \n84. Describe in detail the history of your relationship with \nthe abuser prior to the first abuse. Give dates and full \nexplanation. \n--F~r:. G'lh! {'P:>:': . . k. w~,,? . .. ~- . D f'y \np. .. . h,\"b.e.. .. . 0:. .... h-0 .. -~f• ... l-J0 ... ~- . \n~- . . ~ .... -tu.~ .. . do .... (.k ..... ~4-: ... ~fk \n-~-~rf ... . ~:~ ................................ . \n85. Explain in detail how the abuser caused you to remain \nsilent about the abuse . \nCOM.0034.0001.0071_R\n86 . \n22 \nExplain in detail the actual abuse which took place. \nC4 .. ~t .. ~ .. ~-~--fY-~ ... ~ .. ~ .. ~. \n~':/~:t--~-. -~~--~--~~~­\n.1/.¥: ... . ~ ... ~- -~· 1· ···~- -~- --~ \n.-L-BT~S '-=------\\~. ~ . .vY . ... ~- .. ~ .w.h .. -~- ... \\~ ... ~ ...... . \n. . -~- ..... -~- ... >-~~;) .... 4-.~ I \n·--~---~--.~~---~~--·~·· \n. -~- .. w.~ ... -~- .... \\~:t ... -~-- ........ . \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . '• ............... . \n. . .• . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . \n87. Describe in detail how the abuse has influenced your \nhealth . \n~. ~- .fl»-0 ... ~~-. t . i~ ... ~- -~~ \ncfJ ··:·· ... ·;··:· lO~.·--·~···~t~ .. 8 )J!&:. . . . . . . . . ~ck .. ~ .. crul:c. : . . . . . \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • . • . . · . \n7 \nL. EMPLOYMENT HISTORY \n88. Describe in detail how the abuse has influenced your \ncareer since the ~buse. \n89. Job History \nAn essential part of any common law claim is to have a \nfull job history since the abuse. We need to serve \nCOM.0034.0001.0072_R\n23 \nparticulars of your damage. Please list your jobs, dates \nand approximate pays- to the best of your ability. \nJob 1. REDACTED \nDate commenced: \nRate of pay: \nDate completed: \nJob 2. \nDate commenced: \nRate of pay: \nDate completed: \nJob 3. \nDate commenced: \nREDACTED \n-~~~>. .............. . \nRate of pay: ...... ' ...................... . ........... . \nDate completed: \nJob 4. \nREDACTED \nDate commenced: \nRate of pay: \nDate completed: \nJob 5. \nDate commenced: \nRate of pay: \nDate completed: \nJob 6. \nDate commenced: \nRate of pay: \nDate completed: \nJob 7. \nDate commenced: \nRate of pay: \nDate completed: \n90. Give names and address of any solicitors who have acted \non your behalf who may have relevant information. \nCOM.0034.0001.0073_R\n·, \n24 \nSolicitor One: \nSolicitor Two: \nFOR ANY FURTHER COMMENTS: \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . -~ . . \n.J'. . ..................................................... . \nThank you for taking the time to complete this questionnaire. \nPlease return your completed questionnaire to \nSolicitors, 395-399 Nepean Highway, Frankston, 3199 \nHOLLOWS \nCOPYRIGHT Hollows Solicitors. The assistance and use of a \nquestionnaire by Broken Rites is acknowledged. \nCathchur.Que.3 \nCOM.0034.0001.0074_R",
+    "text_excerpt": "A. ABOUT YOU SEXUAL ABUSE QUESTIONNAIRE \n1. Full name: \n· .... ~l sTs ______ ___,f ...... .. .... .... . \n2. Address: \nREDACTED .. . 1'3.R-~l~ .......... . \n3. Occupation: \n.... av~,.~~ ........ ~· eY.v.J~ ... 'Di'<J~ ............. . \n4. Employer's address: \n5. Telephone number: (h) . . . . . . . . . . . . . . (w) ............... . \n6. Date of Birth: REDACTED ~..2 ..... \n7. Next of kin: \nB. \n8. \n9. \n10. \nName: REDACTED .. C 110.-r. ~) . ..................... . \nREDACTED t)<;J !3?f: . . r~~~ ... w.,M..--.. . Address: \nABOUT THE OFFENDER(S) \nName of Offender (s) .F.,:::r(~-JfZi? ... f?GSt:JPNS> ... ~P.J. .. \nDenomination: Catholic ~Uniting [] Anglican CJ \nBaptist [] Pentecostal [] \nIf Catholic, \nOther (please name) ) £ ............... ·> \nwhich order ...... ~;'-'(?, · ····· · ......... . \n11. \n:.:· . \n~ge of t~~ -~f~ender at the time of the assault/abuse (if \nknown) ~rJ: :::,0 ~ • \n12. What was your relationship to the off ender? Was he/~ \ndeacon CJ parish priest d \nbishop CJ archbishop [] \ncardinal [] minister of religion [] \nstranger D friend of family D \nfamily member [] youth group leader [] \nSunday school teacher [] - school teacher [] \nmember of a religious order CJ other \nCOM.0034.0001.0057_R\nA. ABOUT YOU SEXUAL ABUSE QUESTIONNAIRE \n2. Address: \n3. Occupation: \n4. Employer's address: \n5. Telephone number: (h) . . . . . . . . . . . . . . (w) ............... . \n6. Date of Birth: \n7. Next of kin: \nName: \nAddress: \nB. ABOUT THE OFFENDER(S) \n8. Name of Offender(s) ................................... . \n9. Denomination: Catholic \nBaptist \nD \nD \nUniting D \nPentecostal \nOther (please name) \n10. If Catholic, which order \nAnglican D \nD \n11. ? Age of the offender at the time of the assault/abuse (if \nknown) ...... . \n12. What was your relationship to the offender? Was he/she: \ndeacon D parish priest D \nbishop D archbishop D \ncardinal D minister of religion D \nstranger D friend 0f family D \nfamily member D youth group leader D \nSunday school teacher D -school teacher D \nmember of a religious order D other \nCOM.0034.0001.0058_R\n2 \nC. ABOUT THE ABUSE \n13. Explain when and in what circumstances, the victim made \ntheir first complaint/report or expressed concern or \nsuspicion, to a member of the Church. Describe in detail. \nHo-fied.. rr:i~ .. -~~ .. . Je.>. ~k. -r-~:G. -~~t \n~~ .. . ~D~~ .... . C: PY?-.e-~) .. /)e.. ~~~ \nLJ-~-~- .0:=: .ofl. -~ .k~ .. L.. -~- -~-. ~ \n~- -~ .. -~-. kd-.: . .. ~- ... -~- .. bk-\n~- .k .. ~1:2.J~.\\(.PflVM .. ~. -~. -~~P.~A .l~~~ . . -..-.-.0 ~-e_.. 'k; be -ex::Cl-.-.'-· \n14. Did you report the assault/abuse to anyone? ~Jk5 \nIf not, why not? .................................. . \n15. If yes, who to? \nChurch official \nLay person in the church \nFamily member \nFriend REDACTED \n/ - .. • \nPolice \nSexual assault centre \nJio~pit:-ctl/Doctor \nChurch agency \nOther (please specify) \n16. Explain what response was received or what action was \ntaken as a result of the above complaint or query: \nlli~ .. ~eS\\--\\:y~~~d .. -~~-~-~ .. lY'.C:.~cJ~+: .. !+?0\\c) .. b.-eeoY>-'e­\n~:() _',)_~0 .. ~ .. oh~ .. -~~ .. ~ .. ?1'nvl.e .. w.~V'~. \n~~-. -~~~- .. -~-~~~-. ;+ .............................. . \nCOM.0034.0001.0059_R\n3 \n17. How long after the assault/abuse did you make your first \nreport? \n.. .:t .. ~·············································· \n18. Where did the assault/abuse occur? (Tick as many places \nas applicable) \nin own home \nat school \nat church \nin presbytery/manse \nin a car \nat a youth group \non a camping trip \nother (please specify) \n8 \nD \nD \nD \nD \nD \n19. Describe events prior to assault/abuse? \nthreatened physically \nthreatened verbally \noffered money/gifts \nD \nD \nD \n' \nother (please specify) ~ .. hCY\\J.\\Y:<D . .r~\\.\\151o~'S:. \n\\ ~sH..v~\\ ~ ... <1-... %~\")!. .. -~-~~ ~- . , ...... . \n20. If penetrated, where was it and with \n21. \n~\\Q~6 0-&n~~. wlhere: ~ anus ~- mouth \nwhat: penis finger \nWere you fo~ to perform sexual \nperson? Ye~ Please explain: \nwhat? \nD vagina D \nD object D \nacts on the other \n22. Were~u filmed, \nYes~ \ninvolved in pornography or prostitution? \nCOM.0034.0001.0060_R\n4 \n23. What other sexual acts were you forced to engage in? \n24. \n25. \nWere \nsame \nheavy petting \noral sex by off ender \noral sex given to offender \nsado masochistic acts (giving and \nreceiving pain for pleasure) \nnothing \nother (please specify) ............... . \nD \nD \nD \nD \n. . . . . . . . . . . . . . • ..................................... . \nyou assauitea/abused on a number of occasions by the \n:::son~ \nNo D (go to question 19) \nIf yes, over what period of time? ... ~ :-.. '!t ... ~1i$. : . \nD. REPORTING \n26. When was a complaint or query first made to a member of \nthe Church regarding the offender by a person other than \nthe victim? Describe in detail. Give names, addresses \nand phone numbers of person making complaint and to whom. \n27. \nSpecifying times and dates to your best ability. -\n-~. 0\":~ .. . b~.: .................................. . \n./ \nDid you report the abuse to the police? ~No \nIf yes, to whom was it reported? .... J10r.Jv.edn .. plt£.-.sJq/0J--. \nHave you discussed \nprofessional carers \nprofessional people) \nwith any relatives, \n(including nurses, \nwhether they made a \nfriends \ndoctors \ncomplaint \nor \nor \nor \nCOM.0034.0001.0061_R\n9 \nWhat other action (if any) was taken? \n... ~ ............................................... . \n46. Explain what explanation was given to you in the case of \na priest being suddenly removed. Detail excuses given . \n. h0t-i.....e_. ~ ................................................ . \n47. What instructions were given, to your knowledge, to the \nabuser after his removal as to further contact with you? \n48. \n.1 .. ~·-·1-()..AJ····~---~···~--~-\n:t:oj.&.) q 7 ... -~- .. -~~- .· ............................. . \n/ \nWhat explanations were given to members of \ncommunity where the abuse occurred, either \noffender was removed or subsequently over time? \nthe Church \nwhen the \n~--~~--~.: .................................... . \n49. Were there any financial benefits provided to the \noffender by the Church to assist the off ender in avoiding \nresponsibility? Did you receive offers to remain silent? \nDescribe. \nCOM.0034.0001.0062_R\n13 \n59. It is important where another person can provide a \nstatement as a witness supporting your version of events \nof what a member of the Church said that you provide \nnames, addresses and details. \n~ ./.~., EJ .c1- .. ~,«. ~-~- . . -~· .. Cl. l'.3 . \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . · .... \n0 - - 60. Did another member of the clergy or religiotl-s person \nassist you in bringing matter to attenti9n of Church in \nany way. If so, so describe. \n61. Did a Church tribunal involve itself in your case in -any \nway. If so, please explain. \nV\\._ai> ' ·; · .......................... ........................... . \n. . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . \n62. Explain in full any Church processes to investigate a \ncomplaint used in your case. Detail what was wrong, \nbiased or involved in hiding incriminating evidence. \n-~·-··· \nCOM.0034.0001.0063_R\n14 \n'• ....................................................... . \nExplain in detail how the victim or secondary victim, \nsuffered psychological injury as a result of the abuse. \nF. ABOUT YOUR HEALTH \n64. Did you suffer any physical injury as a result of the \nabuse? \nbruises \nscratches/cuts \ntearing \nabrasions \nbroken bones \nbleeding \nhead injuries \npregnancy \nsexually transmitted disease \nnone \nother \nD \nD \nD \nD \nD \nD \nD \nD \nD \n~ \nD \n65. Did any of the following responses occur during the \nassault/abuse? \nsexual excitement \nerection \norgasm \nD \nD \nD \nCOM.0034.0001.0064_R\n15 \nejaculation \nnothing \n66. How did you fee about this response? \nhorrified \nconfused \nguilty \ncomfortable \nnothing \nother \nD \n0 \nD \nD \nD \nD \n67. Did you have children due to abuse. If yes, provide full \nnames, date of birth and current addresses . \n. M· .................................................... . \nG. MENTAL HEALTH \nParticulars of injuries. \n:7 \n68. Had you suffered any type of mental illness prior to \nbeing assaulted/abused? \nYes \n69. Have you suffered any type of mental illness since the \nassault/abuse? \nNo \n70. Had you had any form of psychological treatment or \ncounselling prior to the assault/abuse? \nYes \n71. Have you had any form of psychological treatment or \ncounselling since the assault/abuse? \n(!Y No \n72. Did you have a problem with drugs/alcohol before the \nassault/abuse? ~ \nCOM.0034.0001.0065_R\n16 \nYes \n73. Have you had a problem with drugs/alcohol since the \nassault/abuse? \nYes \nH. SEXUAL IDENTITY \n74. How would you label your sexual orientation? \nhomosexual bisexual asexual \n75. Do you ever feel uncertain about your labelled identity? \n.• \nYes \n76. Do you feel your sexuality is an important part of your \nlife? \nYes \n77. Listed below are numerous medical conditions common to \nsexual assault victims. Please comment on each one. \nCondition: \n(a) Sleep disturbances \n:--:J~. ~ .. ~~~~~\\.~.~ ... ~.Q-:-1.1~ , ......... . \n(b) Nervousness \niG.'i> : .. .... SP j . -~ .. \\:w.e; . -~ .,,,_~. 0. .. y.>¢-:t, :.% , \nS.~~- _())_\\~~ .... CciP.S.~ ... i-9(:y . -~-~~- ........ . \nAddiction to alcohol \n.~<2;::>;;'\" ••••••••••••••••••••••••••••••••••••••••••••••• \n(d) Addiction to cigarettes \n.!\\).O ............................................. : .. . \n(e) Tiredness \n:-}~-- .... o\\w~. -~~- ...................... . \n(f) Depression \n+· : .. .... ~ .... _q-,\\~~ ... &.,·.r~2> . .' ............... . \nCOM.0034.0001.0066_R\n·, \n17 \n(g) Hypertension \n... 00: ............................................ . \n(h) Heart attack \n.~: ............................................. . \n....-- (i) Pre-occupation with the sexual assault \n....................................................... \n(j) Avoidance phenomenon \no~~ ... ~:4-:<'?>.\\-~~ ............................ . \n(k) Obesity \n.':-)~ ...... . 30. .~ .. . ~.~~.: .............. . \n(1) Ulcers \n.~.~ .......................................... . \n(m) Stroke \n/ . 1:\\-e? . •.........•................•................... \n(n) Crying fits \n}\\J2>. · ............................................... . \n(o) Recurrent and distressing recollection of the \nassault \n~~-· .... Y\\W.~ ... ~ ... ~ .. b .. -~~Ji \n~-. -~. kr-.. . 4. -4u .. _ _).~.-~hr \n(p) Headaches \nI ' - .---:~ ...... ~¥~: ............................ . \nCOM.0034.0001.0067_R\n18 \n(q) Diarrhoea \n.--:-J~.· ..... s ~.CQ.., .. -~k ... ~~- .· .......... . \n(r) Exacerbation of diabetes \n(s) Panic attacks \n... ~O.;'- ............................................ . \n(t) Migraines \n.. -:--J0: .... -. '%.~CJ<-, ... -~~~- . · ............. . \n(u) Vomiting \n.. ~9:-- ............................................ . \n(v) Weight loss \n--~~.: ........................................... . \n(w) Claustrophobia \n.. 0.0.: ............................................ . \n7 \n(x) Fear of crowds \n.. ~C?.-: ............................................ . \n(y) Fear of similar attacks \n.'-:-\\~ ............................................. . \n(z) Diminished sexual libido. \n~~-..... ~ .. -~- ... UJ,::J,(). ................. . \n(aa) Flashbacks \nCOM.0034.0001.0068_R\n19 \n:-~ : .... ~ . J-~. -l2. .. (.,k,_ . ~- .. :r:: J: .. ~:s \n~b~· ... J~\\-4.. ·f · ....................... . \n(bb) Dizziness \nrs.: ..... -~- -~~~t- .~J .. -~·. ·f·\\\\\\D~ .. \n(cc) Fear of men \n.N.O ............................................... . \n(dd) Fear of women \n':-~S ..... U..Y.\\~. ~ .. '53.~ .. -~~- ...... . \n(ee) Reclusiveness \n~-.......... ~ .................................... . \nI. MEDICAL HISTORY \n78. It is essential to have full details of medical \ntreatments since the assault. This includes medical \ndoctors, psychiatrists and psychologists. Could you list \nthe treating doctors since the abuse, including name, \naddress and what treated for. \n1. \n2. \n3 . \n4. \n5. \n6. \nName: \nAddress: \n? \nName: \nAddress: \nName: \nAddress: \nName: \nAddress: \nName: \nAddress: \nName: \nAddress: \nCOM.0034.0001.0069_R\n20 \n-· \nJ. PRIOR LIFE CHANGES \n79. Before the assault/abuse did any of the following events \nhappen in your life which really upset you? \nsevere illness [] had operation \ndeath of sibling [] had no job \ndeath of a close family member [] had no friends \ndeath of a close friend [] pregnancy \nmoved residence frequently [] abortion \nkicked out of home D was in jail ·-\nfamily violence [] left school early \nattempted suicide [] none of these \nvictim of crime [] suddenly retrenched \ndivorce D in trouble with the police \nother ..................... . \n[] \n[] \n[] \n[] \n[] \n[] \n[] \n[] \n[] \nD \nK. LEGAL QUESTIONS \n80. You have a period of six years \npsychiatric injury such as post \ncourt proceedings. Describe \nbTcame aware you suffered a \nresult of the assault. \nonce becoming aware of a \ntraumatic stress to issue \nin detail when you first \npsychiatric injury as> a \n~W .. . ~~+t-~. & .. ~ ... . u...ntJ,, .. ~· .J ~ .. . \n'3t?iid. .. ~Ji. f\"\"\"k .. C?~ .. ~\"'- .. ~l-k.: ..... . \nY01.~ ... J.O .. ·.~ ... d~ ... ~ .. ~~ ... b~. \n81. Describe in full your state of health prior to the abuse \ntaking place. \n{)rYf~ ... ~· .. <?1-..~.~ ....................... . \nCOM.0034.0001.0070_R\n21 \n'\\ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... . \n82. Explain in full why you say you did not consent to the \nsexual abuse. Abusers frequently argue at court that it \nwas by consent . \n. . be.r:<<;!AJ~ ..... !. . . ~0-. . . ~\"\". . ao.u ·'CJ .. Je, ... 6....0 ,,J \n. 0-.~ .... 'a-. ~';s-:-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .......... . \n(~ 83. Explain in detail the abuser's behaviour shortly prior to \nthe abuse. \n~::::::::::::::::::::::::::::::::::::::::::::::: \n84. Describe in detail the history of your relationship with \nthe abuser prior to the first abuse. Give dates and full \nexplanation. \n--F~r:. G'lh! {'P:>:': . . k. w~,,? . .. ~- . D f'y \np. .. . h,\"b.e.. .. . 0:. .... h-0 .. -~f• ... l-J0 ... ~- . \n~- . . ~ .... -tu.~ .. . do .... (.k ..... ~4-: ... ~fk \n-~-~rf ... . ~:~ ................................ . \n85. Explain in detail how the abuser caused you to remain \nsilent about the abuse . \nCOM.0034.0001.0071_R\n86 . \n22 \nExplain in detail the actual abuse which took place. \nC4 .. ~t .. ~ .. ~-~--fY-~ ... ~ .. ~ .. ~. \n~':/~:t--~-. -~~--~--~~~­\n.1/.¥: ... . ~ ... ~- -~· 1· ···~- -~- --~ \n.-L-BT~S '-=------\\~. ~ . .vY . ... ~- .. ~ .w.h .. -~- ... \\~ ... ~ ...... . \n. . -~- ..... -~- ... >-~~;) .... 4-.~ I \n·--~---~--.~~---~~--·~·· \n. -~- .. w.~ ... -~- .... \\~:t ... -~-- ........ . \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . '• ............... . \n. . .• . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . \n87. Describe in detail how the abuse has influenced your \nhealth . \n~. ~- .fl»-0 ... ~~-. t . i~ ... ~- -~~ \ncfJ ··:·· ... ·;··:· lO~.·--·~···~t~ .. 8 )J!&:. . . . . . . . . ~ck .. ~ .. crul:c. : . . . . . \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • . • . . · . \n7 \nL. EMPLOYMENT HISTORY \n88. Describe in detail how the abuse has influenced your \ncareer since the ~buse. \n89. Job History \nAn essential part of any common law claim is to have a \nfull job history since the abuse. We need to serve \nCOM.0034.0001.0072_R\n23 \nparticulars of your damage. Please list your jobs, dates \nand approximate pays- to the best of your ability. \nJob 1. REDACTED \nDate commenced: \nRate of pay: \nDate completed: \nJob 2. \nDate commenced: \nRate of pay: \nDate completed: \nJob 3. \nDate commenced: \nREDACTED \n-~~~>. .............. . \nRate of pay: ...... ' ...................... . ........... . \nDate completed: \nJob 4. \nREDACTED \nDate commenced: \nRate of pay: \nDate completed: \nJob 5. \nDate commenced: \nRate of pay: \nDate completed: \nJob 6. \nDate commenced: \nRate of pay: \nDate completed: \nJob 7. \nDate commenced: \nRate of pay: \nDate completed: \n90. Give names and address of any solicitors who have acted \non your behalf who may have relevant information. \nCOM.0034.0001.0073_R\n·, \n24 \nSolicitor One: \nSolicitor Two: \nFOR ANY FURTHER COMMENTS: \n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . -~ . . \n.J'. . ..................................................... . \nThank you for taking the time to complete this questionnaire. \nPlease return your completed questionnaire to \nSolicitors, 395-399 Nepean Highway, Frankston, 3199 \nHOLLOWS \nCOPYRIGHT Hollows Solicitors. The assistance and use of a \nquestionnaire by Broken Rites is acknowledged. \nCathchur.Que.3 \nCOM.0034.0001.0074_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0034.0001.0057_R",
+        "COM.0034.0001.0058_R",
+        "COM.0034.0001.0059_R",
+        "COM.0034.0001.0060_R",
+        "COM.0034.0001.0061_R",
+        "COM.0034.0001.0062_R",
+        "COM.0034.0001.0063_R",
+        "COM.0034.0001.0064_R",
+        "COM.0034.0001.0065_R",
+        "COM.0034.0001.0066_R",
+        "COM.0034.0001.0067_R",
+        "COM.0034.0001.0068_R",
+        "COM.0034.0001.0069_R",
+        "COM.0034.0001.0070_R",
+        "COM.0034.0001.0071_R",
+        "COM.0034.0001.0072_R",
+        "COM.0034.0001.0073_R",
+        "COM.0034.0001.0074_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "doctors"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "[]",
+        "Name:",
+        "Address:",
+        "Date commenced:",
+        "Date completed:",
+        "Yes",
+        "Rate of pay:",
+        "nothing",
+        "or",
+        "assault/abuse?",
+        "A. ABOUT YOU SEXUAL ABUSE QUESTIONNAIRE",
+        "2. Address:",
+        "3. Occupation:",
+        "4. Employer's address:",
+        "5. Telephone number: (h) . . . . . . . . . . . . . . (w)",
+        "7. Next of kin:",
+        "other",
+        "·",
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "pii",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "pii",
+      "redacted"
+    ],
+    "title_candidates": [
+      "A. ABOUT YOU SEXUAL ABUSE QUESTIONNAIRE 1. Full name:"
+    ]
+  },
+  "analysis_fingerprint": "9916ce1003e01648bc36a7b85acbfcf950bb9ea52da16699d4495e2d61896907",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\7d\\7def9a1e55292214616f30de14dc5f8bef10d94ec128ceecbcaf680e39478f47.v001.json"
+}

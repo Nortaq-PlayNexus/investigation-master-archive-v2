@@ -1,0 +1,35 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-d301aced66a4",
+  "action_id": "P3-A06",
+  "identifier": "NLA 281820747",
+  "title": "Broadford Courier 23 January 1959 — Newhaven Private Hospital, Kew",
+  "repository": "National Library of Australia / Trove",
+  "originating_url": "https://nla.gov.au/nla.news-article281820747",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/281820747",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_bytes": 86772,
+  "response_sha256": "8674ffe9432dd946db451fb18b8251924e9f6a0c3a61b88d59ba48ea39998585",
+  "source_kind": "phase2_exact_source",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:54+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Broadford Courier 23 January 1959 — Newhaven Private Hospital, Kew Contemporary newspaper notice identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article281820747 https://nla.gov.au/nla.news-article281820747 html 1959-01-23"
+  }
+}

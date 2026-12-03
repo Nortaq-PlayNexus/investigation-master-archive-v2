@@ -1,0 +1,346 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160205.4690547,
+  "sha256": "8e02ad2549c50a7a06b0a8717bd9aadd0064efb6f96338ad3fa3db70473c39cb",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\PS.0623.001.0008.pdf",
+    "name": "PS.0623.001.0008.pdf",
+    "size": 537455,
+    "mtime": 1795424889.3724017,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/PS.0623.001.0008.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\PS.0623.001.0008.pdf",
+      "retrieved_at": "2026-12-01T21:23:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/PS.0623.001.0008.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.0623.001.0008",
+      "PS.0623.001.0009",
+      "PS.0623.001.0010",
+      "PS.0623.001.0011",
+      "PS.0623.001.0012",
+      "PS.0623.001.0013",
+      "PS.0623.001.0014",
+      "PS.0623.001.0015",
+      "PS.0623.001.0016"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 537455,
+    "encrypted": false,
+    "page_count": 9,
+    "pages_examined": 9,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "çjÞ•ið.CŸ\tŠ +ñ1´",
+      "é÷2ä\u0007½²J‡-½|öS¡4"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20140730094615+10'00'",
+      "/Creator": "RICOH Aficio MP C5502A",
+      "/ModDate": "D:20140730094615+10'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.2 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.2 Paper Capture Plug-in",
+      "xmp_create_date": "2014-07-29T23:46:15",
+      "xmp_modify_date": "2014-07-29T23:46:15",
+      "xmp_creator_tool": "RICOH Aficio MP C5502A",
+      "xmp_metadata_date": "2014-07-29T23:46:15",
+      "xmpmm_document_id": "uuid:f0d0e284-363e-4921-9b57-e4f8bad7728a",
+      "xmpmm_instance_id": "uuid:6dcac805-5ca7-4cb8-8133-e8e0b46a12ed",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 11,
+      "text_pages": 9,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1748,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 606.48,
+            "top": 850.08,
+            "width": 606.48,
+            "height": 850.08
+          },
+          "crop_box": {
+            "left": 5.52,
+            "bottom": 4.08,
+            "right": 600.72,
+            "top": 846.0,
+            "width": 595.2,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2162,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2333,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.68,
+            "top": 846.48,
+            "width": 601.68,
+            "height": 846.48
+          },
+          "crop_box": {
+            "left": 3.12,
+            "bottom": 2.39999,
+            "right": 598.32,
+            "top": 844.32,
+            "width": 595.2,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2323,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 596.64,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 842.4,
+            "width": 595.1999989999999,
+            "height": 841.920004
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2300,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.32,
+            "top": 844.08,
+            "width": 598.32,
+            "height": 844.08
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 1.2,
+            "right": 596.64,
+            "top": 843.12,
+            "width": 595.1999999999999,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 2439,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2349,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 2133,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.0,
+            "top": 845.28,
+            "width": 600.0,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 2.39999,
+            "bottom": 1.67999,
+            "right": 597.6,
+            "top": 843.6,
+            "width": 595.20001,
+            "height": 841.92001
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 1829,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 596.64,
+            "height": 842.88
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.479996,
+            "right": 595.92,
+            "top": 842.4,
+            "width": 595.1999989999999,
+            "height": 841.920004
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1f1a139d9b42308b1e29a4305c7a12bcc72a096004d2aece6e3119699bc5a847",
+    "text_chars": 19624,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8e\\8e02ad2549c50a7a06b0a8717bd9aadd0064efb6f96338ad3fa3db70473c39cb.v001.txt",
+    "text": "f.+ c \nSunbury Catholic Parish Centre \nSt Michael, Bulla \nTELEPHONE: \n744 1060 \nYour Grace, \nOur Lady of Mt Carmel, Sunbury St Anne, West Sunbury \nPARISH CENTRE \n51 Macedon Street \nSunbury 3429 \nP.O. Box 300 \n18/5/1 82. \nThis letter is a formal request asking ~hat I be allowed remain in \nthe Parish of Sunbury for another two years, if at all possible. \nI am well aware that Diocesan needs at times necessitate changes that \njust cannot be helped. I was well aware of this when asked to leave \nScoresby, even tough I was heavily committed to the homeless youth \nproject that we had nursed to the stage of birth. As I am now in my \nsecond year, my request therefore means a four year term as an \nAssistant Priest, and that I not be ·considered for re-appointment \nuntil January 1985. \nContrary to what many people think, I am particularly happy here in \nSunbury. I have developed a definite liking for the town itself, and \nI have found a very open and supportive parish community. Whilst \nacknowledging that Peter Searson and I are pole·s apart in so many \nways, and whilst acknowledging that there have been times of severe \ntension and high feelings, time has shown that we can at least mutually \nco-exist graciously. Generally, we both go our own way ministering \nto the needs of the community as we see them., Obviously What I see as \nneeds and ways of answering them, and what he sees and the way he \ngoes about it is different, and at times necessarily conflicting. But, \nas I understand things today, that is simply the general situation in \nour rather polarised Church today, and unfortunately because of the \npolarisations some poor parishes are exposed to quite a confusing \nsituation9 as is the case here in Sunbury. \nPS.0623.001.0008\n \n2. \nI will touch on the parish situation later, but I wish now to return \nto my original reason for writingo There are so many reasons why I \nbelieve I should stay in Sunbury longer than the general short life \nof an Assistant Priest. The general situation of the parish demands \nsome constancy. I have asked people to continue, despite difficulties, \nto remain active within the parish community. I spend quite a \nconsiderable amount of my time counselling angry and disallusioned \nparishioners who see opting out as the only way to cope with the \ntension. I always encourage them to remain within the parish and try \nto keep the parish worthwhile. If in fact I, who have asked them to \nhold on in the hope of something better eventually, accept another \nposition, I am simply doing what I am asking them not to do. Those \nwho currently trust me would then be highly unlikely to go through \nit all with someone new. After all, he too would up and leave them in \na couple of years as well. I believe in fairness to the many people \nwho I have pleaded with to keep being involved, that I should remain \nto be some source of strength and leadership. \nWhereas a change in Parish Priests would take away this particular \nneed for ioe to remain, there are also other factors involved despite \nthe fact that Peter Searson or anyone else is the Pastor of Sunbury. \nI have committed myself, or am in the process of commiting myself (and \nhence this letter) to a number of projects that by their very nature \nneed a substantial period of time to get set up, established, and \nrunning before I can leave with any confidence that they will be \ncontinued by the communityo \nThe first reason is that we are commencing the Catechumenate in a few \nweeks time. I do not need to spell out to you how much time and effort \nis required to doing this properlyo Fortunately, at this stage of \nparish life we have the potential to implement it properly. This is \nlargely due to the fact that I have conducted two weekly Adult \nEducation sesions a week since I have been in Sunbury, despite the \naggresive opposition of Peter. Thi\"s yearts t opic has been the Rites \nPS.0623.001.0009\n \nof Christian Initiation. We have studied the theology, history, and \npossibility of these rites in considerable detail. We have quite a \nlarge core group of excellent parishioners who have been involved in \nthe Adult Education, and they will provide a substantial part of the \nsoon to be formed Catechumenate Teamo Much to my surprise and delight, \nPeter has given permission to go ahead. Needless to say, I don't wish \nto lose such a marvellous opportunity to do something so potentially \ngood for the parish, something that he will actually support and also \nbe actively involved in. As you are aware, this program or process \nis geared to a 12 months calendar, and one could hardly expect it to \nbe on its feet and self-sufficient after only one year of operating. \nSo, if I was shifted in January, not only would the intial Catechumenate \nprogram be left up in the air, but there would be no hope of it gaining \na regular and normal acceptance within the parish on the long term basis. \nMy other main reason is that I have begun to be involved in a very \ncommitted way with both our Church and our community Youtho I was \nfortunate, that last year we had a Josephite Sister, Shirley Condon, \nwho was active in running our Youth activities in the parish, while \nalso being in charge of the Sunbury Youth Council. Shirley this year \nis doing the Pastoral Institute course, so I have had to take over \nfrom her excellent work. As well, our other key youth leaders were lost \nto the group either because of commitments or moving from the area. \nSo I have had to start with a completely new team of adult leaders \n(fortunately about a dozen), but it means that they have to have some \nleadership and experience before they could look after our Youth with \nany confidence. \nAs well as parish youth, I am chairman of the local C.Y.S.S. program \nand quite actively invloved there. Also I have been asked by the now \ndefunct Sunbury Youth Council to get a community youth group going. \nThere is a Youth Centre lying totally disused because the last attempt \nat a regular community youth group failed about two years ago. Without \ngoing into the statistical data on the need for something of this \nnature in an isolated town like Sunbury, I will simply leave it to \nyou to appreciate the urgency of sometbing to happen. \nPS.0623.001.0010\n \n.Public meetings were held to try and do son1ething. I deliberately did \nnot attend as J hoped that someone experienced from wi th:Ln the community \nmight come forward to answer the need. I would much rather that I not \ndo this job. But, as so often happens, while there was some general \ninterest there was no-one willing to take it on. As some people were \naware that I have some experience in this area, I was then approached \nand asked to try and get it goinB• I wish to go ahead for two reasons. \nFirstly, because the need is great, and secondly, I have always \nbelieved it is in the Spirit of Vatican II to be involved in the \nbroader community, and that such activities give good witness to the \nfact that we, as Church, are genuinely interested in meeting the needs \nof the entire, not just the Catholic, community. \nI am not willing to start something that is so public and that involves \na lot of people working hard, and considerable outlay of community \nmoney, if in fact I cannot with confidence commit myself to the project \nfor the time necessary to ensure that it succeeds and continues despite \nmy presence. Obviously, the VJhole thing might fail in the short termo \nRunning community youth groups these days is particularly hazardous, \nand sometimes they can do more harm than good, if they are simply \nfocusing all the trouble into the one spot. Gang fights, today, are \nthe main reason for disbanding community youth groups. But, although \nI see that as a genuine worry and possibility, I do not think tha_t it \nshould stop us from at least trying to do something positive for \nlocal youth. If not, we are simply failing them without giving them \na chanceo \nI need to apprfuach the Bulla Council for support (which should be \nforthcoming). The Council has not been happy that the Youth Centre \nhas been lying idle for two years. I am sure that they will only be \ntoo happy to see one of their resources being put to use again. \nHowever, there is a need for me to commit my servi.ces to Council for \na substantial period of timeo The very nature of youth groups is \ntransitory and fickle. I am sure that I can only expect substantial \nsupport if I can offer substantial cornid b1ent.. 1'!:.s such, I need some \nconfirmation of the probability of my security of tenure here in Sunbury. \nPS.0623.001.0011\n \nI ./ \nAs this letter is already getting to the epistle stage, I will stop \nputting my positionb If, however, you need further information of these \nor other projects that I am trying to get going locally, I would be \nvery happy to drop in one day and chat about it personally. If I have \nfailed to convey my deep hope for remaining as part of this cowmunity \nby what I have already written, I would gladly try to do it in wordso \nWell, now to the unfortunate and rather depressing saga that seems to \nhave a long-running script that would put many of our television 11 soapies 11 \nto shame - the problem of quite a large section of the parish in the \ncontinual conflict with Peter Searson. \nI will put it on record that I have not communicated formally with any \nof the Church authorities this year, despite the fact of at times \neven writing the letters before deciding not to burden you with more \nof the saga. I also include this as a secondary aspect of the reason \nto communicate. If I did not have the other intention, I would still \nnot be writing. But having begun to write, it would be very remiss of me \nto fail to communicate to you some of the problem here in Sunbury, as \nI see it. \nFirstly, I have not the slightest doubt that Peter is pschologicaly \nunsuitable to be the Pastor of this parish, or any other. His behaviour \nis so strange that it is hard to know where to begino I could literally \nwrite a book on him, and I have been here only a bit over a year ! \nI must again repeat that I find the man to be gracious to me personally, \nexcept on some rather rare ocaissions where he has let his guard drop. \nHaving said that the external relationship is gracious, I must go on to \nI \nsay that what he says to people over the phone and publicly at meetings \nis very nw.lignj.ng and definitely character assa.sina.tio~/'People who \nknow and trust me dismiss his comments, but it does worry me that some \nparishioners would naturally accept the word of the Parish Priest, and \nso be very wary, if not even hostile, to me. I have often been so upset \nthat I have been determined to challenge him, but then I tend to weaken \nbecause I know it would do no good whatever, and would harm the external \ngracious relationship that we have been able to maintain. ;\\·Jy other \nPS.0623.001.0012\n \n/ \nI \nI \nI \nreason fipr not confronting him is that I am aware of his sickness and \nam aware that he utterly denies any allegations that are ever made \nagainst him. He simply is never wrong ! \nI will not bore you with countless individual stories, but I wish to \nmake a very definite and very considered statement of cancer. \nI have been staggered at the amount and the degree of deep personal hurt \nthat Peter has been able to inflict in the parish. I am constantly hearing \nin my parish visitation specific individual accounts that are just \nquj_te horrifying. It is not that people just generally don't particularly \nlike the man. There is a deep and bitter resentm~nt to him, caused \nby something he has specifically done to the person concerned. It is \nnot that he makes a nublic mistake and that evervone hons on the band-\n-\" \" .!; \nwagon and repeats the same story. The accounts are personal, the Hurt \nis invariably deep and there are bitter scars to be seen as a result. \nHis utter humiliation of women has to be seen to be believed. He revels \nin reducing people to tears. And the reality is that this happens \nfrequently. Our school principle at Our Lady of Mt. Carmel, Sr. Mary \nGavaghan was in tears on Sunday evening (and she had just returned from \na Retreat), and she is so depressed that she has cancelled anything to \ndo with the parish until school resumes next week. Mary is a tough lady \nwho is not a tearful prima donna. It is certainly not the first time \nshe has been so flattened. Twice last year I complained to Joe 0 1 Connell, \nnot on an issue as such, but because Sr. Mary and some staff members, \nhad been humiliated to such a degree that they completely broke down \nin tears. There are niany things that I can ignore, but this situation \nis not one of them. I can even feel myself getting angry as I punch on \nthe type-writer as I even tell the position. Very bluntly, how many \ngood and faithful people are going to be sacrificed before we get some \nrelief ! What right has one sick man got to inflict so much hurt on \nto so many people. The person I worry about most is Sr. Mary. I genuinely \nbelieve she is he~ding for a nervous breakdown~ Many parishioners share \nt hj.s view, and are very upset at the moment. Mary, corning from stubborn \nIrish stock and also because she sees this as her personal cross as a \nrelie;ious sister, refuses to give in and move fron: the parish. However, \nPS.0623.001.0013\n \nI cannot see her lastine; another two school terit\\s in her present \ncondition, and I fear that she will end up a broken person. \nIt is not just Sr. Mary who is severely depressed. The other school \nprincipal, Mrs. Carmel Edments, was similiarly reduced to open crying \nat a meeting held this year in the presence of our regional consultant, \n/ f.'!r. Peter f'lcDonald, and the C.E,O, finance advisor, Mr. Kevin Pitman. \nCarmel, in very obvious distress, had to leave the meeting, and he did \nnot even flicker any acknowledgement of her distress. It is sad, but I \nthink true, to say that the poor man derives some sick pleasure in \n/ these situat1.ons. I believe it is all part of his desire to be completely \nd.o::.:i.Ga::.it 2.nd to w1eld total and unquestioned 12QY'@L over peoples' Jj_ves .. \nI \nMany staff members, of both schools, have had similiar experiences. \nThere is a very sad bitter and resnentful reaction of both school staffs \nagainst the man. Many of them cannot even worship in the parish Church \nbecause of the bitterness within them. Many seek out my Mass times, \nbut even more don't even take that risk and worship at Salesian College~ \nFortunately, Fr. Frank Klepp, the Salesian Rector, is well aware of the \ntensions and has made our alienated parishioners welcome at Rupertswwod. \nHowever it is sad that they feel they can no longer be part of our \nworshipping community. What is even sadder, and again the numbers are \namazingly high, is the fact that many people are totally alj_enated and \nsimply have opted out of Church life. It is worth noting that \nSacrificial Giving is steadily declining, and Peter said that Easter Dues \nwere \"down a third on that of two years ago\" ! Unfortunately, people \nare so disallusioned that they are starting to vote by their pockets, \nand are registering their protest by witholding or diverting what they \nwould otherwise give to the parish. \nI am presently working with one excellent (and gentle) family who are \nso deflated that they are seriously contemplating selling their house \nand getting completely out of the parish. Yet another couple (the former \nPresident of the Mt. Carmel P & F •s) Have just withdrawn their children \nfrom the school, because of their dissatisfaction with Peter. The \nwhole l'.t. Carmel P 8.: F's have resigned over hj_s financial and \nPS.0623.001.0014\n \n/ atti tudihal running of the school. \n/ \nI am aware that you are probab1y receiving quite an amount of mail \non this point. May I point out, in Peter's defence, that some (certainly \nnot a11) of that is the work of a small and quite vj_ndictive group \nof parents who are so negatively obsessed with Peter that they have \nseized on a valid complaint and pursued relentlessly and quite \nviciously their determination to get rid of him, whatever the cost. \nUnfortunately t~e ones suffering are Sr. Mary, our staff, and our \nchildrem ! These parents unfortunately are simply using the school as \nthe battleground for their personal vendetta with Peter. We hope this \nwill be rectified soon into second term by a re-electing of a totally \nnew and supportive P & F 's committee. \nI'm terribly sorry that this is going on and on, but I have touched \nonly the tip of the ice-berg. His communication is non-existant. He \nhas closed himself off in his own world, and his only company sadly \nappears to be his dog ! All parish organisations are run down. The \nP&storal Council has not met since last year, he cancelled our Team \nMeetings (himself, myself, two Principals & the R.E. Co-Ordinator) \nafter two of our supposedly weekly meetings, the Liturgy Team is a \nfarce, etc, etc •• \nAnother problem is that unfortunately he was caught shop-lifting again. \nThis time it was in a local hardware store ea,rlier this year, but \nno charges were laid. I only found out about it after I heard it via~ \na conversation in a local hotel. I then confirmed the story with the \nstore n1anager o I had typed out a short report to you a.t the time, but \ndecided that in isolation it mie;h t appear too petty. As I see j_t, it \nis simply yet another manifestation of the mental illness of the mane \nOne thing I try and do is e;ive you support when people complain about \nnothing happening from the Cathedral. I try and point out that it is \nvery difficult for you to be able to do anything about it. I point \nout his position in Canon Law, but I also try and get them to \nappreciate that simply moving him is only going to perpetuate the \nPS.0623.001.0015\n \nI \nproblem in another unfortunate parish. However, they keep asking that \nsurely there must be somethine; that can be done, somewhere where he can \ngo that does less damage. I suggested to Joe O'Connell last year that \nperhaps an appointment to the Armed Forces could be a solution. I am \nwell aware that his army fantasy is part of his ]Jroblem, and that doing \nthat to the ftrrned Forces could be irresponsible. But then, on the other \nhand it just might work. I only offer it as a suggestion, and in the \nhope that a pleasant solution may be found. \nI can only repeat the urgency of our plea. How many people are going \nto be broken, how much faith is going to be lost, before something is \ndone ? I am sorry that you have to cop the complaints, but I can assure \nyou that the vast majority are certainly warranted. \nThanks for all your great work as our Archbishop. I'm sure that although \nsome get cantakerous in the heat of the moment, that you really do have \nour prayerful and active support and loyalty. \nAs a member of the O'Donnell clan, I would also like to thank you for \nyour thoughtfulness and hospitality on Dad's retirement from the \nEducation Commiss~on. I ~now that both he and Mum were delighted. \nUnfortunately Dad is not overwell at the moment. He is spending a few \ndays in the Mercy following an angina attack at work a few days ago. \nBut his physician, Bill Heath, has cleaered him from any long-term \ndamage. So he will soon be rested and back into the fray. \nYou must be exhausted, having read this manuscript. It is now well after \n2 a.m. and I am exhausted by thinking about it and typing it ! \nAgain, hoping that you can see fit to leave me here in Sunbury until \nJanuary 1 85. Contrary to what it may seem, I am really very happy, and \nlove it here in Sunbury. \nYours sincerely, \nPS.0623.001.0016\n ",
+    "text_excerpt": "f.+ c \nSunbury Catholic Parish Centre \nSt Michael, Bulla \nTELEPHONE: \n744 1060 \nYour Grace, \nOur Lady of Mt Carmel, Sunbury St Anne, West Sunbury \nPARISH CENTRE \n51 Macedon Street \nSunbury 3429 \nP.O. Box 300 \n18/5/1 82. \nThis letter is a formal request asking ~hat I be allowed remain in \nthe Parish of Sunbury for another two years, if at all possible. \nI am well aware that Diocesan needs at times necessitate changes that \njust cannot be helped. I was well aware of this when asked to leave \nScoresby, even tough I was heavily committed to the homeless youth \nproject that we had nursed to the stage of birth. As I am now in my \nsecond year, my request therefore means a four year term as an \nAssistant Priest, and that I not be ·considered for re-appointment \nuntil January 1985. \nContrary to what many people think, I am particularly happy here in \nSunbury. I have developed a definite liking for the town itself, and \nI have found a very open and supportive parish community. Whilst \nacknowledging that Peter Searson and I are pole·s apart in so many \nways, and whilst acknowledging that there have been times of severe \ntension and high feelings, time has shown that we can at least mutually \nco-exist graciously. Generally, we both go our own way ministering \nto the needs of the community as we see them., Obviously What I see as \nneeds and ways of answering them, and what he sees and the way he \ngoes about it is different, and at times necessarily conflicting. But, \nas I understand things today, that is simply the general situation in \nour rather polarised Church today, and unfortunately because of the \npolarisations some poor parishes are exposed to quite a confusing \nsituation9 as is the case here in Sunbury. \nPS.0623.001.0008\n \n2. \nI will touch on the parish situation later, but I wish now to return \nto my original reason for writingo There are so many reasons why I \nbelieve I should stay in Sunbury longer than the general short life \nof an Assistant Priest. The general situation of the parish demands \nsome constancy. I have asked people to continue, despite difficulties, \nto remain active within the parish community. I spend quite a \nconsiderable amount of my time counselling angry and disallusioned \nparishioners who see opting out as the only way to cope with the \ntension. I always encourage them to remain within the parish and try \nto keep the parish worthwhile. If in fact I, who have asked them to \nhold on in the hope of something better eventually, accept another \nposition, I am simply doing what I am asking them not to do. Those \nwho currently trust me would then be highly unlikely to go through \nit all with someone new. After all, he too would up and leave them in \na couple of years as well. I believe in fairness to the many people \nwho I have pleaded with to keep being involved, that I should remain \nto be some source of strength and leadership. \nWhereas a change in Parish Priests would take away this particular \nneed for ioe to remain, there are also other factors involved despite \nthe fact that Peter Searson or anyone else is the Pastor of Sunbury. \nI have committed myself, or am in the process of commiting myself (and \nhence this letter) to a number of projects that by their very nature \nneed a substantial period of time to get set up, established, and \nrunning before I can leave with any confidence that they will be \ncontinued by the communityo \nThe first reason is that we are commencing the Catechumenate in a few \nweeks time. I do not need to spell out to you how much time and effort \nis required to doing this properlyo Fortunately, at this stage of \nparish life we have the potential to implement it properly. This is \nlargely due to the fact that I have conducted two weekly Adult \nEducation sesions a week since I have been in Sunbury, despite the \naggresive opposition of Peter. Thi\"s yearts t opic has been the Rites \nPS.0623.001.0009\n \nof Christian Initiation. We have studied the theology, history, and \npossibility of these rites in considerable detail. We have quite a \nlarge core group of excellent parishioners who have been involved in \nthe Adult Education, and they will provide a substantial part of the \nsoon to be formed Catechumenate Teamo Much to my surprise and delight, \nPeter has given permission to go ahead. Needless to say, I don't wish \nto lose such a marvellous opportunity to do something so potentially \ngood for the parish, something that he will actually support and also \nbe actively involved in. As you are aware, this program or process \nis geared to a 12 months calendar, and one could hardly expect it to \nbe on its feet and self-sufficient after only one year of operating. \nSo, if I was shifted in January, not only would the intial Catechumenate \nprogram be left up in the air, but there would be no hope of it gaining \na regular and normal acceptance within the parish on the long term basis. \nMy other main reason is that I have begun to be involved in a very \ncommitted way with both our Church and our community Youtho I was \nfortunate, that last year we had a Josephite Sister, Shirley Condon, \nwho was active in running our Youth activities in the parish, while \nalso being in charge of the Sunbury Youth Council. Shirley this year \nis doing the Pastoral Institute course, so I have had to take over \nfrom her excellent work. As well, our other key youth leaders were lost \nto the group either because of commitments or moving from the area. \nSo I have had to start with a completely new team of adult leaders \n(fortunately about a dozen), but it means that they have to have some \nleadership and experience before they could look after our Youth with \nany confidence. \nAs well as parish youth, I am chairman of the local C.Y.S.S. program \nand quite actively invloved there. Also I have been asked by the now \ndefunct Sunbury Youth Council to get a community youth group going. \nThere is a Youth Centre lying totally disused because the last attempt \nat a regular community youth group failed about two years ago. Without \ngoing into the statistical data on the need for something of this \nnature in an isolated town like Sunbury, I will simply leave it to \nyou to appreciate the urgency of sometbing to happen. \nPS.0623.001.0010\n \n.Public meetings were held to try and do son1ething. I deliberately did \nnot attend as J hoped that someone experienced from wi th:Ln the community \nmight come forward to answer the need. I would much rather that I not \ndo this job. But, as so often happens, while there was some general \ninterest there was no-one willing to take it on. As some people were \naware that I have some experience in this area, I was then approached \nand asked to try and get it goinB• I wish to go ahead for two reasons. \nFirstly, because the need is great, and secondly, I have always \nbelieved it is in the Spirit of Vatican II to be involved in the \nbroader community, and that such activities give good witness to the \nfact that we, as Church, are genuinely interested in meeting the needs \nof the entire, not just the Catholic, community. \nI am not willing to start something that is so public and that involves \na lot of people working hard, and considerable outlay of community \nmoney, if in fact I cannot with confidence commit myself to the project \nfor the time necessary to ensure that it succeeds and continues despite \nmy presence. Obviously, the VJhole thing might fail in the short termo \nRunning community youth groups these days is particularly hazardous, \nand sometimes they can do more harm than good, if they are simply \nfocusing all the trouble into the one spot. Gang fights, today, are \nthe main reason for disbanding community youth groups. But, although \nI see that as a genuine worry and possibility, I do not think tha_t it \nshould stop us from at least trying to do something positive for \nlocal youth. If not, we are simply failing them without giving them \na chanceo \nI need to apprfuach the Bulla Council for support (which should be \nforthcoming). The Council has not been happy that the Youth Centre \nhas been lying idle for two years. I am sure that they will only be \ntoo happy to see one of their resources being put to use again. \nHowever, there is a need for me to commit my servi.ces to Council for \na substantial period of timeo The very nature of youth groups is \ntransitory and fickle. I am sure that I can only expect substantial \nsupport if I can offer substantial cornid b1ent.. 1'!:.s such, I need some \nconfirmation of the probability of my security of tenure here in Sunbury. \nPS.0623.001.0011\n \nI ./ \nAs this letter is already getting to the epistle stage, I will stop \nputting my positionb If, however, you need further information of these \nor other projects that I am trying to get going locally, I would be \nvery happy to drop in one day and chat about it personally. If I have \nfailed to convey my deep hope for remaining as part of this cowmunity \nby what I have already written, I would gladly try to do it in wordso \nWell, now to the unfortunate and rather depressing saga that seems to \nhave a long-running script that would put many of our television 11 soapies 11 \nto shame - the problem of quite a large section of the parish in the \ncontinual conflict with Peter Searson. \nI will put it on record that I have not communicated formally with any \nof the Church authorities this year, despite the fact of at times \neven writing the letters before deciding not to burden you with more \nof the saga. I also include this as a secondary aspect of the reason \nto communicate. If I did not have the other intention, I would still \nnot be writing. But having begun to write, it would be very remiss of me \nto fail to communicate to you some of the problem here in Sunbury, as \nI see it. \nFirstly, I have not the slightest doubt that Peter is pschologicaly \nunsuitable to be the Pastor of this parish, or any other. His behaviour \nis so strange that it is hard to know where to begino I could literally \nwrite a book on him, and I have been here only a bit over a year ! \nI must again repeat that I find the man to be gracious to me personally, \nexcept on some rather rare ocaissions where he has let his guard drop. \nHaving said that the external relationship is gracious, I must go on to \nI \nsay that what he says to people over the phone and publicly at meetings \nis very nw.lignj.ng and definitely character assa.sina.tio~/'People who \nknow and trust me dismiss his comments, but it does worry me that some \nparishioners would naturally accept the word of the Parish Priest, and \nso be very wary, if not even hostile, to me. I have often been so upset \nthat I have been determined to challenge him, but then I tend to weaken \nbecause I know it would do no good whatever, and would harm the external \ngracious relationship that we have been able to maintain. ;\\·Jy other \nPS.0623.001.0012\n \n/ \nI \nI \nI \nreason fipr not confronting him is that I am aware of his sickness and \nam aware that he utterly denies any allegations that are ever made \nagainst him. He simply is never wrong ! \nI will not bore you with countless individual stories, but I wish to \nmake a very definite and very considered statement of cancer. \nI have been staggered at the amount and the degree of deep personal hurt \nthat Peter has been able to inflict in the parish. I am constantly hearing \nin my parish visitation specific individual accounts that are just \nquj_te horrifying. It is not that people just generally don't particularly \nlike the man. There is a deep and bitter resentm~nt to him, caused \nby something he has specifically done to the person concerned. It is \nnot that he makes a nublic mistake and that evervone hons on the band-\n-\" \" .!; \nwagon and repeats the same story. The accounts are personal, the Hurt \nis invariably deep and there are bitter scars to be seen as a result. \nHis utter humiliation of women has to be seen to be believed. He revels \nin reducing people to tears. And the reality is that this happens \nfrequently. Our school principle at Our Lady of Mt. Carmel, Sr. Mary \nGavaghan was in tears on Sunday evening (and she had just returned from \na Retreat), and she is so depressed that she has cancelled anything to \ndo with the parish until school resumes next week. Mary is a tough lady \nwho is not a tearful prima donna. It is certainly not the first time \nshe has been so flattened. Twice last year I complained to Joe 0 1 Connell, \nnot on an issue as such, but because Sr. Mary and some staff members, \nhad been humiliated to such a degree that they completely broke down \nin tears. There are niany things that I can ignore, but this situation \nis not one of them. I can even feel myself getting angry as I punch on \nthe type-writer as I even tell the position. Very bluntly, how many \ngood and faithful people are going to be sacrificed before we get some \nrelief ! What right has one sick man got to inflict so much hurt on \nto so many people. The person I worry about most is Sr. Mary. I genuinely \nbelieve she is he~ding for a nervous breakdown~ Many parishioners share \nt hj.s view, and are very upset at the moment. Mary, corning from stubborn \nIrish stock and also because she sees this as her personal cross as a \nrelie;ious sister, refuses to give in and move fron: the parish. However, \nPS.0623.001.0013\n \nI cannot see her lastine; another two school terit\\s in her present \ncondition, and I fear that she will end up a broken person. \nIt is not just Sr. Mary who is severely depressed. The other school \nprincipal, Mrs. Carmel Edments, was similiarly reduced to open crying \nat a meeting held this year in the presence of our regional consultant, \n/ f.'!r. Peter f'lcDonald, and the C.E,O, finance advisor, Mr. Kevin Pitman. \nCarmel, in very obvious distress, had to leave the meeting, and he did \nnot even flicker any acknowledgement of her distress. It is sad, but I \nthink true, to say that the poor man derives some sick pleasure in \n/ these situat1.ons. I believe it is all part of his desire to be completely \nd.o::.:i.Ga::.it 2.nd to w1eld total and unquestioned 12QY'@L over peoples' Jj_ves .. \nI \nMany staff members, of both schools, have had similiar experiences. \nThere is a very sad bitter and resnentful reaction of both school staffs \nagainst the man. Many of them cannot even worship in the parish Church \nbecause of the bitterness within them. Many seek out my Mass times, \nbut even more don't even take that risk and worship at Salesian College~ \nFortunately, Fr. Frank Klepp, the Salesian Rector, is well aware of the \ntensions and has made our alienated parishioners welcome at Rupertswwod. \nHowever it is sad that they feel they can no longer be part of our \nworshipping community. What is even sadder, and again the numbers are \namazingly high, is the fact that many people are totally alj_enated and \nsimply have opted out of Church life. It is worth noting that \nSacrificial Giving is steadily declining, and Peter said that Easter Dues \nwere \"down a third on that of two years ago\" ! Unfortunately, people \nare so disallusioned that they are starting to vote by their pockets, \nand are registering their protest by witholding or diverting what they \nwould otherwise give to the parish. \nI am presently working with one excellent (and gentle) family who are \nso deflated that they are seriously contemplating selling their house \nand getting completely out of the parish. Yet another couple (the former \nPresident of the Mt. Carmel P & F •s) Have just withdrawn their children \nfrom the school, because of their dissatisfaction with Peter. The \nwhole l'.t. Carmel P 8.: F's have resigned over hj_s financial and \nPS.0623.001.0014\n \n/ atti tudihal running of the school. \n/ \nI am aware that you are probab1y receiving quite an amount of mail \non this point. May I point out, in Peter's defence, that some (certainly \nnot a11) of that is the work of a small and quite vj_ndictive group \nof parents who are so negatively obsessed with Peter that they have \nseized on a valid complaint and pursued relentlessly and quite \nviciously their determination to get rid of him, whatever the cost. \nUnfortunately t~e ones suffering are Sr. Mary, our staff, and our \nchildrem ! These parents unfortunately are simply using the school as \nthe battleground for their personal vendetta with Peter. We hope this \nwill be rectified soon into second term by a re-electing of a totally \nnew and supportive P & F 's committee. \nI'm terribly sorry that this is going on and on, but I have touched \nonly the tip of the ice-berg. His communication is non-existant. He \nhas closed himself off in his own world, and his only company sadly \nappears to be his dog ! All parish organisations are run down. The \nP&storal Council has not met since last year, he cancelled our Team \nMeetings (himself, myself, two Principals & the R.E. Co-Ordinator) \nafter two of our supposedly weekly meetings, the Liturgy Team is a \nfarce, etc, etc •• \nAnother problem is that unfortunately he was caught shop-lifting again. \nThis time it was in a local hardware store ea,rlier this year, but \nno charges were laid. I only found out about it after I heard it via~ \na conversation in a local hotel. I then confirmed the story with the \nstore n1anager o I had typed out a short report to you a.t the time, but \ndecided that in isolation it mie;h t appear too petty. As I see j_t, it \nis simply yet another manifestation of the mental illness of the mane \nOne thing I try and do is e;ive you support when people complain about \nnothing happening from the Cathedral. I try and point out that it is \nvery difficult for you to be able to do anything about it. I point \nout his position in Canon Law, but I also try and get them to \nappreciate that simply moving him is only going to perpetuate the \nPS.0623.001.0015\n \nI \nproblem in another unfortunate parish. However, they keep asking that \nsurely there must be somethine; that can be done, somewhere where he can \ngo that does less damage. I suggested to Joe O'Connell last year that \nperhaps an appointment to the Armed Forces could be a solution. I am \nwell aware that his army fantasy is part of his ]Jroblem, and that doing \nthat to the ftrrned Forces could be irresponsible. But then, on the other \nhand it just might work. I only offer it as a suggestion, and in the \nhope that a pleasant solution may be found. \nI can only repeat the urgency of our plea. How many people are going \nto be broken, how much faith is going to be lost, before something is \ndone ? I am sorry that you have to cop the complaints, but I can assure \nyou that the vast majority are certainly warranted. \nThanks for all your great work as our Archbishop. I'm sure that although \nsome get cantakerous in the heat of the moment, that you really do have \nour prayerful and active support and loyalty. \nAs a member of the O'Donnell clan, I would also like to thank you for \nyour thoughtfulness and hospitality on Dad's retirement from the \nEducation Commiss~on. I ~now that both he and Mum were delighted. \nUnfortunately Dad is not overwell at the moment. He is spending a few \ndays in the Mercy following an angina attack at work a few days ago. \nBut his physician, Bill Heath, has cleaered him from any long-term \ndamage. So he will soon be rested and back into the fray. \nYou must be exhausted, having read this manuscript. It is now well after \n2 a.m. and I am exhausted by thinking about it and typing it ! \nAgain, hoping that you can see fit to leave me here in Sunbury until \nJanuary 1 85. Contrary to what it may seem, I am really very happy, and \nlove it here in Sunbury. \nYours sincerely, \nPS.0623.001.0016\n "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.0623.001.0008",
+        "PS.0623.001.0009",
+        "PS.0623.001.0010",
+        "PS.0623.001.0011",
+        "PS.0623.001.0012",
+        "PS.0623.001.0013",
+        "PS.0623.001.0014",
+        "PS.0623.001.0015",
+        "PS.0623.001.0016"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "record that",
+        "refuses"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<E76ADE8069F02E43980997202BF131B4><E9F732E407BDB24A822DBD7CF653A134>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "f.+ c Sunbury Catholic Parish Centre"
+    ]
+  },
+  "analysis_fingerprint": "78d7187ea97719094c10790878d963c0a36683c6dca26c7dde95d1de8b66b933",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8e\\8e02ad2549c50a7a06b0a8717bd9aadd0064efb6f96338ad3fa3db70473c39cb.v001.json"
+}

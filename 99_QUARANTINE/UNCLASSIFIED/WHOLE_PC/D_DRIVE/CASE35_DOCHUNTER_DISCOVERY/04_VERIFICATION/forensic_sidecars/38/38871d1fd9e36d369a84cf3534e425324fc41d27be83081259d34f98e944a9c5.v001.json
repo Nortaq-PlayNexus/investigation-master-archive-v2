@@ -1,0 +1,205 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144769.6578236,
+  "sha256": "38871d1fd9e36d369a84cf3534e425324fc41d27be83081259d34f98e944a9c5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0130.0003.0004_R.pdf",
+    "name": "COM.0130.0003.0004_R.pdf",
+    "size": 269013,
+    "mtime": 1795421721.4255154,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0130.0003.0004_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0130.0003.0004_R.pdf",
+      "retrieved_at": "2026-12-01T17:06:09Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0130.0003.0004_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0130.0003.0004_R",
+      "COM.0130.0003.0005_R",
+      "COM.0130.0003.0006_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 269013,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "}‡ﬂkeÒﬂ@ıÔ¦Îh,_P",
+      "…“ö1½3>G½Ÿ‹Ł©l`Ł"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:39cfb5d3-5ace-4b69-b884-a322e8c1eecd",
+      "xmpmm_instance_id": "uuid:5ff449dd-cce1-4f19-9d2a-124cf8438111",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1403,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1787,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 688,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ddf9d21ba3943339ddf9a408c7de19875ebe23b52f5a3d67e36ff8ca7eeda056",
+    "text_chars": 3880,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\38\\38871d1fd9e36d369a84cf3534e425324fc41d27be83081259d34f98e944a9c5.v001.txt",
+    "text": "PRIVATE & CONFIDENTIAL \nINDEPENDENT COMMISSION INTO SEXUAL ABUSE \nREPORT OF COMMISSIONER \nTO HIS GRACE ARCHBISHOP PELL \nRE FATHER PETER SEARSON \nYour Grace, \nI have enquired into corn laints made a ainst Father Peter Searson by \nBTV Julie Stewart and . The findings which I \nhave made in relation to these complaints are set out in a report dated 9 \nFebruary 1998, a copy of which is provided herewith. \nThe conclusion of that report is -\n\"I have found that the complaints of Julie an~BTV !have \nbeen made out. I regard the indecent assault of Julie as serious, \n-and I will report accordingly to the Archbishop. I will also report \nappropriately in relation to ~IB_Tv _ _ _ ~I Before doing so, and \nbecause I understood Mr Mulvany wanted the opportunity to \nmake further submiss~°-n:, I will delay making any .. . \nrecommendation for r4--days, during which time further \n\"' ~;:;:-- ~ • r •- ' - • .... .;i \nsubmissions can be made if desired. I must say that prima facie, I \ndo not consider it appropriate for a priest found to have acted as \nFr Searson did, to be returned to the Ministry. Accordingly, any \nfurther submissions should in effect show cause why I should not \nrecommend to the Archbishop that pending the resolution of \nwhatever canonical processes might be initiated in the light of my \nrecommendations, Fr Searson should remain on administrative \nleave.\" \n_, ·- ~ \nCOM.0130.0003.0004_R\nIn response to the invitation to make submissions Mr. Tim Mulvany, \nSolicitor for Fr Searson wrote two letters to me each dated 18 February \n1998. Copies of those letters enclosed herewith. On 26 March 1998, I \nresponded to the submissions made on behalf of Fr Searson. In that \nletter I also dealt with the letter which Fr Searson had written to you on 24 \nFebruary 1998, and which Bishop Hart had forwarded to me. I enclose a \ncopy of my letter. \nInsofar as you seek any recommendation from me, I regret to advise that \nin my opinion Fr Searson should not be returned to the ministry. I \nrespectfully suggest that if possible his resignation should be obtained on \nsuch terms as you consider appropriate. If that is not possible, you may \nwish to invoke the relevant provisions of Canon Law. \nShortly stated, I consider that notwithstanding the significant lapse of time \nbetween the assault on Julie Anne Stewart and now, the assault was of a \ncharact~r which constitutes misconduct such that a Priest engaging \ntherein forfeits his right to continue in the ministry, at least until it can be \ndemonstrated that he is remorseful and unlikely to offend again. \nTypically this would probably be after some expert assessment of his \npsychological condition. \nIn the case of Fr Searson, far from expressing any remorse, he maintains \nhis denials of any misconduct, and in my view, extravagantly and unjustly \nseeks to blacken the character of two young women, without pointing to \neven a scintilla of evidence to justify his assertions. \nIn my view it is Fr Searson's good fortune that Julie Stewart did not wish \nto report the matter to the police, but instead required that her complaint \nbe treated as confidential. My aforesaid position is underlined by my \n--\n2 \nCOM.0130.0003.0005_R\nbelief that had Father Searson been charged, the prospect of his being \nconvicted was high. Had that occurred, I would respectfully suggest that \nthere would be no option but to relieve him of priestly duties at least for a \nsubstantial period. To do anything less would be likely to cause grave \ndisquiet in the community at large, and the Catholic community in \nparticular. \nAll the above is decided exclusively of enquiring into a number of other \ncomplaints against Fr Searson. I will further advice you with respect to \nthese matters. \nShould you require \nany amplification of any of the above matters, I would \nbe happy to provide same. \nDATED 30 March 1998 \n3 \nCOM.0130.0003.0006_R",
+    "text_excerpt": "PRIVATE & CONFIDENTIAL \nINDEPENDENT COMMISSION INTO SEXUAL ABUSE \nREPORT OF COMMISSIONER \nTO HIS GRACE ARCHBISHOP PELL \nRE FATHER PETER SEARSON \nYour Grace, \nI have enquired into corn laints made a ainst Father Peter Searson by \nBTV Julie Stewart and . The findings which I \nhave made in relation to these complaints are set out in a report dated 9 \nFebruary 1998, a copy of which is provided herewith. \nThe conclusion of that report is -\n\"I have found that the complaints of Julie an~BTV !have \nbeen made out. I regard the indecent assault of Julie as serious, \n-and I will report accordingly to the Archbishop. I will also report \nappropriately in relation to ~IB_Tv _ _ _ ~I Before doing so, and \nbecause I understood Mr Mulvany wanted the opportunity to \nmake further submiss~°-n:, I will delay making any .. . \nrecommendation for r4--days, during which time further \n\"' ~;:;:-- ~ • r •- ' - • .... .;i \nsubmissions can be made if desired. I must say that prima facie, I \ndo not consider it appropriate for a priest found to have acted as \nFr Searson did, to be returned to the Ministry. Accordingly, any \nfurther submissions should in effect show cause why I should not \nrecommend to the Archbishop that pending the resolution of \nwhatever canonical processes might be initiated in the light of my \nrecommendations, Fr Searson should remain on administrative \nleave.\" \n_, ·- ~ \nCOM.0130.0003.0004_R\nIn response to the invitation to make submissions Mr. Tim Mulvany, \nSolicitor for Fr Searson wrote two letters to me each dated 18 February \n1998. Copies of those letters enclosed herewith. On 26 March 1998, I \nresponded to the submissions made on behalf of Fr Searson. In that \nletter I also dealt with the letter which Fr Searson had written to you on 24 \nFebruary 1998, and which Bishop Hart had forwarded to me. I enclose a \ncopy of my letter. \nInsofar as you seek any recommendation from me, I regret to advise that \nin my opinion Fr Searson should not be returned to the ministry. I \nrespectfully suggest that if possible his resignation should be obtained on \nsuch terms as you consider appropriate. If that is not possible, you may \nwish to invoke the relevant provisions of Canon Law. \nShortly stated, I consider that notwithstanding the significant lapse of time \nbetween the assault on Julie Anne Stewart and now, the assault was of a \ncharact~r which constitutes misconduct such that a Priest engaging \ntherein forfeits his right to continue in the ministry, at least until it can be \ndemonstrated that he is remorseful and unlikely to offend again. \nTypically this would probably be after some expert assessment of his \npsychological condition. \nIn the case of Fr Searson, far from expressing any remorse, he maintains \nhis denials of any misconduct, and in my view, extravagantly and unjustly \nseeks to blacken the character of two young women, without pointing to \neven a scintilla of evidence to justify his assertions. \nIn my view it is Fr Searson's good fortune that Julie Stewart did not wish \nto report the matter to the police, but instead required that her complaint \nbe treated as confidential. My aforesaid position is underlined by my \n--\n2 \nCOM.0130.0003.0005_R\nbelief that had Father Searson been charged, the prospect of his being \nconvicted was high. Had that occurred, I would respectfully suggest that \nthere would be no option but to relieve him of priestly duties at least for a \nsubstantial period. To do anything less would be likely to cause grave \ndisquiet in the community at large, and the Catholic community in \nparticular. \nAll the above is decided exclusively of enquiring into a number of other \ncomplaints against Fr Searson. I will further advice you with respect to \nthese matters. \nShould you require \nany amplification of any of the above matters, I would \nbe happy to provide same. \nDATED 30 March 1998 \n3 \nCOM.0130.0003.0006_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0130.0003.0004_R",
+        "COM.0130.0003.0005_R",
+        "COM.0130.0003.0006_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "9 February 1998",
+        "18 February 1998",
+        "26 March 1998",
+        "24 February 1998",
+        "30 March 1998"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "PRIVATE & CONFIDENTIAL INDEPENDENT COMMISSION INTO SEXUAL ABUSE"
+    ]
+  },
+  "analysis_fingerprint": "e221a427fce4e21de2bec17edc5f1719636909aa84746540c9f176e686608fd6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\38\\38871d1fd9e36d369a84cf3534e425324fc41d27be83081259d34f98e944a9c5.v001.json"
+}

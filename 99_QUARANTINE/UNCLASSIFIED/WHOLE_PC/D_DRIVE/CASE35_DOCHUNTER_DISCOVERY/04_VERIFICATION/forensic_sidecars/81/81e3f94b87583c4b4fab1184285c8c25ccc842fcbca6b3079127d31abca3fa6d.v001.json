@@ -1,0 +1,235 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154366.8864603,
+  "sha256": "81e3f94b87583c4b4fab1184285c8c25ccc842fcbca6b3079127d31abca3fa6d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0107.pdf",
+    "name": "CTJH.221.06060.0107.pdf",
+    "size": 207008,
+    "mtime": 1795423605.040674,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0107.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0107.pdf",
+      "retrieved_at": "2026-12-01T19:46:06Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0107.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0107",
+      "CTJH.221.06060.0108",
+      "CTJH.221.06060.0109",
+      "CTJH.221.06060.0110",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0107.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0107.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 207008,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "52ae0b9600191948a26c0e217d5651e1",
+        "truncated": false
+      },
+      {
+        "hex": "63df4049a2ad624ba485cda8b6ecf890",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133203+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133203+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:03",
+      "xmp_modify_date": "2015-11-23T02:32:03",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:03",
+      "xmpmm_document_id": "uuid:aaff56be-c240-4a96-aac1-22eeb0a80147",
+      "xmpmm_instance_id": "uuid:d809d428-6619-4d61-8f2e-c71a8fd6735c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2128,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1759,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1621,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1731,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "885e2d1f19ecff8f24246422eee66bfd460358122f15e247da79b6887df5920f",
+    "text_chars": 7242,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\81\\81e3f94b87583c4b4fab1184285c8c25ccc842fcbca6b3079127d31abca3fa6d.v001.txt",
+    "text": "EDA.0020.0003.0003\nCTJH.221.06060.0107\nMINUTES OF MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON WEDNESDAY, 5TH JANUARY, 1994 AT 2.00 P.M. \n--------u~----------------------------------------------------------------\nPRESENT: Most Rev. T.F. Little, D.D. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. \nMost Rev. H. Deakin, D.D. \nRev. Monsignor G.A. Cudmore, V.G. \nRev. Monsignor J. Murray, E.V., P.P. \nRev. J. McMahon, P.P. \nRev. P. Dalton, P.P. \nRev. J. Mullally, P.P. \nRev. B. Cosgriff, Ministry to Priests \nRev. P. Rogers \n1. CORRECTION - Bishop Connors was an apology for the meeting of the \n8th December, 1993. \nIt was moved Bishop Deakin, seconded Fr. Mullally that the minutes \nof the meeting of the 8th December, 1993 be accepted - carried. \nThe Archbishop checked the items listed in the agenda for this \nmeeting and the following matters were added: \nFr. J. Petrauskas - Pastor Emeritus \nFr. A. Camilleri - appointment and incardination \nParish for the Resurrectionist Fathers \n2. PAB INFORMATION AND CONFIDENTIALITY \nFr. B. Cosgriff asked about the extent of information available to \nmembers of the PAB to assist them in providing advice to the \nArchbishop on making appointments. The Archbishop spoke of the \nneed for confidentiality, both for board members and individual \npriests. He stressed that there was information about individual \npriests which would be made available to priests, including PAB \nmembers, on a need-to-know basis. The Archbishop stressed that \naction wi11 always be taken in cases of pedophilia, for which \nsufficient evidence has been presented. Other board members spoke \nof the co~~ern about appointments of priests to parishes to replace \npriests who had been removed in these cases. The Archbishop \nindicated that preliminary comment would be made to those priests; \nthey would be further informed if this was required in any given \nplace. \n3. MONTMORENCY \nIt was moved Fr. J. Mullally and seconded Bishop Deakin that Fr. P. \nMatheson be appointed Parish Priest of Montmorency with effect 19th \nJanuary, 1994. Carried. \nEDA.0020.0003.0004\nCTJH.221.06060.0108\n(2) \n4. EAST PRESTON \nIt was moved Bishop Connors, seconded Bishop Pell that Fr. John \nO'Shea be appointed Parish Priest of East Preston with effect l9th \nJanuary, 1994. Carried. Vicar General to check availability of \nsupply priest. \n5. YARRAVILLE \nIt was moved Fr. J. Mullally, seconded Fr. B. Cosgriff that Fr. P. \nMaye, P.P. be appointed Parish Priest of Yarraville with effect 19th \nJanuary, 1994. Carried. \n6. GLEN IRIS \nThe Archbishop announced that Mons. F. Lyons had offered his \nresignation of the parish due to ill-health. The Archbishop \naccepted that offer with reluctance. The parish of Glen Iris is to \nbe advertised in the Vicar General's newsletter in January and \nMonsignor Lyons has indicated he is able to remain until \nmid-February, 1994. \n7. TRENTHAM \nIt was moved Mons. J. Murray and seconded Fr. J. Mullally that Fr. \nM. Caruana be appointed Parish Priest of Trentham, with effect 19th \nJanuary, 1994. Carried. \n8. BORONIA \nAlthough Fr. V. Rubeo, P.P. was appointed Parish Priest of Boronia \nat the meeting held on the 8th December, 1993, the date of taking up \nthe appointment had not been decided. The board agreed that Fr. V. \nRubeo's appointment would take effect on the 19th January, 1994. \n9. HAMPTON \nThe Vicar General reported that Fr. R. Nink was receiving treatment \nand positive progress was obvious. Fr. K. Burke continues as \nAdministrator. \n10. 6-YEAR APPOINTMENTS \nThe board recommended that Fr. B. Lane, P.P., Sunshine be \nre-appointed for a further term, but is free to apply for other \nparishes as they become available. Fr. M. Crawford, P.P., Fawkner \nhas agreed that his appointment should roll on and he remains free \nto re-apply for other parishes as they become available. \nEDA.0020.0003.0005\nCTJH.221.06060.0109\n(3) \n11. ITIM \nThe PAB was informed that ITIM is under the mantle of Catholic \nSocial Welfare and the process of appointing a successor to the ITIM \nboard of management to succeed Fr. W. Smith, S.J. is continuing. \n12. FR. M. QUIGLEY, P.P./FR. R. WHITEHOUSE, P.P. \nBishop Deakin reported that the liaison with these two priests \ncontinues. \n13. APPOINTMENT OF ASSISTANT PRIESTS \n14. \nALTONA NORTH Rev. J. Madden \nAVONDALE HEIGHTS Rev. B. Egan \nBELGRAVE Rev. v. Jewel 1 \nBLACKBURN Rev. L. Griffin \nCATHEDRAL Rev. L. Coshan \nDALLAS Rev. P. Le Van Son \nENDEAVOUR HILLS Rev. G. Reed \nFAWKNER Rev. A. Camilleri \nGEELONG EAST Rev. J. Haines \nHEIDELBERG Rev. A. Girolami \nHOPPERS CROSSING Rev. J. Briffa \nMOONEE PONDS Rev. J. Clarke \nMOOROOLBARK Rev. w. Utri \nNOBLE PARK Rev. B. Collins \nPRESTON Rev. T. Cumbo \nRESERVOIR NORTH Rev. E. Bonello \nST. KILDA EAST Rev. H. Hunter \nWILLIAMSTOWN Rev. R. Lowe \nSTUDY LEAVE Rev. J. Ahern (to reside at South Clayton) \nThese appointments are to take effect on the l9th January, 1994. \nFR. W. BAKER \nBishop Connors reported on a letter received from certain \nparishioners associated with the Primary School at North Richmond \nand that he had held discussions with Fr. Baker. He read a draft \nletter of response. The Archbishop indicated that he would confer \nwith Bishop Connors with a view to obtaining suitable treatment. \n15. The Archbishop reported that following appointments held the \nprevious day, Fr. D. Salvador and Fr. P. Wilson had indicated that \nthey wished to leave permanently their present appointments with \neffect 5th January, 1994. \nEDA.0020.0003.0006\nCTJH.221.06060.0110\n(4) \n16. KEALBA \nFollowing a visit to the Archbishop, Fr. J. Micallef was willing to \nremain for a further term as Parish Priest of Kealba; he is able to \nre-apply for other parishes. The board agreed to his \nre-appointment. \n17. FR. J. PETRAUSKAS \nIt was moved Bishop Deakin and seconded Bishop Pell that Fr. J. \nPetrauskas be appointed Pastor Emeritus with effect 5th January, \n1994. Carried. \n18. FR. G. REYNOLDS \nThe Archbishop reported that he had received a letter from Fr. G. \nReynolds concerning future plans. Fr. B. Cosgriff is to make \ncontact with Fr. Reynolds and discuss this matter. \n19. MULGRAVE \nIt was moved Bishop Deakin, seconded Fr. J. Mullally that the \nResurrectionist Fathers be offered the care of the parish of \nMulgrave. This appointment to become effective 19th January, 1994. \nBishop O'Connell noted that approval for this action is required by \nthe College of Consultors. \n20. FR. F. O'LOUGHLIN - MULGRAVE \nThe board discussed the need to inform Fr. F. O'Loughlin that the \nparish of Mulgrave had been offered to the Resurrectionist Fathers \nand therefore a new residence for Fr. O'Loughlin must be found. \nFr. J. McMahon was asked to liaise with Fr. O'Loughlin. \n21. PROCESS OF APPOINTMENT FOR ASSISTANT PRIESTS. \nFr. P. Rogers tabled two proposals which he asked to be made agenda \nitems at the next regular PAB meeting, scheduled for 23rd February. \nIn view of the requirement for an appointment to Glen Iris to be \nmade as soon as possible, a special meeting of the PAB was scheduled \nfor 2.00 p.m. on Friday, 28th January. Apologies were presented by \nBishop O'Connell and Monsignor Cudmore. \nThe meeting concluded at 5.30 p.m. \n. ........................ . ",
+    "text_excerpt": "EDA.0020.0003.0003\nCTJH.221.06060.0107\nMINUTES OF MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON WEDNESDAY, 5TH JANUARY, 1994 AT 2.00 P.M. \n--------u~----------------------------------------------------------------\nPRESENT: Most Rev. T.F. Little, D.D. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. \nMost Rev. H. Deakin, D.D. \nRev. Monsignor G.A. Cudmore, V.G. \nRev. Monsignor J. Murray, E.V., P.P. \nRev. J. McMahon, P.P. \nRev. P. Dalton, P.P. \nRev. J. Mullally, P.P. \nRev. B. Cosgriff, Ministry to Priests \nRev. P. Rogers \n1. CORRECTION - Bishop Connors was an apology for the meeting of the \n8th December, 1993. \nIt was moved Bishop Deakin, seconded Fr. Mullally that the minutes \nof the meeting of the 8th December, 1993 be accepted - carried. \nThe Archbishop checked the items listed in the agenda for this \nmeeting and the following matters were added: \nFr. J. Petrauskas - Pastor Emeritus \nFr. A. Camilleri - appointment and incardination \nParish for the Resurrectionist Fathers \n2. PAB INFORMATION AND CONFIDENTIALITY \nFr. B. Cosgriff asked about the extent of information available to \nmembers of the PAB to assist them in providing advice to the \nArchbishop on making appointments. The Archbishop spoke of the \nneed for confidentiality, both for board members and individual \npriests. He stressed that there was information about individual \npriests which would be made available to priests, including PAB \nmembers, on a need-to-know basis. The Archbishop stressed that \naction wi11 always be taken in cases of pedophilia, for which \nsufficient evidence has been presented. Other board members spoke \nof the co~~ern about appointments of priests to parishes to replace \npriests who had been removed in these cases. The Archbishop \nindicated that preliminary comment would be made to those priests; \nthey would be further informed if this was required in any given \nplace. \n3. MONTMORENCY \nIt was moved Fr. J. Mullally and seconded Bishop Deakin that Fr. P. \nMatheson be appointed Parish Priest of Montmorency with effect 19th \nJanuary, 1994. Carried. \nEDA.0020.0003.0004\nCTJH.221.06060.0108\n(2) \n4. EAST PRESTON \nIt was moved Bishop Connors, seconded Bishop Pell that Fr. John \nO'Shea be appointed Parish Priest of East Preston with effect l9th \nJanuary, 1994. Carried. Vicar General to check availability of \nsupply priest. \n5. YARRAVILLE \nIt was moved Fr. J. Mullally, seconded Fr. B. Cosgriff that Fr. P. \nMaye, P.P. be appointed Parish Priest of Yarraville with effect 19th \nJanuary, 1994. Carried. \n6. GLEN IRIS \nThe Archbishop announced that Mons. F. Lyons had offered his \nresignation of the parish due to ill-health. The Archbishop \naccepted that offer with reluctance. The parish of Glen Iris is to \nbe advertised in the Vicar General's newsletter in January and \nMonsignor Lyons has indicated he is able to remain until \nmid-February, 1994. \n7. TRENTHAM \nIt was moved Mons. J. Murray and seconded Fr. J. Mullally that Fr. \nM. Caruana be appointed Parish Priest of Trentham, with effect 19th \nJanuary, 1994. Carried. \n8. BORONIA \nAlthough Fr. V. Rubeo, P.P. was appointed Parish Priest of Boronia \nat the meeting held on the 8th December, 1993, the date of taking up \nthe appointment had not been decided. The board agreed that Fr. V. \nRubeo's appointment would take effect on the 19th January, 1994. \n9. HAMPTON \nThe Vicar General reported that Fr. R. Nink was receiving treatment \nand positive progress was obvious. Fr. K. Burke continues as \nAdministrator. \n10. 6-YEAR APPOINTMENTS \nThe board recommended that Fr. B. Lane, P.P., Sunshine be \nre-appointed for a further term, but is free to apply for other \nparishes as they become available. Fr. M. Crawford, P.P., Fawkner \nhas agreed that his appointment should roll on and he remains free \nto re-apply for other parishes as they become available. \nEDA.0020.0003.0005\nCTJH.221.06060.0109\n(3) \n11. ITIM \nThe PAB was informed that ITIM is under the mantle of Catholic \nSocial Welfare and the process of appointing a successor to the ITIM \nboard of management to succeed Fr. W. Smith, S.J. is continuing. \n12. FR. M. QUIGLEY, P.P./FR. R. WHITEHOUSE, P.P. \nBishop Deakin reported that the liaison with these two priests \ncontinues. \n13. APPOINTMENT OF ASSISTANT PRIESTS \n14. \nALTONA NORTH Rev. J. Madden \nAVONDALE HEIGHTS Rev. B. Egan \nBELGRAVE Rev. v. Jewel 1 \nBLACKBURN Rev. L. Griffin \nCATHEDRAL Rev. L. Coshan \nDALLAS Rev. P. Le Van Son \nENDEAVOUR HILLS Rev. G. Reed \nFAWKNER Rev. A. Camilleri \nGEELONG EAST Rev. J. Haines \nHEIDELBERG Rev. A. Girolami \nHOPPERS CROSSING Rev. J. Briffa \nMOONEE PONDS Rev. J. Clarke \nMOOROOLBARK Rev. w. Utri \nNOBLE PARK Rev. B. Collins \nPRESTON Rev. T. Cumbo \nRESERVOIR NORTH Rev. E. Bonello \nST. KILDA EAST Rev. H. Hunter \nWILLIAMSTOWN Rev. R. Lowe \nSTUDY LEAVE Rev. J. Ahern (to reside at South Clayton) \nThese appointments are to take effect on the l9th January, 1994. \nFR. W. BAKER \nBishop Connors reported on a letter received from certain \nparishioners associated with the Primary School at North Richmond \nand that he had held discussions with Fr. Baker. He read a draft \nletter of response. The Archbishop indicated that he would confer \nwith Bishop Connors with a view to obtaining suitable treatment. \n15. The Archbishop reported that following appointments held the \nprevious day, Fr. D. Salvador and Fr. P. Wilson had indicated that \nthey wished to leave permanently their present appointments with \neffect 5th January, 1994. \nEDA.0020.0003.0006\nCTJH.221.06060.0110\n(4) \n16. KEALBA \nFollowing a visit to the Archbishop, Fr. J. Micallef was willing to \nremain for a further term as Parish Priest of Kealba; he is able to \nre-apply for other parishes. The board agreed to his \nre-appointment. \n17. FR. J. PETRAUSKAS \nIt was moved Bishop Deakin and seconded Bishop Pell that Fr. J. \nPetrauskas be appointed Pastor Emeritus with effect 5th January, \n1994. Carried. \n18. FR. G. REYNOLDS \nThe Archbishop reported that he had received a letter from Fr. G. \nReynolds concerning future plans. Fr. B. Cosgriff is to make \ncontact with Fr. Reynolds and discuss this matter. \n19. MULGRAVE \nIt was moved Bishop Deakin, seconded Fr. J. Mullally that the \nResurrectionist Fathers be offered the care of the parish of \nMulgrave. This appointment to become effective 19th January, 1994. \nBishop O'Connell noted that approval for this action is required by \nthe College of Consultors. \n20. FR. F. O'LOUGHLIN - MULGRAVE \nThe board discussed the need to inform Fr. F. O'Loughlin that the \nparish of Mulgrave had been offered to the Resurrectionist Fathers \nand therefore a new residence for Fr. O'Loughlin must be found. \nFr. J. McMahon was asked to liaise with Fr. O'Loughlin. \n21. PROCESS OF APPOINTMENT FOR ASSISTANT PRIESTS. \nFr. P. Rogers tabled two proposals which he asked to be made agenda \nitems at the next regular PAB meeting, scheduled for 23rd February. \nIn view of the requirement for an appointment to Glen Iris to be \nmade as soon as possible, a special meeting of the PAB was scheduled \nfor 2.00 p.m. on Friday, 28th January. Apologies were presented by \nBishop O'Connell and Monsignor Cudmore. \nThe meeting concluded at 5.30 p.m. \n. ........................ . "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06060.0107",
+        "CTJH.221.06060.0108",
+        "CTJH.221.06060.0109",
+        "CTJH.221.06060.0110"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06060.0107",
+        "CTJH.221.06060.0108",
+        "CTJH.221.06060.0109",
+        "CTJH.221.06060.0110"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "January, 1994. Carried"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<52AE0B9600191948A26C0E217D5651E1><63DF4049A2AD624BA485CDA8B6ECF890>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "EDA.0020.0003.0003 CTJH.221.06060.0107"
+    ]
+  },
+  "analysis_fingerprint": "8b582209dcaa2aedcce0357da78dea0b8413a2bcd74be476af4c62dfbf706123",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\81\\81e3f94b87583c4b4fab1184285c8c25ccc842fcbca6b3079127d31abca3fa6d.v001.json"
+}

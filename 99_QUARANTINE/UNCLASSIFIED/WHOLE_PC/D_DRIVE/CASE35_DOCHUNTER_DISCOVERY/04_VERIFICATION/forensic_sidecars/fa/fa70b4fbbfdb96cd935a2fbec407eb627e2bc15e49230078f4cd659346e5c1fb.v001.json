@@ -1,0 +1,132 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144287.2192416,
+  "sha256": "fa70b4fbbfdb96cd935a2fbec407eb627e2bc15e49230078f4cd659346e5c1fb",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0003.pdf",
+    "name": "COM.0078.0001.0003.pdf",
+    "size": 23186,
+    "mtime": 1795421647.5371203,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0003.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0003.pdf",
+      "retrieved_at": "2026-12-01T16:58:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0003.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0003"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 23186,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815145017+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:13 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1246,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1643f45746f84d3bfd0978b9b6ee99a39c96ff2d163a19941232b2f60d60cdaf",
+    "text_chars": 1246,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fa\\fa70b4fbbfdb96cd935a2fbec407eb627e2bc15e49230078f4cd659346e5c1fb.v001.txt",
+    "text": "Fax from: 08 8301 6614\n-Facsimile\nransmission\n15r0Si9714:09Pg:1\nCATI-10L C EDUCATION OFFICE\n116 George Street, Thebarton, SA 5031\nTO:MR PETER O'CALLAGHAN\nORGANISATION: COMMISSIONINTO SEXUAL ABUSE\nFAX NO:(03) 9221 6191\nFROM: ALLAN DOOLEY\nDATE:15 MAY 1997\ncoRRnsronb&NC.6:\nThe Director\nCatholicEducationOffice\nPO Box 179\nTorrensviLle Plaza\nSournAUSTRALIA 5031\nTelephone: (08)830t6600\nFacsimile; (08) 83016611\nMD: 61 8 8301 6600\nNumber of pages including this page:Y Please telephone If correct number of pages is not received\nMessage:\nDear Peter\nThank you for your. recent fax requestinginformation.\nTo my best recollection the onlypriest who was present during anydiscussions between me\nand parents in Doveton was FatherHilton Deakin. As I recall, he wasinvolved in his\ncapacity as Acting Bishopfor the region in which the DovetonParish is located. My\nrecollection is that this meeting waswith a group of parents, which may or maynot have\nincluded Mrs Brash. I do not recall themeeting as described in your fax,although. I am sure I\nhad individual conversations withMrs Brash.\nMy diary does not containspecific information about thesemeetings.\nI'm sorry I cannot addfurther to this question.\nWith best wishes\nALLAN\nFA%dCALLAaHCN\nCOM.0078.0001.0003",
+    "text_excerpt": "Fax from: 08 8301 6614\n-Facsimile\nransmission\n15r0Si9714:09Pg:1\nCATI-10L C EDUCATION OFFICE\n116 George Street, Thebarton, SA 5031\nTO:MR PETER O'CALLAGHAN\nORGANISATION: COMMISSIONINTO SEXUAL ABUSE\nFAX NO:(03) 9221 6191\nFROM: ALLAN DOOLEY\nDATE:15 MAY 1997\ncoRRnsronb&NC.6:\nThe Director\nCatholicEducationOffice\nPO Box 179\nTorrensviLle Plaza\nSournAUSTRALIA 5031\nTelephone: (08)830t6600\nFacsimile; (08) 83016611\nMD: 61 8 8301 6600\nNumber of pages including this page:Y Please telephone If correct number of pages is not received\nMessage:\nDear Peter\nThank you for your. recent fax requestinginformation.\nTo my best recollection the onlypriest who was present during anydiscussions between me\nand parents in Doveton was FatherHilton Deakin. As I recall, he wasinvolved in his\ncapacity as Acting Bishopfor the region in which the DovetonParish is located. My\nrecollection is that this meeting waswith a group of parents, which may or maynot have\nincluded Mrs Brash. I do not recall themeeting as described in your fax,although. I am sure I\nhad individual conversations withMrs Brash.\nMy diary does not containspecific information about thesemeetings.\nI'm sorry I cannot addfurther to this question.\nWith best wishes\nALLAN\nFA%dCALLAaHCN\nCOM.0078.0001.0003"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "15 MAY 1997"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Fax from: 08 8301 6614 -Facsimile"
+    ]
+  },
+  "analysis_fingerprint": "de18eefa10a468f81a9176451c0357427f073f5ae3ed92ad7d97420220d91502",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\fa\\fa70b4fbbfdb96cd935a2fbec407eb627e2bc15e49230078f4cd659346e5c1fb.v001.json"
+}

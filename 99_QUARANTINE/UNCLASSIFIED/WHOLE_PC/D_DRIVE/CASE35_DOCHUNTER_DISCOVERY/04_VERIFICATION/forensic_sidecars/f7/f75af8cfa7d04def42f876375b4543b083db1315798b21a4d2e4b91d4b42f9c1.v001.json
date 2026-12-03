@@ -1,0 +1,181 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160960.7159781,
+  "sha256": "f75af8cfa7d04def42f876375b4543b083db1315798b21a4d2e4b91d4b42f9c1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0761.001.0001.pdf",
+    "name": "STAT.0761.001.0001.pdf",
+    "size": 360334,
+    "mtime": 1795424944.480311,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0761.001.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0761.001.0001.pdf",
+      "retrieved_at": "2026-12-01T21:36:00Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0761.001.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "STAT.0761.001.0001",
+      "IND.0306.001.0085",
+      "STAT.0761.001.0002"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 360334,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "®Š»\\8][J“Žb$ÛÑŒã",
+      "óv<gÕìaHªµ\nz,£¨\u000e"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151116141037+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151116141037+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T03:10:37",
+      "xmp_modify_date": "2015-11-16T03:10:37",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-16T03:10:37",
+      "xmpmm_document_id": "uuid:ade8ca52-2b45-4d92-8f75-781c9cde3e13",
+      "xmpmm_instance_id": "uuid:e8c63cf0-861e-4b26-8fb0-e7cadb0798f8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1581,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 854.0,
+            "width": 641.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 854.0,
+            "width": 641.0,
+            "height": 867.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1231,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 856.0,
+            "width": 641.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 856.0,
+            "width": 641.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "76b75b2ae5d0c402fad73f39af8f234c95635d0d1583a9142ed71afad2b1a53d",
+    "text_chars": 2813,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f7\\f75af8cfa7d04def42f876375b4543b083db1315798b21a4d2e4b91d4b42f9c1.v001.txt",
+    "text": "STAT.0761.001.0001\nName \nAddress \nOccupation \nDate \nStatement \nFaye Chandley \nKnown to the Royal Commission \nStudent and Family Wellbeing Advisor \nNovember 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. Th e \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is Faye Lorraine Chandley. I am 69 years old. \n3. I graduated from Frankston Teacher's College in 1965. I held several teaching positions, \nincluding at state schools in Geelong and Darwin, Northern Territory, and St Mary's \nCatholic Primary School in Dandenong, Victoria. I also spent time working in special \neducation training and curriculum development roles, including at St John's Catholic \nCo llege in Dandenong and with the Victorian Department of Health. I also hold \nCurriculum Administration and Student Wellbeing qualifications from the State College \nof Victoria and University of Melbourne respectively. \n4. In 1983, I returned to St Mary's primary school as the acting principal. I was appointed \nprincipal in 1984 and continued in that role until January 1994. \n5. On 15 July 1987, Julie Stewart came to my office and we had a conversation. I made \nnotes of that conversation at the time. I confirm t hat the document shown to me and \nmarked IND.0306.001.0085 constitutes those notes. I can confirm the abbreviations \nSignature: ...... ~~fk; .............. . \n{ PRECOSS v3 \nSTAT.0761.001.0002\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Faye Chandley continued \nPage 2 of 2 \nused in the notes as J for Julie; Mo for Julie Stewart's mother; Fa for Julie Stewart's \nfather; Dor D'ton for Doveton; F for Father Searson; conf. for confessional; Mr S for Mr \nGraeme Sleeman; S.M. for St Mary's; Miss B for Julie Stewart's then classroom teacher; \nA.S.C. for Administrative Services Consultant; C.E.O. for Catholic Education Office; W.S. \nfor Wantirna South. I also so metimes use F initially or Faye to refer to myself in the \nnotes. \n6. My notes also refer to a subsequent discussion with Father Julian Langridge who was \nthe Acting Parish Priest. Father Anthony Guelen was the Parish Priest but he was on \nleave at the time. \n7. When Father Guelen returned, I am not sure of the exact date, I asked him for advice \nand follow-up action about Julie Stewart. He checked with 'headquarters'. \n'Headquarters' were his words. Father Guelen came back to me and sa id 'It's a police \nmatter, Faye.' \nSigned: .. 1'£~~~············ \nDate: ........ .!!?/t~t.?L ............................ . \nWitness: \nDate: .............. ~ .?-: J. !.\\ .l. \\~ ................................. . ",
+    "text_excerpt": "STAT.0761.001.0001\nName \nAddress \nOccupation \nDate \nStatement \nFaye Chandley \nKnown to the Royal Commission \nStudent and Family Wellbeing Advisor \nNovember 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. Th e \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is Faye Lorraine Chandley. I am 69 years old. \n3. I graduated from Frankston Teacher's College in 1965. I held several teaching positions, \nincluding at state schools in Geelong and Darwin, Northern Territory, and St Mary's \nCatholic Primary School in Dandenong, Victoria. I also spent time working in special \neducation training and curriculum development roles, including at St John's Catholic \nCo llege in Dandenong and with the Victorian Department of Health. I also hold \nCurriculum Administration and Student Wellbeing qualifications from the State College \nof Victoria and University of Melbourne respectively. \n4. In 1983, I returned to St Mary's primary school as the acting principal. I was appointed \nprincipal in 1984 and continued in that role until January 1994. \n5. On 15 July 1987, Julie Stewart came to my office and we had a conversation. I made \nnotes of that conversation at the time. I confirm t hat the document shown to me and \nmarked IND.0306.001.0085 constitutes those notes. I can confirm the abbreviations \nSignature: ...... ~~fk; .............. . \n{ PRECOSS v3 \nSTAT.0761.001.0002\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Faye Chandley continued \nPage 2 of 2 \nused in the notes as J for Julie; Mo for Julie Stewart's mother; Fa for Julie Stewart's \nfather; Dor D'ton for Doveton; F for Father Searson; conf. for confessional; Mr S for Mr \nGraeme Sleeman; S.M. for St Mary's; Miss B for Julie Stewart's then classroom teacher; \nA.S.C. for Administrative Services Consultant; C.E.O. for Catholic Education Office; W.S. \nfor Wantirna South. I also so metimes use F initially or Faye to refer to myself in the \nnotes. \n6. My notes also refer to a subsequent discussion with Father Julian Langridge who was \nthe Acting Parish Priest. Father Anthony Guelen was the Parish Priest but he was on \nleave at the time. \n7. When Father Guelen returned, I am not sure of the exact date, I asked him for advice \nand follow-up action about Julie Stewart. He checked with 'headquarters'. \n'Headquarters' were his words. Father Guelen came back to me and sa id 'It's a police \nmatter, Faye.' \nSigned: .. 1'£~~~············ \nDate: ........ .!!?/t~t.?L ............................ . \nWitness: \nDate: .............. ~ .?-: J. !.\\ .l. \\~ ................................. . "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "STAT.0761.001.0001",
+        "IND.0306.001.0085",
+        "STAT.0761.001.0002"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "15 July 1987"
+      ],
+      "bates_or_control": [
+        "document shown"
+      ],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<AE97BB5C385D5B4A8D996224DBD196E3><F3763C67D5EC6148AAB50A7A2CA3A80E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "STAT.0761.001.0001 Name"
+    ]
+  },
+  "analysis_fingerprint": "86b3c0aab2bbc54529925c5b63affdb67d2411f4543135142079d8e5ad66c14f",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f7\\f75af8cfa7d04def42f876375b4543b083db1315798b21a4d2e4b91d4b42f9c1.v001.json"
+}

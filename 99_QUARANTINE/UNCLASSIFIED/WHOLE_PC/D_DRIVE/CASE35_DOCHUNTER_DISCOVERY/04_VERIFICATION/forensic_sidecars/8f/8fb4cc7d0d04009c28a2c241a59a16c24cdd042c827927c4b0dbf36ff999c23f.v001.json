@@ -1,0 +1,150 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150389.5297093,
+  "sha256": "8fb4cc7d0d04009c28a2c241a59a16c24cdd042c827927c4b0dbf36ff999c23f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0024.pdf",
+    "name": "CTJH.221.06050.0024.pdf",
+    "size": 22108,
+    "mtime": 1795422994.0420668,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0024.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0024.pdf",
+      "retrieved_at": "2026-12-01T18:39:49Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0024.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06050.0024",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0024.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0024.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 22108,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "GÒp7Ñ\b‡M™<\",\u0005\nﬂò",
+      "\b\bûfmﬁêB›/£8ñ´Üþ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155451+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155451+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:51",
+      "xmp_modify_date": "2015-11-10T04:54:51",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:51",
+      "xmpmm_document_id": "uuid:1f4db3d6-dec1-4828-9c75-c96bac1f55a6",
+      "xmpmm_instance_id": "uuid:a188d4c2-93e6-4fa4-9136-19a865f21c41",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 402,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 578.88,
+            "top": 471.84,
+            "width": 578.88,
+            "height": 471.84
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 578.88,
+            "top": 471.84,
+            "width": 578.88,
+            "height": 471.84
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "99dd9770c4bf774a7dc2b3ad0397c4e2cd7ae086154379d5804729ac283c8f53",
+    "text_chars": 402,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8f\\8fb4cc7d0d04009c28a2c241a59a16c24cdd042c827927c4b0dbf36ff999c23f.v001.txt",
+    "text": "CTJH.221.06050.0024\n• \n• \nFather N. Fasciale, \nSt. Auqustine's Presbytery, \n71 Somerville Road, \nYARRAVILLE. Vic. \nDear Father Fasciale, \n16th June, 1976. \nThank you for your letter of llth June, \n1976, informing me of your decision to continue meeting \nwith Father Dan Winters on a regular basis. \nwish, \nWith cordial greetings and every good \nYours sincerely in Christ, \n-' \nARCHBISHOP OF MELBOURNE. ",
+    "text_excerpt": "CTJH.221.06050.0024\n• \n• \nFather N. Fasciale, \nSt. Auqustine's Presbytery, \n71 Somerville Road, \nYARRAVILLE. Vic. \nDear Father Fasciale, \n16th June, 1976. \nThank you for your letter of llth June, \n1976, informing me of your decision to continue meeting \nwith Father Dan Winters on a regular basis. \nwish, \nWith cordial greetings and every good \nYours sincerely in Christ, \n-' \nARCHBISHOP OF MELBOURNE. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06050.0024"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06050.0024"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<47D27037D108824D923C222C050A94F2><0808FB666D93EA42892FA338F1B4DCFE>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06050.0024 •"
+    ]
+  },
+  "analysis_fingerprint": "efe87cd2b046a21c59b060b0f9d2b18f41307652d53028970b765e10ce7441ac",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8f\\8fb4cc7d0d04009c28a2c241a59a16c24cdd042c827927c4b0dbf36ff999c23f.v001.json"
+}

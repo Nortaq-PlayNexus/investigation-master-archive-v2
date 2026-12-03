@@ -1,0 +1,310 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796159500.1238866,
+  "sha256": "cd399becb403eb310e5378e966f49bd047e38f512c864cf3c81ca3f788e0e172",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.301.02001.1749_0.pdf",
+    "name": "CTJH.301.02001.1749_0.pdf",
+    "size": 104453,
+    "mtime": 1795424658.7388704,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.301.02001.1749_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.301.02001.1749_0.pdf",
+      "retrieved_at": "2026-12-01T21:11:39Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.301.02001.1749_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.301.02001.1749_0001",
+      "CTJH.301.02001.1749_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.301.02001.1749_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.301.02001.1749_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 104453,
+    "encrypted": false,
+    "page_count": 7,
+    "pages_examined": 7,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "3d5de739a8f0b02e546cb09168bff87f",
+        "truncated": false
+      },
+      {
+        "hex": "e8e922d65726d7489fc5374c6128e661",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "asetiawa",
+      "/CreationDate": "D:20130715113505+10'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20150811120317+10'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "CTJH.301.02001.1749.riv"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CTJH.301.02001.1749.riv"
+      },
+      "dc_creator": [
+        "asetiawa"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2013-07-15T01:35:05",
+      "xmp_modify_date": "2015-08-11T02:03:17",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-08-11T02:03:17",
+      "xmpmm_document_id": "uuid:987f5e26-251f-4635-83b8-cc275366a7a1",
+      "xmpmm_instance_id": "uuid:a28232b4-de3d-4833-8d25-eed0e8ebc7ab",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 7,
+      "text_pages": 7,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 105,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1780,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1761,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2105,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 678,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 634,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 113,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.04,
+            "width": 595.44,
+            "height": 842.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9a23ebfbe2f93f28f3eb1c451267096b6b3f6d49420b774652a82c37028b4ee4",
+    "text_chars": 7182,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cd\\cd399becb403eb310e5378e966f49bd047e38f512c864cf3c81ca3f788e0e172.v001.txt",
+    "text": "AUSTRALIAN CATHOLIC BISHOPS CONFERENCE \nAPRIL 1992 \nCircular C7/92-\nDl 7/92May1992 \nGT JH.301.02001.1749 \nCT JH.301.02001.1750 \nAt:STRAI JAN CA TROT JC BISHOPS CO'IFEREl\\\"CE \nMINUTES OF THE MEETIJ\\G HELD AT ST PAt:L'S NATIOJ\\AL SE'v!Il\\ARY, \nKEJ\\SINGTO'I, 'IS. \\V. FROM Tt:ESDA Y 21 APRIL TO WED'IESDA Y 29 \nAPRIL 1992 \nATTENDANCE: The following were present: \n+ Edward Cardinal Clancy, Archbishop of Sydney, President \n+Francis CamllL Archbishop of Canberra & Goulhurn. Vice-President \nI ,eonard Faulkner, Archbishop of Adelaide \nc- Thomas Francis Little, Archbishop of l\\folbourne \nc- Joseph Eric D'Arcy, Archbishop of Hobart \nI Ban-y Hickey, Archbishop of Perth \n+John Bathershy, Archbishop of Brisbane \n+ John Jobst, Bishop of Broome \n+Douglas Wan-en, Bishop of\\Vilcannia-Forbes \nRonald Mulkearns, Bishop of Ballarat \nEdward Kelly, Bishop Toowoomba \n- John Satterthwaite, Bishop of' Lismore \n- Peter Quinn, Bishop) of Bunbury \n+ David Cremin, Auxiliary, Sydney \nI \\Villiam 'v!urray, Bishop of Wollongong \nI John Gerry, Auxiliary, Brisbane \n+ Robe11 Healy, Auxiliary, Perth \nc- Joseph O'Connell, Auxiliary, 'vlclboume \nLeo Clarke. Bishop of Maitland \nc- Patrick Dougherty, Bishop of Bathurst \n+ Patrick 'vluqJhy, Bishop of Broken Bay \nI l\\oel Daly, Bishop of Sandhurst \n+ Bede Heather, Bishop of Pan-amatta \nFrancis Peter De Campo, Bishop of Port Pine \n4- Eugene James Cuskelly, Auxiliary, Brisbane \nWilliam Brennan. Bishop ofWagga Wagga \n+ Geoffrey Robinson, Auxiliary, Sydney \n+Raymond Benjamin, Bishop ofTownsville \n+ Geoffrey 'vfayne, Military Ordinary, Australia \nPatrick Power, and Goulhurn \n-'- Edmund Collins, Bishop of Darwin \n+ Peter Connors, Auxiliary, 'vlclboumc \nI George Pell, Auxiliary, 'v!elhourne \n+ Jeremiah Coffey, Bishop of Sale \n+ Kevin Manning, Bishop of Arn1idalc \n+ Brian Heenan, Bishop of Rockhampton \n'vfons. Maurice Walsh. Diocesan Administrator of Cairns \nCT JH.301.02001.1751 \n2 l\\\"EW MEMBER OF CO'IFEREl\\\"CE \nUishop-dect Justin Uianchini, of Geraldton, attended the plenary sessions Sunday to \nWednesday and was warmly welcomed. \n3 OBSERVERS: \nDelegates from the Australian Conli:rence of I .eaders of Religious Institutes: \nBrother Julian McDonald, CFC \nSister Angela Ryan CSI3. \n4 APOLOGIES: \nBishop Prasko and, for part of the meeting, Archbishops D' Arey and Faulkner; \nBishops Benjamin, Clarke, Healy and \"vlayne. \n5 OPENI'IG '\\fASS \nThe \\lass was concelebrated in the Chapjel the Sacred Heart '\\fonastery, \nKensington, at 7 am on Friday. 24 April 1992. His Eminence. Cardinal Clancy. \nPresident Conference. was the principal celebrant. \n6 OPEl\\\"I:'llG 01' THE MEETll\\G \nThe meeting began after recitation of Prayer During '111e Day at 9.15 am on Tuesday \n21 April 1992. \nThe President, Cardinal Clancy, welcomed in this session the Apostolic Pro-'fancio, \nArchbishop I3rambilla, the Observers, and the Media Officer, Miss \"vL l\\cwport. \n7 MESSAGE TO THE HOLY l\"ATHER \n'lhe Conference sent this message to llis Holiness, Jolm Paul II: \nTHE AUSTRALIAN CATHOLIC BISHOPS, 'vlEETil\\G IN COl\\FERENCE II\\ \nSYDNEY DLRI!\\G TIIE OCTAVE OF EASTER, GREET TIIE HOLY FATHER \nJN THE JOY OF THE RISE'! I .ORD WE PRAY THAT, Tl\\ THE POWER OF THE \nRESt:RRECTJON. OUR BO'IDS OF COMJvn;NION \\IA Y BE RE!\\EWED Al\\D \nSTREl\\GTIIENED. \nOUR PASTORAL DISCUSSION AT THIS MEETT!\\G WILL BE DEVOTED TO \nTHE CHt:RCH Al\\D THE MASS \\!EDJA. THE RECENT PUBLJCATJO!\\ OF \nTIIE PASTORi'l.L I\"ISTRUCTION AJD'.!111S NOVAL: IS THEREFORE \nESPECIALLY \\VELCOME. \nIN OUR CO!\\CERN FOR TIIE FAMILY AND TIIE PROMOTION OF RESPECT \nFOR ULMAN LIFE, WE U\"IITE OURSELVES WITH TIIE INTE\"ITIONS OF \nTIIE HOLY FATHER AND ASK TIIE FAVOUR OF IIIS APOSTOLIC \nBLESSING. \nHis Eminence, Cardinal Sodano, the Secretary of State, replied to Cardinal Clancy, \nArchbishop of Sydney, President of the Australian Catholic Bishops Conference: \nGT JH.301.02001.1752 \nTHE HOLY FATHER WAS PLEASED TO RECEIVE THE DEVOTED MESSAGE \nOF ECCLESIAL COMMUNION SENT TO HIM ON BEHALF OF THE \nAUSTRALIAN BISHOPS ASSEMBLED FOR YOUR CONFERENCE MEETING \nIN SYDNEY. \nHIS HOLINESS IS ONE WITH ALL OF YOU IN PRAYING THAT THE MEANS \nOF SOCIAL COMMUNICATIONS WELL BECOME EVER MORE EFFECTIVE \nINSTRUMENTS FOR REAFFIRMING HUMAN DIGNITY AND FOR \nDISSEMINATING THE TRUTH. HE ESPECIALLY ASKS GOD THAT \nTHROUGH YOUR CONCERTED ACTION THE CHURCH IN AUSTRALIA \nWILL BE CONFIRMED IN MAKING WISE USE OF THE MEDIA TO \nPROCLAIM THE GOOD NEWS THAT IN THE LORD'S RESURRECTION THE \nWAY TO ETERNAL LIFE HAS BEEN OPENED FOR ALL PEOPLE. \nCOMMENDING YOU AND YOUR BROTHER BISHOPS AND ALL \nENTRUSTED TO YOUR PASTORAL CARE TO THE INTERCESSION OF \nMARY, MOTHER OF THE CHURCH, THE HOLY FATHER IMPARTS THE \nREQUESTED APOSTOLIC BLESSING. \nCORRESPONDENCE \nLetters from the Most Rev L Goody, former Archbishop of Perth, and the Most Rev \nJ Gleeson, former Archbishop of Adelaide, were gratefully received. \nBISHOP JOHN HEAPS \nConference noted with regret the resignation, for reasons of health, of the Most \nReverend John Heaps, titular bishop of Inis Cathaig and Auxiliary of Sydney. \nThe bishops expressed gratitude for Bishop Heaps' contribution to Conference over a \nperiod 01 eleven years. They voted to send fraternal greetings and good wishes for \nhis retirement. \n10 MESSAGE TO RETIRED BISHOPS \nConference agreed to send greetings to: \n+ L Goody, Former Archbishop of Perth \n+ J P Carroll, Former Auxiliary Archbishop, \n+ J W Gleeson, Former Archbishop of Adelaide \n+A Fox, Former Bishop of Sale \n+ J Cullinane, Former Auxiliary Bishop, Melbourne \n+ M McKeon, Former Bishop ofBunbury \n+ H Kenneo!y, Former Bishop of Armidale \n+ J Torpie, Former Bishop of Cairns \n+ J Morgan, Former Military Vicar \n+A Khajife, Former Bishop of St Maroun, Sydney \n+ E Perkins, Former Auxiliary, Melbourne \n+ F Rush, Former Archbishop of Brisbane \nGT JH.301.02001.1753 \n11 VISIT OF THE APOSTOLIC PRO-NUNCIO \nHis Excellency, the Most Rev Franco Brambilla addressed the bishops during the \nOpening Session of the Meeting. \n12 CONFIRMATION OF MINUTES \n13 \n14 \n15 \nThe Minutes of the December 1991 Meeting had been distributed to all members of \nthe Conference. Two corrections were noted: \nn. 56: 2990-91 academic year should read 1991-2 academic year \nn. 67: 1 CEL SURVEY ON CHRISTIAN INSTRUCTION OF CHILDREN should \nread ICEL SURVEY ON CHRISTIAN INITIATION OF CHILDREN \nMOTION: That the Minutes of the December 1991 Australian \"\"\"-\"-\"-~'-\"-~~~~ \nCatholic Bishops Conference Meeting be taken as read \nand be confirmed. \nCARRIED \nGT JH.301.02001.1782 \n113 \n114 SPECIAL ISSUES POOL \nll5 \n_M_O_T_I_O_N_: ____ After having regard to the report of the Special Issues \nCommittee and the draft Charter of a Special Issues Pool tabled \nby it, the Australian Catholic Bishops Conference desires to \nestablish a Pool to provide, on the mutual principle, a defence \nand indenmity against certain risks and therefore authorises the \nCommittee to, in consultation with the Australian Conference \nof Leaders of Religious Institutes, prepare a Charter in suitable \nform for consideration and if thought fit, adoption by the \nConference at its meeting in December 1991. \nCARRIED \nCTJH.301.02001.1749_0001 \nThe following pages have been \nintentionally excluded: \n1754-1781, 1783-1807 inclusive ",
+    "text_excerpt": "AUSTRALIAN CATHOLIC BISHOPS CONFERENCE \nAPRIL 1992 \nCircular C7/92-\nDl 7/92May1992 \nGT JH.301.02001.1749 \nCT JH.301.02001.1750 \nAt:STRAI JAN CA TROT JC BISHOPS CO'IFEREl\\\"CE \nMINUTES OF THE MEETIJ\\G HELD AT ST PAt:L'S NATIOJ\\AL SE'v!Il\\ARY, \nKEJ\\SINGTO'I, 'IS. \\V. FROM Tt:ESDA Y 21 APRIL TO WED'IESDA Y 29 \nAPRIL 1992 \nATTENDANCE: The following were present: \n+ Edward Cardinal Clancy, Archbishop of Sydney, President \n+Francis CamllL Archbishop of Canberra & Goulhurn. Vice-President \nI ,eonard Faulkner, Archbishop of Adelaide \nc- Thomas Francis Little, Archbishop of l\\folbourne \nc- Joseph Eric D'Arcy, Archbishop of Hobart \nI Ban-y Hickey, Archbishop of Perth \n+John Bathershy, Archbishop of Brisbane \n+ John Jobst, Bishop of Broome \n+Douglas Wan-en, Bishop of\\Vilcannia-Forbes \nRonald Mulkearns, Bishop of Ballarat \nEdward Kelly, Bishop Toowoomba \n- John Satterthwaite, Bishop of' Lismore \n- Peter Quinn, Bishop) of Bunbury \n+ David Cremin, Auxiliary, Sydney \nI \\Villiam 'v!urray, Bishop of Wollongong \nI John Gerry, Auxiliary, Brisbane \n+ Robe11 Healy, Auxiliary, Perth \nc- Joseph O'Connell, Auxiliary, 'vlclboume \nLeo Clarke. Bishop of Maitland \nc- Patrick Dougherty, Bishop of Bathurst \n+ Patrick 'vluqJhy, Bishop of Broken Bay \nI l\\oel Daly, Bishop of Sandhurst \n+ Bede Heather, Bishop of Pan-amatta \nFrancis Peter De Campo, Bishop of Port Pine \n4- Eugene James Cuskelly, Auxiliary, Brisbane \nWilliam Brennan. Bishop ofWagga Wagga \n+ Geoffrey Robinson, Auxiliary, Sydney \n+Raymond Benjamin, Bishop ofTownsville \n+ Geoffrey 'vfayne, Military Ordinary, Australia \nPatrick Power, and Goulhurn \n-'- Edmund Collins, Bishop of Darwin \n+ Peter Connors, Auxiliary, 'vlclboumc \nI George Pell, Auxiliary, 'v!elhourne \n+ Jeremiah Coffey, Bishop of Sale \n+ Kevin Manning, Bishop of Arn1idalc \n+ Brian Heenan, Bishop of Rockhampton \n'vfons. Maurice Walsh. Diocesan Administrator of Cairns \nCT JH.301.02001.1751 \n2 l\\\"EW MEMBER OF CO'IFEREl\\\"CE \nUishop-dect Justin Uianchini, of Geraldton, attended the plenary sessions Sunday to \nWednesday and was warmly welcomed. \n3 OBSERVERS: \nDelegates from the Australian Conli:rence of I .eaders of Religious Institutes: \nBrother Julian McDonald, CFC \nSister Angela Ryan CSI3. \n4 APOLOGIES: \nBishop Prasko and, for part of the meeting, Archbishops D' Arey and Faulkner; \nBishops Benjamin, Clarke, Healy and \"vlayne. \n5 OPENI'IG '\\fASS \nThe \\lass was concelebrated in the Chapjel the Sacred Heart '\\fonastery, \nKensington, at 7 am on Friday. 24 April 1992. His Eminence. Cardinal Clancy. \nPresident Conference. was the principal celebrant. \n6 OPEl\\\"I:'llG 01' THE MEETll\\G \nThe meeting began after recitation of Prayer During '111e Day at 9.15 am on Tuesday \n21 April 1992. \nThe President, Cardinal Clancy, welcomed in this session the Apostolic Pro-'fancio, \nArchbishop I3rambilla, the Observers, and the Media Officer, Miss \"vL l\\cwport. \n7 MESSAGE TO THE HOLY l\"ATHER \n'lhe Conference sent this message to llis Holiness, Jolm Paul II: \nTHE AUSTRALIAN CATHOLIC BISHOPS, 'vlEETil\\G IN COl\\FERENCE II\\ \nSYDNEY DLRI!\\G TIIE OCTAVE OF EASTER, GREET TIIE HOLY FATHER \nJN THE JOY OF THE RISE'! I .ORD WE PRAY THAT, Tl\\ THE POWER OF THE \nRESt:RRECTJON. OUR BO'IDS OF COMJvn;NION \\IA Y BE RE!\\EWED Al\\D \nSTREl\\GTIIENED. \nOUR PASTORAL DISCUSSION AT THIS MEETT!\\G WILL BE DEVOTED TO \nTHE CHt:RCH Al\\D THE MASS \\!EDJA. THE RECENT PUBLJCATJO!\\ OF \nTIIE PASTORi'l.L I\"ISTRUCTION AJD'.!111S NOVAL: IS THEREFORE \nESPECIALLY \\VELCOME. \nIN OUR CO!\\CERN FOR TIIE FAMILY AND TIIE PROMOTION OF RESPECT \nFOR ULMAN LIFE, WE U\"IITE OURSELVES WITH TIIE INTE\"ITIONS OF \nTIIE HOLY FATHER AND ASK TIIE FAVOUR OF IIIS APOSTOLIC \nBLESSING. \nHis Eminence, Cardinal Sodano, the Secretary of State, replied to Cardinal Clancy, \nArchbishop of Sydney, President of the Australian Catholic Bishops Conference: \nGT JH.301.02001.1752 \nTHE HOLY FATHER WAS PLEASED TO RECEIVE THE DEVOTED MESSAGE \nOF ECCLESIAL COMMUNION SENT TO HIM ON BEHALF OF THE \nAUSTRALIAN BISHOPS ASSEMBLED FOR YOUR CONFERENCE MEETING \nIN SYDNEY. \nHIS HOLINESS IS ONE WITH ALL OF YOU IN PRAYING THAT THE MEANS \nOF SOCIAL COMMUNICATIONS WELL BECOME EVER MORE EFFECTIVE \nINSTRUMENTS FOR REAFFIRMING HUMAN DIGNITY AND FOR \nDISSEMINATING THE TRUTH. HE ESPECIALLY ASKS GOD THAT \nTHROUGH YOUR CONCERTED ACTION THE CHURCH IN AUSTRALIA \nWILL BE CONFIRMED IN MAKING WISE USE OF THE MEDIA TO \nPROCLAIM THE GOOD NEWS THAT IN THE LORD'S RESURRECTION THE \nWAY TO ETERNAL LIFE HAS BEEN OPENED FOR ALL PEOPLE. \nCOMMENDING YOU AND YOUR BROTHER BISHOPS AND ALL \nENTRUSTED TO YOUR PASTORAL CARE TO THE INTERCESSION OF \nMARY, MOTHER OF THE CHURCH, THE HOLY FATHER IMPARTS THE \nREQUESTED APOSTOLIC BLESSING. \nCORRESPONDENCE \nLetters from the Most Rev L Goody, former Archbishop of Perth, and the Most Rev \nJ Gleeson, former Archbishop of Adelaide, were gratefully received. \nBISHOP JOHN HEAPS \nConference noted with regret the resignation, for reasons of health, of the Most \nReverend John Heaps, titular bishop of Inis Cathaig and Auxiliary of Sydney. \nThe bishops expressed gratitude for Bishop Heaps' contribution to Conference over a \nperiod 01 eleven years. They voted to send fraternal greetings and good wishes for \nhis retirement. \n10 MESSAGE TO RETIRED BISHOPS \nConference agreed to send greetings to: \n+ L Goody, Former Archbishop of Perth \n+ J P Carroll, Former Auxiliary Archbishop, \n+ J W Gleeson, Former Archbishop of Adelaide \n+A Fox, Former Bishop of Sale \n+ J Cullinane, Former Auxiliary Bishop, Melbourne \n+ M McKeon, Former Bishop ofBunbury \n+ H Kenneo!y, Former Bishop of Armidale \n+ J Torpie, Former Bishop of Cairns \n+ J Morgan, Former Military Vicar \n+A Khajife, Former Bishop of St Maroun, Sydney \n+ E Perkins, Former Auxiliary, Melbourne \n+ F Rush, Former Archbishop of Brisbane \nGT JH.301.02001.1753 \n11 VISIT OF THE APOSTOLIC PRO-NUNCIO \nHis Excellency, the Most Rev Franco Brambilla addressed the bishops during the \nOpening Session of the Meeting. \n12 CONFIRMATION OF MINUTES \n13 \n14 \n15 \nThe Minutes of the December 1991 Meeting had been distributed to all members of \nthe Conference. Two corrections were noted: \nn. 56: 2990-91 academic year should read 1991-2 academic year \nn. 67: 1 CEL SURVEY ON CHRISTIAN INSTRUCTION OF CHILDREN should \nread ICEL SURVEY ON CHRISTIAN INITIATION OF CHILDREN \nMOTION: That the Minutes of the December 1991 Australian \"\"\"-\"-\"-~'-\"-~~~~ \nCatholic Bishops Conference Meeting be taken as read \nand be confirmed. \nCARRIED \nGT JH.301.02001.1782 \n113 \n114 SPECIAL ISSUES POOL \nll5 \n_M_O_T_I_O_N_: ____ After having regard to the report of the Special Issues \nCommittee and the draft Charter of a Special Issues Pool tabled \nby it, the Australian Catholic Bishops Conference desires to \nestablish a Pool to provide, on the mutual principle, a defence \nand indenmity against certain risks and therefore authorises the \nCommittee to, in consultation with the Australian Conference \nof Leaders of Religious Institutes, prepare a Charter in suitable \nform for consideration and if thought fit, adoption by the \nConference at its meeting in December 1991. \nCARRIED \nCTJH.301.02001.1749_0001 \nThe following pages have been \nintentionally excluded: \n1754-1781, 1783-1807 inclusive "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.301.02001.1749_0001"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.301.02001.1749_0001"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "29 APRIL 1992",
+        "24 April 1992",
+        "21 April 1992"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "APRIL 1992",
+        "CARRIED"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<3D5DE739A8F0B02E546CB09168BFF87F><E8E922D65726D7489FC5374C6128E661>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.301.02001.1749.riv",
+      "{'x-default': 'CTJH.301.02001.1749.riv'}",
+      "AUSTRALIAN CATHOLIC BISHOPS CONFERENCE APRIL 1992"
+    ]
+  },
+  "analysis_fingerprint": "73215dba29c5a32147e637891fb0e984127352a766ee3ecec787973aed60ea7d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\cd\\cd399becb403eb310e5378e966f49bd047e38f512c864cf3c81ca3f788e0e172.v001.json"
+}

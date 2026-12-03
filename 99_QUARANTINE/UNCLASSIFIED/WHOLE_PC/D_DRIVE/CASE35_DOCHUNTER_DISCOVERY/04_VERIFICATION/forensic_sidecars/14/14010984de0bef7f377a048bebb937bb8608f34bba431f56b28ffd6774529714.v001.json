@@ -1,0 +1,201 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157906.39721,
+  "sha256": "14010984de0bef7f377a048bebb937bb8608f34bba431f56b28ffd6774529714",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0087.pdf",
+    "name": "CTJH.222.01010.0087.pdf",
+    "size": 982267,
+    "mtime": 1795424308.0676887,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0087.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0087.pdf",
+      "retrieved_at": "2026-12-01T20:45:06Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0087.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0087",
+      "CTJH.222.01010.0088",
+      "CTJH.222.01010.0089",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0087.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0087.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 982267,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¿ùôh=Æîø–µ´É´ÉåÓ",
+      "Qš˛ÌñúÇOµ&õš£^™E"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715122912+10'00'",
+      "/ModDate": "D:20150720200604+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0087",
+      "/csft_bates_NumEnd": "0089"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:29:12",
+      "xmp_modify_date": "2015-07-20T10:06:04",
+      "xmp_metadata_date": "2015-07-20T10:06:04",
+      "xmpmm_document_id": "uuid:8620c588-697a-4df4-b47d-c52f4c6f48fc",
+      "xmpmm_instance_id": "uuid:37dc0d8e-8bd1-4b44-969f-28803dd8eece",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2034,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 516.0,
+            "top": 728.64,
+            "width": 516.0,
+            "height": 728.64
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 516.0,
+            "top": 728.64,
+            "width": 516.0,
+            "height": 728.64
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2194,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 516.0,
+            "top": 728.64,
+            "width": 516.0,
+            "height": 728.64
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 516.0,
+            "top": 728.64,
+            "width": 516.0,
+            "height": 728.64
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 288,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 516.0,
+            "top": 728.64,
+            "width": 516.0,
+            "height": 728.64
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 516.0,
+            "top": 728.64,
+            "width": 516.0,
+            "height": 728.64
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6d436698dd40e41b8358a8b264a44cbb71bae94c72dc4a6eca6c25a944426362",
+    "text_chars": 4518,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\14\\14010984de0bef7f377a048bebb937bb8608f34bba431f56b28ffd6774529714.v001.txt",
+    "text": "Telephone 7627300 \nR . v. T. M.Doy l \nI ' to \nCathol i c \nP , O. \nDear F t her Doy l , \nOffi \nCO NFIDENTIAL \nCATHOLIC ED UCATION OF \nOF VI CTOR IA \nWanti m a South Group \nSuite 2, 173 Boron ia Road \nBoronia 3155 \n4 h J - nu y 987. \nI m writing t o dvis y ou o f a n in i de nt wh ich o ccured on \nC h r 1. t rna e v d u r i n g d iu.:> i on b t w n Fat h r S e r s on , Mrs \nLal i McGr t h, t h Pr incip 1 t Ho l y Fami l y in Dov t on nd \nmys 1 f . \nThe m t ing was 'elll'd by mys I f t t he r qu st o f Lal ' a \nf ol l owing Fathe Searson ' s instru tion t o her aft r t h clos ur ­\nf school f or 1 st y ar , to r mo ve tach r fr om t he grade t hr \npo. 't' on nd repl c h r with no t her t c her . ( I ha v r f rre \nt o t his matt r i n pr v i u c orr p nd nc t o y ou. ) \nTh me t ing was h ld t t h Dioc s n Ce ntr t 1 .4 5pm on \nChristm s Ev . This v I u W s onve n i nt f or a l l as Fath r \nS rson h d a n ppoint me nt in t h city. \nLa lia b gan t h me t in ~ b y d ' scu sing wi t h Fath r Searson h r \ndisappoint me n t at wh t e m d to be h i la k o f t u t i n he ir \nhe appoi nt m nt of a teach r t o a sacrame nt 1 l a s . Sh f urth \nexpla in d t hat i t h d al w ~ y s been h r respons ible t o alloc te \nt aching po itions in h r pr v iou schoo l a nd t h t he ha d not \nb e n e xp cted t o c n u lt with t he P ri h Pri t . F t h r S rso r \ne xplain d t h t it ha d alw ys b e n his xp r i nc t hat t he \npr incip I ons ulted on grad ppoint me nts, parti ul r ly wh e e \nt h y i nvo l ved sacr me nt 1 lasse . \nI drew his a t t n t i o n t o t h Par i s h H ndbook st teme nt wh r i t \nt tes t h t t h Parish Pri st is pon i bl for e mployme nt o f \nstaff, b ut t h pri ncip 1 i r'\" onsil le f or t h lloc t ion of \nduti \nW ask d F t h r if he ha a ny part i u l r r a on f or not wa n t i r \nt his te c her in t h grad e t hr a nd h i nd i c t '\\ t h t h h d \nobserved 1 s t h n d ir ble pract i e on t h p rt of t h t che \nin t h Chur 'h with her c h lltl ren d u r ing 1 987. H ind i t d t hat \nCTJH.222.01010.0087\n\nwOlld howey be happy h t ch r to take \n/4, 1 ng no' h h 0 k t l \nP °nt d o It a ontr ado 'tion he . e nd aid \nhow , i ° h no h p Y with h in r e t hr \ndllow h k _OlO p e il invo ving g1: d t hr 'hi dr n. \nAft r s m 1 moun t s n I tt mp d t o c um up t h \nitu tion. I °d t h nd Lalia h d ct d in c ~ o rd wj \nt h i xp ri nc wi t h r kn wing th xp ,t tion o f th \noth r . I f urth r 'ndi t t o instru t La li to e mov t h -\nt h r fr om th grad t h r would gr tly unl r min h r \na ut hority and wou ld pos a v r y di fi ult situ tion in ega d 1 \nxpl . ining it t o t h t a h r . I ugg sted t hat p r h ps w houl \ndi futur xp ct n for t h plac m nt of t h rs nd \ns ugg t d that he mi g h t ul ° l y slpport his Prin ip 1 n t his \no cion whil t 1 tting h know t hat in f ut ur h xp t d to \nconsult d. '1'hi was p s Otion t ha Lal i a would b n h ppy to \nac ept . At t hi point ath r r on stood, addr ed m by \nying t h twas obviol ly not ne u tr 1 in t h is matt r a nd t hat \nh VI uld couns 1 nd t k t il matt r u p with higher \nuthori y, H I ft th r oom. \nL Ii nd I then dis u d h m tt wi t h Mr . Fr nk Ro n o f \nyour f fl \nr, rlter t hat v ning La li had t h opportuni t y to wi h F t h r \n'H ppy Christma ' nd t this time h poli is d to ~ \na nd h hoped t h t m tt would resolve ° If. \nMrs L Ii McGrath h s b xtr m l y ups t by t h v nt s wh ich \nlead u to and took pIa n Chr \" t m s v. Sh was mu c h mo r \nr 1 xed after t he pology, but t h situ tion till rem in ~ to t \nesolv d . The q uestion 0 cIa pI cem nts n ds to b 1 rifi ­\nn it i my beli f th t t he ontr di tion i n I 5S pI \na 9 de 3/4 omposit n d to be dr ss d furth - if h ng \ni t b mad . I tis La Ii ' psi t i on t hat if, t h r till \ni n i t on hang t hat he hou ld i n form t he tea her i n L Ii ' \npr n \nI m t t i ula ly c n ' r n (~ d at t h t imi ng 0 F t h S r on' \nin tru t h 1 st rt y o f ' h 1 an ~ f r t h tr ,- ° h t r \nb n p don L]i ' s s hould e rs . For my s 1 - , I WO 1 k t \nvi. it F t h r S r °on during t h i w k, with t h vi \\oJ \nup ommun° ation ag On nd it ° my ho t hat t h po \noutlin d bov i nvo l v in pu Ii s upport , but consul \nfutur , an b gr d upon. \nto op nin o \ni t oi. on \nion i n \nCTJH.222.01010.0088\n\nr. Ii writt n a 1 tt r n \n1 il m -\nn I ut th m tt \nr m 1 t m kn \\II \nny p in r q d to his \nI rd \n- h di \n. Sh \nnd \nfO It \nto th e ve nt a nd her \nuss n whO h k pI \nuld you , a ny \n,oha 11 k j n \nYour sin ' . ly \nAll n Duol y \nEducationa l Con \norlll \n1 tt \nu U \nd or \nCTJH.222.01010.0089\n",
+    "text_excerpt": "Telephone 7627300 \nR . v. T. M.Doy l \nI ' to \nCathol i c \nP , O. \nDear F t her Doy l , \nOffi \nCO NFIDENTIAL \nCATHOLIC ED UCATION OF \nOF VI CTOR IA \nWanti m a South Group \nSuite 2, 173 Boron ia Road \nBoronia 3155 \n4 h J - nu y 987. \nI m writing t o dvis y ou o f a n in i de nt wh ich o ccured on \nC h r 1. t rna e v d u r i n g d iu.:> i on b t w n Fat h r S e r s on , Mrs \nLal i McGr t h, t h Pr incip 1 t Ho l y Fami l y in Dov t on nd \nmys 1 f . \nThe m t ing was 'elll'd by mys I f t t he r qu st o f Lal ' a \nf ol l owing Fathe Searson ' s instru tion t o her aft r t h clos ur ­\nf school f or 1 st y ar , to r mo ve tach r fr om t he grade t hr \npo. 't' on nd repl c h r with no t her t c her . ( I ha v r f rre \nt o t his matt r i n pr v i u c orr p nd nc t o y ou. ) \nTh me t ing was h ld t t h Dioc s n Ce ntr t 1 .4 5pm on \nChristm s Ev . This v I u W s onve n i nt f or a l l as Fath r \nS rson h d a n ppoint me nt in t h city. \nLa lia b gan t h me t in ~ b y d ' scu sing wi t h Fath r Searson h r \ndisappoint me n t at wh t e m d to be h i la k o f t u t i n he ir \nhe appoi nt m nt of a teach r t o a sacrame nt 1 l a s . Sh f urth \nexpla in d t hat i t h d al w ~ y s been h r respons ible t o alloc te \nt aching po itions in h r pr v iou schoo l a nd t h t he ha d not \nb e n e xp cted t o c n u lt with t he P ri h Pri t . F t h r S rso r \ne xplain d t h t it ha d alw ys b e n his xp r i nc t hat t he \npr incip I ons ulted on grad ppoint me nts, parti ul r ly wh e e \nt h y i nvo l ved sacr me nt 1 lasse . \nI drew his a t t n t i o n t o t h Par i s h H ndbook st teme nt wh r i t \nt tes t h t t h Parish Pri st is pon i bl for e mployme nt o f \nstaff, b ut t h pri ncip 1 i r'\" onsil le f or t h lloc t ion of \nduti \nW ask d F t h r if he ha a ny part i u l r r a on f or not wa n t i r \nt his te c her in t h grad e t hr a nd h i nd i c t '\\ t h t h h d \nobserved 1 s t h n d ir ble pract i e on t h p rt of t h t che \nin t h Chur 'h with her c h lltl ren d u r ing 1 987. H ind i t d t hat \nCTJH.222.01010.0087\n\nwOlld howey be happy h t ch r to take \n/4, 1 ng no' h h 0 k t l \nP °nt d o It a ontr ado 'tion he . e nd aid \nhow , i ° h no h p Y with h in r e t hr \ndllow h k _OlO p e il invo ving g1: d t hr 'hi dr n. \nAft r s m 1 moun t s n I tt mp d t o c um up t h \nitu tion. I °d t h nd Lalia h d ct d in c ~ o rd wj \nt h i xp ri nc wi t h r kn wing th xp ,t tion o f th \noth r . I f urth r 'ndi t t o instru t La li to e mov t h -\nt h r fr om th grad t h r would gr tly unl r min h r \na ut hority and wou ld pos a v r y di fi ult situ tion in ega d 1 \nxpl . ining it t o t h t a h r . I ugg sted t hat p r h ps w houl \ndi futur xp ct n for t h plac m nt of t h rs nd \ns ugg t d that he mi g h t ul ° l y slpport his Prin ip 1 n t his \no cion whil t 1 tting h know t hat in f ut ur h xp t d to \nconsult d. '1'hi was p s Otion t ha Lal i a would b n h ppy to \nac ept . At t hi point ath r r on stood, addr ed m by \nying t h twas obviol ly not ne u tr 1 in t h is matt r a nd t hat \nh VI uld couns 1 nd t k t il matt r u p with higher \nuthori y, H I ft th r oom. \nL Ii nd I then dis u d h m tt wi t h Mr . Fr nk Ro n o f \nyour f fl \nr, rlter t hat v ning La li had t h opportuni t y to wi h F t h r \n'H ppy Christma ' nd t this time h poli is d to ~ \na nd h hoped t h t m tt would resolve ° If. \nMrs L Ii McGrath h s b xtr m l y ups t by t h v nt s wh ich \nlead u to and took pIa n Chr \" t m s v. Sh was mu c h mo r \nr 1 xed after t he pology, but t h situ tion till rem in ~ to t \nesolv d . The q uestion 0 cIa pI cem nts n ds to b 1 rifi ­\nn it i my beli f th t t he ontr di tion i n I 5S pI \na 9 de 3/4 omposit n d to be dr ss d furth - if h ng \ni t b mad . I tis La Ii ' psi t i on t hat if, t h r till \ni n i t on hang t hat he hou ld i n form t he tea her i n L Ii ' \npr n \nI m t t i ula ly c n ' r n (~ d at t h t imi ng 0 F t h S r on' \nin tru t h 1 st rt y o f ' h 1 an ~ f r t h tr ,- ° h t r \nb n p don L]i ' s s hould e rs . For my s 1 - , I WO 1 k t \nvi. it F t h r S r °on during t h i w k, with t h vi \\oJ \nup ommun° ation ag On nd it ° my ho t hat t h po \noutlin d bov i nvo l v in pu Ii s upport , but consul \nfutur , an b gr d upon. \nto op nin o \ni t oi. on \nion i n \nCTJH.222.01010.0088\n\nr. Ii writt n a 1 tt r n \n1 il m -\nn I ut th m tt \nr m 1 t m kn \\II \nny p in r q d to his \nI rd \n- h di \n. Sh \nnd \nfO It \nto th e ve nt a nd her \nuss n whO h k pI \nuld you , a ny \n,oha 11 k j n \nYour sin ' . ly \nAll n Duol y \nEducationa l Con \norlll \n1 tt \nu U \nd or \nCTJH.222.01010.0089\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0087",
+        "CTJH.222.01010.0088",
+        "CTJH.222.01010.0089"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01010.0087",
+        "CTJH.222.01010.0088",
+        "CTJH.222.01010.0089"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<BFF9F4683DC6EEF885B5B4C9B4C9E5D3><519D1DCCF1FAC74FB526F59DA35E9245>",
+        "/ID [<BFF9F4683DC6EEF885B5B4C9B4C9E5D3> <519D1DCCF1FAC74FB526F59DA35E9245>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Telephone 7627300 R . v. T. M.Doy l"
+    ]
+  },
+  "analysis_fingerprint": "f39e6c6a0bf29c4864463d5f0e58991573616d5e98436ddde772e2c0d2fc77f3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\14\\14010984de0bef7f377a048bebb937bb8608f34bba431f56b28ffd6774529714.v001.json"
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "batch_id": "case35-phase3-continuation-20261203-04",
+  "audited_at": "2026-12-02T13:41:58+00:00",
+  "status": "complete",
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "checkpoint": {
+    "next_index": 75,
+    "queue_total": 75,
+    "finished_at": "2026-12-02T13:40:44+00:00",
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\06_DISCOVERY_QUEUES\\queue_state.json"
+  },
+  "authorization_boundary": {
+    "phase1_resume_authorized": false,
+    "phase2_mass_acquisition_authorized": false,
+    "phase3_user_instruction_recovery": true,
+    "pilot_executed": false,
+    "no_access_control_bypass": true
+  },
+  "batch_summary": {
+    "queued_candidates": 1,
+    "outcomes_audited": 1,
+    "preflight_phase3_classifications": {
+      "DIRECT": 1
+    },
+    "v7_accepted": 1,
+    "request_methods": {
+      "POST": 1
+    },
+    "transport_captures": 1,
+    "usable_endpoint_responses": 1,
+    "empty_content_containers": 1,
+    "duplicates": 0,
+    "failed": 0,
+    "http_statuses": {
+      "200": 1
+    }
+  },
+  "content_assessments": [
+    {
+      "candidate_id": "P3-A37-c965366ab008",
+      "action_id": "P3-A37",
+      "identifier": "VIC 1995 1 VR 129 litigation history POST",
+      "request_method": "POST",
+      "source_url": "https://victorianreports.com.au/judgment/litigationHistory/1995-1-VR-129",
+      "http_status": 200,
+      "transport_status": "AUTHENTICATED_OFFICIAL",
+      "document_id": "P3-DOC-5c6eff0c3c0c543e",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-5c6eff0c3c0c543e.json",
+      "sha256": "5c6eff0c3c0c543e0b78dbd1fbeaa3870fdd1df26f1c6b1a29b9c06aa2cd2073",
+      "bytes": 106,
+      "content_status": "EMPTY_LITIGATION_HISTORY_RESPONSE",
+      "verification_status": "AUTHENTICATED_OFFICIAL",
+      "returned_json_keys": [
+        "content"
+      ],
+      "note": "HTTP 200 JSON envelope returned an empty HTML content container. This does not establish that no litigation-history entry exists; it only records the response body."
+    }
+  ],
+  "integrity": {
+    "phase3_manifest_entries": 38,
+    "phase3_manifest_mismatches": 0,
+    "phase3_manifest_mismatch_details": [],
+    "phase2_manifest_entries": 16,
+    "phase2_manifest_mismatches": 0,
+    "phase2_manifest_mismatch_details": [],
+    "protected_baseline_entries": 19,
+    "protected_baseline_mismatches": 0,
+    "protected_baseline_mismatch_details": []
+  },
+  "runner_change": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\00_CONTROL\\phase3_live_recovery.py",
+    "sha256": "f2da5c67e996bac49221975193ee948d844272623f3e6dbf6622790061ed55ac",
+    "purpose": "Added explicit support for the public empty-body POST request defined by the acquired Victorian Reports page; GET behavior unchanged; no challenge-token or access-control handling added."
+  },
+  "limitations": [
+    "The response confirms a public POST endpoint returned an empty HTML content container, not that litigation history is absent.",
+    "The response is legal-record metadata/content-envelope evidence only; no judgment text or physical record was acquired.",
+    "VPRS 24 item 71 827A, F12/0316, and FOI-00071607 remain unresolved because their PROV responses were WAF challenge shells; no physical or restricted records were requested.",
+    "Phase 1 remains paused and Phase 2 outputs, databases, manifests, and protected inputs were not modified."
+  ],
+  "paths": {
+    "workspace": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY",
+    "batch_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\06_DISCOVERY_QUEUES\\continuation_batch_20261203_04.json",
+    "checkpoint": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\06_DISCOVERY_QUEUES\\queue_state.json",
+    "phase3_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\07_PROVENANCE\\sha256_manifest.csv",
+    "phase2_manifest": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\08_PHASE2_TARGETED_RECOVERY\\04_INTEGRITY\\phase2_provenance_hash_manifest_20261202.csv"
+  }
+}

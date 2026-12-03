@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148001.1745389,
+  "sha256": "4c2d2e4cbb0e8c1f123c858e7433d93fb5d34b58b5d4b1d5d003c022075554ab",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0113_R.pdf",
+    "name": "CTJH.221.06039.0113_R.pdf",
+    "size": 116374,
+    "mtime": 1795422310.5459993,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0113_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0113_R.pdf",
+      "retrieved_at": "2026-12-01T18:00:01Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0113_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0113_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0113_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0113_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 116374,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ˆ\u0001”.hï\u0012EŒ«‚·ÃðMÙ",
+      "DÈÀ—3$d@¿x‹Zîðøê"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184353+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184353+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:53",
+      "xmp_modify_date": "2015-11-11T07:43:53",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:53",
+      "xmpmm_document_id": "uuid:22e8c870-dda3-4540-a58e-4c230a70575f",
+      "xmpmm_instance_id": "uuid:749edb3f-0496-4436-a48f-179178626203",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1281,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 859.0,
+            "width": 615.0,
+            "height": 872.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 859.0,
+            "width": 615.0,
+            "height": 872.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "a405753d2186750a13d772a7aa558e004a749dcac86a1dfdc7deeecaf4f60095",
+    "text_chars": 1281,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c2d2e4cbb0e8c1f123c858e7433d93fb5d34b58b5d4b1d5d003c022075554ab.v001.txt",
+    "text": "I ~ \n' \nMEMORANDUM \nDATE: 12th December 1990 \nTO: The Archbishop \nFROM: Rev G Smith \n----------------------------------------------------------------------------------------------------------------------------\nRE: Fr P Searson \nThis afternoon I received a telephone call from Mr Graham \nSleeman, the former principal of Holy Family School, Doveton. \nHe said that some years ago he had approached Mons Connors, \nthe VG, concerning allegations of Fr Searson's interference \nwith children in the confessional, and misappropriation of \nfunds. \nHe believes that no real action was ever taken, and that Fr \nSearson was protected by the Archdiocese. Mr Sleeman resigned \nfrom the position of principal in 1987, due to the stress of \nthis situation. \nMr Sleeman will be interviewed by the child exploitation unit \non Friday, and rang to speak with the Archbishop about \"what \nmy position is\". When asked what he meant by this, he said \n\"what do I say to them. I've been covering for you people in \nthere for a long time.\" I said I believed he should co­\noperate with the police. \nHe requested the Archbishop return his call. I said I could \nnot guarantee that the Archbishop would do this, but assured \nhim that the message would be conveyed. \nHis number is REDACTED \nCTJH.221.06039.0113_R",
+    "text_excerpt": "I ~ \n' \nMEMORANDUM \nDATE: 12th December 1990 \nTO: The Archbishop \nFROM: Rev G Smith \n----------------------------------------------------------------------------------------------------------------------------\nRE: Fr P Searson \nThis afternoon I received a telephone call from Mr Graham \nSleeman, the former principal of Holy Family School, Doveton. \nHe said that some years ago he had approached Mons Connors, \nthe VG, concerning allegations of Fr Searson's interference \nwith children in the confessional, and misappropriation of \nfunds. \nHe believes that no real action was ever taken, and that Fr \nSearson was protected by the Archdiocese. Mr Sleeman resigned \nfrom the position of principal in 1987, due to the stress of \nthis situation. \nMr Sleeman will be interviewed by the child exploitation unit \non Friday, and rang to speak with the Archbishop about \"what \nmy position is\". When asked what he meant by this, he said \n\"what do I say to them. I've been covering for you people in \nthere for a long time.\" I said I believed he should co­\noperate with the police. \nHe requested the Archbishop return his call. I said I could \nnot guarantee that the Archbishop would do this, but assured \nhim that the message would be conveyed. \nHis number is REDACTED \nCTJH.221.06039.0113_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0113_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0113_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "I ~ '"
+    ]
+  },
+  "analysis_fingerprint": "e51741b38952da49d88ab62164bb5e34cabbad35a9b993d2dd46836a81ec57b2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4c\\4c2d2e4cbb0e8c1f123c858e7433d93fb5d34b58b5d4b1d5d003c022075554ab.v001.json"
+}

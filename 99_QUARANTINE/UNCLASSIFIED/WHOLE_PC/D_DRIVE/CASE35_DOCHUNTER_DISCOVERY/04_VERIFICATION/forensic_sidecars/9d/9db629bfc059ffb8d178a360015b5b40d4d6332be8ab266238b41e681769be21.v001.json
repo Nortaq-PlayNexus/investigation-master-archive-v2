@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155463.018809,
+  "sha256": "9db629bfc059ffb8d178a360015b5b40d4d6332be8ab266238b41e681769be21",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0063.pdf",
+    "name": "CTJH.221.10005.0063.pdf",
+    "size": 145832,
+    "mtime": 1795423753.2202752,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0063.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0063.pdf",
+      "retrieved_at": "2026-12-01T20:04:22Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0063.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10005.0063",
+      "CTJH.221.10005.0064",
+      "CTJH.221.10005.0065",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0063.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0063.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 145832,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "fa3e846ab551114cb8c4d7817f068909",
+        "truncated": false
+      },
+      {
+        "hex": "01d822bd537ff14987f90b40f0e47c30",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155453+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155453+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:53",
+      "xmp_modify_date": "2015-11-10T04:54:53",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:53",
+      "xmpmm_document_id": "uuid:d8b397db-3e18-4f24-8792-638b34790c77",
+      "xmpmm_instance_id": "uuid:600d46d9-6cb2-4d33-a7d1-e3ee518e5f75",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1319,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1396,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 179,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.08,
+            "top": 841.68,
+            "width": 595.08,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0229b4541f8856813230a4ad86c0c15b35ffc080c395984a9914a34c35b732b3",
+    "text_chars": 2896,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9d\\9db629bfc059ffb8d178a360015b5b40d4d6332be8ab266238b41e681769be21.v001.txt",
+    "text": "CTJH.221.10005.0063\n() \nt \n( \n-\nHimi_tes of Meeting of Diocesan Consultors \nat st. Patrick's Cathedral on Hond'.J.y, January 14, 1963 \n?rese,,t: His Grace Archbishop Simonds - presiding \nVery Rev. Dean F. Greenan \nVery Rev. T. Power \nVery Rev. V. Willis \nVery Rev. T. McCarthy \nRigt1t Rev. L. P. l1orari \nThe Hinutes of the meeting held on September 4, 1962, were \nc onf ir:ned. \nAppointments of Rev. P. Searson to Carlton and llev. F, x. \nEJ.lul to Clifton Hill, both made since the last meeting of \nthe Council, were confirmed. \nAn application was received i'l'Om the Augustinian ~'at hers to \nmake a i'oundation in the diocese. It was decided to ofi'er \nthem charge oi' a new parish at North Fawkner, provided that \nan undertaking was received to open a boys 1 school in the \ndiocese within three to five year•s. \nIn addition to North Fawkner, NEW PAR::SHfjS wel'e established \nat Bulleen (Tomplestowe), ilvondo.le Heights, a\"d South Blackburn. \nThe following APP0I'!'1MEUTS were recommended: \nPARISE PRISSTS \nKyneton Rev. }il. 1'1IcGuj_:re \nBelmont Rev. P, 0 1 Gorman \nWoodend Rev. R. Beare \nTrentham Rev. c. Cur1r1ings \nBell Park Rev. \\'I• Durkin \nBulle en Rev. J. Fraser \nAvondale Heights Rev. J. 0'Keefe \nSouth Blackburn Rev. F. Larsen \nADMINISTHA'l'ORS \nBacchus Harsh Rev, H. Steele \nGordon Rev. 1v1 '. L. Long \nCTJH.221.10005.0064\nPrahran: It was reported that Rev. Father J, 0 1 Keefe does \nnot wish to return to the charge of Prahran parish but desires \nto apply for a suitab.le parish with an Administrator when \nsuch a parish is available. \nIt was decided that the care of the Children's Hospital should \nbe attached to North Nelbourne parish. \nCHAPLAINS \nAustralian Army \ny. c. w. Boys I Movement -\nFmnily Welfare Bureau -\nRev. G. Cudrnore \nRev. K, Smith \nRev. G. Dowling \nASSISTANTS \nCathedral Rev. H, Deakin \nIvanhoe Rev. K. Toomey \nGee long Re\\r • A, Rebeschini \nNorth. l'-'Ielbourne nev. B, King \nEast I-Ial i.re rn Rev. D. Cotter \nFootscray Rev. P. Haher \nFawkner Rev. J, Mc1'1ahon \nSouth Helbourne Rev. P, Duggan \nGordo,., Rev. J. Brady \nThornbury Rev. J'T • Pasciale \nNorth Fi tziloy ltev. T.> Creed l • \nBelmont Rev. A. Hally \nElsternwick Rev. v. Senllllens \nMoreland Rev. J, Welch \nNan if old Rev. A. Eame's \nParkville Rev. P. Murphy \nEast Preston Rev. P, Phelan \nSouth Melbourne Rev. 'tl • Bainbridge \nHeidelberg Rev. p, McLaughlin \nDandenong Rev. K. Bray \nAscot Vale Rev. J, Yu \nEast Kew Rev. N. Colernan \nBalaclava Rev. c. Mc Cann \nChadstone Rev. J. o•Reilly \nHentone Hev• E. Jerram \nEast Geelo!'.g - Rev. D. Panton \nClifton Eill Rev. 1\\. Eaton \nBroadmeadows Hev. J, Dargan \nF\n1\n:rankst on Rev. P. Carrucan \nCheltenham Rev. T. Doyle \nGlenroy Rev. L. Dime eh \nEast Heservoir Rev. A, Sheahan \nCTJH.221.10005.0065\nEast Brishton \nCarlton \n!'loonee Ponds \nGlen Waverley \n3 . \nASSISTA;\\JTS (Contd . ) \nRev . J\". \nHev. H. \nRev. B . \nRev . D. \nTurner \nAhern \nCosgriff \nLJITI.am ",
+    "text_excerpt": "CTJH.221.10005.0063\n() \nt \n( \n-\nHimi_tes of Meeting of Diocesan Consultors \nat st. Patrick's Cathedral on Hond'.J.y, January 14, 1963 \n?rese,,t: His Grace Archbishop Simonds - presiding \nVery Rev. Dean F. Greenan \nVery Rev. T. Power \nVery Rev. V. Willis \nVery Rev. T. McCarthy \nRigt1t Rev. L. P. l1orari \nThe Hinutes of the meeting held on September 4, 1962, were \nc onf ir:ned. \nAppointments of Rev. P. Searson to Carlton and llev. F, x. \nEJ.lul to Clifton Hill, both made since the last meeting of \nthe Council, were confirmed. \nAn application was received i'l'Om the Augustinian ~'at hers to \nmake a i'oundation in the diocese. It was decided to ofi'er \nthem charge oi' a new parish at North Fawkner, provided that \nan undertaking was received to open a boys 1 school in the \ndiocese within three to five year•s. \nIn addition to North Fawkner, NEW PAR::SHfjS wel'e established \nat Bulleen (Tomplestowe), ilvondo.le Heights, a\"d South Blackburn. \nThe following APP0I'!'1MEUTS were recommended: \nPARISE PRISSTS \nKyneton Rev. }il. 1'1IcGuj_:re \nBelmont Rev. P, 0 1 Gorman \nWoodend Rev. R. Beare \nTrentham Rev. c. Cur1r1ings \nBell Park Rev. \\'I• Durkin \nBulle en Rev. J. Fraser \nAvondale Heights Rev. J. 0'Keefe \nSouth Blackburn Rev. F. Larsen \nADMINISTHA'l'ORS \nBacchus Harsh Rev, H. Steele \nGordon Rev. 1v1 '. L. Long \nCTJH.221.10005.0064\nPrahran: It was reported that Rev. Father J, 0 1 Keefe does \nnot wish to return to the charge of Prahran parish but desires \nto apply for a suitab.le parish with an Administrator when \nsuch a parish is available. \nIt was decided that the care of the Children's Hospital should \nbe attached to North Nelbourne parish. \nCHAPLAINS \nAustralian Army \ny. c. w. Boys I Movement -\nFmnily Welfare Bureau -\nRev. G. Cudrnore \nRev. K, Smith \nRev. G. Dowling \nASSISTANTS \nCathedral Rev. H, Deakin \nIvanhoe Rev. K. Toomey \nGee long Re\\r • A, Rebeschini \nNorth. l'-'Ielbourne nev. B, King \nEast I-Ial i.re rn Rev. D. Cotter \nFootscray Rev. P. Haher \nFawkner Rev. J, Mc1'1ahon \nSouth Helbourne Rev. P, Duggan \nGordo,., Rev. J. Brady \nThornbury Rev. J'T • Pasciale \nNorth Fi tziloy ltev. T.> Creed l • \nBelmont Rev. A. Hally \nElsternwick Rev. v. Senllllens \nMoreland Rev. J, Welch \nNan if old Rev. A. Eame's \nParkville Rev. P. Murphy \nEast Preston Rev. P, Phelan \nSouth Melbourne Rev. 'tl • Bainbridge \nHeidelberg Rev. p, McLaughlin \nDandenong Rev. K. Bray \nAscot Vale Rev. J, Yu \nEast Kew Rev. N. Colernan \nBalaclava Rev. c. Mc Cann \nChadstone Rev. J. o•Reilly \nHentone Hev• E. Jerram \nEast Geelo!'.g - Rev. D. Panton \nClifton Eill Rev. 1\\. Eaton \nBroadmeadows Hev. J, Dargan \nF\n1\n:rankst on Rev. P. Carrucan \nCheltenham Rev. T. Doyle \nGlenroy Rev. L. Dime eh \nEast Heservoir Rev. A, Sheahan \nCTJH.221.10005.0065\nEast Brishton \nCarlton \n!'loonee Ponds \nGlen Waverley \n3 . \nASSISTA;\\JTS (Contd . ) \nRev . J\". \nHev. H. \nRev. B . \nRev . D. \nTurner \nAhern \nCosgriff \nLJITI.am "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10005.0063",
+        "CTJH.221.10005.0064",
+        "CTJH.221.10005.0065"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10005.0063",
+        "CTJH.221.10005.0064",
+        "CTJH.221.10005.0065"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "January 14, 1963",
+        "September 4, 1962"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<FA3E846AB551114CB8C4D7817F068909><01D822BD537FF14987F90B40F0E47C30>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10005.0063 ()"
+    ]
+  },
+  "analysis_fingerprint": "ee2a3725fdf05ca388827065a0ec0a02488ebf33a393fe9b3f02c83a4011f90b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\9d\\9db629bfc059ffb8d178a360015b5b40d4d6332be8ab266238b41e681769be21.v001.json"
+}

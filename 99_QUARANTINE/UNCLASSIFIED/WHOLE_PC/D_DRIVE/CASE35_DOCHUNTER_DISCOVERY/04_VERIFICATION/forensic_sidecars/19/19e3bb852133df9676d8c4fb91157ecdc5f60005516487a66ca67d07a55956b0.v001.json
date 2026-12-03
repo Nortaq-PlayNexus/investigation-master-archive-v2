@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150373.5417395,
+  "sha256": "19e3bb852133df9676d8c4fb91157ecdc5f60005516487a66ca67d07a55956b0",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0020.pdf",
+    "name": "CTJH.221.06050.0020.pdf",
+    "size": 39231,
+    "mtime": 1795422992.0203872,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0020.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0020.pdf",
+      "retrieved_at": "2026-12-01T18:39:33Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0020.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06050.0020",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0020.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0020.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 39231,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "fd0d0e8f99e48f449d4b4d3441dacfad",
+        "truncated": false
+      },
+      "8nŽØ.¦]OŒ\b'¡džñÎ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155451+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155451+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:51",
+      "xmp_modify_date": "2015-11-10T04:54:51",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:51",
+      "xmpmm_document_id": "uuid:5a11426a-b15a-4e57-a8f5-f94fcc7771b4",
+      "xmpmm_instance_id": "uuid:4d8b0894-66c0-4b16-8b28-e13ad2e138de",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 889,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 840.96,
+            "width": 590.4,
+            "height": 840.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.4,
+            "top": 840.96,
+            "width": 590.4,
+            "height": 840.96
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "f7e1d487ac71cb9e14332bc673df620b0962c691e2c5668ee6623e28160b6a19",
+    "text_chars": 889,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\19\\19e3bb852133df9676d8c4fb91157ecdc5f60005516487a66ca67d07a55956b0.v001.txt",
+    "text": "CTJH.221.06050.0020\n• \nFather Augustine Watson, o.F.M., Catholic Family Welfare Bureau, p.O. BOX 7, \nNORTH CARLTON. Vic. \nDear Father Augustine, \nGreetings! \nSth November, 1979. \nI would be most grateful for your help in this further matter which I have referred to you. \nOn other occasions, you have already helped Father Nazareno Fasciale, Parish Priest of Yarraville. \nSome years ago, he made regular visits to Father Dan Winters. During that time everything w~nt \nwell. \nFather Winters is now resident in the Dandenong area and is unavailable to Father Fasciale. \nI am confident that with a regular visit to you, he can continue effectively inhis priestly ministry in Yarraville. \nShould there be any delay in his seeking your counsel, I would be pleased to receive your advice. \nWith cordial greetings and best wishes, \nI remain, \nSincerely yours in Christ, \nARCHBISHOP OF MELBOURNE. ",
+    "text_excerpt": "CTJH.221.06050.0020\n• \nFather Augustine Watson, o.F.M., Catholic Family Welfare Bureau, p.O. BOX 7, \nNORTH CARLTON. Vic. \nDear Father Augustine, \nGreetings! \nSth November, 1979. \nI would be most grateful for your help in this further matter which I have referred to you. \nOn other occasions, you have already helped Father Nazareno Fasciale, Parish Priest of Yarraville. \nSome years ago, he made regular visits to Father Dan Winters. During that time everything w~nt \nwell. \nFather Winters is now resident in the Dandenong area and is unavailable to Father Fasciale. \nI am confident that with a regular visit to you, he can continue effectively inhis priestly ministry in Yarraville. \nShould there be any delay in his seeking your counsel, I would be pleased to receive your advice. \nWith cordial greetings and best wishes, \nI remain, \nSincerely yours in Christ, \nARCHBISHOP OF MELBOURNE. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06050.0020"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06050.0020"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<FD0D0E8F99E48F449D4B4D3441DACFAD><386E99D82EA65D4F960827A1649EF1CE>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06050.0020 •"
+    ]
+  },
+  "analysis_fingerprint": "90aa6276084e5ce052d08dde4ee808fa201b39e0e84d4bd7f1488ea7438208da",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\19\\19e3bb852133df9676d8c4fb91157ecdc5f60005516487a66ca67d07a55956b0.v001.json"
+}

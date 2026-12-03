@@ -1,0 +1,132 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144442.0539224,
+  "sha256": "2a90c8379b6c3d28d01e0f2bafccf3cfb453102eb1e7476ef02b32cd5d2085e3",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0145.pdf",
+    "name": "COM.0078.0001.0145.pdf",
+    "size": 25687,
+    "mtime": 1795421659.5263815,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0145.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0145.pdf",
+      "retrieved_at": "2026-12-01T17:00:42Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0145.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0145"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 25687,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120815151116+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Tue Aug 14 15:49:18 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 625,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b9dd479b0a4867e44a19daca396c4e966188712d0c22c5a25274581a3970d6a2",
+    "text_chars": 625,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2a\\2a90c8379b6c3d28d01e0f2bafccf3cfb453102eb1e7476ef02b32cd5d2085e3.v001.txt",
+    "text": "Fax from:61 3 9700 2772\nFROM:HOUN5OME PTY LTD\n31/03/9712:46Pg:1\nPHONE NO.:61 3 9700 2772Mar. 31 1997 11:45AMP01\n+056-7243678T JOS FV$ WUNTHPoäGI435 P01MAR 24 '9706:13\nSt Joseph'sSchool\nKOR1fXMBLIE2RA ROAD, WONTHA,CifiI,\nP.O. BOX 182, WONTHF.G« T, 3945\nPHONE(03) 5672 1052\nPAX(03) 5672 4367\nDate\nTo:á'¡cva VUO-HA Ai\nFax number:03 q 7 oo (2 97Q\nFrom:Clog LE yigf` g1a 7'7'\nOurhone:(03) 56721052\nOur fax:(03) 56724387\n# ofpagesIncluding cover page:\nrfr\nMessage:\nnoti\n7R6 rat.\nFaxnansmission\n0Please call to confirm realm\nO Pleaserespond by returnfax\nOCall only It transmission to Incomplete\neUc..yt,ckeid\n4/49\nCOM.0078.0001.0145",
+    "text_excerpt": "Fax from:61 3 9700 2772\nFROM:HOUN5OME PTY LTD\n31/03/9712:46Pg:1\nPHONE NO.:61 3 9700 2772Mar. 31 1997 11:45AMP01\n+056-7243678T JOS FV$ WUNTHPoäGI435 P01MAR 24 '9706:13\nSt Joseph'sSchool\nKOR1fXMBLIE2RA ROAD, WONTHA,CifiI,\nP.O. BOX 182, WONTHF.G« T, 3945\nPHONE(03) 5672 1052\nPAX(03) 5672 4367\nDate\nTo:á'¡cva VUO-HA Ai\nFax number:03 q 7 oo (2 97Q\nFrom:Clog LE yigf` g1a 7'7'\nOurhone:(03) 56721052\nOur fax:(03) 56724387\n# ofpagesIncluding cover page:\nrfr\nMessage:\nnoti\n7R6 rat.\nFaxnansmission\n0Please call to confirm realm\nO Pleaserespond by returnfax\nOCall only It transmission to Incomplete\neUc..yt,ckeid\n4/49\nCOM.0078.0001.0145"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0145"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "31/03/9712"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Fax from:61 3 9700 2772 FROM:HOUN5OME PTY LTD"
+    ]
+  },
+  "analysis_fingerprint": "954418f58737656a395b639d8abaae30bb34d079446d2b3b458ac18638bdc54b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2a\\2a90c8379b6c3d28d01e0f2bafccf3cfb453102eb1e7476ef02b32cd5d2085e3.v001.json"
+}

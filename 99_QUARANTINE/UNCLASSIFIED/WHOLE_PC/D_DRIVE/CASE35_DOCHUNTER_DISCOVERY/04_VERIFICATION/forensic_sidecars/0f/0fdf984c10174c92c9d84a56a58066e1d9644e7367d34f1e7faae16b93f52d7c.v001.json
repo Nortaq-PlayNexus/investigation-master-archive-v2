@@ -1,0 +1,154 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157872.2561126,
+  "sha256": "0fdf984c10174c92c9d84a56a58066e1d9644e7367d34f1e7faae16b93f52d7c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0039.pdf",
+    "name": "CTJH.222.01010.0039.pdf",
+    "size": 373891,
+    "mtime": 1795424298.6175957,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0039.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0039.pdf",
+      "retrieved_at": "2026-12-01T20:44:32Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0039.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01010.0039",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01010.0039.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01010.0039.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 373891,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "a473bb72feca64429d888564210c16bb",
+        "truncated": false
+      },
+      "ﬂnÎHƒ›\u0003@¡Òﬂü!ÓAv"
+    ],
+    "metadata": {
+      "/Author": "fmoore",
+      "/CreationDate": "D:20151123135425+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123135425+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "fmoore"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:54:25",
+      "xmp_modify_date": "2015-11-23T02:54:25",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:54:25",
+      "xmpmm_document_id": "uuid:1fc98f16-993f-4ec7-b7a7-27ae47e2a16f",
+      "xmpmm_instance_id": "uuid:e6e4aefd-5559-4b2f-99dd-4d1353b6ac9f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 550,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b3b8444ce81d18d3e345940837f0760a4b7ff38e564b9a7306045a15635a497c",
+    "text_chars": 550,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0f\\0fdf984c10174c92c9d84a56a58066e1d9644e7367d34f1e7faae16b93f52d7c.v001.txt",
+    "text": "CTJH.222.01010.0039\nCATHOLIC EDUCATION OFFICE DA TE: 2nd March, 1987. \nIN'IRA-OFFICE MEM> \nREF. NO. ~----\nMEMO TO: FA'IHER DOYLE \nFROM: \nRE: \nNJRM LALOR \nDOVE'ION \nAllan's letter is intended to keep 9 infonred of developnents at \nDoveton. The climate is still not good, 6t Allan is rronitoring closely. \nThe situation has been carplicated by the illness of Lalie M:;Grath. Allan's \nletter does not mention the appointment1bf the non-qualified I.C.E. Graduate - this has been resolved. Graene Sle may have been at error in that \nappointment. \nSIGNED: ",
+    "text_excerpt": "CTJH.222.01010.0039\nCATHOLIC EDUCATION OFFICE DA TE: 2nd March, 1987. \nIN'IRA-OFFICE MEM> \nREF. NO. ~----\nMEMO TO: FA'IHER DOYLE \nFROM: \nRE: \nNJRM LALOR \nDOVE'ION \nAllan's letter is intended to keep 9 infonred of developnents at \nDoveton. The climate is still not good, 6t Allan is rronitoring closely. \nThe situation has been carplicated by the illness of Lalie M:;Grath. Allan's \nletter does not mention the appointment1bf the non-qualified I.C.E. Graduate - this has been resolved. Graene Sle may have been at error in that \nappointment. \nSIGNED: "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01010.0039"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01010.0039"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A473BB72FECA64429D888564210C16BB><946ECE4886890340A1D294FC21D34176>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.222.01010.0039 CATHOLIC EDUCATION OFFICE DA TE: 2nd March, 1987"
+    ]
+  },
+  "analysis_fingerprint": "1755f50f925f150a8629f34634e3b0e01dc8f90b73e58ee08a2fc6a05e4e0b4b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0f\\0fdf984c10174c92c9d84a56a58066e1d9644e7367d34f1e7faae16b93f52d7c.v001.json"
+}

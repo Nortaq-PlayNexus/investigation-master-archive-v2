@@ -1,0 +1,119 @@
+{
+  "schema": "case35.phase4.user_supplied_catalogue_observation",
+  "schema_version": 1,
+  "observation_id": "P4-OBS-USER-PROV-VPRS24-827A",
+  "observed_at_utc": "2026-12-02T15:30:34.5509370Z",
+  "source": {
+    "repository": "Public Record Office Victoria",
+    "provided_as": "User-supplied transcription of a rendered PROV page",
+    "page_context": "Record series > Inquest Deposition Files > VPRS 24 > Record items > grouping 827A",
+    "permalink_or_url": null,
+    "independently_fetched_in_phase4": false,
+    "evidentiary_boundary": "User-supplied catalogue transcription; no stable URL, PID or page capture was supplied."
+  },
+  "catalogue_context": {
+    "record_series_title": "Inquest Deposition Files",
+    "series_identifier": "VPRS 24",
+    "series_date_range": "1856 - 2007",
+    "series_access_labels": [
+      "Open",
+      "Closed"
+    ],
+    "series_location": "North Melbourne",
+    "displayed_grouping": "827A",
+    "rows_returned": 6,
+    "pagination_text": "Showing 1 to 6 of 6"
+  },
+  "displayed_items": [
+    {
+      "record_title": "1924/206 Mary Jane Matilda Moody: Inquest",
+      "date": "29 Feb 1924",
+      "format": "Physical",
+      "public_access": "Open",
+      "digital_copy": true,
+      "metadata": {
+        "given_name": "Mary Jane Matilda",
+        "family_name": "Moody",
+        "cause_of_death": "Myocarditis and Anaemia",
+        "location_of_hearing": "Royal Park Hosp. For Insane"
+      }
+    },
+    {
+      "record_title": "1924/248 George Morris: Inquest",
+      "date": "28 Feb 1924",
+      "format": "Physical",
+      "public_access": "Open",
+      "digital_copy": true,
+      "metadata": {
+        "given_name": "George",
+        "family_name": "Morris",
+        "cause_of_death": "Railway Accident",
+        "location_of_hearing": "Melbourne Morgue"
+      }
+    },
+    {
+      "record_title": "1924/668 John Buist Walker: Inquest",
+      "date": "8 Jul 1924",
+      "format": "Physical",
+      "public_access": "Open",
+      "digital_copy": true,
+      "metadata": {
+        "given_name": "John Buist",
+        "family_name": "Walker",
+        "cause_of_death": "Injuries received by being knocked down by a motor bus",
+        "location_of_hearing": "Melbourne Morgue"
+      }
+    },
+    {
+      "record_title": "1951/134 Violet Joy Polley: Inquest",
+      "date": "18 Jan 1951",
+      "format": "Physical",
+      "public_access": "Open",
+      "digital_copy": false,
+      "metadata": {
+        "given_name": "Violet Joy",
+        "family_name": "Polley",
+        "cause_of_death": "Pedestrian fatality",
+        "location_of_hearing": "Geelong"
+      }
+    },
+    {
+      "record_title": "1982/132 Glenn Andrew Johnston: Inquest",
+      "date": "15 Jan 1982",
+      "format": "Physical",
+      "public_access": "Open",
+      "digital_copy": false,
+      "metadata": {
+        "given_name": "Glenn Andrew",
+        "family_name": "Johnston",
+        "cause_of_death": "Pedestrian fatality",
+        "location_of_hearing": "Melbourne"
+      }
+    },
+    {
+      "record_title": "1964/1146 Joseph Woods: Inquest",
+      "date": "16 Jul 1964",
+      "format": "Physical",
+      "public_access": "Open",
+      "digital_copy": false,
+      "metadata": {
+        "given_name": "Joseph",
+        "family_name": "Woods",
+        "cause_of_death": "Senility and myocardial failure",
+        "location_of_hearing": "Kew"
+      }
+    }
+  ],
+  "target_comparison": {
+    "download_0134952103": "Matches the displayed 1924/248 George Morris row; it is not a Storey/Story or Newhaven item.",
+    "download_5134981457": "Matches the displayed 1924/668 John Buist Walker row; it is not a Storey/Story or Newhaven item.",
+    "storey_story_row_displayed": false,
+    "newhaven_row_displayed": false,
+    "1975_row_displayed": false,
+    "reported_identifier_71_component_displayed": false,
+    "stable_item_pid_or_permalink_supplied": false
+  },
+  "conclusion": "The supplied page provides partial catalogue evidence for grouping 827A and conclusively explains the two recent PDFs. It does not identify a Storey/Story item, resolve the reported VPRS 24/71/827A notation, or establish a PID, custody, inquest number or finding.",
+  "disposition": "PARTIAL_GROUPING_METADATA_TARGET_ITEM_UNRESOLVED",
+  "site_separation_preserved": true
+}

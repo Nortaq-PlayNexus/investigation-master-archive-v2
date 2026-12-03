@@ -1,0 +1,186 @@
+{
+  "assertions": {
+    "all_expected_classifications_match": true,
+    "all_pass": true,
+    "institutional_positive_control_gap_remains_explicit": true,
+    "live_database_unchanged": true,
+    "no_rejected_control_fetched": true,
+    "zero_document_fetches": true
+  },
+  "candidate_document_fetch_performed": false,
+  "classification_counts": {
+    "DIRECTLY_RELEVANT": 2,
+    "INVESTIGATIVE_LEAD": 2,
+    "IRRELEVANT": 2,
+    "UNRESOLVED_RELEVANCE": 2
+  },
+  "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+  "control_count": 8,
+  "controls": [
+    {
+      "accepted": true,
+      "anchors": [
+        "Anne Hamilton-Byrne",
+        "Great White Brotherhood",
+        "Hamilton-Byrne",
+        "LSD/historical-scientific",
+        "The Family"
+      ],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-POS-001",
+      "control_kind": "independently_examined_target_positive",
+      "document_like": true,
+      "documentary_connection": false,
+      "download_started": false,
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "expected_match": true,
+      "observed_gate": "DIRECTLY_RELEVANT",
+      "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+      "score": 94.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": true,
+      "anchors": [
+        "Anne Hamilton-Byrne",
+        "Hamilton-Byrne"
+      ],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-POS-002",
+      "control_kind": "independently_examined_legal_positive",
+      "document_like": false,
+      "documentary_connection": true,
+      "download_started": false,
+      "expected_gate": "DIRECTLY_RELEVANT",
+      "expected_match": true,
+      "observed_gate": "DIRECTLY_RELEVANT",
+      "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+      "score": 94.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": true,
+      "anchors": [
+        "Newhaven",
+        "St Paul's / Phillip Island",
+        "VPRS18069"
+      ],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-POS-003",
+      "control_kind": "synthetic_gate_path_institution_pair",
+      "document_like": true,
+      "documentary_connection": true,
+      "download_started": false,
+      "expected_gate": "INVESTIGATIVE_LEAD",
+      "expected_match": true,
+      "observed_gate": "INVESTIGATIVE_LEAD",
+      "reason": "The candidate combines an established institution/property with a documentary connection.",
+      "score": 70.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": true,
+      "anchors": [
+        "LSD/historical-scientific",
+        "Newhaven"
+      ],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-POS-004",
+      "control_kind": "metadata_only_lsd_institution_lead",
+      "document_like": false,
+      "documentary_connection": true,
+      "download_started": false,
+      "expected_gate": "INVESTIGATIVE_LEAD",
+      "expected_match": true,
+      "observed_gate": "INVESTIGATIVE_LEAD",
+      "reason": "The candidate combines an established institution/property with a documentary connection.",
+      "score": 70.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": false,
+      "anchors": [],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-NEG-001",
+      "control_kind": "independent_generic_name_collision",
+      "document_like": false,
+      "documentary_connection": true,
+      "download_started": false,
+      "expected_gate": "IRRELEVANT",
+      "expected_match": true,
+      "observed_gate": "IRRELEVANT",
+      "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+      "score": 0.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": false,
+      "anchors": [],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-NEG-002",
+      "control_kind": "independent_generic_institution",
+      "document_like": true,
+      "documentary_connection": true,
+      "download_started": false,
+      "expected_gate": "IRRELEVANT",
+      "expected_match": true,
+      "observed_gate": "IRRELEVANT",
+      "reason": "The candidate has no established Family-network entity, trusted documentary identifier, or documentary connection in its visible evidence.",
+      "score": 0.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": false,
+      "anchors": [
+        "CTJH.0001.001.0295_2",
+        "CTJH.0001.001.0295_2.pdf"
+      ],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-NEG-003",
+      "control_kind": "independent_scope_boundary",
+      "document_like": true,
+      "documentary_connection": false,
+      "download_started": false,
+      "expected_gate": "UNRESOLVED_RELEVANCE",
+      "expected_match": true,
+      "observed_gate": "UNRESOLVED_RELEVANCE",
+      "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+      "score": 24.0,
+      "trusted_domain": true
+    },
+    {
+      "accepted": false,
+      "anchors": [
+        "Newhaven"
+      ],
+      "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+      "control_id": "P2-NEG-004",
+      "control_kind": "ambiguous_newhaven_boundary",
+      "document_like": true,
+      "documentary_connection": true,
+      "download_started": false,
+      "expected_gate": "UNRESOLVED_RELEVANCE",
+      "expected_match": true,
+      "observed_gate": "UNRESOLVED_RELEVANCE",
+      "reason": "A possible Family-network anchor appears in the title/snippet/domain, but the candidate lacks sufficient documentary connection for download.",
+      "score": 24.0,
+      "trusted_domain": true
+    }
+  ],
+  "generated_at": "2026-12-02T12:00:00Z",
+  "independent_institutional_positive_controls": 0,
+  "independent_target_positive_controls": 2,
+  "interpretation": "Validation pass is limited to the mocked classifier path; it does not cure the independent institutional-positive-control gap.",
+  "live_database_modified": false,
+  "live_queue_modified": false,
+  "live_worker_touched": false,
+  "mismatches": [],
+  "mocked_network_only": true,
+  "negative_control_count": 4,
+  "positive_control_count": 4,
+  "raw_document_fetch_api_invocations": 0,
+  "real_http_calls": false,
+  "rejected_or_ambiguous_fetches": [],
+  "schema": "govdoc.case35.phase2.mocked_v7_validation",
+  "schema_version": 1
+}

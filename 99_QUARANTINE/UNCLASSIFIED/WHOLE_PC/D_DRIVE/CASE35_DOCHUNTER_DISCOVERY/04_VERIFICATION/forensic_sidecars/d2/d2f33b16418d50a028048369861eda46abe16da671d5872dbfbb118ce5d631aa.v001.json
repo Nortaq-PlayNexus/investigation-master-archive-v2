@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143789.470549,
+  "sha256": "d2f33b16418d50a028048369861eda46abe16da671d5872dbfbb118ce5d631aa",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0037.0005.0055.pdf",
+    "name": "COM.0037.0005.0055.pdf",
+    "size": 28833,
+    "mtime": 1795421593.5293171,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0037.0005.0055.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0037.0005.0055.pdf",
+      "retrieved_at": "2026-12-01T16:49:49Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0037.0005.0055.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0037.0005.0055"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 28833,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120731115340+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Mon Jul 30 16:48:21 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 843,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 584.0,
+            "top": 826.0,
+            "width": 584.0,
+            "height": 826.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "572fe5dd4476ee47ffb9bdf94d4c9f74e2a8deaa6235aadd9cf935eec1728272",
+    "text_chars": 843,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d2\\d2f33b16418d50a028048369861eda46abe16da671d5872dbfbb118ce5d631aa.v001.txt",
+    "text": "St. MARTINOF TOURS\nparish of macleod.\nReverend Des Gannon\nVilla La Salle\n:S2 Bauer Street\nSOUTHPORTOLD4215\n5th December, 1993\nDear Des,\n`x;e1,\n____----------\nYouwereour Parish Priest for about thirteenyears.Inthattimeyou fully devoted yourself toour parish, but atacost_The calls we madeupon you, and you made upon yourselfin unfail-ingavailability,have sapped your health totheextentthatearly retirement wasnecessary.\n+Theparishioners have donated theenclosed monies as a tokenoftheirappreciation.We did want to give themoney to youatafunctionwherewe could personally show ourappreciation;butthis, it seems, has not beenpassible.\nWe will always rememberyou in our prayers.\nYours in Christ,\nQ 1\\\nPatrick Woodlock\nPresident\nParish Pastoral Council.\n5 Silk Street, Rosanna3084Tel. 457 4275Fax, 457 6381\nE0'd=GI Goi:PrnP=-7:TRM\nCOM.0037.0005.0055",
+    "text_excerpt": "St. MARTINOF TOURS\nparish of macleod.\nReverend Des Gannon\nVilla La Salle\n:S2 Bauer Street\nSOUTHPORTOLD4215\n5th December, 1993\nDear Des,\n`x;e1,\n____----------\nYouwereour Parish Priest for about thirteenyears.Inthattimeyou fully devoted yourself toour parish, but atacost_The calls we madeupon you, and you made upon yourselfin unfail-ingavailability,have sapped your health totheextentthatearly retirement wasnecessary.\n+Theparishioners have donated theenclosed monies as a tokenoftheirappreciation.We did want to give themoney to youatafunctionwherewe could personally show ourappreciation;butthis, it seems, has not beenpassible.\nWe will always rememberyou in our prayers.\nYours in Christ,\nQ 1\\\nPatrick Woodlock\nPresident\nParish Pastoral Council.\n5 Silk Street, Rosanna3084Tel. 457 4275Fax, 457 6381\nE0'd=GI Goi:PrnP=-7:TRM\nCOM.0037.0005.0055"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0037.0005.0055"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "St. MARTINOF TOURS parish of macleod"
+    ]
+  },
+  "analysis_fingerprint": "759a6ddff1c17fe01cf28f96b2aba0a3b30c9c103c231eb182bc6bc318c19a06",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d2\\d2f33b16418d50a028048369861eda46abe16da671d5872dbfbb118ce5d631aa.v001.json"
+}

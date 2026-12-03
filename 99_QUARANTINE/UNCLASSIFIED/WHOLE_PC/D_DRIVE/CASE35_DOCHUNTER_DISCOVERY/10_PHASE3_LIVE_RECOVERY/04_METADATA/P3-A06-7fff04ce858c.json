@@ -1,0 +1,35 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A06-7fff04ce858c",
+  "action_id": "P3-A06",
+  "identifier": "NLA 205707183",
+  "title": "The Age 2 April 1954 — Newhaven Private Hospital, Normandy Road, Kew",
+  "repository": "National Library of Australia / Trove",
+  "originating_url": "https://nla.gov.au/nla.news-article205707183",
+  "final_url": "https://trove.nla.gov.au/newspaper/article/205707183",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "response_bytes": 78053,
+  "response_sha256": "d09df5d2b8e6169e30ef1ee713dd64aacebfd2292117f00b9dc30fed0b34178e",
+  "source_kind": "phase2_exact_source",
+  "parent_candidate_id": "",
+  "accessed_at": "2026-12-02T12:37:52+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 58.0,
+    "reason": "The candidate is a documentary attachment/proceeding lead with an entity or structured identifier.",
+    "anchors": [
+      "Newhaven"
+    ],
+    "hosts": [
+      "nla.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "The Age 2 April 1954 — Newhaven Private Hospital, Normandy Road, Kew Contemporary newspaper article page identified in the Phase 2 Newhaven source register. National Library of Australia / Trove National Library of Australia / Trove https://nla.gov.au/nla.news-article205707183 https://nla.gov.au/nla.news-article205707183 html 1954-04-02"
+  }
+}

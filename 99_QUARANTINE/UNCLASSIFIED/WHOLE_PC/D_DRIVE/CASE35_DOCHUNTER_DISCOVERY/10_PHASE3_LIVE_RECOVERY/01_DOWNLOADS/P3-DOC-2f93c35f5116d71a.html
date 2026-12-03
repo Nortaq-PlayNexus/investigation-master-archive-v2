@@ -1,0 +1,696 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="GOOGLEBOT" content="NOARCHIVE">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VR | Judgment</title>
+    <script src="/assets/bower_components/webcomponentsjs/webcomponents2.js"></script>
+    <script data-cfasync="false" nonce="36755f0b-a85a-4887-989e-98253d8cadd3">try{(function(w,d){!function(mT,mU,mV,mW){if(mT.zaraz)console.error("zaraz is loaded twice");else{mT[mV]=mT[mV]||{};mT[mV].executed=[];mT.zaraz={deferred:[],listeners:[]};mT.zaraz._v="20";mT.zaraz._n="36755f0b-a85a-4887-989e-98253d8cadd3";mT.zaraz.q=[];mT.zaraz._f=function(mX){return async function(){var mY=Array.prototype.slice.call(arguments);mT.zaraz.q.push({m:mX,a:mY})}};for(const mZ of["track","set","debug"])mT.zaraz[mZ]=mT.zaraz._f(mZ);mT.zaraz.init=()=>{var m$=mU.getElementsByTagName(mW)[0],na=mU.createElement(mW),nb=mU.getElementsByTagName("title")[0];nb&&(mT[mV].t=mU.getElementsByTagName("title")[0].text);mT[mV].x=Math.random();mT[mV].w=mT.screen.width;mT[mV].h=mT.screen.height;mT[mV].j=mT.innerHeight;mT[mV].e=mT.innerWidth;mT[mV].l=mT.location.href;mT[mV].r=mU.referrer;mT[mV].k=mT.screen.colorDepth;mT[mV].n=mU.characterSet;mT[mV].o=(new Date).getTimezoneOffset();if(mT.dataLayer)for(const nc of Object.entries(Object.entries(dataLayer).reduce((nd,ne)=>({...nd[1],...ne[1]}),{})))zaraz.set(nc[0],nc[1],{scope:"page"});mT[mV].q=[];for(;mT.zaraz.q.length;){const nf=mT.zaraz.q.shift();mT[mV].q.push(nf)}na.defer=!0;for(const ng of[localStorage,sessionStorage])Object.keys(ng||{}).filter(ni=>ni.startsWith("_zaraz_")).forEach(nh=>{try{mT[mV]["z_"+nh.slice(7)]=JSON.parse(ng.getItem(nh))}catch{mT[mV]["z_"+nh.slice(7)]=ng.getItem(nh)}});na.referrerPolicy="origin";na.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(mT[mV])));m$.parentNode.insertBefore(na,m$)};["complete","interactive"].includes(mU.readyState)?zaraz.init():mT.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async oW=>new Promise(oX=>{if(oW){oW.e&&oW.e.forEach(oY=>{try{const oZ=d.querySelector("script[nonce]"),o$=oZ?.nonce||oZ?.getAttribute("nonce"),pa=d.createElement("script");o$&&(pa.nonce=o$);pa.innerHTML=oY;pa.onload=()=>{d.head.removeChild(pa)};d.head.appendChild(pa)}catch(pb){console.error(`Error executing script: ${oY}\n`,pb)}});Promise.allSettled((oW.f||[]).map(pc=>fetch(pc[0],pc[1])))}oX()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+<body style="display:none"><div hidden="" by-vulcanize="">
+<meta charset="utf-8">
+<script>
+    var hr = window.location.href;
+    /*
+        var link = document.createElement("div");
+      //  link.innerHTML = '<link rel="stylesheet" type="text/css" href="https://cloud.typography.com/714898/7949552/css/fonts.css" />';
+        //woff supported by all (ie9+) target browsers - _NO_IDEA why typography gives 50 alternatives, but I can guess
+        link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/typography/447873/123C49DFE561DB8D7.css" />';
+        link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/google-fonts/robotos.css" />';
+        document.head.appendChild(link.children[0]);
+        //link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/cached-fonts.css" />';
+    //workaround for vulcanised components being ready before common-async
+    */
+    //need to add as code rather than declaratively for safaraiiii....
+    var link = document.createElement("div");
+    link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/typography/447873/123C49DFE561DB8D7.css" />';
+    document.head.appendChild(link.children[0]);
+    link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/google-fonts/robotos.css" />';
+    document.head.appendChild(link.children[0]);
+    var postReadyResolver = {
+        stored : [],
+        storeObject : function(obj) {
+            postReadyResolver.stored.push(obj);
+        },
+        replay : function() {
+            postReadyResolver.stored.forEach(function(o) {
+                Polymer(o);
+            });
+        }
+    };
+    window.Polymer = postReadyResolver.storeObject;
+    window.addEventListener("WebComponentsReady", function() {
+        postReadyResolver.replay();
+    });
+</script>
+<link rel="import" href="/assets/html/common-async.html">
+
+<dom-module id="article-styles" assetpath="../../../../../../../../assets/elements/article/"> <template>
+<style>
+
+#reportContainer td {
+	vertical-align: top;
+	font-size: 90%
+}
+
+#reportContainer a {
+	font-weight: normal;
+	color: var(--lwb-blue);
+}
+
+#reportContainer td:nth-child(3) {
+	display: none;
+}
+
+#reportContainer td:nth-child(2) {
+	white-space: nowrap;
+}
+
+#reportContainer .current-case {
+	cursor: pointer;
+	color: var(--lwb-blue);
+}
+hr {
+	border: none;
+	border-top: 1px solid #ddd;
+	margin: 2.5% 0;
+}
+
+#contentMessage{
+	padding:1em;
+	color: var(--lwb-strong-blue);
+	font-weight:bold;
+	font-size:1em;
+	display:none;
+}
+
+#cases-cited-table tr > td:nth-child(2) {
+	text-align: right;
+}
+
+#legislation-cited-table tr > td:nth-child(2) {
+	text-align: right;
+}
+</style>
+</template></dom-module><dom-module id="catchwords-list" assetpath="../../../../../../../../assets/elements/">
+  <template>
+    <style>
+      :host {
+        display: block;
+      }
+    </style>
+
+    <div id="container"></div>
+  </template>
+
+  <script>
+    Polymer({
+      is: 'catchwords-list',
+
+      properties: {
+        list: {
+          type: String,
+          observer: '_listChanged'
+        },
+        dashType: Number
+      },
+
+      _listChanged: function () {
+         if (this.list == null || this.list == "") {
+            return;
+         }
+            
+      	var dashes = [
+            45, // dash
+            150, // MS en-dash
+            151, // MS em-dash
+            8211, // en-dash
+            8212 // em-dash
+      	];
+         
+         var rawGroups = this.list.split(/[\r\n]{2,}/);
+         var groups = '';
+         
+         for (var i = 0; i < rawGroups.length; ++i) {
+            var group = rawGroups[i];
+            
+            var j = 0;
+            while (dashes.indexOf(group.charCodeAt(j)) == -1
+                  && j < group.length) {
+              ++j;
+            }
+            
+            var heading = group.substr(0, j).trim();
+            var body = group.substr(j + 1).trim();
+            
+            var dashRex = ' [';
+            for (var j = 0; j < dashes.length; ++j) {
+               dashRex += String.fromCharCode(dashes[j]);
+            }
+            dashRex += '] ';
+            body = body.replace(
+               new RegExp(dashRex, 'g'),
+               ' ' + String.fromCharCode(8212) + ' '
+            );
+            
+            var highlightWord = null;
+            var urlParts = window.location.pathname.split(/\/catchwords?\//);
+            if (urlParts.length > 1) {
+               highlightWord = decodeURIComponent(urlParts[urlParts.length - 1]);
+               body = body.replace(
+                  new RegExp(highlightWord, 'gi'),
+                  '<span style="background-color: lightyellow;">' + 
+                  	highlightWord + '</span>'
+               );
+            }
+            
+
+            var html = '<p><a href="/catchwords/';            
+            html += encodeURIComponent(heading);
+            html += '"';
+            if (highlightWord && heading.toLowerCase() === highlightWord.toLowerCase()) {
+               html += ' style="background-color: lightyellow;"';
+            }
+            html += '>';
+            html += heading;
+            html += '</a> — ';           
+            html += body;
+            html += '</p>';
+            
+            groups += html;
+         }
+        
+		this.$.container.innerHTML = groups;
+      }
+    });
+  </script>
+</dom-module>
+<dom-module id="delta-bookshelf" assetpath="../../../../../../../../assets/elements/"> <template>
+<style>
+:host {
+	text-align: center;
+	display: inline-block;
+	cursor: pointer;
+	margin-right: 1em;
+	width: 30px;
+	height: 20px;
+}
+
+span {
+	display: inline-block;
+	position: relative;
+	width: 30px;
+	height: 20px;
+}
+
+img {
+	position: absolute;
+	width: 20px;
+	height: 20px;
+	top: 5px;
+}
+
+img:hover {
+	background-color: rgba(0, 0, 0, 0.2);
+}
+</style>
+<span id="container"><img id="star" src="/assets/images/star.png"> <paper-tooltip id="tip">Add to Bookshelf</paper-tooltip> </span> <iron-ajax bubbles="true" id="bookshelfAjax" handle-as="json" debounce-duration="300" method="POST" on-response="handleResponse"> </iron-ajax> </template>
+<script>
+    Polymer({
+        is : 'delta-bookshelf',
+        properties : {
+            inBookshelf : {
+                type : Boolean,
+                value : false,
+                observer : 'inBookshelfChanged'
+            }
+        },
+        listeners : {
+            'container.tap' : 'deltaBookshelf'
+        },
+        inBookshelfChanged : function() {
+            if (this.inBookshelf) {
+                this.$.star.src = "/assets/images/star-full.png";
+                this.$.tip.firstElementChild.innerText = "This case is in your bookshelf (click to remove)";
+            }else{
+                this.$.star.src = "/assets/images/star.png";
+                this.$.tip.firstElementChild.innerText = "Add to Bookshelf";
+            }
+        },
+
+        deltaBookshelf : function() {
+            var url = "/bookshelf/{1}/{0}".format(lwb.lastUrlPart(),this.inBookshelf?"remove":"add");
+            this.$.bookshelfAjax.url = url;
+            this.$.bookshelfAjax.generateRequest();
+        },
+        handleResponse : function() {
+            var response = this.$.bookshelfAjax.lastResponse;
+            if (!response.ok) {
+                lwb.warn(response.message);
+            } else {
+                
+                lwb.info("'{0}' {1} your bookshelf".format(lwb
+                        .citationHandleToText(),this.inBookshelf?"removed from":"added to"));
+                this.inBookshelf = !this.inBookshelf;
+            }
+        }
+    });
+</script> </dom-module>
+<dom-module id="article-detail" assetpath="../../../../../../../../assets/elements/article/"> 
+    <template>
+        <style>
+            :host {
+                background-color: #fff;
+                display: block;
+                padding: 4% 5%;
+                margin-bottom: 2%;
+                box-shadow: 1px 2px 4px #ddd;
+                border-radius: 2px;
+            }
+
+            #first-heading {
+                margin: 0 0 0.5% 0;
+            }
+
+            #second-heading,
+            .additional-heading {
+                margin: 0 0 0.7% 0;
+            }
+
+            .subheading-flex-row {
+                align-items: center;
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            #case-name {
+                font-size: 1.4em;
+            }
+
+            #lrCitation>a {
+                font-weight: normal;
+                margin-left: 8px;
+                font-size: 1.3em;
+            }
+
+            #citations,
+            .citations {
+                font-size: 1.1em;
+                margin: 0 0 0.5e, 0;
+            }
+
+            #judges,
+            #pages,
+            .judges {
+                font-size: 0.9em;
+            }
+
+            #callToAction {
+                margin: 8px 0px 0px auto;
+                font-size: 0.8em;
+            }
+
+            #callToAction a {
+                display: inline-block;
+                vertical-align: middle;
+            }
+
+            #additionalDecisions {
+                display: none;
+                padding-top: 1.0em;
+            }
+
+            #viewButton {
+                background-color: hsl(98, 37%, 51%);
+            }
+
+            #additionalNames {
+                font-size: 26px;
+            }
+
+            /* Litigation History table */
+
+            .litigationHistory table { 
+                width: 100%; 
+                border-collapse: collapse; 
+            }
+            .litigationHistory th { 
+                background: #333; 
+                color: white; 
+                font-weight: bold; 
+            }
+            .litigationHistory td, .litigationHistory th { 
+                padding: 6px; 
+                border: 1px solid #ccc; 
+                text-align: left; 
+            }
+
+            /* Zebra striping */
+            .litigationHistory tr:nth-of-type(odd) { 
+                background: #eee; 
+            }
+            @media screen and (min-width: 1025px) {
+
+                .litigationHistory td:nth-of-type(3) {
+                    padding-left: 6px;
+                    padding-right: 4em;
+                }
+                .litigationHistory td:nth-of-type(4) {
+                    display: table-cell;
+                }
+            }
+            @media screen and (max-width: 1024px) {
+                /* Force table to not be like tables anymore */
+                .litigationHistory table, 
+                .litigationHistory thead, 
+                .litigationHistory tbody, 
+                .litigationHistory th, 
+                .litigationHistory td, 
+                .litigationHistory tr { 
+                    display: block; 
+                }
+               
+                .litigationHistory tr:first-child { display: none; }
+
+                .litigationHistory tr { border: 1px solid #ccc; }
+                
+                .litigationHistory td { 
+                    /* Behave  like a "row" */
+                    border: none;
+                    border-bottom: 1px solid #eee; 
+                    position: relative;
+                    padding-left: 50%; 
+                    min-height: 17px; 
+                }
+
+                .litigationHistory tr:nth-of-type(odd) > td{ 
+                    border-bottom: 1px solid #ccc; 
+                }
+                
+                .litigationHistory td:before { 
+                    /* Now like a table header */
+                    position: absolute;
+                    /* Top/left values mimic padding */
+                    top: 6px;
+                    left: 6px;
+                    width: 45%; 
+                    padding-right: 10px; 
+                    white-space: nowrap;
+                }
+
+                .litigationHistory td:nth-of-type(4) {
+                    display: block;
+                }
+                
+                /*
+                Label the data
+                */
+                .litigationHistory td:nth-of-type(1):before { content: "Case"; font-weight: bold; }
+                .litigationHistory td:nth-of-type(2):before { content: "Collection"; font-weight: bold; }
+                .litigationHistory td:nth-of-type(3):before { content: "Date"; font-weight: bold; }
+                .litigationHistory td:nth-of-type(4):before { content: "Determination"; font-weight: bold; }
+            }
+        </style>
+        <style include="article-styles"></style>
+        <div id="container">
+            <div id="heading">
+                <h3 id="first-heading">
+                    <a id="case-name" href="/judgment/view/[[article.clientHandle]]">[[article.docTitle]]</a> <span id="lrCitation"><a>[[article.citation]]</a></span>
+                </h3>
+                <div id="additionalNames"></div>
+                <div id="contentMessage"></div>
+            </div>
+            <div id="subheading">
+                <div class="subheading-flex-row">
+                    <div>
+                        <div id="second-heading">
+                            <span id="citations">[[article.mediumNeutralCitation]]</span>
+                        </div>
+                        <div id="third-heading">
+                            <span id="judges"></span> <span id="pages"></span>
+                        </div>
+                    </div>
+                    <div id="callToAction">
+                        <delta-bookshelf id="addToBookshelf"></delta-bookshelf>
+                        <a href="/judgment/view/[[article.clientHandle]]">
+                            <paper-button raised="" on-tap="goToJudgment" id="viewButton">View</paper-button>
+                        </a> <a>
+                            <paper-button raised="" id="addToCartButton" on-tap="addToCart">Add To Cart</paper-button>
+                        </a>
+                    </div>
+                </div>
+                <div id="additionalDecisions"></div>
+            </div>
+            <div id="body">
+                <hr>
+                <catchwords-list id="catchwords" list="[[article.catchwords]]"></catchwords-list>
+                <hr>
+            </div>
+            
+            
+            <div id="reportContainer" class="litigationHistory"></div>
+            <iron-ajax bubbles="true" id="ajax" on-response="handleResponse" url="[[baseUrl]]/[[handle]]"></iron-ajax>
+            <iron-ajax bubbles="true" id="addToCart" handle-as="json" debounce-duration="300" method="POST" url="/ecommerce/add" on-response="handleAddToCart" on-error="handleAddToCartError" content-type="application/json"> </iron-ajax>
+            <iron-ajax bubbles="true" id="litigationHistoryAjax" handle-as="json" debounce-duration="300" method="POST">
+            </iron-ajax>
+            <paper-toast text="" id="toast"></paper-toast>
+        </div>
+    </template>
+    <script>
+        Polymer({
+            is : 'article-detail',
+    
+            properties : {
+                article : Object,
+    
+                articleDateFmt : String,
+    
+                baseUrl : {
+                    type : String,
+                    value : '/judgment/get'
+                },
+    
+                handle : {
+                    type : String,
+                    observer : 'callAjax'
+                }
+            },
+            ready : function() {
+                var jString = '/judgment/';
+                if (window.location.pathname.indexOf(jString) == 0
+                        && window.location.pathname.length > jString.length) {
+                    this.handle = window.location.pathname.substr(jString.length);
+                }
+            },
+            handleAddToCartError: function(e) {
+                var message = document.getElementById("contentMessage");
+                message.style.display = 'block';
+                message.style.color = "#5566CC";
+                message.style.textAlign = "center";
+                message.innerHTML = e.detail.request.xhr.response.message
+                e.preventDefault();
+                e.stopPropagation();
+                e.cancelBubble=true;
+            },
+            handleAddToCart	 : function() {
+                this.$.toast.text = "'{0}' added to your shopping cart"
+                        .format(this.article.docTitle);
+                this.$.toast.open();
+                this.$.addToCartButton.enabled = true;
+                this.fire('cart-changed');
+            },
+    
+            callAjax : function() {
+                this.$.ajax.generateRequest();
+                this.loadLitigationHistory();
+            },
+    
+            handleResponse : function() {
+                var response = this.$.ajax.lastResponse;
+                if (response.exception) {
+                    lwb.info(response.exception);
+                    return;
+                }
+                if (response.redirect) {
+                  window.location.href=this.response.redirect;
+                  return;
+              }
+                if(response.canViewFull){
+                 	var redirectTo =  window.location.href.replace("/judgment/","/judgment/view/");
+                 	window.location.href = redirectTo;
+                 	return;
+                }
+                document.body.style.display="block";
+                this.article = response;
+                this.fire('article-retrieved');
+                this.fire('show-article-doi', {
+                    handle : this.article.doi
+                });
+                this.$.addToBookshelf.inBookshelf = this.article.inBookshelf;
+                
+                if (this.article.internal) {
+                    this.$.contentMessage.style.display = 'block';
+                    this.$.contentMessage.innerText = 'Pre-publication - LWB internal use only';
+                }
+                if (this.article.before != null && this.article.before != "") {
+                    var parsedBefore = this.parseBefore(this.article.before);
+                    var formattedDate = this.formatDate(this.article.decisionDate);
+                    var tx = "";
+                    if (parsedBefore != null) {
+                        tx += parsedBefore + ". ";
+                    }
+                    if (formattedDate != null) {
+                        tx += formattedDate + ".";
+                    }
+                    this.$.judges.innerText = tx;
+                }
+    
+                if (this.article.catchwords == null
+                        || this.article.catchwords == "") {
+                    this.$.catchwords.style.display = 'none';
+                }
+    
+                if (this.article.endPage != 0) {
+                    var pageCount = this.article.endPage - this.article.startPage
+                            + 1;
+                    this.$.pages.innerText = pageCount + " pages.";
+                }
+    
+                if (!this.article.hasContent) {
+                    this.$.viewButton.parentElement.removeAttribute('href');
+                    this.$.viewButton.disabled = true;
+                    this.$.addToCartButton.disabled = true;
+                }
+                this.insertSecondaryDecisionHtml();
+            },
+            insertSecondaryDecisionHtml : function() {
+                var poly = this;
+                var articleAdditional = this.article.articleAdditional;
+                if (!articleAdditional) {
+                    return;
+                }
+                articleAdditional.additionalNames.forEach(function(name) {
+                    var nameElt = document.createElement("h4");
+                    nameElt.innerText = name;
+                    Polymer.dom(poly.$.additionalNames).appendChild(nameElt);
+                });
+                articleAdditional.additionalDecisions.forEach(function(decision) {
+                    var mncElt = document.createElement("div");
+                    var citationsElt = document.createElement("div");
+                    citationsElt.innerText = decision.mediumNeutralCitation;
+                    mncElt.appendChild(citationsElt);
+                    Polymer.dom(poly.$.additionalDecisions).appendChild(mncElt);
+                    Polymer.dom(mncElt).classList.add("additional-heading");
+                    Polymer.dom(citationsElt).classList.add("citations");
+                    var subElt = document.createElement("div");
+                    subElt.className = "third-heading";
+                    subElt.innerText = "{0}. {1}.".format(decision.before, poly
+                            .formatDate(decision.decisionDate));
+                    Polymer.dom(subElt).classList.add("judges");
+                    Polymer.dom(poly.$.additionalDecisions).appendChild(subElt);
+                    poly.$.additionalDecisions.style.display = "block";
+                });
+            },
+    
+            loadLitigationHistory : function() {
+                var poly = this;
+                this.$.litigationHistoryAjax.addEventListener('response', function(
+                        e) {
+                    var model = e.currentTarget.lastResponse;
+                    var html = lwb.cleanLitigationHistory(model.content);
+                    Polymer.dom(poly.$.reportContainer).innerHTML = html;
+                });
+                this.$.litigationHistoryAjax.url = window.location.href.split(
+                        "/judgment/").join("/judgment/litigationHistory/");
+                var body = {};
+                this.$.litigationHistoryAjax.generateRequest();
+            },
+    
+            addToCart : function(e) {
+                e.preventDefault();
+                this.$.addToCart.body = {
+                replace: false,
+                items: [{
+                    handle: this.article.clientHandle
+                }]
+                };
+                this.$.addToCart.generateRequest();
+            },
+            goToJudgment : function(e) {
+                var nativeEvent = e.detail.sourceEvent;
+                if (nativeEvent.ctrlKey || nativeEvent.metaKey
+                        || nativeEvent.altKey) {
+                    return;
+                }
+                var link = e.target.parentElement;
+                window.location = link.href;
+            },
+    
+            formatDate : function(dateStr) {
+                if (dateStr == null) {
+                    return;
+                }
+                var monthNames = [ "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul",
+                        "Aug", "Sep", "Oct", "Nov", "Dec" ];
+    
+                var dateParts = dateStr.split('/');
+                if (dateParts.length < 3) {
+                    return null;
+                }
+    
+                var val = dateParts[0][0] == '0' ? dateParts[0][1] : dateParts[0];
+                val += ' ';
+                val += monthNames[dateParts[1] - 1];
+                val += ' ';
+                val += dateParts[2];
+                return val;
+            },
+    
+            parseBefore : function(raw) {
+                var parts = raw.split(')');
+    
+                if (parts.length < 3) {
+                    return raw;
+                }
+    
+                return parts[0].replace('(', '').trim() + ' - ' + parts[2].trim();
+            }
+        });
+    </script> 
+</dom-module></div>
+
+
+    <lwb-header no-crumbs=""></lwb-header>
+    <div class="container page">
+        <div class="spacer"></div>
+        <div class="column">
+            <article-detail id="detail"></article-detail>
+        </div>
+    </div>
+    <lwb-footer></lwb-footer>
+    <script>
+        window.addEventListener('WebComponentsReady', function (e) {
+            var articleElement = document.querySelector('article-detail');
+
+            if (articleElement.article) {
+                updateCrumbs();
+            }
+            articleElement.addEventListener('article-retrieved', updateCrumbs);
+
+            function updateCrumbs() {
+                var volumeUrl = '/browse/volume/' + lwb.urlCitationForm(articleElement.article.volume);
+
+                document.querySelector('lwb-header').breadcrumbs = [
+                    { url: '/', name: 'home' },
+                    { url: volumeUrl, name: articleElement.article.volume },
+                    { name: articleElement.article.citation, isLast: true }
+                ];
+                document.querySelector('lwb-header').titleBreadcrumbsOverride = [
+                    { name: [articleElement.article.citation, articleElement.article.docTitle].join(" | ") }
+                ];
+            }
+        });
+    </script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63a62e79da5392f',t:'MTc5NjIxNTA4Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63a62e79da5392f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9340797276a542ca89f29322ec8946fb","spa":2}' crossorigin="anonymous"></script>
+</body></html>

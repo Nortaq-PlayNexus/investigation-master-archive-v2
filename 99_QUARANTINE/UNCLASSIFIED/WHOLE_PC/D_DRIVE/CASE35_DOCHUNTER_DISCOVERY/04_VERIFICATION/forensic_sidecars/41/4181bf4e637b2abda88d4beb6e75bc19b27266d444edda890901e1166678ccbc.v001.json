@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150461.4225652,
+  "sha256": "4181bf4e637b2abda88d4beb6e75bc19b27266d444edda890901e1166678ccbc",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0066.pdf",
+    "name": "CTJH.221.06050.0066.pdf",
+    "size": 30681,
+    "mtime": 1795423002.2439177,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0066.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0066.pdf",
+      "retrieved_at": "2026-12-01T18:41:01Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0066.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06050.0066",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0066.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0066.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 30681,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "6ceb33979124944f9fce31c81bb1fb97",
+        "truncated": false
+      },
+      {
+        "hex": "0d101c7887e9e84a9247164fb9c8e6fc",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155452+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155452+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:52",
+      "xmp_modify_date": "2015-11-10T04:54:52",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:52",
+      "xmpmm_document_id": "uuid:81127a9b-b0e8-4893-b0d1-f254f74a2a00",
+      "xmpmm_instance_id": "uuid:b32e3f9a-e208-4878-a6c1-e1f8550b89e7",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 489,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 570.24,
+            "top": 714.72,
+            "width": 570.24,
+            "height": 714.72
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 570.24,
+            "top": 714.72,
+            "width": 570.24,
+            "height": 714.72
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4d3f72de38df06ec2124322af4bd330eb4ea4103178365de585bd8581565be4d",
+    "text_chars": 489,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\41\\4181bf4e637b2abda88d4beb6e75bc19b27266d444edda890901e1166678ccbc.v001.txt",
+    "text": "CTJH.221.06050.0066\n• \n• \nRev •. N• Fascia le,, \nCatholic Presbytery,, \nHORTH FITZROY. \nDear Father Fascia.le, \n7th June,, 1960. \nThis is to advise that His Grace the Archbishop bas \ngranted. perm i sa1on for you to accompany your father tc Ita1y \non July 23rd next and the necessary le8.ve of' absence until m1d­\nDeoember tor this purpose. I note the arrangements you h.a.ve \nma.de concerning a supply and ror tb.e celebration of marriage.a. \nYours sincerely• \nL. P. MORAN \nADMINISTRATOR ",
+    "text_excerpt": "CTJH.221.06050.0066\n• \n• \nRev •. N• Fascia le,, \nCatholic Presbytery,, \nHORTH FITZROY. \nDear Father Fascia.le, \n7th June,, 1960. \nThis is to advise that His Grace the Archbishop bas \ngranted. perm i sa1on for you to accompany your father tc Ita1y \non July 23rd next and the necessary le8.ve of' absence until m1d­\nDeoember tor this purpose. I note the arrangements you h.a.ve \nma.de concerning a supply and ror tb.e celebration of marriage.a. \nYours sincerely• \nL. P. MORAN \nADMINISTRATOR "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06050.0066"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06050.0066"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6CEB33979124944F9FCE31C81BB1FB97><0D101C7887E9E84A9247164FB9C8E6FC>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06050.0066 •"
+    ]
+  },
+  "analysis_fingerprint": "52e24913bab029bc0a6ecd832abe9c7d55fd56fbe84d8f4a62df83d260f2d1fd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\41\\4181bf4e637b2abda88d4beb6e75bc19b27266d444edda890901e1166678ccbc.v001.json"
+}

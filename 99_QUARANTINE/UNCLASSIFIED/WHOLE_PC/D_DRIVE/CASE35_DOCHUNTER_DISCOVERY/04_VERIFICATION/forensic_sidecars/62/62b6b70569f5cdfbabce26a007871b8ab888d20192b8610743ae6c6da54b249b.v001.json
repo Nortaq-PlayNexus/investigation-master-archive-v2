@@ -1,0 +1,235 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160860.0991685,
+  "sha256": "62b6b70569f5cdfbabce26a007871b8ab888d20192b8610743ae6c6da54b249b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0759.001.0001.pdf",
+    "name": "STAT.0759.001.0001.pdf",
+    "size": 766978,
+    "mtime": 1795424937.0118089,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0759.001.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0759.001.0001.pdf",
+      "retrieved_at": "2026-12-01T21:34:19Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0759.001.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02002.0051",
+      "STAT.0759.001.0001",
+      "STAT.0759.001.0002",
+      "STAT.0759.001.0003",
+      "STAT.0759.001.0004"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 766978,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0002Ö¯Åı}ôI¥›\u000e{ª}•\t",
+      "K¸Nm¾Ø\u0012I‰«·lAS¿\u0014"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151116141036+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151116141037+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-16T03:10:36",
+      "xmp_modify_date": "2015-11-16T03:10:37",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-16T03:10:37",
+      "xmpmm_document_id": "uuid:7f104738-13d2-41c0-b139-40a97b1c61f8",
+      "xmpmm_instance_id": "uuid:b6695033-b06f-41a6-86cc-eec2ce83bf15",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1496,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 856.0,
+            "width": 641.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 856.0,
+            "width": 641.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1957,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 854.0,
+            "width": 641.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 854.0,
+            "width": 641.0,
+            "height": 867.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1844,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 856.0,
+            "width": 641.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 856.0,
+            "width": 641.0,
+            "height": 869.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 746,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 854.0,
+            "width": 641.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 854.0,
+            "width": 641.0,
+            "height": 867.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8c122aaa5c87ec586f145e2f2e38dfaad83dd8ff43ae78e10539f1414cf1733a",
+    "text_chars": 6046,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\62\\62b6b70569f5cdfbabce26a007871b8ab888d20192b8610743ae6c6da54b249b.v001.txt",
+    "text": "STAT.0759.001.0001\nName \nAddress \nOccupation \nDate \nStatement \nAnthony Aulsebrook \nKnown to the Royal Commission \nFormer principal \n// -if- November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into In stitutional Responses to Child Sexual Abuse. Th e \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is Anthony Joseph Aulsebrook and I was born in 1948. I am 67 years old. \n3. In 1969, I graduated from the Education Department's in-service teacher training. In 1976, \nI completed a Bachelor of Education at the University of La Trobe. In 1982, I graduated \nwith a Diploma of Religious Education and a Diploma of Business and Administration \n(Education Administration). \n4. From 1968 to 1980, I taught at Catholic primary and secondary schools in Victoria. From \n1980 to 1982, I worked for the Catholic Education Office (CEO) in Ballarat. Du ring that \ntime, I met Gerald Ridsda le, but I never heard of any allegations about him in relation to \nchildren until years later, when he was charged and it became public knowledge. While I \nwas in Ballarat, I attended monthly Diocesan Education Board meetings from mid-1980 \nuntil the end of 1982, as a school evaluation consultant for the Catholic Education Office. \nI think I attended around 20-30 meetings. Doctor George Pell, now Cardinal Pell, also \nPRECOSS v3 \nSTAT.0759.001.0002\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Anthony Aulsebrook continued \nPage 2 of 4 \nattended those meetings as Chairman. I did not hear any allegations about any priests \nduring my time in Ballarat or at those meetings. \n5. In November 1982, I applied for the position of principal at St Anne's Primary School, \nSunbury ('St Anne's'). It was my first principal position. \n6. Father Peter Searson ('Fr Searson') was the parish priest. He and a panel of school and \nparish representatives interviewed me for the position, but I can't remember much about \nthe interview. \n7. I started as principal of St Anne's in January 1983. I would see Fr Searson once a week at \nprincipals' meetings. Those meetings were attended by me, Fr Searson and Sister Mary \nGaveghan. Sister M ary Gaveghan was the principal of Our Lady of Mount Carmel, which \nwas the other parish school in Sunbury. \n8. Sister Mary Gaveghan gave me advice about how to manage Fr Searson. She told me that \nhe was a difficult person to work with, that I should not allow him to bully me and t hat I \nshould stand up for what I believed in. \n9. Fr Searson regularly visited St Anne's. Early in 1983, a couple of St Anne's teachers, whose \nnames I cannot recall, asked me to accompany Fr Searson around the school when he \nvisited. The teachers told me that they did not trust him and that they t hought he was a \nbully. The teachers also reported to me that Fr Searson would turn off classroom lights \nand heaters. \n10. Occasionally, I saw Fr Searson in his army uniform. I don't remember how often he wore \nthe army uniform. My recollection is that Fr Phil O'Donnell, who was assistant priest at \nSunbury, told me at the t ime t hat Fr Sea rson had a gun. I never saw t he gun myself . \n. ~~ . Signature: ... ...... .................................... ......... ....... Witness: .. ............................ ........................ . \nSTAT.0759.001.0003\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Anthony Aulsebrook continued \nPage 3 of 4 \n11. In mid-1983, Fr Searson asked me to sign some financial statements for St Anne's for the \n1982-1983 financial year. I refused to sign them as I had not been at the school in 1982. I \ncould see from his facial expression that Fr Searson was not happy that I would not sign \nthe financial statements. I can't remember what he said or what happened. I think I might \nhave eventually signed the statements, but I wrote that I had not been at St Anne's in \n1982. \n12. In late 1983, I received a telephone ca ll from someone from a car dealership. The person \nfrom the car dealership said words to the effect of 'It is time to book the school car in for \na service'. I said 'What school car?' I realized that he was talking about Fr Sea rson's car. I \nwas shocked that Fr Searson had said that it was a school car. My recollection is that I \ntelephoned the CEO regional consultant Vincent Egan and told him about the phone call. \n13. On 17 September 1983, I wrote a letter to Bishop O'Connell. This letter is marked as \nCTJH.222.02002.0051. Bishop O'Connell was close to my wife's brother who also lived in \nSunbury. He had known my wife's family for a long time. I used to see Bishop O'Connell \nregularly at family gatherings and special celebrations. \n14. In October or November 1983, Bi shop O'Connell visited St Anne's, possibly for a \nsacramental program or a bishop's visit. I don't recall exactly when it was or why he was \nthere. He pulled me as id e in the school playground and sa id words to the effect of 'I got \nyour letter. Things are in motion. Keep your powder dry.' \n15. In November 1983, I found out that Fr Searson had been appointed as parish priest of \nDoveton to commence in 1984. \nSTAT.0759.001.0004\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne· \nStatement of Anthony Aulsebrook continued \nPage 4 of 4 \n16. Between 1983 and 1990, I saw Graeme Sleeman at principals' meetings. I remember that \nhe gave me his business card. I think he might have told me that there were complaints \nabout Fr Searson in relation to children and that there were allegations of ch ild sexual \nabuse at Doveton. I don't remember any specific conversations with Graeme or what he \nsaid. \n17. I later read about Fr Searson in the papers. \nSigned: \nDate: I 1j 11 j .;Lo15\" ........................ ··································· ········ \nWitness: \nDate: ...... ........ .l.~ . 1.~.~.t.~Q..1.§ .. ......................... . ",
+    "text_excerpt": "STAT.0759.001.0001\nName \nAddress \nOccupation \nDate \nStatement \nAnthony Aulsebrook \nKnown to the Royal Commission \nFormer principal \n// -if- November 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into In stitutional Responses to Child Sexual Abuse. Th e \nstatement is true and correct to the best of my knowledge and belief. \n2. My full name is Anthony Joseph Aulsebrook and I was born in 1948. I am 67 years old. \n3. In 1969, I graduated from the Education Department's in-service teacher training. In 1976, \nI completed a Bachelor of Education at the University of La Trobe. In 1982, I graduated \nwith a Diploma of Religious Education and a Diploma of Business and Administration \n(Education Administration). \n4. From 1968 to 1980, I taught at Catholic primary and secondary schools in Victoria. From \n1980 to 1982, I worked for the Catholic Education Office (CEO) in Ballarat. Du ring that \ntime, I met Gerald Ridsda le, but I never heard of any allegations about him in relation to \nchildren until years later, when he was charged and it became public knowledge. While I \nwas in Ballarat, I attended monthly Diocesan Education Board meetings from mid-1980 \nuntil the end of 1982, as a school evaluation consultant for the Catholic Education Office. \nI think I attended around 20-30 meetings. Doctor George Pell, now Cardinal Pell, also \nPRECOSS v3 \nSTAT.0759.001.0002\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Anthony Aulsebrook continued \nPage 2 of 4 \nattended those meetings as Chairman. I did not hear any allegations about any priests \nduring my time in Ballarat or at those meetings. \n5. In November 1982, I applied for the position of principal at St Anne's Primary School, \nSunbury ('St Anne's'). It was my first principal position. \n6. Father Peter Searson ('Fr Searson') was the parish priest. He and a panel of school and \nparish representatives interviewed me for the position, but I can't remember much about \nthe interview. \n7. I started as principal of St Anne's in January 1983. I would see Fr Searson once a week at \nprincipals' meetings. Those meetings were attended by me, Fr Searson and Sister Mary \nGaveghan. Sister M ary Gaveghan was the principal of Our Lady of Mount Carmel, which \nwas the other parish school in Sunbury. \n8. Sister Mary Gaveghan gave me advice about how to manage Fr Searson. She told me that \nhe was a difficult person to work with, that I should not allow him to bully me and t hat I \nshould stand up for what I believed in. \n9. Fr Searson regularly visited St Anne's. Early in 1983, a couple of St Anne's teachers, whose \nnames I cannot recall, asked me to accompany Fr Searson around the school when he \nvisited. The teachers told me that they did not trust him and that they t hought he was a \nbully. The teachers also reported to me that Fr Searson would turn off classroom lights \nand heaters. \n10. Occasionally, I saw Fr Searson in his army uniform. I don't remember how often he wore \nthe army uniform. My recollection is that Fr Phil O'Donnell, who was assistant priest at \nSunbury, told me at the t ime t hat Fr Sea rson had a gun. I never saw t he gun myself . \n. ~~ . Signature: ... ...... .................................... ......... ....... Witness: .. ............................ ........................ . \nSTAT.0759.001.0003\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Anthony Aulsebrook continued \nPage 3 of 4 \n11. In mid-1983, Fr Searson asked me to sign some financial statements for St Anne's for the \n1982-1983 financial year. I refused to sign them as I had not been at the school in 1982. I \ncould see from his facial expression that Fr Searson was not happy that I would not sign \nthe financial statements. I can't remember what he said or what happened. I think I might \nhave eventually signed the statements, but I wrote that I had not been at St Anne's in \n1982. \n12. In late 1983, I received a telephone ca ll from someone from a car dealership. The person \nfrom the car dealership said words to the effect of 'It is time to book the school car in for \na service'. I said 'What school car?' I realized that he was talking about Fr Sea rson's car. I \nwas shocked that Fr Searson had said that it was a school car. My recollection is that I \ntelephoned the CEO regional consultant Vincent Egan and told him about the phone call. \n13. On 17 September 1983, I wrote a letter to Bishop O'Connell. This letter is marked as \nCTJH.222.02002.0051. Bishop O'Connell was close to my wife's brother who also lived in \nSunbury. He had known my wife's family for a long time. I used to see Bishop O'Connell \nregularly at family gatherings and special celebrations. \n14. In October or November 1983, Bi shop O'Connell visited St Anne's, possibly for a \nsacramental program or a bishop's visit. I don't recall exactly when it was or why he was \nthere. He pulled me as id e in the school playground and sa id words to the effect of 'I got \nyour letter. Things are in motion. Keep your powder dry.' \n15. In November 1983, I found out that Fr Searson had been appointed as parish priest of \nDoveton to commence in 1984. \nSTAT.0759.001.0004\nStatement in the matter of CS35: Catholic Archdiocese of Melbourne· \nStatement of Anthony Aulsebrook continued \nPage 4 of 4 \n16. Between 1983 and 1990, I saw Graeme Sleeman at principals' meetings. I remember that \nhe gave me his business card. I think he might have told me that there were complaints \nabout Fr Searson in relation to children and that there were allegations of ch ild sexual \nabuse at Doveton. I don't remember any specific conversations with Graeme or what he \nsaid. \n17. I later read about Fr Searson in the papers. \nSigned: \nDate: I 1j 11 j .;Lo15\" ........................ ··································· ········ \nWitness: \nDate: ...... ........ .l.~ . 1.~.~.t.~Q..1.§ .. ......................... . "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02002.0051"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02002.0051",
+        "STAT.0759.001.0001",
+        "STAT.0759.001.0002",
+        "STAT.0759.001.0003",
+        "STAT.0759.001.0004"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "17 September 1983"
+      ],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Statement of Anthony Aulsebrook continued",
+        "Statement in the matter of CS35: Catholic Archdiocese of Melbourne"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<02D6AFC59A7DF449A5890E7BAA7D8009><4BB84E6DBED812498BABB76C4153BF14>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "STAT.0759.001.0001 Name"
+    ]
+  },
+  "analysis_fingerprint": "771ae6e28f12a51c31468422b04beca9e5ebc04ecd0f61f4eea8c743b9fd57c9",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\62\\62b6b70569f5cdfbabce26a007871b8ab888d20192b8610743ae6c6da54b249b.v001.json"
+}

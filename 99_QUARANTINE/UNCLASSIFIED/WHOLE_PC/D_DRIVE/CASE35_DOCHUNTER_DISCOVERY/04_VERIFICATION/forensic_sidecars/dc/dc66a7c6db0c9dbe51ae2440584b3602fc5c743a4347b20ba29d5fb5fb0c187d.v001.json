@@ -1,0 +1,169 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796172865.2920618,
+  "sha256": "dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d__Bishop-Middleham-Parish-Council-Completion-Letter-ID-2358181-COMPLETED.pdf",
+    "name": "dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d__Bishop-Middleham-Parish-Council-Completion-Letter-ID-2358181-COMPLETED.pdf",
+    "size": 109204,
+    "mtime": 1796172864.8387089,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25d0d5d1990a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://bishopmiddleham-pc.gov.uk/wp-content/uploads/2025/09/Bishop-Middleham-Parish-Council-Completion-Letter-ID-2358181-COMPLETED.pdf",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d__Bishop-Middleham-Parish-Council-Completion-Letter-ID-2358181-COMPLETED.pdf",
+      "retrieved_at": "2026-12-02T00:54:25Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "https://bishopmiddleham-pc.gov.uk/wp-content/uploads/2025/09/Bishop-Middleham-Parish-Council-Completion-Letter-ID-2358181-COMPLETED.pdf"
+    ],
+    "archival_identifiers": [
+      "dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d__Bishop-Middleham-Parish-Council-Completion-Letter-ID-2358181-COMPLETED"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 109204,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0006ý)JŸ\u0002,¡òóÅIUÁc’",
+      "\u0006ý)JŸ\u0002,¡òóÅIUÁc’"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20250916155651+01'00'",
+      "/CreatorTool": "PDF-XChange Standard (10.4.4 build 392) [GDI] [Windows 11 Enterprise x64 (Build 26100)]",
+      "/ModDate": "D:20250916155651+01'00'",
+      "/Producer": "PDF-XChange Standard (10.4.4 build 392) [GDI] [Windows 11 Enterprise x64 (Build 26100)]"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "PDF-XChange Standard (10.4.4 build 392) [GDI] [Windows 11 Enterprise x64 (Build 26100)]",
+      "xmp_create_date": "2025-09-16T14:56:51",
+      "xmp_modify_date": "2025-09-16T14:56:51",
+      "xmpmm_document_id": "uuid:5e2d400c-43d2-406e-afd6-b829e57fbff3",
+      "xmpmm_instance_id": "uuid:fa5341e1-d103-4927-86fe-6aa3d132f8f4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2780,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1102,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.92,
+            "width": 595.2,
+            "height": 841.92
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "896b82c185dc5aaac6e1f6e5eaa8975fb4bd6f7342ea5915cdc3480fab9aea6b",
+    "text_chars": 3883,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\dc\\dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d.v001.txt",
+    "text": "Newcastle office\nSustainably routed via:\n30 Old Bailey\nLondon\nEC4M 7AU\nTel: +44 (0)191 383 6300\nforvismazars.com/uk\nForvis Mazars LLP\nForvis Mazars LLP is the UK firm of Forvis Mazars Global, a leading global professional services network. Forvis Mazars LLP is a limited liability partnership registered in\nEngland and Wales with registered number OC308299 and with its registered office at 30 Old Bailey, London, EC4M 7AU. Registered to carry on audit work in the UK by\nthe Institute of Chartered Accountants in England and Wales. Details about our audit registration can be viewed at www.auditregister.org.uk under reference number\nC001139861. VAT number: GB 839 8356 73\nDear Ms Hall\nCompletion of the limited assurance review for the year ended 31 March 2025\nWe have completed our review for the year ended 31 March 2025 and I have pleasure in enclosing\nthe certified Annual Governance and Accountability Return. The External Auditor’s Certificate and\nReport is given in Section 3.\nIf there are any significant matters arising from the review, they are summarised in the External\nAuditor’s certificate in Section 3. If we have identified minor scope for improvement we have recorded\nthis on page 2 of this letter. The Council must consider these matters and decide what action is\nrequired. In most cases this will be self-evident. In some instances we have referred to further\nguidance available, in particular, in the publication “Governance and Accountability for Local Councils\n– A Practitioners’ Guide (England) 2024. This can be obtained via your NALC or SLCC branch, or\ndownloaded free of charge.\nAction you are required to take:\nThe Accounts and Audit (England) Regulations 2015 set out what you must do at the conclusion of\nthe review. In summary, you are required to:\nPublish (which must include publication on the authority’s website) a statement on or before 30\nSeptember to confirm:\n that the review has been concluded and that the statement of accounts has been published;\n of the rights of inspection conferred on local government electors by section 25 of the Local\nAudit and Accountability Act 2014; and\n the address at which, and the hours during which, those rights may be exercised.\n Keep copies of the Annual Governance and Accountability Return for purchase by any person on\npayment of a reasonable sum.\n Ensure that the Annual Governance and Accountability Return remains available for public access\nfor a period of not less than five years beginning with the date on which the Annual Governance\nand Accountability Return was first published.\nMs A Hall\nBishop Middleham Parish Council\nc/o The Village Hall\nFront Street\nBishop Middleham\nCounty Durham\nDL17 9AJ\nDirect line: +44 (0)191 383 6348\nEmail: local.councils@mazars.co.uk\nDate: 16 September 2025\n2\nThe Accounts and Audit (England) Regulations 2015 do not specify the period the Completion Notice\nneeds to be on the council’s website, but this period must be reasonable.\nMinor scope for improvement in 2025/2026\nNo minor issues identified.\nAccessibility Regulations\nWe are aware that the Accounts and Audit Regulations requirement for a physical ‘wet ink’ signature\non the original AGAR, does not allow parish council’s to fully comply with the Accessibility\nRegulations. The National Audit Office are aware that the two pieces of legislation are not compatible,\ntherefore smaller authorities are advised to make it clear on their website that the document is a scan\nand will not be fully compliant with the Accessibility Regulations.\nAudit fee\nOur fee note for the audit, which is in accordance with the audit fee scales set by SAAA, and available\nat Audit Fees | Smaller Authorities' Audit Appointments (saaa.co.uk) will follow.\nWe would be grateful if you could arrange for this to be paid at the earliest opportunity.\nYours sincerely\nJames Collins\nDirector\nFor and on behalf of Forvis Mazars LLP",
+    "text_excerpt": "Newcastle office\nSustainably routed via:\n30 Old Bailey\nLondon\nEC4M 7AU\nTel: +44 (0)191 383 6300\nforvismazars.com/uk\nForvis Mazars LLP\nForvis Mazars LLP is the UK firm of Forvis Mazars Global, a leading global professional services network. Forvis Mazars LLP is a limited liability partnership registered in\nEngland and Wales with registered number OC308299 and with its registered office at 30 Old Bailey, London, EC4M 7AU. Registered to carry on audit work in the UK by\nthe Institute of Chartered Accountants in England and Wales. Details about our audit registration can be viewed at www.auditregister.org.uk under reference number\nC001139861. VAT number: GB 839 8356 73\nDear Ms Hall\nCompletion of the limited assurance review for the year ended 31 March 2025\nWe have completed our review for the year ended 31 March 2025 and I have pleasure in enclosing\nthe certified Annual Governance and Accountability Return. The External Auditor’s Certificate and\nReport is given in Section 3.\nIf there are any significant matters arising from the review, they are summarised in the External\nAuditor’s certificate in Section 3. If we have identified minor scope for improvement we have recorded\nthis on page 2 of this letter. The Council must consider these matters and decide what action is\nrequired. In most cases this will be self-evident. In some instances we have referred to further\nguidance available, in particular, in the publication “Governance and Accountability for Local Councils\n– A Practitioners’ Guide (England) 2024. This can be obtained via your NALC or SLCC branch, or\ndownloaded free of charge.\nAction you are required to take:\nThe Accounts and Audit (England) Regulations 2015 set out what you must do at the conclusion of\nthe review. In summary, you are required to:\nPublish (which must include publication on the authority’s website) a statement on or before 30\nSeptember to confirm:\n that the review has been concluded and that the statement of accounts has been published;\n of the rights of inspection conferred on local government electors by section 25 of the Local\nAudit and Accountability Act 2014; and\n the address at which, and the hours during which, those rights may be exercised.\n Keep copies of the Annual Governance and Accountability Return for purchase by any person on\npayment of a reasonable sum.\n Ensure that the Annual Governance and Accountability Return remains available for public access\nfor a period of not less than five years beginning with the date on which the Annual Governance\nand Accountability Return was first published.\nMs A Hall\nBishop Middleham Parish Council\nc/o The Village Hall\nFront Street\nBishop Middleham\nCounty Durham\nDL17 9AJ\nDirect line: +44 (0)191 383 6348\nEmail: local.councils@mazars.co.uk\nDate: 16 September 2025\n2\nThe Accounts and Audit (England) Regulations 2015 do not specify the period the Completion Notice\nneeds to be on the council’s website, but this period must be reasonable.\nMinor scope for improvement in 2025/2026\nNo minor issues identified.\nAccessibility Regulations\nWe are aware that the Accounts and Audit Regulations requirement for a physical ‘wet ink’ signature\non the original AGAR, does not allow parish council’s to fully comply with the Accessibility\nRegulations. The National Audit Office are aware that the two pieces of legislation are not compatible,\ntherefore smaller authorities are advised to make it clear on their website that the document is a scan\nand will not be fully compliant with the Accessibility Regulations.\nAudit fee\nOur fee note for the audit, which is in accordance with the audit fee scales set by SAAA, and available\nat Audit Fees | Smaller Authorities' Audit Appointments (saaa.co.uk) will follow.\nWe would be grateful if you could arrange for this to be paid at the earliest opportunity.\nYours sincerely\nJames Collins\nDirector\nFor and on behalf of Forvis Mazars LLP"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "31 March 2025",
+        "16 September 2025"
+      ],
+      "bates_or_control": [
+        "reference number",
+        "referred",
+        "document"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID [<06FD294A98022CA1F2F3C54955C16390> <06FD294A98022CA1F2F3C54955C16390>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Newcastle office Sustainably routed via:"
+    ]
+  },
+  "analysis_fingerprint": "c95cf1e0f3422a31e46c51aae6821f9a3ce7ff280734f88358819584941e116e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\dc\\dc66a7c6db0c9dbe51ae2440584b3602fc5c743a4347b20ba29d5fb5fb0c187d.v001.json"
+}

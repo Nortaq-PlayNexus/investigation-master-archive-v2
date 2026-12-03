@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796148061.587845,
+  "sha256": "d70c3bc95a8598930ea114906829d17e00d4a4e1abafa4e5ff3e1d41ab143a00",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0169.pdf",
+    "name": "CTJH.221.06039.0169.pdf",
+    "size": 32667,
+    "mtime": 1795422315.2537942,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0169.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0169.pdf",
+      "retrieved_at": "2026-12-01T18:01:01Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0169.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0169",
+      "CTJH.221.06039.0170",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06039.0169.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06039.0169.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 32667,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0001RÕ(\rçmKƒ[E>à\b7Œ",
+      "„8m\u0006â~7M„W}9ý¸\u0002£"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095714+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721102138+10'00'",
+      "/Producer": "CVISION Technologies",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0169",
+      "/csft_bates_NumEnd": "0170"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "CVISION Technologies",
+      "xmp_create_date": "2012-11-22T22:57:14",
+      "xmp_modify_date": "2015-07-21T00:21:38",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-21T00:21:38",
+      "xmpmm_document_id": "uuid:8049d11a-9215-4a01-9042-4e6ea104b790",
+      "xmpmm_instance_id": "uuid:17009fb8-3541-491c-a42d-e2453c2c6ad2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2332,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 479.04,
+            "width": 592.32,
+            "height": 479.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 479.04,
+            "width": 592.32,
+            "height": 479.04
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 32,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 479.04,
+            "width": 592.32,
+            "height": 479.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.32,
+            "top": 479.04,
+            "width": 592.32,
+            "height": 479.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fd5a820fe4d6e715acf6676eac9791dc60ccf74c683f423d028baafcbe42a62a",
+    "text_chars": 2365,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d7\\d70c3bc95a8598930ea114906829d17e00d4a4e1abafa4e5ff3e1d41ab143a00.v001.txt",
+    "text": "Sunbury Catholic Parish Centre\nSt Michael, BULLAOur Lady of Mt Carmel,SUNBURYSt Anne,WEST SUNBURY\nTELEPHONE:PARISH CENTRE\n744 106051 Macedon Street\nSUNBURY 3429\nPO Box 300\n12/12/1982.\nMost Revd T. F. Little, S.T.D.,\nArchbishop of Melbourne,\nSaint Patrick's Cathedral,\nMELBOURNE.\nYour Grace,\nThe hoped -for miracle has not occurred and the situation\nhere has deteriorated since your coming here for Confirmation.\nPastorally the Parish is polarised, theologically it is confused\nand financially in a downward spiral, as the Church is presented\nas rich - even our recent fund raising campaign was a futile\nexercise in effort and expense. At your request, I can well\nsubstantiate the above, but detailing it here is invidious.\nWe have both genuinely tried under severe pressure,\nbut beyond keeping reasonable peace through non - contact, we agree\non high incompatibility. If you are unable or do not wish to act\non my submission, may I respectfully request a consultationwith\nyou prior to the appointments.\nWith best wishes and kindest regards,\nRespectfully in Christ,\n. e,sx..\"- 4o ++-. i`\nPeter L. Searson.\nPARISHPRIEST.\n, , \nSunbury Catholic Parish Centre \nSf Michael, BULLA Our Lady of Mt Carmel, SUNBURY Sf Anne, WEST SUNBURY \nTELEPHONE: \n744 1060 \nMost Revd T. F. Little, S.T.D., \nArchbishop of Melbourne, \nSaint Patrick's Cathedral, \nMELBOURNE. \nYour Grace, \nPARISH CENTRE \n51 Macedon Street \nSUNBURY 3429 \nPO Box 300 \n12/12/1982. \nThe hoped-for miracle has not occurred and the situation \nhere has deteriorated since your coming here for Confirmation. \nPastorally the Parish is polarised, theologically it is confused \nand financially in a downward spiral, as the Church is presented \nas rich - even our recent fund raising campaign was a futile \nexercise in effort and expense. At your request, I can well \nsubstantiate the above, but detailing it here is invidious. \nWe have both genuinely tried under severe pressure, \nbut beyond keeping reasonable peace through non-contact, we agree \non high incompatibility. If you are unable or do not wish to act \non my submission, may I respectfully request a consultation with \nyou prior to the appointments. \nWith best wishes and kindest regards, \nRespectfully in Christ, \nI~)~. ../' .I ~ Iv. ;IJ{j.~.~ ........................ \nPeter L. Searson. \nPARISH PRIEST. \nCTJH.221.06039.0169\n\n1k DEC\n\" . \nCTJH.221.06039.0170\n",
+    "text_excerpt": "Sunbury Catholic Parish Centre\nSt Michael, BULLAOur Lady of Mt Carmel,SUNBURYSt Anne,WEST SUNBURY\nTELEPHONE:PARISH CENTRE\n744 106051 Macedon Street\nSUNBURY 3429\nPO Box 300\n12/12/1982.\nMost Revd T. F. Little, S.T.D.,\nArchbishop of Melbourne,\nSaint Patrick's Cathedral,\nMELBOURNE.\nYour Grace,\nThe hoped -for miracle has not occurred and the situation\nhere has deteriorated since your coming here for Confirmation.\nPastorally the Parish is polarised, theologically it is confused\nand financially in a downward spiral, as the Church is presented\nas rich - even our recent fund raising campaign was a futile\nexercise in effort and expense. At your request, I can well\nsubstantiate the above, but detailing it here is invidious.\nWe have both genuinely tried under severe pressure,\nbut beyond keeping reasonable peace through non - contact, we agree\non high incompatibility. If you are unable or do not wish to act\non my submission, may I respectfully request a consultationwith\nyou prior to the appointments.\nWith best wishes and kindest regards,\nRespectfully in Christ,\n. e,sx..\"- 4o ++-. i`\nPeter L. Searson.\nPARISHPRIEST.\n, , \nSunbury Catholic Parish Centre \nSf Michael, BULLA Our Lady of Mt Carmel, SUNBURY Sf Anne, WEST SUNBURY \nTELEPHONE: \n744 1060 \nMost Revd T. F. Little, S.T.D., \nArchbishop of Melbourne, \nSaint Patrick's Cathedral, \nMELBOURNE. \nYour Grace, \nPARISH CENTRE \n51 Macedon Street \nSUNBURY 3429 \nPO Box 300 \n12/12/1982. \nThe hoped-for miracle has not occurred and the situation \nhere has deteriorated since your coming here for Confirmation. \nPastorally the Parish is polarised, theologically it is confused \nand financially in a downward spiral, as the Church is presented \nas rich - even our recent fund raising campaign was a futile \nexercise in effort and expense. At your request, I can well \nsubstantiate the above, but detailing it here is invidious. \nWe have both genuinely tried under severe pressure, \nbut beyond keeping reasonable peace through non-contact, we agree \non high incompatibility. If you are unable or do not wish to act \non my submission, may I respectfully request a consultation with \nyou prior to the appointments. \nWith best wishes and kindest regards, \nRespectfully in Christ, \nI~)~. ../' .I ~ Iv. ;IJ{j.~.~ ........................ \nPeter L. Searson. \nPARISH PRIEST. \nCTJH.221.06039.0169\n\n1k DEC\n\" . \nCTJH.221.06039.0170\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0169",
+        "CTJH.221.06039.0170"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06039.0169",
+        "CTJH.221.06039.0170"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "12/12/1982"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Sunbury Catholic Parish Centre",
+        "SUNBURY 3429",
+        "PO Box 300",
+        "12/12/1982",
+        "Most Revd T. F. Little, S.T.D",
+        "Archbishop of Melbourne",
+        "Saint Patrick's Cathedral",
+        "MELBOURNE",
+        "Your Grace",
+        "here has deteriorated since your coming here for Confirmation",
+        "Pastorally the Parish is polarised, theologically it is confused",
+        "and financially in a downward spiral, as the Church is presented",
+        "as rich - even our recent fund raising campaign was a futile",
+        "exercise in effort and expense. At your request, I can well",
+        "substantiate the above, but detailing it here is invidious",
+        "We have both genuinely tried under severe pressure",
+        "on high incompatibility. If you are unable or do not wish to act",
+        "you prior to the appointments",
+        "With best wishes and kindest regards",
+        "Respectfully in Christ",
+        "Peter L. Searson"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<0152D5280DE76D4B865B453EE0083796><8C386D06E27E374D8C577D39FDB802A3>",
+        "/ID [<0152D5280DE76D4B865B453EE0083796> <8C386D06E27E374D8C577D39FDB802A3>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Sunbury Catholic Parish Centre St Michael, BULLAOur Lady of Mt Carmel,SUNBURYSt Anne,WEST SUNBURY"
+    ]
+  },
+  "analysis_fingerprint": "943863bae6146ac0845d96717185825f0b9ef8f0ecb0727910e65338ea34ec38",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\d7\\d70c3bc95a8598930ea114906829d17e00d4a4e1abafa4e5ff3e1d41ab143a00.v001.json"
+}

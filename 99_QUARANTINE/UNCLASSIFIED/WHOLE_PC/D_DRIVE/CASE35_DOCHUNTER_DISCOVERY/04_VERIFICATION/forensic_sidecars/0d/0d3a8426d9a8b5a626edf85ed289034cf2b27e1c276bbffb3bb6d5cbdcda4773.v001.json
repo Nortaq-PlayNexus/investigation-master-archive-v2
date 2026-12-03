@@ -1,0 +1,203 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155890.2651434,
+  "sha256": "0d3a8426d9a8b5a626edf85ed289034cf2b27e1c276bbffb3bb6d5cbdcda4773",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0331.pdf",
+    "name": "CTJH.221.10008.0331.pdf",
+    "size": 75672,
+    "mtime": 1795423785.7473407,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0331.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0331.pdf",
+      "retrieved_at": "2026-12-01T20:11:30Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0331.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0331",
+      "CTJH.221.10008.0332",
+      "CTJH.221.10008.0333",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0331.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0331.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 75672,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "¢‰–œŁ}\u000f+\nNˇ\nF−#ﬁ",
+      "©ŸP\n´6–G¤+öJł=\bí"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114126+11'00'",
+      "/ModDate": "D:20151119092033+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:41:26",
+      "xmp_modify_date": "2015-11-18T22:20:33",
+      "xmp_metadata_date": "2015-11-18T22:20:33",
+      "xmpmm_document_id": "uuid:df9004dd-4404-459b-8928-3c2e8e5dc7c8",
+      "xmpmm_instance_id": "uuid:16d49e9d-1a09-4e05-879e-104073344830",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1429,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 593.28,
+            "top": 848.88,
+            "width": 593.28,
+            "height": 848.88
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 593.28,
+            "top": 848.88,
+            "width": 593.28,
+            "height": 848.88
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2264,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.16,
+            "width": 592.56,
+            "height": 848.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.16,
+            "width": 592.56,
+            "height": 848.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 355,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.16,
+            "width": 592.56,
+            "height": 848.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 592.56,
+            "top": 848.16,
+            "width": 592.56,
+            "height": 848.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9986a1d5e8216cb0e98e66261ee4b9f1665eb1dc1e64b26ae2a925321e954483",
+    "text_chars": 4050,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d3a8426d9a8b5a626edf85ed289034cf2b27e1c276bbffb3bb6d5cbdcda4773.v001.txt",
+    "text": "CTJH.221.10008.0331\n1. \n2. \n3. \n4. \nMinutes of a Meeting of the Curia held in the Archbishop's Office \nJames Goold House, 228 Victoria Parade, East Melbourne, on \nWednesday, 7111 March, 2001, at 12.30 p.m. \nOPENING PRAYER: Archbishop Pell said Grace. \nPRESENT: Archbishop G. Pell, Bishops J. O'Connell, H. Deakin, D. Hart, \nJ. Grech. \nAPOLOGIES: Nil. \nMINUTES OF PREVIOUS MEETING \nThe Minutes of the previous Meeting were accepted, after the following \ncorrections. \nPage 2, 11 (d) - matter referred to the Chinese community \n12.11 (last sentence) - Mr. Exell is to convene a \nsmall committee with one non-Catholic member. \nMoved: Bishop Grech. Seconded: Bishop Deakin. \nCARRIED \n5. MATTERS ARISING FROM THE MINUTES: \n5.1 Readiness of Fr. B. Robinson to assist with AIDS Ministry. \nArchbishop Pell approves Father Robinson's assistance with the AIDS \nMinistry. The Vicar General to draft a letter following advice from Peter \nO'Callaghan. When undertaking \npreaching Father Robinson to observe \nprudent restraint in sermons. \n5.2 Fr. P. Priestley \nBishop Deakin is again seeking to see Father Priestley. \n5.3 Fr. W. Jordan \nAn offer of $15,000.00 could be made to Father Jordan. The Vicar General to \nascertain if he would accept. \n6. PARISH OF NOBLE PARK NORTH \nPossibility of Religious was discussed. \n7. RECONCILIATION PROGRAMME \nBishop Grech reported on the project and tabled some liturgical suggestions \nfrom Father Capra. \nCTJH.221.10008.0332\nB. SPECIAL ISSUES \nSpecial issues were discussed. \n9. GENERAL BUSINESS \nPositive response from the day with the priests. \nBishop Grech reported on the Geelong meeting. \nPrayers; mentioned the Bishops' information; what is good; what are needs. \nBishop spoke of need of vocations and publicly acknowledged priests and \npointed it to Jesus. \nTwo representatives from each parish will have a leadership meeting; Father \nMick Fitzpatrick to check before he moves forward. \nBishop Grech reported on West St Kilda and Elwood. \n10. MATTERS BROUGHT FORWARD BY BUSINESS MANAGER \n10.1 PROPERTY \n( Properties are as in the written report. \nl \n10.2 PARISHES \n• Dromana: The business manager has negotiated with the parish priest of \nDromana re new Rosebud school. \n• Melton South: A positive report was presented re Melton South. \n• Dallas: Assistance will be given re Dallas. \n• Hampton: Archbishop will grant approval, but parish will probably be \npartnered, not sure with whom. Because there is a separate saleable \npresbytery, the Archbishop is quite prepared to give approval. \n10.3 GENERAL MATTERS \n• Patrick Valiance: Matter with solicitors. Check with Father Des Moloney. \n• Centacare Catholic Family Services: Continuing to amortize their debts \nand are financially more sound. \n• Catholic Church Insurances Ltd: Nothing major to report. \n• Stipends Standing Committee: The Committee recommends no change. \nA review in October, notwithstanding uses in other States. \n• Combined Catholic Charities Appeal: Experiment largely successful; \nrecommended consultation; Centacare and the Retirement Foundation are \nthe biggest for tax deductibility, but have asked to be kept separate. \nA report from Michael Keogh re parallel in Sydney/Brisbane will precede a \nfinal report to the Archbishop. \n• Priests' Retirement Foundation: Income for Priests' Retirement \nFoundation is being studied. After ~diocesan contribution of $1 million, it ~ \nis proposed to reduce it to $500,000 for the present. We will continue to \"\"Q{ \ndo whatever is necessary to ensure retired priests have enough support. \nThis will be kept in review. \n• Seminar for New Parish Priests: Seminar on business matters for new \nparish priests will take place on Wednesday, 26th March. \n2 \nCTJH.221.10008.0333\n( \nl \n• Catholic Information Office: Newspaper clipping service to be retained \nand made available at cost stated by Business Manager. \n• Music Trust: Negotiations continue re provision of scholarships to Choir \nmembers. \nNEXT MEETING \nThe next meeting will be on Wednesday, 21st March, at 12.30 p.m. with lunch. \n2.00 p.m. finish. \n3 ",
+    "text_excerpt": "CTJH.221.10008.0331\n1. \n2. \n3. \n4. \nMinutes of a Meeting of the Curia held in the Archbishop's Office \nJames Goold House, 228 Victoria Parade, East Melbourne, on \nWednesday, 7111 March, 2001, at 12.30 p.m. \nOPENING PRAYER: Archbishop Pell said Grace. \nPRESENT: Archbishop G. Pell, Bishops J. O'Connell, H. Deakin, D. Hart, \nJ. Grech. \nAPOLOGIES: Nil. \nMINUTES OF PREVIOUS MEETING \nThe Minutes of the previous Meeting were accepted, after the following \ncorrections. \nPage 2, 11 (d) - matter referred to the Chinese community \n12.11 (last sentence) - Mr. Exell is to convene a \nsmall committee with one non-Catholic member. \nMoved: Bishop Grech. Seconded: Bishop Deakin. \nCARRIED \n5. MATTERS ARISING FROM THE MINUTES: \n5.1 Readiness of Fr. B. Robinson to assist with AIDS Ministry. \nArchbishop Pell approves Father Robinson's assistance with the AIDS \nMinistry. The Vicar General to draft a letter following advice from Peter \nO'Callaghan. When undertaking \npreaching Father Robinson to observe \nprudent restraint in sermons. \n5.2 Fr. P. Priestley \nBishop Deakin is again seeking to see Father Priestley. \n5.3 Fr. W. Jordan \nAn offer of $15,000.00 could be made to Father Jordan. The Vicar General to \nascertain if he would accept. \n6. PARISH OF NOBLE PARK NORTH \nPossibility of Religious was discussed. \n7. RECONCILIATION PROGRAMME \nBishop Grech reported on the project and tabled some liturgical suggestions \nfrom Father Capra. \nCTJH.221.10008.0332\nB. SPECIAL ISSUES \nSpecial issues were discussed. \n9. GENERAL BUSINESS \nPositive response from the day with the priests. \nBishop Grech reported on the Geelong meeting. \nPrayers; mentioned the Bishops' information; what is good; what are needs. \nBishop spoke of need of vocations and publicly acknowledged priests and \npointed it to Jesus. \nTwo representatives from each parish will have a leadership meeting; Father \nMick Fitzpatrick to check before he moves forward. \nBishop Grech reported on West St Kilda and Elwood. \n10. MATTERS BROUGHT FORWARD BY BUSINESS MANAGER \n10.1 PROPERTY \n( Properties are as in the written report. \nl \n10.2 PARISHES \n• Dromana: The business manager has negotiated with the parish priest of \nDromana re new Rosebud school. \n• Melton South: A positive report was presented re Melton South. \n• Dallas: Assistance will be given re Dallas. \n• Hampton: Archbishop will grant approval, but parish will probably be \npartnered, not sure with whom. Because there is a separate saleable \npresbytery, the Archbishop is quite prepared to give approval. \n10.3 GENERAL MATTERS \n• Patrick Valiance: Matter with solicitors. Check with Father Des Moloney. \n• Centacare Catholic Family Services: Continuing to amortize their debts \nand are financially more sound. \n• Catholic Church Insurances Ltd: Nothing major to report. \n• Stipends Standing Committee: The Committee recommends no change. \nA review in October, notwithstanding uses in other States. \n• Combined Catholic Charities Appeal: Experiment largely successful; \nrecommended consultation; Centacare and the Retirement Foundation are \nthe biggest for tax deductibility, but have asked to be kept separate. \nA report from Michael Keogh re parallel in Sydney/Brisbane will precede a \nfinal report to the Archbishop. \n• Priests' Retirement Foundation: Income for Priests' Retirement \nFoundation is being studied. After ~diocesan contribution of $1 million, it ~ \nis proposed to reduce it to $500,000 for the present. We will continue to \"\"Q{ \ndo whatever is necessary to ensure retired priests have enough support. \nThis will be kept in review. \n• Seminar for New Parish Priests: Seminar on business matters for new \nparish priests will take place on Wednesday, 26th March. \n2 \nCTJH.221.10008.0333\n( \nl \n• Catholic Information Office: Newspaper clipping service to be retained \nand made available at cost stated by Business Manager. \n• Music Trust: Negotiations continue re provision of scholarships to Choir \nmembers. \nNEXT MEETING \nThe next meeting will be on Wednesday, 21st March, at 12.30 p.m. with lunch. \n2.00 p.m. finish. \n3 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0331",
+        "CTJH.221.10008.0332",
+        "CTJH.221.10008.0333"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0331",
+        "CTJH.221.10008.0332",
+        "CTJH.221.10008.0333"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A28B859C957D0F2B0A4E190A468A2393><A998500AB4368547A42BF64A9B3D08ED>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0331 1"
+    ]
+  },
+  "analysis_fingerprint": "208b9f0e6c11efec285b15291a181c55250a2beff6741f28ee49b415ef39bebb",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0d\\0d3a8426d9a8b5a626edf85ed289034cf2b27e1c276bbffb3bb6d5cbdcda4773.v001.json"
+}

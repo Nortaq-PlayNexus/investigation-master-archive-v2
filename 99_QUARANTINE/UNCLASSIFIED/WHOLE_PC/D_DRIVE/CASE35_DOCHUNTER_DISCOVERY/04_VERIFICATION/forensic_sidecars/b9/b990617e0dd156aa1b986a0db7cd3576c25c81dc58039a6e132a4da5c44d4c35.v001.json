@@ -1,0 +1,198 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796173977.5030243,
+  "sha256": "b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35",
+  "source_file": {
+    "path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35__2019-09708.pdf",
+    "name": "b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35__2019-09708.pdf",
+    "size": 173966,
+    "mtime": 1796173975.6759202,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370a25e2e3cfd30a32"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2019-05-13/pdf/2019-09708.pdf",
+      "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\03_ACQUIRED_DOCUMENTS\\court_records\\b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35__2019-09708.pdf",
+      "retrieved_at": "2026-12-02T01:12:57Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": false
+    },
+    "discovered_urls": [
+      "http://www.ferc.gov/",
+      "http://www.ferc.gov",
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-13/pdf/2019-09708.pdf"
+    ],
+    "archival_identifiers": [
+      "b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35__2019-09708"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 173966,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "õ\nŒR3‰¶/\"n¦Œã¨*Z",
+      "è딜淴왣ꀫ䳣￪"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20240531194847Z",
+      "/Creator": "govinfo, U. S. Government Publishing Office",
+      "/ModDate": "D:20240531154935-04'00'",
+      "/Producer": "iText® Core 7.2.3 (production version) ©2000-2022 iText Group NV, Government Publishing Office"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iText® Core 7.2.3 (production version) ©2000-2022 iText Group NV, Government Publishing Office",
+      "xmp_create_date": "2024-05-31T19:48:47",
+      "xmp_modify_date": "2024-05-31T19:49:35",
+      "xmp_creator_tool": "govinfo, U. S. Government Publishing Office",
+      "xmp_metadata_date": "2024-05-31T19:49:35",
+      "xmpmm_document_id": "uuid:15dca38c-c1eb-2b3d-5066-042698f5a22b",
+      "xmpmm_instance_id": "uuid:4c9e69ec-cdc9-2c91-506d-042698f5a22b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 0,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 6517,
+          "has_text": true,
+          "image_count": 0,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.0,
+            "top": 792.0,
+            "width": 612.0,
+            "height": 792.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2f349b11b65be30f005ba27745a0e55357d10bda992db24669b2b67616cb0d60",
+    "text_chars": 6517,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b9\\b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35.v001.txt",
+    "text": "20873 Federal Register / Vol. 84, No. 92 / Monday, May 13, 2019 / Notices \n1 Ares EIF Management, LLC, Competitive Power \nVentures, Inc., Invenergy Thermal Development \nLLC, J–POWER USA Development Co., Ltd., Panda \nPower Generation Infrastructure Fund, LLC, \nTenaska, Inc., Vistra Energy Corp. \nFiled Date: 5/1/19. \nAccession Number: 20190501–5445. \nComments Due: 5 p.m. ET 5/22/19. \nDocket Number: PR19–58–000. \nApplicants: Bayonne Energy Center, \nLLC. \nDescription: Tariff filing per 284.224/ \n.123: Baseline Refiling to be effective \n10/1/2019. \nFiled Date: 5/1/19. \nAccession Number: 201905015318. \nComments/Protests Due: 5 p.m. ET \n5/22/19. \nDocket Numbers: RP19–1185–000. \nApplicants: Alliance Pipeline L.P. \nDescription: Operational Purchases \nand Sales Report of Alliance Pipeline \nL.P. under RP19–1185. \nFiled Date: 4/30/19. \nAccession Number: 20190430–5451. \nComments Due: 5 p.m. ET 5/13/19. \nDocket Numbers: RP19–423–001. \nApplicants: Tallgrass Interstate Gas \nTransmission, LLC. \nDescription: Pre-Arranged/Pre-Agreed \n(Petition for Approval of Settlement) \nFiling, et al. of Tallgrass Interstate Gas \nTransmission, LLC under RP19–423. \nFiled Date: 5/1/19. \nAccession Number: 20190501–5451. \nComments Due: 5 p.m. ET 5/13/19. \nThe filings are accessible in the \nCommission’s eLibrary system by \nclicking on the links or querying the \ndocket number. \nAny person desiring to intervene or \nprotest in any of the above proceedings \nmust file in accordance with Rules 211 \nand 214 of the Commission’s \nRegulations (18 CFR 385.211 and \n385.214) on or before 5:00 p.m. Eastern \ntime on the specified date(s). Protests \nmay be considered, but intervention is \nnecessary to become a party to the \nproceeding. \neFiling is encouraged. More detailed \ninformation relating to filing \nrequirements, interventions, protests, \nservice, and qualifying facilities filings \ncan be found at: http://www.ferc.gov/ \ndocs-filing/efiling/filing-req.pdf. For \nother information, call (866) 208–3676 \n(toll free). For TTY, call (202) 502–8659. \nDated: May 6, 2019. \nKimberly D. Bose, \nSecretary. \n[FR Doc. 2019–09714 Filed 5–10–19; 8:45 am] \nBILLING CODE 6717–01–P \nDEPARTMENT OF ENERGY \nFederal Energy Regulatory \nCommission \nCombined Notice of Filings \nTake notice that the Commission has \nreceived the following Natural Gas \nPipeline Rate and Refund Report filings: \nFilings Instituting Proceedings \nDocket Numbers: RP19–1213–000. \nApplicants: Total Peaking Services, \nL.L.C. \nDescription: Compliance filing TPS \nOrder No. 587–Y Compliance Filing \nChanges to be effective 8/1/2019. \nFiled Date: 5/6/19. \nAccession Number: 20190506–5137. \nComments Due: 5 p.m. ET 5/20/19. \nDocket Numbers: RP19–257–003. \nApplicants: Southwest Gas Storage \nCompany. \nDescription: Compliance filing SWG \nCost and Revenue Study in Compliance. \nFiled Date: 5/6/19. \nAccession Number: 20190506–5061. \nComments Due: 5 p.m. ET 5/20/19. \nThe filings are accessible in the \nCommission’s eLibrary system by \nclicking on the links or querying the \ndocket number. \nAny person desiring to intervene or \nprotest in any of the above proceedings \nmust file in accordance with Rules 211 \nand 214 of the Commission’s \nRegulations (18 CFR 385.211 and \n385.214) on or before 5:00 p.m. Eastern \ntime on the specified comment date. \nProtests may be considered, but \nintervention is necessary to become a \nparty to the proceeding. \neFiling is encouraged. More detailed \ninformation relating to filing \nrequirements, interventions, protests, \nservice, and qualifying facilities filings \ncan be found at: http://www.ferc.gov/ \ndocs-filing/efiling/filing-req.pdf. For \nother information, call (866) 208–3676 \n(toll free). For TTY, call (202) 502–8659. \nDated: May 7, 2019. \nNathaniel J. Davis, Sr., \nDeputy Secretary. \n[FR Doc. 2019–09772 Filed 5–10–19; 8:45 am] \nBILLING CODE 6717–01–P \nDEPARTMENT OF ENERGY \nFederal Energy Regulatory \nCommission \n[Docket No. EL19–70–000] \nIndicated Generation Owners; Notice \nof Petition for Declaratory Order \nTake notice that on May 3, 2019, \npursuant to Rule 207 of the Federal \nEnergy Regulatory Commission’s \n(Commission) Rules of Practice and \nProcedure, 18 CFR 385.207 (2017), \nIndicated Generation Owners 1 \n(collectively Petitioners), filed a petition \nfor a declaratory order regarding \nproposed revenue requirements and \ncost-based rates for merchant generators \nproviding reactive power service to the \nPJM Interconnection, L.L.C. market, as \nmore fully explained in the petition. \nAny person desiring to intervene or to \nprotest this filing must file in \naccordance with Rules 211 and 214 of \nthe Commission’s Rules of Practice and \nProcedure (18 CFR 385.211, 385.214). \nProtests will be considered by the \nCommission in determining the \nappropriate action to be taken, but will \nnot serve to make protestants parties to \nthe proceeding. Any person wishing to \nbecome a party must file a notice of \nintervention or motion to intervene, as \nappropriate. Such notices, motions, or \nprotests must be filed on or before the \ncomment date. Anyone filing a motion \nto intervene or protest must serve a copy \nof that document on the Petitioner. \nThe Commission encourages \nelectronic submission of protests and \ninterventions in lieu of paper using the \n‘‘eFiling’’ link at http://www.ferc.gov. \nPersons unable to file electronically \nshould submit an original and 5 copies \nof the protest or intervention to the \nFederal Energy Regulatory Commission, \n888 First Street NE, Washington, DC \n20426. \nThis filing is accessible on-line at \nhttp://www.ferc.gov, using the \n‘‘eLibrary’’ link and is available for \nreview in the Commission’s Public \nReference Room in Washington, DC. \nThere is an ‘‘eSubscription’’ link on the \nwebsite that enables subscribers to \nreceive email notification when a \ndocument is added to a subscribed \ndocket(s). For assistance with any FERC \nOnline service, please email \nFERCOnlineSupport@ferc.gov, or call \n(866) 208–3676 (toll free). For TTY, call \n(202) 502–8659. \nComment Date: 5:00 p.m. Eastern time \non June 3, 2019. \nDated: May 3, 2019. \nKimberly D. Bose, \nSecretary. \n[FR Doc. 2019–09708 Filed 5–10–19; 8:45 am] \nBILLING CODE 6717–01–P \nDEPARTMENT OF ENERGY \nFederal Energy Regulatory \nCommission \nCombined Notice of Filings #1 \nTake notice that the Commission \nreceived the following electric corporate \nfilings: \nDocket Numbers: EC19–84–000. \nVerDate Sep<11>2014 16:29 May 10, 2019 Jkt 247001 PO 00000 Frm 00028 Fmt 4703 Sfmt 4703 E:\\FR\\FM\\13MYN1.SGM 13MYN1jbell on DSK3GLQ082PROD with NOTICES",
+    "text_excerpt": "20873 Federal Register / Vol. 84, No. 92 / Monday, May 13, 2019 / Notices \n1 Ares EIF Management, LLC, Competitive Power \nVentures, Inc., Invenergy Thermal Development \nLLC, J–POWER USA Development Co., Ltd., Panda \nPower Generation Infrastructure Fund, LLC, \nTenaska, Inc., Vistra Energy Corp. \nFiled Date: 5/1/19. \nAccession Number: 20190501–5445. \nComments Due: 5 p.m. ET 5/22/19. \nDocket Number: PR19–58–000. \nApplicants: Bayonne Energy Center, \nLLC. \nDescription: Tariff filing per 284.224/ \n.123: Baseline Refiling to be effective \n10/1/2019. \nFiled Date: 5/1/19. \nAccession Number: 201905015318. \nComments/Protests Due: 5 p.m. ET \n5/22/19. \nDocket Numbers: RP19–1185–000. \nApplicants: Alliance Pipeline L.P. \nDescription: Operational Purchases \nand Sales Report of Alliance Pipeline \nL.P. under RP19–1185. \nFiled Date: 4/30/19. \nAccession Number: 20190430–5451. \nComments Due: 5 p.m. ET 5/13/19. \nDocket Numbers: RP19–423–001. \nApplicants: Tallgrass Interstate Gas \nTransmission, LLC. \nDescription: Pre-Arranged/Pre-Agreed \n(Petition for Approval of Settlement) \nFiling, et al. of Tallgrass Interstate Gas \nTransmission, LLC under RP19–423. \nFiled Date: 5/1/19. \nAccession Number: 20190501–5451. \nComments Due: 5 p.m. ET 5/13/19. \nThe filings are accessible in the \nCommission’s eLibrary system by \nclicking on the links or querying the \ndocket number. \nAny person desiring to intervene or \nprotest in any of the above proceedings \nmust file in accordance with Rules 211 \nand 214 of the Commission’s \nRegulations (18 CFR 385.211 and \n385.214) on or before 5:00 p.m. Eastern \ntime on the specified date(s). Protests \nmay be considered, but intervention is \nnecessary to become a party to the \nproceeding. \neFiling is encouraged. More detailed \ninformation relating to filing \nrequirements, interventions, protests, \nservice, and qualifying facilities filings \ncan be found at: http://www.ferc.gov/ \ndocs-filing/efiling/filing-req.pdf. For \nother information, call (866) 208–3676 \n(toll free). For TTY, call (202) 502–8659. \nDated: May 6, 2019. \nKimberly D. Bose, \nSecretary. \n[FR Doc. 2019–09714 Filed 5–10–19; 8:45 am] \nBILLING CODE 6717–01–P \nDEPARTMENT OF ENERGY \nFederal Energy Regulatory \nCommission \nCombined Notice of Filings \nTake notice that the Commission has \nreceived the following Natural Gas \nPipeline Rate and Refund Report filings: \nFilings Instituting Proceedings \nDocket Numbers: RP19–1213–000. \nApplicants: Total Peaking Services, \nL.L.C. \nDescription: Compliance filing TPS \nOrder No. 587–Y Compliance Filing \nChanges to be effective 8/1/2019. \nFiled Date: 5/6/19. \nAccession Number: 20190506–5137. \nComments Due: 5 p.m. ET 5/20/19. \nDocket Numbers: RP19–257–003. \nApplicants: Southwest Gas Storage \nCompany. \nDescription: Compliance filing SWG \nCost and Revenue Study in Compliance. \nFiled Date: 5/6/19. \nAccession Number: 20190506–5061. \nComments Due: 5 p.m. ET 5/20/19. \nThe filings are accessible in the \nCommission’s eLibrary system by \nclicking on the links or querying the \ndocket number. \nAny person desiring to intervene or \nprotest in any of the above proceedings \nmust file in accordance with Rules 211 \nand 214 of the Commission’s \nRegulations (18 CFR 385.211 and \n385.214) on or before 5:00 p.m. Eastern \ntime on the specified comment date. \nProtests may be considered, but \nintervention is necessary to become a \nparty to the proceeding. \neFiling is encouraged. More detailed \ninformation relating to filing \nrequirements, interventions, protests, \nservice, and qualifying facilities filings \ncan be found at: http://www.ferc.gov/ \ndocs-filing/efiling/filing-req.pdf. For \nother information, call (866) 208–3676 \n(toll free). For TTY, call (202) 502–8659. \nDated: May 7, 2019. \nNathaniel J. Davis, Sr., \nDeputy Secretary. \n[FR Doc. 2019–09772 Filed 5–10–19; 8:45 am] \nBILLING CODE 6717–01–P \nDEPARTMENT OF ENERGY \nFederal Energy Regulatory \nCommission \n[Docket No. EL19–70–000] \nIndicated Generation Owners; Notice \nof Petition for Declaratory Order \nTake notice that on May 3, 2019, \npursuant to Rule 207 of the Federal \nEnergy Regulatory Commission’s \n(Commission) Rules of Practice and \nProcedure, 18 CFR 385.207 (2017), \nIndicated Generation Owners 1 \n(collectively Petitioners), filed a petition \nfor a declaratory order regarding \nproposed revenue requirements and \ncost-based rates for merchant generators \nproviding reactive power service to the \nPJM Interconnection, L.L.C. market, as \nmore fully explained in the petition. \nAny person desiring to intervene or to \nprotest this filing must file in \naccordance with Rules 211 and 214 of \nthe Commission’s Rules of Practice and \nProcedure (18 CFR 385.211, 385.214). \nProtests will be considered by the \nCommission in determining the \nappropriate action to be taken, but will \nnot serve to make protestants parties to \nthe proceeding. Any person wishing to \nbecome a party must file a notice of \nintervention or motion to intervene, as \nappropriate. Such notices, motions, or \nprotests must be filed on or before the \ncomment date. Anyone filing a motion \nto intervene or protest must serve a copy \nof that document on the Petitioner. \nThe Commission encourages \nelectronic submission of protests and \ninterventions in lieu of paper using the \n‘‘eFiling’’ link at http://www.ferc.gov. \nPersons unable to file electronically \nshould submit an original and 5 copies \nof the protest or intervention to the \nFederal Energy Regulatory Commission, \n888 First Street NE, Washington, DC \n20426. \nThis filing is accessible on-line at \nhttp://www.ferc.gov, using the \n‘‘eLibrary’’ link and is available for \nreview in the Commission’s Public \nReference Room in Washington, DC. \nThere is an ‘‘eSubscription’’ link on the \nwebsite that enables subscribers to \nreceive email notification when a \ndocument is added to a subscribed \ndocket(s). For assistance with any FERC \nOnline service, please email \nFERCOnlineSupport@ferc.gov, or call \n(866) 208–3676 (toll free). For TTY, call \n(202) 502–8659. \nComment Date: 5:00 p.m. Eastern time \non June 3, 2019. \nDated: May 3, 2019. \nKimberly D. Bose, \nSecretary. \n[FR Doc. 2019–09708 Filed 5–10–19; 8:45 am] \nBILLING CODE 6717–01–P \nDEPARTMENT OF ENERGY \nFederal Energy Regulatory \nCommission \nCombined Notice of Filings #1 \nTake notice that the Commission \nreceived the following electric corporate \nfilings: \nDocket Numbers: EC19–84–000. \nVerDate Sep<11>2014 16:29 May 10, 2019 Jkt 247001 PO 00000 Frm 00028 Fmt 4703 Sfmt 4703 E:\\FR\\FM\\13MYN1.SGM 13MYN1jbell on DSK3GLQ082PROD with NOTICES"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [
+        "http://www.ferc.gov/",
+        "http://www.ferc.gov"
+      ],
+      "dates": [
+        "May 13, 2019",
+        "5/1/19",
+        "5/22/19",
+        "10/1/2019",
+        "4/30/19",
+        "5/13/19",
+        "May 6, 2019",
+        "8/1/2019",
+        "5/6/19",
+        "5/20/19",
+        "May 7, 2019",
+        "May 3, 2019",
+        "June 3, 2019",
+        "May 10, 2019"
+      ],
+      "bates_or_control": [
+        "Refiling",
+        "docs-filing/efiling/filing-req.pdf",
+        "Doc. 2019",
+        "document",
+        "file electronically",
+        "Reference Room"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "Filed Date: 5/1/19",
+        "BILLING CODE 6717–01–P",
+        "DEPARTMENT OF ENERGY",
+        "Federal Energy Regulatory",
+        "Commission",
+        "Comments Due: 5 p.m. ET 5/13/19",
+        "The filings are accessible in the",
+        "Commission’s eLibrary system by",
+        "clicking on the links or querying the",
+        "docket number",
+        "Any person desiring to intervene or",
+        "protest in any of the above proceedings",
+        "must file in accordance with Rules 211",
+        "and 214 of the Commission’s",
+        "Regulations (18 CFR 385.211 and",
+        "385.214) on or before 5:00 p.m. Eastern",
+        "eFiling is encouraged. More detailed",
+        "information relating to filing",
+        "requirements, interventions, protests",
+        "service, and qualifying facilities filings",
+        "can be found at: http://www.ferc.gov/",
+        "docs-filing/efiling/filing-req.pdf. For",
+        "other information, call (866) 208–3676",
+        "(toll free). For TTY, call (202) 502–8659",
+        "Kimberly D. Bose",
+        "Secretary",
+        "Filed Date: 5/6/19",
+        "Comments Due: 5 p.m. ET 5/20/19"
+      ],
+      "pdf_trailer_ids": [
+        "/ID [<f50a9652338bb62f226ea696e3a82a5a><f50a9652338bb62f226ea696e3a82a5a>",
+        "/ID[<F50A9652338BB62F226EA696E3A82A5A><E8001CB5F46D63C62BA074E1E34CEAFF>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "20873 Federal Register / Vol. 84, No. 92 / Monday, May 13, 2019 / Notices 1 Ares EIF Management, LLC, Competitive Power"
+    ]
+  },
+  "analysis_fingerprint": "e8578a75959105c68860e0bb30b4cf2175b745ebfa63388daa873f05640fab7e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b9\\b990617e0dd156aa1b986a0db7cd3576c25c81dc58039a6e132a4da5c44d4c35.v001.json"
+}

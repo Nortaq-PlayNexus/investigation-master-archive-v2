@@ -1,0 +1,231 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158675.4384263,
+  "sha256": "5ea6cc3cac7be158b04664b1c661c4c362b69746efcf12a07a249b0d8d21e8ef",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02002.0051.pdf",
+    "name": "CTJH.222.02002.0051.pdf",
+    "size": 215250,
+    "mtime": 1795424545.775357,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e330d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02002.0051.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02002.0051.pdf",
+      "retrieved_at": "2026-12-01T20:57:54Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02002.0051.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02002.0051",
+      "CTJH.222.02002.0052",
+      "CTJH.222.02002.0053",
+      "CTJH.222.02002.0054",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02002.0051.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02002.0051.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.3",
+    "bytes": 215250,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "=¹ø#cÂŒD»Üˇ\u0014Ïq‰º",
+      "ýﬁD–¶F1Dﬁ5!A\t“â\u0010"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151020165606+11'00'",
+      "/Creator": "DocuCentre-IV C7780 ",
+      "/ModDate": "D:20151020165606+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-20T05:56:06",
+      "xmp_modify_date": "2015-10-20T05:56:06",
+      "xmp_creator_tool": "DocuCentre-IV C7780 ",
+      "xmp_metadata_date": "2015-10-20T05:56:06",
+      "xmpmm_document_id": "uuid:198838ee-d08e-4b74-b06d-60ae76bb9e64",
+      "xmpmm_instance_id": "uuid:0612bf42-8744-404e-96a0-9cf3a15dedd6",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 5,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3283,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 601.92,
+            "top": 847.08,
+            "width": 601.92,
+            "height": 847.08
+          },
+          "crop_box": {
+            "left": 3.24001,
+            "bottom": 2.52,
+            "right": 598.68,
+            "top": 844.92,
+            "width": 595.43999,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3546,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.4,
+            "width": 595.44,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 4065,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 600.12,
+            "top": 845.64,
+            "width": 600.12,
+            "height": 845.64
+          },
+          "crop_box": {
+            "left": 2.16,
+            "bottom": 1.8,
+            "right": 597.6,
+            "top": 844.2,
+            "width": 595.44,
+            "height": 842.4000000000001
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 846,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 605.16,
+            "top": 849.24,
+            "width": 605.16,
+            "height": 849.24
+          },
+          "crop_box": {
+            "left": 4.67999,
+            "bottom": 3.60001,
+            "right": 600.12,
+            "top": 846.0,
+            "width": 595.44001,
+            "height": 842.39999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0a82fb2d6b60bd0bd172d391b4ed925299bba2347a76a4cc1c606ad86a7fc0df",
+    "text_chars": 11743,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5e\\5ea6cc3cac7be158b04664b1c661c4c362b69746efcf12a07a249b0d8d21e8ef.v001.txt",
+    "text": "JT. AnnE 'J CATHOLIC JCHOOL \nPRTNCIPAL: MR.ANTHONY AULSEBROOK \nCOlfFID~TTIAL \nBishop J.01Connell, \nSt.Monica's Presbytery, \n22 Robinson Street, \nHoonee Ponds \nHy Lord Bishop, \nCONFIDENTIAL \nSTEWARTS lANE­\nSUNSURY WEST \n3429 \nLf3 [[cEwa.n Drive. \nSunbury, 3429 · \n744-5507 \n17-9-83 \nI am \\',Titing to you in confidence to express r.1y Growing \nconcern and despair for the future of both St.Anne's School and for the \nCatholic peop'le of Sunbury. This is only my first year as principal, but \nit has become obvious that the faith and the morale of the people with \nwhom I am dealing is constantly being eroded by the actions of our pastor, \nFr.Peter Searson. I do not feel that I can discuss my concerns with him \nat this t!bme as his behaviour seems to demonstrate that he has some form of \ndisorder which I can only describe as paranoia. \nWhere do I begin? ••• Our chaplain for the school is Fr.Phil \n0 1 Donnell. He appears to be the one person that is holding the parish \ntogether. Without his openness and genuine concern for people, I have no \ndoubt that there would be no parish, as such, at all. \nI believe very strongly in the Church and in Catholic \neducation, so it is very difficult for me to bring myself to write a \nletter which is so clearly a criticism of my own parish priest. However, \nby perhaps sharing my concerns with a parson such as yourself, I would hope \nthat my burder may be shared and perhaps I may be able to obtain some \nadvice as to how I should proceed. The culmination of all that has worried \nme this year occurred last week. \nAll enrolments for our Sunbury schools are done by Fr.Searsor \nso that he can check out the faith commitment of prospective new parents. \nHe has permitted me to admit 84 new children for prep in 1984 which will \nmean that for the first time we will have three classes at prep and year \none level and two classes at year six level for the first time. To \naccomodate this increase, three extra classrooms are needed. Our present \nstaff facilities are inadequate, with only a small staff room and teachers \nsharing toilet facilities with the children. The female staff do not even \nhave hot water to wash their hands with, much less any privacy. However, \nat this time classrooms are our main concern • \n. A submission was made to the Commonwealth Schools Commission \nlast April for funding assistance for 1985 for classrooms in 1986. We were \nled to believe that the worst level of funding that we could hope for might \nbe 5~~. but it may be higher. Two Commissioners visited the school in \nearly Aug~st, Professor Scott and Mr.Adrian Sexton. They told us that we \nshould emploY an architect to get proper plans drawn up and the building \nproperly costed prior to September 9th. A lot of time and effort was \nexpended by our building committee to appoint Hr.Jack Clarke and to then \nwork with him on a number of occasions. His detailed report was ready for \ndelivery to the Schools Commission on September 8th. Ne were also hopeful \nof obtaining at least one extra portable classroom from the CEO to assist \nus next year. \nLast Monday Fr.Searson advised ·us that our submission had \nbeen unsuccessful and that we were advised to apply for funding in 1986, \nthe application for this being due next Friday. CTJH.222.02002.0051\n\n2 \nWe then began to discuss the possibility of proceed} ng \nwith the 1984 stage of our building so as to commit the percentage of \ntr)total cost that would need to be borne by the parish in any case. \nFr.~earson told a full meeting of St,Aane's Advisory Council that there \nis no way that the parish can assist the school with any funding for any \nfuture development. The parents will have to bear the cost entirely! He \nsuggested a levy of $200 per pupil but was howled down because it would \ncreate an elitist schol!ll of people that could afford to pay, and only \nabout $50,000 would be raised anyway. \nOn Friday evening, Fr.Searson saw me and said that he had \nvirtually told the architect to proceed with stage one in 1984, the \npresent cost being about $130,000, He also asked that Hr.Clarke investigate \nways of reducing this cost. \nWhile this has been going on, a very embarassing event \ntook place when Professor Scott visited the school. He asked Fr.Searson \nin the presence of us all about an entry in last year's AFS which \nshowed a transfer of $8003 from the General Account to the Capital Account, \nbut the money did not appear in the Capital Account section of the \nstatement. This has caused me growing concern, as Fr.Searson also told me \nlast night that the AFS was signed by an accountant who did not have access \nto any receipts or accounts, other than cheque butts. As I am an unwitting \nsignatory to that statement, I feel that I should now seek legal advice to \nprotect myself from possible prosecution, as I also have a family to \nconsider as well as my credibility as a professional in education. \nThere are many other legal questions that concern me as a \nconsequence of details released for our School's Commission submission. One \nof these is that a loan was made from the Schools Provident Fund in 1978 \nfor a library and resources area, The loan was for $90,000 and the cost \nshown is only $57,927. I wonder what the balance was used for and, more \nimportantly, I am more concerned that we do not in fact have a library \nand resources area at all. We are using a small classroom for a library. \nThe cheque butts for our General Account this year indicate in one \ninstance that a cheque was written for blinds and window coverings at the \nOLMC school. I asked the principal about this and she advised me that the \nblinds and coverings were paid for by the school's Parents and Friends \nAssociation. Is it right for this sort of thing to be done between the \ntwo schools in one parish? Is it legal? If not, then I am concerned about \nthe time when an external audit is made of every parish school next year, \nFr.Searson also admits that he does not keep receipts for the required \nseven years. \nLa.st night, Fr,Searson told me that the CEC wanted to audit \nSt,Anne's books for 1981, as the--y have already done Ht.Carmel's books for \nthat year. He apparently talked them out of it! He said that there had \nbeen some concern about some entries, which are usually done by the \npart-time school secretaries, He said that he felt we should trust them \nuntil we had some evidence to the contrary, I believe that the inference \nin such a statement is slanderous, and evidence of the paranoia that i \nmentioned earlier. \nA growing number of families attend Nass at Salesian College \neach Sunday to avoid Nasses said by Fr.Searson. These and others do not \ngive money to the ThruL~sgiving Envelopes, because they do not trust the \nmoney management of Fr.Searson. For people to have this attitude towards a CTJH.222.02002.0052\n\n3 \nparish priest is very sad. There is no spirit of unity in the parish, as \nFr~Searson attempts to promote disunity at every opportunity. !lis Gfforts \nat~is are being further fuelled by the plan :'or the parish to support \nMt _ .aroel school and not St .Anne 's. 'tlheJl people become an are of this, there \nwill be obvious ill-feeling again in the parish. \nThe actual Capital assistance given to our school is \nunbelievably poor. There is no outdoor shelter and parents have had to \ncommit much in time and money for the school to survive. The parents \nbuilt(and are still paying for a double classroom) in 1980 and have just \ncompleted a $10,000 basketball court for the school - both of these would \nhave normally been part of a parish contribution in most other schools. I \nhave been asking all year for soap containers in the children's toilets so \nthey can wash their hands, but these have still not been provided. The \nschool Subsidiary Account paid for basic classrooms items for a new Year 5 \nclass this year, we were told that this would be paid to us from the \nGeneral Account in July. Again this has not been done. I ~n constantly \nbeing criticised for employing emergency teachers when teachers are sick, \nas this is such a drain on parish resources. \nOn a spiritual side, I believe that it is r.w duty to keep \nto the guidelines for RE that are set down for Catholic schools. The \nspirit in these, is that God is a loving father rather than a vengeful \nogre. Fr.Searson does not give this impression to the children at all. At \nevery opportu.11.ity he literally sneaks into the classrom:Js (after he has \na.aid goodbye to me and walked towards his car). He then tells the \nchildren that it is very wrong for them to go to Nass at Salesian College, \neven though they may be going with their parents. He has told several \nclasses that if their mind is on play or football, it is better for them \n·not to go to Communion when they are at Hass. What's more, if they miss \nout on Sunday Hass - God will remember! \nthen \nHe told our year six class this year that he expect~ to pay \nattention to him as soon as he enters the romm - \"I tall<>: to Rex (his dog) \nonce only, I should have to speak to you only once\". He then quizzed them \nabout our Cleanaway disposal bin, telling them iv's purpose was to \ndispose of naughty boys. \nAlthough Fr.Phil is supposed to be our chaplain, Fr.Searson \nwould not permit him to say either of the Nasses for the Year 3 First \nCommunion class, and said an extra one himself for the children in the \nClassroom a few days beforehand, During this Hass he publically embarassed \nour REC, Sr. Nary Rowan by telling her that he could not say a Hass with \nonly one candle on the altar. At the end of last term, he cmae up to the \nschool to celebrate Benediction for everyone, and we were told to celebtate \nOur Lady's birthday recently by saying a Rosary together, I have nothing \nagainst either of these traditions, as we can well teach the children \nabout our past beliefs and practices - but it should be part of a plan \nworked out in conjunction with our REC, not ·something sprung upon us at \na couple of days' notice. Fr,Searson also likes to hear confession in the \npre-1974 tradition rather than celebrate Reconciliation as I feel we should, \nI realize· that this letter seems to be very long-winded a11d \nrambly, and that I may not even be expressing my concerns as clearly as \nI might, But I am very concerned to see a wonderful place like Sunbury bein~ \nsubjected to the whims of a man that will not be open about financial \nmatters, and who cannot relate to people as a pastor should. At a Sunday \nevening Hass some months back, he made everyone repeat vast sections of \nthe responses because he did not feel that they were saying them as they \nshould. I know of people present that day who will never return to that \nChurch while Fr. Sears on is ·still there. \nWhat is the future of the par.i1h and of the school? Do I have \ntA ~P.ni a CatholiG ~duGation to larcc numbers of children next year, CTJH.222.02002.0053\n\ninc;.l~ding as a matter of principle my own \nad· te immediately in order to protect JllY \ncountersign any financial statements with \nshare my concerns with Fr,Searson without \nor should I just sit back and wait? \ndau5hter? Should I seek legal \nown future? Should I refuse to \nthe parish priest? How do I \ncausing even r:ore bad feeling \nI trust that you will understand my request for this \nletter not to be discussed with Fr.Searson at this tir:Je, as I azn trying \nto seek advice and counsel from you in order to find ways in which to \nallow my school to survive as well as to find some '.'lays in which to act \nas an intermediary for the many people in Sunbury vrho have had all that \nthey can take. \nThanl\".ing you for your time and patience in readin~:: tJ~is \nletter, \nI remain, \nyours respectfully, \nAnthony Aulsebrook CTJH.222.02002.0054\n",
+    "text_excerpt": "JT. AnnE 'J CATHOLIC JCHOOL \nPRTNCIPAL: MR.ANTHONY AULSEBROOK \nCOlfFID~TTIAL \nBishop J.01Connell, \nSt.Monica's Presbytery, \n22 Robinson Street, \nHoonee Ponds \nHy Lord Bishop, \nCONFIDENTIAL \nSTEWARTS lANE­\nSUNSURY WEST \n3429 \nLf3 [[cEwa.n Drive. \nSunbury, 3429 · \n744-5507 \n17-9-83 \nI am \\',Titing to you in confidence to express r.1y Growing \nconcern and despair for the future of both St.Anne's School and for the \nCatholic peop'le of Sunbury. This is only my first year as principal, but \nit has become obvious that the faith and the morale of the people with \nwhom I am dealing is constantly being eroded by the actions of our pastor, \nFr.Peter Searson. I do not feel that I can discuss my concerns with him \nat this t!bme as his behaviour seems to demonstrate that he has some form of \ndisorder which I can only describe as paranoia. \nWhere do I begin? ••• Our chaplain for the school is Fr.Phil \n0 1 Donnell. He appears to be the one person that is holding the parish \ntogether. Without his openness and genuine concern for people, I have no \ndoubt that there would be no parish, as such, at all. \nI believe very strongly in the Church and in Catholic \neducation, so it is very difficult for me to bring myself to write a \nletter which is so clearly a criticism of my own parish priest. However, \nby perhaps sharing my concerns with a parson such as yourself, I would hope \nthat my burder may be shared and perhaps I may be able to obtain some \nadvice as to how I should proceed. The culmination of all that has worried \nme this year occurred last week. \nAll enrolments for our Sunbury schools are done by Fr.Searsor \nso that he can check out the faith commitment of prospective new parents. \nHe has permitted me to admit 84 new children for prep in 1984 which will \nmean that for the first time we will have three classes at prep and year \none level and two classes at year six level for the first time. To \naccomodate this increase, three extra classrooms are needed. Our present \nstaff facilities are inadequate, with only a small staff room and teachers \nsharing toilet facilities with the children. The female staff do not even \nhave hot water to wash their hands with, much less any privacy. However, \nat this time classrooms are our main concern • \n. A submission was made to the Commonwealth Schools Commission \nlast April for funding assistance for 1985 for classrooms in 1986. We were \nled to believe that the worst level of funding that we could hope for might \nbe 5~~. but it may be higher. Two Commissioners visited the school in \nearly Aug~st, Professor Scott and Mr.Adrian Sexton. They told us that we \nshould emploY an architect to get proper plans drawn up and the building \nproperly costed prior to September 9th. A lot of time and effort was \nexpended by our building committee to appoint Hr.Jack Clarke and to then \nwork with him on a number of occasions. His detailed report was ready for \ndelivery to the Schools Commission on September 8th. Ne were also hopeful \nof obtaining at least one extra portable classroom from the CEO to assist \nus next year. \nLast Monday Fr.Searson advised ·us that our submission had \nbeen unsuccessful and that we were advised to apply for funding in 1986, \nthe application for this being due next Friday. CTJH.222.02002.0051\n\n2 \nWe then began to discuss the possibility of proceed} ng \nwith the 1984 stage of our building so as to commit the percentage of \ntr)total cost that would need to be borne by the parish in any case. \nFr.~earson told a full meeting of St,Aane's Advisory Council that there \nis no way that the parish can assist the school with any funding for any \nfuture development. The parents will have to bear the cost entirely! He \nsuggested a levy of $200 per pupil but was howled down because it would \ncreate an elitist schol!ll of people that could afford to pay, and only \nabout $50,000 would be raised anyway. \nOn Friday evening, Fr.Searson saw me and said that he had \nvirtually told the architect to proceed with stage one in 1984, the \npresent cost being about $130,000, He also asked that Hr.Clarke investigate \nways of reducing this cost. \nWhile this has been going on, a very embarassing event \ntook place when Professor Scott visited the school. He asked Fr.Searson \nin the presence of us all about an entry in last year's AFS which \nshowed a transfer of $8003 from the General Account to the Capital Account, \nbut the money did not appear in the Capital Account section of the \nstatement. This has caused me growing concern, as Fr.Searson also told me \nlast night that the AFS was signed by an accountant who did not have access \nto any receipts or accounts, other than cheque butts. As I am an unwitting \nsignatory to that statement, I feel that I should now seek legal advice to \nprotect myself from possible prosecution, as I also have a family to \nconsider as well as my credibility as a professional in education. \nThere are many other legal questions that concern me as a \nconsequence of details released for our School's Commission submission. One \nof these is that a loan was made from the Schools Provident Fund in 1978 \nfor a library and resources area, The loan was for $90,000 and the cost \nshown is only $57,927. I wonder what the balance was used for and, more \nimportantly, I am more concerned that we do not in fact have a library \nand resources area at all. We are using a small classroom for a library. \nThe cheque butts for our General Account this year indicate in one \ninstance that a cheque was written for blinds and window coverings at the \nOLMC school. I asked the principal about this and she advised me that the \nblinds and coverings were paid for by the school's Parents and Friends \nAssociation. Is it right for this sort of thing to be done between the \ntwo schools in one parish? Is it legal? If not, then I am concerned about \nthe time when an external audit is made of every parish school next year, \nFr.Searson also admits that he does not keep receipts for the required \nseven years. \nLa.st night, Fr,Searson told me that the CEC wanted to audit \nSt,Anne's books for 1981, as the--y have already done Ht.Carmel's books for \nthat year. He apparently talked them out of it! He said that there had \nbeen some concern about some entries, which are usually done by the \npart-time school secretaries, He said that he felt we should trust them \nuntil we had some evidence to the contrary, I believe that the inference \nin such a statement is slanderous, and evidence of the paranoia that i \nmentioned earlier. \nA growing number of families attend Nass at Salesian College \neach Sunday to avoid Nasses said by Fr.Searson. These and others do not \ngive money to the ThruL~sgiving Envelopes, because they do not trust the \nmoney management of Fr.Searson. For people to have this attitude towards a CTJH.222.02002.0052\n\n3 \nparish priest is very sad. There is no spirit of unity in the parish, as \nFr~Searson attempts to promote disunity at every opportunity. !lis Gfforts \nat~is are being further fuelled by the plan :'or the parish to support \nMt _ .aroel school and not St .Anne 's. 'tlheJl people become an are of this, there \nwill be obvious ill-feeling again in the parish. \nThe actual Capital assistance given to our school is \nunbelievably poor. There is no outdoor shelter and parents have had to \ncommit much in time and money for the school to survive. The parents \nbuilt(and are still paying for a double classroom) in 1980 and have just \ncompleted a $10,000 basketball court for the school - both of these would \nhave normally been part of a parish contribution in most other schools. I \nhave been asking all year for soap containers in the children's toilets so \nthey can wash their hands, but these have still not been provided. The \nschool Subsidiary Account paid for basic classrooms items for a new Year 5 \nclass this year, we were told that this would be paid to us from the \nGeneral Account in July. Again this has not been done. I ~n constantly \nbeing criticised for employing emergency teachers when teachers are sick, \nas this is such a drain on parish resources. \nOn a spiritual side, I believe that it is r.w duty to keep \nto the guidelines for RE that are set down for Catholic schools. The \nspirit in these, is that God is a loving father rather than a vengeful \nogre. Fr.Searson does not give this impression to the children at all. At \nevery opportu.11.ity he literally sneaks into the classrom:Js (after he has \na.aid goodbye to me and walked towards his car). He then tells the \nchildren that it is very wrong for them to go to Nass at Salesian College, \neven though they may be going with their parents. He has told several \nclasses that if their mind is on play or football, it is better for them \n·not to go to Communion when they are at Hass. What's more, if they miss \nout on Sunday Hass - God will remember! \nthen \nHe told our year six class this year that he expect~ to pay \nattention to him as soon as he enters the romm - \"I tall<>: to Rex (his dog) \nonce only, I should have to speak to you only once\". He then quizzed them \nabout our Cleanaway disposal bin, telling them iv's purpose was to \ndispose of naughty boys. \nAlthough Fr.Phil is supposed to be our chaplain, Fr.Searson \nwould not permit him to say either of the Nasses for the Year 3 First \nCommunion class, and said an extra one himself for the children in the \nClassroom a few days beforehand, During this Hass he publically embarassed \nour REC, Sr. Nary Rowan by telling her that he could not say a Hass with \nonly one candle on the altar. At the end of last term, he cmae up to the \nschool to celebrate Benediction for everyone, and we were told to celebtate \nOur Lady's birthday recently by saying a Rosary together, I have nothing \nagainst either of these traditions, as we can well teach the children \nabout our past beliefs and practices - but it should be part of a plan \nworked out in conjunction with our REC, not ·something sprung upon us at \na couple of days' notice. Fr,Searson also likes to hear confession in the \npre-1974 tradition rather than celebrate Reconciliation as I feel we should, \nI realize· that this letter seems to be very long-winded a11d \nrambly, and that I may not even be expressing my concerns as clearly as \nI might, But I am very concerned to see a wonderful place like Sunbury bein~ \nsubjected to the whims of a man that will not be open about financial \nmatters, and who cannot relate to people as a pastor should. At a Sunday \nevening Hass some months back, he made everyone repeat vast sections of \nthe responses because he did not feel that they were saying them as they \nshould. I know of people present that day who will never return to that \nChurch while Fr. Sears on is ·still there. \nWhat is the future of the par.i1h and of the school? Do I have \ntA ~P.ni a CatholiG ~duGation to larcc numbers of children next year, CTJH.222.02002.0053\n\ninc;.l~ding as a matter of principle my own \nad· te immediately in order to protect JllY \ncountersign any financial statements with \nshare my concerns with Fr,Searson without \nor should I just sit back and wait? \ndau5hter? Should I seek legal \nown future? Should I refuse to \nthe parish priest? How do I \ncausing even r:ore bad feeling \nI trust that you will understand my request for this \nletter not to be discussed with Fr.Searson at this tir:Je, as I azn trying \nto seek advice and counsel from you in order to find ways in which to \nallow my school to survive as well as to find some '.'lays in which to act \nas an intermediary for the many people in Sunbury vrho have had all that \nthey can take. \nThanl\".ing you for your time and patience in readin~:: tJ~is \nletter, \nI remain, \nyours respectfully, \nAnthony Aulsebrook CTJH.222.02002.0054\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02002.0051",
+        "CTJH.222.02002.0052",
+        "CTJH.222.02002.0053",
+        "CTJH.222.02002.0054"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02002.0051",
+        "CTJH.222.02002.0052",
+        "CTJH.222.02002.0053",
+        "CTJH.222.02002.0054"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "17-9-83"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<3DB9F82363C29644BBDC1914CF718BBA><FD934485B646314493352141098DE210>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "JT. AnnE 'J CATHOLIC JCHOOL PRTNCIPAL: MR.ANTHONY AULSEBROOK"
+    ]
+  },
+  "analysis_fingerprint": "c1005fecc318a0ec43ff1679e28f186f8216c202500640ad06b1ff1d3024a67b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5e\\5ea6cc3cac7be158b04664b1c661c4c362b69746efcf12a07a249b0d8d21e8ef.v001.json"
+}

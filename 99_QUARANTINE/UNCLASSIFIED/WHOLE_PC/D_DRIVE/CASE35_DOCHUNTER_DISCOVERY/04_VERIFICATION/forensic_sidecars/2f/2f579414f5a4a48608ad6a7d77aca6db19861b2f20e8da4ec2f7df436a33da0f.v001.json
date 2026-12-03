@@ -1,0 +1,202 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154342.1625133,
+  "sha256": "2f579414f5a4a48608ad6a7d77aca6db19861b2f20e8da4ec2f7df436a33da0f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0101.pdf",
+    "name": "CTJH.221.06060.0101.pdf",
+    "size": 112775,
+    "mtime": 1795423603.4829247,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0101.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0101.pdf",
+      "retrieved_at": "2026-12-01T19:45:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0101.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0101",
+      "CTJH.221.06060.0102",
+      "CTJH.221.06060.0103",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0101.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0101.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 112775,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "gDV›XÑéIŁ‘Á˚í\u00073Q",
+      "ÕK<Z”`ñB·e7Àš7b¸"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133203+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133203+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:03",
+      "xmp_modify_date": "2015-11-23T02:32:03",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:03",
+      "xmpmm_document_id": "uuid:da5814f8-6201-4f25-ab13-c746501a7305",
+      "xmpmm_instance_id": "uuid:24a0cb86-31dc-4f88-ab1d-5163ce9fd83e",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1430,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1185,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 636,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1e1947f2316f57edf55d157a0a5764313c0d022c7719bc2248c810f37e4304d0",
+    "text_chars": 3253,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2f\\2f579414f5a4a48608ad6a7d77aca6db19861b2f20e8da4ec2f7df436a33da0f.v001.txt",
+    "text": "EDA.0020.0002.0083\nCTJH.221.06060.0101\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON TUESDAY, 19TH NOVEMBER, 1991. \nPRESENT: \nl. BENTLEIGH \nMost Rev. T.F. Little, D.D. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. \nRev. Monsignor H. Deakin, V.G. \nRev. Monsignor G. Cudmore, P.P. \nRev. Monsignor J. Murray, P.P. \nRev. J. Mullally, P.P. \nRev. P. Dalton, P.P. \nRev. J. McMahon, P.P. \nRev. B. Cosgriff \nRev. M. Ashe \nFollowing the resignation of Fr. P. Creed, Fr. Greg Trythall of \nAirport West appointed Administrator until January changes. \n2. LANCEFIELD \nFr. L. Dunlop will move from parish in several weeks. V.G. to \nadvertise. Bishop O'Connell to follow up re pastoral care of \nparish until changes. \n3. NORTH RICHMOND \nArchbishop notified Board of offer of Fr. Romanin, S.J. of \nRichmond concerning Jesuit interest. Matter to be followed up \nwith Jesuit Provincial. \n4. OAKLEIGH \nLeave as is until January changes. Fr. J. Salvano assures that \nstaffing of parish will be covered. \n5. \n6. \nREPORT FROM COMMITTEE ON PARISH TWINNING Bp. e' ~1M~ dteM lo \nTwinning is a valid option. The question to be asked is how \nbest to implement it. Long discussion - many issues emerged. \nBishop Pell to speak to Fr. White of Beaumaris about possible \ntwinning with Black Rock. \nFR. GREG REYNOLDS \nArchbishop notified Board of his letter to Fr. Reynolds. \n~ \nEDA.0020.0002.0084\nCTJH.221.06060.0102\n(2) \n7. FR. W. BAKER \nFr. Baker's letter of intent to apply for another parish was \nread. The contents of the letter urged the Board for Fr. Baker \nto receive counsel from Fr. Cantwell. \n8. FR. CHURAKALPURAYIDAM, C.M.F. \nAgreement needed with Order for him to have an appointment in \nthe Archdiocese. \n9. FR. MILANI OF WAGGA DIOCESE \nWill be chaplain to St. Columba's/CBC, Essendon. Board accepts \nproposal. \n10. FR. P. HOWARD \nHis present position and possible future discussed at length. \nOakleigh possible residence and part-time appointment was \ndecided. \n11. FR. F. 0 I LOUGHLIN \nHis position at Mulgrave discussed. 30% of his working time \nwill be given to parish duties. \n12. FR. A. FENNESSY \nto be appointed Assistant Priest at Brighton. \n13. FR. PHIL CASEY \nLetter from Dr. Robinson, Psychiatrist tabled. \n14. FR. JOHN VAN SUYLEN \nHis request to visit Archbishop discussed. Archbishop \ncounselled to receive him under the usual conditions. \n15. FR. VINCENT LE \nFurther report from Bishop Connors concerning North Melbourne \nparish. The possibility of an English-speaking Administrator \nfor 2 years during transition time was considered. \nEDA.0020.0002.0085\nCTJH.221.06060.0103\n( 3) \n16. CHAPLAIN FOR THE OFFICE OF CORRECTIONS \nThe appointment of Fr. Bart King was further confirmed by the \nBoard. \n17. FR. YOGORAJAH \nNo contact by his Bishop to Fr. Harman made as yet. Bishop \nO'Connell suggested that contact be made through the \nCongregation of Propaganda. \n18. FR. CARUANA \nFr. McCarthy, P.P., Preston has generously accepted that Fr. \nCaruana stay with him another 12 months. \n19. REPORT OF THE CONSULTATIVE & REVIEW COMMITTEE \nto go to the Senate for further discussion. \nNext meeting of the Board will be held all day on llth December. 1991, \ncommencing at 10.00 a.m. ",
+    "text_excerpt": "EDA.0020.0002.0083\nCTJH.221.06060.0101\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON TUESDAY, 19TH NOVEMBER, 1991. \nPRESENT: \nl. BENTLEIGH \nMost Rev. T.F. Little, D.D. \nMost Rev. J. O'Connell, D.D. \nMost Rev. P. Connors, D.D. \nMost Rev. G. Pell, D.D. \nRev. Monsignor H. Deakin, V.G. \nRev. Monsignor G. Cudmore, P.P. \nRev. Monsignor J. Murray, P.P. \nRev. J. Mullally, P.P. \nRev. P. Dalton, P.P. \nRev. J. McMahon, P.P. \nRev. B. Cosgriff \nRev. M. Ashe \nFollowing the resignation of Fr. P. Creed, Fr. Greg Trythall of \nAirport West appointed Administrator until January changes. \n2. LANCEFIELD \nFr. L. Dunlop will move from parish in several weeks. V.G. to \nadvertise. Bishop O'Connell to follow up re pastoral care of \nparish until changes. \n3. NORTH RICHMOND \nArchbishop notified Board of offer of Fr. Romanin, S.J. of \nRichmond concerning Jesuit interest. Matter to be followed up \nwith Jesuit Provincial. \n4. OAKLEIGH \nLeave as is until January changes. Fr. J. Salvano assures that \nstaffing of parish will be covered. \n5. \n6. \nREPORT FROM COMMITTEE ON PARISH TWINNING Bp. e' ~1M~ dteM lo \nTwinning is a valid option. The question to be asked is how \nbest to implement it. Long discussion - many issues emerged. \nBishop Pell to speak to Fr. White of Beaumaris about possible \ntwinning with Black Rock. \nFR. GREG REYNOLDS \nArchbishop notified Board of his letter to Fr. Reynolds. \n~ \nEDA.0020.0002.0084\nCTJH.221.06060.0102\n(2) \n7. FR. W. BAKER \nFr. Baker's letter of intent to apply for another parish was \nread. The contents of the letter urged the Board for Fr. Baker \nto receive counsel from Fr. Cantwell. \n8. FR. CHURAKALPURAYIDAM, C.M.F. \nAgreement needed with Order for him to have an appointment in \nthe Archdiocese. \n9. FR. MILANI OF WAGGA DIOCESE \nWill be chaplain to St. Columba's/CBC, Essendon. Board accepts \nproposal. \n10. FR. P. HOWARD \nHis present position and possible future discussed at length. \nOakleigh possible residence and part-time appointment was \ndecided. \n11. FR. F. 0 I LOUGHLIN \nHis position at Mulgrave discussed. 30% of his working time \nwill be given to parish duties. \n12. FR. A. FENNESSY \nto be appointed Assistant Priest at Brighton. \n13. FR. PHIL CASEY \nLetter from Dr. Robinson, Psychiatrist tabled. \n14. FR. JOHN VAN SUYLEN \nHis request to visit Archbishop discussed. Archbishop \ncounselled to receive him under the usual conditions. \n15. FR. VINCENT LE \nFurther report from Bishop Connors concerning North Melbourne \nparish. The possibility of an English-speaking Administrator \nfor 2 years during transition time was considered. \nEDA.0020.0002.0085\nCTJH.221.06060.0103\n( 3) \n16. CHAPLAIN FOR THE OFFICE OF CORRECTIONS \nThe appointment of Fr. Bart King was further confirmed by the \nBoard. \n17. FR. YOGORAJAH \nNo contact by his Bishop to Fr. Harman made as yet. Bishop \nO'Connell suggested that contact be made through the \nCongregation of Propaganda. \n18. FR. CARUANA \nFr. McCarthy, P.P., Preston has generously accepted that Fr. \nCaruana stay with him another 12 months. \n19. REPORT OF THE CONSULTATIVE & REVIEW COMMITTEE \nto go to the Senate for further discussion. \nNext meeting of the Board will be held all day on llth December. 1991, \ncommencing at 10.00 a.m. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06060.0101",
+        "CTJH.221.06060.0102",
+        "CTJH.221.06060.0103"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06060.0101",
+        "CTJH.221.06060.0102",
+        "CTJH.221.06060.0103"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6744568958D1E949958FC11EED073351><D54B3C5A8E60F142B76537C09D3762B8>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "EDA.0020.0002.0083 CTJH.221.06060.0101"
+    ]
+  },
+  "analysis_fingerprint": "65863b4e4d529aec9a34f5ed6a9a72ecb596bc81d124a38c4c08baa71af0907d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2f\\2f579414f5a4a48608ad6a7d77aca6db19861b2f20e8da4ec2f7df436a33da0f.v001.json"
+}

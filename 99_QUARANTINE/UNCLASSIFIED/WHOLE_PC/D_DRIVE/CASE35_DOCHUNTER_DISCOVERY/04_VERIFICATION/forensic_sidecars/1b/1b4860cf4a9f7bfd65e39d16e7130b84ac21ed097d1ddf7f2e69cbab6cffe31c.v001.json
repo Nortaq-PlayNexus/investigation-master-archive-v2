@@ -1,0 +1,148 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145476.1370382,
+  "sha256": "1b4860cf4a9f7bfd65e39d16e7130b84ac21ed097d1ddf7f2e69cbab6cffe31c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0220_R.pdf",
+    "name": "COM.0172.0001.0220_R.pdf",
+    "size": 190025,
+    "mtime": 1795421846.521902,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0220_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0220_R.pdf",
+      "retrieved_at": "2026-12-01T17:17:55Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0220_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0220_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 190025,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "þ–†zŸÆÒH¾Ü–èˆ±{'",
+      "X¯z÷É˚pIﬂ\"÷2Ò”/Û"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184352+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184352+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:52",
+      "xmp_modify_date": "2015-11-11T07:43:52",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:52",
+      "xmpmm_document_id": "uuid:03c6208c-6895-4fbd-91f5-ab9435e52ed0",
+      "xmpmm_instance_id": "uuid:2f175cb6-62a4-478a-bc1f-1706700582d0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 978,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 609.0,
+            "top": 856.0,
+            "width": 622.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "6c84774e33d89e46a4ce37159913f0bf3c4a947defd448bb9e349f4ef5153859",
+    "text_chars": 978,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1b\\1b4860cf4a9f7bfd65e39d16e7130b84ac21ed097d1ddf7f2e69cbab6cffe31c.v001.txt",
+    "text": "{ \\ \n\\. ; \nSth May, 1982. \nSUNBURY. \nDear Mr •• , \nYour recent letter in which you have wished \nto share with me certain matters of concern to you has been \nreceived. \n'l'he way in which you have written seems to be \nan indication of how you have been touched deeply by the \ncircumstances as you have described them. \nYou will understand that I, through my \nRegional Bishops, Consultors and advisers continually \nmonitor the progress of the various ~arishes within the \nArchdiocese. \nI can understand \npriest to fulfil the expectations \nentrssted to his pastoral care. \nhelped by his Assistant Priest to \nParish. \nhow it is difficult for every \nof every parishioner \nYour Parish Priest is ably \nminister to the needs of your \nThe matters you have raised with me will be \ngiven further consideration by me in discussion with my advisers. \nWith cordial greetings and every good wish, \nI remain, \nSincerely yours in Christ, \n( \n, / \n/ \nARCHBISHOP OF MELBOURNE \nCOM.0172.0001.0220_R",
+    "text_excerpt": "{ \\ \n\\. ; \nSth May, 1982. \nSUNBURY. \nDear Mr •• , \nYour recent letter in which you have wished \nto share with me certain matters of concern to you has been \nreceived. \n'l'he way in which you have written seems to be \nan indication of how you have been touched deeply by the \ncircumstances as you have described them. \nYou will understand that I, through my \nRegional Bishops, Consultors and advisers continually \nmonitor the progress of the various ~arishes within the \nArchdiocese. \nI can understand \npriest to fulfil the expectations \nentrssted to his pastoral care. \nhelped by his Assistant Priest to \nParish. \nhow it is difficult for every \nof every parishioner \nYour Parish Priest is ably \nminister to the needs of your \nThe matters you have raised with me will be \ngiven further consideration by me in discussion with my advisers. \nWith cordial greetings and every good wish, \nI remain, \nSincerely yours in Christ, \n( \n, / \n/ \nARCHBISHOP OF MELBOURNE \nCOM.0172.0001.0220_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0220_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "{ \\ \\"
+    ]
+  },
+  "analysis_fingerprint": "6cb4230e619622eaf0ae5e205fd86116529696dd791838d61ca3b5b3d0b3d7a6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1b\\1b4860cf4a9f7bfd65e39d16e7130b84ac21ed097d1ddf7f2e69cbab6cffe31c.v001.json"
+}

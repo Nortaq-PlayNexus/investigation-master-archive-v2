@@ -1,0 +1,43 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A01-b1dbecbd78e6",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "DIRECTLY_RELEVANT",
+    "score": 94.0,
+    "reason": "The candidate visibly names an established Family-network entity and presents documentary evidence.",
+    "anchors": [
+      "Anne Hamilton-Byrne",
+      "Hamilton-Byrne",
+      "The Family"
+    ],
+    "hosts": [
+      "victorianreports.com.au"
+    ],
+    "trusted_domain": false,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "Re ANNE HAMILTON-BYRNE and Others — Victorian Reports legal record Legal record metadata/HTML route for the Family-linked stated-case proceeding. Victorian Reports Victorian Reports https://victorianreports.com.au/judgment/1995-1-VR-129 https://victorianreports.com.au/judgment/1995-1-VR-129 html 1995"
+  },
+  "phase3_classification": "DIRECT",
+  "source_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+  "final_url": "https://victorianreports.com.au/judgment/1995-1-VR-129",
+  "http_status": 200,
+  "content_type": "text/html",
+  "response_sha256": "2f93c35f5116d71a5e46e09fda460a17ec392165fa7db8ac7557dda47b8a192b",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "html",
+  "document_id": "P3-DOC-2f93c35f5116d71a",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-2f93c35f5116d71a.html",
+  "sha256": "2f93c35f5116d71a5e46e09fda460a17ec392165fa7db8ac7557dda47b8a192b",
+  "bytes": 28568,
+  "page_count": null,
+  "extraction_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\02_EXTRACTED_TEXT\\P3-DOC-2f93c35f5116d71a.txt",
+  "ocr_required": false,
+  "ocr_status": "NOT_REQUIRED",
+  "relevant_passages": [],
+  "limitations": "Catalogue/guide or landing-page capture; does not establish contents of an unexamined physical record."
+}

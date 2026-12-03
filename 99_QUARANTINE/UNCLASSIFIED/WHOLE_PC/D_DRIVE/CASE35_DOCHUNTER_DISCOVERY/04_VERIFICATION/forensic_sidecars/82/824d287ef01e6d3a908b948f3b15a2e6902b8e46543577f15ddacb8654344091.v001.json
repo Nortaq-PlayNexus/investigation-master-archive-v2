@@ -1,0 +1,160 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152025.1331038,
+  "sha256": "824d287ef01e6d3a908b948f3b15a2e6902b8e46543577f15ddacb8654344091",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0037.pdf",
+    "name": "CTJH.221.06054.0037.pdf",
+    "size": 31336,
+    "mtime": 1795423461.0829852,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0037.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0037.pdf",
+      "retrieved_at": "2026-12-01T19:07:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0037.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06054.0037",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06054.0037.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06054.0037.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 31336,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "73828ec634cf534c8c32087f09d44977",
+        "truncated": false
+      },
+      "Ù,:öj3üL−¢·w\u0002¢Éw"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121123095457+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151124154305+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0037",
+      "/csft_bates_NumEnd": "0037",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2012-11-22T22:54:57",
+      "xmp_modify_date": "2015-11-24T04:43:05",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-24T04:43:05",
+      "xmpmm_document_id": "uuid:329b88f2-4c1e-4488-a097-a9e6ec81c891",
+      "xmpmm_instance_id": "uuid:bd64041d-8105-4691-83e5-2491e469528c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 731,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.08,
+            "top": 845.28,
+            "width": 598.08,
+            "height": 845.28
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.08,
+            "top": 845.28,
+            "width": 598.08,
+            "height": 845.28
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b429ecec68e9c3b04a51c7d2d6ecabdebad06af5dac2ba96759bfc2ea5a09a34",
+    "text_chars": 731,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\82\\824d287ef01e6d3a908b948f3b15a2e6902b8e46543577f15ddacb8654344091.v001.txt",
+    "text": "CTJH.221.06054.0037\n• \n• \nFILE NOTE \nMEETINGWITHFATHERPAULPAVLOU \nToday I met with Fr Paul Pavlou. It is clear that he needs to remain on \nsick leave and we have agreed that he will not attempt any ministry until his \nmedical advisers, advise me, that he is free to do so. \nI asked him specifically whether there was anything inappropriate in his \ncontact with the family in the parish. He assured me there was no sexual \ntouching. He has agreed to absent himself totally from Healesville and he does \nnot see that he would be returning once he is well. \nWe have agreed that the circumstances of his living and what he is able \nto do in terms of ministry would be reviewed in due course . \nARCHBISHOP OF MELBOURNE \n8 November 2006 ",
+    "text_excerpt": "CTJH.221.06054.0037\n• \n• \nFILE NOTE \nMEETINGWITHFATHERPAULPAVLOU \nToday I met with Fr Paul Pavlou. It is clear that he needs to remain on \nsick leave and we have agreed that he will not attempt any ministry until his \nmedical advisers, advise me, that he is free to do so. \nI asked him specifically whether there was anything inappropriate in his \ncontact with the family in the parish. He assured me there was no sexual \ntouching. He has agreed to absent himself totally from Healesville and he does \nnot see that he would be returning once he is well. \nWe have agreed that the circumstances of his living and what he is able \nto do in terms of ministry would be reviewed in due course . \nARCHBISHOP OF MELBOURNE \n8 November 2006 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06054.0037"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06054.0037"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "8 November 2006"
+      ],
+      "bates_or_control": [
+        "FILE NOTE"
+      ],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<73828EC634CF534C8C32087F09D44977><D92C3AF66A33FC4C8AA2B77702A2C977>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06054.0037 •"
+    ]
+  },
+  "analysis_fingerprint": "68df9fe7bfbb98675e31d0d64e41b827a815d10d1f05169dde5086e48ba76ec5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\82\\824d287ef01e6d3a908b948f3b15a2e6902b8e46543577f15ddacb8654344091.v001.json"
+}

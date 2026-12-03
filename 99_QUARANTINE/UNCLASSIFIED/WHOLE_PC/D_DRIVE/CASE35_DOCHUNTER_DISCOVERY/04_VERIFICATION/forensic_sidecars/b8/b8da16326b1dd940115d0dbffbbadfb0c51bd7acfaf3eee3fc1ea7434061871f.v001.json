@@ -1,0 +1,175 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156403.8103065,
+  "sha256": "b8da16326b1dd940115d0dbffbbadfb0c51bd7acfaf3eee3fc1ea7434061871f",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0242.pdf",
+    "name": "CTJH.221.14002.0242.pdf",
+    "size": 298666,
+    "mtime": 1795423836.024678,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0242.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0242.pdf",
+      "retrieved_at": "2026-12-01T20:20:03Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0242.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0242",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0242.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0242.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 298666,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ł„~½„¨ËN§ï\u0011Ö˚qé~",
+      "ÁÌ4ªˆðéM€éƒ\u0001“'÷½"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120123759+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120123759+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T01:37:59",
+      "xmp_modify_date": "2015-11-20T01:37:59",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T01:37:59",
+      "xmpmm_document_id": "uuid:4ba73512-6b94-46fd-ac72-02826d39f2ad",
+      "xmpmm_instance_id": "uuid:eda13c31-0f75-4b02-8e06-ab784a77cdd7",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1860,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1471,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "81e2763cdc558049ea966a687d3c4c53f837deb6d5cec0ddaf9c0ad2b39adcd3",
+    "text_chars": 3332,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b8\\b8da16326b1dd940115d0dbffbbadfb0c51bd7acfaf3eee3fc1ea7434061871f.v001.txt",
+    "text": "Mr Peter O'Callaghan QC \nCl- Mr Barry O'Callaghan \nCorrs Chambers Westgarth \n600 Bourke Street \nMELBOURNE VIC 3000 \nDear Peter, \nCT JH.221 .14002.0242 \n30 Septem her 1996 \nThank you very much for being so ready to give assistance to the Archbishop \nin the matter of Special Issues. \nThe Archbishop has asked me to forward to you the case of Father Barry \nJames Robinson who is at present 'priest in residence' at Williamstown (but without \na diocesan appointment. I enclose a memorandum describing his case, together with \nall of the relevant material from the file. In 1983 while he was working as a \nMissionary in Chile he suffered a breakdown and received treatment in England at \nSyon House, Sussex. He had previously had homosexual encounters with male \nprostitutes in Chile although there was nothing criminal. In early 1994 while \nstudying for his Masters Degree in Counselling at Emanuel College, Boston MA and \nresiding in a parish he had a sexual experience with a teenage youth. \nHe returned to Melbourne and after an attempt at suicide was hospitalised at \nSt John of God Hospital, Brighton. Later in 1994 he was referred to the Southdown \nClinic, Ontario, Canada who have submitted a report. Reports are on file from \nProfessor Richard Ball who suggests that he should not be placed in parish ministry \nand from Doctor Peter Evans. More recently he has been residing at Williamstown \nand has done some chaplaincy work at St Vincent's Hospital which caused some \nunease on the part of the Sisters. At present he is residing at Williamstown and \ndoing some work in the hospital under the supervision of the Parish Priest. \nArchbishop Pell would be grateful if you would read the file. We would arrange for \nFather Robinson to speak with you if you judge it is necessary. The Archbishop has \nasked me to get you to ascertain the following: \n..... /2 \nCT JH.221.14002.0243 \n2 \n(1) were there any offences in Chile relating to the association with male \nprostitutes. If so, were they criminal, were the police involved and were there \ncharges and what was the date and place of these offences; \n(2) when Barry went to England in 1983 were there any offences there and if \nso, date and place, were they criminal, were the police involved and were there \ncharges; \n(3) concerning the incident in Boston, USA, can you ascertain the date and \nplace, were the offences criminal, were the police involved and were there \ncharges (there is something at least about this in the file). After this incident \nhe attempted suicide. \nNote: With regard to the time in United Kingdom the Archbishop has an \nimpression that something may have taken place in there but is uncertain. \nThe Archbishop would be grateful for your advise as to whether, all things \nconsidered, he should be allowed to continue to work and should be allowed to \nreceive an appointment in the Archdiocese, and with what safeguards bearing in \nmind especially the report of Professor Richard Ball. \nI do apologise for the burdensome nature of this request but this matter does \nhave a degree of urgency and when you have had time to read the file if you could \ncontact me I would arrange for Father Robinson to speak with you should you judge \nit necessary. \nWith cordial greetings and all good wishes, \nYours sincerely, \nRev. Monsignor Denis J. Hart \nVicar General ",
+    "text_excerpt": "Mr Peter O'Callaghan QC \nCl- Mr Barry O'Callaghan \nCorrs Chambers Westgarth \n600 Bourke Street \nMELBOURNE VIC 3000 \nDear Peter, \nCT JH.221 .14002.0242 \n30 Septem her 1996 \nThank you very much for being so ready to give assistance to the Archbishop \nin the matter of Special Issues. \nThe Archbishop has asked me to forward to you the case of Father Barry \nJames Robinson who is at present 'priest in residence' at Williamstown (but without \na diocesan appointment. I enclose a memorandum describing his case, together with \nall of the relevant material from the file. In 1983 while he was working as a \nMissionary in Chile he suffered a breakdown and received treatment in England at \nSyon House, Sussex. He had previously had homosexual encounters with male \nprostitutes in Chile although there was nothing criminal. In early 1994 while \nstudying for his Masters Degree in Counselling at Emanuel College, Boston MA and \nresiding in a parish he had a sexual experience with a teenage youth. \nHe returned to Melbourne and after an attempt at suicide was hospitalised at \nSt John of God Hospital, Brighton. Later in 1994 he was referred to the Southdown \nClinic, Ontario, Canada who have submitted a report. Reports are on file from \nProfessor Richard Ball who suggests that he should not be placed in parish ministry \nand from Doctor Peter Evans. More recently he has been residing at Williamstown \nand has done some chaplaincy work at St Vincent's Hospital which caused some \nunease on the part of the Sisters. At present he is residing at Williamstown and \ndoing some work in the hospital under the supervision of the Parish Priest. \nArchbishop Pell would be grateful if you would read the file. We would arrange for \nFather Robinson to speak with you if you judge it is necessary. The Archbishop has \nasked me to get you to ascertain the following: \n..... /2 \nCT JH.221.14002.0243 \n2 \n(1) were there any offences in Chile relating to the association with male \nprostitutes. If so, were they criminal, were the police involved and were there \ncharges and what was the date and place of these offences; \n(2) when Barry went to England in 1983 were there any offences there and if \nso, date and place, were they criminal, were the police involved and were there \ncharges; \n(3) concerning the incident in Boston, USA, can you ascertain the date and \nplace, were the offences criminal, were the police involved and were there \ncharges (there is something at least about this in the file). After this incident \nhe attempted suicide. \nNote: With regard to the time in United Kingdom the Archbishop has an \nimpression that something may have taken place in there but is uncertain. \nThe Archbishop would be grateful for your advise as to whether, all things \nconsidered, he should be allowed to continue to work and should be allowed to \nreceive an appointment in the Archdiocese, and with what safeguards bearing in \nmind especially the report of Professor Richard Ball. \nI do apologise for the burdensome nature of this request but this matter does \nhave a degree of urgency and when you have had time to read the file if you could \ncontact me I would arrange for Father Robinson to speak with you should you judge \nit necessary. \nWith cordial greetings and all good wishes, \nYours sincerely, \nRev. Monsignor Denis J. Hart \nVicar General "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred",
+        "file from"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<9B8C7EBD8CA8CB4EA7EF11D61E71E97E><C1CC34AA1AF0E94DA0E986018D27F7BD>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Mr Peter O'Callaghan QC Cl- Mr Barry O'Callaghan"
+    ]
+  },
+  "analysis_fingerprint": "c79cc03423ee1281db2242d0b46439fb58a5223bfd3da21534e4223343aaa85d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b8\\b8da16326b1dd940115d0dbffbbadfb0c51bd7acfaf3eee3fc1ea7434061871f.v001.json"
+}

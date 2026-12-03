@@ -1,0 +1,231 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154317.620327,
+  "sha256": "6ff786e7988a9bc490b29a15381d647d89d42d2a633b61ebcd3e678bc7bf1ba9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0097.pdf",
+    "name": "CTJH.221.06060.0097.pdf",
+    "size": 146662,
+    "mtime": 1795423602.4427888,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0097.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0097.pdf",
+      "retrieved_at": "2026-12-01T19:45:17Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0097.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0097",
+      "CTJH.221.06060.0098",
+      "CTJH.221.06060.0099",
+      "CTJH.221.06060.0100",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0097.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0097.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 146662,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "n9c?Î-[@ŽY\u0017\f\u0005[/Å",
+      {
+        "hex": "9f6fa131331d964cadbcb160c0e53f6e",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133203+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133203+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:03",
+      "xmp_modify_date": "2015-11-23T02:32:03",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:03",
+      "xmpmm_document_id": "uuid:fd894925-e56c-4690-8b11-8b217a51811b",
+      "xmpmm_instance_id": "uuid:df1015ab-986c-4ca4-8019-4bf3358dd56c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1528,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1255,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1299,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 634,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1d078492f096515274cf62587a6e8e71798cbae549b262637505fb6b26545873",
+    "text_chars": 4719,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6f\\6ff786e7988a9bc490b29a15381d647d89d42d2a633b61ebcd3e678bc7bf1ba9.v001.txt",
+    "text": "EDA.0020.0002.0078\nCTJH.221.06060.0097\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON WEDNESDAY, 8TH JANUARY, 1992 AT 10.00 A.M. \nPRESENT: MOST REV. T.F. LITTLE, D.D. \nMOST REV. J. O'CONNELL, D.D. \nMOST REV. P. CONNORS, D.D. \nMOST REV. G. PELL, D.D. \nREV. MONS. H. DEAKIN, V.G. \nREV. MONS. J. MURRAY, P.P. \nREV. MONS. G. CUDMORE, P.P. \nREV. J. MULLALLY, P.P. \nREV. P. DALTON, P.P. \nREV. J. MCMAHON, P.P. \nREV. B. COSGRIFF \nREV. M. ASHE \n1. MINUTES OF PREVIOUS MEETING were presented and accepted. \n2. VACANT PARISHES: \nASPENDALE Rev. W. Gill P.P. 22.1.92 \nMoved Bishop Pell, seconded Mons. Cudmore \nGLEN WAVERLEY Rev. G. Handley P.P. 22.1.92 \nMoved Fr. Mullally, seconded Fr. Dalton. \nMELBOURNE NTH. Rev. P. Grasby Administrator 22. 1 .92 \n3. BLACK ROCK \nMuch discussion linked with paper from the subcommittee on \nclustering/twinning. Bishop Pell to speak at Parish masses in \nFebruary. \nRev. P. Howard to become Priest-in-residence upon departure of \npresent Parish Priest. \n4. MONASH MEDICAL CENTRE \nLengthy discussion. Proposition of Fr. M. Dixon, South Clayton \ntaken up. Rev. P. O'Donnell to be appointed Assistant Priest \nat South Clayton and to work specifically as Chaplain at Monash \nMedical Centre with the usual follow-up support from co-priest \nin parish. It was noted that Fr. Jock O'Callaghan, Clayton has \ntoday undergone serious surgery. \n5. NEWLY ORDAINED APPOINTMENTS: (effective 22.1.92) \n(a) Rev. Bill Peperkamp \n(b) Rev. Gerard Keith \nGLADSTONE PARK \nMITCHAM \nEDA.0020.0002.0079\nCTJH.221.06060.0098\n( 2) \n6. OTHER APPOINTMENTS: (effective 22.1.92 unless otherwise noted) \nDEAN \nMOONEE PONDS \n(date to be determined) \nASSISTANT PRIEST \nBLACKBURN \nBENTLEIGH EAST \nCROYDON \nDANDENONG NORTH \nFRANKSTON \nKEW \nMENTO NE \nPRESTON \nHOSPITAL CHAPLAIN \nRoyal Melbourne Hospital \nRev. P. Kenny \nRev. P. Waters \nRev. w. Riad \nRev. J. O'Shea \nRev. G. Pritchard \nRev. T. Tolan \nRev. A. Fennessy, ocso \nRev. J. Walshe \nRev. s. Hall \nRev. M. Sierakowski \nFr. Barry Craig, Cairns Diocese to reside at Fawkner - date to \nbe determined. \n7. REV. S. RIGO \nAppointment at Montmorency - some discussion on his becoming a \npart-time seminary tutor and also possible Chaplain at A.C.U. \n8. REV. J. SALVANO \nLeave at Oakleigh - is willing to stay there until the Parish \nPriest retires, c. middle of 1992. \n9. MERCY HOSPITAL CHAPLAIN \nBishop P. Connors to discuss matter with hospital administrators \nbefore further decision is made. \n10. REV. M. ADAMS \nIs taking sabbatical leave March to December 1992. No \nreplacement required. \n11. REV. W. BAKER \nHas notified the Archbishop that he is very well. The Board \nwill wait on a further report from Fr. P. Cantwell. \n12. REV. MARTIN MILANI OF WAGGA \nHas now taken up an appointment in Sydney. \nEDA.0020.0002.0080\nCTJH.221.06060.0099\n(3) \n13. REV. G. JOHNSON \nwill reside at Brighton. Payment of his board and lodging \nneeds to be determined. \n14. REV. ALBERT YOGARAJAH \nFurther report from Fr. Cosgriff. \n15. REV. DAVID MOLLOY, S.M. FROM NEW ZEALAND \nDeaf priest seeking accommodation and some pastoral work in \nMelbourne, February - November, 1992. V.G. will arrange. \n16. REV. FELIX KORAYOM \nNigerian priest from Diocese of Makardi, full-time student at \nY.T.U. seeking accommodation. V.G. to arrange. \n17. REV. V. CRENNAN \nHas recovered and able to carry on. \n18. INNER-CITY PARISH - next move is to issue decrees of erection of \neach parish and then appoint Parish Priests. \n19. REV. DOMINIC COLLELLA \nA priest incardinated in Melbourne, has been appointed to a \nposition of tenure in Rome. The Archbishop reported on queries \nover who has responsibilities for ensuring that he is covered \nfor hospital, medical and retirement benefits. \n20. REV. WOJCIECH CHUCHALA \nA Polish priest, sought consideration from the Archdiocese. Has \nnow accepted the decision of his Bishop to return to his home \nDiocese. \n21. REV. G. TRYTHALL \nUpon completion of his time at Bentleigh on 22.1.92 the \nintention of the Board is that he take up duties at Clayton \nuntil the resolution of the situation there. \nEDA.0020.0002.0081\nCTJH.221.06060.0100\n( 4) \n22. REV. V. KISS \nThe Archbishop tabled a request from the Bishop of Wagga Wagga, \nwhich letter is a response to a proposal from Fr. E. Smith of \nWest St. Kilda. The Bishop seeks the consideration of the \nArchbishop to the proposal concerning Fr. V. Kiss of the Wagga \nWagga Diocese. \nThe Board advised and supported the Archbishop on the policy \nprevailing in the Archdiocese that a priest upon being charged \nwith criminal offences, withdraw from the public exercise of his \npriesthood. \nNEXT MEETING: The next meeting of the Board will be held on \nWednesday, 12th February at 2.00 p.m. ",
+    "text_excerpt": "EDA.0020.0002.0078\nCTJH.221.06060.0097\nMINUTES OF THE MEETING OF THE ARCHBISHOP'S PERSONNEL ADVISORY BOARD \nHELD IN THE BOARDROOM ON WEDNESDAY, 8TH JANUARY, 1992 AT 10.00 A.M. \nPRESENT: MOST REV. T.F. LITTLE, D.D. \nMOST REV. J. O'CONNELL, D.D. \nMOST REV. P. CONNORS, D.D. \nMOST REV. G. PELL, D.D. \nREV. MONS. H. DEAKIN, V.G. \nREV. MONS. J. MURRAY, P.P. \nREV. MONS. G. CUDMORE, P.P. \nREV. J. MULLALLY, P.P. \nREV. P. DALTON, P.P. \nREV. J. MCMAHON, P.P. \nREV. B. COSGRIFF \nREV. M. ASHE \n1. MINUTES OF PREVIOUS MEETING were presented and accepted. \n2. VACANT PARISHES: \nASPENDALE Rev. W. Gill P.P. 22.1.92 \nMoved Bishop Pell, seconded Mons. Cudmore \nGLEN WAVERLEY Rev. G. Handley P.P. 22.1.92 \nMoved Fr. Mullally, seconded Fr. Dalton. \nMELBOURNE NTH. Rev. P. Grasby Administrator 22. 1 .92 \n3. BLACK ROCK \nMuch discussion linked with paper from the subcommittee on \nclustering/twinning. Bishop Pell to speak at Parish masses in \nFebruary. \nRev. P. Howard to become Priest-in-residence upon departure of \npresent Parish Priest. \n4. MONASH MEDICAL CENTRE \nLengthy discussion. Proposition of Fr. M. Dixon, South Clayton \ntaken up. Rev. P. O'Donnell to be appointed Assistant Priest \nat South Clayton and to work specifically as Chaplain at Monash \nMedical Centre with the usual follow-up support from co-priest \nin parish. It was noted that Fr. Jock O'Callaghan, Clayton has \ntoday undergone serious surgery. \n5. NEWLY ORDAINED APPOINTMENTS: (effective 22.1.92) \n(a) Rev. Bill Peperkamp \n(b) Rev. Gerard Keith \nGLADSTONE PARK \nMITCHAM \nEDA.0020.0002.0079\nCTJH.221.06060.0098\n( 2) \n6. OTHER APPOINTMENTS: (effective 22.1.92 unless otherwise noted) \nDEAN \nMOONEE PONDS \n(date to be determined) \nASSISTANT PRIEST \nBLACKBURN \nBENTLEIGH EAST \nCROYDON \nDANDENONG NORTH \nFRANKSTON \nKEW \nMENTO NE \nPRESTON \nHOSPITAL CHAPLAIN \nRoyal Melbourne Hospital \nRev. P. Kenny \nRev. P. Waters \nRev. w. Riad \nRev. J. O'Shea \nRev. G. Pritchard \nRev. T. Tolan \nRev. A. Fennessy, ocso \nRev. J. Walshe \nRev. s. Hall \nRev. M. Sierakowski \nFr. Barry Craig, Cairns Diocese to reside at Fawkner - date to \nbe determined. \n7. REV. S. RIGO \nAppointment at Montmorency - some discussion on his becoming a \npart-time seminary tutor and also possible Chaplain at A.C.U. \n8. REV. J. SALVANO \nLeave at Oakleigh - is willing to stay there until the Parish \nPriest retires, c. middle of 1992. \n9. MERCY HOSPITAL CHAPLAIN \nBishop P. Connors to discuss matter with hospital administrators \nbefore further decision is made. \n10. REV. M. ADAMS \nIs taking sabbatical leave March to December 1992. No \nreplacement required. \n11. REV. W. BAKER \nHas notified the Archbishop that he is very well. The Board \nwill wait on a further report from Fr. P. Cantwell. \n12. REV. MARTIN MILANI OF WAGGA \nHas now taken up an appointment in Sydney. \nEDA.0020.0002.0080\nCTJH.221.06060.0099\n(3) \n13. REV. G. JOHNSON \nwill reside at Brighton. Payment of his board and lodging \nneeds to be determined. \n14. REV. ALBERT YOGARAJAH \nFurther report from Fr. Cosgriff. \n15. REV. DAVID MOLLOY, S.M. FROM NEW ZEALAND \nDeaf priest seeking accommodation and some pastoral work in \nMelbourne, February - November, 1992. V.G. will arrange. \n16. REV. FELIX KORAYOM \nNigerian priest from Diocese of Makardi, full-time student at \nY.T.U. seeking accommodation. V.G. to arrange. \n17. REV. V. CRENNAN \nHas recovered and able to carry on. \n18. INNER-CITY PARISH - next move is to issue decrees of erection of \neach parish and then appoint Parish Priests. \n19. REV. DOMINIC COLLELLA \nA priest incardinated in Melbourne, has been appointed to a \nposition of tenure in Rome. The Archbishop reported on queries \nover who has responsibilities for ensuring that he is covered \nfor hospital, medical and retirement benefits. \n20. REV. WOJCIECH CHUCHALA \nA Polish priest, sought consideration from the Archdiocese. Has \nnow accepted the decision of his Bishop to return to his home \nDiocese. \n21. REV. G. TRYTHALL \nUpon completion of his time at Bentleigh on 22.1.92 the \nintention of the Board is that he take up duties at Clayton \nuntil the resolution of the situation there. \nEDA.0020.0002.0081\nCTJH.221.06060.0100\n( 4) \n22. REV. V. KISS \nThe Archbishop tabled a request from the Bishop of Wagga Wagga, \nwhich letter is a response to a proposal from Fr. E. Smith of \nWest St. Kilda. The Bishop seeks the consideration of the \nArchbishop to the proposal concerning Fr. V. Kiss of the Wagga \nWagga Diocese. \nThe Board advised and supported the Archbishop on the policy \nprevailing in the Archdiocese that a priest upon being charged \nwith criminal offences, withdraw from the public exercise of his \npriesthood. \nNEXT MEETING: The next meeting of the Board will be held on \nWednesday, 12th February at 2.00 p.m. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06060.0097",
+        "CTJH.221.06060.0098",
+        "CTJH.221.06060.0099",
+        "CTJH.221.06060.0100"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06060.0097",
+        "CTJH.221.06060.0098",
+        "CTJH.221.06060.0099",
+        "CTJH.221.06060.0100"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Personnel Advisory Board",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<6E39633FCE2D5B409959170C055B2FC5><9F6FA131331D964CADBCB160C0E53F6E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "EDA.0020.0002.0078 CTJH.221.06060.0097"
+    ]
+  },
+  "analysis_fingerprint": "3aead3f79687b756dfaee028ed1abe248b1f022f4396cfe6dfc0d644824f6945",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\6f\\6ff786e7988a9bc490b29a15381d647d89d42d2a633b61ebcd3e678bc7bf1ba9.v001.json"
+}

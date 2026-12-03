@@ -1,0 +1,147 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150916.619818,
+  "sha256": "c7dc02af73c68615d785142f51bef8598d031edac6a63827b768527b7440ac0e",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0029_E.pdf",
+    "name": "CTJH.221.06052.0029_E.pdf",
+    "size": 49308,
+    "mtime": 1795423168.5147252,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0029_E.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0029_E.pdf",
+      "retrieved_at": "2026-12-01T18:48:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0029_E.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06052.0029_E",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06052.0029_E.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06052.0029_E.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 49308,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "úÁ\r⁄eB)G©l‹Ðg^(G",
+      "\u0004Ù»yû|¡Lš®‡ç1ž‚K"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151130133836+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151130133836+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-30T02:38:36",
+      "xmp_modify_date": "2015-11-30T02:38:36",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-30T02:38:36",
+      "xmpmm_document_id": "uuid:295d6976-4a75-4b19-9757-ca3af8c01202",
+      "xmpmm_instance_id": "uuid:07ab37f7-a6e8-446f-a0a4-1e3eb2ee8382",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 270,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 857.32,
+            "width": 615.44,
+            "height": 870.32
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.44,
+            "top": 857.32,
+            "width": 615.44,
+            "height": 870.32
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "46424af04e66118ae31d88d332fd865556b8feca1c475c0ca54d18fcaeacdac6",
+    "text_chars": 270,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c7\\c7dc02af73c68615d785142f51bef8598d031edac6a63827b768527b7440ac0e.v001.txt",
+    "text": "CTJH.221.06052.0029_E\n· ·DR GRAEME WILLIAMS \nB.Aw. Sc., B.Sc., M.B.B.S. \n1-3 MT PLEASANT ROAD \nMONBULK 3793 \nTEL: 756 6077 \nFAMILY and SPORTS MEDICINE \nPROVIDER NO: 30078KF \n~~~\\\\c A-~b\\s.~p~~ \n<:;,, '1-u\"'\\::. l' ffie \n~e~\\lme. {\\~d\\a:::es.e \nS\\--fu\\-ttc.k.s ~ ~€0Jt)\\ ",
+    "text_excerpt": "CTJH.221.06052.0029_E\n· ·DR GRAEME WILLIAMS \nB.Aw. Sc., B.Sc., M.B.B.S. \n1-3 MT PLEASANT ROAD \nMONBULK 3793 \nTEL: 756 6077 \nFAMILY and SPORTS MEDICINE \nPROVIDER NO: 30078KF \n~~~\\\\c A-~b\\s.~p~~ \n<:;,, '1-u\"'\\::. l' ffie \n~e~\\lme. {\\~d\\a:::es.e \nS\\--fu\\-ttc.k.s ~ ~€0Jt)\\ "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06052.0029_E"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06052.0029_E"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<FAC10D8765422947A96C88D0675E2847><04D9BB79FB7CA14C9DAE82E7319E914B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06052.0029_E · ·DR GRAEME WILLIAMS"
+    ]
+  },
+  "analysis_fingerprint": "9087ddb75cfebc77a9605855175c20b14821404f3b3aaa109885fd63113cad06",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c7\\c7dc02af73c68615d785142f51bef8598d031edac6a63827b768527b7440ac0e.v001.json"
+}

@@ -1,0 +1,132 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145351.8387532,
+  "sha256": "1cbe65996cdc1dcf171ef49d40b0d53088644c8b96a0a9c88fdfa1669bcc66bf",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0167.pdf",
+    "name": "COM.0172.0001.0167.pdf",
+    "size": 16163,
+    "mtime": 1795421781.5537221,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0167.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0167.pdf",
+      "retrieved_at": "2026-12-01T17:15:51Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0167.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0167"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 16163,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114525+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:21 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 285,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "1db0d37c31bcec2a1be3e224cda111c16910100aba4cf0aa0138695e55116765",
+    "text_chars": 285,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1c\\1cbe65996cdc1dcf171ef49d40b0d53088644c8b96a0a9c88fdfa1669bcc66bf.v001.txt",
+    "text": "dr-coec-fr-ea-a\nSt. Patrick's Cathedral\nMelbourne Vic 3002\n.29-9\n4-4-4/ea-C:2-1/\n/L4M .0\"4 g,\ner/c4s\n/5,-es\"...\nAve\nye .- O\nGaC..ec./// GPO\n't.rde-c.-\nf4Vax4a-4-W eVfrg-\nV4.G27CmGy,4y`\n/71e4e--nez_7°\nreC\n-;ar\n/G c° a.s-r`GuC4°>°47-S--\nseiCicife.2C-C\nao.c\nn-t-c-At.z,\nCOM.0172.0001.0167",
+    "text_excerpt": "dr-coec-fr-ea-a\nSt. Patrick's Cathedral\nMelbourne Vic 3002\n.29-9\n4-4-4/ea-C:2-1/\n/L4M .0\"4 g,\ner/c4s\n/5,-es\"...\nAve\nye .- O\nGaC..ec./// GPO\n't.rde-c.-\nf4Vax4a-4-W eVfrg-\nV4.G27CmGy,4y`\n/71e4e--nez_7°\nreC\n-;ar\n/G c° a.s-r`GuC4°>°47-S--\nseiCicife.2C-C\nao.c\nn-t-c-At.z,\nCOM.0172.0001.0167"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0167"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "dr-coec-fr-ea-a St. Patrick's Cathedral"
+    ]
+  },
+  "analysis_fingerprint": "fc16d183be2266b45236a5ac3eb5c5ab5c9c76ef3eeb0ca035122ce47146f6f0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1c\\1cbe65996cdc1dcf171ef49d40b0d53088644c8b96a0a9c88fdfa1669bcc66bf.v001.json"
+}

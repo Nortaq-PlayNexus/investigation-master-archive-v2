@@ -1,0 +1,193 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796163045.878452,
+  "sha256": "61b1607fbcd4db8257603db83b6c3392709da9499aa5f18ea26210142d421c77",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0002.0254_R.pdf",
+    "name": "VIC.0026.0002.0254_R.pdf",
+    "size": 1022584,
+    "mtime": 1795425445.9557796,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0002.0254_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0002.0254_R.pdf",
+      "retrieved_at": "2026-12-01T22:10:45Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0002.0254_R.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0254_R",
+      "VIC.0026.0002.0255_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/VIC.0026.0002.0254_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\VIC.0026.0002.0254_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 1022584,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Í36àÈx9òç› ª¡ë#Î",
+      "\u0013VO;°\u00029O·ÄÑ¿¹yºŽ"
+    ],
+    "metadata": {
+      "/Author": "sarah.charters",
+      "/CreationDate": "D:20151202112525+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151202112602+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "VIC.0026.0002.0254.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "2/12/2015",
+      "/iCourts.Stamper.Time": "11:26 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "VIC.0026.0002.0254.riv"
+      },
+      "dc_creator": [
+        "sarah.charters"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-02T00:25:25",
+      "xmp_modify_date": "2015-12-02T00:26:02",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-02T00:26:02",
+      "xmpmm_document_id": "uuid:4edf2cea-57de-4e35-ac0f-9ba1da2eb600",
+      "xmpmm_instance_id": "uuid:9df89468-7d0e-4958-869f-36d79d1fdc80",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1732,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 799,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "738ad20eb623627468693442601262c3d28f95a3dc1a2a01a19dff9d6f37c7dc",
+    "text_chars": 2532,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\61\\61b1607fbcd4db8257603db83b6c3392709da9499aa5f18ea26210142d421c77.v001.txt",
+    "text": "Reverend R. Pickering, P •. P., \nSt. James'' Presbytery, \n7 3 North Road, \nGARDENVALE. Vic. \nDear Ron, \n4th July, 191s. \nWelcome home! I did try to ring you \nto make it person-1 to voice rather than just to paper, \nbut received the news that you were not in exuberant \nform and had retired early. \n~ Thank you for your letter from England \nwhich could well have accompanied you on the same plane. \nIt is clear that you left Gardenvale \nin very good hands indeed. Les is a great priest \nand would have understood your own predicament. \nI am sure that the business of the parish would not \nhave suffered in your absence. \nYour letter indicates that the Lord is \ndefinitely calling your mother to Himself. I can \nunderstand the torment of soul through which she is \npassing, and with which no doubt you have great empathy. \nOnly on Sunday I met up with a person whom I have known \nfor many years. She told me that she had cancer. She \nsaid that she had always believed that she would be able \nto bear any such news, but that it is quite a different \nstory once the news is conveyed to one personally. \nAll those words about God's loving design and His \ninscrutable ways, take some accepting when the emotions \nare deeply involved with them. \nWhat wonderful comfort you must have \nbeen to your Mother as you sought to convey something \nof the strength of your own faith. I am sure that it \nwould have strengthened your own appreciation of \npriesthood, and that it will affect your approach to . \npeople in the future. You have always been so esteemed \nfor your sensi:t·~i ty to the feelings of people: the \nhoning of that ·particular sentiment will make you a most \ndelicate instrlµllent in the Lord's hands. \n../2 \nVIC.0026.0002.0254_R\n... \nI \n2. \nReverend R. Pd:ckerinci, P.P., \nSt. James'Presbytery. \n4th July, 1978. \nI shall certainly join my prayers with \nyours. for the intention which you expressed so \nbeautifully.in your letter. \nREDACTED Your old friends, REDACTED \nhave als · hare of the \nCross. Their son, was severely \ninjured in a motorcycle accident a fortniqht aqo. \nThe last report I heard was that he was still in \nIntensive Therapy at the Melbourne Hospital. I hear \nalso~thas been told of hiqh blood pressure and \nthat· • · • polio is makinq its presence more deeply \nfelt · \nI hope that I shall be able to hear \nfrom you personally the·news you conveyed so touchi ngly \nin your letter. \nWith cordial greetings and best wishes, \n· I remain, \nsincerely yours in Christ, \nARCHBISHOP OF MELBOURNE. \nVIC.0026.0002.0255_R",
+    "text_excerpt": "Reverend R. Pickering, P •. P., \nSt. James'' Presbytery, \n7 3 North Road, \nGARDENVALE. Vic. \nDear Ron, \n4th July, 191s. \nWelcome home! I did try to ring you \nto make it person-1 to voice rather than just to paper, \nbut received the news that you were not in exuberant \nform and had retired early. \n~ Thank you for your letter from England \nwhich could well have accompanied you on the same plane. \nIt is clear that you left Gardenvale \nin very good hands indeed. Les is a great priest \nand would have understood your own predicament. \nI am sure that the business of the parish would not \nhave suffered in your absence. \nYour letter indicates that the Lord is \ndefinitely calling your mother to Himself. I can \nunderstand the torment of soul through which she is \npassing, and with which no doubt you have great empathy. \nOnly on Sunday I met up with a person whom I have known \nfor many years. She told me that she had cancer. She \nsaid that she had always believed that she would be able \nto bear any such news, but that it is quite a different \nstory once the news is conveyed to one personally. \nAll those words about God's loving design and His \ninscrutable ways, take some accepting when the emotions \nare deeply involved with them. \nWhat wonderful comfort you must have \nbeen to your Mother as you sought to convey something \nof the strength of your own faith. I am sure that it \nwould have strengthened your own appreciation of \npriesthood, and that it will affect your approach to . \npeople in the future. You have always been so esteemed \nfor your sensi:t·~i ty to the feelings of people: the \nhoning of that ·particular sentiment will make you a most \ndelicate instrlµllent in the Lord's hands. \n../2 \nVIC.0026.0002.0254_R\n... \nI \n2. \nReverend R. Pd:ckerinci, P.P., \nSt. James'Presbytery. \n4th July, 1978. \nI shall certainly join my prayers with \nyours. for the intention which you expressed so \nbeautifully.in your letter. \nREDACTED Your old friends, REDACTED \nhave als · hare of the \nCross. Their son, was severely \ninjured in a motorcycle accident a fortniqht aqo. \nThe last report I heard was that he was still in \nIntensive Therapy at the Melbourne Hospital. I hear \nalso~thas been told of hiqh blood pressure and \nthat· • · • polio is makinq its presence more deeply \nfelt · \nI hope that I shall be able to hear \nfrom you personally the·news you conveyed so touchi ngly \nin your letter. \nWith cordial greetings and best wishes, \n· I remain, \nsincerely yours in Christ, \nARCHBISHOP OF MELBOURNE. \nVIC.0026.0002.0255_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0254_R",
+        "VIC.0026.0002.0255_R"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0254_R",
+        "VIC.0026.0002.0255_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "VIC.0026.0002.0254.riv",
+      "{'x-default': 'VIC.0026.0002.0254.riv'}",
+      "Reverend R. Pickering, P •. P., St. James'' Presbytery"
+    ]
+  },
+  "analysis_fingerprint": "12517d77b8a35af11e1c3d1c03d3e581cf1ba80b25fcebabea419aa27060a0a5",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\61\\61b1607fbcd4db8257603db83b6c3392709da9499aa5f18ea26210142d421c77.v001.json"
+}

@@ -1,0 +1,204 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155661.5559576,
+  "sha256": "abc1d10a0cad9aaf63fd4edc79e5d88f1ecade28dc07d7c7937ca8d5840f37e8",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0199.pdf",
+    "name": "CTJH.221.10008.0199.pdf",
+    "size": 109892,
+    "mtime": 1795423769.5483704,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0199.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0199.pdf",
+      "retrieved_at": "2026-12-01T20:07:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0199.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10008.0199",
+      "CTJH.221.10008.0200",
+      "CTJH.221.10008.0201",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10008.0199.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10008.0199.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 109892,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "eJ/÷D¥÷ëJ\u0001r˝e^Õ@",
+      "\u0014®–ÊûTvF¬¡§Øok£à"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151019114059+11'00'",
+      "/ModDate": "D:20151119092015+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-19T00:40:59",
+      "xmp_modify_date": "2015-11-18T22:20:15",
+      "xmp_metadata_date": "2015-11-18T22:20:15",
+      "xmpmm_document_id": "uuid:32219c76-397b-4b2e-b82d-24808538beca",
+      "xmpmm_instance_id": "uuid:77258cfe-ac0c-4e9a-8316-71998918cdf9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1926,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2415,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1828,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "368299c5caf80be4db124747d866c3fd8423faade3daefe25d4df59fd2cdd79f",
+    "text_chars": 6171,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ab\\abc1d10a0cad9aaf63fd4edc79e5d88f1ecade28dc07d7c7937ca8d5840f37e8.v001.txt",
+    "text": "CTJH.221.10008.0199\n( \n( \nCOttHDtUTtM \nMINUTES \nMeeting of the Curia held 81h floor. James Goold House \n228 Victoria Parade. East Melbourne on Wednesday, \n251h February, 2004 at 2.00pm \n1. Opening Prayer \n2. Present : Archbishop, Bishops O'Connell, Deakin, Coleridge & Prowse \nand Monsignor Tomlinson \n3. Apologies : Nil \n4. Minutes of Previous Meeting- 281h January, 2004 \nMoved: H Deakin Second: C Prowse Carried \n5. Matters Arising from the Minutes \n5.1 Office of Mediation The Archbishop has some discussion with \nMr Richard Leder with a view to him making recommendations on \noutsourcing of the work and suggestions of suitable people to \nwhom work could be outsourced. \n5.1 Father John Darbyshire, Donvale Professor R Ball is to report \nback on Father Derbyshire's physical and psychological health \nshortly. This report will be helpful in the making decision on his \nfuture in the Archdiocese. The Vicar General will make contact \nwith Professor Ball. \n5.2 School governance Bishop Coleridge reported that he had had \na meeting with the CEO Director and most of the Parish Priests \nwho were signatures to the letter raising this matter. Bishop \nColeridge acknowledge that there was a valid basis to their \nconcerns, but felt that Father Keith may benefit from \na more \ncomprehensive understanding to our school/parish system. Ms \nTerri Hopkins could be a real asset in working through this issue. \nThere will be further meetings. \n5.3 EV for Migrants The Archbishop took advice on the suitability of \nFather Slowik, S.J., as Episcopal Vicar for Migrants. \n6. Priests: \n6.1 Father 8 Robinson The Vicar General updated the Curia on \nFather Robinson's withdraw from Williamstown Parish and the \nexpressions of ongoing support from Parishioners. His further \ninvolvement in Williamstown would depend on a resolution of the \ntwo factions and the likelihood of a \nsecure environment in which \nFather Robinson could function. \nCTJH.221.10008.0200\n( \n( \n7. \n6.2 Father B Cosgriff- is progressing very well and hopes to return \nto Parish at end of February and he has asked that Father Toni \nSzewczyk remain until after Easter. \n6.3 Father A Szewczyk will remain at Maidstone/Braybrook until \nafter Easter. He will be needed at the Cathedral to cover the \nabsences of the Dean and Father Burns Huggan in June/July. \nThe Vicar General can provide some backup during the Dean \nabsence. \n6.4 Father J Cunningham had advised the Vicar General that he \nhas arranged supply of Father Bernard Teo for the weekends of \nhis absences and hopes that Father John O'Hara will be available \nfor some weekdays Masses. \n6.5 Father J O'Connor, Mansfield Bishop Deakin has received a \ncouple of delegations from the Parish. They all acknowledge that \nFather John is a good man and like him, but are concerned with \nthe style of leadership he has, the devotions he promotes and the \ncontent of his sermons. Consideration was given to whether he \nmight profit from being in a situation where the work was well \ndefined and there was someone to oversee him. The Archbishop \nwill follow up on the matter with Father John. \n6.6 Father C Xavier lncardination or extension of Exclaustration? \nThe Curia were in favour of incardinating Father Xavier subject to \na favourable report from Father John Quinn, P P , Clayton. The \nVicar General will contact Father Quinn. \nKorean Community This a small community of about 200 at the most. \nThe replacement chaplain has recently arrived and seems to be \ncontinuing the division that emerged during the \ntime of the previous \nchaplain. The Archbishop asked Bishop Deakin if he would make \ncontact with the community and see what steps are warrented to \nprovide for social and spiritual support for the chaplain from other \nclergy. \n8. General Business \n8.1 Visitation of Hospitals It seems that some hospitals are \ninterrupting the Privacy Legislation as preventing them from \nmaking a list of Catholic patients available to chaplains. The \nVicar General is to make enquires and include a \nnotice in the V \nG's mail. \n8.2 Sudanese South Community and St Vincent de Paul are to \nhave a combined meeting in the Knox Centre to explore ways of \nhelping this poor community. Problems of poverty, adjustment to \na new country and culture, physical violence and language \ndifficulty are extensive and need to be addressed. A chaplain \nCTJH.221.10008.0201\n( \n( 9. \nmay be required. The Archbishop will enquire if one might be \navailable. \n8.3 University Chaplaincy The question was raised as to whether \nor not the University chaplaincy needed to be restructed. Bishop \nColeridge is having ongoing conversations. Question of \nestablishing a group such as the Community of the Beatitudes in \nthis apostolate. \n8.4 Speech Writers The Archbishop now has the services of two \nspeech writers. \n8.5 C.R.O.P.P. The terms of reference has been approved by the \nArchbishop for the review of the Pastoral Associates. \n8.6 Mission and Evangelisation The Archbishop will consider the \nfinal report of the Committee for Mission when it is received. A \nproposed restructure of the Mission and Evangelisation initiatives \nof the Archdiocese and the inclusion of the work of CROPP in this \nstructure will be looked at. The term of appointment of the \nDirector of CROPP will conclude on 31 51 December, 2004. \n8.7 Diaconate Ordination of Rev Paul Pavlou at Greensborough on \nthe 2nd April, 2004 at 7:30pm will be celebrated by Bishop \nO'Connell. \n8.8 \nReflection Day for the Diocesan Staff- suggestions of suitable \npersons to lead the day: Father Brendan Byrne SJ and Brother \nMark O'Connor. \n8.9 Fr Paul O'Donnell - Catholic Inquiry Centre announces the \nSeminar on Catholic Faith Outreach, at Anderley Lodge, North \nSydney 2-51h November, 2004 and has invited the Archbishop to \nnominate a senior person to be present. None of the bishop is \nable to attend. Suggestions invited : Fr Elio Capra SDB. \n8.10 Migrant Chaplains' Review - should include several migrant \nchaplains, e.g., Frs Adrian Pittarello CS, Tony Slowik SJ. \nMatters brought forward by the Finance Manager were presented. \nNext Meeting: WEDNESDAY 101h March. 2004 at 12:30pm \nResumption of the Lunchtime Meeting ",
+    "text_excerpt": "CTJH.221.10008.0199\n( \n( \nCOttHDtUTtM \nMINUTES \nMeeting of the Curia held 81h floor. James Goold House \n228 Victoria Parade. East Melbourne on Wednesday, \n251h February, 2004 at 2.00pm \n1. Opening Prayer \n2. Present : Archbishop, Bishops O'Connell, Deakin, Coleridge & Prowse \nand Monsignor Tomlinson \n3. Apologies : Nil \n4. Minutes of Previous Meeting- 281h January, 2004 \nMoved: H Deakin Second: C Prowse Carried \n5. Matters Arising from the Minutes \n5.1 Office of Mediation The Archbishop has some discussion with \nMr Richard Leder with a view to him making recommendations on \noutsourcing of the work and suggestions of suitable people to \nwhom work could be outsourced. \n5.1 Father John Darbyshire, Donvale Professor R Ball is to report \nback on Father Derbyshire's physical and psychological health \nshortly. This report will be helpful in the making decision on his \nfuture in the Archdiocese. The Vicar General will make contact \nwith Professor Ball. \n5.2 School governance Bishop Coleridge reported that he had had \na meeting with the CEO Director and most of the Parish Priests \nwho were signatures to the letter raising this matter. Bishop \nColeridge acknowledge that there was a valid basis to their \nconcerns, but felt that Father Keith may benefit from \na more \ncomprehensive understanding to our school/parish system. Ms \nTerri Hopkins could be a real asset in working through this issue. \nThere will be further meetings. \n5.3 EV for Migrants The Archbishop took advice on the suitability of \nFather Slowik, S.J., as Episcopal Vicar for Migrants. \n6. Priests: \n6.1 Father 8 Robinson The Vicar General updated the Curia on \nFather Robinson's withdraw from Williamstown Parish and the \nexpressions of ongoing support from Parishioners. His further \ninvolvement in Williamstown would depend on a resolution of the \ntwo factions and the likelihood of a \nsecure environment in which \nFather Robinson could function. \nCTJH.221.10008.0200\n( \n( \n7. \n6.2 Father B Cosgriff- is progressing very well and hopes to return \nto Parish at end of February and he has asked that Father Toni \nSzewczyk remain until after Easter. \n6.3 Father A Szewczyk will remain at Maidstone/Braybrook until \nafter Easter. He will be needed at the Cathedral to cover the \nabsences of the Dean and Father Burns Huggan in June/July. \nThe Vicar General can provide some backup during the Dean \nabsence. \n6.4 Father J Cunningham had advised the Vicar General that he \nhas arranged supply of Father Bernard Teo for the weekends of \nhis absences and hopes that Father John O'Hara will be available \nfor some weekdays Masses. \n6.5 Father J O'Connor, Mansfield Bishop Deakin has received a \ncouple of delegations from the Parish. They all acknowledge that \nFather John is a good man and like him, but are concerned with \nthe style of leadership he has, the devotions he promotes and the \ncontent of his sermons. Consideration was given to whether he \nmight profit from being in a situation where the work was well \ndefined and there was someone to oversee him. The Archbishop \nwill follow up on the matter with Father John. \n6.6 Father C Xavier lncardination or extension of Exclaustration? \nThe Curia were in favour of incardinating Father Xavier subject to \na favourable report from Father John Quinn, P P , Clayton. The \nVicar General will contact Father Quinn. \nKorean Community This a small community of about 200 at the most. \nThe replacement chaplain has recently arrived and seems to be \ncontinuing the division that emerged during the \ntime of the previous \nchaplain. The Archbishop asked Bishop Deakin if he would make \ncontact with the community and see what steps are warrented to \nprovide for social and spiritual support for the chaplain from other \nclergy. \n8. General Business \n8.1 Visitation of Hospitals It seems that some hospitals are \ninterrupting the Privacy Legislation as preventing them from \nmaking a list of Catholic patients available to chaplains. The \nVicar General is to make enquires and include a \nnotice in the V \nG's mail. \n8.2 Sudanese South Community and St Vincent de Paul are to \nhave a combined meeting in the Knox Centre to explore ways of \nhelping this poor community. Problems of poverty, adjustment to \na new country and culture, physical violence and language \ndifficulty are extensive and need to be addressed. A chaplain \nCTJH.221.10008.0201\n( \n( 9. \nmay be required. The Archbishop will enquire if one might be \navailable. \n8.3 University Chaplaincy The question was raised as to whether \nor not the University chaplaincy needed to be restructed. Bishop \nColeridge is having ongoing conversations. Question of \nestablishing a group such as the Community of the Beatitudes in \nthis apostolate. \n8.4 Speech Writers The Archbishop now has the services of two \nspeech writers. \n8.5 C.R.O.P.P. The terms of reference has been approved by the \nArchbishop for the review of the Pastoral Associates. \n8.6 Mission and Evangelisation The Archbishop will consider the \nfinal report of the Committee for Mission when it is received. A \nproposed restructure of the Mission and Evangelisation initiatives \nof the Archdiocese and the inclusion of the work of CROPP in this \nstructure will be looked at. The term of appointment of the \nDirector of CROPP will conclude on 31 51 December, 2004. \n8.7 Diaconate Ordination of Rev Paul Pavlou at Greensborough on \nthe 2nd April, 2004 at 7:30pm will be celebrated by Bishop \nO'Connell. \n8.8 \nReflection Day for the Diocesan Staff- suggestions of suitable \npersons to lead the day: Father Brendan Byrne SJ and Brother \nMark O'Connor. \n8.9 Fr Paul O'Donnell - Catholic Inquiry Centre announces the \nSeminar on Catholic Faith Outreach, at Anderley Lodge, North \nSydney 2-51h November, 2004 and has invited the Archbishop to \nnominate a senior person to be present. None of the bishop is \nable to attend. Suggestions invited : Fr Elio Capra SDB. \n8.10 Migrant Chaplains' Review - should include several migrant \nchaplains, e.g., Frs Adrian Pittarello CS, Tony Slowik SJ. \nMatters brought forward by the Finance Manager were presented. \nNext Meeting: WEDNESDAY 101h March. 2004 at 12:30pm \nResumption of the Lunchtime Meeting "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10008.0199",
+        "CTJH.221.10008.0200",
+        "CTJH.221.10008.0201"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10008.0199",
+        "CTJH.221.10008.0200",
+        "CTJH.221.10008.0201"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reference",
+        "Reflection"
+      ],
+      "agency_names": [
+        "Curia",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<654A2FF744A5F7EB4A01721C655ED540><14AE85CAFB547646ACA1A7D86F6BA3E0>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10008.0199 ("
+    ]
+  },
+  "analysis_fingerprint": "945b3b12c36d28e3e1b909c9d889374fa35e0c79555dd5fe8ce6a760886733c6",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\ab\\abc1d10a0cad9aaf63fd4edc79e5d88f1ecade28dc07d7c7937ca8d5840f37e8.v001.json"
+}

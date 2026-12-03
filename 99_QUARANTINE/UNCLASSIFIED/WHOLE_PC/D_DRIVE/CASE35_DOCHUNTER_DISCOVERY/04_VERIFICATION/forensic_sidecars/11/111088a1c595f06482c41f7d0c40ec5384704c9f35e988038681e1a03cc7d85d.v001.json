@@ -1,0 +1,182 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142576.86296,
+  "sha256": "111088a1c595f06482c41f7d0c40ec5384704c9f35e988038681e1a03cc7d85d",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00054.0020_R.pdf",
+    "name": "CCI.0001.00054.0020_R.pdf",
+    "size": 200804,
+    "mtime": 1795421383.0755095,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00054.0020_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00054.0020_R.pdf",
+      "retrieved_at": "2026-12-01T16:29:36Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00054.0020_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CCI.0001.00054.0020_R",
+      "CCI.0001.00054.0021_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 200804,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "úÀBÛœı\u000b¯=ûT$KŁ¨\u000e",
+      {
+        "hex": "f4803b94e3178042847f991d6af7c847",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "kabilan.bascaran",
+      "/CreationDate": "D:20160329103830+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20160329103923+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/Title": "CCI.0001.00054.0020.pdf",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "29/03/2016",
+      "/iCourts.Stamper.Time": "10:39 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "CCI.0001.00054.0020.pdf"
+      },
+      "dc_creator": [
+        "kabilan.bascaran"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2016-03-28T23:38:30",
+      "xmp_modify_date": "2016-03-28T23:39:23",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2016-03-28T23:39:23",
+      "xmpmm_document_id": "uuid:8bb50bda-2132-49bb-8ea1-e8cdef52f50e",
+      "xmpmm_instance_id": "uuid:cd1a0b8c-ed92-4779-80e1-c6de38b3ddb2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2133,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.5,
+            "top": 855.0,
+            "width": 621.5,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.5,
+            "top": 855.0,
+            "width": 621.5,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 143,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 664.5,
+            "top": 895.0,
+            "width": 677.5,
+            "height": 908.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 664.5,
+            "top": 895.0,
+            "width": 677.5,
+            "height": 908.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "41d5325d262cd6c63bad77b0fdf7a8be9f6b56b6d85af186299a0daa200047d7",
+    "text_chars": 2277,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\11\\111088a1c595f06482c41f7d0c40ec5384704c9f35e988038681e1a03cc7d85d.v001.txt",
+    "text": "S7ATES: \n~Y full name is IBTE I· I reside at an address \nknown to Police. am 79~y~e~a ~r~s~o~f~a~g~e~bho~r ~~~ilill~-~.~~.191 ;i. \nwas living with me, with my \nI was separated from my wife. \n~y mother came to me and stated that father ~aserone FASC!ALE who \nwas the curate a t St ~ary's of the Angel Church in Yarra Street, Geelong, had \ncone something to both the girls . \nI asked :ny :nwn all the l{uestions. sue:; as where and \\~hen. ~Y mum \nstated he had interfered with jBTD 1- She didn':: go into detal! . \n! to l d ~Y daughters I was going to the Ch urch to fix thi~gs . \n....._ Dean O'BRJE:I was in char~e of St :.\\ary's but because he was bed \n~iddeJ with sic~ness I diGr.''. ~o to hi~. I instead spoke to ~at~ec O'~£AG2~. \n~ said to him. \"jjy two girls ~~ve been ~olested hy Fn:her FASC:AL~ end i ~ [ \nget :1ear !ii1:1 I'll belt h:s da:nn head : n\". \nHe said, \"Is that honest'\"? \nr said, \"Of cause why do you think I 'm here\". \nI left it with :ather O'REAGEX. \nTwo days later ?at~er FASC!ALE left our Paris h. \nI found out from my c!aug~tecs oefore : went ~o see Fat~e~ O'REAG2~ \n~ad :o~ched both ~Y daughte~s on their vugina's on the i~side of t~ei~ \nclot!1.!f. I rlieve both my daughters !'lad bee~ touc!'led by !iim :nore t:-ta:; \nonce. BTO was specific about :~oro ; t happened a nd it was i:1 ::~y hc:ne j u;: \nr C .,..,. ~ reme\" e~ €'\"QC.- 1 Y \\·'here BTC \"01 • 1 ~e \" \"'P. ,,., c' ''eun ~ o·•c:...~.-. :, .. ~ ~·. ~.,. ... .. .a ... ~\\ '- J. ,.- ., ... . \\. .. \"\"\"' ' \" · .7•l • • .c.:.. ~ ...... .:. l~ '- \\ • ·-'-\"' ...J w'\" \ndid~'t go into as ~uch detail as TD \nThe Cha;-c !\"l :!ever i:-:for::i ed :ne of what !i<:.pper.ed to :'n.t!1e~ \napologised to ~Y daughters. The whole incident was hushed up . \n• • • • 0 •• 0 . .. . 0. \nStatement taken and slgna~ ure witnessed \nby me a t the Gee l ong CPS on the 27th of \nMay 1994 at 5.00 pm. \nJ.~. ~AZE~GARB \nS/C 24393 \nI he~eby acknowledge that his statement is true and correct and I make it in \nthe befief t ha t a pe r son making a false statement in the circumstanc~s i s \nliable to the ?enal ties of ~er j ury . \n. . . . . ~ . . . . . . . \n·' \nCCI.0001.00054.0020_R\n~cknow!edge~ent a~d signature witnessed \n~Y me at Geelong on the 27~h of ~ay 1994 \nut 5.03 pm. \nJ.~. ~ZE~GARB \nSIC 24393 \nCCI.0001.00054.0021_R",
+    "text_excerpt": "S7ATES: \n~Y full name is IBTE I· I reside at an address \nknown to Police. am 79~y~e~a ~r~s~o~f~a~g~e~bho~r ~~~ilill~-~.~~.191 ;i. \nwas living with me, with my \nI was separated from my wife. \n~y mother came to me and stated that father ~aserone FASC!ALE who \nwas the curate a t St ~ary's of the Angel Church in Yarra Street, Geelong, had \ncone something to both the girls . \nI asked :ny :nwn all the l{uestions. sue:; as where and \\~hen. ~Y mum \nstated he had interfered with jBTD 1- She didn':: go into detal! . \n! to l d ~Y daughters I was going to the Ch urch to fix thi~gs . \n....._ Dean O'BRJE:I was in char~e of St :.\\ary's but because he was bed \n~iddeJ with sic~ness I diGr.''. ~o to hi~. I instead spoke to ~at~ec O'~£AG2~. \n~ said to him. \"jjy two girls ~~ve been ~olested hy Fn:her FASC:AL~ end i ~ [ \nget :1ear !ii1:1 I'll belt h:s da:nn head : n\". \nHe said, \"Is that honest'\"? \nr said, \"Of cause why do you think I 'm here\". \nI left it with :ather O'REAGEX. \nTwo days later ?at~er FASC!ALE left our Paris h. \nI found out from my c!aug~tecs oefore : went ~o see Fat~e~ O'REAG2~ \n~ad :o~ched both ~Y daughte~s on their vugina's on the i~side of t~ei~ \nclot!1.!f. I rlieve both my daughters !'lad bee~ touc!'led by !iim :nore t:-ta:; \nonce. BTO was specific about :~oro ; t happened a nd it was i:1 ::~y hc:ne j u;: \nr C .,..,. ~ reme\" e~ €'\"QC.- 1 Y \\·'here BTC \"01 • 1 ~e \" \"'P. ,,., c' ''eun ~ o·•c:...~.-. :, .. ~ ~·. ~.,. ... .. .a ... ~\\ '- J. ,.- ., ... . \\. .. \"\"\"' ' \" · .7•l • • .c.:.. ~ ...... .:. l~ '- \\ • ·-'-\"' ...J w'\" \ndid~'t go into as ~uch detail as TD \nThe Cha;-c !\"l :!ever i:-:for::i ed :ne of what !i<:.pper.ed to :'n.t!1e~ \napologised to ~Y daughters. The whole incident was hushed up . \n• • • • 0 •• 0 . .. . 0. \nStatement taken and slgna~ ure witnessed \nby me a t the Gee l ong CPS on the 27th of \nMay 1994 at 5.00 pm. \nJ.~. ~AZE~GARB \nS/C 24393 \nI he~eby acknowledge that his statement is true and correct and I make it in \nthe befief t ha t a pe r son making a false statement in the circumstanc~s i s \nliable to the ?enal ties of ~er j ury . \n. . . . . ~ . . . . . . . \n·' \nCCI.0001.00054.0020_R\n~cknow!edge~ent a~d signature witnessed \n~Y me at Geelong on the 27~h of ~ay 1994 \nut 5.03 pm. \nJ.~. ~ZE~GARB \nSIC 24393 \nCCI.0001.00054.0021_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CCI.0001.00054.0020_R",
+        "CCI.0001.00054.0021_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CCI.0001.00054.0020.pdf",
+      "{'x-default': 'CCI.0001.00054.0020.pdf'}",
+      "S7ATES: ~Y full name is IBTE I· I reside at an address"
+    ]
+  },
+  "analysis_fingerprint": "d966f0764fa280a602160730a223703d7910e4f0ba9d048de91b0100bb8f222b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\11\\111088a1c595f06482c41f7d0c40ec5384704c9f35e988038681e1a03cc7d85d.v001.json"
+}

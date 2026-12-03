@@ -1,0 +1,159 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143408.372774,
+  "sha256": "1d97efd8c236b51f5e15f5896e6a98e5163f1f87504de399ddb12ec9a9d9ebde",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0601.00017.0151_R.pdf",
+    "name": "CCI.0601.00017.0151_R.pdf",
+    "size": 568144,
+    "mtime": 1795421510.645412,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0601.00017.0151_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0601.00017.0151_R.pdf",
+      "retrieved_at": "2026-12-01T16:43:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0601.00017.0151_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "CCI.0601.00017.0151_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 568144,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "–•€½on−E¡ EÕ\u0011¸¡Á",
+      "[ñ\\ÖÑ2ICıÝG‰´‡C„"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110161015+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151110161015+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:10 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:10:15",
+      "xmp_modify_date": "2015-11-10T05:10:15",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-10T05:10:15",
+      "xmpmm_document_id": "uuid:d9d16f28-720e-4d23-9c32-d633d91c5683",
+      "xmpmm_instance_id": "uuid:562f19ae-2389-4c75-ba6c-74e8736c7280",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2054,
+          "has_text": true,
+          "image_count": 8,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.0,
+            "top": 855.0,
+            "width": 621.0,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "46dee8e117579f12cae2e506b958e819f6656d84f1a81b576b6532c2b3fd97fc",
+    "text_chars": 2054,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1d\\1d97efd8c236b51f5e15f5896e6a98e5163f1f87504de399ddb12ec9a9d9ebde.v001.txt",
+    "text": "PS.1428.001.0001\nPS.1428.001.0001\nPS.1428.001.0001\nCatholic Church Insurances Limited \n11c.vonooos210 \nLevel 6 324 St Kilda Road Melbourne 3004 \nGPO Box !SOB Melbourne 3001 \nDX 30577 South Melbourne \nTelephone 1300 655 001 Facsimile 03 9934 3462 \n07 March 1998 \nPRIVATE & CONFIDENTIAL \nThe Business Manager \nCatholic Archdiocese of Melbourne \nJames Goold House \nPOBox146 \nEAST MELBOURNE Vic 3002 \nDear Ted, \nRe: Special Issues \nDirect Line (03) 9 934 3071 \nDirect Fax (03) 9 934 3463 \nE-Mail preynolds@ccinsurances.com.au \nThank you for your time on Wednesday 4 March 1998. I think we have been able to move \nforward on a number of matters regardless of the fact that some issues are as yet unresolved. \nTed, I have tried to reach you on two occasions to discuss a development on the Fasciale \nmatters. It has come to my attention that information exists that indicat~s that as far back as \n1954 complaints about his activities were made to senior clerics in the Archdiocese. \nI am compelled to advise that in respect of claims made by victims of Fr Fasciale I have made \nan error in admitting indemnity and I am therefore unable to process any payment in respect of \nthelBT A I IBTC landlBTD plaims. \nI trust you can appreciate the reason for me being unable to process payment of these claims. \nYours sincerely, \n_,,//. \nPAUL REYNOLDS \nDEPUTY NATIONAL CLAIMS MANAGER \nFore/aims. policy and general enquiries telephone 1300 655 001 \nVIC 324 St Kilda Road Melbourne 3004 Phone 03 9696 3733 Fax 03 9934 3464 \nNSW 45 Cbrcnce Street Sydney 2000 Phone 02 9273 2800 Fax 02 9273 2880 \nACT l Ballumbir Street Braddon 260 l Phone 02 620 I 9884 Fax 02 625 7 8239 \nQLD 143 Edward Street Brisbane 4000 Phone 07 3229 3894 Fax 07 3229 9262 \nSA 45 Wakefield Street Adelaide 5000 Phone 08 8215 0166 Fax 08 8223 1946 \nWA 263 Adelaide Terrace Perth 6000 Phone 08 9325 4788 Fa..x 08 9325 4965 \n1:.\\5 20 Brisbane Street Launceston 7250 Phone 03 633 l 4773 Fax 03 6334 2873 \nNT l 6A Geranium Street The Gardens 0820 Phone 08 8941 1244 Fax 08 8941 2101 \nCCI.0601.00017.0151_R",
+    "text_excerpt": "PS.1428.001.0001\nPS.1428.001.0001\nPS.1428.001.0001\nCatholic Church Insurances Limited \n11c.vonooos210 \nLevel 6 324 St Kilda Road Melbourne 3004 \nGPO Box !SOB Melbourne 3001 \nDX 30577 South Melbourne \nTelephone 1300 655 001 Facsimile 03 9934 3462 \n07 March 1998 \nPRIVATE & CONFIDENTIAL \nThe Business Manager \nCatholic Archdiocese of Melbourne \nJames Goold House \nPOBox146 \nEAST MELBOURNE Vic 3002 \nDear Ted, \nRe: Special Issues \nDirect Line (03) 9 934 3071 \nDirect Fax (03) 9 934 3463 \nE-Mail preynolds@ccinsurances.com.au \nThank you for your time on Wednesday 4 March 1998. I think we have been able to move \nforward on a number of matters regardless of the fact that some issues are as yet unresolved. \nTed, I have tried to reach you on two occasions to discuss a development on the Fasciale \nmatters. It has come to my attention that information exists that indicat~s that as far back as \n1954 complaints about his activities were made to senior clerics in the Archdiocese. \nI am compelled to advise that in respect of claims made by victims of Fr Fasciale I have made \nan error in admitting indemnity and I am therefore unable to process any payment in respect of \nthelBT A I IBTC landlBTD plaims. \nI trust you can appreciate the reason for me being unable to process payment of these claims. \nYours sincerely, \n_,,//. \nPAUL REYNOLDS \nDEPUTY NATIONAL CLAIMS MANAGER \nFore/aims. policy and general enquiries telephone 1300 655 001 \nVIC 324 St Kilda Road Melbourne 3004 Phone 03 9696 3733 Fax 03 9934 3464 \nNSW 45 Cbrcnce Street Sydney 2000 Phone 02 9273 2800 Fax 02 9273 2880 \nACT l Ballumbir Street Braddon 260 l Phone 02 620 I 9884 Fax 02 625 7 8239 \nQLD 143 Edward Street Brisbane 4000 Phone 07 3229 3894 Fax 07 3229 9262 \nSA 45 Wakefield Street Adelaide 5000 Phone 08 8215 0166 Fax 08 8223 1946 \nWA 263 Adelaide Terrace Perth 6000 Phone 08 9325 4788 Fa..x 08 9325 4965 \n1:.\\5 20 Brisbane Street Launceston 7250 Phone 03 633 l 4773 Fax 03 6334 2873 \nNT l 6A Geranium Street The Gardens 0820 Phone 08 8941 1244 Fax 08 8941 2101 \nCCI.0601.00017.0151_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "CCI.0601.00017.0151_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "07 March 1998",
+        "4 March 1998"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Catholic Archdiocese of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "PS.1428.001.0001"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "PS.1428.001.0001 PS.1428.001.0001"
+    ]
+  },
+  "analysis_fingerprint": "374e892f67fc7bc4845693889fbbb19809d03e6ce4c443ef6710485374405dda",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\1d\\1d97efd8c236b51f5e15f5896e6a98e5163f1f87504de399ddb12ec9a9d9ebde.v001.json"
+}

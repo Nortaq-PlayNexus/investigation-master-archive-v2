@@ -1,0 +1,273 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160816.1262724,
+  "sha256": "2806e2d74dcf51e9e0f09727197594f258b7d6495a412347c873c701a09b8eac",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0623.004.0001_R.pdf",
+    "name": "STAT.0623.004.0001_R.pdf",
+    "size": 5907411,
+    "mtime": 1795424934.134068,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0623.004.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0623.004.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:33:35Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0623.004.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06039.0086",
+      "CTJH.221.06039.0087",
+      "CTJH.221.06039.0088",
+      "VPOL.3037.004.0070",
+      "VPOL.3043.025.0084",
+      "VPOL.3037.004.0001",
+      "VPOL.3037.004.0070_R",
+      "CTJH.221.06039",
+      "STAT.0623.004.0001_R",
+      "STAT.0623.004.0002_R",
+      "STAT.0623.004.0003_R",
+      "STAT.0623.004.0004_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 5907411,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "˛²9›0¹DJ¨7#=àoU©",
+      {
+        "hex": "8d84f988371d8e499cedcd2ed18916ab",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151202104302+11'00'",
+      "/Creator": "39-12-STEWIE",
+      "/ModDate": "D:20151202104302+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "2/12/2015",
+      "/iCourts.Stamper.Time": "10:44 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-01T23:43:02",
+      "xmp_modify_date": "2015-12-01T23:43:02",
+      "xmp_creator_tool": "39-12-STEWIE",
+      "xmp_metadata_date": "2015-12-01T23:43:02",
+      "xmpmm_document_id": "uuid:0de83baa-40fb-4aba-84f4-b6f605d4710f",
+      "xmpmm_instance_id": "uuid:e77eea7b-d94b-48fa-bfb5-cc81a7628a88",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 8,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1837,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 270,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 867.68,
+            "top": 621.08,
+            "width": 893.68,
+            "height": 647.08
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 867.68,
+            "top": 621.08,
+            "width": 893.68,
+            "height": 647.08
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1556,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 90,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 867.68,
+            "top": 621.08,
+            "width": 893.68,
+            "height": 647.08
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 867.68,
+            "top": 621.08,
+            "width": 893.68,
+            "height": 647.08
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2241,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 270,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 867.68,
+            "top": 621.08,
+            "width": 893.68,
+            "height": 647.08
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 867.68,
+            "top": 621.08,
+            "width": 893.68,
+            "height": 647.08
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 2076,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.12,
+            "top": 881.08,
+            "width": 647.12,
+            "height": 894.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.12,
+            "top": 881.08,
+            "width": 647.12,
+            "height": 894.08
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "db428db88dabdaaa81c3c5d2e129007fa09efc2fa24b56145f78fffd631db63d",
+    "text_chars": 7713,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\28\\2806e2d74dcf51e9e0f09727197594f258b7d6495a412347c873c701a09b8eac.v001.txt",
+    "text": "ROYAL COMMISSION INTO \nINSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE \nLETTERS PATENT ISSUED 11 JANUARY 2013 \nSUPPLEMENTARY STATEMENT OF STEPHEN ANTHONY FONTANA \nDate of Document 1 December 2015 \nFiled on behalf of: The State of Victoria \nPrepared by: \nVictorian Government Solicitor's Office \nLevel25 \n121 Exhibition Street \nMelbourne VIC 3000 \nSolicitor's Code: 7977 \nTelephone: +61 3 8684 0444 \nFacsimile: +61 3 8684 0449 \nDX 300077 Melbourne \nRef: 1250885 \nAttention: Stephen Lee \nI, Stephen Anthony Fontana, of 313 Spencer Street, Melbourne, Victoria, Assistant \nCommissioner of Victoria Police can say as follows: \n1. This supplementary statement is made following: \n1.1 evidence given by Father Thomas Doyle to the Royal Commission on \n26 November 2015 about a police investigation in 1993 into \nallegations that Father Searson held a knife to the chest of a young \ngirl and threatened her; 1 \n1.2 the service by the Royal Commission on the State of Victoria of file \nnotes about this incident,2 some of which name two of the \ninvestigating police officers;3 and \n1.3 the discovery of an updated version of the Information Report dated \n30 November 19904 containing new information about Sergeant \nCarroll's investigation into Searson.5 \n1993 Investigation into incident involving Searson and a knife \n2. I am informed that enquiries were made following Father Doyle's evidence of \nthe two named police officers. I am advised that former Senior Constable \nSteve Corrigan: \n1 Transcript ofT M Doyle C13422:44 -C13423:33 (Day C127). \n2 See CTJH.221.06039.0086 R, CTJH.221.06039.0087 R, CTJH.221.06039.0088 R, \nCT JH .221.06039.0079 R and CT JH.222.01011.0066. --\n3 See CTJH.221.06039-:-0079 R, CTJH.221.06039.0087 Rand CTJH.221.06039.0086 R. \n4 VPOL.3037.004.0070 R. ---\n5 - VPOL.3043.025.0084. \n2268067 _ l O\\C \nSTAT.0623.004.0001_R\n-2-\n2.1 was the School Resource Officer at Dandenong in 1993; \n2.2 remembers the Holy Family School and the name of Father Searson, \nbut cannot recall anything else about the 1993 incident involving the \nknife; \n2. 3 remembers that teachers at the school were 'reluctant' to speak to \npolice about Searson but that is all. \n3. lam informed that the other police officer referred to in the file notes is former \nSenior Constable Bill Howitt (not, as appears in these documents, Bill Howard) \nwho has advised that: \n3.1 he was a Senior Constable at Doveton Police at the time, where he \nhad been stationed from around 1988; \n3.2 he remembers the case reasonably well; \n3.3 there were two victims, although he cannot recall their names; \n3.4 he received a call from one of the victim's parents; \n3.5 it was alleged that Searson had held a child at knife point at the \nschool; \n3.6 he took a detailed statement from the victims and witnesses; \n3. 7 he considered it appropriate to interview Searson, which he did; \n3.8 Searson denied the offences and said that the children had \nmisinterpreted why he was holding a knife; \n3.9 Searson's evidence was not that the incident had not happened, but \nrather that there had been a misunderstanding about what was meant \nby his actions; \n3. 10 he found Searson to be the 'coolest most polished' suspect he had \never interviewed (he had been a police officer for roughly eight years \nby that time); \n3.11 he submitted a brief of evidence against Searson for assault with a \nweapon; \n2268067 _ IOIC \nSTAT.0623.004.0002_R\n-3 -\n3.12 the brief was not authorised when the parents of the children indicated \nthat they did not want to proceed with the charges, as they did not \nwant to put their children through the criminal process; and \n3.13 the parents said they made this decision because they were scared of \nSearson and did not want ill-feeling towards the Catholic Church. \n4. I am also informed Howitt recalls that at some point he phoned the Catholic \nChurch to inform it of concerns that he held for the safety of children who had \ncontact with Searson. He also requested that the Church take action against \nSearson to prevent Season from remaining a risk to children. Howitt recalls \nthat he spoke with what he understood at the time were two high ranking \nCatholic clergy-one located in Melbourne and one located in Sydney. \nHowitt recalls that, to his disappointment, he was informed that unless Searson \nwas convicted of an offence, no action would be taken by the Catholic Church \nagainst him. \n5. Howitt does not have any documents about this investigation and can only \nspeak from his memory of the events. \n6. This incident is not referred to in my initial statement to the Royal Commission \ndated 18 November 2015, as none of the records that had been located by \nmembers of Victoria Police regarding Searson referred to this complaint or \ninvestigation. The brief of evidence prepared by former Senior Constable \nHowitt is likely to have been lawfully destroyed in accordance with the Public \nRecords Act 1973 (Vic). \n7. In light of the information about this incident, however, I note the following: \n7.1 the police interview with Searson, referred to in the Target Profile on \nSearson,6 may have been about the 1993 Investigation into this \nincident and, contrary to paragraph 29 of my statement dated 18 \nNovember 2015, not about the allegations made by Julia Stewart, \nalthough this remains unclear; \n7.2 as far as I am aware, there was not (nor is there currently) any \nVictoria Police policy that stipulates that suspects are not to be \ncharged with offences in circumstances where the parents of a child \nvictim do not wish for an alleged perpetrator to be charged. As a \n6 VPOL.3037.004.0001 at .0015. \n2268067_10\\C \nSTAT.0623.004.0003_R\n- 4 -\nmatter of practice, however, this can be an influential factor when \nconsidering whether or not a brief of evidence should be authorised. \nInformation Report dated 27 November 1990 \n8. I am informed that further searches of documents held by Victoria Police -\nspecifically the Crime Department drive on the Victoria Police mainframe \ncomputer - for any historic material relating to Searson led to an updated \nversion of the Information Report dated 27 November 1990 previously \nproduced to the Royal Commission being found.7 \n9. This version of the Information Report contains an entry that appears to have \nbeen made by Sergeant Carroll on 27 December 1990, which provides: \n27.12.90 UPDATE Spoke with Julie Anne STEWART and obtained statement \nfrom same. Nil offences disclosed as previously believed. All SEARSON has \ndone is sit the child on her knee and get the child to kiss them on the cheek. \nSTEWART stated that when she sat on his knee he dragged her up onto his lap \nwhere she felt his erect penis rubbing on her back. Also stated that he patted \nher on the bum as she walked out of the confessional. \nThis happened on two occasions, and on the third, she ran from the \nconfessional in tears when he tried to take her into the box with him. This is the \nreason why she left the school. Julie also stated that other girls had told her that \nthey had to sit on fathers lap whilst they were at reconcilliation. [sic] \nShe will attempt to obtain a few more names in the hope of getting an offence. \n10. It appears from the face of this entry that Sergeant Carroll may have also \nattended at Julie Stewart's house on the date that Constable Condon took her \nstatement. \n11. I am informed that enquiries have been made of Sergeant Caroll. Mr Carroll \nno longer works for Victoria Police and states that he has no recollection of the \ninvestigation into Searson or, in particular, any dealings with Ms Stewart. \nSigned by \nREDACTED \nStephen Anthony Fontana \nat Melbourne this 1st day of December 2015 \n7 See VPOL.3037.004.0070_R. \n2268067_10\\C \nSTAT.0623.004.0004_R",
+    "text_excerpt": "ROYAL COMMISSION INTO \nINSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE \nLETTERS PATENT ISSUED 11 JANUARY 2013 \nSUPPLEMENTARY STATEMENT OF STEPHEN ANTHONY FONTANA \nDate of Document 1 December 2015 \nFiled on behalf of: The State of Victoria \nPrepared by: \nVictorian Government Solicitor's Office \nLevel25 \n121 Exhibition Street \nMelbourne VIC 3000 \nSolicitor's Code: 7977 \nTelephone: +61 3 8684 0444 \nFacsimile: +61 3 8684 0449 \nDX 300077 Melbourne \nRef: 1250885 \nAttention: Stephen Lee \nI, Stephen Anthony Fontana, of 313 Spencer Street, Melbourne, Victoria, Assistant \nCommissioner of Victoria Police can say as follows: \n1. This supplementary statement is made following: \n1.1 evidence given by Father Thomas Doyle to the Royal Commission on \n26 November 2015 about a police investigation in 1993 into \nallegations that Father Searson held a knife to the chest of a young \ngirl and threatened her; 1 \n1.2 the service by the Royal Commission on the State of Victoria of file \nnotes about this incident,2 some of which name two of the \ninvestigating police officers;3 and \n1.3 the discovery of an updated version of the Information Report dated \n30 November 19904 containing new information about Sergeant \nCarroll's investigation into Searson.5 \n1993 Investigation into incident involving Searson and a knife \n2. I am informed that enquiries were made following Father Doyle's evidence of \nthe two named police officers. I am advised that former Senior Constable \nSteve Corrigan: \n1 Transcript ofT M Doyle C13422:44 -C13423:33 (Day C127). \n2 See CTJH.221.06039.0086 R, CTJH.221.06039.0087 R, CTJH.221.06039.0088 R, \nCT JH .221.06039.0079 R and CT JH.222.01011.0066. --\n3 See CTJH.221.06039-:-0079 R, CTJH.221.06039.0087 Rand CTJH.221.06039.0086 R. \n4 VPOL.3037.004.0070 R. ---\n5 - VPOL.3043.025.0084. \n2268067 _ l O\\C \nSTAT.0623.004.0001_R\n-2-\n2.1 was the School Resource Officer at Dandenong in 1993; \n2.2 remembers the Holy Family School and the name of Father Searson, \nbut cannot recall anything else about the 1993 incident involving the \nknife; \n2. 3 remembers that teachers at the school were 'reluctant' to speak to \npolice about Searson but that is all. \n3. lam informed that the other police officer referred to in the file notes is former \nSenior Constable Bill Howitt (not, as appears in these documents, Bill Howard) \nwho has advised that: \n3.1 he was a Senior Constable at Doveton Police at the time, where he \nhad been stationed from around 1988; \n3.2 he remembers the case reasonably well; \n3.3 there were two victims, although he cannot recall their names; \n3.4 he received a call from one of the victim's parents; \n3.5 it was alleged that Searson had held a child at knife point at the \nschool; \n3.6 he took a detailed statement from the victims and witnesses; \n3. 7 he considered it appropriate to interview Searson, which he did; \n3.8 Searson denied the offences and said that the children had \nmisinterpreted why he was holding a knife; \n3.9 Searson's evidence was not that the incident had not happened, but \nrather that there had been a misunderstanding about what was meant \nby his actions; \n3. 10 he found Searson to be the 'coolest most polished' suspect he had \never interviewed (he had been a police officer for roughly eight years \nby that time); \n3.11 he submitted a brief of evidence against Searson for assault with a \nweapon; \n2268067 _ IOIC \nSTAT.0623.004.0002_R\n-3 -\n3.12 the brief was not authorised when the parents of the children indicated \nthat they did not want to proceed with the charges, as they did not \nwant to put their children through the criminal process; and \n3.13 the parents said they made this decision because they were scared of \nSearson and did not want ill-feeling towards the Catholic Church. \n4. I am also informed Howitt recalls that at some point he phoned the Catholic \nChurch to inform it of concerns that he held for the safety of children who had \ncontact with Searson. He also requested that the Church take action against \nSearson to prevent Season from remaining a risk to children. Howitt recalls \nthat he spoke with what he understood at the time were two high ranking \nCatholic clergy-one located in Melbourne and one located in Sydney. \nHowitt recalls that, to his disappointment, he was informed that unless Searson \nwas convicted of an offence, no action would be taken by the Catholic Church \nagainst him. \n5. Howitt does not have any documents about this investigation and can only \nspeak from his memory of the events. \n6. This incident is not referred to in my initial statement to the Royal Commission \ndated 18 November 2015, as none of the records that had been located by \nmembers of Victoria Police regarding Searson referred to this complaint or \ninvestigation. The brief of evidence prepared by former Senior Constable \nHowitt is likely to have been lawfully destroyed in accordance with the Public \nRecords Act 1973 (Vic). \n7. In light of the information about this incident, however, I note the following: \n7.1 the police interview with Searson, referred to in the Target Profile on \nSearson,6 may have been about the 1993 Investigation into this \nincident and, contrary to paragraph 29 of my statement dated 18 \nNovember 2015, not about the allegations made by Julia Stewart, \nalthough this remains unclear; \n7.2 as far as I am aware, there was not (nor is there currently) any \nVictoria Police policy that stipulates that suspects are not to be \ncharged with offences in circumstances where the parents of a child \nvictim do not wish for an alleged perpetrator to be charged. As a \n6 VPOL.3037.004.0001 at .0015. \n2268067_10\\C \nSTAT.0623.004.0003_R\n- 4 -\nmatter of practice, however, this can be an influential factor when \nconsidering whether or not a brief of evidence should be authorised. \nInformation Report dated 27 November 1990 \n8. I am informed that further searches of documents held by Victoria Police -\nspecifically the Crime Department drive on the Victoria Police mainframe \ncomputer - for any historic material relating to Searson led to an updated \nversion of the Information Report dated 27 November 1990 previously \nproduced to the Royal Commission being found.7 \n9. This version of the Information Report contains an entry that appears to have \nbeen made by Sergeant Carroll on 27 December 1990, which provides: \n27.12.90 UPDATE Spoke with Julie Anne STEWART and obtained statement \nfrom same. Nil offences disclosed as previously believed. All SEARSON has \ndone is sit the child on her knee and get the child to kiss them on the cheek. \nSTEWART stated that when she sat on his knee he dragged her up onto his lap \nwhere she felt his erect penis rubbing on her back. Also stated that he patted \nher on the bum as she walked out of the confessional. \nThis happened on two occasions, and on the third, she ran from the \nconfessional in tears when he tried to take her into the box with him. This is the \nreason why she left the school. Julie also stated that other girls had told her that \nthey had to sit on fathers lap whilst they were at reconcilliation. [sic] \nShe will attempt to obtain a few more names in the hope of getting an offence. \n10. It appears from the face of this entry that Sergeant Carroll may have also \nattended at Julie Stewart's house on the date that Constable Condon took her \nstatement. \n11. I am informed that enquiries have been made of Sergeant Caroll. Mr Carroll \nno longer works for Victoria Police and states that he has no recollection of the \ninvestigation into Searson or, in particular, any dealings with Ms Stewart. \nSigned by \nREDACTED \nStephen Anthony Fontana \nat Melbourne this 1st day of December 2015 \n7 See VPOL.3037.004.0070_R. \n2268067_10\\C \nSTAT.0623.004.0004_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06039.0086",
+        "CTJH.221.06039.0087",
+        "CTJH.221.06039.0088"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [
+        "VPOL.3037.004.0070",
+        "VPOL.3043.025.0084",
+        "VPOL.3037.004.0001",
+        "VPOL.3037.004.0070_R"
+      ],
+      "archival_identifiers": [
+        "CTJH.221.06039.0086",
+        "CTJH.221.06039.0087",
+        "CTJH.221.06039.0088",
+        "VPOL.3037.004.0070",
+        "VPOL.3043.025.0084",
+        "VPOL.3037.004.0001",
+        "VPOL.3037.004.0070_R",
+        "CTJH.221.06039",
+        "STAT.0623.004.0001_R",
+        "STAT.0623.004.0002_R",
+        "STAT.0623.004.0003_R",
+        "STAT.0623.004.0004_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "11 JANUARY 2013",
+        "1 December 2015",
+        "26 November 2015",
+        "18 November 2015",
+        "27 November 1990",
+        "27 December 1990"
+      ],
+      "bates_or_control": [
+        "Document",
+        "Ref: 1250885",
+        "file notes",
+        "referred",
+        "documents"
+      ],
+      "agency_names": [
+        "Victoria Police",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "2268067_10\\C"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "ROYAL COMMISSION INTO INSTITUTIONAL RESPONSES TO CHILD SEXUAL ABUSE"
+    ]
+  },
+  "analysis_fingerprint": "21882570f08c645dbb05ab81ab3ed717aba4668e13b85ec1461b167831d885d1",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\28\\2806e2d74dcf51e9e0f09727197594f258b7d6495a412347c873c701a09b8eac.v001.json"
+}

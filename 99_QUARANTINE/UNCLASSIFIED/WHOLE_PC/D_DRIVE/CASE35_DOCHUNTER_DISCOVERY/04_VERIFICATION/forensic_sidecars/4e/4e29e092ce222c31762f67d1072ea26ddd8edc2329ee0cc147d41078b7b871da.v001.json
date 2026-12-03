@@ -1,0 +1,344 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144067.0003636,
+  "sha256": "4e29e092ce222c31762f67d1072ea26ddd8edc2329ee0cc147d41078b7b871da",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0041.0001.0032_R.pdf",
+    "name": "COM.0041.0001.0032_R.pdf",
+    "size": 2820342,
+    "mtime": 1795421612.2796354,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0041.0001.0032_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0041.0001.0032_R.pdf",
+      "retrieved_at": "2026-12-01T16:54:25Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0041.0001.0032_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "COM.0041.0001.0032_R",
+      "COM.0041.0001.0033_R",
+      "COM.0041.0001.0034_R",
+      "COM.0041.0001.0035_R",
+      "COM.0041.0001.0036_R",
+      "COM.0041.0001.0037_R",
+      "COM.0041.0001.0038_R",
+      "COM.0041.0001.0039_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2820342,
+    "encrypted": false,
+    "page_count": 8,
+    "pages_examined": 8,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "50d0cacfe60f3844b0fcab28e959000b",
+        "truncated": false
+      },
+      {
+        "hex": "a953792e89dafd45a94f000a649cfc46",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110161015+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151110161015+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:10 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:10:15",
+      "xmp_modify_date": "2015-11-10T05:10:15",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-10T05:10:15",
+      "xmpmm_document_id": "uuid:22dd56c1-4532-41c7-b55a-cbc1c5d6722f",
+      "xmpmm_instance_id": "uuid:bf7efde4-4a99-4654-88eb-3a0f9ed8c1c8",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 18,
+      "text_pages": 8,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1641,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2246,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2003,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1945,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2325,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1910,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 2039,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 688,
+          "has_text": true,
+          "image_count": 4,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "8669d20415cb08209e140be8f93a2ae67815c043fc5aeeb94609428817cb177d",
+    "text_chars": 14804,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4e\\4e29e092ce222c31762f67d1072ea26ddd8edc2329ee0cc147d41078b7b871da.v001.txt",
+    "text": "PS.1428.001.0001\n·' . . , \nNAME: \nOCCUPATION: Ward Clerk \nSTATES: My full name is j~B_T_D~~~~~~~~~~~_JI · I am 48 years old. My \ndate of birth is REDACTED '45. I live at an address known to the Police. \nI live with my husband. I have three children. \nI was born in Geelong ahd lived there until 1976, when I moved to \nAlbury. I lived at REDACTED Geelong, with my Mother and Father and my \nolder sister, ~IB_T_C~~I · There were also boarders at the house. It was a two \nstorey house and Dad used to rent out some of the rooms. \nI started my school i~ at Sacred Heart College. I remained there until \nGrade 6. I am from a strict Catholic family and we were part of the _St. Mary's \n~~· ~~\"\"\"'-'-· \nParish. Father Naserone FASCIALE was assigned to this Parish and our family knew \nhim well. Father FASCIALE was also assigned to Sacred Heart College. He used to \ncome to the school to hear our confessions, though he wasn't the only Father to \ndo this. Father FASCIALE was a young man. \nI can remember a number of incidents that happened to me involving \n..... ... ' \nFather FASCIALE. I was either 8 or 9 years old. I think I was in either Grade 3 \nor 4. I'm not exactly sure on the year. It was either 1954 or 1955. I can \nremember the school room that I was in though I can't remember who the teacher \nwas. I can vividly remember the room that I used to go to for confession as \nwell. I remember the first time that Father FASCIALE assaulted me. Mum and Dad \nhad. separated· at the time. Father FASCIALE used to walk past our house to go to \nthe Holy Cross Hospital to say Mass. I can't remember how many times he used to \nCOM.0041.0001.0032_R\nPS.1428.001.0001\ngo there, whether it was every morning or once a week. All I can remember is \nseeing him walk past. The Holy Cross Hospital is next door to where I lived. On \nthis particular morning, I can't remember how Father FASCIALE came to be talking \nto Dad. Dad was actually on his was to St. Mary ' s for Mass. I know it wasn't a \nSunday as iBTC land I would have been going with him. Saturday comes into my \nmind though I'm not really sure . I don't know how , but Father FASCIALE ended up \ninside my house. I was in the kitchen, which was downstairs, making my \ngrandmother's tea and tbast. Nana used to come down from Melbourne to look after \nus periodically after Mum and Dad separated. Father FASCIALE came out into the \nkitchen. He was talking to me while I was making Nana's breakfast. I think he \nmay have asked me where Nana was. I told him that she was upstairs in bed. \nFather FASCIALE then held me and kissed me passionately on the lips. I can't \nremember how it happened or where I was standing, all I can remember that he \nkissed me in a way that I was uncomfortable with. I can't remember if Father \nFASCIALE touched me with his hands while he kissed me. After he had done this I \nwalked into the hallway. Father FASCIALE was going and whilst in the hallway he \nkissed me again in the same way as before. I can remember feeling scared though \nin those days I never questioned him as to why he did this . I suppose I just \naccepted it, especially being the age that I was. As he was going he said to me \nthat this was our little secret or words to that effect. I'm sure he thought \nthat I was frightened. \nThe next incident I remember is when I was at school. It was when I \nwas going to confession at school. As a child, I seemed to have confession a lot \nthough my father and also Monsignor CUDMORE has since told me that confession at \nschool was only ever heard once a month. I was in a line in the Cloister . I saw \nFather FASCIALE go into the room where my line was leading. I was terrified. I \ndidn't want to go to confession there. I wanted to go to another line . I was \nreally afraid of the Nuns, so I stayed where I was. The Confessional consisted \n.-.::~>:--..:(.~ .-~~·· ... ~::::: -~{~·· \nCOM.0041.0001.0033_R\nPS.1428.001.0001\n·' \nof a wooden frame with a square in the centre that you could see through. It was \nlike a mesh of some descr.iption and Father FASCIALE was seated behind this. \nAfter hearing my confession he then asked me to come and sit on his knee. I did \nwhat I was told and went and sat on Father FASCIALE's knee. I cannot remember if \nhe did anything to me . I just remember sitting very rigid on his knee . I know \nthat I didn't look him in the face though I felt that his face was very close to \nmine. I can't remember what he was sayi ng to me, if he was saying anything at \nall. I just wanted to get out. It seemed like an eternity that I was sitting on \nhis knee, though it could have only been for a couple of minutes. \nanyone about this . \nI never told \nI can't remember if Father FASCIALE asked me to sit on his knee again. \nI do remember that a Jot of the times that I made my confession at school it was \nto Father FASCIALE. There was around three lines and the students had to line up \nin one of them . Now that I think about it, we were lined up ready for confession \nwhen the Priests came into the room and appeared to select there own line. \nThis is all I can remember as far as Father FASCIALE touching me. I \nhave since been informed by my sister that she was a victim as well to Father \nFASCIALE. IBTC lhas told me that as a child, I told my Nana that Father \nFASCIALE had done these things to me. I cannot recall any of this. I cannot \nrecall telling anyone about what had happened. As far as I was concerned, Father \nFASCIALE and myself were the only ones that knew about it. IBTC I also had \ninformed me that Dad had sat us down and spoke to us both about what Father \nFASCIALE had been doing to us and also how he told Father O'REGAN at St. Mary's \nChurch about it. I cannot remember talking to Dad about it. \nOver the years, I blocked this part of my life out. Due to these \nincidents with Father FASCIALE and ~Y parents separating, I had a traumatic \nCOM.0041.0001.0034_R\nPS.1428.001.0001\nchildhood and I didn't want to recall any of it. It wasn't until 1984 that I \nbegan seeing a Family Therapist. I began seeing Elizabeth O'LOUGHLIN on a \nregular basis right through to 1987 . This was due to a number of anxiety and \npanic attacks that I had had over the years . I felt that this helped and \nElizabeth made me go back over my childhood years. \nAfter this my anxiety and panic attacks seemed to stop. I felt well \nand seemed coping okay. They then started again in approximately 1989. I \nimmediately tried to see Elizabeth again though she was booked out for some time . \nMarilyn BRIDESON, a psychologist, · was recommended to me and I have been seeing \nher since then. She also made me go back to childhood and she was able to \nrelease parts of my life that I had blocked out. I asked my sister to come and \nsee Marilyn with me as I felt that ~[ B_T_c_~[ would remember more about the abuse . \n~TC [come along with me to one of my sessions and was able to fill in the gaps. \nIt was Marilyn who found out where Father FASCIALE was. I don't know how she did \nit. Marilyn told me that Father FASCIALE was still a practising Priest at St . \nAugustines in Yarraville. I was horrified. I told ~I B_T_C_~l and it was at that \npoint that [BTC [suggested that we should go the Cathedral and do something . \nabout it. I agreed with IBTC [. \nDuring this time, I found out the a work colleague _who wasn 1 t from \nGeelong had also had experienced abuse from Father FASCIALE . Her name is [BTA [ \nfTA ! At ~hat stage, she too hadn 1 t told anyone about it .. Only her mother. \nShe has since contacted the Police, like IBTC land I, and is making a statement \nto Knox C.P . S. \n[BTC [ w~nt to St . Patricks Cathedral in East Melbourne in December \n1992. I don 1 t remember who she saw. I was supposed to go in to the Cathedral at \na later date to tell my version and I wasn't able to bring myself to do it. \nCOM.0041.0001.0035_R\nPS.1428.001.0001\nAfter .several months had passed, I was feeling as though I was letting my sister \ndown. I rang up the Cathedral. I think it was about July or August , 1993. I \nspoke to Monsignor CUDMORE. I explained why I hadn't been in and he expressed \nhis concern and was glad that I was able to come forth and talk about it. IBTC \n~--~ \nand I then went in together to see Monsignor CUDMORE. I think it was about \nAugust, 1993. I gave a statement to Monsignor CUDMORE. It contained all of what \nI could remember to the best of my knowledge about Father FASCIALE. I never \nreceived a copy of this. I also. talked to him about being reimbursed for my \ntherapy expenses over the years. He led me to believe that this would happen. \nMonsignor CUDMORE asked if he could talk to my work friend, IBTA I· who also had \nbeen abused by Father FASCIALE and see if she would be willing to see him. My \nfriend attended at a later date and also gave a statement to Monsignor CUDMORE. \nMonsignor CUDMORE asked IBTC land I what we would like to happen to Father \nFASCIALE and we both wanted him out of the Priest hood. Monsignor CUDMORE stated \nthat he would have to give Father FASCIALE the opportunity to give his side of \nthe story. IBTC I· myself and~ere then asked to attend a meeting with \nFather FASCIALE at the Cathedral. We all agreed. This meeting occured in \nDecember,. 1993. The three of us attended. ~IB_T_C_~I and I had our father with us \nalso. There was another Priest present who was introduced as their legal \nrepresentative. My first sighting of Father FASCIALE was that I felt sorry for \nhim. This was very emotional for the three of us. Father FASCIALE sat there \nlooking very withdrawn. He looked like he was in his late 1 60 1 s. Monsignor \nCUDMORE presented the case to him. Father FASCIALE said that he couldn't \nremember. 'He said that he was very sorry and that the devil must have got into \nhim. I asked Monsignor CUDMORE to read out the letter that my Psychologist had \ngiven me. Monsignor CUDMORE did this and afterwards I told Father FASCIALE that \nI hoped one day that God would forgive him. Father FASCIALE was crying during \nthis time. At some stage, Monsignor CUDMORE asked the three of us if we would \nmind if Father FASCIALE could continue his duties until Christmas. Monsignor \nCOM.0041.0001.0036_R\nPS.1428.001.0001\nCUDMORE explained that Father FASCIALE had cancer and would we mind if the Church \nretired him on that basis rather than him being exposed as a sex offender. We \nall agreed with this. Monsignor CUDMORE told us that he would let us know when \nthis would happen. \nI didn't hear from Monsignor CUDMORE, so I wrote to him in January this \nyear. I stated in it that I wanted compensation for the pain and suffering that \nI had received. I also stated that I had heard that the Church was reluctant to \npay out for these offences, so if I needed legal representation, would he be kind \nenough to let me know. Monsignor CUDMORE replied apologising for not having \nwritten to me eal'lier as he had been on holidays. He told me that Father \nFASCIALE had been removed from the Priest hood. He thanked me for the courage \nthat I had shown and with the ongoing therapy, I would eventually be able to put \nit all behind me. He also stated that although I had the right to have legal \nrepresentation, it would not be necessary. He also stated as far as compensation \nwas concerned, it was hard to determine monetary value for pain and suffering \nthat I had received and that soon as he had received advice he would contact me. \nAfter five weeks had passed, I had heard nothing. So I wrote to him \nagain. This was in the middle of March, this year. I stated 'that I was \ndisappointed that I hadn't heard anything and that I was still having difficulty \ncoming to terms with what had happened. I told him that l was going to Mass with \na supportive friend and that after sitting through a sermon from an elderly \nPriest, who I found most offensive, my anxiety started to return and I had not \nbeen back to Mass since. I asked him if he could please let me know as soon as \npossible what was happening as I was finding it difficult to keep talking about \nit. \nI did not receive any reply. \nCOM.0041.0001.0037_R\nPS.1428.001.0001\nIBTA I's mother happened to listen to a radio station who was \ninterviewing someone from Broken Rights . After listening to the programme, she \ncontacted Broken Rights directly. She told them what had happened to lBTA land \nalso ~I B_T_c _ _ ~l and I. Broken Rights then contacted me about three to four weeks \nago. I spoke to Chris WILDING and Bernard. I am unsure of B'ernard' s surname. \nThey then investigated Father FASCIALE and advised us to seek legal action \nthrough the Police. ~IB_T_c __ I and I have sought help from Slater and Gordon \nSolicitors. Slater and Gordon have agreed to act on our behalf in seeking \ncompensation from the Catholic Church for negligence. \n~mother rang and spoke to Neil MITCHELL on 3AW on Monday the 23rd \nof May, 1994. I listened to this programme. She stated to MITCHELL what had \nhappened to IBTA land that maybe if the Church had done something about it when it \nwas first brought to their attention, all those years ago, it could have been \navoided. MITCHELL also spoke to Chris WILDING from Broken Rights. MITCHELL \nstated that they had tried to get Monsignor CUDMORE on the phone though they were \nunsuccessful. Then that day in the P.M. addition of the Heralp Sun, Monsignor \nCUDMORE had submitted an article. It more or less stated that it was sad for the \nPriest and the victims of the events that happened. It stated that on~ of the \nvictim's involved who had been having therapy, was going to be sent a $5,000 \ncheque for therapy expenses. I assumed that this victim was me and that this was \nthe first time that I had ever heard any mention or figure for my compensation. \nTo this day, I still haven't heard anything from the Church. \nAs a result of the lack of communication from Monsignor CUDMORE my \nfaith has been totally destroyed with the Catholic Church. At the moment, I do \n· ·- --~~-\nnot want to walk into a Catholic Church and I feel that the heirachy of the \nCatholic Church are all corrupt and are only concerned with themselves and not \nCOM.0041.0001.0038_R\nPS.1428.001.0001\nworried what's happened to our lives. I feel that they are trying to sweep this \nunder the carpet and that it will go away itself. I think that the Catholic \nChurch played on my sympathy . \nStatement taken and signature witnessed \nby me at Geelong Police Station on \n27/5/94 at \nKaren L. GREEN \nSenior Constable 27308 \nI hereby acknowledge that thi~ statement is true and correct and I make it in the \nbelief that a person making a false statement in the circumstances is liable to \nthe penalties of perjury. \nIBTD \nAcknowledgement taken and signature \nwitnessed by me at Geelong Police Station \non 27/5/94 at \nKaren L. GREEN \nSenior Constable 27308 \nCOM.0041.0001.0039_R",
+    "text_excerpt": "PS.1428.001.0001\n·' . . , \nNAME: \nOCCUPATION: Ward Clerk \nSTATES: My full name is j~B_T_D~~~~~~~~~~~_JI · I am 48 years old. My \ndate of birth is REDACTED '45. I live at an address known to the Police. \nI live with my husband. I have three children. \nI was born in Geelong ahd lived there until 1976, when I moved to \nAlbury. I lived at REDACTED Geelong, with my Mother and Father and my \nolder sister, ~IB_T_C~~I · There were also boarders at the house. It was a two \nstorey house and Dad used to rent out some of the rooms. \nI started my school i~ at Sacred Heart College. I remained there until \nGrade 6. I am from a strict Catholic family and we were part of the _St. Mary's \n~~· ~~\"\"\"'-'-· \nParish. Father Naserone FASCIALE was assigned to this Parish and our family knew \nhim well. Father FASCIALE was also assigned to Sacred Heart College. He used to \ncome to the school to hear our confessions, though he wasn't the only Father to \ndo this. Father FASCIALE was a young man. \nI can remember a number of incidents that happened to me involving \n..... ... ' \nFather FASCIALE. I was either 8 or 9 years old. I think I was in either Grade 3 \nor 4. I'm not exactly sure on the year. It was either 1954 or 1955. I can \nremember the school room that I was in though I can't remember who the teacher \nwas. I can vividly remember the room that I used to go to for confession as \nwell. I remember the first time that Father FASCIALE assaulted me. Mum and Dad \nhad. separated· at the time. Father FASCIALE used to walk past our house to go to \nthe Holy Cross Hospital to say Mass. I can't remember how many times he used to \nCOM.0041.0001.0032_R\nPS.1428.001.0001\ngo there, whether it was every morning or once a week. All I can remember is \nseeing him walk past. The Holy Cross Hospital is next door to where I lived. On \nthis particular morning, I can't remember how Father FASCIALE came to be talking \nto Dad. Dad was actually on his was to St. Mary ' s for Mass. I know it wasn't a \nSunday as iBTC land I would have been going with him. Saturday comes into my \nmind though I'm not really sure . I don't know how , but Father FASCIALE ended up \ninside my house. I was in the kitchen, which was downstairs, making my \ngrandmother's tea and tbast. Nana used to come down from Melbourne to look after \nus periodically after Mum and Dad separated. Father FASCIALE came out into the \nkitchen. He was talking to me while I was making Nana's breakfast. I think he \nmay have asked me where Nana was. I told him that she was upstairs in bed. \nFather FASCIALE then held me and kissed me passionately on the lips. I can't \nremember how it happened or where I was standing, all I can remember that he \nkissed me in a way that I was uncomfortable with. I can't remember if Father \nFASCIALE touched me with his hands while he kissed me. After he had done this I \nwalked into the hallway. Father FASCIALE was going and whilst in the hallway he \nkissed me again in the same way as before. I can remember feeling scared though \nin those days I never questioned him as to why he did this . I suppose I just \naccepted it, especially being the age that I was. As he was going he said to me \nthat this was our little secret or words to that effect. I'm sure he thought \nthat I was frightened. \nThe next incident I remember is when I was at school. It was when I \nwas going to confession at school. As a child, I seemed to have confession a lot \nthough my father and also Monsignor CUDMORE has since told me that confession at \nschool was only ever heard once a month. I was in a line in the Cloister . I saw \nFather FASCIALE go into the room where my line was leading. I was terrified. I \ndidn't want to go to confession there. I wanted to go to another line . I was \nreally afraid of the Nuns, so I stayed where I was. The Confessional consisted \n.-.::~>:--..:(.~ .-~~·· ... ~::::: -~{~·· \nCOM.0041.0001.0033_R\nPS.1428.001.0001\n·' \nof a wooden frame with a square in the centre that you could see through. It was \nlike a mesh of some descr.iption and Father FASCIALE was seated behind this. \nAfter hearing my confession he then asked me to come and sit on his knee. I did \nwhat I was told and went and sat on Father FASCIALE's knee. I cannot remember if \nhe did anything to me . I just remember sitting very rigid on his knee . I know \nthat I didn't look him in the face though I felt that his face was very close to \nmine. I can't remember what he was sayi ng to me, if he was saying anything at \nall. I just wanted to get out. It seemed like an eternity that I was sitting on \nhis knee, though it could have only been for a couple of minutes. \nanyone about this . \nI never told \nI can't remember if Father FASCIALE asked me to sit on his knee again. \nI do remember that a Jot of the times that I made my confession at school it was \nto Father FASCIALE. There was around three lines and the students had to line up \nin one of them . Now that I think about it, we were lined up ready for confession \nwhen the Priests came into the room and appeared to select there own line. \nThis is all I can remember as far as Father FASCIALE touching me. I \nhave since been informed by my sister that she was a victim as well to Father \nFASCIALE. IBTC lhas told me that as a child, I told my Nana that Father \nFASCIALE had done these things to me. I cannot recall any of this. I cannot \nrecall telling anyone about what had happened. As far as I was concerned, Father \nFASCIALE and myself were the only ones that knew about it. IBTC I also had \ninformed me that Dad had sat us down and spoke to us both about what Father \nFASCIALE had been doing to us and also how he told Father O'REGAN at St. Mary's \nChurch about it. I cannot remember talking to Dad about it. \nOver the years, I blocked this part of my life out. Due to these \nincidents with Father FASCIALE and ~Y parents separating, I had a traumatic \nCOM.0041.0001.0034_R\nPS.1428.001.0001\nchildhood and I didn't want to recall any of it. It wasn't until 1984 that I \nbegan seeing a Family Therapist. I began seeing Elizabeth O'LOUGHLIN on a \nregular basis right through to 1987 . This was due to a number of anxiety and \npanic attacks that I had had over the years . I felt that this helped and \nElizabeth made me go back over my childhood years. \nAfter this my anxiety and panic attacks seemed to stop. I felt well \nand seemed coping okay. They then started again in approximately 1989. I \nimmediately tried to see Elizabeth again though she was booked out for some time . \nMarilyn BRIDESON, a psychologist, · was recommended to me and I have been seeing \nher since then. She also made me go back to childhood and she was able to \nrelease parts of my life that I had blocked out. I asked my sister to come and \nsee Marilyn with me as I felt that ~[ B_T_c_~[ would remember more about the abuse . \n~TC [come along with me to one of my sessions and was able to fill in the gaps. \nIt was Marilyn who found out where Father FASCIALE was. I don't know how she did \nit. Marilyn told me that Father FASCIALE was still a practising Priest at St . \nAugustines in Yarraville. I was horrified. I told ~I B_T_C_~l and it was at that \npoint that [BTC [suggested that we should go the Cathedral and do something . \nabout it. I agreed with IBTC [. \nDuring this time, I found out the a work colleague _who wasn 1 t from \nGeelong had also had experienced abuse from Father FASCIALE . Her name is [BTA [ \nfTA ! At ~hat stage, she too hadn 1 t told anyone about it .. Only her mother. \nShe has since contacted the Police, like IBTC land I, and is making a statement \nto Knox C.P . S. \n[BTC [ w~nt to St . Patricks Cathedral in East Melbourne in December \n1992. I don 1 t remember who she saw. I was supposed to go in to the Cathedral at \na later date to tell my version and I wasn't able to bring myself to do it. \nCOM.0041.0001.0035_R\nPS.1428.001.0001\nAfter .several months had passed, I was feeling as though I was letting my sister \ndown. I rang up the Cathedral. I think it was about July or August , 1993. I \nspoke to Monsignor CUDMORE. I explained why I hadn't been in and he expressed \nhis concern and was glad that I was able to come forth and talk about it. IBTC \n~--~ \nand I then went in together to see Monsignor CUDMORE. I think it was about \nAugust, 1993. I gave a statement to Monsignor CUDMORE. It contained all of what \nI could remember to the best of my knowledge about Father FASCIALE. I never \nreceived a copy of this. I also. talked to him about being reimbursed for my \ntherapy expenses over the years. He led me to believe that this would happen. \nMonsignor CUDMORE asked if he could talk to my work friend, IBTA I· who also had \nbeen abused by Father FASCIALE and see if she would be willing to see him. My \nfriend attended at a later date and also gave a statement to Monsignor CUDMORE. \nMonsignor CUDMORE asked IBTC land I what we would like to happen to Father \nFASCIALE and we both wanted him out of the Priest hood. Monsignor CUDMORE stated \nthat he would have to give Father FASCIALE the opportunity to give his side of \nthe story. IBTC I· myself and~ere then asked to attend a meeting with \nFather FASCIALE at the Cathedral. We all agreed. This meeting occured in \nDecember,. 1993. The three of us attended. ~IB_T_C_~I and I had our father with us \nalso. There was another Priest present who was introduced as their legal \nrepresentative. My first sighting of Father FASCIALE was that I felt sorry for \nhim. This was very emotional for the three of us. Father FASCIALE sat there \nlooking very withdrawn. He looked like he was in his late 1 60 1 s. Monsignor \nCUDMORE presented the case to him. Father FASCIALE said that he couldn't \nremember. 'He said that he was very sorry and that the devil must have got into \nhim. I asked Monsignor CUDMORE to read out the letter that my Psychologist had \ngiven me. Monsignor CUDMORE did this and afterwards I told Father FASCIALE that \nI hoped one day that God would forgive him. Father FASCIALE was crying during \nthis time. At some stage, Monsignor CUDMORE asked the three of us if we would \nmind if Father FASCIALE could continue his duties until Christmas. Monsignor \nCOM.0041.0001.0036_R\nPS.1428.001.0001\nCUDMORE explained that Father FASCIALE had cancer and would we mind if the Church \nretired him on that basis rather than him being exposed as a sex offender. We \nall agreed with this. Monsignor CUDMORE told us that he would let us know when \nthis would happen. \nI didn't hear from Monsignor CUDMORE, so I wrote to him in January this \nyear. I stated in it that I wanted compensation for the pain and suffering that \nI had received. I also stated that I had heard that the Church was reluctant to \npay out for these offences, so if I needed legal representation, would he be kind \nenough to let me know. Monsignor CUDMORE replied apologising for not having \nwritten to me eal'lier as he had been on holidays. He told me that Father \nFASCIALE had been removed from the Priest hood. He thanked me for the courage \nthat I had shown and with the ongoing therapy, I would eventually be able to put \nit all behind me. He also stated that although I had the right to have legal \nrepresentation, it would not be necessary. He also stated as far as compensation \nwas concerned, it was hard to determine monetary value for pain and suffering \nthat I had received and that soon as he had received advice he would contact me. \nAfter five weeks had passed, I had heard nothing. So I wrote to him \nagain. This was in the middle of March, this year. I stated 'that I was \ndisappointed that I hadn't heard anything and that I was still having difficulty \ncoming to terms with what had happened. I told him that l was going to Mass with \na supportive friend and that after sitting through a sermon from an elderly \nPriest, who I found most offensive, my anxiety started to return and I had not \nbeen back to Mass since. I asked him if he could please let me know as soon as \npossible what was happening as I was finding it difficult to keep talking about \nit. \nI did not receive any reply. \nCOM.0041.0001.0037_R\nPS.1428.001.0001\nIBTA I's mother happened to listen to a radio station who was \ninterviewing someone from Broken Rights . After listening to the programme, she \ncontacted Broken Rights directly. She told them what had happened to lBTA land \nalso ~I B_T_c _ _ ~l and I. Broken Rights then contacted me about three to four weeks \nago. I spoke to Chris WILDING and Bernard. I am unsure of B'ernard' s surname. \nThey then investigated Father FASCIALE and advised us to seek legal action \nthrough the Police. ~IB_T_c __ I and I have sought help from Slater and Gordon \nSolicitors. Slater and Gordon have agreed to act on our behalf in seeking \ncompensation from the Catholic Church for negligence. \n~mother rang and spoke to Neil MITCHELL on 3AW on Monday the 23rd \nof May, 1994. I listened to this programme. She stated to MITCHELL what had \nhappened to IBTA land that maybe if the Church had done something about it when it \nwas first brought to their attention, all those years ago, it could have been \navoided. MITCHELL also spoke to Chris WILDING from Broken Rights. MITCHELL \nstated that they had tried to get Monsignor CUDMORE on the phone though they were \nunsuccessful. Then that day in the P.M. addition of the Heralp Sun, Monsignor \nCUDMORE had submitted an article. It more or less stated that it was sad for the \nPriest and the victims of the events that happened. It stated that on~ of the \nvictim's involved who had been having therapy, was going to be sent a $5,000 \ncheque for therapy expenses. I assumed that this victim was me and that this was \nthe first time that I had ever heard any mention or figure for my compensation. \nTo this day, I still haven't heard anything from the Church. \nAs a result of the lack of communication from Monsignor CUDMORE my \nfaith has been totally destroyed with the Catholic Church. At the moment, I do \n· ·- --~~-\nnot want to walk into a Catholic Church and I feel that the heirachy of the \nCatholic Church are all corrupt and are only concerned with themselves and not \nCOM.0041.0001.0038_R\nPS.1428.001.0001\nworried what's happened to our lives. I feel that they are trying to sweep this \nunder the carpet and that it will go away itself. I think that the Catholic \nChurch played on my sympathy . \nStatement taken and signature witnessed \nby me at Geelong Police Station on \n27/5/94 at \nKaren L. GREEN \nSenior Constable 27308 \nI hereby acknowledge that thi~ statement is true and correct and I make it in the \nbelief that a person making a false statement in the circumstances is liable to \nthe penalties of perjury. \nIBTD \nAcknowledgement taken and signature \nwitnessed by me at Geelong Police Station \non 27/5/94 at \nKaren L. GREEN \nSenior Constable 27308 \nCOM.0041.0001.0039_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "COM.0041.0001.0032_R",
+        "COM.0041.0001.0033_R",
+        "COM.0041.0001.0034_R",
+        "COM.0041.0001.0035_R",
+        "COM.0041.0001.0036_R",
+        "COM.0041.0001.0037_R",
+        "COM.0041.0001.0038_R",
+        "COM.0041.0001.0039_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "27/5/94"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "PS.1428.001.0001",
+        "Karen L. GREEN",
+        "Senior Constable 27308"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "classified",
+        "pii",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "classified",
+      "pii",
+      "redacted"
+    ],
+    "title_candidates": [
+      "PS.1428.001.0001 ·'"
+    ]
+  },
+  "analysis_fingerprint": "c213dd6b7c49734d0c6a8787a20c278df20a6f80583cfc83b4f62b0afef8e226",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\4e\\4e29e092ce222c31762f67d1072ea26ddd8edc2329ee0cc147d41078b7b871da.v001.json"
+}

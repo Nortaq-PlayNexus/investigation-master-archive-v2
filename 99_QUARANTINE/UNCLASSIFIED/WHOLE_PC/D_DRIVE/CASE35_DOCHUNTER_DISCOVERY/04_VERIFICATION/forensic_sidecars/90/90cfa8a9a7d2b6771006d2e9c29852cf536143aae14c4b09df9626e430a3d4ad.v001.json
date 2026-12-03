@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158410.785821,
+  "sha256": "90cfa8a9a7d2b6771006d2e9c29852cf536143aae14c4b09df9626e430a3d4ad",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0024.pdf",
+    "name": "CTJH.222.01020.0024.pdf",
+    "size": 267969,
+    "mtime": 1795424504.2058146,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0024.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0024.pdf",
+      "retrieved_at": "2026-12-01T20:53:30Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0024.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01020.0024",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0024.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0024.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 267969,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "0dfe8c61af68c14fada65e50da6b6c85",
+        "truncated": false
+      },
+      {
+        "hex": "fd9e29ad3733e5489eef217b3da5356b",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151016144555+11'00'",
+      "/Creator": "Canon iR-ADV C5250  PDF",
+      "/ModDate": "D:20151016144555+11'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-10-16T03:45:55",
+      "xmp_modify_date": "2015-10-16T03:45:55",
+      "xmp_creator_tool": "Canon iR-ADV C5250  PDF",
+      "xmp_metadata_date": "2015-10-16T03:45:55",
+      "xmpmm_document_id": "uuid:921bef62-5f9f-4998-be3f-879b0cb1bdac",
+      "xmpmm_instance_id": "uuid:9f3e3b29-8129-484a-b8fd-24869f611d5d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 750,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.44,
+            "width": 595.2,
+            "height": 841.44
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.44,
+            "width": 595.2,
+            "height": 841.44
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "775ac84791b0dbedb9a9b6559f65c36537c1df47900a2228681bc9ee16bcf689",
+    "text_chars": 750,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\90\\90cfa8a9a7d2b6771006d2e9c29852cf536143aae14c4b09df9626e430a3d4ad.v001.txt",
+    "text": "<:?( . ) / \n/> ·-'I I·--·. \nr, ,J '\n1 \nI 0 t, \n. ~ ., \n. ' \nReverend T.M. Doyle, \nDirector of Catholic Education. \nDear Father Doyle, \nr \n. .. \nSt. Patrick' s Cathedral. \nMelbourne Vie .. 3002 \n3rd November, 1986. \nEnclosed herewith is a copy of a letter, \ndated 29th October, 1986, received from a person whose \nsignature is indecipherable and written, interestingly, on \nbehalf of the Wantirna South Principal's Fraternal. It must \nbe an interesting Fraternal to belong to the Principal of \nWantirna South -whatever that means. \nI would welcome your advice as to any \nprocedure you would recommend to me. \nWith cordial greetings and best wishes, \nI remain, \nYours ?erely in Christ, \nARCHB SHOP OF MELBOURNE \nI \n·----.._} \nEncl. CTJH.222.01020.0024\n",
+    "text_excerpt": "<:?( . ) / \n/> ·-'I I·--·. \nr, ,J '\n1 \nI 0 t, \n. ~ ., \n. ' \nReverend T.M. Doyle, \nDirector of Catholic Education. \nDear Father Doyle, \nr \n. .. \nSt. Patrick' s Cathedral. \nMelbourne Vie .. 3002 \n3rd November, 1986. \nEnclosed herewith is a copy of a letter, \ndated 29th October, 1986, received from a person whose \nsignature is indecipherable and written, interestingly, on \nbehalf of the Wantirna South Principal's Fraternal. It must \nbe an interesting Fraternal to belong to the Principal of \nWantirna South -whatever that means. \nI would welcome your advice as to any \nprocedure you would recommend to me. \nWith cordial greetings and best wishes, \nI remain, \nYours ?erely in Christ, \nARCHB SHOP OF MELBOURNE \nI \n·----.._} \nEncl. CTJH.222.01020.0024\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01020.0024"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01020.0024"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<0DFE8C61AF68C14FADA65E50DA6B6C85><FD9E29AD3733E5489EEF217B3DA5356B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "<:?( . ) / /> ·-'I I·--·"
+    ]
+  },
+  "analysis_fingerprint": "b89e8db9d203ec56594816cb8087bd56df02b6cd3554148df6372f2619d0cb37",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\90\\90cfa8a9a7d2b6771006d2e9c29852cf536143aae14c4b09df9626e430a3d4ad.v001.json"
+}

@@ -1,0 +1,183 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156352.6845963,
+  "sha256": "34a58c1e7334c403b1aefb4f910fa32c722daaa5b4b33364ec6050283f4ba079",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0223.pdf",
+    "name": "CTJH.221.14002.0223.pdf",
+    "size": 40427,
+    "mtime": 1795423827.457657,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0223.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0223.pdf",
+      "retrieved_at": "2026-12-01T20:19:12Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0223.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0223",
+      "CTJH.221.14002.0224",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0223.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0223.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 40427,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "b863417aad78242622187d3aefa365a1",
+        "truncated": false
+      },
+      {
+        "hex": "9acc0ee05cf479468f3cad4f333b984c",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20121212082625+11'00'",
+      "/ModDate": "D:20151119092820+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0223",
+      "/csft_bates_NumEnd": "0224",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2012-12-11T21:26:25",
+      "xmp_modify_date": "2015-11-18T22:28:20",
+      "xmp_metadata_date": "2015-11-18T22:28:20",
+      "xmpmm_document_id": "uuid:f81d19c7-9bf9-4053-822d-5b4657bd6759",
+      "xmpmm_instance_id": "uuid:59255c1d-078a-40e2-be3d-687b55f9bd3f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 964,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 838.56,
+            "width": 591.36,
+            "height": 838.56
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.36,
+            "top": 838.56,
+            "width": 591.36,
+            "height": 838.56
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 55,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.48,
+            "width": 591.84,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 591.84,
+            "top": 840.48,
+            "width": 591.84,
+            "height": 840.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "bf714702416e63bd1c7e0bc02572cdbc125d0eb58f722ed41a57bf0fec69fe69",
+    "text_chars": 1020,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\34\\34a58c1e7334c403b1aefb4f910fa32c722daaa5b4b33364ec6050283f4ba079.v001.txt",
+    "text": "CTJH.221.14002.0223\n.. .. \nUNDERTAKING \nTO: The Most Reverend Dr George pell \nArchbishop of Melbourne \n1. I will be faithful to my duties as a priest of the \nArchdiocese. \n2. I will not abuse the trust that Your Grace is \nplacing in me. \n3. I will remain celibate. \n4. I will avoid situations that could tempt me to \nengage in sexual activity. \n5. I will avoid situations that might place me and \nothers at risk of sexual activity. \n6. I will remain under such medical supervision as my \nmedical advisors recommend. \n7. I will submit to such medical and psychological \ntreatment and direction as is prescribed for me. \n8. I will remain under such pastoral supervision as \nYour Grace deems appropriate. \n9. If I become \nundertakings, \ntemptations \nadvisers. \ntempted to breach \nI will reveal \nwith my medical \nany of the above \nand discuss my \nand spiritual \n10. I will renew these undertakings in 12 months time \nand thereafter as required by you. \nBarry Robinson \nCTJH.221.14002.0224\ni1 5 Ht\\R 19g.s \n14 5 ', t1AR 1S21 ",
+    "text_excerpt": "CTJH.221.14002.0223\n.. .. \nUNDERTAKING \nTO: The Most Reverend Dr George pell \nArchbishop of Melbourne \n1. I will be faithful to my duties as a priest of the \nArchdiocese. \n2. I will not abuse the trust that Your Grace is \nplacing in me. \n3. I will remain celibate. \n4. I will avoid situations that could tempt me to \nengage in sexual activity. \n5. I will avoid situations that might place me and \nothers at risk of sexual activity. \n6. I will remain under such medical supervision as my \nmedical advisors recommend. \n7. I will submit to such medical and psychological \ntreatment and direction as is prescribed for me. \n8. I will remain under such pastoral supervision as \nYour Grace deems appropriate. \n9. If I become \nundertakings, \ntemptations \nadvisers. \ntempted to breach \nI will reveal \nwith my medical \nany of the above \nand discuss my \nand spiritual \n10. I will renew these undertakings in 12 months time \nand thereafter as required by you. \nBarry Robinson \nCTJH.221.14002.0224\ni1 5 Ht\\R 19g.s \n14 5 ', t1AR 1S21 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.14002.0223",
+        "CTJH.221.14002.0224"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.14002.0223",
+        "CTJH.221.14002.0224"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<B863417AAD78242622187D3AEFA365A1><9ACC0EE05CF479468F3CAD4F333B984C>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.14002.0223"
+    ]
+  },
+  "analysis_fingerprint": "44e254d4423eb28faa6fe9ba505827ccf67b916212c495ea6eed957c08e96995",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\34\\34a58c1e7334c403b1aefb4f910fa32c722daaa5b4b33364ec6050283f4ba079.v001.json"
+}

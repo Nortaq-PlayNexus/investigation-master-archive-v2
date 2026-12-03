@@ -1,0 +1,157 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149040.5931575,
+  "sha256": "0ea56b328199a6ea1872441c7c429fbcc8b10444fe70ea3d33435ff774f6b37a",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0305.pdf",
+    "name": "CTJH.221.06044.0305.pdf",
+    "size": 30247,
+    "mtime": 1795422619.9468312,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0305.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0305.pdf",
+      "retrieved_at": "2026-12-01T18:17:20Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0305.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0305",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0305.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0305.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 30247,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "7d268e9a2bf056439f38ec42a8ebbbdf",
+        "truncated": false
+      },
+      {
+        "hex": "9f0d21669673d24390cbc46bfbdeaf6e",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155451+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155451+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:51",
+      "xmp_modify_date": "2015-11-10T04:54:51",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:51",
+      "xmpmm_document_id": "uuid:f3fe796f-4164-4df5-b68b-c0cd9f7b8914",
+      "xmpmm_instance_id": "uuid:d97b689e-f681-4b47-9415-088c2f1454c7",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1037,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 840.48,
+            "width": 590.88,
+            "height": 840.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 590.88,
+            "top": 840.48,
+            "width": 590.88,
+            "height": 840.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e1c34a827c1e293bd776c24e622d609fe67a8fd29a3b6499ddb95346eda43381",
+    "text_chars": 1037,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0e\\0ea56b328199a6ea1872441c7c429fbcc8b10444fe70ea3d33435ff774f6b37a.v001.txt",
+    "text": "CTJH.221.06044.0305\n• \n• \nReverend N Fasciale PP \nSt Augustine's Parish \n71 Somerville Road \nYARRAVILLE VIC 3013 \nDear Father Fasciale, \nSt. Patrick's Cathedral \nMelbourne Vic 3002 \n10 December 1993 \nThe anguish of soul in which you wrote your letter \nof 6th December, 1993, comes through clearly. That is \nmost understandable. It is a sad event indeed for someone \nwho has so invested himself and his energies into serving \nthe people of his parish to realise that the time has come \nthat he must bid them farewell. \nThe letter of your doctor, Dr. John Lamont, of 6th \nDecember, 1993, clearly presents the picture that no other \ncourse of action is open to you. I hope and pray that \nunder his direction the condition which necessitates your \nresignation will be alleviated or arrested. \naction \nPriest \neffect \nIn the circumstances, I see no other course of \nopen to me but to accept your resignation as Parish \nof St. Augustine's Parish, Yarraville, to take \non 30th December, 1993. \nWith cordial greetings remain, \n-\nP OF MELBOURNEl ",
+    "text_excerpt": "CTJH.221.06044.0305\n• \n• \nReverend N Fasciale PP \nSt Augustine's Parish \n71 Somerville Road \nYARRAVILLE VIC 3013 \nDear Father Fasciale, \nSt. Patrick's Cathedral \nMelbourne Vic 3002 \n10 December 1993 \nThe anguish of soul in which you wrote your letter \nof 6th December, 1993, comes through clearly. That is \nmost understandable. It is a sad event indeed for someone \nwho has so invested himself and his energies into serving \nthe people of his parish to realise that the time has come \nthat he must bid them farewell. \nThe letter of your doctor, Dr. John Lamont, of 6th \nDecember, 1993, clearly presents the picture that no other \ncourse of action is open to you. I hope and pray that \nunder his direction the condition which necessitates your \nresignation will be alleviated or arrested. \naction \nPriest \neffect \nIn the circumstances, I see no other course of \nopen to me but to accept your resignation as Parish \nof St. Augustine's Parish, Yarraville, to take \non 30th December, 1993. \nWith cordial greetings remain, \n-\nP OF MELBOURNEl "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0305"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0305"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "10 December 1993"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<7D268E9A2BF056439F38EC42A8EBBBDF><9F0D21669673D24390CBC46BFBDEAF6E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06044.0305 •"
+    ]
+  },
+  "analysis_fingerprint": "6b4c2b668770374f0ea6c2660f2fe7de32bc4b4a0790395a00af668bdcc2fc90",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\0e\\0ea56b328199a6ea1872441c7c429fbcc8b10444fe70ea3d33435ff774f6b37a.v001.json"
+}

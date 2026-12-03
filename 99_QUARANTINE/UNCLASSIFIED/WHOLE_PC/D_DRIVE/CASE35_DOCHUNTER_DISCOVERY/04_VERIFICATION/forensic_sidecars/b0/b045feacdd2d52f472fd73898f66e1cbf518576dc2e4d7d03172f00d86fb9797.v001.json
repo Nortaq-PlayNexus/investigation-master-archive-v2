@@ -1,0 +1,231 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796154680.6015701,
+  "sha256": "b045feacdd2d52f472fd73898f66e1cbf518576dc2e4d7d03172f00d86fb9797",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0163.pdf",
+    "name": "CTJH.221.06060.0163.pdf",
+    "size": 2031042,
+    "mtime": 1795423639.0584908,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0163.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0163.pdf",
+      "retrieved_at": "2026-12-01T19:51:20Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0163.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06060.0163",
+      "CTJH.221.06060.0164",
+      "CTJH.221.06060.0165",
+      "CTJH.221.06060.0166",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06060.0163.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06060.0163.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 2031042,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "1c162620bc67e1cf2d37fe8b2ed2bfe2",
+        "truncated": false
+      },
+      "›1éCËK\bF‡-*\u000fg×X\u0007"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004428+10'00'",
+      "/ModDate": "D:20151119095410+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0163",
+      "/csft_bates_NumEnd": "0166",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "xmp_create_date": "2015-07-15T14:44:28",
+      "xmp_modify_date": "2015-11-18T22:54:10",
+      "xmp_metadata_date": "2015-11-18T22:54:10",
+      "xmpmm_document_id": "uuid:95670d81-0133-4b7d-978f-5bd5642ab7cc",
+      "xmpmm_instance_id": "uuid:bb3a7094-3a9d-4593-9b52-96131495d5b4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 6,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1829,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1884,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1544,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 20,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "313e73b44a54416f9899781eaa35e034d8271c16a787d743bf464f2ff51effdd",
+    "text_chars": 5280,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b0\\b045feacdd2d52f472fd73898f66e1cbf518576dc2e4d7d03172f00d86fb9797.v001.txt",
+    "text": "CTJH.221.06060.0163\nMINUTES OF mE MEETING OF mE ARCHBISHOP'S PERSONNEL \nADVISORY BOARD HELD IN mE BOARDROOM ON WEDNESDAY, \n17 MAY, 1995 AT 2.00PM. \nPRESENT: Most Rev. T.F. Little, D.D., K.B.E. (Chairman) \nMost Rev. P. Connors, D.D. \nMost Rev. H. Deakin, D.D. \nRev. Mons. G.A. Cudmore, V.G. \nRev. Mons. J. Murray, E.V. \nRev. B. Cosgriff (Ministry to Priests) \nRev. J. McMahon, P.P. \nRev. P. Dalton, P.P. \nRev. j. Mullally, P.P. \nAPOLOGIES: Most Rev. J. O'Connell, D.D. \nMost Rev. G. Pell, D.D. \n1. Minutes of the meeting held on 12 April, 1995 were read and confirmed. \n2. FATHER P ROGERS \nThe Archbishop informed the Board that Fr. P Rogers had submitted his \nresignation from the Board and that it had been accepted. The \nArchbishop informed the Board that at Fr. Rogers' request he was \nproviding copies for Board members to reflect and consider. \n3. PASTORAL LEADERSHIP BOARD \nThe Archbishop welcomed Fr M Cooney to the meeting and Fr. Cooney \nbriefed the Board on personnel appointment procedures and requested a \nresponse from the P.A.B. to papers presented for the positions of \nPriest/Pastoral Supervisor, Pastoral Leader and Sacramental Minister in \nthe pastoral leader model. Working papers entitled \"Planning for Parish \nPriest Vacancies\" were also distributed. \n4. FATHER B ROBINSON \nLengthy discussion took place on the report that had been received from \nSouthdown on Fr B. Robinson. This discussion . centred around the \npossibility of finding a suitable appointment for Fr. Robinson. It was \ndecided that legal advice should be sought. Members of the Board spoke \nabout the need to be strictly accountable while others suggested that \nfollowing treatment and the support received from Southdown, an \nappointment should be made. It was pointed out that Fr. Robinson \nwould be 25 years ordained on 23 May, 1995. \n1 \n\nCTJH.221.06060.0164\n'5. FATHER J BARRY CM \nThe Vicar General informed the Board that Fr Barry had reported \ndifficulties in living arrangements at Ashburton Presbytery. \nIt was moved, Bishop Deakin, seconded Bishop Connors that an offer be \nmade to Fr Barry to move to Essendon in a temporary capacity. V.G. to \naction. CARRIED \n6. MENTONE \nIt was moved Bishop Deakin, seconded Bishop Connors that Fr. J Walshe \nbe appointed Dean of the Parish of Mentone. CARRIED \n7. ASHBURTON \nFr John Van Suylen was appointed on Sabbatical leave from 11 April, \n1995 and as Assistant Priest at Ashburton from 11 October, 1995. \n8. MIGRATION \nFollowing the appointment of Fr. J, Murphy to the National Migration \nposition, the Board recommended that an approach be made to Fr. Sean \nO'Connell seeking a recommendation on a suitable part-time \nappointment of a priest to continue supervision of the Catholic Migration \nOffice. \n9. FATHER R NINK \nThe Vicar General reported that he had been in touch with the Damascus \nCentre, Holy Spirit Hospital, Brisbane and was awaiting a report from \nthe medical director. \n10. FATHER T BERGIN \nThe Vicar General reported that he had received a phone call from Dr. P. \nGrainger-Smith this day informing him that it was unlikely that Fr. \nBergin would be well enough to return to Lancefield mid-year. \n11. FATHER D DANIEL \nBishop Connors was conferring with Fr G Beasley re financial support \nfor Fr. Daniel. \n12. SABBATICAL LEAVE \na) Fr M Kalka - The Board recommended that an extension of one \nmonth be added to Fr Kalka's three months sabbatical. \nb) Fr Vincent Le • The Board recommended that Fr Le be asked to make \nenquiries at A.C.U. to find if an appropriate course was available. \n13. FATHER J McMAHON \nFr McMahon reported that he would be visiting the U.S.A. for the period \n1 July to 7 August, 1995 following the recommendation made by Fr J \nRyan. \n2 \n\nCTJH.221.06060.0165\n14. FATHER FE BURNS \nBishop Connors and Bishop Deakin reported on developments following \ntheir contact with Fr. Bums and that treatment was being received. \n15. FATHER J SCANNELL \nIt was moved Bishop Connors, seconded Bishop Deakin that Fr Scannell \nbe appointed a Pastor Emeritus with effect 17 May, 1995. CARRIED \nV.G. to prepare letter. \n16. FATHER R LAMARO \nThe Board noted that Fr Lamaro who had previously worked in the \nArchdiocese would be supplying in Castlemaine for Fr Kalka during the \nperiod of his sabbatical study. \n17. CHAPLAIN TO THE DUTCH COMMUNITY \nThe Board recommended that Fr Wim Valcyx SVD be appointed part­\ntime to this position. The V.G. to check break-up of responsibilities to \nCambodian Community, Dutch Community and the Society of the Divine \nWord. \n18. PASTORAL LEADERSHIP BOARD \nThe P AB supported the recommendation proposed by the Archbishop \nthat Fr Brian Cosgriff represent the Advisory Board in discussions with \nthe Pastoral Leadership Board concerning proposals for Tomorrows \nChurch. Fr Cosgriff joins Bishops O'Connell and Deakin for PAB/PLB \nconsultation. \n19. P.A.B. ASSISTANT PRIESTS SUB-COMMITTEE \nThe Board supported the re-appointment of the Vicar General, Fr B. \nCosgriff and Fr J. McMahon to form this Committee. \nThe Meeting closed at 5.10pm. \nNext meeting 14 June, 1995. \nFr McMahon advised the Board that Fr Michael Mason CSsR would be the \nfirsts item on the Agenda at the next meeting. \nDate: ................ .. Signed: ........................................ . \n3 \n\nCTJH.221.06060.0166\n",
+    "text_excerpt": "CTJH.221.06060.0163\nMINUTES OF mE MEETING OF mE ARCHBISHOP'S PERSONNEL \nADVISORY BOARD HELD IN mE BOARDROOM ON WEDNESDAY, \n17 MAY, 1995 AT 2.00PM. \nPRESENT: Most Rev. T.F. Little, D.D., K.B.E. (Chairman) \nMost Rev. P. Connors, D.D. \nMost Rev. H. Deakin, D.D. \nRev. Mons. G.A. Cudmore, V.G. \nRev. Mons. J. Murray, E.V. \nRev. B. Cosgriff (Ministry to Priests) \nRev. J. McMahon, P.P. \nRev. P. Dalton, P.P. \nRev. j. Mullally, P.P. \nAPOLOGIES: Most Rev. J. O'Connell, D.D. \nMost Rev. G. Pell, D.D. \n1. Minutes of the meeting held on 12 April, 1995 were read and confirmed. \n2. FATHER P ROGERS \nThe Archbishop informed the Board that Fr. P Rogers had submitted his \nresignation from the Board and that it had been accepted. The \nArchbishop informed the Board that at Fr. Rogers' request he was \nproviding copies for Board members to reflect and consider. \n3. PASTORAL LEADERSHIP BOARD \nThe Archbishop welcomed Fr M Cooney to the meeting and Fr. Cooney \nbriefed the Board on personnel appointment procedures and requested a \nresponse from the P.A.B. to papers presented for the positions of \nPriest/Pastoral Supervisor, Pastoral Leader and Sacramental Minister in \nthe pastoral leader model. Working papers entitled \"Planning for Parish \nPriest Vacancies\" were also distributed. \n4. FATHER B ROBINSON \nLengthy discussion took place on the report that had been received from \nSouthdown on Fr B. Robinson. This discussion . centred around the \npossibility of finding a suitable appointment for Fr. Robinson. It was \ndecided that legal advice should be sought. Members of the Board spoke \nabout the need to be strictly accountable while others suggested that \nfollowing treatment and the support received from Southdown, an \nappointment should be made. It was pointed out that Fr. Robinson \nwould be 25 years ordained on 23 May, 1995. \n1 \n\nCTJH.221.06060.0164\n'5. FATHER J BARRY CM \nThe Vicar General informed the Board that Fr Barry had reported \ndifficulties in living arrangements at Ashburton Presbytery. \nIt was moved, Bishop Deakin, seconded Bishop Connors that an offer be \nmade to Fr Barry to move to Essendon in a temporary capacity. V.G. to \naction. CARRIED \n6. MENTONE \nIt was moved Bishop Deakin, seconded Bishop Connors that Fr. J Walshe \nbe appointed Dean of the Parish of Mentone. CARRIED \n7. ASHBURTON \nFr John Van Suylen was appointed on Sabbatical leave from 11 April, \n1995 and as Assistant Priest at Ashburton from 11 October, 1995. \n8. MIGRATION \nFollowing the appointment of Fr. J, Murphy to the National Migration \nposition, the Board recommended that an approach be made to Fr. Sean \nO'Connell seeking a recommendation on a suitable part-time \nappointment of a priest to continue supervision of the Catholic Migration \nOffice. \n9. FATHER R NINK \nThe Vicar General reported that he had been in touch with the Damascus \nCentre, Holy Spirit Hospital, Brisbane and was awaiting a report from \nthe medical director. \n10. FATHER T BERGIN \nThe Vicar General reported that he had received a phone call from Dr. P. \nGrainger-Smith this day informing him that it was unlikely that Fr. \nBergin would be well enough to return to Lancefield mid-year. \n11. FATHER D DANIEL \nBishop Connors was conferring with Fr G Beasley re financial support \nfor Fr. Daniel. \n12. SABBATICAL LEAVE \na) Fr M Kalka - The Board recommended that an extension of one \nmonth be added to Fr Kalka's three months sabbatical. \nb) Fr Vincent Le • The Board recommended that Fr Le be asked to make \nenquiries at A.C.U. to find if an appropriate course was available. \n13. FATHER J McMAHON \nFr McMahon reported that he would be visiting the U.S.A. for the period \n1 July to 7 August, 1995 following the recommendation made by Fr J \nRyan. \n2 \n\nCTJH.221.06060.0165\n14. FATHER FE BURNS \nBishop Connors and Bishop Deakin reported on developments following \ntheir contact with Fr. Bums and that treatment was being received. \n15. FATHER J SCANNELL \nIt was moved Bishop Connors, seconded Bishop Deakin that Fr Scannell \nbe appointed a Pastor Emeritus with effect 17 May, 1995. CARRIED \nV.G. to prepare letter. \n16. FATHER R LAMARO \nThe Board noted that Fr Lamaro who had previously worked in the \nArchdiocese would be supplying in Castlemaine for Fr Kalka during the \nperiod of his sabbatical study. \n17. CHAPLAIN TO THE DUTCH COMMUNITY \nThe Board recommended that Fr Wim Valcyx SVD be appointed part­\ntime to this position. The V.G. to check break-up of responsibilities to \nCambodian Community, Dutch Community and the Society of the Divine \nWord. \n18. PASTORAL LEADERSHIP BOARD \nThe P AB supported the recommendation proposed by the Archbishop \nthat Fr Brian Cosgriff represent the Advisory Board in discussions with \nthe Pastoral Leadership Board concerning proposals for Tomorrows \nChurch. Fr Cosgriff joins Bishops O'Connell and Deakin for PAB/PLB \nconsultation. \n19. P.A.B. ASSISTANT PRIESTS SUB-COMMITTEE \nThe Board supported the re-appointment of the Vicar General, Fr B. \nCosgriff and Fr J. McMahon to form this Committee. \nThe Meeting closed at 5.10pm. \nNext meeting 14 June, 1995. \nFr McMahon advised the Board that Fr Michael Mason CSsR would be the \nfirsts item on the Agenda at the next meeting. \nDate: ................ .. Signed: ........................................ . \n3 \n\nCTJH.221.06060.0166\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06060.0163",
+        "CTJH.221.06060.0164",
+        "CTJH.221.06060.0165",
+        "CTJH.221.06060.0166"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06060.0163",
+        "CTJH.221.06060.0164",
+        "CTJH.221.06060.0165",
+        "CTJH.221.06060.0166"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reflect"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<1C162620BC67E1CF2D37FE8B2ED2BFE2><8931E943CB4B0846822D2A0F67D75807>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06060.0163 MINUTES OF mE MEETING OF mE ARCHBISHOP'S PERSONNEL"
+    ]
+  },
+  "analysis_fingerprint": "9d1e4a54052e5eddf925927c3eaacbbe205fa8a7ed42d8737c1b618b9dc67733",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b0\\b045feacdd2d52f472fd73898f66e1cbf518576dc2e4d7d03172f00d86fb9797.v001.json"
+}

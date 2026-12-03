@@ -1,0 +1,168 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146894.4372225,
+  "sha256": "2fd564895e13c3a491e7dde07098a224485d6a155b536af303ec00ea3a7520d9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0087_R_0.pdf",
+    "name": "CTJH.221.06003.0087_R_0.pdf",
+    "size": 117223,
+    "mtime": 1795422182.1862495,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0087_R_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0087_R_0.pdf",
+      "retrieved_at": "2026-12-01T17:41:34Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0087_R_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06003.0087_R",
+      "VIC .0026.0002.0087",
+      "CTJH.221.06003.0087_R_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06003.0087_R_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06003.0087_R_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 117223,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "8deb334f4fa5ad4586fd5b85014180a4",
+        "truncated": false
+      },
+      {
+        "hex": "106d2a0e7f41fa4f945bc9040a08ee7a",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151112123336+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151112123336+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "12/11/2015",
+      "/iCourts.Stamper.Time": "12:34 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-12T01:33:36",
+      "xmp_modify_date": "2015-11-12T01:33:36",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-12T01:33:36",
+      "xmpmm_document_id": "uuid:304c0b7a-5e0c-4e97-999d-055ffa70c13b",
+      "xmpmm_instance_id": "uuid:e4c53c9e-695f-4c95-a283-2ef7e60ba70f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1245,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 852.0,
+            "width": 615.0,
+            "height": 865.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.0,
+            "top": 852.0,
+            "width": 615.0,
+            "height": 865.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "c011869cab4c79855b26ca8cd1021281c35e0eb2d0253d86a36c5006282c12ce",
+    "text_chars": 1245,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2f\\2fd564895e13c3a491e7dde07098a224485d6a155b536af303ec00ea3a7520d9.v001.txt",
+    "text": "Office of the Archbishop \nMEMORANDUM re The Gardenvale Parish \nVIC .0026.0002.0087 \nSt. Patrick's Cathedral, \nMelbourne, Vic., 3002 \nTelephone: 667 0377 \nBy a faxed message of 30th May, 1993, the Archbishop asked \nthat Mr Exell see to removing Fr Pickering's authority to act \nas signatory for the Parish's bank accounts and replacing him \nby Fr James Briglia. Mr Exell executed this direction \ntoday, 31st May, 1993, immediately on being asked to do so. \nI spoke this afternoon to the Housekeeper at Gardenvale in \norder to get Fr Ron Pickering's address in England. She gave \nit as cl- of his sister, Mrs Muriel Arnott: \nKent. U.K. \nPhone No.: REDACTED \nShe advised that power of attorney over Father Pickering's \naffairs had been given by him to a Mrs Rhonda Graham, while \nthe Housekeeper had been asked to help parcel up his goods \nand chattels. Some division of opinion had been expressed by \nvarious individuals as to what constituted parish property as \ndistinct from the former parish priest's personal property. \nI then spoke to the Archbishop and subsequently to Fr Jim \nBriglia about the question of property. Fr Briglia is to \nassume responsibility for protecting parish property. \n31st May, 1993 B.J. Fleming \nCTJH.221.06003.0087_R",
+    "text_excerpt": "Office of the Archbishop \nMEMORANDUM re The Gardenvale Parish \nVIC .0026.0002.0087 \nSt. Patrick's Cathedral, \nMelbourne, Vic., 3002 \nTelephone: 667 0377 \nBy a faxed message of 30th May, 1993, the Archbishop asked \nthat Mr Exell see to removing Fr Pickering's authority to act \nas signatory for the Parish's bank accounts and replacing him \nby Fr James Briglia. Mr Exell executed this direction \ntoday, 31st May, 1993, immediately on being asked to do so. \nI spoke this afternoon to the Housekeeper at Gardenvale in \norder to get Fr Ron Pickering's address in England. She gave \nit as cl- of his sister, Mrs Muriel Arnott: \nKent. U.K. \nPhone No.: REDACTED \nShe advised that power of attorney over Father Pickering's \naffairs had been given by him to a Mrs Rhonda Graham, while \nthe Housekeeper had been asked to help parcel up his goods \nand chattels. Some division of opinion had been expressed by \nvarious individuals as to what constituted parish property as \ndistinct from the former parish priest's personal property. \nI then spoke to the Archbishop and subsequently to Fr Jim \nBriglia about the question of property. Fr Briglia is to \nassume responsibility for protecting parish property. \n31st May, 1993 B.J. Fleming \nCTJH.221.06003.0087_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06003.0087_R"
+      ],
+      "vic_refs": [
+        "VIC .0026.0002.0087"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06003.0087_R",
+        "VIC .0026.0002.0087"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "Office of the Archbishop MEMORANDUM re The Gardenvale Parish"
+    ]
+  },
+  "analysis_fingerprint": "69579b0d8fe4747a8c5cf84c591b7d0bed4aad4dcdd58a59676a23d9edb7111d",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2f\\2fd564895e13c3a491e7dde07098a224485d6a155b536af303ec00ea3a7520d9.v001.json"
+}

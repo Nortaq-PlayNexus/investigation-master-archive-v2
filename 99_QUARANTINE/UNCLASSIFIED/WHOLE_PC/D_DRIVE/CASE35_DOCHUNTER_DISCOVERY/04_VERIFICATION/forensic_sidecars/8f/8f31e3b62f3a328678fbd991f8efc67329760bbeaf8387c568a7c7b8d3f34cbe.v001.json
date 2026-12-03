@@ -1,0 +1,180 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149198.1172712,
+  "sha256": "8f31e3b62f3a328678fbd991f8efc67329760bbeaf8387c568a7c7b8d3f34cbe",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0323_R.pdf",
+    "name": "CTJH.221.06044.0323_R.pdf",
+    "size": 308455,
+    "mtime": 1795422640.9329438,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0323_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0323_R.pdf",
+      "retrieved_at": "2026-12-01T18:19:58Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0323_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0323_R",
+      "CTJH.221.06044.0324_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0323_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0323_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 308455,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "jî˘Ž−©ÆEƒ\u0012šMYXrr",
+      {
+        "hex": "4d5d900700560349a2596b857714f607",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110160647+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110160647+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:06 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:06:47",
+      "xmp_modify_date": "2015-11-10T05:06:47",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T05:06:47",
+      "xmpmm_document_id": "uuid:842f7eb1-8e98-4a5a-99a4-57d483401857",
+      "xmpmm_instance_id": "uuid:1a220f3c-7543-4c57-b9c4-37202e16dfa2",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 21,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.0,
+            "top": 854.0,
+            "width": 617.0,
+            "height": 867.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 604.0,
+            "top": 854.0,
+            "width": 617.0,
+            "height": 867.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 284,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.0,
+            "top": 856.0,
+            "width": 616.0,
+            "height": 869.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 603.0,
+            "top": 856.0,
+            "width": 616.0,
+            "height": 869.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fa703a08ad5d8ace91a82a803d12926dd50ce3782ab5d2ed0fbb4ebffbe809e7",
+    "text_chars": 306,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8f\\8f31e3b62f3a328678fbd991f8efc67329760bbeaf8387c568a7c7b8d3f34cbe.v001.txt",
+    "text": "CTJH.221.06044.0323_R\nTHE COUNCIL FOR CHAPLAINCIES IN TERTIARY INSTITUTIONS \nCHAIR.MAN: \nThe Reverend Brian Fleming \nPO Box 146 \nEast Melbourne 3002 \nTel: 667 0377 \nAn official ecumenical agency \nSECRETARY: \nThe Reverend Brian Porter \n4 Fairholm Grove \nCamberwell 3124 \nTel: 882 8740 \nCTJH.221.06044.0324_R",
+    "text_excerpt": "CTJH.221.06044.0323_R\nTHE COUNCIL FOR CHAPLAINCIES IN TERTIARY INSTITUTIONS \nCHAIR.MAN: \nThe Reverend Brian Fleming \nPO Box 146 \nEast Melbourne 3002 \nTel: 667 0377 \nAn official ecumenical agency \nSECRETARY: \nThe Reverend Brian Porter \n4 Fairholm Grove \nCamberwell 3124 \nTel: 882 8740 \nCTJH.221.06044.0324_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0323_R",
+        "CTJH.221.06044.0324_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0323_R",
+        "CTJH.221.06044.0324_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06044.0323_R THE COUNCIL FOR CHAPLAINCIES IN TERTIARY INSTITUTIONS"
+    ]
+  },
+  "analysis_fingerprint": "5c42a80143bc944ae128762925fb38013cfee05058c1e96e0c16b1868b61266b",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8f\\8f31e3b62f3a328678fbd991f8efc67329760bbeaf8387c568a7c7b8d3f34cbe.v001.json"
+}

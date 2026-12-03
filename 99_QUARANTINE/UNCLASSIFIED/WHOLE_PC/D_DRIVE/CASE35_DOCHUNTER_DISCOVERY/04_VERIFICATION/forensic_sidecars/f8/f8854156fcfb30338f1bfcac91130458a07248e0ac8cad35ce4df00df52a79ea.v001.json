@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144946.243139,
+  "sha256": "f8854156fcfb30338f1bfcac91130458a07248e0ac8cad35ce4df00df52a79ea",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0136.0003.0032_R.pdf",
+    "name": "COM.0136.0003.0032_R.pdf",
+    "size": 2064929,
+    "mtime": 1795421751.328393,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0136.0003.0032_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0136.0003.0032_R.pdf",
+      "retrieved_at": "2026-12-01T17:09:05Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0136.0003.0032_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0136.0003.0032_R",
+      "COM.0136.0003.0033_R",
+      "COM.0136.0003.0034_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2064929,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Æ\\ı'\u0011æ™Ł=ˆÏTÓü+#",
+      "Ìq¯\u000b’ıÅEš#óû)]š'"
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151113122057+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151113122150+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "COM.0136.0003.0032.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "13/11/2015",
+      "/iCourts.Stamper.Time": "12:22 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "COM.0136.0003.0032.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-13T01:20:57",
+      "xmp_modify_date": "2015-11-13T01:21:50",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-13T01:21:50",
+      "xmpmm_document_id": "uuid:78ee4f90-6f79-4927-8026-32db68745ceb",
+      "xmpmm_instance_id": "uuid:0b9ba42e-4807-4a24-9dcb-410cf3c34110",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3195,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3118,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 278,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2fd5fe555fb6b399947e2f0718f30851eaf9ff61532453a8618751ee661ab50b",
+    "text_chars": 6593,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f8\\f8854156fcfb30338f1bfcac91130458a07248e0ac8cad35ce4df00df52a79ea.v001.txt",
+    "text": "I \n---\nN&'fE: REDACTED \nADDRESS: \nOCCUPATION: \nSTATES: My full name is \nis kno-wn to Police. \n. - ~ ----·· - -· - - ~-- - -· \n- l -\nPHONE : \nREDACTED , I am 38 years old and my address \n-\nIn 1967 I was living with my parents and 3 brothers at 'dJ'f'i'! \n, Glen Iris. At that time I was 11 years old tu-ruing 12 in u y. At \nime I was going to St Michaels Catholic school in high Street, \nAshburton.' · The school was affiliated with St Michaels Church with the actual \nchurch being across the road-and the presbytery next to the school. I \"Was in \nform one at the school. \nOne of the teachers at the school was one of the Catholic priests \nattached to St Hichaels. Be di::! all the functions at the church. There was \nanother priest in charge of the parish I think his name was Father CONNELL.AN. · \nThe priest that taught me was Fa.ther Michael GANNON. He only tau~ti J4 fl \nLatin and in this class there was only 3 boys, My brothe-r fjji~p and ,_•: • .'\"-· \nThere were only 3 boys in the class because the school normally did not keep \nboys on after grade 6. In o~r case I believe our parents harl been too late \nin enrolling us in other schools. \nPrior to form l I don•t really remember Father GANNON I th~nk he was \nonly new or had only been there for a short time. \nOnce a week we had Latin and I think it ~as Mondays. The c l ass I \nthin.~ was about l hour . Early in the year Father GANNON told me that he \nwanted to show me something and I remember clearly walking across from the \nschool to the presbytery where he lived. It was across an ashvelt play area. \nHe took me to the front room at the corner of High street and Victory \nBoulevard . The room had curtains facing High Street, a door on the left and \na door facing South. There were several large books and at least one hign \nbacked wooden chairs with padding and I think there was a big desk. The \npriest sat down and I was standing in front of him and he undid my bel t and my \npants fell down. I think I was probably wearing shorts at the time. He · \nremoved my underpants and then proceeded to fondle my penis and-it became \nerect and this went on for a few minutes. I 'don•t recall ejaculating as I \nbelieve that I was not old enough at the time looking back in hindsight . All \nduring this time he was reassuring me that everything was OK. When it was \nover he walked back TNith me to the class. I was told not to tell anyone 'What \nhappened. When we had left the class he had told the oth~r two boys to go \non with some work. \nThis was repeated several time regularly over the next few months, I \nthink it may have stopped after I stopped going to communion . The priest \nasked me 'Why I had stopped going , I said I didn•t think I should be but he \nassured me that I had done nothing -wrong and I should keep going. The \npriest Father GANNON appeared concerned. \nThis always happened during class and always in the office. I \nnever saw anyone else in the house during these visits. During these visits \nI don• t remember him taking off his pants or Tevealing himself to me. I \nthink this occurred about 6, maybe up to 10 times, I don• t know you tend to \ntry and block i t out of your mind. \nREDACTED \nCOM.0136.0003.0032_R\nI \n- 2 -\nSome months after the abuse had finished I was asked or my parents \n• were asked by the priest for me to attend a camp-. I don• t remember where the \ncamp was but I remember it was in bun.~ type accommodation and it was to do \nwith the church. Whilst at the camp I recall the priest, Father GANNON, \nstripping off the clothes of one of the boys in front of all the other boys. \nIt was done in a supposedly humorous manner but I felt decidedly uneasy about \n'What was ~appening because of what had happened to me with that priest. \nFather GANNON to the beat of my recollection was a stocky, solidly \nbuilt man, about 5• 10\" with a ruddy complexion and dark reasonably thick \nhair. He had a strong personality, some\"What jovial, and I was somewhat in \nawe of him and looked up to him and wculd do anything asked of me . Because \nof his influence I beca~c an altar boy and helped with the higher functions in \nthe church such as benediction. I saw him as a role model ana ~coking back \nfeel betrayed . I feel a loss of innocence, a loss of trust, a loss of \n,- respect for authority and sense of confusion about society and my role it. \nI have only told 2 close friends what happened since then. I \nhaven't told anyone else bccauoe I felt embarrassed talking about it and \nthought people would think less of me because of 'What happened. I really could \nonly speak to someone who I trusted greatly. I didn•t think anyone would \nbelieve me and that it was pointless going to the Police as it would be my \nword against his and he had much greater authority and power also I had great \ndifficulty talking about it anyway in any detail with those two friends . It \nis only in recent years when this sort of abuse has had some publicity that \nafter some discussion and encouragement from my two friends I have felt it · \nnecessary to come forward and tell my story not only for my benefits in \nresolving past events but also to prevent future abuse happ~ning . \nAs a result of this abuse I lost respect for authority especially \nolder male figures. I have had difficulties maintaining relationships for \nany length of period. Initially and for a considerable period I experienced \nconfusion and guilt about sex and sexuality. About 6 months ago I saw a \nConsultant Psychologist, Simon Brown-Greaves, about this matter and I have \nseen him 6 times to date. I still find it difficult talking about the abuse \neven ~\"'ith Simon and the Police. \nI have not seen nor had contact with Father GANNON since this time \nbut I beliave that he went co the St Kilda area. I hava ~ince hea=d ~hat \nthere were other boys abused by this priest at St Michaels. I am prepared to \nmention the source of that information and I believe that thP- person is \nprepared to come forward and talk to Police. Also I believe people in the \nparish were ·aware that something was going on including officials of the \nh h d th t th i st concerned was transferred as a result. \nREDACTED \n. , ; g ature witnessed \nbylme at/1500 hrs \nonlthe-·i2th of May, 1994, at Caulfield. \nREDACTED \nR.3.A. PENNiNG'l{ON \nDet. se·f1-Con 24i55 \n! \nCOM.0136.0003.0033_R\n- 3 -\nI hereby ackn.owledge that this statement is true and correct and I make it in \n, ~the belief that a person making a false statement in the circumstances is \nliable to the enalties of perjury. \nR. .A. PENNDi<S'l'ON .,.,...- , \nDet Sen,Con 24 155 . \n( \nCOM.0136.0003.0034_R",
+    "text_excerpt": "I \n---\nN&'fE: REDACTED \nADDRESS: \nOCCUPATION: \nSTATES: My full name is \nis kno-wn to Police. \n. - ~ ----·· - -· - - ~-- - -· \n- l -\nPHONE : \nREDACTED , I am 38 years old and my address \n-\nIn 1967 I was living with my parents and 3 brothers at 'dJ'f'i'! \n, Glen Iris. At that time I was 11 years old tu-ruing 12 in u y. At \nime I was going to St Michaels Catholic school in high Street, \nAshburton.' · The school was affiliated with St Michaels Church with the actual \nchurch being across the road-and the presbytery next to the school. I \"Was in \nform one at the school. \nOne of the teachers at the school was one of the Catholic priests \nattached to St Hichaels. Be di::! all the functions at the church. There was \nanother priest in charge of the parish I think his name was Father CONNELL.AN. · \nThe priest that taught me was Fa.ther Michael GANNON. He only tau~ti J4 fl \nLatin and in this class there was only 3 boys, My brothe-r fjji~p and ,_•: • .'\"-· \nThere were only 3 boys in the class because the school normally did not keep \nboys on after grade 6. In o~r case I believe our parents harl been too late \nin enrolling us in other schools. \nPrior to form l I don•t really remember Father GANNON I th~nk he was \nonly new or had only been there for a short time. \nOnce a week we had Latin and I think it ~as Mondays. The c l ass I \nthin.~ was about l hour . Early in the year Father GANNON told me that he \nwanted to show me something and I remember clearly walking across from the \nschool to the presbytery where he lived. It was across an ashvelt play area. \nHe took me to the front room at the corner of High street and Victory \nBoulevard . The room had curtains facing High Street, a door on the left and \na door facing South. There were several large books and at least one hign \nbacked wooden chairs with padding and I think there was a big desk. The \npriest sat down and I was standing in front of him and he undid my bel t and my \npants fell down. I think I was probably wearing shorts at the time. He · \nremoved my underpants and then proceeded to fondle my penis and-it became \nerect and this went on for a few minutes. I 'don•t recall ejaculating as I \nbelieve that I was not old enough at the time looking back in hindsight . All \nduring this time he was reassuring me that everything was OK. When it was \nover he walked back TNith me to the class. I was told not to tell anyone 'What \nhappened. When we had left the class he had told the oth~r two boys to go \non with some work. \nThis was repeated several time regularly over the next few months, I \nthink it may have stopped after I stopped going to communion . The priest \nasked me 'Why I had stopped going , I said I didn•t think I should be but he \nassured me that I had done nothing -wrong and I should keep going. The \npriest Father GANNON appeared concerned. \nThis always happened during class and always in the office. I \nnever saw anyone else in the house during these visits. During these visits \nI don• t remember him taking off his pants or Tevealing himself to me. I \nthink this occurred about 6, maybe up to 10 times, I don• t know you tend to \ntry and block i t out of your mind. \nREDACTED \nCOM.0136.0003.0032_R\nI \n- 2 -\nSome months after the abuse had finished I was asked or my parents \n• were asked by the priest for me to attend a camp-. I don• t remember where the \ncamp was but I remember it was in bun.~ type accommodation and it was to do \nwith the church. Whilst at the camp I recall the priest, Father GANNON, \nstripping off the clothes of one of the boys in front of all the other boys. \nIt was done in a supposedly humorous manner but I felt decidedly uneasy about \n'What was ~appening because of what had happened to me with that priest. \nFather GANNON to the beat of my recollection was a stocky, solidly \nbuilt man, about 5• 10\" with a ruddy complexion and dark reasonably thick \nhair. He had a strong personality, some\"What jovial, and I was somewhat in \nawe of him and looked up to him and wculd do anything asked of me . Because \nof his influence I beca~c an altar boy and helped with the higher functions in \nthe church such as benediction. I saw him as a role model ana ~coking back \nfeel betrayed . I feel a loss of innocence, a loss of trust, a loss of \n,- respect for authority and sense of confusion about society and my role it. \nI have only told 2 close friends what happened since then. I \nhaven't told anyone else bccauoe I felt embarrassed talking about it and \nthought people would think less of me because of 'What happened. I really could \nonly speak to someone who I trusted greatly. I didn•t think anyone would \nbelieve me and that it was pointless going to the Police as it would be my \nword against his and he had much greater authority and power also I had great \ndifficulty talking about it anyway in any detail with those two friends . It \nis only in recent years when this sort of abuse has had some publicity that \nafter some discussion and encouragement from my two friends I have felt it · \nnecessary to come forward and tell my story not only for my benefits in \nresolving past events but also to prevent future abuse happ~ning . \nAs a result of this abuse I lost respect for authority especially \nolder male figures. I have had difficulties maintaining relationships for \nany length of period. Initially and for a considerable period I experienced \nconfusion and guilt about sex and sexuality. About 6 months ago I saw a \nConsultant Psychologist, Simon Brown-Greaves, about this matter and I have \nseen him 6 times to date. I still find it difficult talking about the abuse \neven ~\"'ith Simon and the Police. \nI have not seen nor had contact with Father GANNON since this time \nbut I beliave that he went co the St Kilda area. I hava ~ince hea=d ~hat \nthere were other boys abused by this priest at St Michaels. I am prepared to \nmention the source of that information and I believe that thP- person is \nprepared to come forward and talk to Police. Also I believe people in the \nparish were ·aware that something was going on including officials of the \nh h d th t th i st concerned was transferred as a result. \nREDACTED \n. , ; g ature witnessed \nbylme at/1500 hrs \nonlthe-·i2th of May, 1994, at Caulfield. \nREDACTED \nR.3.A. PENNiNG'l{ON \nDet. se·f1-Con 24i55 \n! \nCOM.0136.0003.0033_R\n- 3 -\nI hereby ackn.owledge that this statement is true and correct and I make it in \n, ~the belief that a person making a false statement in the circumstances is \nliable to the enalties of perjury. \nR. .A. PENNDi<S'l'ON .,.,...- , \nDet Sen,Con 24 155 . \n( \nCOM.0136.0003.0034_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0136.0003.0032_R",
+        "COM.0136.0003.0033_R",
+        "COM.0136.0003.0034_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "COM.0136.0003.0032.riv",
+      "{'x-default': 'COM.0136.0003.0032.riv'}",
+      "I ---"
+    ]
+  },
+  "analysis_fingerprint": "1503689aa0e84b26bfdafd3df520a027e50239e0449a6c8a5cc473019654286f",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f8\\f8854156fcfb30338f1bfcac91130458a07248e0ac8cad35ce4df00df52a79ea.v001.json"
+}

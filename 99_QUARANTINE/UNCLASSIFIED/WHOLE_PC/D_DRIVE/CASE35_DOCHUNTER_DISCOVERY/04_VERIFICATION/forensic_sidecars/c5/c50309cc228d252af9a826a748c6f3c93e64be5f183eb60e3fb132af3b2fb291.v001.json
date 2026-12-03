@@ -1,0 +1,151 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158627.8791378,
+  "sha256": "c50309cc228d252af9a826a748c6f3c93e64be5f183eb60e3fb132af3b2fb291",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0144.pdf",
+    "name": "CTJH.222.02001.0144.pdf",
+    "size": 182348,
+    "mtime": 1795424538.1313157,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0144.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0144.pdf",
+      "retrieved_at": "2026-12-01T20:57:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0144.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.02001.0144",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.02001.0144.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.02001.0144.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 182348,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      ",˚\u000eÞEHCG©‚k:¥EV8",
+      ".\u000bs•ˇz7KšÇ|\u0013\b…\\þ"
+    ],
+    "metadata": {
+      "/Author": "fmoore",
+      "/CreationDate": "D:20151123135426+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123135426+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "fmoore"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:54:26",
+      "xmp_modify_date": "2015-11-23T02:54:26",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:54:26",
+      "xmpmm_document_id": "uuid:d5e992f7-96c1-430f-a367-0e378227c25d",
+      "xmpmm_instance_id": "uuid:73d4461c-bc1e-4ce6-b971-775c83bd7d12",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 459,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 597.24,
+            "top": 843.48,
+            "width": 597.24,
+            "height": 843.48
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "31b6681d77cbfdee23c89d330d2186632b8d7eb31daeec87ec743608f7f4bbc8",
+    "text_chars": 459,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c5\\c50309cc228d252af9a826a748c6f3c93e64be5f183eb60e3fb132af3b2fb291.v001.txt",
+    "text": "CTJH.222.02001.0144\n5th NovEIDber . 1986. \nM:lst Rev. T. F. Little. D.D •• K.B.B • • S. T .D., \nARCHBISIDP OF MELIDJRNE . \nYour Grace, \nI enclose, as pranised, a copy of the report I have received fran Mr . \nAllan Dooley, regarding the siutat1on at Doveton a.IX1 the resignation of \nMr. Graeme SleEIIlB.Il as Principal of Holy Fcmily Primary School. \n/MFP \nWith every best wish, \nYours sincerely, \np \n(Rev . T. M. Doyle) \nDIREI:'I'C.E OF C.A'IIDLIC FWCATICN. ",
+    "text_excerpt": "CTJH.222.02001.0144\n5th NovEIDber . 1986. \nM:lst Rev. T. F. Little. D.D •• K.B.B • • S. T .D., \nARCHBISIDP OF MELIDJRNE . \nYour Grace, \nI enclose, as pranised, a copy of the report I have received fran Mr . \nAllan Dooley, regarding the siutat1on at Doveton a.IX1 the resignation of \nMr. Graeme SleEIIlB.Il as Principal of Holy Fcmily Primary School. \n/MFP \nWith every best wish, \nYours sincerely, \np \n(Rev . T. M. Doyle) \nDIREI:'I'C.E OF C.A'IIDLIC FWCATICN. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.02001.0144"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.02001.0144"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<2C1E0EDE45484347A9916B3AA5455638><2E0B7380197A374B9DC77C1308835CFE>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.222.02001.0144 5th NovEIDber . 1986"
+    ]
+  },
+  "analysis_fingerprint": "8933fce1be306282233df38b86907e582a9a3c3db5d8e27a5ca243cbada0a9d8",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c5\\c50309cc228d252af9a826a748c6f3c93e64be5f183eb60e3fb132af3b2fb291.v001.json"
+}

@@ -1,0 +1,36 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A35-5afa43ede1ed",
+  "action_id": "P3-A35",
+  "identifier": "F12/0316",
+  "title": "F12/0316 Hallucinogens ? PROV targeted metadata search for the source-supported Newhaven regulatory lead",
+  "repository": "Public Record Office Victoria",
+  "originating_url": "https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316",
+  "final_url": "https://prov.vic.gov.au/search_journey/select?keywords=F12/0316",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "response_bytes": 2424,
+  "response_sha256": "ccce92a7d159b19196396bb43ffdf358e64dfc38fa1c4e4223f77cadd5730c5c",
+  "source_kind": "official_catalogue_search",
+  "parent_candidate_id": "PHASE2-P3-A08-F12-0316",
+  "accessed_at": "2026-12-02T13:32:25+00:00",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 70.0,
+    "reason": "The candidate combines an established institution/property with a documentary connection.",
+    "anchors": [
+      "LSD/historical-scientific",
+      "Newhaven"
+    ],
+    "hosts": [
+      "prov.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": false,
+    "documentary_connection": true,
+    "exact_reference_identifier": false,
+    "visible_text": "F12/0316 Hallucinogens ? PROV targeted metadata search for the source-supported Newhaven regulatory lead Official PROV archival metadata-only exact search route for Department of Health file F12/0316, the Hallucinogens/LSD archival lead cited in Newhaven research; no file bytes or access request. Public Record Office Victoria Public Record Office Victoria https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316 https://prov.vic.gov.au/search_journey/select?keywords=F12%2F0316 html"
+  }
+}

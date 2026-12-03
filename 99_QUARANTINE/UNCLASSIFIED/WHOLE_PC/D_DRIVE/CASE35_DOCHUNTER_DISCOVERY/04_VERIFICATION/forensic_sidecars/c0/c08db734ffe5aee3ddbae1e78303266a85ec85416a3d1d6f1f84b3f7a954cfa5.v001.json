@@ -1,0 +1,267 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142705.3776193,
+  "sha256": "c08db734ffe5aee3ddbae1e78303266a85ec85416a3d1d6f1f84b3f7a954cfa5",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00274.0090_R.pdf",
+    "name": "CCI.0001.00274.0090_R.pdf",
+    "size": 417413,
+    "mtime": 1795421421.1700284,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00274.0090_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00274.0090_R.pdf",
+      "retrieved_at": "2026-12-01T16:31:44Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00274.0090_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CCI.0001.00274.0090_R",
+      "CCI.0001.00274.0091_R",
+      "CCI.0001.00274.0092_R",
+      "CCI.0001.00274.0093_R",
+      "CCI.0001.00274.0094_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 417413,
+    "encrypted": false,
+    "page_count": 5,
+    "pages_examined": 5,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "84772ac9b3d932479820754c7f6bbbf9",
+        "truncated": false
+      },
+      {
+        "hex": "0d1612015412ed46865e575643273c78",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109191545+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109191545+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "9/11/2015",
+      "/iCourts.Stamper.Time": "7:18 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:15:45",
+      "xmp_modify_date": "2015-11-09T08:15:45",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:15:45",
+      "xmpmm_document_id": "uuid:9dcf1adb-b4b2-4d29-bed5-4a76be7b3481",
+      "xmpmm_instance_id": "uuid:6164b2b2-cc9f-4338-abe7-d9376c2b50b4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 9,
+      "text_pages": 5,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1274,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.0,
+            "top": 859.0,
+            "width": 626.0,
+            "height": 872.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 613.0,
+            "top": 859.0,
+            "width": 626.0,
+            "height": 872.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1285,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 615.0,
+            "top": 860.0,
+            "width": 628.0,
+            "height": 873.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 615.0,
+            "top": 860.0,
+            "width": 628.0,
+            "height": 873.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1413,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.0,
+            "top": 862.0,
+            "width": 631.0,
+            "height": 875.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.0,
+            "top": 862.0,
+            "width": 631.0,
+            "height": 875.0
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 581,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 627.88,
+            "top": 869.56,
+            "width": 640.88,
+            "height": 882.56
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 627.88,
+            "top": 869.56,
+            "width": 640.88,
+            "height": 882.56
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 63,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 662.44,
+            "top": 897.16,
+            "width": 675.44,
+            "height": 910.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 662.44,
+            "top": 897.16,
+            "width": 675.44,
+            "height": 910.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b30351e59050657d9640593da5e196a6ef43b7e9a1d04c0eab698345e7156c0d",
+    "text_chars": 4620,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c0\\c08db734ffe5aee3ddbae1e78303266a85ec85416a3d1d6f1f84b3f7a954cfa5.v001.txt",
+    "text": ". ) SISTER ROSE WOOD \nSTATES: I am a Pastoral Worker at St John's Parish, Koo Wee Rup and have been here \nfor the last 11 years. \nI have known LJ since 1984 only on a social ........... and probably seeing him for \nonce or twice a year at social functions. I knew~ mother in law REDACTED \ni' ........ vety well and have had many discussions with her on family and other counselling \nmatters. We were both teachers at St Johns, Koo Wee Rup for several years. \nIn 1986 approached me and asked if I would be able to speak to IBTZ lwho was \nemotionally disturbed within himself. I agreed to see him and see if I could help him in \nany way.1BTZ lcame 1:lfld saw me, in either late May or early April and told me that he \nhad been sexually molested by his parish priest Father O'DONNELL, whenlBTZ lwas a \nyoung boy attending the Catholic School in Hastings. \nIBTZ lsaid that he was always being taken on camps by O'DONNELL and it was during \n~ these camps that the assault on him by O'DONNELL took place. \nLJwas very hesitant telling me exactly what had happened. I asked Him \"Did he \nhandle you in any way?\" \n[BTZl . L_Jsaid, \"He caused me to masturbate.\" \nIBTZ I was very emotionally disturbed by this, and in fact was agitated whilst he talked \nabout it. \nCCI.0001.00274.0090_R\n,-'.} SISTER ROSE WOOD \nSTATES: I am a Pastoral Worker at St John's Parish, Koo Wee Rup and have been here \nfor the last 11 years. \n[ITTZI I have known L__J since 1984 only on a social ........... and probably seeing him for \n. . kn __ [BTZI th . l once or twice a year at social functtons. I ei_______J mo er m aw REDACTED \nvery well and have had many discussions with her on family and other counselling \nmatters. We were both teachers at St Johns, Koo Wee Rup for several years. \nII IBTZ I In 1986 approached me and asked if I would be able to speak to who was \nemotionally disturbed within himself. I agreed to see him and see if I could help him in \nany way.LJcame ~nd saw me, in either late May or early April and told me that he \nhad been sexually molested by his parish priest Father O'DONNELL, when E}as a \nyoung boy attending the Catholic School in Hastings. \nIBTZ I said that he was always being taken on camps by O'DONNELL and it was during \nthese camps that the assault on him by O'DONNELL took place. \nIBTZ lwas very hesitant telling me exactly what had happened. I asked Him \"Did he \nhandle you in any way?\" \nFfZl __ L_jid, \"He caused me to masturbate.\" \n~as very emotionally disturbed by this, and in fact was agitated whilst he talked \nabout it. \nCCI.0001.00274.0091_R\n2 \nL]was not prepared to go into details about what took place between himself and \nO'DONNELL and I did not press him for details due to his emotional state. I asked~ \nif he would be prepared to meet O'DONNELL and face the situation, but he refused to \nhave any dealings with him whatsoever. \n[BITl LJwas very upset that O'DONNELL was still in a Parish and he was afraid that \n. 1 . b l8fZl IBTZ O'DONNELL may stJ.ll be mo estmg oys as he had done tol__J wanted \nsomething done to prevent O'DONNELL hurting others. \nJBTZl I suggested t~---Jhat I could write a letter to Archbishop Little explaining what he had \ntold me, in the . . . . . . that something would be done to help overcome his anger with the \nchurch. It was obvious to me thaE}as blaming the Catholic Church, as a whole, for \nthe actions of O'DONNELL. \n/( . I \n( , . '()1 vYt \\.\\?._ l ii p < \nJ Ct.,I tote the letter to Archbishop LITfLE, explaining wha~BTZ ltold me, in the hope that \nhe would meetE}nd assist him to get over his anger and be able to get on with his \nlife. \nI did not receive any reply to my letter, and I am not aware i~BTZ !received a reply. \n[BTZl . th d I have not had any contact withL_J about these matters,. smce . at ay. \n§} \n~1 l8fZl 10. \nI was not aware of any correspon.dence betweenL_Jor O'DONNELL and was never \nshown any letters or cards, bylBTZ leither written by him, or received by him from . \nCCI.0001.00274.0092_R\n-~ \n• \n• \n3 \nO'DONNELL. \nI do not know Father O'DONNELL. \nStatement taken and signature witnessed by me at 186 Station Street, Koo Wee Rtip at \n5.45 pm on 1/2/94 \nSigned ...................... . \nS/Sgt 5278 \nI hereby acknowledge that this statement is true and correct and I made it in the belief that \na person making a false statement in the circumstances is liable to the penalties of perjury. \nSigned Sr Rose Wood \nAcknowledgment taken and signature witnessed by me at 186 Station St., Koo Wee Rup at \n5 .47 on 1/2/94 \nSigned ............. . \nS/Sgt 15278 \nCCI.0001.00274.0093_R\n)f\".7ic1··5--, -~ 1-------1 ~ <..J\\...KI \nCCI.0001.00274.0094_R",
+    "text_excerpt": ". ) SISTER ROSE WOOD \nSTATES: I am a Pastoral Worker at St John's Parish, Koo Wee Rup and have been here \nfor the last 11 years. \nI have known LJ since 1984 only on a social ........... and probably seeing him for \nonce or twice a year at social functions. I knew~ mother in law REDACTED \ni' ........ vety well and have had many discussions with her on family and other counselling \nmatters. We were both teachers at St Johns, Koo Wee Rup for several years. \nIn 1986 approached me and asked if I would be able to speak to IBTZ lwho was \nemotionally disturbed within himself. I agreed to see him and see if I could help him in \nany way.1BTZ lcame 1:lfld saw me, in either late May or early April and told me that he \nhad been sexually molested by his parish priest Father O'DONNELL, whenlBTZ lwas a \nyoung boy attending the Catholic School in Hastings. \nIBTZ lsaid that he was always being taken on camps by O'DONNELL and it was during \n~ these camps that the assault on him by O'DONNELL took place. \nLJwas very hesitant telling me exactly what had happened. I asked Him \"Did he \nhandle you in any way?\" \n[BTZl . L_Jsaid, \"He caused me to masturbate.\" \nIBTZ I was very emotionally disturbed by this, and in fact was agitated whilst he talked \nabout it. \nCCI.0001.00274.0090_R\n,-'.} SISTER ROSE WOOD \nSTATES: I am a Pastoral Worker at St John's Parish, Koo Wee Rup and have been here \nfor the last 11 years. \n[ITTZI I have known L__J since 1984 only on a social ........... and probably seeing him for \n. . kn __ [BTZI th . l once or twice a year at social functtons. I ei_______J mo er m aw REDACTED \nvery well and have had many discussions with her on family and other counselling \nmatters. We were both teachers at St Johns, Koo Wee Rup for several years. \nII IBTZ I In 1986 approached me and asked if I would be able to speak to who was \nemotionally disturbed within himself. I agreed to see him and see if I could help him in \nany way.LJcame ~nd saw me, in either late May or early April and told me that he \nhad been sexually molested by his parish priest Father O'DONNELL, when E}as a \nyoung boy attending the Catholic School in Hastings. \nIBTZ I said that he was always being taken on camps by O'DONNELL and it was during \nthese camps that the assault on him by O'DONNELL took place. \nIBTZ lwas very hesitant telling me exactly what had happened. I asked Him \"Did he \nhandle you in any way?\" \nFfZl __ L_jid, \"He caused me to masturbate.\" \n~as very emotionally disturbed by this, and in fact was agitated whilst he talked \nabout it. \nCCI.0001.00274.0091_R\n2 \nL]was not prepared to go into details about what took place between himself and \nO'DONNELL and I did not press him for details due to his emotional state. I asked~ \nif he would be prepared to meet O'DONNELL and face the situation, but he refused to \nhave any dealings with him whatsoever. \n[BITl LJwas very upset that O'DONNELL was still in a Parish and he was afraid that \n. 1 . b l8fZl IBTZ O'DONNELL may stJ.ll be mo estmg oys as he had done tol__J wanted \nsomething done to prevent O'DONNELL hurting others. \nJBTZl I suggested t~---Jhat I could write a letter to Archbishop Little explaining what he had \ntold me, in the . . . . . . that something would be done to help overcome his anger with the \nchurch. It was obvious to me thaE}as blaming the Catholic Church, as a whole, for \nthe actions of O'DONNELL. \n/( . I \n( , . '()1 vYt \\.\\?._ l ii p < \nJ Ct.,I tote the letter to Archbishop LITfLE, explaining wha~BTZ ltold me, in the hope that \nhe would meetE}nd assist him to get over his anger and be able to get on with his \nlife. \nI did not receive any reply to my letter, and I am not aware i~BTZ !received a reply. \n[BTZl . th d I have not had any contact withL_J about these matters,. smce . at ay. \n§} \n~1 l8fZl 10. \nI was not aware of any correspon.dence betweenL_Jor O'DONNELL and was never \nshown any letters or cards, bylBTZ leither written by him, or received by him from . \nCCI.0001.00274.0092_R\n-~ \n• \n• \n3 \nO'DONNELL. \nI do not know Father O'DONNELL. \nStatement taken and signature witnessed by me at 186 Station Street, Koo Wee Rtip at \n5.45 pm on 1/2/94 \nSigned ...................... . \nS/Sgt 5278 \nI hereby acknowledge that this statement is true and correct and I made it in the belief that \na person making a false statement in the circumstances is liable to the penalties of perjury. \nSigned Sr Rose Wood \nAcknowledgment taken and signature witnessed by me at 186 Station St., Koo Wee Rup at \n5 .47 on 1/2/94 \nSigned ............. . \nS/Sgt 15278 \nCCI.0001.00274.0093_R\n)f\".7ic1··5--, -~ 1-------1 ~ <..J\\...KI \nCCI.0001.00274.0094_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CCI.0001.00274.0090_R",
+        "CCI.0001.00274.0091_R",
+        "CCI.0001.00274.0092_R",
+        "CCI.0001.00274.0093_R",
+        "CCI.0001.00274.0094_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "1/2/94"
+      ],
+      "bates_or_control": [
+        "refused"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "STATES: I am a Pastoral Worker at St John's Parish, Koo Wee Rup and have been here",
+        "for the last 11 years",
+        "matters. We were both teachers at St Johns, Koo Wee Rup for several years",
+        "emotionally disturbed within himself. I agreed to see him and see if I could help him in",
+        "young boy attending the Catholic School in Hastings",
+        "handle you in any way?\"",
+        "about it"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      ") SISTER ROSE WOOD STATES: I am a Pastoral Worker at St John's Parish, Koo Wee Rup and have been here"
+    ]
+  },
+  "analysis_fingerprint": "652435a4aacc1f4cea301adfef688d305e4e76a008d48e1702ebbbb2c48fe6b7",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c0\\c08db734ffe5aee3ddbae1e78303266a85ec85416a3d1d6f1f84b3f7a954cfa5.v001.json"
+}

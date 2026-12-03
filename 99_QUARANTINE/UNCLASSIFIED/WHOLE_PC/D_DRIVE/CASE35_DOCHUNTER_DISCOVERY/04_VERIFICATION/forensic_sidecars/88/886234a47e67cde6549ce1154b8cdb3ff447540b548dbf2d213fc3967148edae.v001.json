@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155265.0971014,
+  "sha256": "886234a47e67cde6549ce1154b8cdb3ff447540b548dbf2d213fc3967148edae",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0019.pdf",
+    "name": "CTJH.221.10004.0019.pdf",
+    "size": 72704,
+    "mtime": 1795423744.204195,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0019.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0019.pdf",
+      "retrieved_at": "2026-12-01T20:01:04Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0019.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10004.0019",
+      "CTJH.221.10004.0020",
+      "CTJH.221.10004.0021",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10004.0019.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10004.0019.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 72704,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "5e16ca12dbccab43a0179062ef36fb08",
+        "truncated": false
+      },
+      {
+        "hex": "526db1a550004244bd0768259d7ae433",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123133204+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123133204+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:32:04",
+      "xmp_modify_date": "2015-11-23T02:32:04",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:32:04",
+      "xmpmm_document_id": "uuid:581f598e-9cbe-4493-b89a-e1721dd81aa1",
+      "xmpmm_instance_id": "uuid:c8a02fc2-476a-4f2f-826c-e14895671189",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1223,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 897,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1003,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "89c02836754098e6869d9a02612625793d8a329fa19dafae54dffad9dd2b5499",
+    "text_chars": 3125,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\886234a47e67cde6549ce1154b8cdb3ff447540b548dbf2d213fc3967148edae.v001.txt",
+    "text": "CTJH.221.10004.0019\n( \nMINUTES OF THE MEETINGS OF THE DIOCESAN CONSULTORS \nHELD ON FRIDAY, 26TH MAY, 1978, AT 'RAHEEN' AND ON \n!~Q!3eQ~¥L_!§!_~~~L-!~I~L-~!_!~~-Q!Q~~§~-~~~!gi;;~-\nPRESENT: His Grace Archbishop T.F. Little, D.D., K.B.E. \nMost Reverend J.A. Kelly, D.D., V.G., P.P. \nMost Reverend E.G. Perkins, D.D., V.G., P.P. \nMost Reverend J.P. O'Connell, D.D., V.G., P.P. \nRt. Rev. Mgr. P.J. Connors, D.C.L., V.G. \nRt. Rev. Mgr. J. Murray, E.V., P.P. \nVery Rev. W.A. O'Driscoll, E.V., P.P. \nReverend N. Coghlan, P.P. \nReverend P. Duggan, P.P. \nReverend J, Mullally, P.P. \nReverend J. Williams. \nReverend A. McMahon. \nMinutes of the meeting held on 28th April, 1978, \nwere read and confirmed. \n1. Reports from Sub-Committees on the Parishes of \nCarlton, Parkville and West Melbourne, and on the \nParishes of Northcote, Clifton Hill and Alphington \nwere tabled and accepted. (Doc. A.} \n2. Scalabrinian Fathers: Archbishop Little \nannoUI1ced that the Scalabrinian Fathers may be able to \nmake two _priests available to assist with the Italian \napostolate in a number of parishes early next year. \n3. Atonement Friars have indicated that they may \nbe able to renew contact with the Archdiocese of \nMelbourne within two years. \nCTJH.221.10004.0020\n- 2 -\n4. Appointment of Clergy: \nPASTORES EMERITI \nRev. T. O'Callaghan (effective as from 19/6/1978) \nRev. c. Reis \nPARISH PRIESTS \nDoncaster Rev. B. Maxwell. \nDrysdale Rev. K. Bray. \nEltham Rev. w. Baker. \nElwood Rev. D. Jenkins. \nGladstone Park - Rev. M. Morgan. \nKensington Rev. L. Saleeba. \nKyneton Rev. B. McCormack. (as from 19/6/78) \nMacleod Rev. R. Murphy. \nParkville Rev. M. Crawford. \nTrentham Rev. A. Dunlop. (as from 19/6/78) \nADMINISTRATOR \nBacchus Marsh Rev. G. Leahy. \nASSISTANT PRIESTS \nBoronia Rev. J. Van Suylen. \nFawkner Rev. v.w. Burke. \nHastings Rev. J. Riordan. \nKyneton Rev. w. Butler. \nManifold Rev. M. Wheeler. \nParkville Rev. J. Briffa. \n5. Father G. Gogan, C.S.Sp.: The Provincial Superior \nof the Holy Ghost Fathers is to be informed that the \nArchdiocese of Melbourne is pleased to accept Father Gogan \non a temporary basis as an Assistant Priest. \nCTJH.221.10004.0021\n( \n3 \n6. Father Mario de Rosa, O.M.I.: His offer to \ngive his services to the Archdiocese is to be declined. \n7. Chaplains to the Military Vicariate: Father \nF. Doolan is to be informed that a new list of nominees \nis to be presented to the Archbishop. He is to be \ninformed that an approach should not be made to the \nNominees until approval has been obtained from the \nArchbishop. The nomination of Fathers P. Ray and \nP. McCluskey is not to be accepted. \n8. Planning Body for Priorities in the appointment \nof Clergy: Discussion lead to the suggestion that the \nBody should not be limited to the Diocesan Consultors. \nThe names of Sister Gabrielle Jennings and Father \nF. Harman were mentioned as people who would be able to \ncontribute to the deliberations. \n9. Father John Son has returned to the Archdiocese. \nHe is to be given limited faculties for the present. \nNext meeting: Friday, 30th June, 1978, at 2.00 p.m. \nin the Diocesan Centre. \n~,./ \n;. .~J{L12_~ \nv--._\\ 7/1)1~. ",
+    "text_excerpt": "CTJH.221.10004.0019\n( \nMINUTES OF THE MEETINGS OF THE DIOCESAN CONSULTORS \nHELD ON FRIDAY, 26TH MAY, 1978, AT 'RAHEEN' AND ON \n!~Q!3eQ~¥L_!§!_~~~L-!~I~L-~!_!~~-Q!Q~~§~-~~~!gi;;~-\nPRESENT: His Grace Archbishop T.F. Little, D.D., K.B.E. \nMost Reverend J.A. Kelly, D.D., V.G., P.P. \nMost Reverend E.G. Perkins, D.D., V.G., P.P. \nMost Reverend J.P. O'Connell, D.D., V.G., P.P. \nRt. Rev. Mgr. P.J. Connors, D.C.L., V.G. \nRt. Rev. Mgr. J. Murray, E.V., P.P. \nVery Rev. W.A. O'Driscoll, E.V., P.P. \nReverend N. Coghlan, P.P. \nReverend P. Duggan, P.P. \nReverend J, Mullally, P.P. \nReverend J. Williams. \nReverend A. McMahon. \nMinutes of the meeting held on 28th April, 1978, \nwere read and confirmed. \n1. Reports from Sub-Committees on the Parishes of \nCarlton, Parkville and West Melbourne, and on the \nParishes of Northcote, Clifton Hill and Alphington \nwere tabled and accepted. (Doc. A.} \n2. Scalabrinian Fathers: Archbishop Little \nannoUI1ced that the Scalabrinian Fathers may be able to \nmake two _priests available to assist with the Italian \napostolate in a number of parishes early next year. \n3. Atonement Friars have indicated that they may \nbe able to renew contact with the Archdiocese of \nMelbourne within two years. \nCTJH.221.10004.0020\n- 2 -\n4. Appointment of Clergy: \nPASTORES EMERITI \nRev. T. O'Callaghan (effective as from 19/6/1978) \nRev. c. Reis \nPARISH PRIESTS \nDoncaster Rev. B. Maxwell. \nDrysdale Rev. K. Bray. \nEltham Rev. w. Baker. \nElwood Rev. D. Jenkins. \nGladstone Park - Rev. M. Morgan. \nKensington Rev. L. Saleeba. \nKyneton Rev. B. McCormack. (as from 19/6/78) \nMacleod Rev. R. Murphy. \nParkville Rev. M. Crawford. \nTrentham Rev. A. Dunlop. (as from 19/6/78) \nADMINISTRATOR \nBacchus Marsh Rev. G. Leahy. \nASSISTANT PRIESTS \nBoronia Rev. J. Van Suylen. \nFawkner Rev. v.w. Burke. \nHastings Rev. J. Riordan. \nKyneton Rev. w. Butler. \nManifold Rev. M. Wheeler. \nParkville Rev. J. Briffa. \n5. Father G. Gogan, C.S.Sp.: The Provincial Superior \nof the Holy Ghost Fathers is to be informed that the \nArchdiocese of Melbourne is pleased to accept Father Gogan \non a temporary basis as an Assistant Priest. \nCTJH.221.10004.0021\n( \n3 \n6. Father Mario de Rosa, O.M.I.: His offer to \ngive his services to the Archdiocese is to be declined. \n7. Chaplains to the Military Vicariate: Father \nF. Doolan is to be informed that a new list of nominees \nis to be presented to the Archbishop. He is to be \ninformed that an approach should not be made to the \nNominees until approval has been obtained from the \nArchbishop. The nomination of Fathers P. Ray and \nP. McCluskey is not to be accepted. \n8. Planning Body for Priorities in the appointment \nof Clergy: Discussion lead to the suggestion that the \nBody should not be limited to the Diocesan Consultors. \nThe names of Sister Gabrielle Jennings and Father \nF. Harman were mentioned as people who would be able to \ncontribute to the deliberations. \n9. Father John Son has returned to the Archdiocese. \nHe is to be given limited faculties for the present. \nNext meeting: Friday, 30th June, 1978, at 2.00 p.m. \nin the Diocesan Centre. \n~,./ \n;. .~J{L12_~ \nv--._\\ 7/1)1~. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10004.0019",
+        "CTJH.221.10004.0020",
+        "CTJH.221.10004.0021"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10004.0019",
+        "CTJH.221.10004.0020",
+        "CTJH.221.10004.0021"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "19/6/1978",
+        "19/6/78"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<5E16CA12DBCCAB43A0179062EF36FB08><526DB1A550004244BD0768259D7AE433>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10004.0019 ("
+    ]
+  },
+  "analysis_fingerprint": "083a72a835e1b07d91b9fcfff0f84ccca6b83360f4d235b84be2e4b8a75c70cd",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\88\\886234a47e67cde6549ce1154b8cdb3ff447540b548dbf2d213fc3967148edae.v001.json"
+}

@@ -1,0 +1,240 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146042.0381932,
+  "sha256": "2faa6ffaf6f516df8de692a132bafc2bd0cd8c311bc1f3e4e7a7b8560c8c0f53",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COR.0015.001.0011_0.pdf",
+    "name": "COR.0015.001.0011_0.pdf",
+    "size": 2512487,
+    "mtime": 1795422097.6044545,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COR.0015.001.0011_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COR.0015.001.0011_0.pdf",
+      "retrieved_at": "2026-12-01T17:27:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COR.0015.001.0011_0.pdf"
+    ],
+    "archival_identifiers": [
+      "COR.0015.001.0011",
+      "COR.0015.001.0012",
+      "COR.0015.001.0013",
+      "COR.0015.001.0014",
+      "COR.0015.001.0011_0"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2512487,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "f687ce6d2d4b009bcee714b1de0958e1",
+        "truncated": false
+      },
+      {
+        "hex": "de0dd6db648c724e8005ad9e8027da44",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "101993",
+      "/CreationDate": "D:20160228170303+11'00'",
+      "/Creator": "Adobe Acrobat 11.0.9",
+      "/ModDate": "D:20160303075014+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "2 - Canon law advices.pdf",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "3/03/2016",
+      "/iCourts.Stamper.Time": "7:53 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "2 - Canon law advices.pdf"
+      },
+      "dc_creator": [
+        "101993"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2016-02-28T06:03:03",
+      "xmp_modify_date": "2016-03-02T20:50:14",
+      "xmp_creator_tool": "Adobe Acrobat 11.0.9",
+      "xmp_metadata_date": "2016-03-02T20:50:14",
+      "xmpmm_document_id": "6d51e3f9-e03c-11e5-0000-34c7f4793575",
+      "xmpmm_instance_id": "uuid:67f3b55e-5c84-4243-bdd2-8d2709cf80a4",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2786,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.121,
+            "top": 855.046,
+            "width": 621.121,
+            "height": 868.046
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.121,
+            "top": 855.046,
+            "width": 621.121,
+            "height": 868.046
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2520,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.01,
+            "top": 855.139,
+            "width": 621.01,
+            "height": 868.139
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.01,
+            "top": 855.139,
+            "width": 621.01,
+            "height": 868.139
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 2828,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.01,
+            "top": 855.139,
+            "width": 621.01,
+            "height": 868.139
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.01,
+            "top": 855.139,
+            "width": 621.01,
+            "height": 868.139
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1415,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.231,
+            "top": 855.189,
+            "width": 621.231,
+            "height": 868.189
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.231,
+            "top": 855.189,
+            "width": 621.231,
+            "height": 868.189
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "4dfe293e84501261c629be3edfe09c6a99560c9ea0fad056a095d8a0dd1dc037",
+    "text_chars": 9552,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2f\\2faa6ffaf6f516df8de692a132bafc2bd0cd8c311bc1f3e4e7a7b8560c8c0f53.v001.txt",
+    "text": "The Competencies of the College of Consultors and the Diocesan Consultors \n1983 Code of Canon Law \nThe Code of Canon Law (CIC83) determines the institution and composition of \nthe College of Consultors at can. 502: the diocesan bishop freely appoints from \nsix to twelve priests from among the members of the council of priests who are \nto constitute the college of consultors for five years. The canon also determines \nnorms with respect to a diocese that is impeded or vacant together with norms \nconcerning the person who presides over the college of consultors. \nCanon 502 also clearly states that the functions of the college of consultors is \n\"determined by the law\" (iure determinata). In other words, at various places the \nCode of Canon Law determines the specific functions of the College of \nConsultors. The College of Consutors does not enjoy any legal competence \noutside of those areas as determined by the law. The following are the specific \nfunctions of the College of Consultors as explicitly determined by the 1983 Code \nof Canon Law. \n1. In order to incardinate or excardinate priests, after the diocese has been \nvacant for a year, the diocesan administrator requires the consent of the college \nof consultors; likewise he needs their consent for granting permission for the \ntransfer of priests to another diocese (can. 272). \n2. In the case of the appointment of a diocesan bishop some of the college of \nconsul tors can be consulted as to whom this might be (can. 377 §3). \n3. The College of Consultors receives the apostolic letters upon the diocesan \nbishop taking possession of his office (can. 382 §3). \n4.The Coadjutor bishop presents the apostolic letter to the diocesan Bishop and \nto the College of Consultors. In case the diocese is totally impeded it is sufficient \nthat the Coadjutor bishop or the Auxiliary bishop present the apostolic letter to \nthe College of Consultors (can. 404 §1, §3). \n5. When a diocese is impeded (cf. can. 412), and when that prescribed in can. \n413 §1 is not possible, the College of Consultors is responsible for electing a \npriest to govern the diocese (can. 413 §2). \n6. When a diocese is vacant (cf. can. 416) and if there are no auxiliary bishops \nand if the Holy See has not provided otherwise, the College of Consultors \nassumes the governance of the diocese (can. 419) and is bound to choose a \ndiocesan Administrator within eight days from the notice of the vacancy of the \ndiocese (can. 421 §1). \n7. The College of Consultors informs the Holy See of the death of the diocesan \nbishop when there is no auxiliary bishop (can. 422). \n8. The College of Consultors receives the renunciation from office of the diocesan \nAdministrator. In this case as well as in the case of the death of the diocesan \nCOR.0015.001.0011\nAdministrator, the College of Consultors must choose another diocesan \nAdministrator (can. 430). \n9. The diocesan administrator (not the diocesan bishop) must obtain the consent \nof the College of Consultors for the removal from office of the chancellor and the \nnotaries of the diocesan curia (can. 485). \n10. The College of Consultors must be heard for the appointment of the diocesan \nfinancial officer (can. 494 §1) and for his removal from office (can. 494 §2). \n11. The College of Consul tors receives the profession of faith of the diocesan \nadministrator (can.833, 4°). \n12. The diocesan Administrator must receive the consent of the College of \nConsultors in order that he can issue dimissorial letters to individuals who are \nto receive holy orders (can. 1018 §1, 2°). \n13. The diocesan bishop must hear the College of Consul tors for financial \nadministratrive acts of major importance. Further, in addition to the cases \nspecifically expressed in universal law or the charter of a foundation, the \ndiocesan bishop needs the consent of the College of Consultors to place acts of \nextraordinary administration (can. 1277). \n14. The diocesan bishop must obtain the consent of the College of Consul tors to \nalienate goods (whose value is between the minimum and maximum amounts as \nestablished by the Bishops' Conference) of juridical persons not formally subject \nto the diocesan bishop and when the statutes do not indicate a competent \nauthority. (can. 1292 §1). \n14. The College of Consultors must give its consent for the alienation of the \ngoods of the diocese (can. 1292 §1). \nAs can be clearly seen from this list of the functions of the College of Consultors \nits central tasks turn on: a) the case in which a diocese is vacant or impeded and \nthe consequent appointment of a diocesan Administrator and certain acts for \nwhich he needs the consent or counsel of the College of Consultors; b) certain \nwell defined financial operations that require its consent or counsel. \nFrom the above taxative list of functions it is absolutely clear and unambiguous \nthat the College of Consultors is not involved in any formal legal sense in the \nappointment or transfer of priests to various offices, such as parish priest or \nassistant priest in a parish, within the diocese. Such appointments are not within \nthe competence of the College of Consultors but rather remain within the clear \ncompetence of the diocesan bishop as unambiguously established by the canon \nlaw (cf. cann. 523, 547). \nCOR.0015.001.0012\n1917 Code of Canon Law \nPrevious to the promulgation of the Code of Canon Law in 1983, the institute of \nthe College of Consultors did not formally exist - in fact it is a novelty \nestablished by the 1983 Code of Canon Law. On the other hand the previous \nCode of Canon Law, promulgated in 1917, had what can be considered as an \nanalogous body which was mandated for those dioceses in which it was not \npossible to constitute a cathedral chapter, as was generally the case for most \ndioceses outside of Europe, such as Australia or the United States of America. \nThis body was known as the 'Diocesan Consultors' and was described in canons \n423 -428 of the 1917 Code of Canon Law (CIC17). Upon the promulgation of the \n1983 Code of Canon Law it ceased to exist. \nThe functions of the Diocesan Consultors were established by can. 427 (CIC17) \nwhich stated that the diocesan consultors takes the place of the Cathedral \nChapter, and thereby all those canons on the governance of the diocese, whether \nit is occupied, impeded or vacant, in reference to the Cathedral Chapter, are to be \nunderstood as applying also to the group of diocesan consultors. \nFollowing that norm, on a reading of the 1917 Code of Canon Law, the functions \nand tasks of Cathedral Chapters as applied to Diocesan Consul tors covers much \nof the same material treated by the 1983 Code. In other words, the 1917 Code of \nCanon Law in dealing with the functions and competencies of the Diocesan \nConsultors concerns the areas that will be dealt with in the 1983 Code of Canon \nLaw, namely questions relating to a vacant diocese and financial issues. As the \nfollowing list indicates the 1917 Code of Canon Law also treats of some issues \nconcerning the functions of the Diocesan Consultors that have not been taken up \nin the 1983 Code of Canon Law and which therefore are no longer binding. \n1. Arguably their most important task in the 1917 Code is to elect the \nAdministrator of the vacant diocese or in specific situations elect an \nAdministrator in the case of an impeded diocese (CICl 7 cann. 431-432). \n2. In this context the Administrator must obtain the consent of the Diocesan \nConsultors: a) for cases of incardination and excardination (CIC17 can. 113); b) \ngranting dismissorial letters (CICl 7 can.958 §1, 3°); c) for certain financial \ntransactions (CI Cl 7 1532 §3). \n3. In addition the advice or counsel of the Diocesan Consultors is required: a) in \nthe union, transfer, division, dismemberment and penal suppression of \nbenefices - parishes (CIC17 can. 1428); b) in the appointment of seminary \ndeputies (CIC17 can. 1359); c) in the appointment and removal of synodal \nexaminers and parish-priest consultors (CIC17 cann. 386, 388); d) in \ndetermining the amount of suitable funeral offerings (CICl 7 can. 1234 §1); e) in \nCOR.0015.001.0013\ndetermining the status of a new parish and to change a removable parish into an \nirremoveable one (CICl 7 can. 454 §3); f) in extraordinary public processions \n(CIC 17 can. 1292); g) in determining the amount of offering for use of sacred \nvestmens and utensils (CI Cl 7 can. 1303 §4); h) in the appointment of the \nmembers of the diocesan council of administration of church property (CIC17 \ncan. 1520§1). \n4. The canonical possession of the diocese by the bishop is done by showing the \napostolic letters to the Diocesan Consultors (CIC17 can. 334§3). \nEven an immediate glance at this list of the functions of the Diocesan Consultors \nclearly indicates that the appointment, removal or transfer of parish priests or \nassistant priests was not within the competence of the Diocesan Consul tors. This \nwas within the particular and exclusive competence of the diocesan Bishop as \nthe 1917 Code of Canon Law expressly states (CICl 7 cann. 455, 457). The \nDiocesan Consultors are in no way legally competent or involved in such \nappointments, transfers or removals. At most the 1917 Code of Canon Law \nprovides that in specific situations the diocesan bishop is to hear the Synodal \nexaminers or the parish consultors who were appointed either by the Synod or \nby the diocesan bishop (CICl 7 cann. 2148 §1; 2153§1; 2154§1; 2159; 2160; \n2165; 2166). \nRome, 31October2015 \nCardinal Velasio De Paolis \nCOR.0015.001.0014",
+    "text_excerpt": "The Competencies of the College of Consultors and the Diocesan Consultors \n1983 Code of Canon Law \nThe Code of Canon Law (CIC83) determines the institution and composition of \nthe College of Consultors at can. 502: the diocesan bishop freely appoints from \nsix to twelve priests from among the members of the council of priests who are \nto constitute the college of consultors for five years. The canon also determines \nnorms with respect to a diocese that is impeded or vacant together with norms \nconcerning the person who presides over the college of consultors. \nCanon 502 also clearly states that the functions of the college of consultors is \n\"determined by the law\" (iure determinata). In other words, at various places the \nCode of Canon Law determines the specific functions of the College of \nConsultors. The College of Consutors does not enjoy any legal competence \noutside of those areas as determined by the law. The following are the specific \nfunctions of the College of Consultors as explicitly determined by the 1983 Code \nof Canon Law. \n1. In order to incardinate or excardinate priests, after the diocese has been \nvacant for a year, the diocesan administrator requires the consent of the college \nof consultors; likewise he needs their consent for granting permission for the \ntransfer of priests to another diocese (can. 272). \n2. In the case of the appointment of a diocesan bishop some of the college of \nconsul tors can be consulted as to whom this might be (can. 377 §3). \n3. The College of Consultors receives the apostolic letters upon the diocesan \nbishop taking possession of his office (can. 382 §3). \n4.The Coadjutor bishop presents the apostolic letter to the diocesan Bishop and \nto the College of Consultors. In case the diocese is totally impeded it is sufficient \nthat the Coadjutor bishop or the Auxiliary bishop present the apostolic letter to \nthe College of Consultors (can. 404 §1, §3). \n5. When a diocese is impeded (cf. can. 412), and when that prescribed in can. \n413 §1 is not possible, the College of Consultors is responsible for electing a \npriest to govern the diocese (can. 413 §2). \n6. When a diocese is vacant (cf. can. 416) and if there are no auxiliary bishops \nand if the Holy See has not provided otherwise, the College of Consultors \nassumes the governance of the diocese (can. 419) and is bound to choose a \ndiocesan Administrator within eight days from the notice of the vacancy of the \ndiocese (can. 421 §1). \n7. The College of Consultors informs the Holy See of the death of the diocesan \nbishop when there is no auxiliary bishop (can. 422). \n8. The College of Consultors receives the renunciation from office of the diocesan \nAdministrator. In this case as well as in the case of the death of the diocesan \nCOR.0015.001.0011\nAdministrator, the College of Consultors must choose another diocesan \nAdministrator (can. 430). \n9. The diocesan administrator (not the diocesan bishop) must obtain the consent \nof the College of Consultors for the removal from office of the chancellor and the \nnotaries of the diocesan curia (can. 485). \n10. The College of Consultors must be heard for the appointment of the diocesan \nfinancial officer (can. 494 §1) and for his removal from office (can. 494 §2). \n11. The College of Consul tors receives the profession of faith of the diocesan \nadministrator (can.833, 4°). \n12. The diocesan Administrator must receive the consent of the College of \nConsultors in order that he can issue dimissorial letters to individuals who are \nto receive holy orders (can. 1018 §1, 2°). \n13. The diocesan bishop must hear the College of Consul tors for financial \nadministratrive acts of major importance. Further, in addition to the cases \nspecifically expressed in universal law or the charter of a foundation, the \ndiocesan bishop needs the consent of the College of Consultors to place acts of \nextraordinary administration (can. 1277). \n14. The diocesan bishop must obtain the consent of the College of Consul tors to \nalienate goods (whose value is between the minimum and maximum amounts as \nestablished by the Bishops' Conference) of juridical persons not formally subject \nto the diocesan bishop and when the statutes do not indicate a competent \nauthority. (can. 1292 §1). \n14. The College of Consultors must give its consent for the alienation of the \ngoods of the diocese (can. 1292 §1). \nAs can be clearly seen from this list of the functions of the College of Consultors \nits central tasks turn on: a) the case in which a diocese is vacant or impeded and \nthe consequent appointment of a diocesan Administrator and certain acts for \nwhich he needs the consent or counsel of the College of Consultors; b) certain \nwell defined financial operations that require its consent or counsel. \nFrom the above taxative list of functions it is absolutely clear and unambiguous \nthat the College of Consultors is not involved in any formal legal sense in the \nappointment or transfer of priests to various offices, such as parish priest or \nassistant priest in a parish, within the diocese. Such appointments are not within \nthe competence of the College of Consultors but rather remain within the clear \ncompetence of the diocesan bishop as unambiguously established by the canon \nlaw (cf. cann. 523, 547). \nCOR.0015.001.0012\n1917 Code of Canon Law \nPrevious to the promulgation of the Code of Canon Law in 1983, the institute of \nthe College of Consultors did not formally exist - in fact it is a novelty \nestablished by the 1983 Code of Canon Law. On the other hand the previous \nCode of Canon Law, promulgated in 1917, had what can be considered as an \nanalogous body which was mandated for those dioceses in which it was not \npossible to constitute a cathedral chapter, as was generally the case for most \ndioceses outside of Europe, such as Australia or the United States of America. \nThis body was known as the 'Diocesan Consultors' and was described in canons \n423 -428 of the 1917 Code of Canon Law (CIC17). Upon the promulgation of the \n1983 Code of Canon Law it ceased to exist. \nThe functions of the Diocesan Consultors were established by can. 427 (CIC17) \nwhich stated that the diocesan consultors takes the place of the Cathedral \nChapter, and thereby all those canons on the governance of the diocese, whether \nit is occupied, impeded or vacant, in reference to the Cathedral Chapter, are to be \nunderstood as applying also to the group of diocesan consultors. \nFollowing that norm, on a reading of the 1917 Code of Canon Law, the functions \nand tasks of Cathedral Chapters as applied to Diocesan Consul tors covers much \nof the same material treated by the 1983 Code. In other words, the 1917 Code of \nCanon Law in dealing with the functions and competencies of the Diocesan \nConsultors concerns the areas that will be dealt with in the 1983 Code of Canon \nLaw, namely questions relating to a vacant diocese and financial issues. As the \nfollowing list indicates the 1917 Code of Canon Law also treats of some issues \nconcerning the functions of the Diocesan Consultors that have not been taken up \nin the 1983 Code of Canon Law and which therefore are no longer binding. \n1. Arguably their most important task in the 1917 Code is to elect the \nAdministrator of the vacant diocese or in specific situations elect an \nAdministrator in the case of an impeded diocese (CICl 7 cann. 431-432). \n2. In this context the Administrator must obtain the consent of the Diocesan \nConsultors: a) for cases of incardination and excardination (CIC17 can. 113); b) \ngranting dismissorial letters (CICl 7 can.958 §1, 3°); c) for certain financial \ntransactions (CI Cl 7 1532 §3). \n3. In addition the advice or counsel of the Diocesan Consultors is required: a) in \nthe union, transfer, division, dismemberment and penal suppression of \nbenefices - parishes (CIC17 can. 1428); b) in the appointment of seminary \ndeputies (CIC17 can. 1359); c) in the appointment and removal of synodal \nexaminers and parish-priest consultors (CIC17 cann. 386, 388); d) in \ndetermining the amount of suitable funeral offerings (CICl 7 can. 1234 §1); e) in \nCOR.0015.001.0013\ndetermining the status of a new parish and to change a removable parish into an \nirremoveable one (CICl 7 can. 454 §3); f) in extraordinary public processions \n(CIC 17 can. 1292); g) in determining the amount of offering for use of sacred \nvestmens and utensils (CI Cl 7 can. 1303 §4); h) in the appointment of the \nmembers of the diocesan council of administration of church property (CIC17 \ncan. 1520§1). \n4. The canonical possession of the diocese by the bishop is done by showing the \napostolic letters to the Diocesan Consultors (CIC17 can. 334§3). \nEven an immediate glance at this list of the functions of the Diocesan Consultors \nclearly indicates that the appointment, removal or transfer of parish priests or \nassistant priests was not within the competence of the Diocesan Consul tors. This \nwas within the particular and exclusive competence of the diocesan Bishop as \nthe 1917 Code of Canon Law expressly states (CICl 7 cann. 455, 457). The \nDiocesan Consultors are in no way legally competent or involved in such \nappointments, transfers or removals. At most the 1917 Code of Canon Law \nprovides that in specific situations the diocesan bishop is to hear the Synodal \nexaminers or the parish consultors who were appointed either by the Synod or \nby the diocesan bishop (CICl 7 cann. 2148 §1; 2153§1; 2154§1; 2159; 2160; \n2165; 2166). \nRome, 31October2015 \nCardinal Velasio De Paolis \nCOR.0015.001.0014"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COR.0015.001.0011",
+        "COR.0015.001.0012",
+        "COR.0015.001.0013",
+        "COR.0015.001.0014"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reference"
+      ],
+      "agency_names": [
+        "Curia"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "2 - Canon law advices.pdf",
+      "{'x-default': '2 - Canon law advices.pdf'}",
+      "The Competencies of the College of Consultors and the Diocesan Consultors 1983 Code of Canon Law"
+    ]
+  },
+  "analysis_fingerprint": "5543bdd9eada3b0445d0120fa06e1d9e8cb9eb379a6c5eb2016ca124ae9c9ebf",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\2f\\2faa6ffaf6f516df8de692a132bafc2bd0cd8c311bc1f3e4e7a7b8560c8c0f53.v001.json"
+}

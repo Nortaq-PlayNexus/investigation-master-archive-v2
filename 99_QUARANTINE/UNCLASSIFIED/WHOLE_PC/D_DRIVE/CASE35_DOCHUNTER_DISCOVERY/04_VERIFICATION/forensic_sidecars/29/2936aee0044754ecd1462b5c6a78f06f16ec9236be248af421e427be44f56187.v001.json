@@ -1,0 +1,148 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143401.428178,
+  "sha256": "2936aee0044754ecd1462b5c6a78f06f16ec9236be248af421e427be44f56187",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0601.00012.0278.pdf",
+    "name": "CCI.0601.00012.0278.pdf",
+    "size": 36732,
+    "mtime": 1795421508.1096284,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0601.00012.0278.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0601.00012.0278.pdf",
+      "retrieved_at": "2026-12-01T16:43:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0601.00012.0278.pdf"
+    ],
+    "archival_identifiers": [
+      "CCI.0601.00012.0278"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 36732,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "9ff5c692d5b6fe4fa01a17614f67071c",
+        "truncated": false
+      },
+      "\u0007*Š´\u0004Y¼HƒöX‰MJC˚"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151109190416+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151109190416+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-09T08:04:16",
+      "xmp_modify_date": "2015-11-09T08:04:16",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-09T08:04:16",
+      "xmpmm_document_id": "uuid:ecc68a61-9cf3-49a9-8e1c-e6df3ec5429e",
+      "xmpmm_instance_id": "uuid:0450a4cc-2801-4583-b474-cd737f41d0c9",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 700,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 604.56,
+            "top": 855.6,
+            "width": 604.56,
+            "height": 855.6
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 604.56,
+            "top": 855.6,
+            "width": 604.56,
+            "height": 855.6
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "99a839bdc59ff080a6b5d78414049a61f4436a879b4f366f2c5a435b7fc9431f",
+    "text_chars": 700,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\29\\2936aee0044754ecd1462b5c6a78f06f16ec9236be248af421e427be44f56187.v001.txt",
+    "text": ",'J: E. O'CONNOR \nCHAF<l .fRED LOSS ADJUSTER \n? Jt,.,.'.\"J'.':ERMAN ROAD, NORTH CAULFIELD. 3161 \nTel: (03) 509 3929 Fax: (03) 509 4378 \nCONFIDENTIA, & PRIVILEGED - FQii CQNSIDERATlm' \nOF CLIENT CQl.~?A~;y AND ITS LEGAL ADVISERS ONLY \n12th August 1994 \nMr. G. Ripon \nSpecial Projects \nCatholic Church Insurances Ltd. \nGPO Box 180B \nMELBOURNE 3001 \nDear Sir \nF.C.1.1..A. \nRE: ARCHDIOCESE OF MELBOURNE & K. O'DONNELL \nMY REFERENCE: 2200/94 \nI am enclosing a copy of a report I have this day forwarded to Solicitors Dunhill Madden Butler. \nI also enclose Memorandum of Charges for attention in due course. \nYours faithfully \nJ.E. O'Connor \nA'~ ft \nj11FU> Ar2c-H {K().J)) \n---------· \nCCl.0601.00012.0278 ",
+    "text_excerpt": ",'J: E. O'CONNOR \nCHAF<l .fRED LOSS ADJUSTER \n? Jt,.,.'.\"J'.':ERMAN ROAD, NORTH CAULFIELD. 3161 \nTel: (03) 509 3929 Fax: (03) 509 4378 \nCONFIDENTIA, & PRIVILEGED - FQii CQNSIDERATlm' \nOF CLIENT CQl.~?A~;y AND ITS LEGAL ADVISERS ONLY \n12th August 1994 \nMr. G. Ripon \nSpecial Projects \nCatholic Church Insurances Ltd. \nGPO Box 180B \nMELBOURNE 3001 \nDear Sir \nF.C.1.1..A. \nRE: ARCHDIOCESE OF MELBOURNE & K. O'DONNELL \nMY REFERENCE: 2200/94 \nI am enclosing a copy of a report I have this day forwarded to Solicitors Dunhill Madden Butler. \nI also enclose Memorandum of Charges for attention in due course. \nYours faithfully \nJ.E. O'Connor \nA'~ ft \nj11FU> Ar2c-H {K().J)) \n---------· \nCCl.0601.00012.0278 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "REFERENCE: 2200/94"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<9FF5C692D5B6FE4FA01A17614F67071C><072A97B40459BC4886F6588B4D4A431E>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "'J: E. O'CONNOR CHAF<l .fRED LOSS ADJUSTER"
+    ]
+  },
+  "analysis_fingerprint": "9ffe2e17adb4aad333a532b52d794278c72eacad5f0a2a92ca3d0bd46c478a2c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\29\\2936aee0044754ecd1462b5c6a78f06f16ec9236be248af421e427be44f56187.v001.json"
+}

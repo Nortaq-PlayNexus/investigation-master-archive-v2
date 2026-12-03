@@ -1,0 +1,195 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156418.893183,
+  "sha256": "b0f8ff7a9ad177b94f1317584175d39ba08bc0fc265ec4cc6240aa3d71fb4d36",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0245.pdf",
+    "name": "CTJH.221.14002.0245.pdf",
+    "size": 364927,
+    "mtime": 1795423838.1993434,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0245.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0245.pdf",
+      "retrieved_at": "2026-12-01T20:20:18Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0245.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.14002.0245",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.14002.0245.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.14002.0245.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 364927,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "8e6316bf4c35864a956cd522821b1f30",
+        "truncated": false
+      },
+      "˘Q\"œË\\”N°|\u0010“n˜»É"
+    ],
+    "metadata": {
+      "/Author": "katrina.deleon",
+      "/CreationDate": "D:20151120123759+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151120123759+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "katrina.deleon"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-20T01:37:59",
+      "xmp_modify_date": "2015-11-20T01:37:59",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-20T01:37:59",
+      "xmpmm_document_id": "uuid:82000388-7570-41b0-8866-d75f3998ad0b",
+      "xmpmm_instance_id": "uuid:eb506961-7e16-400c-aecc-1c8b7928c04f",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2341,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 597.6,
+            "top": 843.36,
+            "width": 597.6,
+            "height": 843.36
+          },
+          "crop_box": {
+            "left": 0.960007,
+            "bottom": 0.479996,
+            "right": 596.64,
+            "top": 842.88,
+            "width": 595.679993,
+            "height": 842.400004
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2204,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.68,
+            "top": 842.4,
+            "width": 595.68,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "41dc02abbb688cdb77035bcd4b7041c7a14577a7adf70f4c3077e482d4075d89",
+    "text_chars": 4546,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b0\\b0f8ff7a9ad177b94f1317584175d39ba08bc0fc265ec4cc6240aa3d71fb4d36.v001.txt",
+    "text": "BARRY JAMES ROBINSON \nBorn: Melbourne 8 November 1940 \nOrdination: Cardinal Knox, St Patrick's Cathedral, Melbourne; 23 May 1970 \nAssist Priest Hastings - Christmas 1970 \nAirport West - January 1971 \nBurwood - January 1974 \nDandenong North - 25 September 1976 \nMelbourne Overseas Mission - 27 January 1979 \nTeam Ministry, East Melbourne - 29 June 1985 \nParish Priest, East Melbourne - 26 March 1992 \nOverseas Studies - 5 August 1992. \nCT JH.221 .14002.0245 \n1. Faculties were removed on 11 March 1994 and formal notification received \nfrom the Archbishop of Boston in a letter dated 21 March 1994 which arrived on 8 \nApril 1994 that he had been reported of being involved in inappropriate conduct with \na minor. \n2. 11 May 1994 Monsignor Cudmore wrote saying that Father Robinson was a \npatient of Dr Grainger-Smith at St John of God Hospital, Brighton. \n3. Father Robinson asked to be at Southdown Clinic, Ontario Canada by 28 \nOctober 1994. Telephone assessment with Ruth Droege OP, 28 October 1994. \nOpinion expressed verbally \"should be in treatment/can be helped. No reason to rule out \nre-assignment. Uncomfortable in area of sexuality. Need to rule out possibility of \nephebophilia. Barry is suffering major depression and has an agitated component and \nobsessive/compulsive trait.\" \n4. The Southdown report of 28 November 1994 reported (p.l, para.3) \"Barry was \nstudying for his Masters Degree in Counselling at Emanuel College, Boston MA. He was \nexperiencing stress related to his studies; because of this and because of past homosexual \nexperience with male prostitutes in Chile he said that he began to sexualise how the 16 year \nold youth who worked at the Parish behaved towards him. It was then that the boy \nreported that fondling and mutual masturbation took place.\" \n5. As a young boy he had been himself sexually abused. After Mission work from \n1979 in South America he was in treatment in England Syon House for a breakdown. \n6. The final report from Southdown dated 30 April 1995 recommended that he be \npermitted to return to some form of active ministry (page 2) and that the risk for \nfuture acting out behaviour is judged to be very low. Whatever placement is deemed \nappropriate he will do best if he can remain involved with adults in a creative way \nand at the same time have some good accountability as needed. \nCT JH.221.14002.0246 \n7. Archbishop Little says in his letter to Mr AW Darvall that in 1983 Barry went \nto Syon House in Sussex in the United Kingdom after suffering a breakdown. While \nthere have been no reports from Syon House it seems now, although we never knew it \nat the time, that this breakdown was In some way connected to homosexual activity \nby him in Chile with prostitutes. \n8. Dr Richard Ball wrote to Archbishop Little on 7 June 1995 offering to see \nBarry and suggesting Dr Peter Evans as an alternative. \n9. The report of Dr Peter Evans dated 8 July 1995 highlights \"The risk for future \nacting out behaviours is judged to be very low\" given in the Southdown report. They \nsuggested Father Barry not be assigned outside Australia nor be given sole \nresponsibility in an isolated parish and that he remained involved with people (adults \nin a creative way) while in the same way having good accountability. Dr Evans \nbelieves that Father Barry could be admitted to some kind of ministry with the above \nsafeguard. \n10. Professor Richard Ball in his letter to Archbishop Little of 21 July 1995 refers \nto the two periods of sexual problems in South America and in Boston and \nrecommends that under very strict supervision he could retain the priestly role \nprovided he is not in a parish context and has some role where his contacts may be \nmore limited in time. Professor Ball suggests that Chaplaincy at Peter McCall um \nmight be possible. He likewise suggests that he should remain under supervision of \nthe delegate of the Ordinary. \n11. The memo of 20 September 1995 suggests a possible involvement at St \nVincent's Hospital and a residence at Williamstown. (Archbishop Little). A memo of \nBishop Connors dated 31 August 1996 suggested some unease on the part of the \nSisters of Charity at St Vincent's Private Hospital - his flamboyant dress, how his \nproblems come through in homilies and there are some inappropriate comments and \nanger. \n12. A telephone call from Father Ron Lowe on 20 September suggests that this \nwas apparent earlier in parish work but seems to have abated and he is now much \nmore pleasant, doing the hospital well and Father Lowe would be happy to have him. ",
+    "text_excerpt": "BARRY JAMES ROBINSON \nBorn: Melbourne 8 November 1940 \nOrdination: Cardinal Knox, St Patrick's Cathedral, Melbourne; 23 May 1970 \nAssist Priest Hastings - Christmas 1970 \nAirport West - January 1971 \nBurwood - January 1974 \nDandenong North - 25 September 1976 \nMelbourne Overseas Mission - 27 January 1979 \nTeam Ministry, East Melbourne - 29 June 1985 \nParish Priest, East Melbourne - 26 March 1992 \nOverseas Studies - 5 August 1992. \nCT JH.221 .14002.0245 \n1. Faculties were removed on 11 March 1994 and formal notification received \nfrom the Archbishop of Boston in a letter dated 21 March 1994 which arrived on 8 \nApril 1994 that he had been reported of being involved in inappropriate conduct with \na minor. \n2. 11 May 1994 Monsignor Cudmore wrote saying that Father Robinson was a \npatient of Dr Grainger-Smith at St John of God Hospital, Brighton. \n3. Father Robinson asked to be at Southdown Clinic, Ontario Canada by 28 \nOctober 1994. Telephone assessment with Ruth Droege OP, 28 October 1994. \nOpinion expressed verbally \"should be in treatment/can be helped. No reason to rule out \nre-assignment. Uncomfortable in area of sexuality. Need to rule out possibility of \nephebophilia. Barry is suffering major depression and has an agitated component and \nobsessive/compulsive trait.\" \n4. The Southdown report of 28 November 1994 reported (p.l, para.3) \"Barry was \nstudying for his Masters Degree in Counselling at Emanuel College, Boston MA. He was \nexperiencing stress related to his studies; because of this and because of past homosexual \nexperience with male prostitutes in Chile he said that he began to sexualise how the 16 year \nold youth who worked at the Parish behaved towards him. It was then that the boy \nreported that fondling and mutual masturbation took place.\" \n5. As a young boy he had been himself sexually abused. After Mission work from \n1979 in South America he was in treatment in England Syon House for a breakdown. \n6. The final report from Southdown dated 30 April 1995 recommended that he be \npermitted to return to some form of active ministry (page 2) and that the risk for \nfuture acting out behaviour is judged to be very low. Whatever placement is deemed \nappropriate he will do best if he can remain involved with adults in a creative way \nand at the same time have some good accountability as needed. \nCT JH.221.14002.0246 \n7. Archbishop Little says in his letter to Mr AW Darvall that in 1983 Barry went \nto Syon House in Sussex in the United Kingdom after suffering a breakdown. While \nthere have been no reports from Syon House it seems now, although we never knew it \nat the time, that this breakdown was In some way connected to homosexual activity \nby him in Chile with prostitutes. \n8. Dr Richard Ball wrote to Archbishop Little on 7 June 1995 offering to see \nBarry and suggesting Dr Peter Evans as an alternative. \n9. The report of Dr Peter Evans dated 8 July 1995 highlights \"The risk for future \nacting out behaviours is judged to be very low\" given in the Southdown report. They \nsuggested Father Barry not be assigned outside Australia nor be given sole \nresponsibility in an isolated parish and that he remained involved with people (adults \nin a creative way) while in the same way having good accountability. Dr Evans \nbelieves that Father Barry could be admitted to some kind of ministry with the above \nsafeguard. \n10. Professor Richard Ball in his letter to Archbishop Little of 21 July 1995 refers \nto the two periods of sexual problems in South America and in Boston and \nrecommends that under very strict supervision he could retain the priestly role \nprovided he is not in a parish context and has some role where his contacts may be \nmore limited in time. Professor Ball suggests that Chaplaincy at Peter McCall um \nmight be possible. He likewise suggests that he should remain under supervision of \nthe delegate of the Ordinary. \n11. The memo of 20 September 1995 suggests a possible involvement at St \nVincent's Hospital and a residence at Williamstown. (Archbishop Little). A memo of \nBishop Connors dated 31 August 1996 suggested some unease on the part of the \nSisters of Charity at St Vincent's Private Hospital - his flamboyant dress, how his \nproblems come through in homilies and there are some inappropriate comments and \nanger. \n12. A telephone call from Father Ron Lowe on 20 September suggests that this \nwas apparent earlier in parish work but seems to have abated and he is now much \nmore pleasant, doing the hospital well and Father Lowe would be happy to have him. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "8 November 1940",
+        "23 May 1970",
+        "25 September 1976",
+        "27 January 1979",
+        "29 June 1985",
+        "26 March 1992",
+        "5 August 1992",
+        "11 March 1994",
+        "21 March 1994",
+        "8 April 1994",
+        "11 May 1994",
+        "28 October 1994",
+        "28 November 1994",
+        "30 April 1995",
+        "7 June 1995",
+        "8 July 1995",
+        "21 July 1995",
+        "20 September 1995",
+        "31 August 1996"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<8E6316BF4C35864A956CD522821B1F30><1851229CCB5C8E4EB07C108D6E1FBBC9>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "BARRY JAMES ROBINSON Born: Melbourne 8 November 1940"
+    ]
+  },
+  "analysis_fingerprint": "dd379cc69e881bcf085d4760e683573e36c087d8e8fdf802c925084d7bcea043",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b0\\b0f8ff7a9ad177b94f1317584175d39ba08bc0fc265ec4cc6240aa3d71fb4d36.v001.json"
+}

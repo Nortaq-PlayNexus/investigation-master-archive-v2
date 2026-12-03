@@ -1,0 +1,153 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142808.4884772,
+  "sha256": "58ef80603fe1c577a1050469e7230b05033b91001472507255975ac9c970a9e3",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0182.pdf",
+    "name": "CCI.0247.00002.0182.pdf",
+    "size": 39902,
+    "mtime": 1795421437.968849,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0182.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0182.pdf",
+      "retrieved_at": "2026-12-01T16:33:28Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0182.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0002.0181",
+      "CCI.0247.00002.0182"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 39902,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "a7f3af70dc7ff37d7c587bbce18f4aa8",
+        "truncated": false
+      },
+      "Ù˛à+ÝÓ“JŸä˘\u0004Ì‹ºŒ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201310-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630172525+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:10",
+      "xmp_modify_date": "2015-06-30T07:25:25",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:25:25",
+      "xmpmm_document_id": "uuid:d52a5a3d-4c0e-40c1-8a79-a985c374709a",
+      "xmpmm_instance_id": "uuid:85c97b92-d74b-4c3a-8740-2afa6674da89",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1574,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 625.92,
+            "top": 876.24,
+            "width": 625.92,
+            "height": 876.24
+          },
+          "crop_box": {
+            "left": 6.72,
+            "bottom": 5.03999,
+            "right": 619.2,
+            "top": 871.44,
+            "width": 612.48,
+            "height": 866.4000100000001
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "44f4ea3e5992da2b9c31038009e7952c2f6cec49bfbb42693e161b22735d979b",
+    "text_chars": 1574,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\58\\58ef80603fe1c577a1050469e7230b05033b91001472507255975ac9c970a9e3.v001.txt",
+    "text": ") \n• \nYour Grace, \nCCI.0247 .00002.0182 \nTHE RIGHT REVEREND PETER W, HILLEBAAND \nBISHOP \nEPISCOPAL ATTACHE- FAR EAST AND THE PACIFIC \nVIC.0026.0002.0181 \nTHE ARCHIEPISCOPAL SECRETARIAT OF HIS EXCELLENCY \nARCHBISHOP PIERRE MARTIN NGO DINH THUC- FRANCE \nADDRESS FOR CORRESPONDENCE \n309 VILLA TONODAN \n453 NISHI UAA SAKUAAGI CHO 5 CHOME \nTEAAMACHI DORI IMAOEGAWA AGARU KAMIGYO J{U T602 \nKYOTO- JAPAN \nTELEPHONE (075) 266 3841 \nThursday, 24th April, Showa 61 (1986) - Kyoto \nYesterday evening I received a letter from Australia \nto inform me that Father Ronald Pickering, formerly the parish priest at \nGarden vale, is seriously ill and has returned to Wales, England in retirement. \nI was deeply saddened by this news, especially as Fr. Pickering was very kind \nto me and supported my application to the former Archbishop of Melbourne when \nI applied for candidacy for the priesthood. As I wish to write to Fr. Pickering \nI wonder whether you would be so kind as to arrange for my letter to be \nforwarded to him as I do not know his address in England. I would be most \nappreciative. \nSo, too, I was sad to learn of the death last year of \nFr. Coughlan of St. Mary's, East St. Kilda in whose parish I worked as a \ndeacon on my return from Italy. \nI will pray for qoth men in my mass as I do for all \nthose in the Archdiocese of Melbourne with whom I had contact in the past. \nI have the honour to remain, Your Grace, \nTime Deum Fac Recte \nP. S. I enclose a cheque to cover the postage to England. \nHis Grace The Most Revd. Sir Frank T. Little, D. D. , \nArchbishop of Melbourne ",
+    "text_excerpt": ") \n• \nYour Grace, \nCCI.0247 .00002.0182 \nTHE RIGHT REVEREND PETER W, HILLEBAAND \nBISHOP \nEPISCOPAL ATTACHE- FAR EAST AND THE PACIFIC \nVIC.0026.0002.0181 \nTHE ARCHIEPISCOPAL SECRETARIAT OF HIS EXCELLENCY \nARCHBISHOP PIERRE MARTIN NGO DINH THUC- FRANCE \nADDRESS FOR CORRESPONDENCE \n309 VILLA TONODAN \n453 NISHI UAA SAKUAAGI CHO 5 CHOME \nTEAAMACHI DORI IMAOEGAWA AGARU KAMIGYO J{U T602 \nKYOTO- JAPAN \nTELEPHONE (075) 266 3841 \nThursday, 24th April, Showa 61 (1986) - Kyoto \nYesterday evening I received a letter from Australia \nto inform me that Father Ronald Pickering, formerly the parish priest at \nGarden vale, is seriously ill and has returned to Wales, England in retirement. \nI was deeply saddened by this news, especially as Fr. Pickering was very kind \nto me and supported my application to the former Archbishop of Melbourne when \nI applied for candidacy for the priesthood. As I wish to write to Fr. Pickering \nI wonder whether you would be so kind as to arrange for my letter to be \nforwarded to him as I do not know his address in England. I would be most \nappreciative. \nSo, too, I was sad to learn of the death last year of \nFr. Coughlan of St. Mary's, East St. Kilda in whose parish I worked as a \ndeacon on my return from Italy. \nI will pray for qoth men in my mass as I do for all \nthose in the Archdiocese of Melbourne with whom I had contact in the past. \nI have the honour to remain, Your Grace, \nTime Deum Fac Recte \nP. S. I enclose a cheque to cover the postage to England. \nHis Grace The Most Revd. Sir Frank T. Little, D. D. , \nArchbishop of Melbourne "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0002.0181"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0002.0181"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A7F3AF70DC7FF37D7C587BBCE18F4AA8><D91DE02BDDD38D4A98E41804CC88BA96>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      ") •"
+    ]
+  },
+  "analysis_fingerprint": "620bca5c462226151e579f4aec0b2ea34e536acc4119e32e6708dcd9814bb351",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\58\\58ef80603fe1c577a1050469e7230b05033b91001472507255975ac9c970a9e3.v001.json"
+}

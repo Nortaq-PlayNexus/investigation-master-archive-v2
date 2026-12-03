@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145257.3038368,
+  "sha256": "c2305ee67dbbf1ac1e52f08ae4ba6dde44a6ed87221597529b8f89914a95ad91",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0132.pdf",
+    "name": "COM.0172.0001.0132.pdf",
+    "size": 26465,
+    "mtime": 1795421773.0291028,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0132.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0132.pdf",
+      "retrieved_at": "2026-12-01T17:14:17Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0132.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0132"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 26465,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114124+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:19 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1264,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9b6815e04e40f570f89a1a8e5b6c47923a5c2bc134e6f3b297b3a98a4cb32692",
+    "text_chars": 1264,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c2\\c2305ee67dbbf1ac1e52f08ae4ba6dde44a6ed87221597529b8f89914a95ad91.v001.txt",
+    "text": "Fax cPnt by7RRRRRRRR--\nE\nRRCTIF.F(;HT.1Hi.MNR4->R43R/RS/9714::49Pg:4/S\nHOLY FAMILY SCHOOL\nP.O. Box 34,\n100Power need,\novum,0177\nPh.:701 1863\n23rd Juno, 1902.\nDear Fr. Doyle,\nWe, the staff of Holy Family School, Doveton, havesigned this letter\nbecause we feel that a point has beenreached whore for the good of the\nschool, some action must be taken.We have supplied to Mr. G. Palmer of\nthe VCPSA a list of grievances and incidentsfor your consideration,\nFollowing legal advice, wo prefer Mr. Palmer tomediate in any discussions,\nbut we would individually or collectivelybe prepared to give personal\naccounts of the position.\nWe further declare that as a resultof these incidents morale at the\nschool is at a very low ebb and thisis having a significant effect on\nboth staff and children,In the long term the aims of theschool will be\nseriously disadvantaged.\nAs a staff, we are committedto Catholic Education and hold deeply our\ndesire to provide the children ofHoly Family School with aneffective and\nhappy education,We are unable to do this to thebest of our ability under\nthe guidance of the presentParish Priest and implore theEcclesiastical\nAuthorities to take steps toremedy the situation.\nSigned by the staff orHoly Family School, Devaton.\nCOM.0172.0001.0132",
+    "text_excerpt": "Fax cPnt by7RRRRRRRR--\nE\nRRCTIF.F(;HT.1Hi.MNR4->R43R/RS/9714::49Pg:4/S\nHOLY FAMILY SCHOOL\nP.O. Box 34,\n100Power need,\novum,0177\nPh.:701 1863\n23rd Juno, 1902.\nDear Fr. Doyle,\nWe, the staff of Holy Family School, Doveton, havesigned this letter\nbecause we feel that a point has beenreached whore for the good of the\nschool, some action must be taken.We have supplied to Mr. G. Palmer of\nthe VCPSA a list of grievances and incidentsfor your consideration,\nFollowing legal advice, wo prefer Mr. Palmer tomediate in any discussions,\nbut we would individually or collectivelybe prepared to give personal\naccounts of the position.\nWe further declare that as a resultof these incidents morale at the\nschool is at a very low ebb and thisis having a significant effect on\nboth staff and children,In the long term the aims of theschool will be\nseriously disadvantaged.\nAs a staff, we are committedto Catholic Education and hold deeply our\ndesire to provide the children ofHoly Family School with aneffective and\nhappy education,We are unable to do this to thebest of our ability under\nthe guidance of the presentParish Priest and implore theEcclesiastical\nAuthorities to take steps toremedy the situation.\nSigned by the staff orHoly Family School, Devaton.\nCOM.0172.0001.0132"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0132"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Fax cPnt by7RRRRRRRR-- E"
+    ]
+  },
+  "analysis_fingerprint": "51271c4635fe08ea985fa7b3bbb328af0e30e8752c877cf70331d75e26e8169e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\c2\\c2305ee67dbbf1ac1e52f08ae4ba6dde44a6ed87221597529b8f89914a95ad91.v001.json"
+}

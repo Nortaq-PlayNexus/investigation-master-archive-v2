@@ -1,0 +1,205 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796142551.8610547,
+  "sha256": "3b990be846aa7566d77cf157f6338a64010163d30a178121a8dff442c4b9175c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00053.0010_R.pdf",
+    "name": "CCI.0001.00053.0010_R.pdf",
+    "size": 2468034,
+    "mtime": 1795421381.655259,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00053.0010_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0001.00053.0010_R.pdf",
+      "retrieved_at": "2026-12-01T16:29:11Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0001.00053.0010_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "CCI.0001.00053.0010_R",
+      "CCI.0001.00053.0011_R",
+      "CCI.0001.00053.0012_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 2468034,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Jª\u0013Õ\\•©E¡,ëÏÎ‹«ñ",
+      "ªîÙ<ˆ⁄\u0017C…K‚\u0015]+4ü"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110161014+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151110161014+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:10 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:10:14",
+      "xmp_modify_date": "2015-11-10T05:10:14",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-10T05:10:14",
+      "xmpmm_document_id": "uuid:08d3ebb1-a0f1-48cf-819e-f01a751555d4",
+      "xmpmm_instance_id": "uuid:15b49a86-592c-4bfa-b504-cac8919c6546",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 3542,
+          "has_text": true,
+          "image_count": 6,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.0,
+            "top": 862.0,
+            "width": 631.0,
+            "height": 875.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.0,
+            "top": 862.0,
+            "width": 631.0,
+            "height": 875.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 3443,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 870.0,
+            "width": 641.0,
+            "height": 883.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 628.0,
+            "top": 870.0,
+            "width": 641.0,
+            "height": 883.0
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1921,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 646.0,
+            "top": 884.0,
+            "width": 659.0,
+            "height": 897.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 646.0,
+            "top": 884.0,
+            "width": 659.0,
+            "height": 897.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e7ff840a1311af17316d5e351af0d4c07b25871a07ffcf18245673c21224994f",
+    "text_chars": 8908,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3b\\3b990be846aa7566d77cf157f6338a64010163d30a178121a8dff442c4b9175c.v001.txt",
+    "text": "PS.1428.001.0001\nPS.1428.001.0001\nI \n,·.,1·1· '!··· ~ i...., • \\ •• .• ;J. ' ••• \n. ' . ' \n1, \n1.11/ f._;1.l n~1I1 8 is IBTA I. I am cu:n:ently divo1·<.~e.1 \n.:..:1d .tr•:t' _m<.1.~den ~ul:\"_nan'e is ''i'HTt?'HP r am 4~> Y€·acs of a~~ and my \ndctf .a of birth 1s '·i@•ffl49. I. am employed ap ~ thf.l~t;re assist.~nr. \n01 .. ~h~ Dandenong Vdlley Hospital, \nIn' 19'.:i.t l' s:;ot togethe;r; with a fellow wqrk.sr', jBTD \n·:md~ ·we_ wen~ out t<?gether. r have work.ed !Ni th c-IB-T~D--~1-f_o_r_a_.b_o_u_t_· -\n~ . .<-}. '_ ~eor.s, and we alw<!!.ys got on well. This pal'.'t.icular \nt.'J.~ll1: wli1;\"(1 we went o;it she told me··r:hat she had beQn. sexually \n~l~)~~·;d by ~ ~r es in Geel one when she l'Jas younger. r then \n~i~~~~sed to BTD t.hat I had al~_o bee;.n I sexually abused by ~ \nr~~8~t when ~~s 10 yesra o~ age. We then went onto \np.~sically describe the priest and sh~ mentionGd that his nama \n\\·:.:i~. Father FASCI.ALE and I toJd her that: ·Father- FASC!At.E ha.j \nal~·=? r.:t.11.1sed me. It was an· unbelisvable coincid~ne;~. she t.old \nmi;:> it b;ir;pened to her when she .. was 1iv.ino- in Geelong and r \nt(!~·.1 her ].t happened to me when :r was. ~,iv~ng in N~:c:·t.h carltcm . \n. ,. \nIn. J_ 9 9 3 ~1\\Y moth~t / IBTF f, . ~nd l w~1\"l.t ~ni'l . h<'ld ,;i \nl\"!\"t>:·t;!·_ l rrg with Mcms19nor CLIDMORE, wno :i. s the Vicar General, (:i1Yl \nI .~:._c,okG with him about F~ther FASCIA.LE sexually abusing me. \n,...,_~ft.<:!1.· tho.t. meeting I woa. invited back to.Monsignor CUDMORES • \n.,._>ting took pl.al~ :·: the December · of 1993. IBTD I \nand hel'.' sister BTC ~e_r~e pr.esent. Their fatner wa~~ \nc.-.---~~~~sent. I went;on (W.'l;·tn.-roy ..... mot:h~~':) Also _p:i·ea~nt 'rN~~~ __ \nFeitl1c-::ir FASCIALE. At this meeting WR c..11 d·i'scussed openly Whilt \nh0d h~ppened to us. \nAhout five weeks ago I made contact with an organis~tion known \nc•~>· Brck.en Ritea. They offered suppo:r·t and coul'\"1selling. 'l'h•)y \n111 t: a cc:ntact for victims who have been a.bused by people \n.,, i tld. n t ht;; church. \nI-r: 11'S6, whet\"J ! was 7 yea:i:s of age, I C(tme out to Austrolil). \nwi l.h mv orci.ndri~rents l!nd rny mother. w~ lived at number lmll \nREDACTED , North Carlt.on. We l :i. ved in that house unt. 1 l \n)9~ -1. l went to school at St. Bridgett-es Cat.holic School ir1 \nNi.<:Jv.1l:--,011 Street, North Fitzroy. We also went to the churci'l \nu-~(:1t was att;.etched to the ·school. I C.:!!n recall there WeY\"e .:l. \n·->~1\\l[>}.e cd different pries't at St. B:ridgettes r·i::ior to F<!l.thet· \n~ F1',:31~r;u .. .e: arrivi.ng. r c~n recoll him cvm:i.r.g. to our home C>11 \nocc.'.\\:-'i i c1ns to see- rnY. granqp('.l:cents. They were elderly and were \nunbhl e tc.) Q.ttend church themselves and he wo11ld come t,o our \nr-,c_t-,,~ tc1 give th€!m communion. My grandmother.- di~d in 1959 and \nF\"i'Jtt1,::-r\" FASC!ALE still cont,inued to come to ciur home to see rr·y \n:n<:.t1d f-~t.her. When Fa.th&'lr · F'ASCTALE ci!lme to out· home it:. wc1 1::> \nj. ~t \\?- c=.i ft.er noon. I remember this because hG of ten cams j U8t \nc--ft-~:- I had arrived home from school. M1: mother worked ful 1. \ntima a~d she wasn't home whan he came. \n't:i:~q J was at school I reca.11 Fat.her FA.SCIALE wtilking tln-oug'.·1 \nu·:~; i\"'..layg.round at recess times. I remetnbe:r: he wo1,11d get. up \ncE~s·.:· ~C·me of the children and we felt. somethirtg st:range ~bout \nhi~'b~t we never discussed it. \n. .... -. -- --- ---------------------........................ -·-------.. ·-.............. _ ......... _____ .,..,_ ...... . \nCCI.0001.00053.0010_R\nPS.1428.001.0001\nPS.1428.001.0001\nPag~ 2 . \nIBT~ lfutther Rtal:.~s ..• , \nSome kids said things like don't go into the confessional box \nv...·ith .Fat.her FASCIALE because he talks about sexy things. I do \n::t:e(;\"'11 on niore than occasion being in the; confessional box r.i.nd \nhi fr, :,~king me about kissing boys. \nr \nrni eaz·ly to mid 1960 Father FASCIALE came to our home, like ha \n1z.1l:-rn~lly did. Mum w~an't home and l w~s just bom~ fl.·0111 \nschorJl . Father FASCIALE came to see my: grandfather. He was \nj n· th~:: loungeroom with my Q\"randfather. Hf~ .asked me_ to lec.'J.Vte \ntht:: t\".:::.crn because he said !le Wi!l.s going tq g1 ve my orandf~th~r \nholy co1rmunion and confession. Then ·my gn,ndfather earn~ \nJ0oki~g for me and hG told me that Father FASCIALE wante~ to \nr.a;i. ~ t.:;, rne. We came into the lounge:room ~-0~1f:l!tr1e1· and he il3ke·\"l \nmy gx:andf at.hEn: to l e~ve and sa.id ~hat he wan~ed to t~lk w1 th \nr.-i-:;· t~.1.orie. My grandfather went into ths kitchen. He was \ns 5.t t .i r--o \"Jn ~ .chair ~nd asked me to cort1e i;iver close to him \nbd::.1u:...•::: he sa.id that he wanted t.o talk ·privately to me. I \nr:·1 .. ~ \\ v<9.:i c;-.v~!.- toward hirn and he a.~'ked me t.o come even closer. H.:J \n~3<'.J~(l, \"I'm going to tell you something t.hat is just beou.:•::'\"l \n..-..)'(J(J •'.:..nd rne. Now h~a (1nyone ever told you abotit periods, Dci \n· yc;t.i:;{nc1.1.· what it is\" I replied \"No, I don't know what Ut\"-t \nL;'. ~ Ht; thF.!n said, \"Come closer\". He then opened his legs U!,) \nsl)g1\"1rly and told me to come and sta.nd between his legs. So I \ndid: thb.t. He held my hand and th~n h9 put his other hand up \nl~iy'. or·.-,\":.~. I felt ~hat my body froze an~ ~hen he asked me to \nor)en up my legs a b1t more. He then put· his hand up rn;y dn:::ss \no.nf3 Pl..!L his finger on my vegina over my tmderpants. Ha rricvej \nLii;; finger around ~ bit and wos f<::.ndl~ng my privat;e ~t\"~.-'l. \nAl:~~x· that l can't rec~l l what happened, ;i: was so distress8d T \ndc0'~ even recall him leaving the house. 'The next thing I can \nre~t,(')n.}~·1?.r is c1:-ying and my gretndfather .asking me wh(}t w.1•') \nvn-r.in•). I don't tell him wh~t happened. The next. thing I (~t'd1 \nretr:qr.1bf?.Z: is ringing iey mother at wo:t:k. I don't know where r \nron~ trom, because we didn't have a phone, I spoke to rny \nmo~he,: i:\\nd I was crying and I told her I wanted her to Ct:>rnP. \nh:;)tr.~ now. The next thing is she came home and I told het' what \nF$~h0r FASC1ALE had done. She then left ~he house and went up \nto t .. b~ c.hurch to see Fatl1e:r Ll'l\"i'LE who vy~>tB the pa.t'ish prir.;:si: \n~<'it:.! r~he t1rnE.~. \nSctne t: ;_J11.;i later r r~c<'lll thelt murn 1;1nd. I went to see Monsigrio( \n~~~A~ at St Patricks Church in the city where w~ spoke to him \nab~:.n: 1.:. vJllat had happened. ·On that occasio11 we were told to t.ry \n~nd f01·get about it and to get on with aux live~. Father \nFASC;ALE stayed on at St Bridgettes. but he never came back to \nou!· lK11.i.se and I $tayed clear of him. \n' \nSot\"r 1 ~ ~ime after this, r can't r~call when ruy rnothHr and I wr~r.-c \n~t: church and Fat.her FASCI.h.LE approached us at th~ completion \n.::if· m:iss. He said to my mother that he wQ.ntE!d her to accept a \n):Jf'.~':Ct.! offering which was a statue of Our' Lady. He said. that \nh;< wa~; s0ny for:· what had happened and ttiat. he was like oth<:it: \nhura~~ and had feelinga like ~ny other man. \nCCI.0001.00053.0011_R\nPS.1428.001.0001\nPS.1428.001.0001\nPage 3. \n~IB_T_A~---~I ful·ther st.ates ..... \nl . \nWe i ~ft Nol:·th Cal.·lton in 1964 and muved to Rast Bi:tntleigh. \nAf t~r 1964 l never saw Father FASCIALE again until thA \nfler::er.J.~t::.1.· of last: year. \nI \n1n1 ·t:.l>?. beginning mum was told that we shouldn't. taka t.he \nm;:.\\:te.r: ~ny fu'.Cthe:c becal.lse it would hurt th~ church and we \nw:,lild go to hell. so for many years we believ~d we had to \nloo~ (1fter the church and do as they wish~d. We believed th~r. \ntbe · c.:htn:ch was t'i<_fht and that the chll::ch was God. Now t.h<:lt I \nhav~ mi.!!t. up with lBTD I and becauBe of ~IY age now I seem to \nL1rinerstar1d it bett.\"r now. I believe that. it is wrong to makta \nthe p.;1;i::-ishionei-s feel glJilty for soroethino tl1at they are doing \nj :3. wY-ono. I h~ve discussed this situ(lt.ion a lot. with my \nnto~ll;:r and I feel tl'1at I don't want other pet..1ple to wait as_? 1:·.: •. , \nh)fl~ .: .. s we hav~ before we spoke out. I feal that (·J:·.··:~ave hirn 1'1 .';_;·· < r'. J' ·\\ \nl:i.t:t?.rlco to go on offending and I don't ~ant to see this ever \n11~i?Pf.Hl a.g<:d.n. My faith in the chm.-:ch through what h~1'3 \n.-._h<'.lf ... pP-r;t::d ha.s diminished, I believe not.hi.ng t.bat they preach. \nl k:ir:.:w in my heart that God will puniis.h them one day. \nSIGNED ....... , ...... . \n:3t.~·ten~ent teiken and si~n~ture witnessed by rne at Kno){ pol 1.ce \nSt~ti0n on Saturday 28/5/94 at 5.35 p.m. \n(J .M, WATERB8EK) \n$/Const. 21430. \n! \nI ht:n·eby acknowledge that this statement is true and correct \nand J make it in the belief that a per-son making a fa.1 s~ \nstatement in the circumstances is liabl~ to the panalties of \nlH:~.r jury. \n! \n! ~ ,...,. .. SIGNBD ••••...••. , \n' \nA<':K(Jo•..:J edgement rnade l'tnd sio-na.ture wi tn£'i$Sed by me at Krio:.t \nP0~~ce St&tion on Saturday 28/5(94 at 5.40 p.m. \n(J.M. WATEREEEK) \nS/Cot1!3t. 21430 \nCCI.0001.00053.0012_R",
+    "text_excerpt": "PS.1428.001.0001\nPS.1428.001.0001\nI \n,·.,1·1· '!··· ~ i...., • \\ •• .• ;J. ' ••• \n. ' . ' \n1, \n1.11/ f._;1.l n~1I1 8 is IBTA I. I am cu:n:ently divo1·<.~e.1 \n.:..:1d .tr•:t' _m<.1.~den ~ul:\"_nan'e is ''i'HTt?'HP r am 4~> Y€·acs of a~~ and my \ndctf .a of birth 1s '·i@•ffl49. I. am employed ap ~ thf.l~t;re assist.~nr. \n01 .. ~h~ Dandenong Vdlley Hospital, \nIn' 19'.:i.t l' s:;ot togethe;r; with a fellow wqrk.sr', jBTD \n·:md~ ·we_ wen~ out t<?gether. r have work.ed !Ni th c-IB-T~D--~1-f_o_r_a_.b_o_u_t_· -\n~ . .<-}. '_ ~eor.s, and we alw<!!.ys got on well. This pal'.'t.icular \nt.'J.~ll1: wli1;\"(1 we went o;it she told me··r:hat she had beQn. sexually \n~l~)~~·;d by ~ ~r es in Geel one when she l'Jas younger. r then \n~i~~~~sed to BTD t.hat I had al~_o bee;.n I sexually abused by ~ \nr~~8~t when ~~s 10 yesra o~ age. We then went onto \np.~sically describe the priest and sh~ mentionGd that his nama \n\\·:.:i~. Father FASCI.ALE and I toJd her that: ·Father- FASC!At.E ha.j \nal~·=? r.:t.11.1sed me. It was an· unbelisvable coincid~ne;~. she t.old \nmi;:> it b;ir;pened to her when she .. was 1iv.ino- in Geelong and r \nt(!~·.1 her ].t happened to me when :r was. ~,iv~ng in N~:c:·t.h carltcm . \n. ,. \nIn. J_ 9 9 3 ~1\\Y moth~t / IBTF f, . ~nd l w~1\"l.t ~ni'l . h<'ld ,;i \nl\"!\"t>:·t;!·_ l rrg with Mcms19nor CLIDMORE, wno :i. s the Vicar General, (:i1Yl \nI .~:._c,okG with him about F~ther FASCIA.LE sexually abusing me. \n,...,_~ft.<:!1.· tho.t. meeting I woa. invited back to.Monsignor CUDMORES • \n.,._>ting took pl.al~ :·: the December · of 1993. IBTD I \nand hel'.' sister BTC ~e_r~e pr.esent. Their fatner wa~~ \nc.-.---~~~~sent. I went;on (W.'l;·tn.-roy ..... mot:h~~':) Also _p:i·ea~nt 'rN~~~ __ \nFeitl1c-::ir FASCIALE. At this meeting WR c..11 d·i'scussed openly Whilt \nh0d h~ppened to us. \nAhout five weeks ago I made contact with an organis~tion known \nc•~>· Brck.en Ritea. They offered suppo:r·t and coul'\"1selling. 'l'h•)y \n111 t: a cc:ntact for victims who have been a.bused by people \n.,, i tld. n t ht;; church. \nI-r: 11'S6, whet\"J ! was 7 yea:i:s of age, I C(tme out to Austrolil). \nwi l.h mv orci.ndri~rents l!nd rny mother. w~ lived at number lmll \nREDACTED , North Carlt.on. We l :i. ved in that house unt. 1 l \n)9~ -1. l went to school at St. Bridgett-es Cat.holic School ir1 \nNi.<:Jv.1l:--,011 Street, North Fitzroy. We also went to the churci'l \nu-~(:1t was att;.etched to the ·school. I C.:!!n recall there WeY\"e .:l. \n·->~1\\l[>}.e cd different pries't at St. B:ridgettes r·i::ior to F<!l.thet· \n~ F1',:31~r;u .. .e: arrivi.ng. r c~n recoll him cvm:i.r.g. to our home C>11 \nocc.'.\\:-'i i c1ns to see- rnY. granqp('.l:cents. They were elderly and were \nunbhl e tc.) Q.ttend church themselves and he wo11ld come t,o our \nr-,c_t-,,~ tc1 give th€!m communion. My grandmother.- di~d in 1959 and \nF\"i'Jtt1,::-r\" FASC!ALE still cont,inued to come to ciur home to see rr·y \n:n<:.t1d f-~t.her. When Fa.th&'lr · F'ASCTALE ci!lme to out· home it:. wc1 1::> \nj. ~t \\?- c=.i ft.er noon. I remember this because hG of ten cams j U8t \nc--ft-~:- I had arrived home from school. M1: mother worked ful 1. \ntima a~d she wasn't home whan he came. \n't:i:~q J was at school I reca.11 Fat.her FA.SCIALE wtilking tln-oug'.·1 \nu·:~; i\"'..layg.round at recess times. I remetnbe:r: he wo1,11d get. up \ncE~s·.:· ~C·me of the children and we felt. somethirtg st:range ~bout \nhi~'b~t we never discussed it. \n. .... -. -- --- ---------------------........................ -·-------.. ·-.............. _ ......... _____ .,..,_ ...... . \nCCI.0001.00053.0010_R\nPS.1428.001.0001\nPS.1428.001.0001\nPag~ 2 . \nIBT~ lfutther Rtal:.~s ..• , \nSome kids said things like don't go into the confessional box \nv...·ith .Fat.her FASCIALE because he talks about sexy things. I do \n::t:e(;\"'11 on niore than occasion being in the; confessional box r.i.nd \nhi fr, :,~king me about kissing boys. \nr \nrni eaz·ly to mid 1960 Father FASCIALE came to our home, like ha \n1z.1l:-rn~lly did. Mum w~an't home and l w~s just bom~ fl.·0111 \nschorJl . Father FASCIALE came to see my: grandfather. He was \nj n· th~:: loungeroom with my Q\"randfather. Hf~ .asked me_ to lec.'J.Vte \ntht:: t\".:::.crn because he said !le Wi!l.s going tq g1 ve my orandf~th~r \nholy co1rmunion and confession. Then ·my gn,ndfather earn~ \nJ0oki~g for me and hG told me that Father FASCIALE wante~ to \nr.a;i. ~ t.:;, rne. We came into the lounge:room ~-0~1f:l!tr1e1· and he il3ke·\"l \nmy gx:andf at.hEn: to l e~ve and sa.id ~hat he wan~ed to t~lk w1 th \nr.-i-:;· t~.1.orie. My grandfather went into ths kitchen. He was \ns 5.t t .i r--o \"Jn ~ .chair ~nd asked me to cort1e i;iver close to him \nbd::.1u:...•::: he sa.id that he wanted t.o talk ·privately to me. I \nr:·1 .. ~ \\ v<9.:i c;-.v~!.- toward hirn and he a.~'ked me t.o come even closer. H.:J \n~3<'.J~(l, \"I'm going to tell you something t.hat is just beou.:•::'\"l \n..-..)'(J(J •'.:..nd rne. Now h~a (1nyone ever told you abotit periods, Dci \n· yc;t.i:;{nc1.1.· what it is\" I replied \"No, I don't know what Ut\"-t \nL;'. ~ Ht; thF.!n said, \"Come closer\". He then opened his legs U!,) \nsl)g1\"1rly and told me to come and sta.nd between his legs. So I \ndid: thb.t. He held my hand and th~n h9 put his other hand up \nl~iy'. or·.-,\":.~. I felt ~hat my body froze an~ ~hen he asked me to \nor)en up my legs a b1t more. He then put· his hand up rn;y dn:::ss \no.nf3 Pl..!L his finger on my vegina over my tmderpants. Ha rricvej \nLii;; finger around ~ bit and wos f<::.ndl~ng my privat;e ~t\"~.-'l. \nAl:~~x· that l can't rec~l l what happened, ;i: was so distress8d T \ndc0'~ even recall him leaving the house. 'The next thing I can \nre~t,(')n.}~·1?.r is c1:-ying and my gretndfather .asking me wh(}t w.1•') \nvn-r.in•). I don't tell him wh~t happened. The next. thing I (~t'd1 \nretr:qr.1bf?.Z: is ringing iey mother at wo:t:k. I don't know where r \nron~ trom, because we didn't have a phone, I spoke to rny \nmo~he,: i:\\nd I was crying and I told her I wanted her to Ct:>rnP. \nh:;)tr.~ now. The next thing is she came home and I told het' what \nF$~h0r FASC1ALE had done. She then left ~he house and went up \nto t .. b~ c.hurch to see Fatl1e:r Ll'l\"i'LE who vy~>tB the pa.t'ish prir.;:si: \n~<'it:.! r~he t1rnE.~. \nSctne t: ;_J11.;i later r r~c<'lll thelt murn 1;1nd. I went to see Monsigrio( \n~~~A~ at St Patricks Church in the city where w~ spoke to him \nab~:.n: 1.:. vJllat had happened. ·On that occasio11 we were told to t.ry \n~nd f01·get about it and to get on with aux live~. Father \nFASC;ALE stayed on at St Bridgettes. but he never came back to \nou!· lK11.i.se and I $tayed clear of him. \n' \nSot\"r 1 ~ ~ime after this, r can't r~call when ruy rnothHr and I wr~r.-c \n~t: church and Fat.her FASCI.h.LE approached us at th~ completion \n.::if· m:iss. He said to my mother that he wQ.ntE!d her to accept a \n):Jf'.~':Ct.! offering which was a statue of Our' Lady. He said. that \nh;< wa~; s0ny for:· what had happened and ttiat. he was like oth<:it: \nhura~~ and had feelinga like ~ny other man. \nCCI.0001.00053.0011_R\nPS.1428.001.0001\nPS.1428.001.0001\nPage 3. \n~IB_T_A~---~I ful·ther st.ates ..... \nl . \nWe i ~ft Nol:·th Cal.·lton in 1964 and muved to Rast Bi:tntleigh. \nAf t~r 1964 l never saw Father FASCIALE again until thA \nfler::er.J.~t::.1.· of last: year. \nI \n1n1 ·t:.l>?. beginning mum was told that we shouldn't. taka t.he \nm;:.\\:te.r: ~ny fu'.Cthe:c becal.lse it would hurt th~ church and we \nw:,lild go to hell. so for many years we believ~d we had to \nloo~ (1fter the church and do as they wish~d. We believed th~r. \ntbe · c.:htn:ch was t'i<_fht and that the chll::ch was God. Now t.h<:lt I \nhav~ mi.!!t. up with lBTD I and becauBe of ~IY age now I seem to \nL1rinerstar1d it bett.\"r now. I believe that. it is wrong to makta \nthe p.;1;i::-ishionei-s feel glJilty for soroethino tl1at they are doing \nj :3. wY-ono. I h~ve discussed this situ(lt.ion a lot. with my \nnto~ll;:r and I feel tl'1at I don't want other pet..1ple to wait as_? 1:·.: •. , \nh)fl~ .: .. s we hav~ before we spoke out. I feal that (·J:·.··:~ave hirn 1'1 .';_;·· < r'. J' ·\\ \nl:i.t:t?.rlco to go on offending and I don't ~ant to see this ever \n11~i?Pf.Hl a.g<:d.n. My faith in the chm.-:ch through what h~1'3 \n.-._h<'.lf ... pP-r;t::d ha.s diminished, I believe not.hi.ng t.bat they preach. \nl k:ir:.:w in my heart that God will puniis.h them one day. \nSIGNED ....... , ...... . \n:3t.~·ten~ent teiken and si~n~ture witnessed by rne at Kno){ pol 1.ce \nSt~ti0n on Saturday 28/5/94 at 5.35 p.m. \n(J .M, WATERB8EK) \n$/Const. 21430. \n! \nI ht:n·eby acknowledge that this statement is true and correct \nand J make it in the belief that a per-son making a fa.1 s~ \nstatement in the circumstances is liabl~ to the panalties of \nlH:~.r jury. \n! \n! ~ ,...,. .. SIGNBD ••••...••. , \n' \nA<':K(Jo•..:J edgement rnade l'tnd sio-na.ture wi tn£'i$Sed by me at Krio:.t \nP0~~ce St&tion on Saturday 28/5(94 at 5.40 p.m. \n(J.M. WATEREEEK) \nS/Cot1!3t. 21430 \nCCI.0001.00053.0012_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "CCI.0001.00053.0010_R",
+        "CCI.0001.00053.0011_R",
+        "CCI.0001.00053.0012_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "28/5/94"
+      ],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "PS.1428.001.0001"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "PS.1428.001.0001 PS.1428.001.0001"
+    ]
+  },
+  "analysis_fingerprint": "281e1a169434e12e1949de26bd08d3c89ca77c1ec005ace5b61d9877a53b90be",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\3b\\3b990be846aa7566d77cf157f6338a64010163d30a178121a8dff442c4b9175c.v001.json"
+}

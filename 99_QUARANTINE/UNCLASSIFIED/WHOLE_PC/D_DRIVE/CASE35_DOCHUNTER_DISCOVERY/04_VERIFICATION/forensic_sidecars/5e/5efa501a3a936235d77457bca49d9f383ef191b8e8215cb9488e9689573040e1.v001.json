@@ -1,0 +1,147 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150381.8650541,
+  "sha256": "5efa501a3a936235d77457bca49d9f383ef191b8e8215cb9488e9689573040e1",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0022.pdf",
+    "name": "CTJH.221.06050.0022.pdf",
+    "size": 23923,
+    "mtime": 1795422992.739555,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0022.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0022.pdf",
+      "retrieved_at": "2026-12-01T18:39:41Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0022.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06050.0022",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0022.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0022.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 23923,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ëÑˇµd)\"F¸2õ½lÄÈÉ",
+      "Ò[Fà„ŠYJ€Éç\u0005\u0004hèV"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155451+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155451+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:51",
+      "xmp_modify_date": "2015-11-10T04:54:51",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:51",
+      "xmpmm_document_id": "uuid:060f2e2b-a3b8-48cc-b417-7c2dd9ec58c1",
+      "xmpmm_instance_id": "uuid:8ff90cff-8d3b-422a-a1af-c1cadda6e42b",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 628,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 582.24,
+            "top": 732.48,
+            "width": 582.24,
+            "height": 732.48
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 582.24,
+            "top": 732.48,
+            "width": 582.24,
+            "height": 732.48
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "3f887031e93a82413709c20da0a2301d80c0f838ee80f152b4063c67b631eba8",
+    "text_chars": 628,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5e\\5efa501a3a936235d77457bca49d9f383ef191b8e8215cb9488e9689573040e1.v001.txt",
+    "text": "CTJH.221.06050.0022\n.. \n• \n• \n3lst May, 1977. \nReverend Father N. Fasciale, P.P., \nCatholic Presbytery, \n71 Somerville Raad, \nYARRAVILLE, VIC. 3013 • \nDear Father Fasciale, \nAs requested in your letter of 2Bth May, 1977, \nI am pleased to give pennission for your absence from the \nParish of Yarraville for 3 months as from 3lst July. \nIn so doing, I note that you have obtained the \nservices of a satisfactory supply. \nPlease find enclosed a Celebret which may be \nof assistance to you. \nWith cordial greetings and every good wish \nfor a happy and safe vacation. \nYours sincerely in Christ, \nVICAR GENERAL \nEnclosure; Celehret. ",
+    "text_excerpt": "CTJH.221.06050.0022\n.. \n• \n• \n3lst May, 1977. \nReverend Father N. Fasciale, P.P., \nCatholic Presbytery, \n71 Somerville Raad, \nYARRAVILLE, VIC. 3013 • \nDear Father Fasciale, \nAs requested in your letter of 2Bth May, 1977, \nI am pleased to give pennission for your absence from the \nParish of Yarraville for 3 months as from 3lst July. \nIn so doing, I note that you have obtained the \nservices of a satisfactory supply. \nPlease find enclosed a Celebret which may be \nof assistance to you. \nWith cordial greetings and every good wish \nfor a happy and safe vacation. \nYours sincerely in Christ, \nVICAR GENERAL \nEnclosure; Celehret. "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06050.0022"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06050.0022"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<EBD119B564292246B832F5BD6CC4C8C9><D25B46E08C97594AA0C9E7050468E856>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06050.0022"
+    ]
+  },
+  "analysis_fingerprint": "080d778d201e28d468d0d9e440b8eb4fdd362133b882c9f43f3e4d20f720d674",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\5e\\5efa501a3a936235d77457bca49d9f383ef191b8e8215cb9488e9689573040e1.v001.json"
+}

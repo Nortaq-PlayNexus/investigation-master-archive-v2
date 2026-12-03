@@ -1,0 +1,210 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796150484.5048566,
+  "sha256": "48d93aef5e863b0308eb6028feeb1b520359011bec32a01894f78f2dc4af8315",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0097_R.pdf",
+    "name": "CTJH.221.06050.0097_R.pdf",
+    "size": 3781821,
+    "mtime": 1795423026.9701855,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0097_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0097_R.pdf",
+      "retrieved_at": "2026-12-01T18:41:24Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0097_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06050.0097_R",
+      "CTJH.221.06050.0098_R",
+      "CTJH.221.06050.0099_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06050.0097_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06050.0097_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 3781821,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "\"x–sR¯zA“yÓDÈ÷qd",
+      {
+        "hex": "825598912cb90b43a41553eeca7f2a3f",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151124145513+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151124145513+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "2:58 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T03:55:13",
+      "xmp_modify_date": "2015-11-24T03:55:13",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-24T03:55:13",
+      "xmpmm_document_id": "uuid:782f74b4-de2e-41ba-a2dd-09165c93ea59",
+      "xmpmm_instance_id": "uuid:716954da-b559-40b6-99f7-693b1243c347",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 9,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 47,
+          "has_text": true,
+          "image_count": 5,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.04,
+            "top": 863.08,
+            "width": 613.04,
+            "height": 876.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 600.04,
+            "top": 863.08,
+            "width": 613.04,
+            "height": 876.08
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 33,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.2,
+            "top": 861.16,
+            "width": 615.2,
+            "height": 874.16
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 602.2,
+            "top": 861.16,
+            "width": 615.2,
+            "height": 874.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 131,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 607.0,
+            "top": 864.76,
+            "width": 620.0,
+            "height": 877.76
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 607.0,
+            "top": 864.76,
+            "width": 620.0,
+            "height": 877.76
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b70901b28febb7385691268ea4883ef79665fa2d4a2e9bf6f754720882de40ba",
+    "text_chars": 213,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\48\\48d93aef5e863b0308eb6028feeb1b520359011bec32a01894f78f2dc4af8315.v001.txt",
+    "text": " \nBTD \nBTC \nBTC \nBTD BTA \nCTJH.221.06050.0097_R\n \nREDACTED \nCTJH.221.06050.0098_R\n \n.. · ·< \n. . . . . \nTHE COUNCIL FOR CHAPLAINCIES IN TERTIARY INSTITUTIONS. \nAn offi,cial ecumenical agency \nCTJH.221.06050.0099_R",
+    "text_excerpt": " \nBTD \nBTC \nBTC \nBTD BTA \nCTJH.221.06050.0097_R\n \nREDACTED \nCTJH.221.06050.0098_R\n \n.. · ·< \n. . . . . \nTHE COUNCIL FOR CHAPLAINCIES IN TERTIARY INSTITUTIONS. \nAn offi,cial ecumenical agency \nCTJH.221.06050.0099_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06050.0097_R",
+        "CTJH.221.06050.0098_R",
+        "CTJH.221.06050.0099_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06050.0097_R",
+        "CTJH.221.06050.0098_R",
+        "CTJH.221.06050.0099_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "BTC"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "BTD BTC"
+    ]
+  },
+  "analysis_fingerprint": "53ff751548b9cc055ae9c7f073f1e6bab7f25237307ef5824a6d372229189f6c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\48\\48d93aef5e863b0308eb6028feeb1b520359011bec32a01894f78f2dc4af8315.v001.json"
+}

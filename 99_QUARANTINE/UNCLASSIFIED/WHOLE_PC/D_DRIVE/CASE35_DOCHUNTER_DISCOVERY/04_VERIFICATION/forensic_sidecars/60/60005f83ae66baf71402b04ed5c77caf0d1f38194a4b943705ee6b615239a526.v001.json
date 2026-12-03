@@ -1,0 +1,162 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157643.1076221,
+  "sha256": "60005f83ae66baf71402b04ed5c77caf0d1f38194a4b943705ee6b615239a526",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0073_R.pdf",
+    "name": "CTJH.222.01006.0073_R.pdf",
+    "size": 754140,
+    "mtime": 1795424211.5590875,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0073_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0073_R.pdf",
+      "retrieved_at": "2026-12-01T20:40:42Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0073_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01006.0073_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01006.0073_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01006.0073_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 754140,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "ø®3Łð¨°O´¸È¶jÄ*E",
+      "îºñÞ\u000eÝ\u000bF´…‡SCQGþ"
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151124164515+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151124164515+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "4:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T05:45:15",
+      "xmp_modify_date": "2015-11-24T05:45:15",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T05:45:15",
+      "xmpmm_document_id": "uuid:35fefd5f-43a8-4225-9fae-65bcdea847a7",
+      "xmpmm_instance_id": "uuid:89a36570-417f-416a-bd63-c967d1bd5716",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1199,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.68,
+            "top": 855.4,
+            "width": 621.68,
+            "height": 868.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "970edd756c85056bd4987271dbda12907c5f85a1ff7ffac1426bede868d666bf",
+    "text_chars": 1199,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\60\\60005f83ae66baf71402b04ed5c77caf0d1f38194a4b943705ee6b615239a526.v001.txt",
+    "text": "James Goold House \nPO. Box 146 \nEast Melbourne Vic 3002 \nAustralia \nMrs Paula PEARCE 10 November 2006 \nCl- St Brigid ·s Presbytery, \nBox 73, \nHEALLESVILLE 3777 \nDear Paula, \nSincere thanks for your generous help in recent \nweeks. \nThe following notice could be placed in the parish \nBulletin and/or read to the people this weekend: \n\"Father Paul Pavlou has been on sick leave since 25 \nOctober. He will need time for recuperation, after which he has \nasked not to return to Hea1esville. He is very grateful for the \nkindness of the parishioners. The Archbishop has appointed \nFather Stephen Kandarapally Administrator of Healesville from \nWednesday 29 November. The Archbishop knows you will \ngive Father Stephen a warm welc01ne. He has already worked \ngenerously and with distinction in South Clayton, Maidstone \nand Geelong. '' \nIf you, Paula need to contact Fr Kandarapally, his \nREDACTED mobile is or at St Mary's Geelong 5222 1977. \nFather Pavlou will probably come to collect his things during \nthe week. All good wishes and renewed thanks, \nYours sincerely in Christ, \n+~fe;J \nARCHBISHOP OF MELBOURNE \nCc Dom David Tomlins \nFr Tom Brophy \n1'1 t . 11. t\"(_Jt Co 11,~ 0\"1 \nCTJH.222.01006.0073_R",
+    "text_excerpt": "James Goold House \nPO. Box 146 \nEast Melbourne Vic 3002 \nAustralia \nMrs Paula PEARCE 10 November 2006 \nCl- St Brigid ·s Presbytery, \nBox 73, \nHEALLESVILLE 3777 \nDear Paula, \nSincere thanks for your generous help in recent \nweeks. \nThe following notice could be placed in the parish \nBulletin and/or read to the people this weekend: \n\"Father Paul Pavlou has been on sick leave since 25 \nOctober. He will need time for recuperation, after which he has \nasked not to return to Hea1esville. He is very grateful for the \nkindness of the parishioners. The Archbishop has appointed \nFather Stephen Kandarapally Administrator of Healesville from \nWednesday 29 November. The Archbishop knows you will \ngive Father Stephen a warm welc01ne. He has already worked \ngenerously and with distinction in South Clayton, Maidstone \nand Geelong. '' \nIf you, Paula need to contact Fr Kandarapally, his \nREDACTED mobile is or at St Mary's Geelong 5222 1977. \nFather Pavlou will probably come to collect his things during \nthe week. All good wishes and renewed thanks, \nYours sincerely in Christ, \n+~fe;J \nARCHBISHOP OF MELBOURNE \nCc Dom David Tomlins \nFr Tom Brophy \n1'1 t . 11. t\"(_Jt Co 11,~ 0\"1 \nCTJH.222.01006.0073_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01006.0073_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01006.0073_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "10 November 2006"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Archbishop of Melbourne",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "James Goold House PO. Box 146"
+    ]
+  },
+  "analysis_fingerprint": "7812f1c092effed8caf093859c29c24387177b978840d35221d1f1db64cf3b03",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\60\\60005f83ae66baf71402b04ed5c77caf0d1f38194a4b943705ee6b615239a526.v001.json"
+}

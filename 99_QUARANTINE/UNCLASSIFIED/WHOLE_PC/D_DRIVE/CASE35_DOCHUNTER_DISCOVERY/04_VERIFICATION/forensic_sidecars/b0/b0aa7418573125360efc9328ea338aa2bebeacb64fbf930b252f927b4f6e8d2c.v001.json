@@ -1,0 +1,191 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144370.3523102,
+  "sha256": "b0aa7418573125360efc9328ea338aa2bebeacb64fbf930b252f927b4f6e8d2c",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0072_R.pdf",
+    "name": "COM.0078.0001.0072_R.pdf",
+    "size": 406243,
+    "mtime": 1795421656.056792,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0072_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0078.0001.0072_R.pdf",
+      "retrieved_at": "2026-12-01T16:59:30Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0078.0001.0072_R.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0078.0001.0072_R",
+      "COM.0078.0001.0073_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 406243,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "3afd0f382580b24a9f38035d03d6578b",
+        "truncated": false
+      },
+      {
+        "hex": "8ddcd037f1fee6469e9b4f9a6298add8",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184350+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184350+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:50",
+      "xmp_modify_date": "2015-11-11T07:43:50",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:50",
+      "xmpmm_document_id": "uuid:84306cd7-e3aa-4701-be23-a5bc1cbb26f6",
+      "xmpmm_instance_id": "uuid:c39705ed-42d6-4e8a-84ea-ec6db24d1b83",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1492,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1493,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "52ad4678beb3e7b7e32e03194d8804bcb47134b70a55906ba92f25d9a2410098",
+    "text_chars": 2986,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b0\\b0aa7418573125360efc9328ea338aa2bebeacb64fbf930b252f927b4f6e8d2c.v001.txt",
+    "text": "Commission into Sexual Abuse \nPeter O'Callaghan Q.C. \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \nTel : 9221 6190 \nFax : 9221 6191 \nRev. P. Searson PP 13 March 1997 \nHoly Family Presbytery \nP.O. Box 34 \nDoveton 3177 \nDear Father Searson, \nI have been appointed by Archbishop Pell as an Independent Commissioner to \nenquire into allegations of sexual abuse by priests, religious and lay persons \nwithin the Archdiocese of Melbourne. \nI enclose herewith a copy of the terms and conditions of my appointment, and \nalso a copy of the document appointing me as a delegate of the Archbishop. \nYou are aware that I was also asked by the Archbishop to enquire into a \ncomplaint made against you by and I interviewed you in that \nregard on 20 November last and then wrote to you on 22 November 1996. On \n21 January 1997 you advised me by telephone that the police had decided to \ntake no further action in the matter. Because I am unsure as to whether that is \nthe position, I do not propose to refer further to that situation at this stage. \nI have to advise that there has been raised with me a number of complaints \nwhich I set out hereunder. \nIt is alleged that: \n(i) In early 1985 in the Church foyer at the Holy Family Church Doveton, you \nindecently assaulted by gripping and fondling her \nleft and right buttocks. \n(ii) In or about November 1985 you required girl or girls from the Grade 5 \nclass to kneel between your knees during reconciliation. \nCOM.0078.0001.0072_R\n2 \n(iii) On 12 September 1985 you used a tape recorder to record the \nconfessions of a Grade 5 girl or girls. \n(iv) On or about 7 March 1988 you threw a live cat over the cyclone wire \nfence surrounding the grounds of the Holy Family School onto the \nadjacent nature strip. \n(v) \n(vi) \n(vii) \nOn or about 9 March 1988 you assaulted \non the face with a clip board. \nREDACTED by striking him \nOn or about 10 November [i8Miu physically assaulted and verbally \nabused a parishioner, Mrs. • ~' . \nIn or about June 1990 you sexually abused a girl aged 16 whilst driving \nher home \nfrom school. \nI will further enquire into these complaints and when appropriate I will conduct \nhearings in respect thereof, and in any event will give you a full opportunity to \nrespond to these matters. I have recommended to Archbishop Pell that pending \nthis being done that you be placed on administrative leave. I emphasise that \nthis recommendation, and indeed if Archbishop Pell acts upon it, in no way \nsignifies that there has been any decision as to whether or not the above \ncomplaints have been made out. \nI must also advise you that there are a number of other complaints which have \nbeen made, and which I am enquiring into. Accordingly, it may be that I will call \nupon you to respond thereto. If that be the case, I will of course give you \nadequate notice of such complaints and the opportunity to respond thereto. \nI will communicate with you further, shortly. \nYours sincerely, \nCOM.0078.0001.0073_R",
+    "text_excerpt": "Commission into Sexual Abuse \nPeter O'Callaghan Q.C. \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \nTel : 9221 6190 \nFax : 9221 6191 \nRev. P. Searson PP 13 March 1997 \nHoly Family Presbytery \nP.O. Box 34 \nDoveton 3177 \nDear Father Searson, \nI have been appointed by Archbishop Pell as an Independent Commissioner to \nenquire into allegations of sexual abuse by priests, religious and lay persons \nwithin the Archdiocese of Melbourne. \nI enclose herewith a copy of the terms and conditions of my appointment, and \nalso a copy of the document appointing me as a delegate of the Archbishop. \nYou are aware that I was also asked by the Archbishop to enquire into a \ncomplaint made against you by and I interviewed you in that \nregard on 20 November last and then wrote to you on 22 November 1996. On \n21 January 1997 you advised me by telephone that the police had decided to \ntake no further action in the matter. Because I am unsure as to whether that is \nthe position, I do not propose to refer further to that situation at this stage. \nI have to advise that there has been raised with me a number of complaints \nwhich I set out hereunder. \nIt is alleged that: \n(i) In early 1985 in the Church foyer at the Holy Family Church Doveton, you \nindecently assaulted by gripping and fondling her \nleft and right buttocks. \n(ii) In or about November 1985 you required girl or girls from the Grade 5 \nclass to kneel between your knees during reconciliation. \nCOM.0078.0001.0072_R\n2 \n(iii) On 12 September 1985 you used a tape recorder to record the \nconfessions of a Grade 5 girl or girls. \n(iv) On or about 7 March 1988 you threw a live cat over the cyclone wire \nfence surrounding the grounds of the Holy Family School onto the \nadjacent nature strip. \n(v) \n(vi) \n(vii) \nOn or about 9 March 1988 you assaulted \non the face with a clip board. \nREDACTED by striking him \nOn or about 10 November [i8Miu physically assaulted and verbally \nabused a parishioner, Mrs. • ~' . \nIn or about June 1990 you sexually abused a girl aged 16 whilst driving \nher home \nfrom school. \nI will further enquire into these complaints and when appropriate I will conduct \nhearings in respect thereof, and in any event will give you a full opportunity to \nrespond to these matters. I have recommended to Archbishop Pell that pending \nthis being done that you be placed on administrative leave. I emphasise that \nthis recommendation, and indeed if Archbishop Pell acts upon it, in no way \nsignifies that there has been any decision as to whether or not the above \ncomplaints have been made out. \nI must also advise you that there are a number of other complaints which have \nbeen made, and which I am enquiring into. Accordingly, it may be that I will call \nupon you to respond thereto. If that be the case, I will of course give you \nadequate notice of such complaints and the opportunity to respond thereto. \nI will communicate with you further, shortly. \nYours sincerely, \nCOM.0078.0001.0073_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0078.0001.0072_R",
+        "COM.0078.0001.0073_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "13 March 1997",
+        "22 November 1996",
+        "21 January 1997",
+        "12 September 1985",
+        "7 March 1988",
+        "9 March 1988"
+      ],
+      "bates_or_control": [
+        "document appointing"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "Commission into Sexual Abuse Peter O'Callaghan Q.C"
+    ]
+  },
+  "analysis_fingerprint": "270121f715d68057bd456b9495bc2a081994ee6fb99ecacc5f8ad84bfc22e1c2",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\b0\\b0aa7418573125360efc9328ea338aa2bebeacb64fbf930b252f927b4f6e8d2c.v001.json"
+}

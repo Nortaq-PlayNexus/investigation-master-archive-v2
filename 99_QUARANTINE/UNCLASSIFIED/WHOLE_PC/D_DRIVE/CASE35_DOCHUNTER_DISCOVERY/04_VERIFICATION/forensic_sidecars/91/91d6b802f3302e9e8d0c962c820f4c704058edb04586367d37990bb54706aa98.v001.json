@@ -1,0 +1,157 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796144132.384032,
+  "sha256": "91d6b802f3302e9e8d0c962c820f4c704058edb04586367d37990bb54706aa98",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0057.0004.0012_R.pdf",
+    "name": "COM.0057.0004.0012_R.pdf",
+    "size": 296727,
+    "mtime": 1795421621.2185795,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0057.0004.0012_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0057.0004.0012_R.pdf",
+      "retrieved_at": "2026-12-01T16:55:32Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0057.0004.0012_R.pdf"
+    ],
+    "archival_identifiers": [
+      "PS.1428.001.0001",
+      "COM.0057.0004.0012_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 296727,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Ü]\u0015àﬁfxLžﬁ+@ë¦C!",
+      "U–Ú¬\u0007ÈqO¼¢2ï\f¿‡»"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110161015+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151110161015+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "10/11/2015",
+      "/iCourts.Stamper.Time": "4:10 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T05:10:15",
+      "xmp_modify_date": "2015-11-10T05:10:15",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-10T05:10:15",
+      "xmpmm_document_id": "uuid:0bcbcf8b-af6f-4f53-897e-e7583e6a3b7f",
+      "xmpmm_instance_id": "uuid:abe60516-1cd1-45ec-9b6b-b5ecbf0389f0",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1214,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 597.0,
+            "top": 839.0,
+            "width": 610.0,
+            "height": 852.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "fddee3b175edcd771aac0263a6efe03608955c3283e2e6ec095dc3a7cf4a2621",
+    "text_chars": 1214,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\91\\91d6b802f3302e9e8d0c962c820f4c704058edb04586367d37990bb54706aa98.v001.txt",
+    "text": "PS.1428.001.0001\nCommission into Sexual Abuse \nPeter O'Callaghan Q C \nMr David Fitch \nLander & Rogers \n600 Bourke Street \nMelbourne 3000 \nDear Mr Fitch \nRe: [~B-TC~~~~~~ \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \n28 April 1997 \nTel 9221 6190 \nFax 9221 6191 \nI am satisfied that the abovenamed was the victim of sexual abuse by Fr Fasciale \nsubstantially as described by her in her police statement made to Senior \nConstable G. Jordan of Gee long Police Station on 30 May 1994. I have so \nadvised the Compensation Panel and have provided to the Panel the copy of the \npolice statement and the reports of Susan Corby of David Sullivan Psychologist \ndated 26 September 1994. The report of Mr Tim Watson-Munro, Consultant \nPsychologist of 30 January 1996 and the report of Dr Barrie Kenny Consultant \nPsychiatrist of 12 January 1996. \nI enclose herewith an application for compensation form, the contents of which I \ntrust are self explanatory, which I invite you to have completed and signed and \nreturned to me and I will provide it to the Compensation Panel. No doubt the \nPanel will further contact you. \nYours sincerely, \nPeter O'Callaghan \nIndependent Commissioner \nCOM.0057.0004.0012_R",
+    "text_excerpt": "PS.1428.001.0001\nCommission into Sexual Abuse \nPeter O'Callaghan Q C \nMr David Fitch \nLander & Rogers \n600 Bourke Street \nMelbourne 3000 \nDear Mr Fitch \nRe: [~B-TC~~~~~~ \nOptus House \nLevel 25 Suite 36 \n367 Collins Street \nMelbourne 3000 \n28 April 1997 \nTel 9221 6190 \nFax 9221 6191 \nI am satisfied that the abovenamed was the victim of sexual abuse by Fr Fasciale \nsubstantially as described by her in her police statement made to Senior \nConstable G. Jordan of Gee long Police Station on 30 May 1994. I have so \nadvised the Compensation Panel and have provided to the Panel the copy of the \npolice statement and the reports of Susan Corby of David Sullivan Psychologist \ndated 26 September 1994. The report of Mr Tim Watson-Munro, Consultant \nPsychologist of 30 January 1996 and the report of Dr Barrie Kenny Consultant \nPsychiatrist of 12 January 1996. \nI enclose herewith an application for compensation form, the contents of which I \ntrust are self explanatory, which I invite you to have completed and signed and \nreturned to me and I will provide it to the Compensation Panel. No doubt the \nPanel will further contact you. \nYours sincerely, \nPeter O'Callaghan \nIndependent Commissioner \nCOM.0057.0004.0012_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "PS.1428.001.0001",
+        "COM.0057.0004.0012_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "28 April 1997",
+        "30 May 1994",
+        "26 September 1994",
+        "30 January 1996",
+        "12 January 1996"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Melbourne 3000"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "PS.1428.001.0001 Commission into Sexual Abuse"
+    ]
+  },
+  "analysis_fingerprint": "82eb0630b45cc6031957907116c9596dd27a0acf9d120534931305796ffa065c",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\91\\91d6b802f3302e9e8d0c962c820f4c704058edb04586367d37990bb54706aa98.v001.json"
+}

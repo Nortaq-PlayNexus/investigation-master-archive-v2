@@ -1,0 +1,213 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796155352.0952635,
+  "sha256": "26dbb8986fb959fff752f15ccb269b377f0c1fc39845cf1455fc9716d40bfe24",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0003.pdf",
+    "name": "CTJH.221.10005.0003.pdf",
+    "size": 77911,
+    "mtime": 1795423748.3084,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0003.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0003.pdf",
+      "retrieved_at": "2026-12-01T20:02:32Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0003.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10005.0003",
+      "CTJH.221.10005.0004",
+      "CTJH.221.10005.0005",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10005.0003.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10005.0003.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 77911,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "=òQ−€1ËN¯Ï\r›ª¡”Ë",
+      ">¸`V2ºóN„'5«P4Õ—"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155452+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155452+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:52",
+      "xmp_modify_date": "2015-11-10T04:54:52",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:52",
+      "xmpmm_document_id": "uuid:f8bb6159-766d-4d4e-9c05-ad42f23cb0c2",
+      "xmpmm_instance_id": "uuid:065f7cf7-626b-4785-8f19-4aeccf9ace33",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1502,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1428,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 735,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.16,
+            "top": 841.68,
+            "width": 596.16,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "e3cfd7ad06ed6c796f6bdab005f3bad3b5446b0a86c076be07ee7f8efa5f7809",
+    "text_chars": 3667,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\26\\26dbb8986fb959fff752f15ccb269b377f0c1fc39845cf1455fc9716d40bfe24.v001.txt",
+    "text": "CTJH.221.10005.0003\n( \n( \nMINUTES OF MEETING OF DIOCESAN CONSULTORS \nHELD AT ST. PATRICK'S CATHEDRAL PRESBYTERY, MELBOURNE, \nON TUESDAY, DECEMBER 30, 1969 \nPRESENT: His Grace, Archbishop Knox \nHis Lordship, Bishop Moran \nRt. Rev. Mgr. L. M. Clarke, V.G. \nRt. Rev. Mgr. v. Willis \nRt. Rev. Mgr. A. J. Martin \nRt. Rev. Mgr. E. L. Fennessy \nRt. Rev. Mgr. D. 0 1 Callaghan \nRt. Rev. Mgr. J. Murray \nVery Rev. J. A. Kelly \nVery Rev. E. Perkins. \nApology: His Lordship, Bishop Cullinane (on holidays) \nThe Minutes of the previous meeting were read and confirmed. \nCorrespondence received was read. \nMonsignor A. J. Martin's letter of resignation from the \nParish of Camberwell was received. The Archbishop paid \na tribute to me wonderful work done by Monsignor Martin \nfor the Diocese and the Parish of Camberwell. \nAPPOINTMENTS \n40th International \nChairman \nSecretary-General \nEucl1aristic Congress \nDean of St. Pa trifok 1 s \nCathedral \nRt. Rev. Mgr. L. M. Clarke, V.G. \nVery Rev. T. F. Little, E.V. \nVery Rev. F. M. Chamberlin, E.V. \nPARISH PRIESTS \nBoronia \nBox Hill \nCamberwell \nDoncaster \nEpping \nGeelong North • \nGlen Waverley \nKeilor East (new parish) -\nMacleod \nMansfield \nMelbourne East \nOak Park \nParkdale East (new parisJ:¥­\nReservoir North (new parish) \nRev. J. Cross \nRev. K. Williams \nRev. D. Conquest \nRev. B. McCorrnack \nRev. J. L. O'Neill \nRev. D. White \nRev. J. W. Atkins \nRev. J. Barker \nRev. T. McCarthy \nRev. L. Vl. Ryan \nRev. J. Mullally \nRev. D. G. Byrne \nRev. P. Duggan \nRev. J. Yu \nCTJH.221.10005.0004\n( \nMelbourne North \nBrunswick West \nOrmond \n2. \nADMINISTRATORS \nASSISTANTS \nRev. N. Fasciale \nRev. S. Dimattina \nRev. P. Maye \nSt. Patrick's Cathedral Rev. J. Lanigan \nRev. F. Guerin \nMelbourne North \nAltona \nArmadale \nAscot Vale \nllell Park \nBelmont \nBentleigh East \nllraybrook \nBrunswick East \nBrunswick North \nBrunswick West \nBulle en \nCamberwell \nCarlton \nCastlemaine \nCheltenham \nCollingwood \nCroydon \nDandenong \nDaylesford \nDeepdene \nDove ton \nElwood \nEssendon \nFawkner North \nFleming ton \nGeelong North \nGeelong West \nGlenhuntly \nHastings \nHeidelberg \nHeidelberg West \nIvanhoe \nKilmore \nMacleod \nMoonee Ponds \nMoorabbin East \nMore.land \nNoble Park \nNorthcote \nRev. \nRev. \nRev. \n(Rev. \n(Rev. \nG. \nM. \nBeasley \nCrawf o:od \nJ. Stuart \nG. \nJ. J. McCarthy \nLeahy \nMulcahy Rev. M. \nRev. D. Minogue \nRev. K. Dillon \nRev. M. McDonald \nRev. J. Browne \nRev. S. Chao \nRev. P. Costigan \nRev.P. Hassall \nRev. G. O'Connor \nRev. D. Burnard \nRev. L. Grif'fin \nRev. B. Dillon \nRev. L. Saleeba \nRev. M. Dixon \nRev. W. Bainbridge \nRev. M. Grabau \nRev. F. W. O'Loughlin \nRev. P. Conroy \nRev. H. Hunter \nRev. F. Sharkey \nRev. F. T. 0 1 Loughlin \nRev. P. O'Rourke \nRev. K. Larkins \nRev. J. Feenan \nRev. J. Coakley \nRev. P. Foley \n(Rev. A. Hally \n(Rev. L. Gilfedder \nRev. D. Kennedy \nRev. J. O'Callaghan \nRev. C. Groot \nRev. W. Gill \nRev. M. McGrath \nRev. J. Ferwerda \nRev. A. Spierings \nRev. R. Murphy \nRev. E. J. McCarthy \nCTJH.221.10005.0005\n( \n( \nOakleigh \nPreston West \nSt, Albans \nSt. Kilda East \nSeaford \nSeymour \nSpringvale \nStrathmore \nWerribee \nYarraville \nJ. \nASSISTANTS \nRev, G. Diamond \nRev. L. Pearson \n(Rev, B,Tobin \n(Rev, B, McMahon \nRev, G. Fitzgerald \nRev, B, King \nRev. R. Maguire \nRev, P. Nicholson \nRev, E. Gallagher \nRe,,... S. 0 1 Connell \nRev. P. Kenny \nRev. P. Harvey \nRev. B. M. Fitzpatrick, Director of' Vocations, in future \nwill reside at St. Cecilia's Presbytery, South Camberwell, \nReverend Fathers K, Mogg and K, Eaton were released to \npursue studies overseas. \nRev. J. McMal1on was nominated as Fatl1er 1'1ogg 1 s successor, \nviz. Chaplain to the Youth Welfare Division, Social \nWelfare Department, \nCONFIRMED: \n/3 I 3 /1970, ",
+    "text_excerpt": "CTJH.221.10005.0003\n( \n( \nMINUTES OF MEETING OF DIOCESAN CONSULTORS \nHELD AT ST. PATRICK'S CATHEDRAL PRESBYTERY, MELBOURNE, \nON TUESDAY, DECEMBER 30, 1969 \nPRESENT: His Grace, Archbishop Knox \nHis Lordship, Bishop Moran \nRt. Rev. Mgr. L. M. Clarke, V.G. \nRt. Rev. Mgr. v. Willis \nRt. Rev. Mgr. A. J. Martin \nRt. Rev. Mgr. E. L. Fennessy \nRt. Rev. Mgr. D. 0 1 Callaghan \nRt. Rev. Mgr. J. Murray \nVery Rev. J. A. Kelly \nVery Rev. E. Perkins. \nApology: His Lordship, Bishop Cullinane (on holidays) \nThe Minutes of the previous meeting were read and confirmed. \nCorrespondence received was read. \nMonsignor A. J. Martin's letter of resignation from the \nParish of Camberwell was received. The Archbishop paid \na tribute to me wonderful work done by Monsignor Martin \nfor the Diocese and the Parish of Camberwell. \nAPPOINTMENTS \n40th International \nChairman \nSecretary-General \nEucl1aristic Congress \nDean of St. Pa trifok 1 s \nCathedral \nRt. Rev. Mgr. L. M. Clarke, V.G. \nVery Rev. T. F. Little, E.V. \nVery Rev. F. M. Chamberlin, E.V. \nPARISH PRIESTS \nBoronia \nBox Hill \nCamberwell \nDoncaster \nEpping \nGeelong North • \nGlen Waverley \nKeilor East (new parish) -\nMacleod \nMansfield \nMelbourne East \nOak Park \nParkdale East (new parisJ:¥­\nReservoir North (new parish) \nRev. J. Cross \nRev. K. Williams \nRev. D. Conquest \nRev. B. McCorrnack \nRev. J. L. O'Neill \nRev. D. White \nRev. J. W. Atkins \nRev. J. Barker \nRev. T. McCarthy \nRev. L. Vl. Ryan \nRev. J. Mullally \nRev. D. G. Byrne \nRev. P. Duggan \nRev. J. Yu \nCTJH.221.10005.0004\n( \nMelbourne North \nBrunswick West \nOrmond \n2. \nADMINISTRATORS \nASSISTANTS \nRev. N. Fasciale \nRev. S. Dimattina \nRev. P. Maye \nSt. Patrick's Cathedral Rev. J. Lanigan \nRev. F. Guerin \nMelbourne North \nAltona \nArmadale \nAscot Vale \nllell Park \nBelmont \nBentleigh East \nllraybrook \nBrunswick East \nBrunswick North \nBrunswick West \nBulle en \nCamberwell \nCarlton \nCastlemaine \nCheltenham \nCollingwood \nCroydon \nDandenong \nDaylesford \nDeepdene \nDove ton \nElwood \nEssendon \nFawkner North \nFleming ton \nGeelong North \nGeelong West \nGlenhuntly \nHastings \nHeidelberg \nHeidelberg West \nIvanhoe \nKilmore \nMacleod \nMoonee Ponds \nMoorabbin East \nMore.land \nNoble Park \nNorthcote \nRev. \nRev. \nRev. \n(Rev. \n(Rev. \nG. \nM. \nBeasley \nCrawf o:od \nJ. Stuart \nG. \nJ. J. McCarthy \nLeahy \nMulcahy Rev. M. \nRev. D. Minogue \nRev. K. Dillon \nRev. M. McDonald \nRev. J. Browne \nRev. S. Chao \nRev. P. Costigan \nRev.P. Hassall \nRev. G. O'Connor \nRev. D. Burnard \nRev. L. Grif'fin \nRev. B. Dillon \nRev. L. Saleeba \nRev. M. Dixon \nRev. W. Bainbridge \nRev. M. Grabau \nRev. F. W. O'Loughlin \nRev. P. Conroy \nRev. H. Hunter \nRev. F. Sharkey \nRev. F. T. 0 1 Loughlin \nRev. P. O'Rourke \nRev. K. Larkins \nRev. J. Feenan \nRev. J. Coakley \nRev. P. Foley \n(Rev. A. Hally \n(Rev. L. Gilfedder \nRev. D. Kennedy \nRev. J. O'Callaghan \nRev. C. Groot \nRev. W. Gill \nRev. M. McGrath \nRev. J. Ferwerda \nRev. A. Spierings \nRev. R. Murphy \nRev. E. J. McCarthy \nCTJH.221.10005.0005\n( \n( \nOakleigh \nPreston West \nSt, Albans \nSt. Kilda East \nSeaford \nSeymour \nSpringvale \nStrathmore \nWerribee \nYarraville \nJ. \nASSISTANTS \nRev, G. Diamond \nRev. L. Pearson \n(Rev, B,Tobin \n(Rev, B, McMahon \nRev, G. Fitzgerald \nRev, B, King \nRev. R. Maguire \nRev, P. Nicholson \nRev, E. Gallagher \nRe,,... S. 0 1 Connell \nRev. P. Kenny \nRev. P. Harvey \nRev. B. M. Fitzpatrick, Director of' Vocations, in future \nwill reside at St. Cecilia's Presbytery, South Camberwell, \nReverend Fathers K, Mogg and K, Eaton were released to \npursue studies overseas. \nRev. J. McMal1on was nominated as Fatl1er 1'1ogg 1 s successor, \nviz. Chaplain to the Youth Welfare Division, Social \nWelfare Department, \nCONFIRMED: \n/3 I 3 /1970, "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10005.0003",
+        "CTJH.221.10005.0004",
+        "CTJH.221.10005.0005"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10005.0003",
+        "CTJH.221.10005.0004",
+        "CTJH.221.10005.0005"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "DECEMBER 30, 1969"
+      ],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [
+        "Rev",
+        "Rt. Rev. Mgr. L. M. Clarke, V.G",
+        "Camberwell",
+        "Macleod",
+        "Melbourne North",
+        "Brunswick West",
+        "ASSISTANTS",
+        "(Rev",
+        "G"
+      ],
+      "pdf_trailer_ids": [
+        "/ID[<3DF2518AA031CB4EAFCF0D89AAA18ECB><3EB8605632BAF34E8C2735AB5034D584>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10005.0003 ("
+    ]
+  },
+  "analysis_fingerprint": "2b67c7ff3d79d1ff450888cf98ca6308efcc4fbaee7e42716dfc5fd9f9f10715",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\26\\26dbb8986fb959fff752f15ccb269b377f0c1fc39845cf1455fc9716d40bfe24.v001.json"
+}

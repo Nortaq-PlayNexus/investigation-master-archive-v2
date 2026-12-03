@@ -1,0 +1,805 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161733.6724932,
+  "sha256": "442e5f2aa98413300c702f2562bcc69c247361809326c9c18ce72ca13a25d58b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0778.001.0001_R.pdf",
+    "name": "STAT.0778.001.0001_R.pdf",
+    "size": 35326401,
+    "mtime": 1795425157.4887586,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0778.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0778.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:48:51Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0778.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06147.0003",
+      "CTJH.222.01010.0008",
+      "CTJH.222.01017.0010",
+      "CTJH.222.01017.0012",
+      "CTJH.222.02001.0144",
+      "CTJH.222.01010.0030",
+      "CTJH.222.01017.0024",
+      "CTJH.222.02001.0132",
+      "CTJH.222.01010.0047",
+      "CTJH.222.01010.0122",
+      "CTJH.222.01021.0007",
+      "CTJH.221.06008.0091",
+      "CTJH.222.01009.0001",
+      "CTJH.222.01009.0004",
+      "STAT.0778.001.0001_R",
+      "STAT.0778.001.0002_R",
+      "STAT.0778.001.0003_R",
+      "STAT.0778.001.0004_R",
+      "STAT.0778.001.0005_R",
+      "STAT.0778.001.0006_R",
+      "STAT.0778.001.0007_R",
+      "STAT.0778.001.0008_R",
+      "STAT.0778.001.0009_R",
+      "COM.0078.0001.0201",
+      "STAT.0778.001.0010_R",
+      "COM.0078.0001.0207",
+      "STAT.0778.001.0011_R",
+      "COM.0172.0001.0163",
+      "STAT.0778.001.0012_R",
+      "STAT.0778.001.0013_R",
+      "COM.0122.0001.0582",
+      "COM.0078.0001.0230",
+      "COM.0078.0001",
+      "STAT.0778.001.0014_R",
+      "COM.0078.0001.0246",
+      "STAT.0778.001.0015_R",
+      "STAT.0778.001.0016_R",
+      "STAT.0778.001.0017_R",
+      "COM.0172.0001.0154",
+      "COM.0078.0001.0253",
+      "STAT.0778.001.0018_R",
+      "STAT.0778.001.0019_R",
+      "STAT.0778.001.0020_R",
+      "STAT.0778.001.0021_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 35326401,
+    "encrypted": false,
+    "page_count": 21,
+    "pages_examined": 21,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "o©¸Ð6\u0002HO¼T”\u000eÒÍâÝ",
+      "x÷¾z)ˆÙC…Ó˜v*¾\b@"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151123135031+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151123135031+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "23/11/2015",
+      "/iCourts.Stamper.Time": "1:51 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-23T02:50:31",
+      "xmp_modify_date": "2015-11-23T02:50:31",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-23T02:50:31",
+      "xmpmm_document_id": "uuid:fb64421a-7368-4cc0-84ad-62abaade8830",
+      "xmpmm_instance_id": "uuid:05e18d0f-a143-4853-84ef-b2df9c5d3491",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 25,
+      "text_pages": 21,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1902,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 637.48,
+            "top": 883.72,
+            "width": 650.48,
+            "height": 896.72
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 637.48,
+            "top": 883.72,
+            "width": 650.48,
+            "height": 896.72
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2236,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 3432,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 3309,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 2938,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 3379,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 7,
+          "text_chars": 3098,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 8,
+          "text_chars": 2899,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 9,
+          "text_chars": 3290,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 10,
+          "text_chars": 3419,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 11,
+          "text_chars": 3334,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 12,
+          "text_chars": 3463,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 13,
+          "text_chars": 3273,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 14,
+          "text_chars": 3427,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 15,
+          "text_chars": 3391,
+          "has_text": true,
+          "image_count": 3,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 637.48,
+            "top": 883.72,
+            "width": 650.48,
+            "height": 896.72
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 637.48,
+            "top": 883.72,
+            "width": 650.48,
+            "height": 896.72
+          }
+        },
+        {
+          "page": 16,
+          "text_chars": 3513,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 17,
+          "text_chars": 3464,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 635.8,
+            "top": 882.52,
+            "width": 648.8,
+            "height": 895.52
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 635.8,
+            "top": 882.52,
+            "width": 648.8,
+            "height": 895.52
+          }
+        },
+        {
+          "page": 18,
+          "text_chars": 3283,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 635.8,
+            "top": 882.52,
+            "width": 648.8,
+            "height": 895.52
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 635.8,
+            "top": 882.52,
+            "width": 648.8,
+            "height": 895.52
+          }
+        },
+        {
+          "page": 19,
+          "text_chars": 2628,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 20,
+          "text_chars": 3255,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        },
+        {
+          "page": 21,
+          "text_chars": 1125,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          },
+          "crop_box": {
+            "left": -26.0,
+            "bottom": -26.0,
+            "right": 621.44,
+            "top": 868.4,
+            "width": 647.44,
+            "height": 894.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "74d47767258b1805a591b83e24dbbfda22c4c14877038efaa56c72eb15e136e4",
+    "text_chars": 64078,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\44\\442e5f2aa98413300c702f2562bcc69c247361809326c9c18ce72ca13a25d58b.v001.txt",
+    "text": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nWitness Statement \nName Thomas Michael Doyle \nAddress REDACTED \nOccupation Priest, Former Director of Catholic Education, Melbourne \nDate 19 November 2015 \nMy name is Thomas Michael Doyle. I am now 81 years of age. \n2 I have been asked by the Royal Commission to provide a statement in respect of seven matters, \nwhich are set out in a letter dated 20 October 2015 addressed to Gilbert+ Tobin (the Commission's \nRequest). \n3 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and Counsel in \nresponse to and compliance with a notice issued by the Royal Commission in connection with a \nhearing into Case Study 35. It is produced to the Royal Commission on the basis that it will be \ntendered and received in evidence pursuant to the Commonwealth or State legislation applicable to \nthis Royal Commission case study. \nBackground \n4 I completed my primary and secondary education in Melbourne, Victoria, and graduated after \nattending St Thomas' School Clifton Hill and CBC Parade in East Melbourne in 1951 . \n5 In 1955 I commenced study as a seminarian at Corpus Christi Seminary at Werribee. I was ordained \na Priest of the Archdiocese of Melbourne (Archdiocese) on 21 July 1962. \n6 Following my ordination, I held the following appointments in the Archdiocese: \n(a) East Ivanhoe, temporary position, December 1962; \n(b) Cheltenham, assistant priest, February 1963 to January 1967; \n(c) Brighton, assistant priest, January 1967 to May 1967; and \n(d) Kew, assistant priest, May 1967 to January 1968. \n7 From January 1968, I attended the University of Melbourne to study Commerce and in 1970 I \ncompleted a Bachelor of Commerce at the University of Melbourne. \nSignature Witness 35471580_ 1 I Page 1 \nSTAT.0778.001.0001_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n8 I was also appointed by the Archbishop of Melbourne, then Archbishop Knox, to assist the Director of \nthe Catholic Education Office in the Archdiocese whilst I was studying. \n9 In June 1970, I was appointed by the Archbishop as Director of Religious Instruction in Government \nschools. \n1 O I have also held the following clerical appointments in the Archdiocese of Melbourne: \n(a) Interim Registrar of Catholic Theological College (1972); \n(b) Prefect of Studies at Corpus Christi College (1972); and \n(c) Director of Religious Education (1973). \nMelbourne Catholic Education Office \n11 In December 1979, Archbishop·Frank Little appointed me to the position of Director of Catholic \nEducation in the Archdiocese of Melbourne. On taking up that position, I also became the Executive \nDirector of the Catholic Education Commission of Victoria. I held both positions until September \n2002. \n12 I also took up the position of Administrator of Alphington Parish in 2000, and held that position until \n2003. I was subsequently the Parish Priest of Gardenvale from June 2003 to February 2010. I retired \nin 2010. \n13 In my role as Director of Catholic Education, I had the overall responsibility for the management of \nthe Catholic Education Office (CEO). My responsibilities included: \n(a) to act on behalf of the Bishop in matters concerning Catholic education; \n(b) keeping the Bishop informed about trends and events affecting the schools, and reporting to \nhim on the status of the schools; \n(c) representing Catholic education in dealings with state authorities, parish and government \nschool personnel, and civic and social groups; \n(d) administering the Catholic Education Office and Catholic education in the Archdiocese; \n(e) maintaining teacher supply and fostering the professional growth of teachers; \n(f) advising clergy and school personnel of Diocesan policy and government requirements; \n(g) co-ordinating the work of Catholic primary and secondary education; and \n(h) oversight and support in the area of religious education. \nSignature • Page 2 \nSTAT.0778.001.0002_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n14 The Director of Catholic Education reports directly to the Archbishop of Melbourne. I reported to \nArchbishop Little until July 1996, then to Archbishop Pell when he was installed as Archbishop Little's \nsuccessor, and to Archbishop Hart from his installation as Archbishop until my retirement as Director \nin 2002. \n15 . I had regular meetings with each Archbishop about matters relating to the operation of the CEO, \nwhich would occur about every month. Those meetings would run to an agenda that I would prepare \nprior to the meeting. In addition to the scheduled meetings, either the Archbishop or I would organise \nad hoc meetings with each other where necessary, such as if a matter of urgency or significance had \ncome up, or if I needed the Archbishop's approval for a decision or action. We would also contact \neach other by telephone where necessary. I usually reported directly to the Archbishop in respect of \nthe activities of the CEO, but I also kept the Vicar General informed on most matters. \n16 The structure of the CEO remained more or less the same throughout the time I was the Director of \nthe CEO. I was the head of the CEO, and other than for the first year, I was assisted by a Deputy \nDirector. There was then an executive group which we called the Co-ordinating Group. The Co­\nordinating Group was comprised of the people responsible for particular areas, for example, Primary \nEducation, Secondary Education, Religious Education, Pastoral Care, or Finance and Administration. \nEach area of responsibility had a Chairperson, who would report directly to me. Some of those \nChairpersons also had one or more Deputies to assist them to fulfil their role. \n17 I would meet regularly with the Co-ordinating Chairpersons as a group in order for them to report to \nme on the work they were doing and on any issues in their area of responsibility. Over time, such \nmeetings occurred weekly. I also frequently met with each of the individual Co-ordinating \nChairpersons. \n18 The CEO's structure also included Regional Educational Consultants, who had responsibilities for a \nparticular geographic area within the Archdiocese. They are now called Principal Consultants. \nThere were about 12 Educational Consultants at any time, organised into geographic zones. Each \nzone comprised 12 to 25 schools, which were mostly primary schools. The Educational Consultants \nreported directly to a Chairperson, such as the Primary Education Chairperson if the Educational \nConsultant was working with primary schools. Their functions included providing advice and \nassistance to teachers and school authorities, and liaising with priests, principals, parish education \nboards, parents and others regarding the provision and maintenance of Catholic education. \n19 Although the Educational Consultants were expected to report to a Chairperson on most matters, I \nwould also meet and speak to them from time to time. An Educational Consultant might contact me if \nthere was an issue of more significance that had arisen within their zone, which the Consultant \nconsidered should be escalated directly to me. I would also sometimes contact an Educational \nConsultant if I wished to speak directly to them about a particular matter. \nSignature Page 3 \nSTAT.0778.001.0003_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nCEO Role and Responsibilities \n20 Understanding the role and responsibilities of the CEO in relation to complaints, allegations, reports, \nsuspicions or concerns, against priests or religious holding appointments in the Diocese, in the \nperiod 1977 to 1996, requires an understanding of the framework of the Catholic school system in \nMelbourne. \n21 Although all Catholic schools in Melbourne require the approval of the Archbishop to operate, the \nschools in Melbourne have operated, \nand continue to operate, with considerable autonomy at the \nlocal level. \n22 The Parish Priest in each parish also plays a significant role in relation to the parish schools. The \npriest is the manager and the ecclesiastical administrator of the parish primary school. He is \nresponsible for the school, the school buildings, and the financial administration of the school, as well \nas for the religious education of the children, and pastoral and liturgical leadership in the school. \nEach school was required to have a body such as a Board, which was advisory to the Parish Priest \nat the local level, to assist in the policy and oversight of the school. Each school is also subject to \nthe authority of the Archbishop, in accordance with canon law, as well as subject to the authority of \nits individual governance arrangements. The schools were also subject to government oversight and \nregulation. \n23 The Parish Priest is the employer of the school principal and the school staff. He plays an important \nrole in the selection of the school principal. With the advice of an appointment panel set up under the \naegis of the school board, the Parish Priest appoints the successful applicant and the Archbishop \nratifies the appointment. The panel would normally include a parent representative, an Educational \nConsultant or someone approved by the CEO, and sometimes a teacher. \n24 While the processes varied over time while I was the Director of the CEO, generally the CEO \ncoordinated the process of appointing Principals, including checking and confirming the \nqualifications, experience and references of candidates, and ensuring they held a reference from \ntheir Parish Priest. The CEO is not the Principal's employer, and does not, for example, have the \nauthority to terminate a Principal or the teachers at a school. The CEO also had little involvement in \nthe selection of other teaching staff at the school. \n25 As outlined above, in the period 1977 to 1997, the CE O's role was to operate at the systemic level of \nCatholic education. It did not control or operate the schools. Originally the CEO was the vehicle \nthrough which the Archbishop exercised control over religious education in the Diocese, and it was \nstaffed solely by priests. By 1977, the role of the CEO had widened and strengthened, becoming a \ncentral support service to schools, operating with a more diverse and professionally trained staff. \n26 Although schools continued to have considerable independence and local autonomy, the central ro le \nand functions of the CEO expanded during the period 1977 to 1997. The CEO's functions included: \nI Signature Page 4 \nSTAT.0778.001.0004_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n(a) the receipt and distribution to schools and colleges of recurrent and capital funding from State \nand Commonwealth governments; \n(b) deciding on the funded staffing levels for each school; \n(c) planning and co-ordinating developments in Catholic education; \n(d) liaising with Government and other educational bodies; \n(e) maintaining adequate teacher supply and providing in-service programs; \n(f) providing information and support services for schools; \n(g) determining policies that apply to all Cath.olic schools; \n(h) oversight and support in the area of religious education through publications and in-service \neducation; and \n27 providing employment support, such as assistance with recruitment, or with disputes about \nconditions. While the CEO may have had limited formal or actual authority in relation to individual \nschools, during my period as Director, in practice the schools regarded the CEO as their central co­\nordinating body. They sought and relied on the CE O's assistance, and generally followed the policies \nand advice of the CEO. The CEO in effect operated on behalf of the Archbishop, who had the \nauthority to give directions to the CEO if he chose to do so. \n28 The outline I have provided above relates to parochial and regional secondary schools, which are the \nprimary schools and regional secondary colleges owned by parishes or the Archdiocese and staffed \nby lay and religious teachers. The Archdiocese also has within it Catholic schools which are owned \nand conducted by religious congregations. With respect to those schools, the Archbishop has a right \nto supervise curricula and \"watch over\" the schools as they are in his region, but has limited authority \nover their internal management which is principally exercised by the Congregations owning those \nschools, the school councils and the Principals. In practice the CEO provided similar services for \nthose schools, even though those schools had an even greater level of autonomy. \nComplaints against priests and religious \n29 As a result of the framework of the structure of the Catholic school system in Victoria including the \nArchdiocese, the CEO had a limited role, and limited authority, to deal with complaints about the \nconduct of priests or religious. Despite its significant role in the Catholic school system, the CEO had \nno actual authority with respect to the priests in the Archdiocese. T-he CEO could talk to a priest \nabout issues or complaints, but that priest was not subject to the CE O's direct oversight or authority. \nThe CEO could not issue directions to priests, or reprimand or discipline priests for actions they took \nin the schools. Instead, the CEO relied on maintaining relationships with priests, and engaging with \nSignature Page 5 \nSTAT.0778.001.0005_R\nRoyal Commission into Institutional Responses lo Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nthem through consultation and persuasion. For the most part this was an effective approach, as most \npriests were happy to co-operate with the CEO. \n30 Only the Archbishop had the authority to take action in relation to priests. Where the CEO formed \nthe view that some action had to be taken in relation to a priest, which could not be addressed \nthrough discussion with the priest, the only avenue through which that could be progressed was by \nreferring the matter to the Archdiocesan authorities, the Archbishop or the Vicar General. \n31 These arrangements meant that the CEO was in a difficult position when issues arose involving \npriests, particularly issues between priests and Principals. The Principal was the educational leader \nwithin the school, and the Parish Priest was not supposed to interfere in the work of the Principal in \nthat regard. However, from time to time conflicts emerged between a Principal and a Parish Priest in \nrespect of the delineation of their respective responsibilities. Such issues were challenging for the \nCEO to manage, because it had neither direct operational authority in the schools, .nor the direct \nauthority to enforce decisions with respect to Parish Priests or religious. \n32 With respect to complaints or disputes involving Diocesan priests, the CEO referred any serious \ncomplaint to the Archbishop or the Vicar General. The CEO did not normally receive complaints in \nrelation to members of religious orders, and in such cases the Principal would refer the complaint to \nthe Superior of the order or to the Provincial, rather than to the CEO. If the CEO did receive such a \ncomplaint, we would also refer it to the Provincial, as we had no authority to deal with a complaint \nagainst a religious. \n33 To the best of my recollection, between 1977 and 1996 there was no formal CEO policy or procedure \nwith respect to the handling of complaints against either priests or religious, and as far as I recall \nthere were no applicable Diocesan regulations although the provisions of canon law did apply. In \neach case, an informal process applied, which was to refer any serious complaint to the relevant \nChurch Authority. \n34 In many cases, before referring the complaint on to the Archbishop or the relevant Provincial, the \nCEO would look into the complaint, gathering relevant information and talking to the relevant people. \nThis would usually involve the Regional Consultant in the first instance, and CEO central office staff \nmay also be involved. For some matters the office would seek legal advice. \n35 Where a matter was being handled by an Educational Consultant, they would report either to me, or \nto their Co-ordinating Chairperson. Often the Regional Consultant would resolve the issue, in which \ncase no report might be made. If the CEO could not resolve the matter, I would refer it to the \nappropriate Church Authority. \n36 I recall that at some point in the period 1977 to 1996, the CEO gave the responsibility for managing \ncomplaints to a staff member, the Co-ordinating Chairperson for Pastoral Care. To the best of my \nrecollection, this position was filled in turn by Sr Angela Ryan , Sr Marie Therese Harold and Maria \nPage 6 \nSTAT.0778.001.0006_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nKirkwood. Each of them reported to me on school matters. I remained the person who referred, or \napproved the referral of, matters to the relevant Church Authority. \nPolicies Procedures and Guidelines \n37 The Commission's Request asks me to address any document containing policies, procedures or \nguidelines in relation to handling complaints against priests or religious in the period 1977 to 1996. \n38 During the period from 1977 to 1996, to the best of my recollection the CEO did not have any written \nor formal policies, procedures or guidelines for the handling of complaints against priests or religious. \nSuch complaints were handled as I have set out above. \n39 Policies were introduced during this time with respect to complaints against lay teachers. \n40 I have reviewed a document which is a letter dated 20 September 1990, which appears to have been \nsent to me from Richard West at Minter Ellison, which refers to a conference at my office on 12 \nSeptember 1990 to discuss the CEO policy on dealing with allegations of child abuse against \nteachers and other school staff [CTJH.221.06147.0003]. The letter sets out procedures in relation to \nallegations of child abuse by a teacher or staff member. The letter does not address the issue of \ncomplaints against priests or religious. \n41 I have also reviewed a letter I sent to the Principals of all Catholic schools in Victoria dated 14 March \n1991 [CT JH.222.03001.0045), which encloses a booklet for teachers entitled \"Child Abuse and \nNeglect, the Teacher's Response\", which was published by Community Services \nVictoria[CT JH.222.03001.0047). The booklet set out advice for teachers, and set out the steps a \nteacher should take on receiving a complaint. The booklet and my covering material note that the \nCEO had been involved in the development of the booklet. \n42 I have also reviewed a document titled \"Reporting Child Abuse\", which was produced by Child \nProtection Victoria in 1993, when mandatory reporting requirements were extended to apply to \nteachers [CT JH.222.03001.0111]. A guide produced by the Catholic Education Commission of \nVictoria in December 1993, titled \"Legal Issues for Schools\" and made available to all teachers and \nstaff, refers teachers to the \"Reporting Child Abuse\" booklet in relation to issues of abuse \n[CT JH.222.03001.0017]. \n43 In 1999 the CEO introduced a policy titled \"Misconduct Procedures - Procedures for the \nManagement of Allegations of Misconduct Against Lay Employees in Catholic Schools and Catholic \nEducation Offices\" [CT JH.222.03001.0066]. I am not aware of a similar policy in relation to priests \nand religious. \n44 I am very conscious of the many developments in the field of child protection and safety since I left \nthe CEO in 2002. I am aware that the CEO today has a suite of policies which deal with child \nprotection and the handling of child abuse reports, including: \nSignature . Page 7 \nSTAT.0778.001.0007_R\nRoyal Commission into Institutional Responses lo Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n(a) \"2.19 Child Protection - Reporting Obligations'', which has been endorsed by the Victorian \nRegistration and Qualifications Authority as meeting current compliance requirements \n[CT JH.222.03001.0001). This policy includes the mandatory reporting obligations documented \nin the Joint Protocol \"Protecting the Safety and Wellbeing of Children and Young People\"; \n(b) \"2.19A Police and DHHS Interview Protocols\", which set out the legal requirements applying to \na request to interview students without parental consent [CT JH.222.03001.0013]. \nRecord Keeping and Risk Assessment \n45 The CEO kept paper records in files according to each school. These general school files were \navailable to staff throughout the CEO and contained general correspondence, financial records, staff \nrecords, documents relating to capital and maintenance works, reviews and the like. Correspondence \nwith respect to complaints concerning minor matters was also kept in these files. \n46 The CEO also kept confidential files in respect of serious complaints. There was such a confidential \nfile in respect of the Holy Family School in Doveton. The confidential files were only available to \nsenior staff within the CEO. \n47 The CEO had no formal processes for risk assessment in respect of aberrant behaviour by priests or \nreligious. It relied upon reporting from its Educational Consultants who were dealing directly with the \nschools within their particular region. \nParish of Doveton \n48 The Commission's Request asks me to address the response of the CEO to complaints made in \nrespect of Father Peter Searson (Searson) during his appointment to the Holy Family Parish in \nDoveton. \n49 In 1984, the Principal of the parish primary school was Mr Graeme Sleeman. \n50 The Parish of Doveton fell within the Outer Eastern Zone of the Archdiocese for which Mr Allan \nDooley was the Educational Consultant in 1984. Sr Joan Power was the Chairperson responsible for \nPrimary Education at that time. She was assisted by Norman Lalor. In about 1987, Mr Lalor took \nover the role of Chairperson for primary education from Sr Joan after she took up another position. \n51 Mr Dooley, Mr Lalor and Sr Joan were more than competent in their roles at the CEO. I was pleased \nwith their work and trusted them to fulfil their responsibilities appropriately. I often received written \nreports from them on matters, by way of memos or letter. Generally speaking, I did not reply in \nwriting, but when I reviewed a document such as a note or letter, I would make a notation on the \ndocument of any steps that needed to occur in respect of its contents. I would also usually indicate \nwhere the document needed to be filed. \nS1gnalure \n~··· ·· ·\"~. yJ \nPage 8 \nSTAT.0778.001.0008_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35- Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n52 Sr Joan and Mr Lalor were in the same office as I was and my practice was to discuss the matters \nraised in written notes with them in person. Mr Dooley was in a different office, but I had regular \ndealings with him, including telephone discussions. \nCEO Response to complaints in respect of Searson \n53 In preparing this statement, I have reviewed documents from the CEO's files in relation to Searson \nand the Holy Family parish school. I do not now recall writing or receiving most of the specific letters \nand documents which I have been shown, nor all of the issues mentioned in the documents, but I do \nrecall many of those issues and my review of the documents has also refreshed my memory further \nabout the issues and incidents which occurred. \n54 I recall that there were complaints made in respect of Searson from early in his time at Holy Family \nParish. Those complaints related mainly to his very unusual behaviour. He was autocratic and there \nwere many complaints which flowed from his style. I also recall complaints being made by the \nPrincipal, Graeme Sleeman, that Searson was dismissive of him, and did not respect the position of \nthe Principal within the s·chool. The complaints made over time concerning Searson were of a very \nwide variety. \n55 I can recall a number of specific complaints being made in respect of Searson. He built a tall fence \naround the school, which was very unusual. I also recall being aware that he had thrown a cat over \nthe fence at the school in the presence of some of the students. I was also told of another occasion \nwhen Searson had a gun and was showing it to people, although my recollection is that in the end \nthe gun was an imitation gun. There was another occasion when I was told that Searson had shown \na corpse in a coffin to students. \n56 I also recall one instance of a complaint concerning sexual abuse, which was that Searson had \nexposed himself in a car to a Grade 6 student at the school. The school sought advice from the CEO \non the issue. I recall that the matter was dealt with in the CEO by Fr Mark Reynolds, who took the \nissue to the Vicar General. I also recall that although the parents of the girl had initially spoken to the \npolice about the matter, they subsequently withdrew their allegations. As a result, the matter did not \ngo any further. My recollection is that the CEO tried to encourage the parents to go ahead with the \ncomplaint to the police, as we wanted police action on the issue. \n57 While I can't recall the specific conversation, as I raised all serious issues with the Archbishop, I am \nconfident that I raised this case with him. On this and other occasions I raised complaints about \nSearson with the Archbishop, and pressed him to take some action. He sometimes said to me that \nhe wanted to consult with his advisors, but I am not sure who he wanted to consult, or whether he \nconsulted anyone. Sometimes he did not say anything in response. \n58 During my tenure at the CEO, I repeatedly raised the issue of Searson with the Archbishop but I got \nmuch the same response every time. \nI Signature Page 9 \nSTAT.0778.001.0009_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n59 Over time I formed the view that Searson ought to be removed from his position as Parish Priest at \nDoveton, and moved away from the school. I was aware from my discussions at the time with other \npersonnel within the CEO that they shared this view, including Mr Dooley. However, the Archbishop \nwas responsible for dealing with issues in relation to the movement of priests, and apart from \nensuring matters were reported to the Archbishop, I could see no further steps the CEO could take in \nrespect of Searson's continuing appointment at Doveton. \nComplaints in 1985 \n60 I have read a memorandum from Sister Joan Power to me dated 2 May 1985 \n[CTJH.222.01010.0008]. That memorandum refers to two complaints in relation to Searson. The first \nrelated to him making objectionable comments to a girl about her size. It also says that he tickled the \ngirl and that she was someone he had previously cuddled. The second complaint was that a child \nhad complained to a teacher that Searson made her sit on his knee during confession. \n61 Although I do not recall this particular memorandum, I do recall issues of this kind being raised with \nme. It was my practice to inform the Archbishop of such matters, wherever an issue of a behavioural \nkind was raised with me concerning a priest. \n62 I have read notes taken by Graeme Sleeman of conversations with two parents in September 1985 \n[CT JH.222.01010.0002; CT JH.222.01010.0004]. One complaint is that Searson used a tape \nrecorder during confession. The other complaint is that Searson was asking children to kneel \nbetween his knees when they went to confession. I can recall these complaints being raised with \nme. They were the type of complaint which it was my practice to raise with.Archbishop Little. For a \nserious matter like this, I would often go upstairs to the Archbishop's office, and try \nand see the \nArchbishop straight away. Sometimes I would also inform and seek support from the Vicar General, \nparticularly Monsignor Connors. I am not aware of what steps the Archbishop took in respect of \nthese complaints. \n63 I have read a memorandum from Sister Joan Power to me dated 11 November 1985 \n[COM.0078.0001.0201]. In that memorandum, Sr Joan sets out details of the complaint from a \nreplacement teacher at Holy Family School that Searson had said to the teacher referring to the \nchildren's confessions, \"When it starts to hot up I'll put on the tape\". There is also reference in the \ndocument to a parent of one girl who had already asked that their daughter not go to Searson for \nconfession, and two other girls in the class who did everything possible to avoid Searson because he \n\"always cuddles them whereas he pats others\". The note states that the teacher wanted to refuse to \ntake the children to confession because \"it is wrong to take the children into danger\". \n64 This complaint is very serious and is the sort of complaint that I made my practice to report through \nto the Vicar General or the Archbishop. I may also have had a discussion with Sister Joan on this \nissue. On a complai nt such as this I would usually have asked Mr Dooley to investigate and to come \nback to us in respect of his recommended course of action. \nSignature • • Witness Page 10 \nSTAT.0778.001.0010_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n65 I have read a letter from Mr Sleeman to me dated 12 November 1985 (COM.0078.0001.0207] and a \nletter from Allan Dooley to me dated 20 November 1985 [CT JH.222.01010.0012]. The letter from Mr \nSleeman refers to a staff member who would no longer take her class to Reconciliation with Searson \nbecause she had fears that \"Fr Searson may make advances of a sexual nature to the children\". \nMr Sleeman states that he believed there were reasons to be concerned in that regard. Mr Dooley in \nhis letter states that a \"parent had indicated concern about what they saw as a sexual advance to \ntheir daughter by Father Searson during reconciliation.\" Mr Dooley also sets out the detail of some of \nhis conversations with Searson in respect of this matter. He also states that the parent did not make \na formal complaint. The handwriting at the top of the first page of the letter is my handwriting. It \nstates \"Confidential - Mr Buick -- where is the other material re Father S? Could you get if for me \nplease.\" This was a note I made to Mr Buick who was my personal assistant at the time. My \nhandwritten note suggests that at the time I called for the file in respect of Searson. \n66 I have also reviewed a copy of Mr Dooley's letter with different handwritten notations at the top \n[CT JH.222.01011.0011]. The handwriting on that copy appears to be that of Joan Power, who was \nthen the Chairperson of Primary Staff. It refers to a discussion with Monsignor Connors, and the \nneed for a formal complaint. \n67 The matters raised in these letters are very serious, and I am confident that I raised them directly \nwith Archbishop Little. I am not aware of what steps he took in relation to the matter. \nComplaints in 1986 \n68 I have read a letter from Mr Sleeman to Archbishop Little dated 30 July 1986 \n[CT JH.222.01017.0009], in which Mr Sleeman requested an interview with the Archbishop to discuss \nthe situation at the Holy Family School. The handwriting at the very top of the page which states \n\"Mr Annetf' is my handwriting. By this, I was indicating that the letter should be passed on to Peter \nAnnett (who was the Deputy Director of the CEO at this time). There is also handwriting that states \n\"Vivian please hold' and it appears to have Peter Annett's signature underneath it. Vivian was Peter \nAnnett's secretary during this period. It would have been uncommon at that time for the Archbishop \nto meet with a school principal, and he would normally delegate that task to the CEO. \n69 I was overseas from 1 September to 10 October 1986. During that period Peter Annett acted as the \nCEO Director. \n70 I have read a file note prepared by Peter Annett dated 23September 1986 [CTJH.222.01017.0010]. \nThe file note summarises an interview between Mr Annett and Mr Sleeman on 15 September 1986 \nand further telephone discussions between them on 22. September 1986. The file note records that \nMr Sleeman was advised that Searson was likely to remain at Doveton for the foreseeable future, \nand that Mr Sleeman had indicated that he th ought he would resign from his position. I expect that I \nread this file note on my return. \nSignature Witness Page 11 \nSTAT.0778.001.0011_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n71 On 25 September 1986, Mr Sleeman wrote to me and provided me with a copy of his resignation \nletter as Principal [CTJH.222.01017.0012). \n72 I have read a letter from Norm Lalor to Peter Annett dated 29 September 1986 \n[CT JH.222.02004.0035). In that letter, Mr Lalor states that staff of the Holy Family School intended to \npresent to Searson a list of grievances that they had prepared. Again , I expect that I read this letter \non my return. \n73 I have read a letter and a memorandum from Mr Dooley to me both dated 20 October 1986 \n[CT JH.222.01010.0025; CT JH.222.01010.0021). I have also been shown a letter from me to \nArchbishop Little dated 5 November 1986 [CTJH.222.02001.0144]. In his letter and memorandum, \nMr Dooley is reporting on the steps he had taken arising from the resignation of Mr Sleeman from the \nHoly Family School. These are the sorts of steps I expected Mr Dooley as Educational Consultant to \nbe taking in respect of a school where there was a high level of agitation amongst parents and staff \nconcerning the resignation of a Principal. There is a reference to sixteen issues being raised by staff \nin connection with Searson. It does not surprise me that the staff at Holy Family School had that \nnumber of grievances with Searson, given his autocratic and unusual approach to his ro le as Parish \nPriest of the school. \n7 4 In my letter to the Archbishop dated 5 November 1986, I said that I enclosed \"as promised'' the report \nof Allan Dooley concerning the situation at Doveton and the resignation of Mr Sleeman as Principal \n[CT JH.222.02001.0144]. This note would reflect the fact that I had already raised it with the \nArchbishop. I assume the report that I provided to the Archbishop is the letter and memorandum \nreferred to above. It was consistent with my practice to keep the Archbishop informed of a significant \nissue arising at a school. \n75 I have also read a letter from Archbishop Little to Mr Steven Vaughan [CT JH.222.01020.0021], \nwhich the Archbishop sent to me, responding to a letter Mr Vaughan sent to him dated 15 October \n1986 on behalf of a group of parents [COM.0172.0001.0163]. The Archbishop's letter to Mr \nVaughan sets out the Archbishop's views and his approach to dealing with problems concerning \npriests in the Archdiocese. \n76 I have read a letter from Archbishop Little to me dated 7 November [CT JH.222.02004.0031]. In the \nletter, the Archbishop refers to my letter to him dated 5 November 1986 and confirms receipt of \nMr Dooley's report. In that letter, Archbishop Little states that he was \"very grateful indeed for this \ninformation. It provides further details on a harrowing history.\" \n77 I have read a letter from Mr Sleeman to me dated 18 November [CT JH.222.01017 .0018], which I \nbelieve was sent in 1986. In this letter, Mr Sleeman requested that his salary be maintained at its \ncurrent \"Principal\" level, even if he was not working as a Principal because he felt that \"there was no \nother option left open for me but to resign my position of Principal at Holy Family Doveton\". That \nletter also stated that he considered that his employment opportunities were reduced due to the \nposition he had taken. My handwriting appears at the top of the letter. I was seeking the advice of \nI Sognalure Page 12 \nSTAT.0778.001.0012_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nMr Annett, Sr Joan and Mr Lalor in respect of the matter, and I said that \"we would have to consider \n1) personal justification, 2) precedents and 3) the freedom of his decision.\" \n78 I recall the issue of Mr Sleeman's request for the maintenance of his Principal salary following his \nresignation as Principal. The policy of the CEO at the time was that if a Principal resigned from their \nposition and took a lower paid position, then the Principal would receive the lower salary. There was \nusually no flexibility on this issue. However, I was conscious that the situation at Holy Family School \nwas not typical, and I was keen to obtain the views of others in respect of the matter and so I sought \nthe opinions of Mr Annett, Sr Joan and Mr Lalor. \n79 I have read handwritten notes of Mr Annett, Sr Joan Power and Mr Lalor dated 24 November 1986 \n[CT JH.222.01017.0022]. These notes appear to record the views of each of them in respect of the \nissue of Mr Sleeman's ongoing salary. They shared the view that on balance Mr Sleeman should not \nremain on the Principal salary following his resignation. \n80 I have read a letter from Mr Dooley to me dated 21 November 1986 [CT JH.222.01010.0029]. \nMr Dooley reported in his letter on a meeting with staff at the Holy Family School in respect of the \nrelationship between the staff and Searson. In that letter, Mr Dooley states that staff felt more \ncomfortable and that \"progress had been made toward a new beginning''. The handwritten notes on \nthe top of the letter are in my handwriting. I can see that I was sending the letter to Sr Joan and \nasking that it be returned to me. \n81 I have read a memorandum from Mr Lalor to me dated 24 November 1986 [CTJH.222.01010.0030]. \nThat memorandum recounted an incident between Searson and Mr Sleeman at the school a few \ndays earlier, during which Mr Sleeman confronted Searson and physically threatened him. \n82 I have read a letter from me to Mr Sleeman dated 25 November 1986 [CTJH.222.01017.0024]. My \nletter is sent in response to Mr Sleeman's letter dated 18 November referred to at paragraph [77] \nabove. In my letter, I refer to Mr Sleeman's view that there were \"irreconcilable differences\" between \nhim and Searson, and say that he (Mr Sleeman) must appreciate that the decision to resign was his. \nI informed Mr Sleeman that his salary in 1987 would be \"the appropriate one for the position you take \nup\". \nComplaints in 1987 \n83 I have read a letter from Mr Dooley to me dated 26 February 1987 [CT JH.222.02001.0138]. In his \nletter, Mr Dooley outlines concerns about the ongoing situation at the school and raises an issue in \nrespect of apparently misleading statements which had been made by Searson in respect of the \nschool's finances. I recall that my view at the time was that Mr Dooley Was doing a very good job at \nhandling a difficult situation at the school. \n84 On 2 March 1987, Mr Lalor prepared a memorandum addressed to me [CT JH.222.01010.0039]. \nMr Lalor said that the climate at the school was still not good, but that Mr Dooley was monitoring the \nSignature .. Page 13 \nSTAT.0778.001.0013_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nsituation. The handwriting at the top of the page is mine and indicates that I was seeking the advice \nof Mr Annett on the matter. Mr Annett has included a response in handwriting at the bottom of the \npage including his opinion that Searson was \"an extremely devious and dangerous man.\" \n85 I have read a memorandum to me from Mr Lalor dated 31March1987 [CTJH.222.02001.0132]. The \nmemorandum concerned Searson pressuring staff at the school to attend Mass. The handwriting at \nthe top of the document is mine. This was the kind of complaint that I recall being made about \nSearson regularly. In the memorandum, Mr Lalor asks whether Monsignor Connors should be \nalerted to the \"present situation\". This was the kind of matter that I would raise with the Vicar \nGeneral or Archbishop. \n86 I have read a memorandum from Mr Lalor to me dated 29May1987 [CTJH.222.01010.0047]. In the \nmemorandum, Mr Lalor sets out a series of concerns regarding Searson's behaviour. Again, these \nare the kinds of issues I recall were regularly being raised at around this time at Holy Family School. \nMy recollection is that during this period there was an escalation of the tensions between staff and \nSearson. The handwriting at the top of the document is mine. \n87 I have read a letter to me from Mr Dooley dated 30 June 1987 [COM.0122.0001.0582], in which \nMr Dooley raised concerns about the increasingly provocative nature of Searson's behaviour towards \nstaff and his management of school finances. The issues being raised in this letter are similar to the \nmatters which were mentioned in Mr Lalor's memorandum to me dated 29 May 1987. My \nhandwriting appears at the top of the first page and indicates that I had forwarded the letter to \nMr Annett for action. \n88 I have read a letter to me from Mr Dooley dated 26 July 1987 [COM.0078.0001.0230]. The letter \nconcerns a disclosure made by a former student of Holy Family School (who was at that time a \nGrade 6 student at St Mary's Primary School in Dandenong) in relation to \"an incident which had \noccurred when she was in grade 4 at Holy Family in Doveton\". Mr Dooley said that the matter was \n\"detailed to you in a letter from me on the 20'h November 1985'. The letter includes information as to \nthe steps being taken by a psychologist to assist the girl. This was a further report about a serious \nincident and was the type of matter about which it was my practice to inform Archbishop Little \ndirectly. \n1988 onwards: Continuing complaints \n89 I have read documents which illustrate the kinds of issues which continued to arise in 1988 and \n1989. These include a letter from Mr Dooley to me dated 15 Maren 1988 [COM.0078.0001 .0243]. \nThat letter reported first on Searson striking a child across the face with a clipboard. The allegation \nhad been denied by Searson, who said that he may have tapped the boy on the shoulder. The Jetter \nalso reported an allegation by some students that Searson had come across a cat (which the \nstudents said was alive) on school grounds, picked it up by the tail, swung it around through the air \nand threw it over the fence in view of students. These were significant complaints and I am confident \nthat I referred them to the Archbishop. \nSrgnalure Wrtness Page 14 \nSTAT.0778.001.0014_R\nRoya l Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n90 I also received a letter from the staff at the Holy Family School dated 23 June 1989 \n[COM.0078.0001.0246]. That letter listed a series of incidents, including animal cruelty, children \nbeing shown a deceased person, demanding that children attend reconciliation, unnecessary use of \nthe children's toilets and the harassment of children [CT JH.221.06039.0133). Again, these are the \ntype of complaints I brought to the attention of the Archbishop. \n91 I have read a series of documents which relate to the actions taken in respect of the grievances \nraised by staff [CT JH.222.01010.0105]. Mr Annett advised that he had discussed the matter with the \nVicar General, and requested that Mr Lalor see Searson with Mr Graham Downes (then Deputy \nChair of the Primary Staff at the CEO). \n92 I have read a memorandum from Mr Lalor to me dated 13 November 1989 [CT JH.222.01010.0113], \nconcerning a complaint by a parishioner lff@•1f'lf that she was verbally and physically assaulted \nby Searson. I do not recall this incident. It may have been reported to me prior to one of my \nmeetings with the Archbishop, as I would ask people to refer issues to me in order to enable me to \nbring matters of concern to the Archbishop. \n93 I have read a memorandum from Mr Lalor to me dated 20 November 1989 [CT JH.222.01010.0115]. \nThat memorandum refers to a meeting with Mr Lalor, Bishop Pell, Gerry Palmer and four staff \nrepresentatives from the school, during which the staff presented their grievances, including the \ncomplaint in relation to lia·m• \n94 I have read a letter to me from Cath Briant dated 29 June 1990 [CTJH.222.01010.0122]. Ms Briant \nwas Mr Dooley's replacement as Educational Consultant for the Outer Eastern Zone. In the letter, \nMs Briant said that she had been involved in the Co-operative Review process for Holy Family \nSchool, and she set out a series of concerns in respect of the school and Searson. She also set out \nfour options for consideration. The handwriting on the document appears to be mine. \n95 The issues raised by Ms Briant in her letter were similar to the issues which had, by this time, been \nraised many times in respect of Searson's behaviour over some years. My handwriting on page 3 \nstates \"impractical suggestions\" which reflected my view of the suggestions made by Ms Briant. \nNone of the suggestions were steps which the CEO could take given its lack of control over the \nParish itself and the Parish Priest. It was also the case that by this time, Archbishop Little had been \naware of the issues at Holy Family School for a number of years, and despite my continuing efforts to \nhave him address the issue, he had not yet acted in respect of Searson. \n96 I have read a memorandum from Ms Holmes to me dated \"December 1 ?1h\" regarding Graeme \nSleeman [CT JH.222.01011.0027]. In the memorandum, Ms Holmes reported that she had been \ninformed of a conversation between Mr Dooley and Mr Sleeman, which concerned the fact that the \npolice had interviewed Mr Sleeman on 14 December 1990 following two letters of complaint the \npolice had received. The memorandum also states that the police might also interview the current \nprincipal of Holy Family School. \nSignature Page 15 \nSTAT.0778.001.0015_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n97 I have also reviewed a memorandum from Mr Dooley to me dated 18December1990 \n[CT JH.222.01011.0026]. In the memorandum, Mr Dooley sets out a number of points in relation to \nan interview Mr Sleeman was having with the police the following day. I do not recall reading either \nof these memoranda before preparing this statement, nor being told that Mr Sleeman was involved in \npolice interviews. \n98 I have read a document titled \"Confidential\" and dated 13 March 1991 which appears to have been \nsigned by Mr Rogan, who was then the Deputy Director at the CEO [CT JH.222.01011.0028]. The \nhandwriting at the top of the first page is mine. The document records a matter which had arisen at \nSt John's College, Dandenong where a Year 10 student had approached the school counsellor after \nhaving been questioned by police about \"alleged sexual offences of a minor nature said to have \noccurred during the girl's days at the primary schoof' and that the \"local parish priest was involved'. \nMr Rogan says that he had also sought legal advice. Given the seriousness of the matter, again a \nfurther report about a serious incident, I would have reported the complaint directly to the \nArchbishop. \n99 I have read a letter from a number of parents of students at Holy Family School to me dated 26 \nAugust 1991 [CT JH221 .06039.0105]. The letter sets out a number of complaints against Searson, \nsimilar to those previously raised in respect of him. The letter states \"in view of the unstable history \nof this man, we request confidentiality of this letter, as we fear recriminations by him against children \nand families in the parish. \" I see towards the top of the page there is an annotation \"For the VG''. I \nrecognise this as being in the handwriting of Archbishop Little. I have also read a note titled \"Meeting \nwith Archbishop Little 151 October1991at3.00 PM\" [CTJH.222.01021.0007]. I prepared this \ndocument in accordance with my usual practice for my regular meetings with Archbishop Little. \nobserve that Item No 8 headed \"Matters of Concern\" refers to \"Doveton (letter - Vicar General).\" On \nthe basis of this information it is my belief that I raised the letter of 26 August 1991 with Archbishop \nLittle at my meeting with him on 1 October 1991, although I do not have an independent recollection \nof doing so. \n100 I have read a memorandum from Ms Mary-Ann Brooks to me dated 2 December 1991 \n[CT JH.222.01011.0024]. In the memorandum. Ms Brooks (who had replaced Mr Lalor as \nChairperson for Primary Education by this point) advised that she and Graham Downes had \narranged to meet with two parent representatives from Doveton. Although I do not recollect the \ndetails, I can recall learning of this meeting occurring. \n101 I have read a document titled \"Report Regarding Holy Family School Doveton - Meeting Held on \nFriday 1i h June 1992\" and signed by Father Chris Toms [CT JH.222.01011.0047]. Father Toms was \na priest of the Archdiocese who was also on the Co-ordinating Group for Religious Education at the \ntime. My handwriting appears at the top of the first page. The document sets out an allegation that a \ngirl had been molested by Searson 18 months to two years earlier while he was driving her home \nfrom school. A number of concerns which had been expressed by boys at the school are also set out \n~·· \nPage 16 \nSTAT.0778.001.0016_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nin the document. My handwriting states that the matter was discussed with the Vicar General and I \nexpect that I also took this complaint directly to the Archbishop. \n102 I have read a letter from me to Archbishop Little dated 5 April 1993 [CT JH.222.01011.0064]. In the \nletter, I provided Archbishop Little with information on a complaint about Searson holding a knife to a \nstudent's chest. \n103 I have read a file note prepared by Father Reynolds dated 7 April 1993 [CT JH.222.01011.0066]. In \nthe note, Father Reynolds describes two incidents involving Searson. The first incident (on 30 March \n1993) concerned an allegation that Searson had started a fire on the school playground and had \nencouraged children to throw material onto the fire. The second incident (on 2 April 1993) concerned \nan allegation that Searson had held a knife 'to the chest of a young girl in the Church and said to her \n\"if you move this will go through you\". Fr Reynolds also noted that he had strongly encouraged the \ngirl's father to allow the police to proceed with charges against Searson. I believe that charges were \nnot laid at this time. \n104 The copy of the above file note that I have read contains two sets of handwritten notes in my \nhandwriting. The first note is dated 7 April 1993 and states: \"I spoke to the Vicar General today (fh \nApril) about this situation (c 12.20 pm). He spoke of the difficulty in the fact that no charges have \nbeen laid. We spoke about the \"danger to the children\" as our primary concern. He has decided to \nsend for Father Searson this afternoon, after which he will speak to me about developments. \" \n105 The second note is dated 19 April 1993 and states: \"The matter has been discussed several times \nwith the Vicar General & by Curia. The decision was taken that in the absence of action by the Police \nand the unwillingness of the parents to pursue the matter, nothing could be done about the incident. \" \n106 I have read a letter from Richard West of Minter Ellison. Morris Fletcher to me dated 3 May 1993 \n[CT JH.222.01011.0088]. In that letter, Mr West provided advice on a number of issues which had \nbeen raised over time concerning Searson (not all of which I now recall). I do not recall receiving this \nadvice, but it was my practice to obtain Mr West's advice on significant developments which might \nhave legal implications for the CEO. \n107 I have read a letter from me to Vicar General Cudmore dated 4 May 1993 [CT JH.222.01011.0104]. \nsaid in that letter that I had concerns about the actions of Searson on two counts - the safety of the \npupils in the school, and the apparent vulnerability of the Archbishop and the Archdiocese in such \nmatters. I provided with my letter a copy of Mr West's advice to the CEO. My understanding was \nthat any investigation into Searson would need to be done by the Archdiocese, and could not be \nundertaken by the CEO. \n108 I have read a document titled \"Interview with Fr. Peter Searson, P.P., Doveton\" \n[CT JH.221.06038.0107]. The document is a note of a meeting held on 25 June 1993, attended by \nMonsignor Cudmore, Searson and me. The meeting concerned a complaint brought by J;i9•&1111f \ng that Searson had defamed his son. Father Searson denied any wrongdoing, but was given a \n~ ...... Witness Page 17 \nSTAT.0778.001.0017_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \ncanonical warning by Monsignor Cudmore. The file note states \"Overall it was a very unsatisfactory \ninterview in terms of discerning the truthfulness or otherwise of Father Searson's statements or an \nindication that he really understood the seriousness of the situation. He did recognise that he was \nbeing given a formal warning.\" \n109 I recall the meeting with Monsignor Cudmore and Searson. It was unusual at the time for me to have \nattended a meeting with a parish priest in respect of matters of this kind . I do not think I was \nattending as the Director of the CEO, but rather because a notary was required to attend such a \nmeeting for the purposes of Canon Law, and I fulfilled that requirement. I recall that I had a short \nmeeting with Monsignor Cudmore prior to meeting with Searson. \n110 I have read a file note from Mr Annett dated 28 July 1993 [COM.0172.0001.0154]. The note records \nthat Mr Annett had interviewed Carmel Giddings (nee Rafferty) at her request and she produced a \nfile said to contain statements alleging unusual and deviant behaviour by Searson. I do not know if \nthe CEO ever held a copy of this file and I do not remember ever seeing a file of this description. I \nwrote on the note my request to Mr Annett to inform the Vicar General, Monsignor Cudmore and it \nappears this was done. \n111 I have read a memorandum from Ms Maria Kirkwood to me dated 20 August 1996 \n[COM.0078.0001.0253]. In that memorandum, Ms Kirkwood referred to a number of complaints that \nhad been received by the CEO in relation to Searson since 1982. That memorandum concluded by \nstating that \"I believe that the school community requires more support than the Office can give in the \npastoral sense. A full investigation and/or the removal of Fr Searson would seem to be a reasonable \nrequest at this time\". I would have discussed this memorandum with the Archbishop at the time. \n112 I have read a memorandum from Maria Kirkwood to me dated 24 October 1996, to which Ms \nKirkwood had attached her memorandum to Monsignor Denis Hart, who had been appointed the \nVicar General of the Archdiocese [CT JH.222.02006.0004; CT JH.222.02006.0005]. In that \nmemorandum, Ms Kirkwood recorded receivin.g a complaint from a parent of a year 6 student,IE:i'•t;J \n- who alleged that Searson had hit her son around the head following a Mass the week before \nat which her son was an altar server. Ms Kirkwood's cover letter to that memorandum \n[CT JH.222.02006.0004] stated that Vicar General Hart would inform Searson and Mr Adams that \naltar servers were not to be sent to the church for Mass until further notice. I recall this decision being \nmade, and also recall how much the CEO welcomed this step having been taken. \nComplaints against Searson in other parishes \n113 The Commission's Request asks me to address the response of the CEO to complaints made in \nrespect of Searson during his appointment to a number of other locations. \n114 I have no recollection of the CEO receiving complaints against Searson in relation to any of the \nadditional places listed by the Commission. I note that: \nPage 18 \nSTAT.0778.001.0018_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n(a) Salesian College Rupertswood was a school owned and operated by the Salesian religious \norder, who would be likely to send any complaint to the Provincial of the Salesians; \n(b) the Elsternwick Catholic Blind Communi ty Villa Maria Society for the Blind did not fall within \nthe aegis of the CEO; and \n(c) the Marist Brothers Agricultural College Mount Gambier was outside the Archdiocese, and the \nCEO would have had no involvement with the school. \nInvolvement w ith the Police \n115 The Commission's Request asks me to address the involvement, if any, of the CEO with Victoria \nPolice in relation to any investigation of Searson. \n116 To the best of my recollection, the CEO had no direct involvement with the Victoria police in relation \nto any investigation of Searson. I do recall that on at least one occasion, as I have mentioned at \nparagraph [103) above, the CEO encouraged parents to take allegations to the police. I recall the \nparents agreed to do so, but then withdrew their complaint. \nInvolvement with criminal proceedings against Searson \n117 The Commission's Request asks me to address the involvement of the CEO in any cri minal \nproceedings against Searson in 1997. \n11 8 To the best of my recollection, the CEO had no involvement in any criminal proceedings brought \nagainst Searson in 1997. \nCEO response to complaints made in respect of Father Wilfred Baker \n11 9 The Commission's Request asks me to address the involvement of the CEO in responding to \ncomplaints made against Father Wilfred Baker (Baker). \n120 I recall some CEO involvement with handling complaints about Baker. He had a reputation of having \nalcohol problems, and behaving inappropriately, particularly in the way he spoke to women. I \nunderstood that it was because of these characteri stics that he had been moved out of the parish of \nGladstone Park .. I did not hear any suggestions or rumours that Baker was abusing children. \n121 Based on my review of CEO records which have been shown to me, it would appear that the CEO \nwas aware from at least 1989 of issues experienced by staff working with Baker \n[CT JH.222.01010.0113]. \n122 On 13 November 1989, Norm Lalor, of the CEO, met with Leonie Purcell and Sr Gaye Reynolds \nregarding concerns of the unease felt by female staff who had to work with Baker \n[CT JH.222.01010.0113). His alcohol abuse and his poor relationship with parents were also raised in \nthis meeting. \nI Signature Witness Page 19 \nSTAT.0778.001.0019_R\nRoyal Commission into Institutional Responses lo Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n123 I have read a letter to me from the Parents' Association of St James School, North Richmond dated \n15December1993. [CTJH.221.06008.0091] The letter details drunken and offensive behaviour by \nBaker at a Parents' Association meeting and demands that he be replaced. I do not recall this letter \nbut I have reviewed documents which indicate that complaints about such behaviour were made \nknown to the Vicar General and the Personnel Advisory Board. \n124 Documents shown to me indicate that Maria Kirkwood from the CEO was involved a meeting on 6 \nNovember 1996 with Michael Rocca, who was then the principal of the St James Primary School, \nRichmond North. [CTJH.222.01009.0001] Mr Rocca advised Ms Kirkwood of a number of issues with \nrespect to Baker, including concerns regarding Baker's conduct around female members of staff. Ms \nKirkwood advised the Vicar General of that meeting. \n125 I am aware that on 22 April 1997, Ms Kirkwood was contacted by Peter O'Callaghan QC who sought \nto follow up issues raised by Mr Rocca at that meeting [CT JH.222.01009.0003]. \n126 I am further aware that on 10 December 1997, the police attended the office of the CEO and \nreviewed documents relating to Baker [CTJH.222.01009.0004]. \n127 I am also aware that on 23 July 1998, following discussions with Archbishop Hart, Ms Kirkwood was \ninvolved in informing staff at parishes Baker had previously been engaged with, that he was to be \ncharged with offences committed while in Brighton East and Balaclava [CT JH.222.01009.0005). \nConclusion \n128 In retracing the history of the appalling happenings in the parish of Doveton, by Father Searson, I \nhave been faced with a time of honesty, humility, and the need for forgiveness. The horror that any \nomission or neglect on my part has caused more hurt to victims or survivors of Peter Searson's \nactivities, or those of any other priest or religious, fills me with an overwhelming sense of shame. \n129 Looking back, I know that I spoke to the Archbishop about Searson on numerous occasions and tried \nto have him address the situation. I repeatedly emphasised my concerns for the welfare of the \nchildren in the school, as well as the school staff and the principal. I could not persuade the \nArchbishop to take action and I deeply regret now that I did not look for another way at the time to \nhave the issues addressed. \n130 For me this has been a necessary part of the discovery and acknowledgement of a very dark aspect \nof the local church and I share the disgust and shame at what has happened. I am appalled that the \nCEO and I should have contributed to the pain of others. I recognise the hurt of the victims and their \nfamilies and I seek their forgiveness and ways of reconciliation. I also seek ways of rebuilding trust \nand ensuring that it will never happen again. \n131 I am committed to finding ways of ensuring that the Catholic education system and the Church can \nnever again contribute to the sin, the hurt, the antisocial activity and the crimes, that have destroyed \npeoples' lives. \nSignature · · ~ Witness Page 20 \nSTAT.0778.001.0020_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n132 I am committed to a Church and a Catholic education system which exists for the service of the \npeople, a body that can be trusted, a body that is trusting. In so doing I am committed to ensuring \nrealistic, open and just processes, and initiating dialogue and action and cooperating with all others \ninvolved, including bringing to justice those who have offended so gravely. I am committed to \nseeking ways to redress these grave wrongs. \n133 I acknowledge that the Church needs to continue to make redress for injustices and that we need to \nstrive towards authentically following the gospel. We profess a gospel of truth, justice and love and \nwe wish to make this a reality, particularly in the face of these dreadful events that have taken place \nin the past. \nSignature \n~ \nWitness \nv \nName Thomas Michael Doyle Name /) llN I e L c H~' ~roPHt.R EoW<VNow1c z.... \nDate )tj November 2015 Date / 1 November 2015 \nSignature Witness . Page 21 \nSTAT.0778.001.0021_R",
+    "text_excerpt": "Royal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nWitness Statement \nName Thomas Michael Doyle \nAddress REDACTED \nOccupation Priest, Former Director of Catholic Education, Melbourne \nDate 19 November 2015 \nMy name is Thomas Michael Doyle. I am now 81 years of age. \n2 I have been asked by the Royal Commission to provide a statement in respect of seven matters, \nwhich are set out in a letter dated 20 October 2015 addressed to Gilbert+ Tobin (the Commission's \nRequest). \n3 This statement has been prepared with the assistance of Gilbert+ Tobin lawyers and Counsel in \nresponse to and compliance with a notice issued by the Royal Commission in connection with a \nhearing into Case Study 35. It is produced to the Royal Commission on the basis that it will be \ntendered and received in evidence pursuant to the Commonwealth or State legislation applicable to \nthis Royal Commission case study. \nBackground \n4 I completed my primary and secondary education in Melbourne, Victoria, and graduated after \nattending St Thomas' School Clifton Hill and CBC Parade in East Melbourne in 1951 . \n5 In 1955 I commenced study as a seminarian at Corpus Christi Seminary at Werribee. I was ordained \na Priest of the Archdiocese of Melbourne (Archdiocese) on 21 July 1962. \n6 Following my ordination, I held the following appointments in the Archdiocese: \n(a) East Ivanhoe, temporary position, December 1962; \n(b) Cheltenham, assistant priest, February 1963 to January 1967; \n(c) Brighton, assistant priest, January 1967 to May 1967; and \n(d) Kew, assistant priest, May 1967 to January 1968. \n7 From January 1968, I attended the University of Melbourne to study Commerce and in 1970 I \ncompleted a Bachelor of Commerce at the University of Melbourne. \nSignature Witness 35471580_ 1 I Page 1 \nSTAT.0778.001.0001_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n8 I was also appointed by the Archbishop of Melbourne, then Archbishop Knox, to assist the Director of \nthe Catholic Education Office in the Archdiocese whilst I was studying. \n9 In June 1970, I was appointed by the Archbishop as Director of Religious Instruction in Government \nschools. \n1 O I have also held the following clerical appointments in the Archdiocese of Melbourne: \n(a) Interim Registrar of Catholic Theological College (1972); \n(b) Prefect of Studies at Corpus Christi College (1972); and \n(c) Director of Religious Education (1973). \nMelbourne Catholic Education Office \n11 In December 1979, Archbishop·Frank Little appointed me to the position of Director of Catholic \nEducation in the Archdiocese of Melbourne. On taking up that position, I also became the Executive \nDirector of the Catholic Education Commission of Victoria. I held both positions until September \n2002. \n12 I also took up the position of Administrator of Alphington Parish in 2000, and held that position until \n2003. I was subsequently the Parish Priest of Gardenvale from June 2003 to February 2010. I retired \nin 2010. \n13 In my role as Director of Catholic Education, I had the overall responsibility for the management of \nthe Catholic Education Office (CEO). My responsibilities included: \n(a) to act on behalf of the Bishop in matters concerning Catholic education; \n(b) keeping the Bishop informed about trends and events affecting the schools, and reporting to \nhim on the status of the schools; \n(c) representing Catholic education in dealings with state authorities, parish and government \nschool personnel, and civic and social groups; \n(d) administering the Catholic Education Office and Catholic education in the Archdiocese; \n(e) maintaining teacher supply and fostering the professional growth of teachers; \n(f) advising clergy and school personnel of Diocesan policy and government requirements; \n(g) co-ordinating the work of Catholic primary and secondary education; and \n(h) oversight and support in the area of religious education. \nSignature • Page 2 \nSTAT.0778.001.0002_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n14 The Director of Catholic Education reports directly to the Archbishop of Melbourne. I reported to \nArchbishop Little until July 1996, then to Archbishop Pell when he was installed as Archbishop Little's \nsuccessor, and to Archbishop Hart from his installation as Archbishop until my retirement as Director \nin 2002. \n15 . I had regular meetings with each Archbishop about matters relating to the operation of the CEO, \nwhich would occur about every month. Those meetings would run to an agenda that I would prepare \nprior to the meeting. In addition to the scheduled meetings, either the Archbishop or I would organise \nad hoc meetings with each other where necessary, such as if a matter of urgency or significance had \ncome up, or if I needed the Archbishop's approval for a decision or action. We would also contact \neach other by telephone where necessary. I usually reported directly to the Archbishop in respect of \nthe activities of the CEO, but I also kept the Vicar General informed on most matters. \n16 The structure of the CEO remained more or less the same throughout the time I was the Director of \nthe CEO. I was the head of the CEO, and other than for the first year, I was assisted by a Deputy \nDirector. There was then an executive group which we called the Co-ordinating Group. The Co­\nordinating Group was comprised of the people responsible for particular areas, for example, Primary \nEducation, Secondary Education, Religious Education, Pastoral Care, or Finance and Administration. \nEach area of responsibility had a Chairperson, who would report directly to me. Some of those \nChairpersons also had one or more Deputies to assist them to fulfil their role. \n17 I would meet regularly with the Co-ordinating Chairpersons as a group in order for them to report to \nme on the work they were doing and on any issues in their area of responsibility. Over time, such \nmeetings occurred weekly. I also frequently met with each of the individual Co-ordinating \nChairpersons. \n18 The CEO's structure also included Regional Educational Consultants, who had responsibilities for a \nparticular geographic area within the Archdiocese. They are now called Principal Consultants. \nThere were about 12 Educational Consultants at any time, organised into geographic zones. Each \nzone comprised 12 to 25 schools, which were mostly primary schools. The Educational Consultants \nreported directly to a Chairperson, such as the Primary Education Chairperson if the Educational \nConsultant was working with primary schools. Their functions included providing advice and \nassistance to teachers and school authorities, and liaising with priests, principals, parish education \nboards, parents and others regarding the provision and maintenance of Catholic education. \n19 Although the Educational Consultants were expected to report to a Chairperson on most matters, I \nwould also meet and speak to them from time to time. An Educational Consultant might contact me if \nthere was an issue of more significance that had arisen within their zone, which the Consultant \nconsidered should be escalated directly to me. I would also sometimes contact an Educational \nConsultant if I wished to speak directly to them about a particular matter. \nSignature Page 3 \nSTAT.0778.001.0003_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nCEO Role and Responsibilities \n20 Understanding the role and responsibilities of the CEO in relation to complaints, allegations, reports, \nsuspicions or concerns, against priests or religious holding appointments in the Diocese, in the \nperiod 1977 to 1996, requires an understanding of the framework of the Catholic school system in \nMelbourne. \n21 Although all Catholic schools in Melbourne require the approval of the Archbishop to operate, the \nschools in Melbourne have operated, \nand continue to operate, with considerable autonomy at the \nlocal level. \n22 The Parish Priest in each parish also plays a significant role in relation to the parish schools. The \npriest is the manager and the ecclesiastical administrator of the parish primary school. He is \nresponsible for the school, the school buildings, and the financial administration of the school, as well \nas for the religious education of the children, and pastoral and liturgical leadership in the school. \nEach school was required to have a body such as a Board, which was advisory to the Parish Priest \nat the local level, to assist in the policy and oversight of the school. Each school is also subject to \nthe authority of the Archbishop, in accordance with canon law, as well as subject to the authority of \nits individual governance arrangements. The schools were also subject to government oversight and \nregulation. \n23 The Parish Priest is the employer of the school principal and the school staff. He plays an important \nrole in the selection of the school principal. With the advice of an appointment panel set up under the \naegis of the school board, the Parish Priest appoints the successful applicant and the Archbishop \nratifies the appointment. The panel would normally include a parent representative, an Educational \nConsultant or someone approved by the CEO, and sometimes a teacher. \n24 While the processes varied over time while I was the Director of the CEO, generally the CEO \ncoordinated the process of appointing Principals, including checking and confirming the \nqualifications, experience and references of candidates, and ensuring they held a reference from \ntheir Parish Priest. The CEO is not the Principal's employer, and does not, for example, have the \nauthority to terminate a Principal or the teachers at a school. The CEO also had little involvement in \nthe selection of other teaching staff at the school. \n25 As outlined above, in the period 1977 to 1997, the CE O's role was to operate at the systemic level of \nCatholic education. It did not control or operate the schools. Originally the CEO was the vehicle \nthrough which the Archbishop exercised control over religious education in the Diocese, and it was \nstaffed solely by priests. By 1977, the role of the CEO had widened and strengthened, becoming a \ncentral support service to schools, operating with a more diverse and professionally trained staff. \n26 Although schools continued to have considerable independence and local autonomy, the central ro le \nand functions of the CEO expanded during the period 1977 to 1997. The CEO's functions included: \nI Signature Page 4 \nSTAT.0778.001.0004_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \n(a) the receipt and distribution to schools and colleges of recurrent and capital funding from State \nand Commonwealth governments; \n(b) deciding on the funded staffing levels for each school; \n(c) planning and co-ordinating developments in Catholic education; \n(d) liaising with Government and other educational bodies; \n(e) maintaining adequate teacher supply and providing in-service programs; \n(f) providing information and support services for schools; \n(g) determining policies that apply to all Cath.olic schools; \n(h) oversight and support in the area of religious education through publications and in-service \neducation; and \n27 providing employment support, such as assistance with recruitment, or with disputes about \nconditions. While the CEO may have had limited formal or actual authority in relation to individual \nschools, during my period as Director, in practice the schools regarded the CEO as their central co­\nordinating body. They sought and relied on the CE O's assistance, and generally followed the policies \nand advice of the CEO. The CEO in effect operated on behalf of the Archbishop, who had the \nauthority to give directions to the CEO if he chose to do so. \n28 The outline I have provided above relates to parochial and regional secondary schools, which are the \nprimary schools and regional secondary colleges owned by parishes or the Archdiocese and staffed \nby lay and religious teachers. The Archdiocese also has within it Catholic schools which are owned \nand conducted by religious congregations. With respect to those schools, the Archbishop has a right \nto supervise curricula and \"watch over\" the schools as they are in his region, but has limited authority \nover their internal management which is principally exercised by the Congregations owning those \nschools, the school councils and the Principals. In practice the CEO provided similar services for \nthose schools, even though those schools had an even greater level of autonomy. \nComplaints against priests and religious \n29 As a result of the framework of the structure of the Catholic school system in Victoria including the \nArchdiocese, the CEO had a limited role, and limited authority, to deal with complaints about the \nconduct of priests or religious. Despite its significant role in the Catholic school system, the CEO had \nno actual authority with respect to the priests in the Archdiocese. T-he CEO could talk to a priest \nabout issues or complaints, but that priest was not subject to the CE O's direct oversight or authority. \nThe CEO could not issue directions to priests, or reprimand or discipline priests for actions they took \nin the schools. Instead, the CEO relied on maintaining relationships with priests, and engaging with \nSignature Page 5 \nSTAT.0778.001.0005_R\nRoyal Commission into Institutional Responses lo Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nthem through consultation and persuasion. For the most part this was an effective approach, as most \npriests were happy to co-operate with the CEO. \n30 Only the Archbishop had the authority to take action in relation to priests. Where the CEO formed \nthe view that some action had to be taken in relation to a priest, which could not be addressed \nthrough discussion with the priest, the only avenue through which that could be progressed was by \nreferring the matter to the Archdiocesan authorities, the Archbishop or the Vicar General. \n31 These arrangements meant that the CEO was in a difficult position when issues arose involving \npriests, particularly issues between priests and Principals. The Principal was the educational leader \nwithin the school, and the Parish Priest was not supposed to interfere in the work of the Principal in \nthat regard. However, from time to time conflicts emerged between a Principal and a Parish Priest in \nrespect of the delineation of their respective responsibilities. Such issues were challenging for the \nCEO to manage, because it had neither direct operational authority in the schools, .nor the direct \nauthority to enforce decisions with respect to Parish Priests or religious. \n32 With respect to complaints or disputes involving Diocesan priests, the CEO referred any serious \ncomplaint to the Archbishop or the Vicar General. The CEO did not normally receive complaints in \nrelation to members of religious orders, and in such cases the Principal would refer the complaint to \nthe Superior of the order or to the Provincial, rather than to the CEO. If the CEO did receive such a \ncomplaint, we would also refer it to the Provincial, as we had no authority to deal with a complaint \nagainst a religious. \n33 To the best of my recollection, between 1977 and 1996 there was no formal CEO policy or procedure \nwith respect to the handling of complaints against either priests or religious, and as far as I recall \nthere were no applicable Diocesan regulations although the provisions of canon law did apply. In \neach case, an informal process applied, which was to refer any serious complaint to the relevant \nChurch Authority. \n34 In many cases, before referring the complaint on to the Archbishop or the relevant Provincial, the \nCEO would look into the complaint, gathering relevant information and talking to the relevant people. \nThis would usually involve the Regional Consultant in the first instance, and CEO central office staff \nmay also be involved. For some matters the office would seek legal advice. \n35 Where a matter was being handled by an Educational Consultant, they would report either to me, or \nto their Co-ordinating Chairperson. Often the Regional Consultant would resolve the issue, in which \ncase no report might be made. If the CEO could not resolve the matter, I would refer it to the \nappropriate Church Authority. \n36 I recall that at some point in the period 1977 to 1996, the CEO gave the responsibility for managing \ncomplaints to a staff member, the Co-ordinating Chairperson for Pastoral Care. To the best of my \nrecollection, this position was filled in turn by Sr Angela Ryan , Sr Marie Therese Harold and Maria \nPage 6 \nSTAT.0778.001.0006_R\nRoyal Commission into Institutional Responses to Child Sexual Abuse \nCase Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle \nKirkwood. Each of them reported to me on school matters. I remained the person who referred, or \napproved the referral of, matters to the relevant Church Authority. \nPolicies Procedures and Guidelines \n37 The Commission's Request asks me to address any document containing policies, procedures or \nguidelines in relation to handling complaints against priests or religious in the period 1977 to 1996. \n38 During the period from 1977 to 1996, to the best of my recollection the CEO did not have any written \nor formal policies, procedures or guidelines for the handling of complaints against priests or religious. \nSuch complaints were handled as I have set out above. \n39 Policies were introduced during this time with respect to complaints against lay teachers. \n40 I have reviewed a document which is a letter dated 20 September 1990, which appears to have been \nsent to me from Richard West at Minter Ellison, which refers to a conference at my office on 12 \nSeptember 1990 to discuss the CEO policy on dealing with allegations of child abuse against \nteachers and other school staff [CTJH.221.06147.0003]. The letter sets out procedures in relation to \nallegations of child abuse by a teacher or staff member. The letter does not address the issue of \ncomplaints against priests or religious. \n41 I have also reviewed a letter I sent to the Principals of all Catholic schools in Victoria dated 14 March \n1991 [CT JH.222.03001.0045), which encloses a booklet for teachers entitled \"Child Abuse and \nNeglect, the Teacher's Response\", which was published by Community Services \nVictoria[CT JH.222.03001.0047). The booklet set out advice for teachers, and set out the steps a \nteacher should take on receiving a complaint. The booklet and my covering material note that the \nCEO had been involved in the development of the booklet. \n42 I have also reviewed a document titled \"Reporting Child Abuse\", which was produced by Child \nProtection Victoria in 1993, when mandatory reporting requirements were extended to apply to \nteachers [CT JH.222.03001.0111]. A guide produced by the Catholic Education Commission of \nVictoria in December 1993, titled \"Legal Issues for Schools\" and made available to all teachers and \nstaff, refers teachers to the \"Reporting Child Abuse\" booklet in relation to issues of abuse \n[CT JH.222.03001.0017]. \n43 In 1999 the CEO introduced a policy titled \"Misconduct Procedures - Procedures for the \nManagement of Allegations of Misconduct Against Lay Employees in Catholic Schools and Catholic \nEducation Offices\" [CT JH.222.03001.0066]. I am not aware of a similar policy in relation to priests \nand religious. \n44 I"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06147.0003",
+        "CTJH.222.01010.0008",
+        "CTJH.222.01017.0010",
+        "CTJH.222.01017.0012",
+        "CTJH.222.02001.0144",
+        "CTJH.222.01010.0030",
+        "CTJH.222.01017.0024",
+        "CTJH.222.02001.0132",
+        "CTJH.222.01010.0047",
+        "CTJH.222.01010.0122",
+        "CTJH.222.01021.0007",
+        "CTJH.221.06008.0091",
+        "CTJH.222.01009.0001",
+        "CTJH.222.01009.0004"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06147.0003",
+        "CTJH.222.01010.0008",
+        "CTJH.222.01017.0010",
+        "CTJH.222.01017.0012",
+        "CTJH.222.02001.0144",
+        "CTJH.222.01010.0030",
+        "CTJH.222.01017.0024",
+        "CTJH.222.02001.0132",
+        "CTJH.222.01010.0047",
+        "CTJH.222.01010.0122",
+        "CTJH.222.01021.0007",
+        "CTJH.221.06008.0091",
+        "CTJH.222.01009.0001",
+        "CTJH.222.01009.0004",
+        "STAT.0778.001.0001_R",
+        "STAT.0778.001.0002_R",
+        "STAT.0778.001.0003_R",
+        "STAT.0778.001.0004_R",
+        "STAT.0778.001.0005_R",
+        "STAT.0778.001.0006_R",
+        "STAT.0778.001.0007_R",
+        "STAT.0778.001.0008_R",
+        "STAT.0778.001.0009_R",
+        "COM.0078.0001.0201",
+        "STAT.0778.001.0010_R",
+        "COM.0078.0001.0207",
+        "STAT.0778.001.0011_R",
+        "COM.0172.0001.0163",
+        "STAT.0778.001.0012_R",
+        "STAT.0778.001.0013_R",
+        "COM.0122.0001.0582",
+        "COM.0078.0001.0230",
+        "COM.0078.0001",
+        "STAT.0778.001.0014_R",
+        "COM.0078.0001.0246",
+        "STAT.0778.001.0015_R",
+        "STAT.0778.001.0016_R",
+        "STAT.0778.001.0017_R",
+        "COM.0172.0001.0154",
+        "COM.0078.0001.0253",
+        "STAT.0778.001.0018_R",
+        "STAT.0778.001.0019_R",
+        "STAT.0778.001.0020_R",
+        "STAT.0778.001.0021_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "19 November 2015",
+        "20 October 2015",
+        "21 July 1962",
+        "20 September 1990",
+        "12 September 1990",
+        "14 March 1991",
+        "2 May 1985",
+        "11 November 1985",
+        "12 November 1985",
+        "20 November 1985",
+        "30 July 1986",
+        "10 October 1986",
+        "15 September 1986",
+        "25 September 1986",
+        "29 September 1986",
+        "20 October 1986",
+        "5 November 1986",
+        "15 October 1986",
+        "24 November 1986",
+        "21 November 1986",
+        "25 November 1986",
+        "26 February 1987",
+        "2 March 1987",
+        "30 June 1987",
+        "29 May 1987",
+        "26 July 1987",
+        "23 June 1989",
+        "13 November 1989",
+        "20 November 1989",
+        "29 June 1990",
+        "14 December 1990",
+        "13 March 1991",
+        "26 August 1991",
+        "1 October 1991",
+        "2 December 1991",
+        "5 April 1993",
+        "7 April 1993",
+        "30 March 1993",
+        "2 April 1993",
+        "19 April 1993",
+        "3 May 1993",
+        "4 May 1993",
+        "25 June 1993",
+        "28 July 1993",
+        "20 August 1996",
+        "24 October 1996",
+        "6 November 1996",
+        "22 April 1997",
+        "10 December 1997",
+        "23 July 1998",
+        "1 November 2015"
+      ],
+      "bates_or_control": [
+        "references",
+        "reference from",
+        "control over",
+        "referring",
+        "referred",
+        "referral",
+        "document containing",
+        "document which",
+        "document titled",
+        "documented",
+        "Record Keeping",
+        "documents",
+        "document such",
+        "document",
+        "document needed",
+        "refreshed",
+        "reference",
+        "file note",
+        "reflect",
+        "document appears",
+        "reflected",
+        "document records",
+        "document sets",
+        "file said"
+      ],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Archbishop of Melbourne",
+        "Victoria Police",
+        "Personnel Advisory Board",
+        "Curia",
+        "Gardenvale",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Case Study 35",
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Case Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle",
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Royal Commission into Institutional Responses lo Child Sexual Abuse"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "Royal Commission into Institutional Responses to Child Sexual Abuse Case Study 35 - Archdiocese of Melbourne I Witness Statement of Thomas Michael Doyle"
+    ]
+  },
+  "analysis_fingerprint": "1d2654446728d4316b4a418cade3b240f61c8ad762b14cd317987a8e9cc8de7e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\44\\442e5f2aa98413300c702f2562bcc69c247361809326c9c18ce72ca13a25d58b.v001.json"
+}

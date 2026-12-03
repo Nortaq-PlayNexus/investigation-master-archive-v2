@@ -1,0 +1,174 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796143058.9425108,
+  "sha256": "95496f0510d3c7d1023f960924c8ee57c1fdcd1c820c2f4081a2e04503e52b66",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0386.pdf",
+    "name": "CCI.0247.00002.0386.pdf",
+    "size": 46129,
+    "mtime": 1795421463.237661,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0386.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CCI.0247.00002.0386.pdf",
+      "retrieved_at": "2026-12-01T16:37:38Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CCI.0247.00002.0386.pdf"
+    ],
+    "archival_identifiers": [
+      "VIC.0026.0001.0153",
+      "VIC.0026.0001.0154",
+      "CCI.0247.00002.0386"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 46129,
+    "encrypted": false,
+    "page_count": 2,
+    "pages_examined": 2,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\t7ES\u0004ì@=Ú\\Sv<F4’",
+      "ú–ðs·)«B±ÕØ2=\u0007øÿ"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150629201319-09'00'",
+      "/Creator": "pdftk 2.02 - www.pdftk.com",
+      "/ModDate": "D:20150630173107+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2015-06-30T05:13:19",
+      "xmp_modify_date": "2015-06-30T07:31:07",
+      "xmp_creator_tool": "pdftk 2.02 - www.pdftk.com",
+      "xmp_metadata_date": "2015-06-30T07:31:07",
+      "xmpmm_document_id": "uuid:8d1e5910-6c32-4091-9a73-947764a67d36",
+      "xmpmm_instance_id": "uuid:b2d8e29a-0391-4541-aacf-82bb096de0b3",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 2,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 145,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 624.24,
+            "top": 874.8,
+            "width": 624.24,
+            "height": 874.8
+          },
+          "crop_box": {
+            "left": 5.75999,
+            "bottom": 4.32001,
+            "right": 618.24,
+            "top": 870.72,
+            "width": 612.48001,
+            "height": 866.39999
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 57,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 612.48,
+            "top": 866.4,
+            "width": 612.48,
+            "height": 866.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "ab40ccf2f4164a56ccb0cf1e3d51217a36602ee621864b11ed1183bfec6cd32f",
+    "text_chars": 203,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\95\\95496f0510d3c7d1023f960924c8ee57c1fdcd1c820c2f4081a2e04503e52b66.v001.txt",
+    "text": "• 1 ., \n) \n) \nCCI.024 7.00002.0386 \nVIC.0026.0001.0153 \nS; James' Catho].k Rectory. \n73, North Road, \nGardenvale, Vie., 318S \nTelephone 596 1334 \nCCI.024 7.00002.0387 \nVIC.0026.0001.0154 \n•' \n) \n• \n) \n• ",
+    "text_excerpt": "• 1 ., \n) \n) \nCCI.024 7.00002.0386 \nVIC.0026.0001.0153 \nS; James' Catho].k Rectory. \n73, North Road, \nGardenvale, Vie., 318S \nTelephone 596 1334 \nCCI.024 7.00002.0387 \nVIC.0026.0001.0154 \n•' \n) \n• \n) \n• "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [
+        "VIC.0026.0001.0153",
+        "VIC.0026.0001.0154"
+      ],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "VIC.0026.0001.0153",
+        "VIC.0026.0001.0154"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Gardenvale"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<0937455304EC403DDA5C53763C463490><FA85F073B729AB42B1D5D8323D07F8FF>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "• 1 ., )"
+    ]
+  },
+  "analysis_fingerprint": "119eaced8717ecf611f3c527c350258ca1f03128cbf8e9a3f3c9723f9b6e9057",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\95\\95496f0510d3c7d1023f960924c8ee57c1fdcd1c820c2f4081a2e04503e52b66.v001.json"
+}

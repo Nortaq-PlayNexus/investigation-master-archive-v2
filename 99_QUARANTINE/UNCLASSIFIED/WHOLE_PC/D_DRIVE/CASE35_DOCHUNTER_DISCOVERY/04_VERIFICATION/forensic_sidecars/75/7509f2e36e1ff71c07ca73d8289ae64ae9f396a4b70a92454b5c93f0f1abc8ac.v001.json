@@ -1,0 +1,152 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796149021.9902122,
+  "sha256": "7509f2e36e1ff71c07ca73d8289ae64ae9f396a4b70a92454b5c93f0f1abc8ac",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0301.pdf",
+    "name": "CTJH.221.06044.0301.pdf",
+    "size": 20483,
+    "mtime": 1795422617.504225,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0301.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0301.pdf",
+      "retrieved_at": "2026-12-01T18:17:01Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0301.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06044.0301",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06044.0301.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06044.0301.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 20483,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "b5759e682cd1ac49ad0e646591a1634d",
+        "truncated": false
+      },
+      "è›l÷ˇ[iI´\u0006caÒ2Ü•"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151110155451+11'00'",
+      "/Creator": "Adobe Acrobat Pro 11.0.10",
+      "/ModDate": "D:20151110155451+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-10T04:54:51",
+      "xmp_modify_date": "2015-11-10T04:54:51",
+      "xmp_creator_tool": "Adobe Acrobat Pro 11.0.10",
+      "xmp_metadata_date": "2015-11-10T04:54:51",
+      "xmpmm_document_id": "uuid:45d8e5ae-4c05-4aac-bb8d-4058134e512e",
+      "xmpmm_instance_id": "uuid:d4d4cbe7-9e2a-4d28-ad2c-34ea32f870be",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 685,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 839.04,
+            "width": 589.92,
+            "height": 839.04
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 589.92,
+            "top": 839.04,
+            "width": 589.92,
+            "height": 839.04
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "2f4b7be1de3f1f822afe8889e1a3f2cc490a9bb2718d892c66d33af778c11d57",
+    "text_chars": 685,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\75\\7509f2e36e1ff71c07ca73d8289ae64ae9f396a4b70a92454b5c93f0f1abc8ac.v001.txt",
+    "text": "CTJH.221.06044.0301\n• \nFather N Fasciale \n2a Kororoit Street \nSUNSHINE VIC 3020 \nDear Father Fasciale, \nlOth February, 1994 \nI write to advise you that you do not have any faculties or priestly ministry \nin the Archdiocese of Melbourne at the present time. You may celebrate Mass \nprivately in circumstances which would not lead anyone to conclude that you have \nany current priestly appointment. You are to advise any clergy who may request \nsupply assistance, that you are not available for any priestly activities. \nI also wish to advise you that your name will be taken from the list of \nauthorised marriage celebrants. \nI remain your sincerely, \n~· \nG.A. Cudmore \n• VICAR GENERAL ",
+    "text_excerpt": "CTJH.221.06044.0301\n• \nFather N Fasciale \n2a Kororoit Street \nSUNSHINE VIC 3020 \nDear Father Fasciale, \nlOth February, 1994 \nI write to advise you that you do not have any faculties or priestly ministry \nin the Archdiocese of Melbourne at the present time. You may celebrate Mass \nprivately in circumstances which would not lead anyone to conclude that you have \nany current priestly appointment. You are to advise any clergy who may request \nsupply assistance, that you are not available for any priestly activities. \nI also wish to advise you that your name will be taken from the list of \nauthorised marriage celebrants. \nI remain your sincerely, \n~· \nG.A. Cudmore \n• VICAR GENERAL "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06044.0301"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06044.0301"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<B5759E682CD1AC49AD0E646591A1634D><E8896CF7195B6949B4066361D232DC80>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.06044.0301 •"
+    ]
+  },
+  "analysis_fingerprint": "43dfde3a6cc142a8bbc05d4c9a9d11a3e5149a78dfb666e3f7ec17e64132aa28",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\75\\7509f2e36e1ff71c07ca73d8289ae64ae9f396a4b70a92454b5c93f0f1abc8ac.v001.json"
+}

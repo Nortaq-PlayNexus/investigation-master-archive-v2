@@ -1,0 +1,1773 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="GOOGLEBOT" content="NOARCHIVE">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR | Judgment</title>
+<script src="/assets/bower_components/webcomponentsjs/webcomponents2.js"></script>
+</head>
+<body unresolved="" class="fullbleed layout vertical"><div hidden="" by-vulcanize="">
+<meta charset="utf-8">
+<script>
+    var hr = window.location.href;
+    /*
+        var link = document.createElement("div");
+      //  link.innerHTML = '<link rel="stylesheet" type="text/css" href="https://cloud.typography.com/714898/7949552/css/fonts.css" />';
+        //woff supported by all (ie9+) target browsers - _NO_IDEA why typography gives 50 alternatives, but I can guess
+        link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/typography/447873/123C49DFE561DB8D7.css" />';
+        link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/google-fonts/robotos.css" />';
+        document.head.appendChild(link.children[0]);
+        //link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/cached-fonts.css" />';
+    //workaround for vulcanised components being ready before common-async
+    */
+    //need to add as code rather than declaratively for safaraiiii....
+    var link = document.createElement("div");
+    link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/typography/447873/123C49DFE561DB8D7.css" />';
+    document.head.appendChild(link.children[0]);
+    link.innerHTML = '<link rel="stylesheet" type="text/css" href="/assets/styles/google-fonts/robotos.css" />';
+    document.head.appendChild(link.children[0]);
+    var postReadyResolver = {
+        stored : [],
+        storeObject : function(obj) {
+            postReadyResolver.stored.push(obj);
+        },
+        replay : function() {
+            postReadyResolver.stored.forEach(function(o) {
+                Polymer(o);
+            });
+        }
+    };
+    window.Polymer = postReadyResolver.storeObject;
+    window.addEventListener("WebComponentsReady", function() {
+        postReadyResolver.replay();
+    });
+</script>
+<link rel="import" href="/assets/html/common-async.html">
+
+<dom-module id="article-structure" assetpath="../../../../../../../../assets/elements/article/"> 
+    <template>
+        <style>
+            :host {
+                --paper-item-min-height: 16px;
+            }
+
+            paper-item.judge {
+                --paper-item: {
+                    font-weight: bold;
+                    font-family: "Whitney A", "Whitney B", sans-serif;
+                    cursor: pointer;
+                }
+            }
+
+            paper-item.section0 {
+                --paper-item: {
+                    padding-left: 2em;
+                    font-family: "Whitney A", "Whitney B", sans-serif;
+                    cursor: pointer;
+                }
+            }
+
+            paper-item.section1 {
+                --paper-item: {
+                    padding-left: 4em;
+                    font-family: "Whitney A", "Whitney B", sans-serif;
+                    cursor: pointer;
+                }
+            }
+
+            paper-item.section2 {
+                --paper-item: {
+                    padding-left: 6em;
+                    font-family: "Whitney A", "Whitney B", sans-serif;
+                    cursor: pointer;
+                }
+            }
+
+            paper-item.section3 {
+                --paper-item: {
+                    padding-left: 8em;
+                    font-family: "Whitney A", "Whitney B", sans-serif;
+                    cursor: pointer;
+                }
+            }
+
+            .sections-dropdown-menu {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        </style>
+        <paper-menu-button id="menuButton" raised="" ignore-select="" horizontal-align="left" vertical-offset="40">
+            <paper-icon-button icon="menu" class="dropdown-trigger"></paper-icon-button>
+            <paper-menu id="filter-menu" class="dropdown-content sections-dropdown-menu"> 
+                <template is="dom-repeat" items="[[model.judges]]">
+                    <paper-item on-click="itemClicked" class="judge">[[item.names]]</paper-item>
+                    <template is="dom-repeat" items="[[item.sections]]">
+                        <paper-item on-click="itemClicked" class$="[[sectionClassName(item)]]">[[item.title]]
+                        </paper-item>
+                    </template>
+                </template> 
+            </paper-menu>
+        </paper-menu-button>
+    </template>
+    <script>
+        Polymer({
+            is: 'article-structure',
+
+            properties: {
+                model: {
+                    type: Object
+                },
+                articleWidget: {
+                    type: Object
+                }
+            },
+            itemClicked: function (e) {
+                this.$.menuButton.close();
+                var vPos = e.model.item.vPos;
+                this.articleWidget.scrollToVpos(vPos, e.target.innerText);
+            },
+            sectionClassName: function (item) {
+                return item.clazz;
+            },
+            prepareFromParsedData: function (vPosLookup, articleWidget) {
+                this.articleWidget = articleWidget;
+                var speakerIdx = 0;
+                var sectionIdx = 0;
+                var speakers = vPosLookup.speakers;
+                var sections = vPosLookup.sections;
+                var model = {
+                    judges: []
+                };
+                var sorted = [];
+                speakers.forEach(function (speaker) {
+                    sorted.push({
+                        speaker: speaker,
+                        names: speaker.coram,
+                        vPos: speaker.vPos,
+                        sections: []
+                    });
+                });
+                var hasIssues = false;
+                sections.forEach(function (section) {
+                    if (section.title.search(/Issue [0-9].+/ig)) {
+                        hasIssues = true;
+                    }
+
+                });
+                var seenIntroduction = false;
+                var seenBackground = false;
+                sections.forEach(function (section) {
+                    var level2 = hasIssues
+                        && section.title.search(/(Issue [0-9].+)/ig) != -1;
+                    if (level2 && !seenIntroduction
+                        && section.title == 'Introduction') {
+                        level2 = false;
+                        seenIntroduction = true;
+                    }
+                    if (level2 && !seenIntroduction
+                        && section.title == 'Background') {
+                        level2 = false;
+                        seenBackground = true;
+                    }
+
+                    level2 &= section.title != 'Conclusion';
+                    level2 |= section.subsection;
+                    var level = level2 ? 1 : 0;
+                    if (section.element) {
+                        var clazz = section.element.className;
+                        var idx = clazz.indexOf('subheading-');
+                        if (idx != -1) {
+                            level = parseInt(clazz.substring(idx + 'subheading-'.length));
+                        }
+                    }
+                    sorted.push({
+                        section: section,
+                        title: section.title,
+                        vPos: section.vPos,
+                        clazz: "section" + level
+                    });
+                });
+                sorted.sort(function (a, b) {
+                    return a.vPos - b.vPos;
+                });
+                var speaker = null;
+                sorted.forEach(function (s) {
+                    var isSpeaker = (s.speaker);
+                    if (isSpeaker && s.names) {
+                        speaker = s;
+                        model.judges.push(s);
+                    } else {
+                        if (speaker != null) {
+                            speaker.sections.push(s);
+                        }
+                    }
+                });
+                this.model = model;
+            }
+        });
+    </script>
+</dom-module><dom-module id="article-header" assetpath="../../../../../../../../assets/elements/article/"> 
+    <template>
+        <style>
+            :host {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                background-color: #f1f1f1;
+                z-index: 999;
+                font-size: 0.9em;
+                opacity: 0;
+                height: 80px;
+            }
+
+            #title {
+                font-weight: bold;
+            }
+
+            #title,
+            #citation,
+            #speakers,
+            #section {
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            #speakers {
+                padding-right: 2em;
+            }
+
+            #section {
+                font-style: italic;
+            }
+
+            @media screen and (max-width: 480px) {
+                #menuHolder {
+                    left: 5px;
+                    top: 10px;
+                }
+
+                #location {
+                    padding-left: 30px;
+                }
+            }
+
+            .container-marginless {
+                display: flex;
+                justify-content: center;
+                margin: 0px;
+            }
+
+            .article-header-container {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: nowrap;
+            }
+
+            .menu-button-container {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+                /* width: 40px; */
+            }
+
+            .case-details-container {
+                flex: 1;
+                overflow: hidden;
+                padding: 16px 16px 16px 0px;
+            }
+
+            .speaker-section-container {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: nowrap;
+            }
+
+            .speaker-container {
+                flex-shrink: 0;
+            }
+        </style>
+        <div class="container container-marginless">
+            <div class="column">
+                <div id="info" class="article-header-container">
+                    <div class="menu-button-container" id="menuHolder">
+                        <article-structure id="articleStructure"></article-structure>
+                    </div>
+                    <div class="case-details-container" id="location">
+                        <div id="title">
+                            <a href="#">[[title]]</a>
+                        </div>
+                        <div id="citation">
+                            [[citation]]
+                            <span id="firstPage">[[firstPage]]</span>
+                            at
+                            <span id="page">[[page]]</span>
+                        </div>
+                        <div class="speaker-section-container">
+                            <div class="speaker-container" id="speakers"></div>
+                            <div class="section-container" id="section"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+    <script>
+        Polymer({
+            is: 'article-header',
+            behaviors: [Polymer.NeonAnimationRunnerBehavior],
+
+            properties: {
+                title: String,
+                citation: {
+                    type: String,
+                    observer: 'citationChange'
+                },
+                firstPage: {
+                    type: String
+                },
+                speakers: {
+                    type: String,
+                    observer: 'speakersChange'
+                },
+                currentSpeakers: {
+                    type: Array,
+                    observer: 'currentSpeakersChange'
+                },
+                opened: Boolean,
+                showAt: {
+                    type: Number,
+                    value: 440
+                },
+
+                animationConfig: {
+                    value: function () {
+                        return {
+                            'entry': {
+                                name: 'fade-in-animation',
+                                node: this
+                            },
+                            'exit': {
+                                name: 'fade-out-animation',
+                                node: this
+                            }
+                        }
+                    }
+                },
+                article: Object,
+            },
+
+            listeners: {
+                'neon-animation-finish': '_onNeonAnimationFinish'
+            },
+
+            ready: function () {
+                var self = this;
+                self.hide();
+                window.addEventListener('scroll', function () {
+                    var scrollY = window.scrollY || document.documentElement.scrollTop;
+                    if (self.opened && scrollY < 440) {
+                        self.hide()
+                    } else if (!self.opened && scrollY > 440) {
+                        self.show();
+                    }
+                });
+            },
+
+            copyToClipboard: function (text) {
+                var textArea = document.createElement("textarea");
+                textArea.style.position = 'fixed';
+                textArea.style.top = 0;
+                textArea.style.left = 0;
+                textArea.style.width = '2em';
+                textArea.style.height = '2em';
+                textArea.style.padding = 0;
+                textArea.style.border = 'none';
+                textArea.style.outline = 'none';
+                textArea.style.boxShadow = 'none';
+                textArea.style.background = 'transparent';
+                textArea.value = text;
+                document.body.appendChild(textArea);
+                textArea.select();
+
+                try {
+                    var successful = document.execCommand('copy');
+                    var msg = successful ? 'successful' : 'unsuccessful';
+                    console.log('Copying text command was ' + msg);
+                } catch (err) {
+                    console.log('Unable to copy');
+                }
+
+                document.body.removeChild(textArea);
+            },
+
+            show: function () {
+                this.opened = true;
+                //this.playAnimation('entry');
+                this.style.opacity = '1';
+                this.style.zIndex = 999;
+            },
+
+            hide: function () {
+                this.opened = false;
+                //this.playAnimation('exit');
+                this.style.opacity = '0';
+                this.style.zIndex = -1;
+            },
+
+            citationChange: function () {
+                var parts = this.citation.split(' ');
+                if (parts.length == 3) {
+                    this.firstPage = parts[2];
+                }
+                this.citation = this.citation.replace(/ \d+ ?$/, '');
+            },
+
+            speakersChange: function () {
+                this.$.speakers.innerHTML = this.speakers;
+                this.judges = this.$.speakers.getElementsByTagName('judge');
+                var judges = this.judges;
+                for (var j = 0; j < judges.length; ++j) {
+                    var speaker = judges[j].innerText;
+                    if (speaker.indexOf("Mc") == 0) {
+                        speaker = speaker.substring(0, 3)
+                            + speaker.substring(3).toLowerCase();
+                        judges[j].innerText = speaker;
+                    }
+                }
+            },
+
+            currentSpeakersChange: function () {
+                for (var i = 0; i < this.judges.length; ++i) {
+                    this.judges[i].style.textDecoration = 'none';
+                    for (var j = 0; j < this.currentSpeakers.length; j++) {
+                        if (this.currentSpeakers[j].toLowerCase().indexOf(
+                            this.judges[i].innerText.toLowerCase()) > -1) {
+                            this.judges[i].style.textDecoration = 'underline';
+                        }
+                    }
+                }
+            },
+            sectionChange: function (sectionTitle) {
+                this.$.section.innerText = sectionTitle;
+            },
+            _onNeonAnimationFinish: function () {
+                var self = this;
+
+                // timer hack for safari / ios
+                setTimeout(function () {
+                    if (self.opened) {
+                        self.style.opacity = '1';
+                    } else {
+                        self.style.opacity = '0';
+                    }
+                }, 15);
+            }
+        });
+    </script>
+</dom-module><dom-module id="article-styles" assetpath="../../../../../../../../assets/elements/article/"> <template>
+<style>
+
+#reportContainer td {
+	vertical-align: top;
+	font-size: 90%
+}
+
+#reportContainer a {
+	font-weight: normal;
+	color: var(--lwb-blue);
+}
+
+#reportContainer td:nth-child(3) {
+	display: none;
+}
+
+#reportContainer td:nth-child(2) {
+	white-space: nowrap;
+}
+
+#reportContainer .current-case {
+	cursor: pointer;
+	color: var(--lwb-blue);
+}
+hr {
+	border: none;
+	border-top: 1px solid #ddd;
+	margin: 2.5% 0;
+}
+
+#contentMessage{
+	padding:1em;
+	color: var(--lwb-strong-blue);
+	font-weight:bold;
+	font-size:1em;
+	display:none;
+}
+
+#cases-cited-table tr > td:nth-child(2) {
+	text-align: right;
+}
+
+#legislation-cited-table tr > td:nth-child(2) {
+	text-align: right;
+}
+</style>
+</template></dom-module><dom-module id="akbn-v1" assetpath="../../../../../../../../assets/styles/xml/">
+	<template>
+		<style>
+			title,
+			meta {
+				display: none;
+			}
+
+			img {
+				display: inline;
+			}
+
+			judgment,
+			docTitle,
+			caseopt,
+			block,
+			docProponent,
+			heading,
+			p,
+			neutralCitation,
+			ul,
+			ol,
+			li,
+			decision {
+				display: block;
+			}
+
+			judgment,
+			.akbn-root {
+				margin: 1em auto;
+				font-family: "Sentinel A", "Sentinel B", serif;
+				display: block;
+			}
+
+			docTitle,
+			caseopt,
+			block.alternative-case-name {
+				font-weight: bold;
+				font-size: 1.2em;
+				margin: 1.5em 0;
+			}
+
+			docProponent,
+			.courtInfo judge {
+				text-transform: uppercase;
+			}
+
+			docProponent,
+			.courtInfo judge.no-transform {
+				text-transform: none;
+			}
+
+			docProponent,
+			block.coram,
+			block.dates {
+				margin: 1.5em 0;
+			}
+
+			block.decision-held>p,
+			block.lawyersContainer {
+				margin-bottom: 1.0em;
+			}
+
+			heading+p {
+				margin-top: 0;
+			}
+
+			block.judgment p.outdent {
+				margin-left: -35px;
+			}
+
+			block.judgment p.subheading {
+				margin-top: 1em;
+				margin-left: -35px;
+			}
+
+			block.section-header {
+				margin-top: 1em;
+				margin-left: -35px;
+			}
+
+			p+block.section-header {
+				margin-top: 25px;
+			}
+
+			block.section-header+p {
+				margin-top: 1em;
+			}
+
+			block.section-header.section-level-1 {
+				font-weight: bold;
+				font-size: 120%;
+			}
+
+			block.section-header.section-level-2 {
+				font-weight: bold;
+				font-size: 110%;
+			}
+
+			block.section-header.section-level-3,
+			block.section-header.section-level-4 {
+				font-weight: bold;
+				font-size: 100%;
+			}
+
+			block.section-header.section-level-5,
+			block.section-header.section-level-6,
+			block.section-header.section-level-7,
+			block.section-header.section-level-8 {
+				font-style: italic;
+				font-size: 100%;
+			}
+
+			block.judgment p.subheading-0 {
+				font-weight: bold;
+				font-style: italic;
+			}
+
+			block.judgment p.subheading-1 {
+				font-weight: bold;
+			}
+
+			block.judgment p.subheading-0 a {
+				font-style: normal;
+			}
+
+			block.judgment p.subheading-1,
+			block.judgment p.subheading-2,
+			block.judgment p.subheading-3,
+			block.judgment block.subheading-0 heading,
+			block.judgment block.subheading-1 heading,
+			block.judgment block.subheading-2 heading,
+			block.judgment block.subheading-3 heading {
+				margin-left: -35px;
+			}
+
+			block.judgment p {
+				margin-top: 0;
+				margin-bottom: 0.4em;
+				padding-top: 0;
+			}
+
+			block.dates {
+				margin-bottom: 0.2em;
+			}
+
+			block.judgment block.coram+p,
+			block.judgment block.coram,
+			li>p {
+				display: block;
+			}
+
+			li>p:first-of-type {
+				padding-top: 0;
+			}
+
+			block.judgment block.coram+p inline.text,
+			li>p>inline.text,
+			ref.case ref.name,
+			block.casegroup ref.case,
+			sol,
+			li::before,
+			ref.slit,
+			ref.case,
+			inline,
+			block.judgment p>inline.text,
+			block.catchword ref,
+			ref,
+			a,
+			judge,
+			docDate,
+			date.sitting-dates,
+			inline.text,
+			i,
+			b,
+			atcit,
+			lawyer,
+			party,
+			span {
+				display: inline;
+			}
+
+			neutralCitation {
+				display: block;
+			}
+
+			/*
+li{
+	display:list-item;
+}
+
+list-item isn't flexible enough for things like large list item labels - use custom injected content instead (sad!)
+*/
+			li>p {
+				text-indent: 0;
+			}
+
+			li.wide-label>p,
+			li.wide-label>ul {
+				margin-left: 6em;
+			}
+
+			li.x-wide-label>p {
+				margin-left: 9em;
+			}
+
+			li.xx-wide-label>p {
+				margin-left: 12em;
+			}
+
+			p,
+			block[pnum],
+			block[num='y'] {
+				padding: 6px 0 1px 0;
+				line-height: 1.4;
+				position: relative;
+			}
+
+			block[pnum]>inline.para-number {
+				font-size: 11px;
+				margin-left: -35px;
+				margin-top: 4px;
+				float: left;
+			}
+
+			p:blank,
+			inline.text:blank,
+			block.quote:blank {
+				display: none;
+			}
+
+			p[type='centre'],
+			p[type='center'] {
+				text-align: center;
+			}
+
+			ref.slit,
+			ref.case,
+			ref.atcit,
+			inline.italic,
+			inline.bold {
+				text-indent: 0;
+			}
+
+			ref.name,
+			lawyer,
+			ref.slit,
+			block.judgment-group.cur-adv-vult block.lawyersContainer::after {
+				font-style: italic;
+			}
+
+			ref.name.term-alias {
+				font-style: normal;
+			}
+
+			heading,
+			block.judgment block.coram,
+			block.action {
+				font-style: normal;
+				font-weight: bold;
+			}
+
+			heading {
+				font-style: italic;
+			}
+
+			block.judgment block.caseInfo block.coram {
+				font-weight: normal;
+			}
+
+			block.casegroup,
+			block.appearance,
+			block.quote,
+			table {
+				margin: 10px 0 10px 2em;
+			}
+
+			li block.casegroup {
+				margin-left: 0;
+			}
+
+			heading {
+				padding: 30px 0 4px 0;
+			}
+
+			block.subheading-2 heading,
+			block.subheading-3 heading {
+				padding-top: 10px;
+			}
+
+			block.judgment block.coram,
+			block.judgment block.coram judge {
+				text-transform: none;
+			}
+
+			inline.footnote {
+				letter-spacing: -1px;
+				color: transparent;
+				text-indent: 0;
+			}
+
+			inline.footnote.suppress-label {
+				display: none;
+			}
+
+			inline.footnote>*,
+			editor {
+				display: none;
+			}
+
+			inline.footnote>inline.footnote-number {
+				display: inline;
+				vertical-align: super;
+				font-size: 10px;
+				letter-spacing: normal;
+				color: #000;
+				line-height: 0;
+			}
+
+			block.quote {
+				font-size: 0.9em;
+			}
+
+			block.quote block.quote {
+				font-size: 1.0em;
+			}
+
+			block.quote inline.footnote::before {
+				font-size: 9px;
+			}
+
+			li,
+			p.indent {
+				margin-left: 1.6em;
+				position: relative;
+			}
+
+			ul {
+				padding-left: 0.8em;
+			}
+
+			/*
+makes for some seriously indented lists
+li[label^="("] {
+	margin-left: 100px;
+}
+*/
+			/*
+text-indent in li first line
+li::before {
+	padding-right: 0.8em;
+}
+*/
+			li>inline.li-label-bullet,
+			li>inline.li-label {
+				display: block;
+				position: absolute;
+				left: -1.2em;
+				white-space: nowrap;
+			}
+
+			block.quote li>inline.li-label {
+				top: 1px;
+			}
+
+			.footnote-inpage ul li>inline.li-label-bullet,
+			.footnote-inpage ul li>inline.li-label {
+				font-size: 75%;
+				top: 3px;
+			}
+
+			li>inline.li-label {
+				left: -2.4em;
+				width: 30px;
+				/*
+    text-align: right;
+    */
+				top: 2px;
+			}
+
+			li.x-wide-label>inline.li-label {
+				width: 11em;
+			}
+
+			li.xx-wide-label>inline.li-label {
+				width: 14em;
+			}
+
+			li.wide-label>inline.li-label {
+				width: 8em;
+			}
+
+			li.medium-label>inline.li-label {
+				left: -4.2em;
+			}
+
+			table {
+				display: table;
+				width: 95%;
+			}
+
+			tbody {
+				display: table-row-group;
+			}
+
+			thead {
+				display: table-header-group;
+			}
+
+			tfoot {
+				display: table-footer-group;
+			}
+
+			tr {
+				display: table-row;
+			}
+
+			tr td,
+			tr th {
+				display: table-cell;
+				font-size: 90%;
+				vertical-align: top;
+				padding: 4px;
+			}
+
+			p td {
+				text-indent: 0;
+			}
+
+			block.pgbrk {
+				margin: 60px 0;
+				display: block;
+				height: 20px;
+			}
+
+			block.pgbrk::before {
+				content: '';
+				position: absolute;
+				height: 4px;
+				background: #efefef;
+				width: 100%;
+				left: 0;
+			}
+
+			judgment>block.pgbrk.first-break,
+			.akbn-root>block.pgbrk.first-break,
+			judgment>block.pgbrk[first-break],
+			.akbn-root>block.pgbrk[first-break] {
+				margin: 0;
+			}
+
+			judgment>block.pgbrk.first-break::before,
+			.akbn-root>block.pgbrk.first-break:before,
+			judgment>block.pgbrk[first-break]::before,
+			.akbn-root>block.pgbrk[first-break]:before {
+				display: none;
+			}
+
+			block.pgbrk>block.page-break-number {
+				float: right;
+				margin-top: 20px;
+				font-size: 0.8em;
+				color: #aaa;
+			}
+
+			block.judgment-group.cur-adv-vult block.lawyersContainer block.cur-adv-vult,
+			header block.cur-adv-vult {
+				display: block;
+				text-align: right;
+			}
+
+			block.judgment-group.cur-adv-vult block.lawyersContainer.suppress-cur-adv-vult::after {
+				display: none;
+			}
+
+			block.cur-adv-vult {
+				font-style: italic;
+			}
+
+			block.judgment-group.cur-adv-vult {
+				font-style: normal;
+			}
+
+			block.report-author,
+			decision {
+				text-align: right;
+			}
+
+			decision {
+				font-style: italic;
+				margin: 2.5em 0;
+			}
+
+			block.catchword {
+				font-weight: bold;
+				display: block;
+				margin: 0.8em 0;
+			}
+
+			block.footnote-inpage {
+				display: block;
+				margin-left: 2.0em;
+				position: relative;
+			}
+
+			block.footnotes-container::before {
+				content: "";
+				background: #333;
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 30vw;
+				height: 1px;
+				max-width: 400px;
+			}
+
+			block.footnotes-container {
+				position: relative;
+				padding-top: 0.5em;
+				margin-top: 1.0em;
+			}
+
+			block.footnote-inpage>block.footnote-inpage-number {
+				display: block;
+				position: absolute;
+				font-size: 70%;
+				color: #333;
+				top: 1px;
+				left: -2.0em;
+			}
+
+			td p {
+				margin-bottom: 0;
+				margin-top: 0;
+				padding-top: 0;
+				text-indent: 0;
+			}
+
+			block.footnote-inpage>p,
+			block.footnote-inpage>block,
+			block.footnote-inpage>block.numbered-article-para,
+			block.footnote-inpage li>p {
+				margin-bottom: 0;
+				margin-top: 0;
+				padding-top: 0;
+				text-indent: 0;
+				margin-left: 0.5em;
+				font-size: 12.8px !important;
+			}
+
+			li li {
+				margin-left: 2.4em
+			}
+
+			li ul.expl li {
+				margin-left: 2.4em
+			}
+
+			p:empty,
+			li:empty,
+			block:empty {
+				display: none;
+			}
+
+			.underline {
+				text-decoration: underline;
+			}
+
+			.bold {
+				font-weight: bold;
+			}
+
+			.italic {
+				font-style: italic;
+			}
+
+			.small-caps {
+				font-variant: small-caps;
+				text-transform: uppercase;
+			}
+
+			.small-caps-child {
+				font-size: 75%;
+				text-transform: uppercase;
+			}
+
+			.strike {
+				text-decoration: line-through;
+			}
+
+			.sup {
+				vertical-align: super;
+				font-size: 8px;
+				letter-spacing: normal;
+				color: #000;
+				line-height: 0;
+			}
+
+			.sub {
+				vertical-align: sub;
+				font-size: 10px;
+				letter-spacing: normal;
+				color: #000;
+				line-height: 0;
+			}
+
+			.caps {
+				text-transform: uppercase;
+			}
+
+			table {
+				margin-right: 1em;
+			}
+
+			paper-button {
+				color: #444;
+				font-weight: 600;
+			}
+
+			a,
+			a:active,
+			a:link,
+			a:visited {
+				color: hsla(98, 77%, 29%, 1);
+				font-weight: normal;
+			}
+
+			a:hover {
+				color: hsla(98, 78%, 19%, 1);
+				text-decoration: underline;
+				font-weight: normal;
+			}
+
+			block.footnote-inpage ul {
+				margin-top: 0;
+				margin-bottom: 0;
+			}
+
+			div.content-truncated {
+				height: 5px;
+				margin: 15px 0;
+				background-repeat: repeat-x;
+				background-image: url("/assets/images/torn3.png");
+				padding-left: 30px;
+				padding-right: 30px;
+			}
+
+			img {
+				max-width: 95%;
+			}
+
+			block.footnote-inpage block.quote,
+			block.quote.full-size,
+			block.full-size block.quote {
+				font-size: 100%;
+			}
+
+			ul.quote-size {
+				font-size: 90%;
+			}
+
+			li[split='true']>.li-label,
+			li[split='true']>inline.li-label-bullet,
+			p[split='true']>.para-number,
+			block.subclause[split='true']>inline.number {
+				display: none;
+			}
+
+			span.normal-case {
+				text-transform: none;
+			}
+
+			block.toc-title {
+				text-align: center;
+				text-transform: uppercase;
+				margin-top: 1em;
+				font-weight: bold;
+			}
+
+			block.toc-body {
+				display: table;
+				margin-top: 1em;
+				margin-bottom: 2em;
+				width: 95%;
+			}
+
+			block.toc-entry {
+				display: table-row;
+				cursor: pointer;
+			}
+
+			block.toc-entry inline.text {
+				font-style: italic;
+			}
+
+			block.toc-entry[level='1'] inline.text {
+				font-weight: bold;
+			}
+
+			block.toc-entry[level='2'] inline.text {
+				font-weight: bold;
+				padding-left: 1em;
+			}
+
+			block.toc-entry[level='3'] inline.text {
+				padding-left: 2em;
+				font-weight: bold;
+			}
+
+			block.toc-entry[level='3-final'] inline.text {
+				padding-left: 2em;
+			}
+
+			block.toc-entry[level='4'] inline.text {
+				padding-left: 3em;
+			}
+
+			block.toc-entry inline {
+				display: table-cell;
+				padding-top: 3px;
+			}
+
+			block.toc-entry inline.toc-ref {
+				text-align: right;
+			}
+
+			block.toc-entry:hover {
+				color: hsla(97, 60%, 35%, 1);
+			}
+
+			/*device stylez*/
+			@media screen and (max-device-width: 480px) and (orientation: portrait) {
+				block[pnum]>inline.para-number {
+					margin-top: 1px;
+					margin-left: -20px;
+				}
+
+				table {
+					margin-left: 0;
+				}
+
+				td {
+					max-width: 0;
+				}
+
+				li>inline.li-label,
+				block.subclause>inline.number {
+					left: -3.0em;
+					width: 30px;
+					text-align: right;
+					top: 0px;
+				}
+			}
+
+			block.pnotefront {
+				font-weight: bold;
+			}
+
+			block.pnotefront {
+				font-size: 125%;
+			}
+
+			block.pnotefront block.paragraph-group heading {
+				font-style: normal;
+			}
+
+			block.pnotefront docproponent {
+				margin: 1.5em 0 1em 0;
+			}
+
+			block.pnotefront heading,
+			block.pnotefront block.sub {
+				padding-top: 0;
+				padding-bottom: 1em;
+			}
+
+			block.pnote heading {
+				font-style: normal;
+			}
+
+			block.pnote block.quote {
+				font-size: 100%;
+			}
+
+			block.report-author {
+				margin-top: 2em;
+				padding-bottom: 2em;
+			}
+
+			block.sigblock {
+				text-align: right;
+			}
+
+			block.section-citations {
+				position: absolute;
+				right: -35px;
+				font-size: 11px;
+				top: 13px;
+				/* font-weight: bold; */
+				color: #777;
+			}
+
+			block.section-citations.page-citations {
+				top: -10px;
+			}
+
+			block.numbered-article-para block.section-citations {
+				top: 10px;
+			}
+
+			block.section-citations a,
+			block.section-citations a:link {
+				text-decoration: none;
+			}
+
+			block.section-citations a inline {
+				font-weight: bold;
+			}
+
+			block.section-citations a inline.left-arrow {
+				display: inline-block;
+				position: relative;
+			}
+
+			block.section-citations a inline.count {
+				margin-left: 4px;
+				background-color: #A1915C;
+				border-radius: 10px;
+				display: inline-block;
+				border: solid 1px #A1915C;
+				min-width: 1.3em;
+				text-align: center;
+				color: white;
+			}
+
+			block.section-citations a:hover inline.count {
+				color: #A1915C;
+				background-color: white;
+			}
+
+			inline.left-arrow:after,
+			inline.left-arrow:before {
+				right: 100%;
+				top: 50%;
+				border: solid transparent;
+				content: " ";
+				height: 0;
+				width: 0;
+				position: absolute;
+				pointer-events: none;
+			}
+
+			inline.left-arrow:after {
+				border-right-color: white;
+				border-width: 7px;
+				margin-top: -7px;
+			}
+
+			inline.left-arrow:before {
+				border-right-color: #A1915C;
+				border-width: 10px;
+				margin-top: -10px;
+			}
+
+			block.section-citations a:hover inline.left-arrow:before {
+				border-right-color: #A1915C;
+			}
+
+			block.fade {
+				max-height: 200px;
+				position: relative;
+				overflow: hidden;
+			}
+
+			block.fade:after {
+				content: '';
+				width: 100%;
+				height: 100%;
+				position: absolute;
+				left: 0;
+				top: 0;
+				background: linear-gradient(rgba(255, 255, 255, 0) calc(100%/ 3), white);
+			}
+
+			block.catchword ref.legislation ref.name {
+				font-style: normal;
+			}
+
+			block.ednote-doi {
+				margin-top: 4em;
+				font-size: 80%;
+				color: #555;
+				text-align: center;
+			}
+
+			block.annexure {
+				margin-bottom: 2.5em;
+			}
+
+			doc block.toc {
+				display: none;
+			}
+
+			block.page {
+				min-height: 750px;
+			}
+
+			/*mildly incorrect use of single-line content as header */
+			block.numbered-article-para+p {
+				margin-top: 12px;
+			}
+
+			/*hard for eclipse formatter*/
+			block.casegroup:not([use]) {
+				display: none;
+			}
+		</style>
+	</template>
+</dom-module><dom-module id="article-bn-ml" assetpath="../../../../../../../../assets/elements/article/">
+	<template>
+		<style>
+			delta-bookshelf {
+				display: inline-block;
+				float: right;
+			}
+		</style>
+		<style include="akbn-v1"></style>
+		
+		<div id="container" class="bnml"></div>
+	</template>
+	<script>
+		Polymer({
+			is: 'article-bn-ml',
+
+			populateHtml: function (content) {
+				Polymer.dom(this.$.container).innerHTML = content;
+			}
+		});
+	</script>
+</dom-module><dom-module id="delta-bookshelf" assetpath="../../../../../../../../assets/elements/"> <template>
+<style>
+:host {
+	text-align: center;
+	display: inline-block;
+	cursor: pointer;
+	margin-right: 1em;
+	width: 30px;
+	height: 20px;
+}
+
+span {
+	display: inline-block;
+	position: relative;
+	width: 30px;
+	height: 20px;
+}
+
+img {
+	position: absolute;
+	width: 20px;
+	height: 20px;
+	top: 5px;
+}
+
+img:hover {
+	background-color: rgba(0, 0, 0, 0.2);
+}
+</style>
+<span id="container"><img id="star" src="/assets/images/star.png"> <paper-tooltip id="tip">Add to Bookshelf</paper-tooltip> </span> <iron-ajax bubbles="true" id="bookshelfAjax" handle-as="json" debounce-duration="300" method="POST" on-response="handleResponse"> </iron-ajax> </template>
+<script>
+    Polymer({
+        is : 'delta-bookshelf',
+        properties : {
+            inBookshelf : {
+                type : Boolean,
+                value : false,
+                observer : 'inBookshelfChanged'
+            }
+        },
+        listeners : {
+            'container.tap' : 'deltaBookshelf'
+        },
+        inBookshelfChanged : function() {
+            if (this.inBookshelf) {
+                this.$.star.src = "/assets/images/star-full.png";
+                this.$.tip.firstElementChild.innerText = "This case is in your bookshelf (click to remove)";
+            }else{
+                this.$.star.src = "/assets/images/star.png";
+                this.$.tip.firstElementChild.innerText = "Add to Bookshelf";
+            }
+        },
+
+        deltaBookshelf : function() {
+            var url = "/bookshelf/{1}/{0}".format(lwb.lastUrlPart(),this.inBookshelf?"remove":"add");
+            this.$.bookshelfAjax.url = url;
+            this.$.bookshelfAjax.generateRequest();
+        },
+        handleResponse : function() {
+            var response = this.$.bookshelfAjax.lastResponse;
+            if (!response.ok) {
+                lwb.warn(response.message);
+            } else {
+                
+                lwb.info("'{0}' {1} your bookshelf".format(lwb
+                        .citationHandleToText(),this.inBookshelf?"removed from":"added to"));
+                this.inBookshelf = !this.inBookshelf;
+            }
+        }
+    });
+</script> </dom-module>
+<dom-module id="article-full" assetpath="../../../../../../../../assets/elements/article/"> <template>
+<style>
+:host {
+	background-color: #fff;
+	display: block;
+	padding: 1.5em 5em;
+	margin-bottom: 4%;
+	box-shadow: 1px 2px 4px #ddd;
+	border-radius: 2px;
+	min-height: calc(100vh - 100px);
+	position: relative;
+}
+
+div#legislation-cited-wrapper td:nth-child(1) {
+	width: 50%;
+}
+
+#reportContainer {
+	display: none;
+}
+
+#reportContainer a {
+	font-weight: normal;
+	color: var(--lwb-blue);
+}
+
+div.loading {
+	color: #777;
+	text-align: center;
+	padding: 4em 0 2em;
+}
+
+@media screen and (max-device-width: 480px) and (orientation: portrait)
+	{
+	:host {
+		background-color: #fff;
+		display: block;
+		padding: 1.5em 1em 1.5em 2em;
+	}
+}
+
+.call-to-action paper-button {
+	background-color: hsl(98, 67%, 71%);
+}
+
+.call-to-action paper-button, .alt-call-to-action paper-button {
+	font-size: 1.1em;
+}
+
+.call-to-action {
+	margin-right: 2em;
+}
+
+#postFadeContainer {
+	text-align: center;
+	margin-bottom: 4em;
+}
+</style>
+<style include="shared-styles"></style>
+<style include="article-styles"></style>
+<div id="contentMessage"></div>
+<article-bn-ml id="bnMl" on-click="checkTocClick"></article-bn-ml>
+<div id="postFadeContainer">
+	<span></span>
+</div>
+<div id="reportContainer">
+	<div class="loading">Loading...</div>
+</div>
+<iron-ajax bubbles="true" id="reportAjax" handle-as="json" debounce-duration="300" method="POST">
+</iron-ajax> <iron-ajax bubbles="true" id="ajax" handle-as="json" debounce-duration="300" method="POST">
+</iron-ajax> <iron-ajax bubbles="true" id="addToCart" handle-as="json" debounce-duration="300" method="POST" url="/ecommerce/add" on-response="handleAddToCart" on-error="handleAddToCartError" content-type="application/json"> </iron-ajax> </template> <script src="../../../../../../../../assets/elements/article/article-full.js?v=20261117-pagination"></script> </dom-module><dom-module id="article-section-citations" assetpath="../../../../../../../../assets/elements/article/">
+<template>
+<style>
+:host {
+	
+}
+
+#sectionCitationsDialog {
+	font-family: "Sentinel A", "Sentinel B", serif;
+	font-size: 1em;
+}
+</style>
+<paper-dialog id="sectionCitationsDialog">
+<div id="dialogContents"></div>
+</paper-dialog> <iron-ajax bubbles="true" id="sectionCitationsAjax" handle-as="text" debounce-duration="300" method="POST" on-response="handleSectionCitationsResponse"></iron-ajax> </template> <script>
+        Polymer({
+            is : 'article-section-citations',
+
+            properties : {
+
+            },
+            showSectionCitations : function(e) {
+                this.$.menuButton.close();
+                var vPos = e.model.item.vPos;
+                this.articleWidget.scrollToVpos(vPos, e.target.innerText);
+            },
+            setupListener : function(articleWidget) {
+                this.listen(articleWidget, 'click',
+                        'sectionCitationsInterceptor');
+            },
+            sectionCitationsTarget : null,
+            sectionCitationsInterceptor : function(e) {
+                var elt = e.srcElement;
+                if (elt != null) {
+
+                    var a = this.firstAncestorWithTagName(elt, "a");
+                    if (a == null) {
+                        return;
+                    }
+                    if (a.hasAttribute("_sectionType")) {
+                        this.sectionCitationsTarget = a;
+                        e.preventDefault();
+                        var sectionType = a.getAttribute("_sectionType");
+                        var sectionIndex = a.getAttribute("_sectionIndex");
+                        var lastUrlPart = lwb.lastUrlPart();
+                        if (lastUrlPart.indexOf("#") != -1) {
+                            lastUrlPart = lastUrlPart.substring(0, lastUrlPart
+                                    .indexOf("#"));
+                        }
+                        var url = "/judgment/citations/{0}/{1}/{2}".format(
+                                lastUrlPart, sectionType, sectionIndex);
+
+                        this.$.sectionCitationsAjax.url = url;
+                        this.$.sectionCitationsAjax.generateRequest();
+                        var dialogContents = this.$.dialogContents;
+                        Polymer.dom(dialogContents).node.innerHTML = "<div class='loading'>Loading citations<div>";
+                        var caseWidget = document.getElementById('bnMl');
+                        var width = caseWidget.parentElement.offsetWidth;
+                        var targetWidth = width - 48;
+                        Polymer.dom(dialogContents).node.style.width = targetWidth
+                                + "px";
+                        Polymer.dom(dialogContents).node.style.maxHeight = "70vh";
+                        Polymer.dom(dialogContents).node.style.overflowY = "scroll";
+                        var dialog = this.$.sectionCitationsDialog;
+                        dialog.open();
+                        var listener = function() {
+                            var top = a.getBoundingClientRect().top
+                                    + window.pageYOffset;
+                            Polymer.dom(dialog).node.style.position = 'absolute';
+                            Polymer.dom(dialog).node.style.top = top + "px";
+                            var maxWidthDialog = parseInt(Polymer.dom(dialog).node.style.maxWidth);
+                            if(targetWidth>(maxWidthDialog-48)){
+                                Polymer.dom(dialogContents).node.style.width = (maxWidthDialog-48)
+                                + "px";
+                            }
+                            dialog.removeEventListener("iron-overlay-opened",
+                                    listener);
+                        };
+                        dialog
+                                .addEventListener("iron-overlay-opened",
+                                        listener);
+                    }
+                }
+
+            },
+            firstAncestorWithTagName : function(elt, tagName) {
+                while (elt != null) {
+                    if (elt.tagName.toLowerCase() == tagName.toLowerCase()) {
+                        return elt;
+                    }
+                    elt = elt.parentElement;
+                }
+                return null;
+            },
+            handleSectionCitationsResponse : function(e) {
+                this.fire("ajax-returned", {
+                    name : "Loading citations"
+                });
+                Polymer.dom(this.$.dialogContents).node.innerHTML = e.currentTarget.lastResponse;
+
+            }
+
+        });
+    </script> </dom-module>
+<style is="custom-style">
+#inner-container {
+	padding-top: 1em;
+	width: 100%;
+	margin: 0 auto;
+}
+
+@media screen and (max-width: 600px) {
+	#title {
+		margin-top: 0;
+	}
+}
+</style></div>
+
+	<template is="dom-bind"> <lwb-header></lwb-header> <article-header></article-header>
+	<div class="container page">
+		<div class="spacer"></div>
+		<div class="column">
+			<div id="inner-container">
+				<article-full id="article-full"></article-full>
+				<article-section-citations id="article-section-citations"></article-section-citations>
+			</div>
+		</div>
+	</div>
+	<lwb-footer></lwb-footer> </template>
+	<script>
+        window.addEventListener('WebComponentsReady', function(e) {
+            var article = document.querySelector("article-full");
+            var header = document.querySelector("article-header");
+            var sectionCitations = document.querySelector("article-section-citations");
+
+            article.addEventListener('static-data-parsed', function() {
+                header.title = article.caseName;
+                header.citation = article.citation;
+                header.speakers = article.coram;
+
+                var prevUrl = window.location.pathname.split('/view/')
+                        .join('/');
+                document.querySelector('lwb-header').breadcrumbs = [ {
+                    url : '/',
+                    name : 'home'
+                }, {
+                    url : prevUrl,
+                    name : article.citation
+                }, {
+                    name : 'view',
+                    isLast : true
+                } ];
+                document.querySelector('lwb-header').titleBreadcrumbsOverride = [
+                    { name: [article.citation, article.caseName].join(" | ") }
+                ];
+
+                header.$.articleStructure.prepareFromParsedData(article.vPosLookup,article);
+            });
+
+            article.addEventListener('page-changed', function() {
+                header.page = article.pageNumber;
+                return true;
+            });
+            article.addEventListener('speakers-changed', function() {
+                header.currentSpeakers = article.speakers;
+                return true;
+            });
+            article.addEventListener('section-changed', function() {
+                header.sectionChange(article.section);
+                return true;
+            });
+            sectionCitations.setupListener(this);
+        });
+    </script>
+
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63adf41ca863d32',t:'MTc5NjIyMDE3NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63adf41ca863d32',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9340797276a542ca89f29322ec8946fb","spa":2}' crossorigin="anonymous"></script>
+</body></html>

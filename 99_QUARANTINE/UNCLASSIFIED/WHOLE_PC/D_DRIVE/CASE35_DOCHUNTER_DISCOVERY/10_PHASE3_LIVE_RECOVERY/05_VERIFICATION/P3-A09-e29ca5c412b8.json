@@ -1,0 +1,42 @@
+{
+  "run_id": "case35-phase3-live-20261202-01",
+  "candidate_id": "P3-A09-e29ca5c412b8",
+  "gate": {
+    "classifier_version": "case35-relevance-gate-2026-12-02.v7",
+    "accepted": true,
+    "classification": "INVESTIGATIVE_LEAD",
+    "score": 78.0,
+    "reason": "The candidate repeats the exact structured archival identifier on a trusted documentary domain.",
+    "anchors": [
+      "VIC 20/1967",
+      "exact Case Study 35 archival identifier"
+    ],
+    "hosts": [
+      "gazette.slv.vic.gov.au"
+    ],
+    "trusted_domain": true,
+    "document_like": true,
+    "documentary_connection": false,
+    "exact_reference_identifier": true,
+    "visible_text": "Victoria Government Gazette No. 9 p.281 — VIC 20/1967 official scan Official image-only Gazette scan containing the VIC 20/1967 publication notice. State Library of Victoria / Victorian Government Gazette State Library of Victoria / Victorian Government Gazette https://gazette.slv.vic.gov.au/images/1967/V/general/9.pdf https://gazette.slv.vic.gov.au/images/1967/V/general/9.pdf pdf 1967-02-01"
+  },
+  "phase3_classification": "INDIRECT",
+  "source_url": "https://gazette.slv.vic.gov.au/images/1967/V/general/9.pdf",
+  "final_url": "https://gazette.slv.vic.gov.au/images/1967/V/general/9.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "response_sha256": "7ccc73055be59a5a18cbe871759f2ed552a78cc61b3cd92bd3ce7b7b6dae8fd6",
+  "verification_status": "AUTHENTICATED_OFFICIAL",
+  "downloaded": true,
+  "document_type": "pdf",
+  "document_id": "P3-DOC-7ccc73055be59a5a",
+  "local_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\10_PHASE3_LIVE_RECOVERY\\01_DOWNLOADS\\P3-DOC-7ccc73055be59a5a.pdf",
+  "sha256": "7ccc73055be59a5a18cbe871759f2ed552a78cc61b3cd92bd3ce7b7b6dae8fd6",
+  "bytes": 3220237,
+  "page_count": 44,
+  "extraction_path": "",
+  "ocr_required": true,
+  "ocr_status": "IMAGE_ONLY_OCR_PENDING",
+  "relevant_passages": [],
+  "limitations": ""
+}

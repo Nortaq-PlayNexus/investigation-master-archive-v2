@@ -1,0 +1,300 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796161582.476879,
+  "sha256": "066fef1f4b719cf5682f6d06f8e02f34123935fe140ccf173451178fab5e2a5b",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0775.001.0001_R.pdf",
+    "name": "STAT.0775.001.0001_R.pdf",
+    "size": 765977,
+    "mtime": 1795424997.579496,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0775.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\STAT.0775.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:46:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/STAT.0775.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "STAT.0775.001.0001_R",
+      "STAT.0775.001.0002_R",
+      "STAT.0775.001.0003_R",
+      "STAT.0775.001.0004_R",
+      "STAT.0775.001.0005_R",
+      "STAT.0775.001.0006_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 765977,
+    "encrypted": false,
+    "page_count": 6,
+    "pages_examined": 6,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "Û Ł˚ˇ˙L\n1q½iÝÉ\bþ",
+      {
+        "hex": "9eee4b2c65da744aa01ba36a9fa47ee2",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "samantha.gallagher",
+      "/CreationDate": "D:20151201163635+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151201163730+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "STAT.0775.001.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "1/12/2015",
+      "/iCourts.Stamper.Time": "4:38 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "STAT.0775.001.0001.riv"
+      },
+      "dc_creator": [
+        "samantha.gallagher"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-12-01T05:36:35",
+      "xmp_modify_date": "2015-12-01T05:37:30",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-12-01T05:37:30",
+      "xmpmm_document_id": "uuid:f2722c4d-2bd9-4947-9dd1-289b20ad94a7",
+      "xmpmm_instance_id": "uuid:f6f6079f-b559-4f81-a0d7-387109c3d315",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 10,
+      "text_pages": 6,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1359,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 639.88,
+            "top": 878.92,
+            "width": 652.88,
+            "height": 891.92
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 639.88,
+            "top": 878.92,
+            "width": 652.88,
+            "height": 891.92
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1812,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1790,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 1869,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 634.6,
+            "top": 875.08,
+            "width": 647.6,
+            "height": 888.08
+          }
+        },
+        {
+          "page": 5,
+          "text_chars": 1979,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 633.16,
+            "top": 873.64,
+            "width": 646.16,
+            "height": 886.64
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 633.16,
+            "top": 873.64,
+            "width": 646.16,
+            "height": 886.64
+          }
+        },
+        {
+          "page": 6,
+          "text_chars": 1515,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 629.8,
+            "top": 871.24,
+            "width": 642.8,
+            "height": 884.24
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 629.8,
+            "top": 871.24,
+            "width": 642.8,
+            "height": 884.24
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0608014004fafbcbdb0237ada25ac45e1a3382b705d0a1221caa5df328f43b64",
+    "text_chars": 10329,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\06\\066fef1f4b719cf5682f6d06f8e02f34123935fe140ccf173451178fab5e2a5b.v001.txt",
+    "text": "• \nName \nAddress \nOccupation \nDate \nStatement \nPeter Gerard Barker \nKnown to the Royal Commission \nDoctor \nNovember 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. This statement has been prepared on the basis that the Commission will issue a Notice \nto Produce under the Royal Commissions Act 1902 (Cth) s 2(3A) for the production of a \nsigned copy. \nBackground \n3. My full name is Dr Peter Gerard Barker and I am 60 years old. I am a registered medical \npractitioner in Cohuna, Victoria. Cohuna is a small town located just under 300km north \nof Melbourne. \n4. I was born and raised south of Melbourne. I went to school at St Finbar's Primary \nSchool, East Brighton, and De La Salle, Malvern. My family is Catholic and I am the \nmiddle child of five. \n5. Between 1974 and 1979 I studied medicine at Monash University. In 1980 I commenced \npractice as an intern in Box Hill. In 1982 I travelled to the United Kingdom where I was a \nSignature: · · ················ ~···· ....................... . Witness: )Y.,,,{~~f.\":r.-: ... b..((.0-:;.~ ......... . \nPRECOSSv3 \nSTAT.0775.001.0001_R\n• \nStatement in the matter of CS35 : Catholic Archdiocese of M elbourne \nStatement of Dr Peter Barker continued \nPage 2 of 6 \nGeneral Practitioner in training. I also worked in Obstetrics and Gynaecology in \nYorkshire, and in Anaesthetics in the Midlands. In mid-1983, I returned to Australia and \ntook a position at a Local General Practice in Cohuna, Victoria. I am still in that role \ntoday. \nREDACTED 6. I have who has three children - two daughters and a sonr==Jwho \nwas born in 1969. ~s the middle child of the three. Because of t he age difference \nbetween me and 1Rd'Mtl1 children, I always thought of them as my \nrefer toE)s my\\H'rl'I even though he is my lH'r1' \nREDACTED \n7. IR1'j11f family lived in Elwood, a suburb of Melbourne until 2010. Her family was raised \nstrict Catholics and they were parishioners of St James Parish, Gardenvale ('Gardenvale \nParish'). In 1976, IMl'M'''husband died. \\BVE \\was seven years old at t he time of his \nfather's death, so I became something of a father figure to him as he was growing up. \n8. ~t t ended lff!•*111 Catholic Primary School (I do not recall when he commenced, \nbut I believe it would have been in around 1974), and went to high school at ll!'7ffftl \n9. \nCollege, REDACTED which is a Catholic High School. ~ecame an \naltar boy at Gardenvale Parish around the time of his first communion, which I believe \nwould have been in grade 3 or 4, so he would have been 10 or 11 years old. \nDisclosure about Father Ronald Pickering, January 1986 \nthe school holidays. During this visit, I had a conversation with 19f'j@1 about ~ \ncoming to stay in Cohuna while he was on school holidays. I underst ood he was having \nSignature: ................ / ........................... . Witness: ..... 4. .\\. :v~ . L\"~ U .... 6.0..-:: .~ ....... . \nSTAT.0775.001.0002_R\n• \nStatement in the matter of CS35: Catholic Archdiocese of M elbourne \nStatement of Dr Peter Barker continued \nPage 3 of 6 \ndifficulties concentrating at school, and that he was drinking alcohol and smoking. I put \nthis down to being a teenage boy. \\H'M'!lthought it would be good forEJo spend \ntime with me in Cohuna. \n10. In June 1985,EJcame to Cohuna with some of his friends to stay for the school \nholidays. They camped out on my property and stayed for a week. \n11. In January 1986,E)ame to Cohuna to visit me alone for a week during the school \nholidays. He was around 16 or 17 years old at the time. \n12. One day during this visit,[BVE pnd I went hunting. After we returned and cleaned up, we \nsat at the kitchen table talking. rBVE Ito Id me that four years earlier, in 1982 when he \nwas about 13 years old, the Parish Priest of Gardenvale Parish, Fat her Ronald Pickering, \nhad invited him back to the presbytery after choir pract ice. ~said that Father \nPickering gave him alcohol in the presbytery. He said Father Pickering did this on four \noccasions in total. \n13.~aid that on the third occasion, after Father Pickering invited him to the presbytery \nand after giving him a glass of whisky, Father Pickering put his hands inside ~ants \nand fondled his genitals.E..Jsaid on the fourth occasion, Father Pickering also gave \nEJa1cohol in the presbytery and fondled his genitals. \n14 ~told me that Father Pickering touching his genitals made him very uncomfortable \nand he felt angry about it. He said that he stopped being an altar boy because of Father \nPickering touching him. ~ said that he said did not tell anyone at the time about \nFather Pickering touching him, including his mother. \nSignature: ................ .1.-.............................. . \nSTAT.0775.001.0003_R\n• \nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Dr Peter Barker continued \nPage 4 of 6 \n15. I believed what'BVE !had told me. I told ~hat I would look into it for him, and that I \nnot ask me to do anything in particular. It appeared to me that~as happy that \nsomeone was going to take some action. \n16. No one else was present when~nd I had this conversation. About one week after \nthe conversation with \\BVE \\ 1 told my girlfriend, Shirlene (who is now my wife) about \nwhat\\BVE ]had told me about Father Pickering. I did not tell ;svE \\smother. \nReport to the Archdiocese, January 1986 \n17. I decided to contact the Melbourne Archdiocese to report what iBVE ihad told me. I \nbelieved there was no point going to a Parish Priest - I understood there was a hierarchy \nwithin the Church and I wanted to go straight to the top. I got the phone number for the \noffice of the Archdiocese of Melbourne from Directory Assistance. At the time I knew \nthat Frank Little was the Archbishop of Melbourne, but I did not know him personally. \n18. I believe I called the number for the Archdiocese within a few days after the \nconversation with\\BVE \\ so it would have been in January 1986. I believe it would have \nbeen around the Tuesday after the weekend that he stayed with me. \n19. A woman answered the phone who I assumed was the receptionist. I do not recall her \nname. I introduced myself as a doctor, and asked to speak to the Archbishop. I told her I \nwanted to report the sexual abuse of a young boy by Father Pickering. The woman told \nme that it was 'the Monsignor' who handled complaints. She did not mention whether \nthe Monsignor specifically dealt with complaints about sexual abuse. \nSignature: ............ /... ................................. .. Witness: ..... /Qk~1-!,; ..... f..~.~ ... /':':Y.:! ..... \nSTAT.0775.001.0004_R\n• \nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Dr Peter Barker continued \nPage 5 of 6 \n20. The receptionist put my call through to the Monsignor, but I do not recall his name. He \ntold me he was second in charge at the Archdiocese. I explained to him that I was a \ndoctor in the country, and I was calling to report sexual abuse of a \nREDACTED \nby \nFather Pickering which occurred in 1982 at Gardenvale Parish . I explained to the \nMonsignor what\\BVE ;told me, in the same way that ~escribed it to me. I said that \non four occasions after choir practice, Father Pickering invited ;svE l to the presbytery \nand gave him alcohol, and on the last two of the four occasions, Father Pickering also \nput his hands inside\\BVE Is pants and fondled his genitals. \n21. The Monsignor said the allegation 'would be looked into', or words to that effect. He \ndidn't specifically st ate how or by who. The call lasted about 5 minutes. \n22. The next day, I called ~and told him about my conversation with the Monsignor. \n~eemed pleased that action had been taken. He agreed to allow me to discuss the \nmatter with his mother. He handed the phone to his mother, and I explained to her \nwhatjBVE jhad told me about Father Pickering, and that I had spoken to the Monsignor \nabout it. \n23. After about two weeks since my call to the Monsignor, l had not heard anything further. \nl ca lled t he Archdiocese again and spoke to the same female receptionist. She told me \nthe Monsignor was not in. l left a message for him, but he did not return my call. \n24. The following week, which I believe would have been in early February 1986, I called the \nArchdiocese again. On this occasion the receptionist put my call through to the \nMonsignor who l had spoken to previously. I asked him what was happening about the \nSignature: ............. ? ................................ . Witness: .... ,.f h .. :.f.<-f. .. i'. ...... 6«.-. .... 4.1. ... \nSTAT.0775.001.0005_R\n• \nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dr Peter Barker continued \nPage 6 of 6 \nallegation I reported. He said they were dealing with the situation, or words to that \neffect. He did not indicate how it was being dealt with or by who. \n25. A short time later, I think it may have been within days, I called IBVE Ito check on his \nwelfare. During that phone call, eitherlBVE lor - told me that Father Pickering had \nleft Gardenvale Parish. \n26. I did not take any further action because I thought Father Pickering had been removed \nby the Archdiocese. I was not aware until recently that Father Pickering subsequently \nreturn ed to Gardenvale Parish. If I had known at the time that he had returned to the \nparish, I would have followed this up with the Archdiocese. I was not told bylgj•*'lor \nE:\":Jthat Father Pickering returned to the parish, even though they continued to be \nparishioners. \n27. I have recent ly spoken to!BVE I and he told me he knew that Father Pickering had \nreturned to Gardenvale Parish at the time, but he thought his temporary removal must \nhave been how the church dealt with the allegation and he was returned to the parish \nafter his punishment or rehabilitation. I have not spoken to llP'h'' about Father \nPickering. \nSigned: \nDate: ;rr/tr /!> \nWitness: (!'-~~L1.4;~ ti,/ t~v-, ····-r··········· ·················································· \nDate: ...... /.~/.!.~ . / .~~ ···· · ··································· \nSTAT.0775.001.0006_R",
+    "text_excerpt": "• \nName \nAddress \nOccupation \nDate \nStatement \nPeter Gerard Barker \nKnown to the Royal Commission \nDoctor \nNovember 2015 \nRoyal Commission \ninto Institutional Responses \nto Child Sexual Abuse \n1. This statement made by me accurately sets out the evidence that I am prepared to give \nto the Royal Commission into Institutional Responses to Child Sexual Abuse. The \nstatement is true and correct to the best of my knowledge and belief. \n2. This statement has been prepared on the basis that the Commission will issue a Notice \nto Produce under the Royal Commissions Act 1902 (Cth) s 2(3A) for the production of a \nsigned copy. \nBackground \n3. My full name is Dr Peter Gerard Barker and I am 60 years old. I am a registered medical \npractitioner in Cohuna, Victoria. Cohuna is a small town located just under 300km north \nof Melbourne. \n4. I was born and raised south of Melbourne. I went to school at St Finbar's Primary \nSchool, East Brighton, and De La Salle, Malvern. My family is Catholic and I am the \nmiddle child of five. \n5. Between 1974 and 1979 I studied medicine at Monash University. In 1980 I commenced \npractice as an intern in Box Hill. In 1982 I travelled to the United Kingdom where I was a \nSignature: · · ················ ~···· ....................... . Witness: )Y.,,,{~~f.\":r.-: ... b..((.0-:;.~ ......... . \nPRECOSSv3 \nSTAT.0775.001.0001_R\n• \nStatement in the matter of CS35 : Catholic Archdiocese of M elbourne \nStatement of Dr Peter Barker continued \nPage 2 of 6 \nGeneral Practitioner in training. I also worked in Obstetrics and Gynaecology in \nYorkshire, and in Anaesthetics in the Midlands. In mid-1983, I returned to Australia and \ntook a position at a Local General Practice in Cohuna, Victoria. I am still in that role \ntoday. \nREDACTED 6. I have who has three children - two daughters and a sonr==Jwho \nwas born in 1969. ~s the middle child of the three. Because of t he age difference \nbetween me and 1Rd'Mtl1 children, I always thought of them as my \nrefer toE)s my\\H'rl'I even though he is my lH'r1' \nREDACTED \n7. IR1'j11f family lived in Elwood, a suburb of Melbourne until 2010. Her family was raised \nstrict Catholics and they were parishioners of St James Parish, Gardenvale ('Gardenvale \nParish'). In 1976, IMl'M'''husband died. \\BVE \\was seven years old at t he time of his \nfather's death, so I became something of a father figure to him as he was growing up. \n8. ~t t ended lff!•*111 Catholic Primary School (I do not recall when he commenced, \nbut I believe it would have been in around 1974), and went to high school at ll!'7ffftl \n9. \nCollege, REDACTED which is a Catholic High School. ~ecame an \naltar boy at Gardenvale Parish around the time of his first communion, which I believe \nwould have been in grade 3 or 4, so he would have been 10 or 11 years old. \nDisclosure about Father Ronald Pickering, January 1986 \nthe school holidays. During this visit, I had a conversation with 19f'j@1 about ~ \ncoming to stay in Cohuna while he was on school holidays. I underst ood he was having \nSignature: ................ / ........................... . Witness: ..... 4. .\\. :v~ . L\"~ U .... 6.0..-:: .~ ....... . \nSTAT.0775.001.0002_R\n• \nStatement in the matter of CS35: Catholic Archdiocese of M elbourne \nStatement of Dr Peter Barker continued \nPage 3 of 6 \ndifficulties concentrating at school, and that he was drinking alcohol and smoking. I put \nthis down to being a teenage boy. \\H'M'!lthought it would be good forEJo spend \ntime with me in Cohuna. \n10. In June 1985,EJcame to Cohuna with some of his friends to stay for the school \nholidays. They camped out on my property and stayed for a week. \n11. In January 1986,E)ame to Cohuna to visit me alone for a week during the school \nholidays. He was around 16 or 17 years old at the time. \n12. One day during this visit,[BVE pnd I went hunting. After we returned and cleaned up, we \nsat at the kitchen table talking. rBVE Ito Id me that four years earlier, in 1982 when he \nwas about 13 years old, the Parish Priest of Gardenvale Parish, Fat her Ronald Pickering, \nhad invited him back to the presbytery after choir pract ice. ~said that Father \nPickering gave him alcohol in the presbytery. He said Father Pickering did this on four \noccasions in total. \n13.~aid that on the third occasion, after Father Pickering invited him to the presbytery \nand after giving him a glass of whisky, Father Pickering put his hands inside ~ants \nand fondled his genitals.E..Jsaid on the fourth occasion, Father Pickering also gave \nEJa1cohol in the presbytery and fondled his genitals. \n14 ~told me that Father Pickering touching his genitals made him very uncomfortable \nand he felt angry about it. He said that he stopped being an altar boy because of Father \nPickering touching him. ~ said that he said did not tell anyone at the time about \nFather Pickering touching him, including his mother. \nSignature: ................ .1.-.............................. . \nSTAT.0775.001.0003_R\n• \nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Dr Peter Barker continued \nPage 4 of 6 \n15. I believed what'BVE !had told me. I told ~hat I would look into it for him, and that I \nnot ask me to do anything in particular. It appeared to me that~as happy that \nsomeone was going to take some action. \n16. No one else was present when~nd I had this conversation. About one week after \nthe conversation with \\BVE \\ 1 told my girlfriend, Shirlene (who is now my wife) about \nwhat\\BVE ]had told me about Father Pickering. I did not tell ;svE \\smother. \nReport to the Archdiocese, January 1986 \n17. I decided to contact the Melbourne Archdiocese to report what iBVE ihad told me. I \nbelieved there was no point going to a Parish Priest - I understood there was a hierarchy \nwithin the Church and I wanted to go straight to the top. I got the phone number for the \noffice of the Archdiocese of Melbourne from Directory Assistance. At the time I knew \nthat Frank Little was the Archbishop of Melbourne, but I did not know him personally. \n18. I believe I called the number for the Archdiocese within a few days after the \nconversation with\\BVE \\ so it would have been in January 1986. I believe it would have \nbeen around the Tuesday after the weekend that he stayed with me. \n19. A woman answered the phone who I assumed was the receptionist. I do not recall her \nname. I introduced myself as a doctor, and asked to speak to the Archbishop. I told her I \nwanted to report the sexual abuse of a young boy by Father Pickering. The woman told \nme that it was 'the Monsignor' who handled complaints. She did not mention whether \nthe Monsignor specifically dealt with complaints about sexual abuse. \nSignature: ............ /... ................................. .. Witness: ..... /Qk~1-!,; ..... f..~.~ ... /':':Y.:! ..... \nSTAT.0775.001.0004_R\n• \nStatement in the matter of CS35 : Catholic Archdiocese of Melbourne \nStatement of Dr Peter Barker continued \nPage 5 of 6 \n20. The receptionist put my call through to the Monsignor, but I do not recall his name. He \ntold me he was second in charge at the Archdiocese. I explained to him that I was a \ndoctor in the country, and I was calling to report sexual abuse of a \nREDACTED \nby \nFather Pickering which occurred in 1982 at Gardenvale Parish . I explained to the \nMonsignor what\\BVE ;told me, in the same way that ~escribed it to me. I said that \non four occasions after choir practice, Father Pickering invited ;svE l to the presbytery \nand gave him alcohol, and on the last two of the four occasions, Father Pickering also \nput his hands inside\\BVE Is pants and fondled his genitals. \n21. The Monsignor said the allegation 'would be looked into', or words to that effect. He \ndidn't specifically st ate how or by who. The call lasted about 5 minutes. \n22. The next day, I called ~and told him about my conversation with the Monsignor. \n~eemed pleased that action had been taken. He agreed to allow me to discuss the \nmatter with his mother. He handed the phone to his mother, and I explained to her \nwhatjBVE jhad told me about Father Pickering, and that I had spoken to the Monsignor \nabout it. \n23. After about two weeks since my call to the Monsignor, l had not heard anything further. \nl ca lled t he Archdiocese again and spoke to the same female receptionist. She told me \nthe Monsignor was not in. l left a message for him, but he did not return my call. \n24. The following week, which I believe would have been in early February 1986, I called the \nArchdiocese again. On this occasion the receptionist put my call through to the \nMonsignor who l had spoken to previously. I asked him what was happening about the \nSignature: ............. ? ................................ . Witness: .... ,.f h .. :.f.<-f. .. i'. ...... 6«.-. .... 4.1. ... \nSTAT.0775.001.0005_R\n• \nStatement in the matter of CS35: Catholic Archdiocese of Melbourne \nStatement of Dr Peter Barker continued \nPage 6 of 6 \nallegation I reported. He said they were dealing with the situation, or words to that \neffect. He did not indicate how it was being dealt with or by who. \n25. A short time later, I think it may have been within days, I called IBVE Ito check on his \nwelfare. During that phone call, eitherlBVE lor - told me that Father Pickering had \nleft Gardenvale Parish. \n26. I did not take any further action because I thought Father Pickering had been removed \nby the Archdiocese. I was not aware until recently that Father Pickering subsequently \nreturn ed to Gardenvale Parish. If I had known at the time that he had returned to the \nparish, I would have followed this up with the Archdiocese. I was not told bylgj•*'lor \nE:\":Jthat Father Pickering returned to the parish, even though they continued to be \nparishioners. \n27. I have recent ly spoken to!BVE I and he told me he knew that Father Pickering had \nreturned to Gardenvale Parish at the time, but he thought his temporary removal must \nhave been how the church dealt with the allegation and he was returned to the parish \nafter his punishment or rehabilitation. I have not spoken to llP'h'' about Father \nPickering. \nSigned: \nDate: ;rr/tr /!> \nWitness: (!'-~~L1.4;~ ti,/ t~v-, ····-r··········· ·················································· \nDate: ...... /.~/.!.~ . / .~~ ···· · ··································· \nSTAT.0775.001.0006_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "STAT.0775.001.0001_R",
+        "STAT.0775.001.0002_R",
+        "STAT.0775.001.0003_R",
+        "STAT.0775.001.0004_R",
+        "STAT.0775.001.0005_R",
+        "STAT.0775.001.0006_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Royal Commission into Institutional Responses to Child Sexual Abuse",
+        "Catholic Archdiocese of Melbourne",
+        "Archbishop of Melbourne",
+        "Gardenvale",
+        "Pickering",
+        "Melbourne",
+        "Victoria"
+      ],
+      "case_study_35": [
+        "Royal Commission"
+      ],
+      "headers_footers": [
+        "Statement of Dr Peter Barker continued",
+        "REDACTED",
+        "Statement in the matter of CS35 : Catholic Archdiocese of Melbourne"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "STAT.0775.001.0001.riv",
+      "{'x-default': 'STAT.0775.001.0001.riv'}",
+      "• Name"
+    ]
+  },
+  "analysis_fingerprint": "d14dbd440865a6afc8efb250563bf506ae5d2018bfaf28c518fb8562664c302a",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\06\\066fef1f4b719cf5682f6d06f8e02f34123935fe140ccf173451178fab5e2a5b.v001.json"
+}

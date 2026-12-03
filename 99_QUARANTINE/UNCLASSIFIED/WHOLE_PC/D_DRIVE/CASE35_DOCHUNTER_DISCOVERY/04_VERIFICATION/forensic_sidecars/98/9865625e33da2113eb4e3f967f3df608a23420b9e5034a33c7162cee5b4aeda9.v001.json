@@ -1,0 +1,230 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796152222.1531465,
+  "sha256": "9865625e33da2113eb4e3f967f3df608a23420b9e5034a33c7162cee5b4aeda9",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06058.0014.pdf",
+    "name": "CTJH.221.06058.0014.pdf",
+    "size": 228100,
+    "mtime": 1795423478.1570306,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06058.0014.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06058.0014.pdf",
+      "retrieved_at": "2026-12-01T19:10:21Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06058.0014.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06058.0014",
+      "CTJH.221.06058.0015",
+      "CTJH.221.06058.0016",
+      "CTJH.221.06058.0017",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06058.0014.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06058.0014.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 228100,
+    "encrypted": false,
+    "page_count": 4,
+    "pages_examined": 4,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "\u0017ÃŸMý.¨+³‡•–”¸j^",
+      "ŒIÓ\u0012à¤YKﬁ¡´Ý«tiS"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150716004204+10'00'",
+      "/ModDate": "D:20151002121213+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_NumBegin": "0014",
+      "/csft_bates_NumEnd": "0017",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T14:42:04",
+      "xmp_modify_date": "2015-10-02T02:12:13",
+      "xmp_metadata_date": "2015-10-02T02:12:13",
+      "xmpmm_document_id": "uuid:7ba54018-4b7a-43a7-91ab-786abea9d8b0",
+      "xmpmm_instance_id": "uuid:fc97ddc2-bcbe-4edf-af3b-c232debb9079",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 4,
+      "text_pages": 4,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1836,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2197,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1829,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        },
+        {
+          "page": 4,
+          "text_chars": 827,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.2,
+            "top": 841.68,
+            "width": 595.2,
+            "height": 841.68
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b48bbf3ad95b48efba842a0301ddd9ad1961ccaa214718e678b1866f204f00a2",
+    "text_chars": 6692,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\98\\9865625e33da2113eb4e3f967f3df608a23420b9e5034a33c7162cee5b4aeda9.v001.txt",
+    "text": "MINUTES OF THE MEETING OF THE BOARD OF DIOCESAN \nCONSULTORS HELD AT THE DIOCESAN CENTRE ON \nTUESDAY, 29TH JUNE, 1982 \nPRESENT: Most Reverend T.F. Little, D.O., K.B.E. \nMost Reverend E.G. Perkins, D.O., V.G. P.P. \nMost Reverend J.P. O'Connell, D.O., V.G., P.P. \nReverend Mgr. P.J. Connors, D.C.L., V.G. \nReverend Mgr. J. Murray, E.V., P.P. \nVery Reverend T.E. Brophy, E.V., P.P. \nReverend J. Mullally, P.P. \nReverend P. Dalton. \nReverend M. Casey. \nReverend A. Feeney. \nReverend J. Grech. \nAPOLOGIES: Most Reverend J.A. Kelly, D.O., V.G., P.P. \nReverend N. Coghlan, P.P. \nReverend W.A. O'Driscoll, P.P. \nMinutes of the meeting held on Tuesday, 25th May, 1982, \nwere read and confirmed after it was noted that in No.3, \nCorpus Christi College, final line, \"excessive\" should \nread \"exhaustive\". \n1. Parish of Healesville: Father John McCarter,P.P. \nhas presented a letter of resignation from his appointment \nas Parish Priest of Healesville. It was agreed that his \nresignation should be accepted on the understanding that \nmedical advice supports his resignation. The Parish of \nHealesville is to be advertised as being vacant in the \nnext circular of the Vicar General. Father McCarter intends \nto reside as a boarder at Reservoir. He is to receive an \nappointment as Pastor Emeritus. The Vicar General is to \nmake arrangements with the Priests' Renumeration Fund for \nan appropriate living allowance. \n2. Father J. Scarborough: Approval was given for \nFather Scarborough to take up residence as Chaplain at \nSt. John of God Hospital, Brighton. He is also to be \nappointed as Pastor Emeritus as from 17th July, 1982. The \nVicar General is to discuss with Father Scarborough, the \nPriests' Renumeration Fund and the Hospital administration \nsuitable financial arrangments for Father's living allowance \nand stipend. \nCTJH.221.06058.0014\n\n- 2 -\n3. Parish of Croydon: Father T. Pidoto is to be \nappointed Assistant Priest in the Parish of Croydon upon \nthe departure of Father John Hannon. At the present \nmoment Father Pidoto is serving as Assistant Priest in the \nParish of Templestowe. \n4. Parish of Melton: Fathers John Mullally and \nPaul Dalton presented a report in which they recommended \na division of the Parish of Melton with the establishment \nof a new Parish at South Melton in January, 1983. It was \nagreed in principle, by the Consultors that the Parish of \nSouth Melton be erected in January, 1983. Attention must \nalso be given to the retention of an Assistant Priest in \nthe Parish of Melton when the division takes place. \n5. Parish of Clayton: Father Dalton informed the \nConsultors that a meeting of the sub-committee with \ninterested clergy has yet to be convened. \n6. Parish of East Frankston: The Vicar General, \nMonsignor P. Connors tabled a report on a recent visit of \nBishop Kelly and himself to the Parish of East Frankston. \nIt was agreed that final recommendations could not be \nma~ein the absence of Bishop Kelly. \n7. Chaplain of the Catholic Deaf Community: \nFather Phillip O'Donnell is to be approached by \nFather Anthony Feeney to ascertain his willingness to \naccept an appointment as Chaplain to the Catholic Deaf \nCommunity in 1983. \n8. Chaplain of Corrective Services: Very Reverend \nFather Paul Duffy, S.J., is to be approached by the \nArchbishop to indicate the availability of Peter Norden, S.J., \nas a successor to Father John Brosnan for~ a fixed term. \nThe Consultors agreed that Father Norden had shown positive \nsigns of a special charism for this Ministry. \n9. Corpus Christi College: The Consultors took \nthe view that Father Jim Briglia and Thomas Brophy should \nnot be considered for appointment as Moderators for men \nin the first years of their seminary training. Father Victor \nFarrugia might also be added to the list presented by the \nseminary staff. The Consultors were also of the view that \nFather Peter Fulton should not be excluded because of his \nphysical disability. The Archbishop thanked the Consultors \nfor their advice in this very important matter. \nCTJH.221.06058.0015\n\n- 3 -\n10. Hospital Chaplaincy Service: The Vicar General, \nMonsignor P. Connors tabled a list of possible Hospital \nChaplains which had been drawn up by Father John McEntee \nand himself. The list is yet to receive the attention of \nthe Episcopal Vicar for Social Welfare. The matter will \nbe placed on the agenda for the next meeting. \n11. Director of Renewal Programme: Once again, \ndiscussion was directed towards the nature of the programme. \nThe Consultors suggested that Fathers John O'Reilly, P.P. \nand Michael Fitzpatrick, P.P., would be suitable choices \nas Directors who could examine the feasibility of the \nproject. \n12. Parish of Meredith: Monsignor James Murray \ninformed the Consultors that there had been no developments \nin the Parish during the past month. \n13. Parish of Sunbury: It was agreed that the \npersonnel situation in the Parish of Sunbury requires \nconstant review. \n14. Melbourne Overseas Mission: The Archbishop \ntabled a letter from Archbishop Copas in which he sought \nrenewal of appointments for Fathers J. Flynn and P. Harvey, \nalthough he suggested that in future appointments of \nPriests as Melbourne Overseas Missionaries in Papua New Guinea \nshould be for a fixed time. It was noted that this was \nalways the intention of the Archbishop when Priests were \nsent to overseas~issionary appointments. It was agreed \nthat Fathers Flynn and Harvey should remain in their \npresent appointments. \n15. Overseas Studies: Although little time was \ndevoted to this topic it was noted that the area of moral \ntheology still requires attention. \n16. Director, Pastoral Formation: Father Eric Hodgens \nhas indicated his wish to be relieved of his present \nappointment. The Consultors nominated Fathers J.J. Briglia \nand P. Matheson and D. Minogue for consideration as his \nsuccessors. \nCTJH.221.06058.0016\n\n- 4 -\n17. Application of a Vietnamese Priest: The Archbishop \ninformed the Consultors that a Vietnamese Priest, who is at \npresent, in a refugee camp in Indonesia wished to come to \nAustralia. More information is required concerning the \nPriest before further consideration can be given to this \nmatter. \n18. Parish of Scoresby: Bishop Perkins has received \na letter from the Parish Council requesting the appointment \nof an Assistant Priest. It was agreed that high priority \nshould be given to the pastoral needs of this Parish. \n19. Director of Catholic Relief Office: As a \nsuccessor to Father Len Thomas the Consultors recommended \nthat Father Brian Cosgriff be approached. \nThe next meeting of the Consultors is to take \nplace in the Archbishop's Board Room at 2 .. m. on Thursday, \n29th July, 1982. \nCTJH.221.06058.0017\n",
+    "text_excerpt": "MINUTES OF THE MEETING OF THE BOARD OF DIOCESAN \nCONSULTORS HELD AT THE DIOCESAN CENTRE ON \nTUESDAY, 29TH JUNE, 1982 \nPRESENT: Most Reverend T.F. Little, D.O., K.B.E. \nMost Reverend E.G. Perkins, D.O., V.G. P.P. \nMost Reverend J.P. O'Connell, D.O., V.G., P.P. \nReverend Mgr. P.J. Connors, D.C.L., V.G. \nReverend Mgr. J. Murray, E.V., P.P. \nVery Reverend T.E. Brophy, E.V., P.P. \nReverend J. Mullally, P.P. \nReverend P. Dalton. \nReverend M. Casey. \nReverend A. Feeney. \nReverend J. Grech. \nAPOLOGIES: Most Reverend J.A. Kelly, D.O., V.G., P.P. \nReverend N. Coghlan, P.P. \nReverend W.A. O'Driscoll, P.P. \nMinutes of the meeting held on Tuesday, 25th May, 1982, \nwere read and confirmed after it was noted that in No.3, \nCorpus Christi College, final line, \"excessive\" should \nread \"exhaustive\". \n1. Parish of Healesville: Father John McCarter,P.P. \nhas presented a letter of resignation from his appointment \nas Parish Priest of Healesville. It was agreed that his \nresignation should be accepted on the understanding that \nmedical advice supports his resignation. The Parish of \nHealesville is to be advertised as being vacant in the \nnext circular of the Vicar General. Father McCarter intends \nto reside as a boarder at Reservoir. He is to receive an \nappointment as Pastor Emeritus. The Vicar General is to \nmake arrangements with the Priests' Renumeration Fund for \nan appropriate living allowance. \n2. Father J. Scarborough: Approval was given for \nFather Scarborough to take up residence as Chaplain at \nSt. John of God Hospital, Brighton. He is also to be \nappointed as Pastor Emeritus as from 17th July, 1982. The \nVicar General is to discuss with Father Scarborough, the \nPriests' Renumeration Fund and the Hospital administration \nsuitable financial arrangments for Father's living allowance \nand stipend. \nCTJH.221.06058.0014\n\n- 2 -\n3. Parish of Croydon: Father T. Pidoto is to be \nappointed Assistant Priest in the Parish of Croydon upon \nthe departure of Father John Hannon. At the present \nmoment Father Pidoto is serving as Assistant Priest in the \nParish of Templestowe. \n4. Parish of Melton: Fathers John Mullally and \nPaul Dalton presented a report in which they recommended \na division of the Parish of Melton with the establishment \nof a new Parish at South Melton in January, 1983. It was \nagreed in principle, by the Consultors that the Parish of \nSouth Melton be erected in January, 1983. Attention must \nalso be given to the retention of an Assistant Priest in \nthe Parish of Melton when the division takes place. \n5. Parish of Clayton: Father Dalton informed the \nConsultors that a meeting of the sub-committee with \ninterested clergy has yet to be convened. \n6. Parish of East Frankston: The Vicar General, \nMonsignor P. Connors tabled a report on a recent visit of \nBishop Kelly and himself to the Parish of East Frankston. \nIt was agreed that final recommendations could not be \nma~ein the absence of Bishop Kelly. \n7. Chaplain of the Catholic Deaf Community: \nFather Phillip O'Donnell is to be approached by \nFather Anthony Feeney to ascertain his willingness to \naccept an appointment as Chaplain to the Catholic Deaf \nCommunity in 1983. \n8. Chaplain of Corrective Services: Very Reverend \nFather Paul Duffy, S.J., is to be approached by the \nArchbishop to indicate the availability of Peter Norden, S.J., \nas a successor to Father John Brosnan for~ a fixed term. \nThe Consultors agreed that Father Norden had shown positive \nsigns of a special charism for this Ministry. \n9. Corpus Christi College: The Consultors took \nthe view that Father Jim Briglia and Thomas Brophy should \nnot be considered for appointment as Moderators for men \nin the first years of their seminary training. Father Victor \nFarrugia might also be added to the list presented by the \nseminary staff. The Consultors were also of the view that \nFather Peter Fulton should not be excluded because of his \nphysical disability. The Archbishop thanked the Consultors \nfor their advice in this very important matter. \nCTJH.221.06058.0015\n\n- 3 -\n10. Hospital Chaplaincy Service: The Vicar General, \nMonsignor P. Connors tabled a list of possible Hospital \nChaplains which had been drawn up by Father John McEntee \nand himself. The list is yet to receive the attention of \nthe Episcopal Vicar for Social Welfare. The matter will \nbe placed on the agenda for the next meeting. \n11. Director of Renewal Programme: Once again, \ndiscussion was directed towards the nature of the programme. \nThe Consultors suggested that Fathers John O'Reilly, P.P. \nand Michael Fitzpatrick, P.P., would be suitable choices \nas Directors who could examine the feasibility of the \nproject. \n12. Parish of Meredith: Monsignor James Murray \ninformed the Consultors that there had been no developments \nin the Parish during the past month. \n13. Parish of Sunbury: It was agreed that the \npersonnel situation in the Parish of Sunbury requires \nconstant review. \n14. Melbourne Overseas Mission: The Archbishop \ntabled a letter from Archbishop Copas in which he sought \nrenewal of appointments for Fathers J. Flynn and P. Harvey, \nalthough he suggested that in future appointments of \nPriests as Melbourne Overseas Missionaries in Papua New Guinea \nshould be for a fixed time. It was noted that this was \nalways the intention of the Archbishop when Priests were \nsent to overseas~issionary appointments. It was agreed \nthat Fathers Flynn and Harvey should remain in their \npresent appointments. \n15. Overseas Studies: Although little time was \ndevoted to this topic it was noted that the area of moral \ntheology still requires attention. \n16. Director, Pastoral Formation: Father Eric Hodgens \nhas indicated his wish to be relieved of his present \nappointment. The Consultors nominated Fathers J.J. Briglia \nand P. Matheson and D. Minogue for consideration as his \nsuccessors. \nCTJH.221.06058.0016\n\n- 4 -\n17. Application of a Vietnamese Priest: The Archbishop \ninformed the Consultors that a Vietnamese Priest, who is at \npresent, in a refugee camp in Indonesia wished to come to \nAustralia. More information is required concerning the \nPriest before further consideration can be given to this \nmatter. \n18. Parish of Scoresby: Bishop Perkins has received \na letter from the Parish Council requesting the appointment \nof an Assistant Priest. It was agreed that high priority \nshould be given to the pastoral needs of this Parish. \n19. Director of Catholic Relief Office: As a \nsuccessor to Father Len Thomas the Consultors recommended \nthat Father Brian Cosgriff be approached. \nThe next meeting of the Consultors is to take \nplace in the Archbishop's Board Room at 2 .. m. on Thursday, \n29th July, 1982. \nCTJH.221.06058.0017\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06058.0014",
+        "CTJH.221.06058.0015",
+        "CTJH.221.06058.0016",
+        "CTJH.221.06058.0017"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06058.0014",
+        "CTJH.221.06058.0015",
+        "CTJH.221.06058.0016",
+        "CTJH.221.06058.0017"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "refugee"
+      ],
+      "agency_names": [
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<17C3984DFD2EA82BB38280858EB86A5E><9649D312E0A4594B93A1B4DDAB746953>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "MINUTES OF THE MEETING OF THE BOARD OF DIOCESAN CONSULTORS HELD AT THE DIOCESAN CENTRE ON"
+    ]
+  },
+  "analysis_fingerprint": "cfd0a5f48e818006ca705e8a350060cdc21e78553eca3876b992a1f1e3e36bca",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\98\\9865625e33da2113eb4e3f967f3df608a23420b9e5034a33c7162cee5b4aeda9.v001.json"
+}

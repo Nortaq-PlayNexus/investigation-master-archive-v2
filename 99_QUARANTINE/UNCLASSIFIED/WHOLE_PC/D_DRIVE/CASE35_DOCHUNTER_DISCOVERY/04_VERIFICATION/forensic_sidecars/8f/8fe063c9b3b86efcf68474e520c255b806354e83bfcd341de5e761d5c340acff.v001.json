@@ -1,0 +1,158 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796158347.4780946,
+  "sha256": "8fe063c9b3b86efcf68474e520c255b806354e83bfcd341de5e761d5c340acff",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0012_R.pdf",
+    "name": "CTJH.222.01020.0012_R.pdf",
+    "size": 408650,
+    "mtime": 1795424469.6273487,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0012_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0012_R.pdf",
+      "retrieved_at": "2026-12-01T20:52:27Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0012_R.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01020.0012_R",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01020.0012_R.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01020.0012_R.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 408650,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      "¡°J⁄Û³åL¨Fł¹˙Ž^Õ",
+      {
+        "hex": "1cc6add6c84ec4409470aee938f935a6",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/CreationDate": "D:20151111184357+11'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20151111184357+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "11/11/2015",
+      "/iCourts.Stamper.Time": "6:45 PM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-11T07:43:57",
+      "xmp_modify_date": "2015-11-11T07:43:57",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-11-11T07:43:57",
+      "xmpmm_document_id": "uuid:bd4d82d9-3f71-4c9b-b9a0-33bd1164fb18",
+      "xmpmm_instance_id": "uuid:0fe47dfe-4559-4686-b442-23a81a8ca01d",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1195,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.0,
+            "top": 861.0,
+            "width": 631.0,
+            "height": 874.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 618.0,
+            "top": 861.0,
+            "width": 631.0,
+            "height": 874.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "224320fb7f36fb12e5608a3b31fe35adb5f4d5d40de3232f898fe8a38a0fbd86",
+    "text_chars": 1195,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8f\\8fe063c9b3b86efcf68474e520c255b806354e83bfcd341de5e761d5c340acff.v001.txt",
+    "text": ".. \nRev. P. L. Searson \nPari5h Priest \n100 Power Rd., \nPOVE1?0N. \nDear Father Searson, \nREDACTED \nGLEN WAVERLEY. \n25.9.86. \nI wish to advise you, after many months of prayer and \nthought, that I will be ~esigning my position as \nPrincipal of Holy Family Primary School, Doveton at the \nend of the 1986 school year. \nI have made this decision taking into account many \nreasons. The major reason for my decision is that I feel \nthere now exists irreconcilable differences between you \nand your understanding of my role as Principal of Holy \nFamily Primary School, and between that which I believe \nto be my role. \nI feel that to continue as Principal of the school in \n1987 at a time when I believe these differences to be so \nsignificant that the well being of the community may be \nat risk, is not responsible on my part. I think that \nthese differences reflect a fundamental disparity between \nour understandings of the nature, organistaion and \nadministration of the Catholic Primary School. \nI would like to take this opportunity of wishing you well \nas you proceed with the process o[ selecting a Principal \nfor the school for 1987. \nYous in Chri.st, \nGraeme Sleema n. \nCTJH.222.01020.0012_R",
+    "text_excerpt": ".. \nRev. P. L. Searson \nPari5h Priest \n100 Power Rd., \nPOVE1?0N. \nDear Father Searson, \nREDACTED \nGLEN WAVERLEY. \n25.9.86. \nI wish to advise you, after many months of prayer and \nthought, that I will be ~esigning my position as \nPrincipal of Holy Family Primary School, Doveton at the \nend of the 1986 school year. \nI have made this decision taking into account many \nreasons. The major reason for my decision is that I feel \nthere now exists irreconcilable differences between you \nand your understanding of my role as Principal of Holy \nFamily Primary School, and between that which I believe \nto be my role. \nI feel that to continue as Principal of the school in \n1987 at a time when I believe these differences to be so \nsignificant that the well being of the community may be \nat risk, is not responsible on my part. I think that \nthese differences reflect a fundamental disparity between \nour understandings of the nature, organistaion and \nadministration of the Catholic Primary School. \nI would like to take this opportunity of wishing you well \nas you proceed with the process o[ selecting a Principal \nfor the school for 1987. \nYous in Chri.st, \nGraeme Sleema n. \nCTJH.222.01020.0012_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01020.0012_R"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01020.0012_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "reflect"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "redacted"
+      ]
+    },
+    "markers": [
+      "redacted"
+    ],
+    "title_candidates": [
+      "Rev. P. L. Searson"
+    ]
+  },
+  "analysis_fingerprint": "6eff4d73e629aaaf41a116071b5665bde4367b21a7311edd11cc09ae84d18b11",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\8f\\8fe063c9b3b86efcf68474e520c255b806354e83bfcd341de5e761d5c340acff.v001.json"
+}

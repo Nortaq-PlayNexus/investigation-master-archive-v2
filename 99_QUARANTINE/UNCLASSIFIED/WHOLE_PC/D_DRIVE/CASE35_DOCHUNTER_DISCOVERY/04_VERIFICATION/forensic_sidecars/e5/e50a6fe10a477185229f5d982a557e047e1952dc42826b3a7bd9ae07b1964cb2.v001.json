@@ -1,0 +1,172 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796160166.8584054,
+  "sha256": "e50a6fe10a477185229f5d982a557e047e1952dc42826b3a7bd9ae07b1964cb2",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\IND.0330.001.0001_R.pdf",
+    "name": "IND.0330.001.0001_R.pdf",
+    "size": 643700,
+    "mtime": 1795424865.8426447,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e350d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/IND.0330.001.0001_R.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\IND.0330.001.0001_R.pdf",
+      "retrieved_at": "2026-12-01T21:22:46Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/IND.0330.001.0001_R.pdf"
+    ],
+    "archival_identifiers": [
+      "IND.0330.001.0001_R"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.5",
+    "bytes": 643700,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 1,
+    "trailer_id": [
+      {
+        "hex": "faed9fb44c4cdaeed16ee51b014f7067",
+        "truncated": false
+      },
+      {
+        "hex": "6a9a92c5dcdbbd48a4df160b9a60dc4a",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "shelley.napper",
+      "/CreationDate": "D:20151124113913+11'00'",
+      "/Creator": "PScript5.dll Version 5.2.2",
+      "/ModDate": "D:20151124113949+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/Title": "IND.0330.001.0001.riv",
+      "/iCourts.Stamper.Border.Width": "13",
+      "/iCourts.Stamper.Date": "24/11/2015",
+      "/iCourts.Stamper.Time": "11:40 AM",
+      "/iCourts.Stamper.Version": "iCourtsStamper, Version=1.0.0.8, Culture=neutral, PublicKeyToken=null"
+    },
+    "xmp": {
+      "dc_title": {
+        "x-default": "IND.0330.001.0001.riv"
+      },
+      "dc_creator": [
+        "shelley.napper"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-24T00:39:13",
+      "xmp_modify_date": "2015-11-24T00:39:49",
+      "xmp_creator_tool": "PScript5.dll Version 5.2.2",
+      "xmp_metadata_date": "2015-11-24T00:39:49",
+      "xmpmm_document_id": "uuid:7e5e4ed9-7a13-496d-ab65-9f0891056205",
+      "xmpmm_instance_id": "uuid:ed7f067b-6d7f-4cdb-83c5-90ede6176881",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1929,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          },
+          "crop_box": {
+            "left": -13.0,
+            "bottom": -13.0,
+            "right": 608.22,
+            "top": 855.0,
+            "width": 621.22,
+            "height": 868.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "9ab866f62a281c1314e96bbe6c3e5e15d404fb093a27e318a03d7242608598ac",
+    "text_chars": 1929,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e5\\e50a6fe10a477185229f5d982a557e047e1952dc42826b3a7bd9ae07b1964cb2.v001.txt",
+    "text": "Liz & Phil \nFrom: REDACTED \nSent: Wednesday, 28 November 2012 3:00 PM \nTo: REDACTED \nSubject: Fwd: Strictly private and confidential to Bishop Peter Connors - from Phil O'Donnell \nBegin forwarded message: \nFrom: Peter Connors REDACTED \nSubject: Re: Strictly private and confidential to Bishop Peter Connors \n- from Phil O'Donnell \nDate: 28 November 2012 2:54:48 PM AEDT \nTo: REDACTED \nDear Phil, !.·, \nI have make a quick read of your submission which came through to me from the Bishop's \nOffice through the Secretary to the Bishop. \nAs you may have expected, I have been devoting several hours if not days to reading through \nsome of the goings on in Ballarat diocese before I came in 1997. After meeting with more \nthan fifty victims face to face, I have a fairly good idea of the tremendous harm that has been \ndone to them and to all related to them,. 4 \n.# Your summary of the matter of Bill Baker rings true for me. The only comment that I would \nwish to make is that I thought that the two qualified men from Gladstone Park came to my \noffice as Vicar General. When they told me of the nature of their concern, I immediately \nreferred them to the Archbishop which was my action when it concerned the actions of a \npriest. I do have recollections of meeting with the parents of the victim. I have always felt \nthat the uncle of the victim who is renowned at ACK was always rather cool to me. And I \ncannot blame him for that. \nI expect that I shall be called to comment on the administration of Frank Little. Don't quote \nme, but Frank · ifficult to be strong with priests. He was aware of the \nexperience of his best friend, at the hands of He did want to \nbe likened to t at sty e o a · ·strati on. I am afraid that Ron Mulkearns come from the \nsame stable. \nONe day I shall really be retired. In the meantime, I hope that I can make a difference. \nWith kind regards, \nPeter \nBishop Peter Connors \n1 \nIND.0330.001.0001_R",
+    "text_excerpt": "Liz & Phil \nFrom: REDACTED \nSent: Wednesday, 28 November 2012 3:00 PM \nTo: REDACTED \nSubject: Fwd: Strictly private and confidential to Bishop Peter Connors - from Phil O'Donnell \nBegin forwarded message: \nFrom: Peter Connors REDACTED \nSubject: Re: Strictly private and confidential to Bishop Peter Connors \n- from Phil O'Donnell \nDate: 28 November 2012 2:54:48 PM AEDT \nTo: REDACTED \nDear Phil, !.·, \nI have make a quick read of your submission which came through to me from the Bishop's \nOffice through the Secretary to the Bishop. \nAs you may have expected, I have been devoting several hours if not days to reading through \nsome of the goings on in Ballarat diocese before I came in 1997. After meeting with more \nthan fifty victims face to face, I have a fairly good idea of the tremendous harm that has been \ndone to them and to all related to them,. 4 \n.# Your summary of the matter of Bill Baker rings true for me. The only comment that I would \nwish to make is that I thought that the two qualified men from Gladstone Park came to my \noffice as Vicar General. When they told me of the nature of their concern, I immediately \nreferred them to the Archbishop which was my action when it concerned the actions of a \npriest. I do have recollections of meeting with the parents of the victim. I have always felt \nthat the uncle of the victim who is renowned at ACK was always rather cool to me. And I \ncannot blame him for that. \nI expect that I shall be called to comment on the administration of Frank Little. Don't quote \nme, but Frank · ifficult to be strong with priests. He was aware of the \nexperience of his best friend, at the hands of He did want to \nbe likened to t at sty e o a · ·strati on. I am afraid that Ron Mulkearns come from the \nsame stable. \nONe day I shall really be retired. In the meantime, I hope that I can make a difference. \nWith kind regards, \nPeter \nBishop Peter Connors \n1 \nIND.0330.001.0001_R"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "IND.0330.001.0001_R"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [
+        "28 November 2012"
+      ],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [
+        "To: REDACTED"
+      ],
+      "pdf_trailer_ids": [],
+      "markers": [
+        "confidential",
+        "redacted"
+      ]
+    },
+    "markers": [
+      "confidential",
+      "redacted"
+    ],
+    "title_candidates": [
+      "IND.0330.001.0001.riv",
+      "{'x-default': 'IND.0330.001.0001.riv'}",
+      "Liz & Phil From: REDACTED"
+    ]
+  },
+  "analysis_fingerprint": "dfdfce073bd7182b752132abe64540dcdb86a07112e8803458783f22b703d393",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\e5\\e50a6fe10a477185229f5d982a557e047e1952dc42826b3a7bd9ae07b1964cb2.v001.json"
+}

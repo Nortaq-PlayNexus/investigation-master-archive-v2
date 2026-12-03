@@ -1,0 +1,130 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796145367.1520205,
+  "sha256": "25b1b4286ea2ab66b6303fec9401eb4234f3acff8bca7829fdaa3b421f942127",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0170.pdf",
+    "name": "COM.0172.0001.0170.pdf",
+    "size": 10721,
+    "mtime": 1795421784.4290998,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e340a25e4e3cfd20a31"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0170.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\COM.0172.0001.0170.pdf",
+      "retrieved_at": "2026-12-01T17:16:07Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/COM.0172.0001.0170.pdf"
+    ],
+    "archival_identifiers": [
+      "COM.0172.0001.0170"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.4",
+    "bytes": 10721,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": null,
+    "metadata": {
+      "/ModDate": "D:20120823114609+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/Producer": "CVISION Technologies",
+      "/CreationDate": "Wed Aug 22 13:05:21 2012\n",
+      "/Title": "",
+      "/Author": "",
+      "/Subject": "",
+      "/Keywords": ""
+    },
+    "xmp": {},
+    "structure": {
+      "image_pages": 0,
+      "image_count": 1,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 868,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.0,
+            "top": 843.0,
+            "width": 596.0,
+            "height": 843.0
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "3e59a2ea55d782f018c3bfbcfefb866feea3095dd8deb4da23b81854728051ff",
+    "text_chars": 868,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\25\\25b1b4286ea2ab66b6303fec9401eb4234f3acff8bca7829fdaa3b421f942127.v001.txt",
+    "text": "ALL ABOUT FATHER\nI feelvery uncomfortable andwould like othersand me to havetheirown privacy. And Ithink Fathershould not stick hisnose intoother peoplesbusiness. Also Ï declarethat father shouldnot forcegrade fives andsixes to serve. Ithink that he shouldnot make uswork, but wecan only, I said ONLY ifwe want too.\nAnd he shouldnot expect familiesnot mentioninganypeople to invite,himself for dinner.\nI think he isgay\nI think that sometingis rong about him.\nI think father needsmedical help\nHe makes me feelscared\nHe makes me uncofterbel\nHE IS MAD\nI want to tell himwhat I think\nI want to talk toall teachers\n(this child wrote\nmore on another\nsheet )\nI think fathershould not be in thisschool because heforces us toserve. And he says ifwe don't serve hesays that we are not\ntrue christians. Ifeel as thow I have toserve;\nI also feelvery uncomftable\nCOM.0172.0001.0170",
+    "text_excerpt": "ALL ABOUT FATHER\nI feelvery uncomfortable andwould like othersand me to havetheirown privacy. And Ithink Fathershould not stick hisnose intoother peoplesbusiness. Also Ï declarethat father shouldnot forcegrade fives andsixes to serve. Ithink that he shouldnot make uswork, but wecan only, I said ONLY ifwe want too.\nAnd he shouldnot expect familiesnot mentioninganypeople to invite,himself for dinner.\nI think he isgay\nI think that sometingis rong about him.\nI think father needsmedical help\nHe makes me feelscared\nHe makes me uncofterbel\nHE IS MAD\nI want to tell himwhat I think\nI want to talk toall teachers\n(this child wrote\nmore on another\nsheet )\nI think fathershould not be in thisschool because heforces us toserve. And he says ifwe don't serve hesays that we are not\ntrue christians. Ifeel as thow I have toserve;\nI also feelvery uncomftable\nCOM.0172.0001.0170"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "COM.0172.0001.0170"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "ALL ABOUT FATHER I feelvery uncomfortable andwould like othersand me to havetheirown privacy. And Ithink Fathershould not stick hisnose intoother peoplesbusiness. Also Ï declarethat father shouldnot forcegrade fives andsixes to serve. Ithink that he shouldnot make uswork, but wecan only, I said ONLY ifwe want too"
+    ]
+  },
+  "analysis_fingerprint": "54d41552d200b3106e9b0450e22178088cbab5cc9844fcc50aedd3edf3698720",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\25\\25b1b4286ea2ab66b6303fec9401eb4234f3acff8bca7829fdaa3b421f942127.v001.json"
+}

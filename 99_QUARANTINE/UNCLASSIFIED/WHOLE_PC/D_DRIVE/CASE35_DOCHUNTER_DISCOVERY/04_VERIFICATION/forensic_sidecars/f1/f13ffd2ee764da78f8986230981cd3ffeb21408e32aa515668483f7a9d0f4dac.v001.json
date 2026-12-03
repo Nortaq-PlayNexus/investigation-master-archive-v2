@@ -1,0 +1,208 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796157432.0038042,
+  "sha256": "f13ffd2ee764da78f8986230981cd3ffeb21408e32aa515668483f7a9d0f4dac",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01005.0126.pdf",
+    "name": "CTJH.222.01005.0126.pdf",
+    "size": 893996,
+    "mtime": 1795424189.7933433,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01005.0126.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01005.0126.pdf",
+      "retrieved_at": "2026-12-01T20:37:11Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01005.0126.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.222.01005.0126",
+      "CTJH.222.01005.0127",
+      "CTJH.222.01005.0128",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.222.01005.0126.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.222.01005.0126.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 893996,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      {
+        "hex": "a1628358315bfc4b1665e6685ec340fb",
+        "truncated": false
+      },
+      "DV¯É²ł˘L¯\rn`×Ôº\f"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20150715123004+10'00'",
+      "/ModDate": "D:20150720200454+10'00'",
+      "/Producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0126",
+      "/csft_bates_NumEnd": "0128"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "iTextSharp™ 5.4.3 ©2000-2013 1T3XT BVBA (AGPL-version)",
+      "xmp_create_date": "2015-07-15T02:30:04",
+      "xmp_modify_date": "2015-07-20T10:04:54",
+      "xmp_metadata_date": "2015-07-20T10:04:54",
+      "xmpmm_document_id": "uuid:cb01f2c8-410c-4057-bd78-887d8c8c76f9",
+      "xmpmm_instance_id": "uuid:850a5d0a-7434-4492-b2cc-6d8220462c34",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1233,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 1385,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 384,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 595.44,
+            "top": 842.16,
+            "width": 595.44,
+            "height": 842.16
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "b41b48d7bc10d2237b525c7cd68beb7045a381cba8da000eb327ead7a4a0df13",
+    "text_chars": 3004,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f1\\f13ffd2ee764da78f8986230981cd3ffeb21408e32aa515668483f7a9d0f4dac.v001.txt",
+    "text": "Private and Confidential \nADDENDUM TO REPORT \nOF P.J. O'CALLAGHAN a.c. \nRE: CARMEL RAFFERTY \nI have been asked to make an apportionment of responsibility between the Archdiocese \nand the Catholic Education Office (CEO) for the payment of $150,000 which I \nrecommended be paid ex gratia to Ms Rafferty. \nOnce again, the similarity between the situation of Ms Carmel Rafferty and that of Mr \nGraeme Sleeman is relevant. \nI understand that following my report in respect of Sleeman entitled \"The Parish Priest \nand the Principal\" and my letters of recommendation to the Archbishop, it was agreed \nbetween the Archdiocese and the CEO, that the burden of the payment to Graeme \nSleeman should be shared equally between the Archdiocese and the CEO. Had I been \nasked to make an apportionment in that case, I believe that would also have been my \nrecommendation. Because, as I have stated in my report, there is a great similarity \nbetween the positions of Mr Sleeman, and Ms Rafferty, my recommendation is that \nresponsibility be apportioned equally. \nIt will be appreciated that in neither case have I found the Archdiocese or the CEO in \nbreach of a duty of care. However the reason for my recommending an ex gratia \nCTJH.222.01005.0126\n\n2 \npayment in the case of Ms Rafferty, is that she was employed by Fr Searson through J \nthe CEO, and the stress and strain occasioned by the conduct of Searson, compelled II \nher to resign as it did Sleeman. \nSimilarly with Sleeman, Ms Rafferty was unable to obtain employment. \nIt is now known that the many suspicions held by the CEO and the Archdiocese and \nSleeman and Rafferty of the conduct of Searson, were justified, by the establishment of \nthe complaint of AB, and others. I will not be surprised if iin the future, other complaints \nare r:nade about Searson during what I will call the years of Sleeman and Rafferty. As I \nstated in my letters to the Archbishop in regard to Sleeman,had it been the case that the \ncomplaints about Searson could have been established at the time Rafferty was \nemployed, I believe that she would probably not have resigned, but rather continued her \ncareer as a teacher in the Catholic Education system. \nAs with Sleeman, Rafferty complained to the Archdiocese in that she wrote to the \nArchbishop and in particular complained to Monsignor Cudmore. Partly in consequence \nof this Searson, in 1993, was given a Canonical warning by Monsignor Cudmore. \nRafferty complained to the Principal Mr Ray Adams, and to other officers in the CEO \nincluding Mr Peter Lalor and Mr Peter Annett. The CEO evidenced its concerns at the \nCTJH.222.01005.0127\n\n3 \nconduct of Searson, by commissioning a report by from Minter Ellison which chronicles \nthe astounding and bizarre misconduct of Searson. \nAccordingly, I consider that the recommendation that the ex gratia payment \nrecommended be paid and apportioned as aforesaid, produces a just and equitable \nresult. \n. ...... ~ ... ~ \nP J O'Callaghan QC \n19th October 2010 \nCTJH.222.01005.0128\n",
+    "text_excerpt": "Private and Confidential \nADDENDUM TO REPORT \nOF P.J. O'CALLAGHAN a.c. \nRE: CARMEL RAFFERTY \nI have been asked to make an apportionment of responsibility between the Archdiocese \nand the Catholic Education Office (CEO) for the payment of $150,000 which I \nrecommended be paid ex gratia to Ms Rafferty. \nOnce again, the similarity between the situation of Ms Carmel Rafferty and that of Mr \nGraeme Sleeman is relevant. \nI understand that following my report in respect of Sleeman entitled \"The Parish Priest \nand the Principal\" and my letters of recommendation to the Archbishop, it was agreed \nbetween the Archdiocese and the CEO, that the burden of the payment to Graeme \nSleeman should be shared equally between the Archdiocese and the CEO. Had I been \nasked to make an apportionment in that case, I believe that would also have been my \nrecommendation. Because, as I have stated in my report, there is a great similarity \nbetween the positions of Mr Sleeman, and Ms Rafferty, my recommendation is that \nresponsibility be apportioned equally. \nIt will be appreciated that in neither case have I found the Archdiocese or the CEO in \nbreach of a duty of care. However the reason for my recommending an ex gratia \nCTJH.222.01005.0126\n\n2 \npayment in the case of Ms Rafferty, is that she was employed by Fr Searson through J \nthe CEO, and the stress and strain occasioned by the conduct of Searson, compelled II \nher to resign as it did Sleeman. \nSimilarly with Sleeman, Ms Rafferty was unable to obtain employment. \nIt is now known that the many suspicions held by the CEO and the Archdiocese and \nSleeman and Rafferty of the conduct of Searson, were justified, by the establishment of \nthe complaint of AB, and others. I will not be surprised if iin the future, other complaints \nare r:nade about Searson during what I will call the years of Sleeman and Rafferty. As I \nstated in my letters to the Archbishop in regard to Sleeman,had it been the case that the \ncomplaints about Searson could have been established at the time Rafferty was \nemployed, I believe that she would probably not have resigned, but rather continued her \ncareer as a teacher in the Catholic Education system. \nAs with Sleeman, Rafferty complained to the Archdiocese in that she wrote to the \nArchbishop and in particular complained to Monsignor Cudmore. Partly in consequence \nof this Searson, in 1993, was given a Canonical warning by Monsignor Cudmore. \nRafferty complained to the Principal Mr Ray Adams, and to other officers in the CEO \nincluding Mr Peter Lalor and Mr Peter Annett. The CEO evidenced its concerns at the \nCTJH.222.01005.0127\n\n3 \nconduct of Searson, by commissioning a report by from Minter Ellison which chronicles \nthe astounding and bizarre misconduct of Searson. \nAccordingly, I consider that the recommendation that the ex gratia payment \nrecommended be paid and apportioned as aforesaid, produces a just and equitable \nresult. \n. ...... ~ ... ~ \nP J O'Callaghan QC \n19th October 2010 \nCTJH.222.01005.0128\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.222.01005.0126",
+        "CTJH.222.01005.0127",
+        "CTJH.222.01005.0128"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.222.01005.0126",
+        "CTJH.222.01005.0127",
+        "CTJH.222.01005.0128"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<A1628358315BFC4B1665E6685EC340FB><4456AFC9B29B184CAF0D6E60D7D4BA0C>",
+        "/ID [<A1628358315BFC4B1665E6685EC340FB> <4456AFC9B29B184CAF0D6E60D7D4BA0C>"
+      ],
+      "markers": [
+        "confidential"
+      ]
+    },
+    "markers": [
+      "confidential"
+    ],
+    "title_candidates": [
+      "Private and Confidential ADDENDUM TO REPORT"
+    ]
+  },
+  "analysis_fingerprint": "88135850a1ca7e34f751401132fd25295ad91eec5af9ab9f791f213de0099c8e",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\f1\\f13ffd2ee764da78f8986230981cd3ffeb21408e32aa515668483f7a9d0f4dac.v001.json"
+}

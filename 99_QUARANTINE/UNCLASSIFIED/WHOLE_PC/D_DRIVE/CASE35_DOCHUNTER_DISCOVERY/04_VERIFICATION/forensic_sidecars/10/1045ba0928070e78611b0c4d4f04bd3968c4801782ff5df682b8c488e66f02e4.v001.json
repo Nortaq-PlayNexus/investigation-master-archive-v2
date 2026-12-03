@@ -1,0 +1,213 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796156044.8239765,
+  "sha256": "1045ba0928070e78611b0c4d4f04bd3968c4801782ff5df682b8c488e66f02e4",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10021.0001.pdf",
+    "name": "CTJH.221.10021.0001.pdf",
+    "size": 173887,
+    "mtime": 1795423794.6062758,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e360d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10021.0001.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10021.0001.pdf",
+      "retrieved_at": "2026-12-01T20:14:04Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10021.0001.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.10021.0001",
+      "CTJH.221.10021.0002",
+      "CTJH.221.10021.0003",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.10021.0001.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.10021.0001.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.6",
+    "bytes": 173887,
+    "encrypted": false,
+    "page_count": 3,
+    "pages_examined": 3,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "Â€®ßŠ§ﬂEı±ë\u0013¦{¾ ",
+      {
+        "hex": "7ebc7f5104165847ba35a90a958e8078",
+        "truncated": false
+      }
+    ],
+    "metadata": {
+      "/Author": "jsalvano",
+      "/CreationDate": "D:20151115084226+11'00'",
+      "/Creator": "ApeosPort-V C4475 T2",
+      "/ModDate": "D:20151124145117+11'00'",
+      "/Producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "/csft_bates_NumBegin": "0001",
+      "/csft_bates_NumEnd": "0003",
+      "/csft_bates_PagesStamped": "1"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_creator": [
+        "jsalvano"
+      ],
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat Pro 11.0.10 Paper Capture Plug-in",
+      "xmp_create_date": "2015-11-14T21:42:26",
+      "xmp_modify_date": "2015-11-24T03:51:17",
+      "xmp_creator_tool": "ApeosPort-V C4475 T2",
+      "xmp_metadata_date": "2015-11-24T03:51:17",
+      "xmpmm_document_id": "uuid:d2f0b185-2292-49c0-9be5-ee7cb80e4b47",
+      "xmpmm_instance_id": "uuid:aee52a83-8349-40fa-961f-8fcf7b403cd6",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 3,
+      "text_pages": 3,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 2747,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 596.88,
+            "top": 843.48,
+            "width": 596.88,
+            "height": 843.48
+          },
+          "crop_box": {
+            "left": 0.720001,
+            "bottom": 0.720001,
+            "right": 596.16,
+            "top": 843.12,
+            "width": 595.439999,
+            "height": 842.399999
+          }
+        },
+        {
+          "page": 2,
+          "text_chars": 2397,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.68,
+            "top": 844.56,
+            "width": 598.68,
+            "height": 844.56
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 1.08,
+            "right": 596.88,
+            "top": 843.48,
+            "width": 595.4399999999999,
+            "height": 842.4
+          }
+        },
+        {
+          "page": 3,
+          "text_chars": 1962,
+          "has_text": true,
+          "image_count": 1,
+          "rotation": 0,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 598.68,
+            "top": 844.56,
+            "width": 598.68,
+            "height": 844.56
+          },
+          "crop_box": {
+            "left": 1.44,
+            "bottom": 1.08,
+            "right": 596.88,
+            "top": 843.48,
+            "width": 595.4399999999999,
+            "height": 842.4
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "0aad4394a0a59cf150bb7737585337170b86b1b28a8e104be6cacf3f0e8ac542",
+    "text_chars": 7108,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\10\\1045ba0928070e78611b0c4d4f04bd3968c4801782ff5df682b8c488e66f02e4.v001.txt",
+    "text": "CTJH.221.10021.0001\n4. SECOND RITE OF RECONCILIATION \nPriests of the Province are warmly invited to celebration of the Second Rite of \nReconciliation in Corpus Christi College chapel at 8pm. on Monday, 7 August. \nSupper will follow. Overnight accommodation is available. Please contact the \nCollege office (9544 5933) to make a reservation. If anyone would like to spend the \nday at the College, he would be most welcome and could use the library, arrange to \nmeet members of his support group, meet the students or just have a \"rest\" day. \n5. CODE OF ETHICS FOR CLERGY \nEnclosed is the final and definitive draft of the Code of Ethics. The Archbishop \nadvised at the Meeting of the Senate of Priests on 13 June that the Code is official \nArchdiocesan policy, effective immediately. \n6. WORLD WAR II REMEMBRANCE \nThe State Secretary of The Returned and Services League of Australia has asked that \nSunday, 13 August be an occasion for thanksgiving prayers to mark the 50th \nAnniversary (15 August, 1945) of the cessation of hostilities in World War II. \nThere will be many members of our parishes for whom this will be a most significant \noccasion because of their own personal involvement in the wartime events. For \nyounger people it is important as an occasion to give thanks to God for the freedom \nand peace that we enjoy today. I would ask that you incorporate this theme in the \nliturgy for that Sunday and in particular, where it is appropriate, include the local \nR.S.L. Club and members in the planning of and participation in that liturgy. \n7. DIOCESAN CONFERENCE FOR ALTAR SERVERS \nThere will be a Diocesan Conference for Altar Servers in years 6 & 7 from 24-29 \nSeptember, 1995 at St Bede's College, Mentone. Further information will be \nincluded in the July mailing. \n8. TRIBUNAL INFORMATION BROCHURE \nAn updated edition of the Tribunal Information Brochure is included. It answers \nmany of the most commonly asked questions concerning the operation of the \nTribunal and the process of an ammlment application. Parishes may photocopy this \nfor distribution to inquirers. Priests may find this useful for their own background \ninformation in advising parishioners who have suffered the breakdown of their \nmarriage. \n9. EUTHANASIA DEBATE \nYou are strongly urged to include the following notice in your parish bulletin: \"The \nCaroline Chisholm Centre fi!r Health Ethics is supported by Catholic Hospitals in \nVictoria. It will be launched in the Lecture Theatre of Mercy Hospital for Women on \n20 July at 8pm. Rev Dr Norman Ford SDB and Dr Helga Khuse will present two \nsides of the argument on legalising euthanasia. Dr Peter Beaumont will give view \npoint of the medical profession. All interested persons are welcome to attend.\" \n2 \nCTJH.221.10021.0002\nAPPENDIX 'I \nCODE OF ETIIlCS FOR CLERGY \nPreamble \nBishops, Priests and Deacons are aware of their sacred calling as servants of \nGod, and accept pastoral responsibility and accountability for the people \nentrusted to their care. \nBecause responsible clergy are \"cooperators in carrying out God's saving plan\" \n(Presbyterorum Ordinis para.22], they are agents of healing and redemption. \nIt is expected they will exercise their public ministry in accord with a \nprofessional code or ethics intended to free them for apostolic service. Acting \nin such a way will enable the public to have faith and confidence in their \nvocation and in the ministry of the Church. \nl. Responsible clergy are aware of their obligation to adhere to the Seal in \nconfessional matters. \n2. Responsible clergy are aware that the sexual exploitation of family, colleagues, \ndirectees, parishioners, employees, or cmmselees abuses the trust, power, and \nauthority of their pastoral position. \n3. Responsible clergy are aware of the long-term effects of all forms of \nmanipulation, sexual exploitation or emotional domination. They also seek to \nhelp victims cope with such damage through every available means. \n4. Responsible clergy are aware that repeated comments, gestures, or physical \ncontacts of an overt/covert sexual nature and immorality are culpable under \nstate and church law, and that they themselves always bear final responsibility \nfor their actions. \n5. Responsible clergy are aware of and willing to abide by the disciplines and \npolicies outlined in the Interim Procedures to be Followed When a Priest is \nAccused of Sexual Abuse. \n6. Responsible clergy who receive allegations of the sexually exploiting behaviour \nof another priest or person in a position of pastoral leadership have an ethical \nresponsibility to report their knowledge of this behaviour to the appropriate \nchurch authorities. Such allegations should be specific and received from \npeople prepared to reveal their identity to the appropriate authority.· \n7. Responsible clergy when approached by a colleague expressing concerns about \nbis ethical behaviour will ensure he seeks appropriate professional help. \n8. Responsible clergy seek the advice and counsel of other professionals (such as \nthe Vicar General, a canon lawyer, therapist or counsellor] when issues of \nsexual ethics arise in their own ministry. \nCTJH.221.10021.0003\nr· APPENDIX +.2 \n9. Responsible clergy subscribe to Arcl:uliocesan policies, canonical norms, \nprofessional standards, and State Government legislation regarding \n\"Mandatory Reporting\". \n10. Responsible clergy are prudent, alert to potential risks and ambiguous \nphysical contact, and observe appropriate policies regarding the supervision of \nthe disabled, children and youth, etc. \n11. Responsible clergy accept and implement this code in their rttruitment and \nselection of those employed by the Church (e.g. youth/pastoral ministers and \nvolunteers). \n12. Responsible clergy maintain prayer, sacramental life, spiritual direction, \nretreats, adequate support, peer supervision, healthy friendships, study, \nrttreation, and appropriate behaviours and boundaries, which foster spiritual· \ngrowth and psychosexual health. \n13. Responsible clergy use some form of regular supervision, like a support or \nreview group, pastoral team, competent colleague, spiritual guide, or paid \nprofessional, in order to maintain objectivity and accountability in their \npastoral practice. \n14. Responsible clergy accept responsibility for acqwrmg the competence \nnecessary for effective pastoral practice, and maintain their ongoing personal \ndevelopment and spiritual growth. \n15. Other persons who occupy positions of pastoral leadership in support of or in \nplace of responsible clergy are also expected to act by this Code. \nlo preparing this code we harve referred to the \"\"\"\"\"\"I professiomll statements of ethical principles and the \nfollowing pnblicatioos: \nA Code of Ethics for Spirilw!l Diredors \nAmerican Association of Pastor.ol Cooimselors \nClergy Sexual Ethics (JPCP: United Methodists, USA, 1993) \nAmerican Psychiatric Association \nAlmstr.olian Nursing Incorporated Draft Code of Cmidnd for N\"\"\"\"' \nThe International Code of Ethics for Medical Praditioners \n\"From Pain lo Hone\" [Canadian Conference of Catholic Bishops] \n(Draft June 1995) \n2 ",
+    "text_excerpt": "CTJH.221.10021.0001\n4. SECOND RITE OF RECONCILIATION \nPriests of the Province are warmly invited to celebration of the Second Rite of \nReconciliation in Corpus Christi College chapel at 8pm. on Monday, 7 August. \nSupper will follow. Overnight accommodation is available. Please contact the \nCollege office (9544 5933) to make a reservation. If anyone would like to spend the \nday at the College, he would be most welcome and could use the library, arrange to \nmeet members of his support group, meet the students or just have a \"rest\" day. \n5. CODE OF ETHICS FOR CLERGY \nEnclosed is the final and definitive draft of the Code of Ethics. The Archbishop \nadvised at the Meeting of the Senate of Priests on 13 June that the Code is official \nArchdiocesan policy, effective immediately. \n6. WORLD WAR II REMEMBRANCE \nThe State Secretary of The Returned and Services League of Australia has asked that \nSunday, 13 August be an occasion for thanksgiving prayers to mark the 50th \nAnniversary (15 August, 1945) of the cessation of hostilities in World War II. \nThere will be many members of our parishes for whom this will be a most significant \noccasion because of their own personal involvement in the wartime events. For \nyounger people it is important as an occasion to give thanks to God for the freedom \nand peace that we enjoy today. I would ask that you incorporate this theme in the \nliturgy for that Sunday and in particular, where it is appropriate, include the local \nR.S.L. Club and members in the planning of and participation in that liturgy. \n7. DIOCESAN CONFERENCE FOR ALTAR SERVERS \nThere will be a Diocesan Conference for Altar Servers in years 6 & 7 from 24-29 \nSeptember, 1995 at St Bede's College, Mentone. Further information will be \nincluded in the July mailing. \n8. TRIBUNAL INFORMATION BROCHURE \nAn updated edition of the Tribunal Information Brochure is included. It answers \nmany of the most commonly asked questions concerning the operation of the \nTribunal and the process of an ammlment application. Parishes may photocopy this \nfor distribution to inquirers. Priests may find this useful for their own background \ninformation in advising parishioners who have suffered the breakdown of their \nmarriage. \n9. EUTHANASIA DEBATE \nYou are strongly urged to include the following notice in your parish bulletin: \"The \nCaroline Chisholm Centre fi!r Health Ethics is supported by Catholic Hospitals in \nVictoria. It will be launched in the Lecture Theatre of Mercy Hospital for Women on \n20 July at 8pm. Rev Dr Norman Ford SDB and Dr Helga Khuse will present two \nsides of the argument on legalising euthanasia. Dr Peter Beaumont will give view \npoint of the medical profession. All interested persons are welcome to attend.\" \n2 \nCTJH.221.10021.0002\nAPPENDIX 'I \nCODE OF ETIIlCS FOR CLERGY \nPreamble \nBishops, Priests and Deacons are aware of their sacred calling as servants of \nGod, and accept pastoral responsibility and accountability for the people \nentrusted to their care. \nBecause responsible clergy are \"cooperators in carrying out God's saving plan\" \n(Presbyterorum Ordinis para.22], they are agents of healing and redemption. \nIt is expected they will exercise their public ministry in accord with a \nprofessional code or ethics intended to free them for apostolic service. Acting \nin such a way will enable the public to have faith and confidence in their \nvocation and in the ministry of the Church. \nl. Responsible clergy are aware of their obligation to adhere to the Seal in \nconfessional matters. \n2. Responsible clergy are aware that the sexual exploitation of family, colleagues, \ndirectees, parishioners, employees, or cmmselees abuses the trust, power, and \nauthority of their pastoral position. \n3. Responsible clergy are aware of the long-term effects of all forms of \nmanipulation, sexual exploitation or emotional domination. They also seek to \nhelp victims cope with such damage through every available means. \n4. Responsible clergy are aware that repeated comments, gestures, or physical \ncontacts of an overt/covert sexual nature and immorality are culpable under \nstate and church law, and that they themselves always bear final responsibility \nfor their actions. \n5. Responsible clergy are aware of and willing to abide by the disciplines and \npolicies outlined in the Interim Procedures to be Followed When a Priest is \nAccused of Sexual Abuse. \n6. Responsible clergy who receive allegations of the sexually exploiting behaviour \nof another priest or person in a position of pastoral leadership have an ethical \nresponsibility to report their knowledge of this behaviour to the appropriate \nchurch authorities. Such allegations should be specific and received from \npeople prepared to reveal their identity to the appropriate authority.· \n7. Responsible clergy when approached by a colleague expressing concerns about \nbis ethical behaviour will ensure he seeks appropriate professional help. \n8. Responsible clergy seek the advice and counsel of other professionals (such as \nthe Vicar General, a canon lawyer, therapist or counsellor] when issues of \nsexual ethics arise in their own ministry. \nCTJH.221.10021.0003\nr· APPENDIX +.2 \n9. Responsible clergy subscribe to Arcl:uliocesan policies, canonical norms, \nprofessional standards, and State Government legislation regarding \n\"Mandatory Reporting\". \n10. Responsible clergy are prudent, alert to potential risks and ambiguous \nphysical contact, and observe appropriate policies regarding the supervision of \nthe disabled, children and youth, etc. \n11. Responsible clergy accept and implement this code in their rttruitment and \nselection of those employed by the Church (e.g. youth/pastoral ministers and \nvolunteers). \n12. Responsible clergy maintain prayer, sacramental life, spiritual direction, \nretreats, adequate support, peer supervision, healthy friendships, study, \nrttreation, and appropriate behaviours and boundaries, which foster spiritual· \ngrowth and psychosexual health. \n13. Responsible clergy use some form of regular supervision, like a support or \nreview group, pastoral team, competent colleague, spiritual guide, or paid \nprofessional, in order to maintain objectivity and accountability in their \npastoral practice. \n14. Responsible clergy accept responsibility for acqwrmg the competence \nnecessary for effective pastoral practice, and maintain their ongoing personal \ndevelopment and spiritual growth. \n15. Other persons who occupy positions of pastoral leadership in support of or in \nplace of responsible clergy are also expected to act by this Code. \nlo preparing this code we harve referred to the \"\"\"\"\"\"I professiomll statements of ethical principles and the \nfollowing pnblicatioos: \nA Code of Ethics for Spirilw!l Diredors \nAmerican Association of Pastor.ol Cooimselors \nClergy Sexual Ethics (JPCP: United Methodists, USA, 1993) \nAmerican Psychiatric Association \nAlmstr.olian Nursing Incorporated Draft Code of Cmidnd for N\"\"\"\"' \nThe International Code of Ethics for Medical Praditioners \n\"From Pain lo Hone\" [Canadian Conference of Catholic Bishops] \n(Draft June 1995) \n2 "
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.10021.0001",
+        "CTJH.221.10021.0002",
+        "CTJH.221.10021.0003"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.10021.0001",
+        "CTJH.221.10021.0002",
+        "CTJH.221.10021.0003"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [
+        "referred"
+      ],
+      "agency_names": [
+        "Victoria"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<C2A0AEDF97A794459AB1EB13A67BBE20><7EBC7F5104165847BA35A90A958E8078>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "CTJH.221.10021.0001 4. SECOND RITE OF RECONCILIATION"
+    ]
+  },
+  "analysis_fingerprint": "a54c92ec06d4230e8d624a697b7567bf9651b8b8ae57d8700c6d92dc91d283d3",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\10\\1045ba0928070e78611b0c4d4f04bd3968c4801782ff5df682b8c488e66f02e4.v001.json"
+}

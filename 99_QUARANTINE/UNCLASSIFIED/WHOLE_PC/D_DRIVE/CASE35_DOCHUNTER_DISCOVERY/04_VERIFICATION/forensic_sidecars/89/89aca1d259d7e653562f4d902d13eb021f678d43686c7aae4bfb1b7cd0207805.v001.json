@@ -1,0 +1,155 @@
+{
+  "schema": "govdoc.pdf_forensics",
+  "schema_version": 1,
+  "analysis_version": 1,
+  "analysis_status": "complete",
+  "analysis_error": null,
+  "created_at": 1796146748.9017615,
+  "sha256": "89aca1d259d7e653562f4d902d13eb021f678d43686c7aae4bfb1b7cd0207805",
+  "source_file": {
+    "path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0214_0.pdf",
+    "name": "CTJH.221.06002.0214_0.pdf",
+    "size": 55798,
+    "mtime": 1795422160.4377358,
+    "is_pdf_extension": true,
+    "magic": "255044462d312e370d25e2e3cfd30d0a"
+  },
+  "provenance": {
+    "preserved_original": true,
+    "source_metadata": {
+      "source_url": "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0214_0.pdf",
+      "local_path": "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0214_0.pdf",
+      "retrieved_at": "2026-12-01T17:39:08Z",
+      "discovery_run_id": "case35-discovery-20261202",
+      "is_seed": true
+    },
+    "discovered_urls": [
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0214_0.pdf"
+    ],
+    "archival_identifiers": [
+      "CTJH.221.06002.0214",
+      "CTJH.221.06002.0214_0",
+      "https://www.childabuseroyalcommission.gov.au/sites/default/files/CTJH.221.06002.0214_0.pdf",
+      "C:\\Users\\PlayNexus\\Downloads\\RoyalCommission_CaseStudy35_PDFs\\CTJH.221.06002.0214_0.pdf"
+    ]
+  },
+  "pdf": {
+    "header_version": "1.7",
+    "bytes": 55798,
+    "encrypted": false,
+    "page_count": 1,
+    "pages_examined": 1,
+    "xref_sections_or_objects": 2,
+    "trailer_id": [
+      "ü,b?\fŽﬁJªcŒV]ÁîÒ",
+      "¥på(LŽüD‚”ƒ³\u000bg¥˙"
+    ],
+    "metadata": {
+      "/CreationDate": "D:20130313122540+10'00'",
+      "/Creator": "PdfCompressor 5.0.307",
+      "/ModDate": "D:20150721075542+10'00'",
+      "/Producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "/csft_bates_PagesStamped": "1",
+      "/csft_bates_NumBegin": "0214",
+      "/csft_bates_NumEnd": "0214"
+    },
+    "xmp": {
+      "dc_title": {},
+      "dc_description": {},
+      "dc_format": "application/pdf",
+      "pdf_producer": "Adobe Acrobat 10.1.13 Paper Capture Plug-in",
+      "xmp_create_date": "2013-03-13T02:25:40",
+      "xmp_modify_date": "2015-07-20T21:55:42",
+      "xmp_creator_tool": "PdfCompressor 5.0.307",
+      "xmp_metadata_date": "2015-07-20T21:55:42",
+      "xmpmm_document_id": "uuid:5aa57583-65ec-4a3a-9ea8-1cf8886938be",
+      "xmpmm_instance_id": "uuid:b7aa2925-8df6-4f1a-b766-2602fb17195c",
+      "raw_type": "XmpInformation"
+    },
+    "structure": {
+      "image_pages": 0,
+      "image_count": 2,
+      "text_pages": 1,
+      "blank_or_image_only_pages": 0,
+      "page_records": [
+        {
+          "page": 1,
+          "text_chars": 1354,
+          "has_text": true,
+          "image_count": 2,
+          "rotation": 270,
+          "media_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 833.76,
+            "top": 588.96,
+            "width": 833.76,
+            "height": 588.96
+          },
+          "crop_box": {
+            "left": 0.0,
+            "bottom": 0.0,
+            "right": 833.76,
+            "top": 588.96,
+            "width": 833.76,
+            "height": 588.96
+          }
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "engine": "pypdf",
+    "status": "complete",
+    "error": null,
+    "text_sha256": "106bd2492195b787c41e21455e94feb18780c3864beec94fbd2b5316c2985c72",
+    "text_chars": 1354,
+    "text_limit": 8000000,
+    "text_truncated": false,
+    "text_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89aca1d259d7e653562f4d902d13eb021f678d43686c7aae4bfb1b7cd0207805.v001.txt",
+    "text": "Office of the Archbishop \nMEMORANDUM \nSt. Patrick's CathedraL \nMelbourne, Vie., 3002 \nTelephone: 667 0377 \nRe: Father Ran Pickering and his financial status \non 29th June, 1993, Dr Philip Tiernan rang to say that he had \nreceived, in effect, a begging letter from Fr Pickering to whom \nhe had been his physician for many years. Dr Tiernan said he \nwould, of course, react positively to Father's appeal. He does \nconsider Father to be unstable in his mind; he knows the \ncircumstances under which he fled to England. \nDr Tiernan then asked: is Fr Pickering a Church pensioner? He \nknew of Fr''s application to be made Pastor Emeritus and of the \nArchbishop's reply on this score. He knew too that Fr is trying \nto realise his assets in Australia; that he has received a \nbridging loan of some magnitude from a lady whom he knows. He \nstill thought that the Archdiocese has some obligation to see to \nFr's financial situation, even despite the manner of his \ndeparture from the diocese. \nDr Tiernan repeated that Fr is of unsound mind, and that he had \ntried to divert him from this hairbrained idea of fleeing to \nEngland, just as he had tried (rarely with success) to do \nsomething similar on numerous occasions. \nHe does not, however, believe it to be fair that Fr is presently \nliving on charity. \n~l~1 \n1st July, 1993 B.J.Fleming \nCTJH.221.06002.0214\n",
+    "text_excerpt": "Office of the Archbishop \nMEMORANDUM \nSt. Patrick's CathedraL \nMelbourne, Vie., 3002 \nTelephone: 667 0377 \nRe: Father Ran Pickering and his financial status \non 29th June, 1993, Dr Philip Tiernan rang to say that he had \nreceived, in effect, a begging letter from Fr Pickering to whom \nhe had been his physician for many years. Dr Tiernan said he \nwould, of course, react positively to Father's appeal. He does \nconsider Father to be unstable in his mind; he knows the \ncircumstances under which he fled to England. \nDr Tiernan then asked: is Fr Pickering a Church pensioner? He \nknew of Fr''s application to be made Pastor Emeritus and of the \nArchbishop's reply on this score. He knew too that Fr is trying \nto realise his assets in Australia; that he has received a \nbridging loan of some magnitude from a lady whom he knows. He \nstill thought that the Archdiocese has some obligation to see to \nFr's financial situation, even despite the manner of his \ndeparture from the diocese. \nDr Tiernan repeated that Fr is of unsound mind, and that he had \ntried to divert him from this hairbrained idea of fleeing to \nEngland, just as he had tried (rarely with success) to do \nsomething similar on numerous occasions. \nHe does not, however, believe it to be fair that Fr is presently \nliving on charity. \n~l~1 \n1st July, 1993 B.J.Fleming \nCTJH.221.06002.0214\n"
+  },
+  "ocr": {
+    "status": "not_run",
+    "needed": false,
+    "image_only_pages": 0,
+    "engine_available": true,
+    "engine": "tesseract",
+    "reason": "text layer available or OCR was not requested"
+  },
+  "content": {
+    "patterns": {
+      "ctjh_ids": [
+        "CTJH.221.06002.0214"
+      ],
+      "vic_refs": [],
+      "vpol_refs": [],
+      "archival_identifiers": [
+        "CTJH.221.06002.0214"
+      ],
+      "uuid_values": [],
+      "urls": [],
+      "dates": [],
+      "bates_or_control": [],
+      "agency_names": [
+        "Pickering",
+        "Melbourne"
+      ],
+      "case_study_35": [],
+      "headers_footers": [],
+      "pdf_trailer_ids": [
+        "/ID[<FC2C623F0C99934AAA6396565DC1EED2><A570E5284C99FC44918E86B30B67A51B>",
+        "/ID [<FC2C623F0C99934AAA6396565DC1EED2> <A570E5284C99FC44918E86B30B67A51B>"
+      ],
+      "markers": []
+    },
+    "markers": [],
+    "title_candidates": [
+      "Office of the Archbishop MEMORANDUM"
+    ]
+  },
+  "analysis_fingerprint": "a5fedbae1954a52713bc9fda2aaf4b435206f7f732777802233e50777aa708e0",
+  "sidecar_version": 1,
+  "sidecar_path": "D:\\INVESTIGATION_MASTER\\CASE35_DOCHUNTER_DISCOVERY\\04_VERIFICATION\\forensic_sidecars\\89\\89aca1d259d7e653562f4d902d13eb021f678d43686c7aae4bfb1b7cd0207805.v001.json"
+}
