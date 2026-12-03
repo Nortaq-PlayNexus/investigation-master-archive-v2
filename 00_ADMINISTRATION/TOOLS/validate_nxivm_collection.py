@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 COLLECTION_IDS = [
+    "EFTA00129111",
     "EFTA00129247",
     "EFTA00129253",
     "EFTA00155102",
@@ -35,6 +36,7 @@ COLLECTION_IDS = [
     "EFTA01660883",
     "EFTA01660885",
     "EFTA01660888",
+    "EFTA01681961",
 ]
 DOCUMENT_REGISTER = (
     ROOT / "01_MASTER_INDEX" / "REGISTERS" / "NXIVM_EFTA_DOCUMENT_REGISTER.csv"
@@ -48,6 +50,12 @@ RELATION_REGISTER = (
 )
 ATTACHMENT_REGISTER = (
     ROOT / "01_MASTER_INDEX" / "REGISTERS" / "NXIVM_EFTA_ATTACHMENT_REGISTER.csv"
+)
+TRANSCRIPTION_REGISTER = (
+    ROOT / "01_MASTER_INDEX" / "REGISTERS" / "NXIVM_EFTA_TRANSCRIPTION_REGISTER.csv"
+)
+PAGE_COMPARISON = (
+    ROOT / "01_MASTER_INDEX" / "REGISTERS" / "NXIVM_EFTA_PAGE_COMPARISON.csv"
 )
 DUPLICATE_REPORT = (
     ROOT
@@ -66,6 +74,12 @@ SEARCH_COVERAGE = (
     / "14_AUDITS_VALIDATION"
     / "RECONCILIATION"
     / "NXIVM_EFTA_SEARCH_COVERAGE.json"
+)
+FOLLOWUP_SEARCH_COVERAGE = (
+    ROOT
+    / "14_AUDITS_VALIDATION"
+    / "RECONCILIATION"
+    / "NXIVM_EFTA_FOLLOWUP_SEARCH_COVERAGE.json"
 )
 LEGACY_BASELINE = (
     ROOT / "14_AUDITS_VALIDATION" / "RECONCILIATION" / "NXIVM_LEGACY_BASELINE.json"
@@ -139,9 +153,12 @@ def main() -> int:
         PAGE_REGISTER,
         RELATION_REGISTER,
         ATTACHMENT_REGISTER,
+        TRANSCRIPTION_REGISTER,
+        PAGE_COMPARISON,
         DUPLICATE_REPORT,
         HASH_MANIFEST,
         SEARCH_COVERAGE,
+        FOLLOWUP_SEARCH_COVERAGE,
         LEGACY_BASELINE,
     ]
     for path in required:
@@ -158,9 +175,14 @@ def main() -> int:
     pages = read_csv(PAGE_REGISTER)
     relations = read_csv(RELATION_REGISTER)
     attachments = read_csv(ATTACHMENT_REGISTER)
+    transcriptions = read_csv(TRANSCRIPTION_REGISTER)
+    page_comparison = read_csv(PAGE_COMPARISON)
     duplicates = read_csv(DUPLICATE_REPORT)
     manifest = read_csv(HASH_MANIFEST)
     coverage = json.loads(SEARCH_COVERAGE.read_text(encoding="utf-8"))
+    followup_coverage = json.loads(
+        FOLLOWUP_SEARCH_COVERAGE.read_text(encoding="utf-8")
+    )
     baseline = json.loads(LEGACY_BASELINE.read_text(encoding="utf-8"))
 
     document_by_efta = {row["efta_number"]: row for row in documents}
@@ -289,6 +311,34 @@ def main() -> int:
         bad_relations == 0,
         f"{bad_relations} dangling relation rows",
     )
+    comparison_records = {
+        row["record_a"] for row in page_comparison
+    } | {row["record_b"] for row in page_comparison}
+    comparison_assessments = {row["assessment"] for row in page_comparison}
+    check(
+        "references:page-comparison",
+        len(page_comparison) == 10
+        and comparison_records
+        == {
+            "EFTA00129111",
+            "EFTA00155104",
+            "EFTA01660880",
+            "EFTA01681961",
+            "EFTA01660885",
+        }
+        and "SAME_UNDERLYING_LETTER_PACKAGE_CANDIDATE" in comparison_assessments,
+        f"{len(page_comparison)} comparison rows retained",
+    )
+    check(
+        "transcriptions:derivative-register",
+        len(transcriptions) == 7
+        and all(
+            row["parent_efta_number"] in COLLECTION_IDS
+            and row["classification"] == "DERIVATIVE_NOT_INDEPENDENT_TESTIMONY"
+            for row in transcriptions
+        ),
+        f"{len(transcriptions)} reader-contributed derivative rows retained",
+    )
     check(
         "attachments:explicit-occurrences",
         len(attachments) == 4
@@ -316,6 +366,20 @@ def main() -> int:
         "duplicates:exact-hashes",
         len(hashes) == len(COLLECTION_IDS) and len(set(hashes)) == len(hashes),
         "all acquired collection PDFs have distinct exact hashes",
+    )
+    expected_manifest_originals = {
+        f"07_DOCUMENT_ARCHIVE/01_ORIGINALS/NXIVM_EFTA/{efta}.pdf"
+        for efta in COLLECTION_IDS
+    }
+    manifest_originals = {
+        row["path"]
+        for row in manifest
+        if row["layer"] == "CANONICAL_ORIGINAL"
+    }
+    check(
+        "hash-manifest:collection-original-inventory",
+        manifest_originals == expected_manifest_originals,
+        f"{len(manifest_originals)} canonical original paths inventoried",
     )
     check(
         "duplicates:near-duplicate-report",
@@ -369,6 +433,19 @@ def main() -> int:
             "EFTA01660883",
         },
         f"{len(exact_ids)} exact-query records retained",
+    )
+    check(
+        "search-coverage:followup",
+        isinstance(followup_coverage.get("queries"), list)
+        and len(followup_coverage["queries"]) >= 10
+        and all(
+            isinstance(row, dict)
+            and isinstance(row.get("query"), str)
+            and "matching_documents" in row
+            and "matching_pages" in row
+            for row in followup_coverage["queries"]
+        ),
+        f"{len(followup_coverage.get('queries', []))} follow-up queries retained",
     )
 
     current_legacy_count, current_legacy_hash = legacy_integrity()
