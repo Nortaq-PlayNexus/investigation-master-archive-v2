@@ -132,9 +132,9 @@ and is not a whole-PC batch.
 All **49** Hamilton-Byrne assets were reviewed at source level: 4 PDFs, 6
 videos, and 39 images. The original disposition remains visible as 16
 approved and 33 excluded; all 33 were restored at the user's direction.
-The Phase 2 records provide PDF page citations, video timestamps and technical
-measurements, image dimensions/context, source attribution, sensitivity flags,
-and row-level limitations:
+The Phase 2 records provide PDF page citations, full-duration video frame
+intervals and technical measurements, image dimensions/context, source
+attribution, sensitivity flags, and row-level limitations:
 
 - `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.md`
 - `11_RESEARCH_ANALYSIS/REPORTS/AHB_PUBLIC_SEARCH_20261203_PHASE2_ASSET_REVIEW.csv`
@@ -143,9 +143,16 @@ and row-level limitations:
 This review allocates no entity, relationship, location, event, claim, case,
 or evidence-item IDs. The nine Family Diaries page images were manually checked
 on 2026-12-03, confirming the page-level synopsis; OCR remains a reading aid
-rather than a verified line-level transcription. Video rows are keyframe-sample
-observations without audio transcripts. No allegation, caption, identity,
-date, location, or legal conclusion was upgraded.
+rather than a verified line-level transcription. All six videos were decoded
+through their full video durations: **8,751/8,751 video frames** decoded,
+with one-second dense visual sweeps, selected transition-frame checks, and
+on-screen text OCR. Each video has an AAC-LC stereo stream; no verified audio
+transcript was available, so audio presence is not treated as transcript
+availability. The full sweep adds a `YES` sensitivity observation for
+`S004633` at minor-visible archival intervals; existing `YES` classifications
+for `S004644`, `S004645`, and `S004647`, and the prior `YES_FLAGGED` status for
+`S004646`, are retained. No allegation, caption, identity, date, location,
+or legal conclusion was upgraded.
 
 ## Remaining work
 

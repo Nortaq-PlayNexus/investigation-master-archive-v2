@@ -26,7 +26,7 @@ No source, hash, URL, canonical path, or permanent `S`/`D` ID was changed.
 ## Review method and locators
 
 - **PDFs:** page-level text/page review with PDF page citations. `family_diaries_part_one_wayback_20140912.pdf` is image-only; all nine page images were manually checked on 2026-12-03 against the temporary OCR. The page-level synopsis is confirmed, but the OCR remains a reading aid rather than a verified line-level transcription.
-- **Videos:** `ffprobe` dimensions/frame-rate/duration plus a five-point keyframe sample. The timestamps in the CSV are the review locators. No audio transcript was prepared; sampled frames are not an exhaustive review.
+- **Videos:** `ffprobe` technical inspection plus full-duration H.264 decode of every video frame (8,751 frames across six assets); one-second dense visual sweep/contact sheets with selected transition-frame checks; and lower-third/subtitle-region OCR. All six assets contain AAC-LC stereo audio streams. `ffmpeg` `silencedetect` at `-50 dB/0.5 s` produced no silence markers. Audio-stream presence is recorded separately from transcript availability: no local speech-to-text engine or verified audio transcript was available.
 - **Images:** direct pixel review with recorded dimensions and the originating page or caption context. Context labels and captions are retained as source context, not independently authenticated identity/date/location findings.
 
 ## Observation classifications
@@ -40,24 +40,47 @@ The matrix uses the following controlled tokens; semicolon-separated tokens indi
 | `EDITORIAL` | Article, review, press-kit, graphic, caption, or other editorial context. |
 | `UNRESOLVED` | Identity, date, provenance, OCR wording, or other interpretation remains unresolved. |
 
-Token counts are non-exclusive: `SOURCE_REPORTED` 7, `VISUAL` 46, `EDITORIAL` 42, `UNRESOLVED` 2.
+Token counts are non-exclusive: `SOURCE_REPORTED` 9, `VISUAL` 46, `EDITORIAL` 44, `UNRESOLVED` 2.
 
 ## Sensitivity and limitations
 
 | Sensitivity flag | Assets |
 |---|---:|
-| `NO` | 29 |
-| `YES` | 15 |
+| `NO` | 28 |
+| `YES` | 16 |
 | `YES_FLAGGED` | 1 |
 | `TEXTUAL_SENSITIVE` | 4 |
 
 The sensitivity flag records visible or textual sensitivity; it is not a legal or evidentiary classification. Court-related, press-kit, De Man/Shenton, repeated-still, editorial-graphic, and minor-visible material remain retained because the user directed inclusion. The row-level limitation fields state what the review does **not** establish.
 
-`NO` means no minor or sensitive content was observed in the reviewed
-sample; `YES` means minors are visibly present; `YES_FLAGGED` preserves an
-original minor-sensitive review flag where the recorded sample is
+`NO` means no minor or sensitive content was observed in the full reviewed
+visual sweep; `YES` means minors are visibly present; `YES_FLAGGED` preserves
+an original minor-sensitive review flag where the full visual sweep is
 predominantly adult; `TEXTUAL_SENSITIVE` marks sensitive abuse, trauma, or
-spiritual-account content in a text source.
+spiritual-account content in a text source. The historical sample-based
+`NO` note for `S004633` remains in the original-review fields, while the
+amended source observation records the minor-visible intervals found by the
+full sweep.
+
+### Full-duration video review
+
+The CSV and source-observation matrix contain frame-based locators for each
+visual interval. The following is the concise interval record; it is a visual
+observation register, not a dialogue transcript:
+
+| Source | Full-review visual intervals |
+|---|---|
+| `S004632` | `00:00.000-00:10.600` two-adult archival interview; `00:10.600-00:28.920` adult woman close-up; no minor visible. |
+| `S004633` | Minor-visible archival material at `00:16.680-00:22.600`, `00:26.880-00:47.480`, `01:05.840-01:08.320`, and `01:40.960-01:44.880`; other intervals contain lake/location imagery, adult interviews/portraits, newspaper graphics, title, and credits. |
+| `S004644` | `00:00.000-00:06.640` continuous archival outdoor footage of multiple minors. |
+| `S004645` | `00:00.000-00:04.160` minor-visible archival footage; `00:04.160-01:06.200` adult interviews; `01:06.200-01:13.720` lake/location shot; `01:13.720-01:23.240` adult interview. |
+| `S004646` | City/news, court/news, media, exterior, walking, and adult-interview segments through `01:18.680`; no minor visible in the full sweep; prior `YES_FLAGGED` status retained. |
+| `S004647` | `00:00.000-00:04.080` minor-visible archival footage; `00:04.080-00:19.920` adult interview. |
+
+Each file has an AAC stream, but no verified audio transcript. On-screen
+subtitles, lower-thirds, headlines, and credits are retained as visual
+source content; they are not treated as independently verified dialogue,
+identity, date, location, relationship, allegation, or legal effect.
 
 ### Family Diaries page-image verification
 
