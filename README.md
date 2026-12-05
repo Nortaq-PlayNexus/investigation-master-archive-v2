@@ -44,6 +44,13 @@ The 33 items initially marked for exclusion were retained at the user's
 direction; the original review record remains preserved alongside the
 amendment.
 
+Batch I adds 37 missing Lake Eildon project records from the reviewed
+`D:\INVESTIGATION_MASTER` comparison: source notes, two LFS-backed PDFs,
+Crawford records, gap-fill reports, and Phase 41 research records. All
+source/destination hashes and sizes were verified. Existing path/content
+conflicts and excluded generated or restricted artifacts remain untouched;
+the batch reconciliation records the clone-specific validation limitation.
+
 The next controlled step is substantive review of the collection and
 entity/claim reconciliation. Entity resolution and substantive claim/case
 registers remain gated.
@@ -86,6 +93,8 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/RETRIEVAL_LOGS/HAMILTON_BYRNE_PUBLIC_SEARCH_20261203_REVIEW_AMENDMENT.csv`
 - `14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/AHB_PUBLIC_SEARCH_20261203_DUPLICATE_ANALYSIS.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/AHB_PUBLIC_SEARCH_20261203_RECONCILIATION.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_I_LAKE_EILDON_MISSING_FILES_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_I_LAKE_EILDON_MISSING_FILES_RECONCILIATION.md`
 
 ## Navigation axes
 
