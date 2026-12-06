@@ -1,0 +1,55 @@
+{
+  "inventory_version": "whole-pc-lsic-government-archive-2026-12-06",
+  "generated_utc": "2026-12-06T06:28:13.629340+00:00",
+  "source_scope_id": "lsic_government_archive",
+  "source_root": "C:/Users/PlayNexus/lsic",
+  "operation": "read-only complete inventory with SHA-256 hashing",
+  "source_files_changed": false,
+  "record_count": 1062,
+  "selection_counts": {
+    "selected-for-copy": 1048,
+    "deferred-review": 14
+  },
+  "archive_layer_counts": {
+    "register-or-index": 26,
+    "source-or-evidence": 566,
+    "ocr-or-transcript": 458,
+    "quarantine-or-unclassified": 12
+  },
+  "extension_counts": {
+    ".json": 4,
+    ".html": 53,
+    ".txt": 477,
+    ".pdf": 520,
+    ".tsv": 3,
+    ".js": 1,
+    ".out": 1,
+    ".jar": 1,
+    ".xml": 1,
+    ".sha256": 1
+  },
+  "hash_status_counts": {
+    "sha256-verified": 1062
+  },
+  "duplicate_group_count": 1033,
+  "zero_byte_count": 12,
+  "zero_byte_relative_paths": [
+    "docs/media.txt",
+    "nohup.out",
+    "prov-adopt.html",
+    "prov-explore.html",
+    "prov-hb.html",
+    "prov-justice.html",
+    "prov-of.html",
+    "prov-rdas.html",
+    "prov-topics.html",
+    "retry.txt",
+    "subs_only.txt",
+    "t.html"
+  ],
+  "volatile_deferred_relative_paths": [
+    "inq-rank.txt",
+    "tmp.html"
+  ],
+  "duplicate_analysis_path": "C:/Users/PlayNexus/investigation-master-archive-v2/14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_DUPLICATE_ANALYSIS.csv"
+}

@@ -41,6 +41,7 @@ RECONCILIATION_PATH = (
     / "CANONICAL_SOURCE_DOCUMENT_REGISTER_RECONCILIATION.md"
 )
 VERIFIED_COVERAGE = "verified-copy"
+REFRESHABLE_BATCH = "BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE"
 
 SOURCE_FIELDS = [
     "source_id",
@@ -186,6 +187,133 @@ def disposition(row: dict[str, str]) -> tuple[str, str]:
     return "SOURCE_ONLY_REVIEW", row["migration_reason"]
 
 
+def is_refreshable_batch(row: dict[str, str]) -> bool:
+    """Limit in-place refreshes to the reviewed, still-changing LSIC batch."""
+
+    return (
+        row["selected_batch"] == REFRESHABLE_BATCH
+        and row["source_inventory_id"].startswith("WPC-LSIC-")
+    )
+
+
+def refresh_source_row(
+    existing: dict[str, str] | None,
+    row: dict[str, str],
+    source_id: str,
+    document_id: str,
+) -> dict[str, object]:
+    """Refresh mechanical fields while preserving stable IDs and annotations."""
+
+    verification_status, disposition_note = disposition(row)
+    destination = row["canonical_destination_relative_path"] or "NOT_APPLICABLE"
+    refreshed: dict[str, object] = dict(existing or {})
+    refreshed.update(
+        {
+            "source_id": source_id,
+            "source_inventory_id": row["source_inventory_id"],
+            "source_relative_path": row["source_relative_path"],
+            "file_name": row["file_name"],
+            "source_type": row["archive_layer"],
+            "archive_layer": row["archive_layer"],
+            "sha256": row["source_sha256"],
+            "declared_size_bytes": row["declared_size_bytes"],
+            "source_lfs_tracked": row["source_lfs_tracked"],
+            "source_lfs_pointer": row["source_lfs_pointer"],
+            "duplicate_group": row["duplicate_group"] or "UNKNOWN",
+            "migration_batch": row["selected_batch"] or "UNKNOWN",
+            "migration_status": row["migration_status"] or "UNKNOWN",
+            "coverage_state": row["coverage_state"],
+            "destination_path": destination,
+            "document_id": document_id,
+            "verification_status": verification_status,
+            "provenance_status": "INVENTORY_PATH_HASH_AND_MIGRATION_RECORDED",
+        }
+    )
+    if existing is None:
+        refreshed.update(
+            {
+                "evidence_classification": "UNKNOWN",
+                "source_url": "UNKNOWN",
+                "retrieval_date": "UNKNOWN",
+                "notes": (
+                    f"{disposition_note}; no substantive classification or identity "
+                    "inference made."
+                ),
+            }
+        )
+    return refreshed
+
+
+def refresh_document_row(
+    existing: dict[str, str] | None,
+    row: dict[str, str],
+    source_id: str,
+    document_id: str,
+) -> dict[str, object]:
+    """Refresh mechanical document fields while preserving annotations."""
+
+    refreshed: dict[str, object] = dict(existing or {})
+    refreshed.update(
+        {
+            "document_id": document_id,
+            "source_id": source_id,
+            "source_inventory_id": row["source_inventory_id"],
+            "title_or_filename": row["file_name"],
+            "document_type": row["file_type"],
+            "document_state": "ORIGINAL_MIGRATED_HASH_VERIFIED",
+            "canonical_path": row["canonical_destination_relative_path"],
+            "original_source_path": row["source_relative_path"],
+            "sha256": row["source_sha256"],
+            "size_bytes": row["declared_size_bytes"],
+            "extension": row["extension"],
+            "archive_layer": row["archive_layer"],
+            "duplicate_group": row["duplicate_group"] or "UNKNOWN",
+            "source_lfs_tracked": row["source_lfs_tracked"],
+            "source_lfs_pointer": row["source_lfs_pointer"],
+            "verification_status": "HASH_VERIFIED_DESTINATION",
+        }
+    )
+    if existing is None:
+        refreshed.update(
+            {
+                "evidence_classification": "UNKNOWN",
+                "source_url": "UNKNOWN",
+                "retrieval_date": "UNKNOWN",
+                "notes": (
+                    "Mechanical file-level record; filename is not treated as an "
+                    "interpreted title."
+                ),
+            }
+        )
+    return refreshed
+
+
+def refresh_crosswalk_row(
+    existing: dict[str, str] | None,
+    row: dict[str, str],
+    source_id: str,
+    document_id: str,
+) -> dict[str, object]:
+    refreshed: dict[str, object] = dict(existing or {})
+    refreshed.update(
+        {
+            "document_id": document_id,
+            "source_id": source_id,
+            "source_inventory_id": row["source_inventory_id"],
+            "relationship_type": "DOCUMENT_SOURCE_PROVENANCE",
+            "canonical_document_path": row["canonical_destination_relative_path"],
+            "source_sha256": row["source_sha256"],
+            "destination_sha256": row["destination_sha256"],
+            "hash_reconciled": row["hash_reconciled"],
+        }
+    )
+    if existing is None:
+        refreshed["notes"] = (
+            "One source row and one document row retained for this inventory item."
+        )
+    return refreshed
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -200,6 +328,9 @@ def main() -> int:
     # directly so new source/document rows and allocations remain append-only
     # across batches.
     coverage = read_csv(COVERAGE_PATH)
+    coverage_by_inventory = {
+        row["source_inventory_id"]: row for row in coverage
+    }
     existing, allocation_rows = load_existing_allocations()
     existing_source_rows = (
         read_csv(SOURCE_REGISTER_PATH) if SOURCE_REGISTER_PATH.exists() else []
@@ -276,101 +407,138 @@ def main() -> int:
             )
         document_ids[inventory_id] = document_id
 
-    # Existing allocation rows are copied verbatim and new allocations are
-    # appended. This preserves the original allocation timestamp, basis, and
-    # notes rather than reconstructing or rewriting historical ID decisions.
+    # Existing allocation rows retain their IDs, timestamps, basis, and notes;
+    # new allocations append. Current source hashes are refreshed below without
+    # reconstructing or renumbering historical ID decisions.
     allocation_rows.extend(new_allocations)
 
-    # Existing generated rows are preserved verbatim.  New coverage rows are
-    # appended in coverage order so a rerun cannot reorder legacy provenance.
-    source_rows: list[dict[str, object]] = [dict(row) for row in existing_source_rows]
-    document_rows: list[dict[str, object]] = [
-        dict(row) for row in existing_document_rows
-    ]
-    crosswalk_rows: list[dict[str, object]] = [
-        dict(row) for row in existing_crosswalk_rows
-    ]
+    # Existing rows retain their stable IDs and human-entered annotations, while
+    # mechanical fields are refreshed from current coverage. New rows append in
+    # coverage order so a rerun cannot reorder legacy provenance.
+    source_rows: list[dict[str, object]] = []
+    source_seen: set[str] = set()
+    document_rows: list[dict[str, object]] = []
+    document_seen: set[str] = set()
+    crosswalk_rows: list[dict[str, object]] = []
+    crosswalk_seen: set[str] = set()
+
+    for existing_row in existing_source_rows:
+        inventory_id = existing_row["source_inventory_id"]
+        coverage_row = coverage_by_inventory.get(inventory_id)
+        if coverage_row is None or not is_refreshable_batch(coverage_row):
+            source_rows.append(dict(existing_row))
+            source_seen.add(inventory_id)
+            continue
+        source_rows.append(
+            refresh_source_row(
+                existing_row,
+                coverage_row,
+                source_ids[inventory_id],
+                document_ids.get(inventory_id, "NOT_APPLICABLE"),
+            )
+        )
+        source_seen.add(inventory_id)
+
+    for existing_row in existing_document_rows:
+        inventory_id = existing_row["source_inventory_id"]
+        coverage_row = coverage_by_inventory.get(inventory_id)
+        document_id = document_ids.get(inventory_id)
+        if coverage_row is None or document_id is None:
+            if coverage_row is None or not is_refreshable_batch(coverage_row):
+                document_rows.append(dict(existing_row))
+                document_seen.add(inventory_id)
+            continue
+        if not is_refreshable_batch(coverage_row):
+            document_rows.append(dict(existing_row))
+            document_seen.add(inventory_id)
+            continue
+        document_rows.append(
+            refresh_document_row(
+                existing_row,
+                coverage_row,
+                source_ids[inventory_id],
+                document_id,
+            )
+        )
+        document_seen.add(inventory_id)
+
+    for existing_row in existing_crosswalk_rows:
+        inventory_id = existing_row["source_inventory_id"]
+        coverage_row = coverage_by_inventory.get(inventory_id)
+        document_id = document_ids.get(inventory_id)
+        if coverage_row is None or document_id is None:
+            if coverage_row is None or not is_refreshable_batch(coverage_row):
+                crosswalk_rows.append(dict(existing_row))
+                crosswalk_seen.add(inventory_id)
+            continue
+        if not is_refreshable_batch(coverage_row):
+            crosswalk_rows.append(dict(existing_row))
+            crosswalk_seen.add(inventory_id)
+            continue
+        crosswalk_rows.append(
+            refresh_crosswalk_row(
+                existing_row,
+                coverage_row,
+                source_ids[inventory_id],
+                document_id,
+            )
+        )
+        crosswalk_seen.add(inventory_id)
+
     for row in coverage:
         inventory_id = row["source_inventory_id"]
         source_id = source_ids[inventory_id]
         document_id = document_ids.get(inventory_id, "NOT_APPLICABLE")
-        verification_status, disposition_note = disposition(row)
-        destination = row["canonical_destination_relative_path"] or "NOT_APPLICABLE"
-        duplicate_group = row["duplicate_group"] or "UNKNOWN"
-        if inventory_id not in existing_source_ids:
+        if inventory_id not in source_seen:
             source_rows.append(
-                {
-                    "source_id": source_id,
-                    "source_inventory_id": inventory_id,
-                    "source_relative_path": row["source_relative_path"],
-                    "file_name": row["file_name"],
-                    "source_type": row["archive_layer"],
-                    "archive_layer": row["archive_layer"],
-                    "sha256": row["source_sha256"],
-                    "declared_size_bytes": row["declared_size_bytes"],
-                    "source_lfs_tracked": row["source_lfs_tracked"],
-                    "source_lfs_pointer": row["source_lfs_pointer"],
-                    "duplicate_group": duplicate_group,
-                    "migration_batch": row["selected_batch"] or "UNKNOWN",
-                    "migration_status": row["migration_status"] or "UNKNOWN",
-                    "coverage_state": row["coverage_state"],
-                    "destination_path": destination,
-                    "document_id": document_id,
-                    "evidence_classification": "UNKNOWN",
-                    "verification_status": verification_status,
-                    "provenance_status": "INVENTORY_PATH_HASH_AND_MIGRATION_RECORDED",
-                    "source_url": "UNKNOWN",
-                    "retrieval_date": "UNKNOWN",
-                    "notes": (
-                        f"{disposition_note}; no substantive classification or identity "
-                        "inference made."
-                    ),
-                }
+                refresh_source_row(
+                    None,
+                    row,
+                    source_id,
+                    document_id,
+                )
             )
+            source_seen.add(inventory_id)
         if document_id == "NOT_APPLICABLE":
             continue
-        if inventory_id not in existing_document_ids:
+        if inventory_id not in document_seen:
             document_rows.append(
-                {
-                    "document_id": document_id,
-                    "source_id": source_id,
-                    "source_inventory_id": inventory_id,
-                    "title_or_filename": row["file_name"],
-                    "document_type": row["file_type"],
-                    "document_state": "ORIGINAL_MIGRATED_HASH_VERIFIED",
-                    "canonical_path": row["canonical_destination_relative_path"],
-                    "original_source_path": row["source_relative_path"],
-                    "sha256": row["source_sha256"],
-                    "size_bytes": row["declared_size_bytes"],
-                    "extension": row["extension"],
-                    "archive_layer": row["archive_layer"],
-                    "duplicate_group": duplicate_group,
-                    "source_lfs_tracked": row["source_lfs_tracked"],
-                    "source_lfs_pointer": row["source_lfs_pointer"],
-                    "evidence_classification": "UNKNOWN",
-                    "verification_status": "HASH_VERIFIED_DESTINATION",
-                    "source_url": "UNKNOWN",
-                    "retrieval_date": "UNKNOWN",
-                    "notes": (
-                        "Mechanical file-level record; filename is not treated as an "
-                        "interpreted title."
-                    ),
-                }
+                refresh_document_row(
+                    None,
+                    row,
+                    source_id,
+                    document_id,
+                )
             )
-        if inventory_id not in existing_crosswalk_ids:
+            document_seen.add(inventory_id)
+        if inventory_id not in crosswalk_seen:
             crosswalk_rows.append(
-                {
-                    "document_id": document_id,
-                    "source_id": source_id,
-                    "source_inventory_id": inventory_id,
-                    "relationship_type": "DOCUMENT_SOURCE_PROVENANCE",
-                    "canonical_document_path": row["canonical_destination_relative_path"],
-                    "source_sha256": row["source_sha256"],
-                    "destination_sha256": row["destination_sha256"],
-                    "hash_reconciled": row["hash_reconciled"],
-                    "notes": "One source row and one document row retained for this inventory item.",
-                }
+                refresh_crosswalk_row(
+                    None,
+                    row,
+                    source_id,
+                    document_id,
+                )
             )
+            crosswalk_seen.add(inventory_id)
+
+    current_hashes = {
+        ("SOURCE", row["source_inventory_id"]): row["source_sha256"]
+        for row in coverage
+    }
+    current_hashes.update(
+        {
+            ("DOCUMENT", row["source_inventory_id"]): row["source_sha256"]
+            for row in coverage
+            if row["coverage_state"] == VERIFIED_COVERAGE
+        }
+    )
+    for allocation in allocation_rows:
+        current_hash = current_hashes.get(
+            (allocation["record_type"], allocation["source_inventory_id"])
+        )
+        if current_hash is not None:
+            allocation["source_sha256"] = current_hash
 
     write_new(ALLOCATION_PATH, ALLOCATION_FIELDS, allocation_rows, args.refresh_generated)
     write_new(SOURCE_REGISTER_PATH, SOURCE_FIELDS, source_rows, args.refresh_generated)

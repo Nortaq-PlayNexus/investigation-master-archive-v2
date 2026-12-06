@@ -52,6 +52,18 @@ copies, structured EFTA records, blocked/negative retrieval responses, and the
 local SHA-256 manifest. The original source folder was left unchanged and
 exact-hash duplicates were not collapsed.
 
+The LSIC government-archive Batch O inventories 1,062 source-workspace files
+(683,705,308 bytes at the recorded snapshot), including 520 PDFs, and preserves
+1,048 complete files (683,598,919 bytes) with destination SHA-256 verification.
+PDFs and page captures are in the originals layer; 458 text sidecars are
+separate OCR/text derivatives; and 26 complete root-level indexes, manifests,
+API/XML responses, and acquisition-support files are preserved under the
+provenance layer. Twelve zero-byte entries and two volatile crawler work files
+remain explicitly deferred and source-only. The missing Operation Forest
+40,000-record archive was not present in the source workspace and is not
+represented by a placeholder. Exact-hash duplicates remain separate
+provenance records.
+
 The v6 release of
 `rhowardstone/Epstein-research-data` was checked read-only for the EFTA
 handwriting derivative. Its six `EFTA00129247` rows exactly match the already
@@ -130,6 +142,12 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_M_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_MIGRATION_MANIFEST.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_INVENTORY.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_N_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_MIGRATION_MANIFEST.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_MIGRATION_MANIFEST.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_PROVENANCE.md`
+- `14_AUDITS_VALIDATION/HASH_MANIFESTS/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_SHA256_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_DUPLICATE_ANALYSIS.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/RHOWARDSTONE_EPSTEIN_RESEARCH_DATA_V6_EFTA_CROSSCHECK.json`
 
 ## Navigation axes

@@ -1,0 +1,481 @@
+{
+  "result": {
+    "totalMatching": 61,
+    "hits": [
+      {
+        "theme": "la",
+        "id": "28f1e603-96c7-4e88-9cf7-4f4a189b8cc0",
+        "content": {
+          "subtitle": "Legislative Assembly Committee",
+          "context": "14 November 1974 &ndash; 3 November 2026",
+          "title": "Legislative Assembly Privileges Committee",
+          "description": "The Committee examines and reports to the Legislative Assembly on possible breaches of Parliamentary privilege.",
+          "status": "Status: <strong class=\"text-red-90\">Concluded</strong>",
+          "actions": [
+            {
+              "classes": "button--white",
+              "href": "/la-privileges",
+              "label": "View",
+              "icon": "next"
+            }
+          ]
+        },
+        "subcontent": {
+          "revealer": "Show inquiries",
+          "hider": "Hide inquiries",
+          "items": [
+            {
+              "title": "Appointment of a Parliamentary Integrity Adviser for the 60th Parliament",
+              "subtitle": "",
+              "icon": "next",
+              "actions": [
+                {
+                  "classes": "button--white",
+                  "href": "/get-involved/inquiries/appointment-of-a-parliamentary-integrity-adviser-for-the-60th-parliament",
+                  "label": "View",
+                  "icon": "next"
+                }
+              ],
+              "startDate": "2023-06-22T00:00:00+00:00",
+              "completeDate": "2023-06-22T00:00:00+00:00",
+              "isDateMatch": false,
+              "isSessionMatch": false
+            },
+            {
+              "title": "Appointment of a Parliamentary Integrity Adviser",
+              "subtitle": "The Legislative Council and Legislative Assembly each agreed to a resolution establishing the parliamentary integrity adviser in the sitting week...",
+              "icon": "next",
+              "actions": [
+                {
+                  "classes": "button--white",
+                  "href": "/get-involved/inquiries/appointment-of-a-parliamentary-integrity-adviser",
+                  "label": "View",
+                  "icon": "next"
+                }
+              ],
+              "startDate": "2019-08-29T00:00:00+00:00",
+              "completeDate": "2022-11-01T00:00:00+00:00",
+              "isDateMatch": false,
+              "isSessionMatch": false
+            },
+            {
+              "title": "Investigation into the Improper Disclosure of Committee Deliberations",
+              "subtitle": "",
+              "icon": "next",
+              "actions": [
+                {
+                  "classes": "button--white",
+                  "href": "/la-privileges",
+                  "label": "View",
+                  "icon": "next"
+                }
+              ],
+              "startDate": "2014-03-27T00:00:00+00:00",
+              "completeDate": "2022-11-01T00:00:00+00:00",
+              "isDateMatch": false,
+              "isSessionMatch": false
+            },
+            {
+              "title": "Right of Reply by Persons referred to in the House 56th Parliament",
+              "subtitle": "The Privileges Committee is authorised by the standing orders of the House to examine and report on complaints made by citizens who believe they ...",
+              "icon": "next",
+              "actions": [
+                {
+                  "classes": "button--white",
+                  "href": "/get-involved/inquiries/right-of-reply-by-persons-referred-to-in-the-house-56th-parliament",
+                  "label": "View",
+                  "icon": "next"
+                }
+              ],
+              "startDate": "2010-08-11T00:00:00+00:00",
+              "completeDate": "2022-11-01T00:00:00+00:00",
+              "isDateMatch": false,
+              "isSessionMatch": false
+            }
+          ]
+        }
+      }
+    ],
+    "filters": [
+      {
+        "name": "committees-house",
+        "title": "House",
+        "singleSelect": false,
+        "items": [
+          {
+            "theme": {
+              "accent": "text-sky-blue"
+            },
+            "title": "Joint",
+            "id": "3",
+            "count": 32
+          },
+          {
+            "theme": {
+              "accent": "text-green"
+            },
+            "title": "Legislative Assembly",
+            "id": "4",
+            "count": 6
+          },
+          {
+            "theme": {
+              "accent": "text-red"
+            },
+            "title": "Legislative Council",
+            "id": "5",
+            "count": 23
+          }
+        ],
+        "defaultValue": null,
+        "type": "checkbox"
+      },
+      {
+        "name": "committees-committee",
+        "title": "Committee",
+        "items": [
+          {
+            "title": "Accountability and Oversight Committee",
+            "id": "653",
+            "count": 1
+          },
+          {
+            "title": "Address in Reply to Governor's Speech Committee",
+            "id": "774",
+            "count": 1
+          },
+          {
+            "title": "Dispute Resolution Committee",
+            "id": "4",
+            "count": 1
+          },
+          {
+            "title": "Drugs and Crime Prevention Committee",
+            "id": "642",
+            "count": 1
+          },
+          {
+            "title": "Economic Development and Infrastructure Committee",
+            "id": "650",
+            "count": 1
+          },
+          {
+            "title": "Economic Development Committee",
+            "id": "855",
+            "count": 1
+          },
+          {
+            "title": "Economic Development, Infrastructure and Outer Suburban/Interface Services Committee",
+            "id": "871",
+            "count": 1
+          },
+          {
+            "title": "Economic, Education, Jobs and Skills Committee",
+            "id": "656",
+            "count": 1
+          },
+          {
+            "title": "Economy and Infrastructure References Committee",
+            "id": "861",
+            "count": 1
+          },
+          {
+            "title": "Economy Infrastructure Legislation Committee",
+            "id": "864",
+            "count": 1
+          },
+          {
+            "title": "Economy Infrastructure References Committee",
+            "id": "865",
+            "count": 1
+          },
+          {
+            "title": "Education and Training Committee",
+            "id": "647",
+            "count": 1
+          },
+          {
+            "title": "Electoral Matters Committee",
+            "id": "11",
+            "count": 1
+          },
+          {
+            "title": "Environment and Natural Resources Committee",
+            "id": "639",
+            "count": 1
+          },
+          {
+            "title": "Environment and Planning References Committee",
+            "id": "862",
+            "count": 1
+          },
+          {
+            "title": "Environment, Natural Resources and Regional Development Committee",
+            "id": "657",
+            "count": 1
+          },
+          {
+            "title": "Family and Community Development Committee",
+            "id": "644",
+            "count": 1
+          },
+          {
+            "title": "House Committee",
+            "id": "584",
+            "count": 1
+          },
+          {
+            "title": "Independent Broad-based Anti-corruption Commission Committee",
+            "id": "652",
+            "count": 1
+          },
+          {
+            "title": "Integrity and Oversight Committee",
+            "id": "60",
+            "count": 1
+          },
+          {
+            "title": "Law Reform Committee",
+            "id": "640",
+            "count": 1
+          },
+          {
+            "title": "Law Reform, Drugs and Crime Prevention Committee",
+            "id": "654",
+            "count": 1
+          },
+          {
+            "title": "Law Reform, Road and Community Safety Committee",
+            "id": "658",
+            "count": 1
+          },
+          {
+            "title": "Legal and Social Issues References Committee",
+            "id": "863",
+            "count": 1
+          },
+          {
+            "title": "Legislative Assembly Economy and Infrastructure Committee",
+            "id": "53",
+            "count": 1
+          },
+          {
+            "title": "Legislative Assembly Environment and Planning Committee",
+            "id": "56",
+            "count": 1
+          },
+          {
+            "title": "Legislative Assembly Legal and Social Issues Committee",
+            "id": "62",
+            "count": 1
+          },
+          {
+            "title": "Legislative Assembly Privileges Committee",
+            "id": "59",
+            "count": 1
+          },
+          {
+            "title": "Legislative Assembly Standing Orders Committee",
+            "id": "49",
+            "count": 1
+          },
+          {
+            "title": "Legislative Council Economy and Infrastructure Committee",
+            "id": "57",
+            "count": 1
+          },
+          {
+            "title": "Legislative Council Environment and Planning Committee",
+            "id": "58",
+            "count": 1
+          },
+          {
+            "title": "Legislative Council Legal and Social Issues Committee",
+            "id": "63",
+            "count": 1
+          },
+          {
+            "title": "Legislative Council Legislation Committee",
+            "id": "856",
+            "count": 1
+          },
+          {
+            "title": "Legislative Council Privileges Committee",
+            "id": "61",
+            "count": 1
+          },
+          {
+            "title": "Legislative Council Procedure Committee",
+            "id": "32",
+            "count": 1
+          },
+          {
+            "title": "Library Committee",
+            "id": "103",
+            "count": 1
+          },
+          {
+            "title": "Outer Suburban/Interface Services and Development Committee",
+            "id": "648",
+            "count": 2
+          },
+          {
+            "title": "Pandemic Declaration Accountability and Oversight Committee",
+            "id": "866",
+            "count": 1
+          },
+          {
+            "title": "Parliament Buildings Committee",
+            "id": "126",
+            "count": 1
+          },
+          {
+            "title": "Parliamentary Ethics Committee",
+            "id": "876",
+            "count": 1
+          },
+          {
+            "title": "Penalty Rates and Fair Pay Committee",
+            "id": "868",
+            "count": 1
+          },
+          {
+            "title": "Port of Melbourne",
+            "id": "867",
+            "count": 1
+          },
+          {
+            "title": "Printing Committee",
+            "id": "686",
+            "count": 1
+          },
+          {
+            "title": "Printing Committee",
+            "id": "645",
+            "count": 1
+          },
+          {
+            "title": "Public Accounts and Estimates Committee",
+            "id": "28",
+            "count": 1
+          },
+          {
+            "title": "Refreshment Rooms Committee",
+            "id": "102",
+            "count": 1
+          },
+          {
+            "title": "Road Safety Committee",
+            "id": "641",
+            "count": 1
+          },
+          {
+            "title": "Rural and Regional Committee",
+            "id": "651",
+            "count": 1
+          },
+          {
+            "title": "Rural and Regional Services and Development Committee",
+            "id": "649",
+            "count": 1
+          },
+          {
+            "title": "Scrutiny of Acts and Regulations Committee",
+            "id": "36",
+            "count": 1
+          },
+          {
+            "title": "Select Committe on Fire Services Bill",
+            "id": "872",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on Public Land Development",
+            "id": "858",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on the 2026 Commonwealth Games Bid",
+            "id": "870",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on the Early Childhood Education and Care Sector in Victoria",
+            "id": "877",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on the Equal Opportunity Amendment (Work from Home) Bill 2026",
+            "id": "878",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on Train Services",
+            "id": "860",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on Victoria Planning Provisions Amendments VC257, VC267 and VC274",
+            "id": "875",
+            "count": 1
+          },
+          {
+            "title": "Select Committee on Victoria's Recreational Native Bird Hunting Arrangements",
+            "id": "869",
+            "count": 1
+          },
+          {
+            "title": "Standing Committee on Finance and Public Administration",
+            "id": "859",
+            "count": 1
+          },
+          {
+            "title": "Standing Orders Committee",
+            "id": "660",
+            "count": 1
+          }
+        ],
+        "defaultValue": null,
+        "type": "textbox"
+      },
+      {
+        "name": "committees-date",
+        "title": "Date",
+        "startDate": "2002-11-05",
+        "endDate": "2026-11-03",
+        "dates": [
+          "2002-11-05",
+          "2006-10-31",
+          "2008-02-02",
+          "2010-11-02",
+          "2013-07-30",
+          "2013-07-31",
+          "2014-11-04",
+          "2016-02-03",
+          "2017-08-18",
+          "2018-07-31",
+          "2018-10-30",
+          "2018-11-01",
+          "2018-11-02",
+          "2021-09-20",
+          "2021-10-18",
+          "2022-10-15",
+          "2023-08-31",
+          "2025-04-01",
+          "2025-05-13",
+          "2026-09-08",
+          "2026-11-03"
+        ],
+        "type": "daterange",
+        "apiUrl": "/api/datepicker/parliaments?parliaments=7&showRecentDates=false",
+        "startDateQueryKey": "startDate",
+        "endDateQueryKey": "endDate"
+      }
+    ],
+    "suggestions": [],
+    "page": 1,
+    "pageSize": 1,
+    "sortType": 0
+  },
+  "error": null
+}
