@@ -222,3 +222,7 @@ They must not become duplicate document stores.
 - Do not place secrets, caches, browser profiles, or unnecessary sensitive
   personal information in the repository.
 - Use Git LFS or another controlled evidence store for large immutable files.
+
+## Persistent project memory
+
+For future AI-assisted research sessions, begin with [AGENTS.md](AGENTS.md) and [PROJECT_MEMORY.md](PROJECT_MEMORY.md). The [handover](memory/HANDOVER.md), [session log](memory/SESSION_LOG.md) and [baseline inventory](memory/BASELINE_INVENTORY.tsv) preserve progress and support continuity. Existing canonical registers, policies and migration gates remain authoritative; this memory layer does not replace them.

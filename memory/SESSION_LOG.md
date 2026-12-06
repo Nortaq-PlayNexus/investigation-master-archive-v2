@@ -1,0 +1,13 @@
+# Append-only project continuity log
+
+Each entry records date, inspected base HEAD, task, actual changes, evidence additions and IDs, verification scope, blockers and next action. Preserve earlier entries and append corrections rather than silently changing history.
+
+## 2026-12-06 | Initialise persistent memory
+
+- Base commit: `0460f3b453018ae066e481f072096e78d6f4895d`.
+- Confirmed private repository, main branch, write permissions and complete recursive Git tree with 4438 tracked files.
+- Read selected governance and reconciliation records; retained existing policies and closed substantive review gates.
+- Added AGENTS.md, PROJECT_MEMORY.md, memory/HANDOVER.md, memory/SESSION_LOG.md, memory/BASELINE_INVENTORY.tsv and memory/README.md; appended continuity links to root README.
+- Evidence acquisitions: none. Existing canonical IDs and registers unchanged.
+- Outstanding: reconcile historical index count with live tree, confirm register totals, resolve LFS validation scope, continue approved research.
+- The commit containing this entry is recorded by Git history; no self-referential commit hash is required.
