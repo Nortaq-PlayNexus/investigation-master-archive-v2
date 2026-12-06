@@ -56,7 +56,7 @@ The LSIC government-archive Batch O inventories 1,062 source-workspace files
 (683,705,308 bytes at the recorded snapshot), including 520 PDFs, and preserves
 1,048 complete files (683,598,919 bytes) with destination SHA-256 verification.
 PDFs and page captures are in the originals layer; 458 text sidecars are
-separate OCR/text derivatives; and 26 complete root-level indexes, manifests,
+separate OCR/text derivatives; and 24 complete root-level indexes, manifests,
 API/XML responses, and acquisition-support files are preserved under the
 provenance layer. Twelve zero-byte entries and two volatile crawler work files
 remain explicitly deferred and source-only. The missing Operation Forest
@@ -86,17 +86,25 @@ page, timestamp, dimension, attribution, sensitivity, and limitation fields.
 It does not allocate entity, claim, case, relationship, event, or evidence-item
 IDs. Entity resolution and substantive claim/case registers remain gated.
 
-The archive-wide mechanical registers currently contain 13,383 coverage/source
-rows, 12,862 hash-reconciled document/crosswalk rows, and 26,245 allocation
+The archive-wide mechanical registers currently contain 14,445 coverage/source
+rows, 13,910 hash-reconciled document/crosswalk rows, and 28,355 allocation
 rows. These totals do not establish whole-PC completion: the remaining
 whole-PC scope is still separately governed, while the Hamilton-Byrne public
-search and C-drive captures remain additive source batches.
+search, C-drive captures, and LSIC government archive remain additive source
+batches.
+
+The root-level `MASTER_ARCHIVE_INVENTORY.csv` and
+`MASTER_ARCHIVE_INVENTORY.json` remain the preserved Phase 1 baseline snapshot.
+The current all-batch coverage is governed by
+`01_MASTER_INDEX/INDEXES/ARCHIVE_MIGRATION_COVERAGE.csv` and the canonical
+source/document registers below.
 
 Current controlled outputs:
 
 - `MASTER_ARCHIVE_INVENTORY.csv`
 - `MASTER_ARCHIVE_INVENTORY.json`
 - `MASTER_ARCHIVE_STRUCTURE_REPORT.md`
+- `01_MASTER_INDEX/INDEXES/ARCHIVE_MIGRATION_COVERAGE.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_A_METADATA_DERIVED_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_A_METADATA_DERIVED_RECONCILIATION.md`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_B_LFS_ORIGINALS_MIGRATION_MANIFEST.csv`
@@ -143,6 +151,7 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_INVENTORY.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_N_C_DRIVE_CULTED_HAMILTON_BYRNE_LEADS_REFRESH_20261204_MIGRATION_MANIFEST.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_INVENTORY_METADATA.json`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_MIGRATION_MANIFEST.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_PROVENANCE.md`
 - `14_AUDITS_VALIDATION/HASH_MANIFESTS/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_SHA256_MANIFEST.csv`

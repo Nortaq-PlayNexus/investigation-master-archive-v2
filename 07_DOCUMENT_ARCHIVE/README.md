@@ -13,3 +13,12 @@ record. The state folders are intentionally separate:
 
 Entity folders reference document IDs rather than storing duplicate PDFs.
 
+## LSIC government-archive Batch O
+
+The Batch O originals are stored under
+`01_ORIGINALS/WHOLE_PC/LSIC_GOVERNMENT_ARCHIVE/`; the 458 text sidecars are
+stored separately under `03_OCR/WHOLE_PC/LSIC_GOVERNMENT_ARCHIVE/`. The batch
+contains 520 source PDFs and preserves the source-relative paths and hashes;
+OCR/text derivatives never substitute for those originals. Acquisition indexes,
+manifests, and metadata remain under
+`13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC/LSIC_GOVERNMENT_ARCHIVE/`.

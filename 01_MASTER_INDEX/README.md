@@ -8,6 +8,15 @@ The current `sources.csv` and `documents.csv` pass is limited to provenance,
 paths, hashes, and migration status. Entity, claim, relationship, event,
 evidence-item, and case registers remain gated for substantive review.
 
+## Current register state
+
+The all-batch mechanical pass currently contains 14,445 coverage/source rows,
+13,910 hash-reconciled document and crosswalk rows, and 28,355 append-only
+allocation rows. Batch O contributes 1,062 source-workspace rows, 1,048
+complete document/crosswalk rows, and 14 explicitly deferred inventory rows.
+`DOMAIN_NAVIGATION_SUMMARY.csv` and the subdirectory navigation CSVs are
+provisional routing aids generated from the same reconciled coverage.
+
 - `REGISTERS` — approved CSV/JSONL registers.
 - `SCHEMAS` — field definitions and controlled values.
 - `INDEXES` — generated navigation indexes and reconciliation summaries.

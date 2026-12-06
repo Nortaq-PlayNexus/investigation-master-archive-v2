@@ -6,6 +6,11 @@ This directory contains the new archive's canonical file-level registers:
 - `documents.csv` — one permanent `D` row per hash-reconciled migrated file;
 - `identifier_allocation_register.csv` — append-only ID permanence crosswalk.
 
+The current all-batch global pass contains 14,445 source/coverage rows and
+13,910 document/crosswalk rows. Batch O adds 1,062 `WPC-LSIC-*` source rows
+and 1,048 hash-reconciled document/crosswalk rows; its 14 deferred source
+entries remain in the inventory and migration manifest without document rows.
+
 The coverage input may also contain explicitly reviewed supplemental
 acquisitions. Subject-specific registers are kept under
 `REGISTERS/COLLECTIONS/<COLLECTION>/`, never alongside the global registers.

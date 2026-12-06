@@ -14,3 +14,8 @@ source-level review records only:
 They preserve the original/amended review history and permanent `S`/`D`
 provenance links without allocating entity, claim, case, relationship, event,
 or evidence-item IDs.
+
+The generated research navigation indexes are refreshed from the archive-wide
+reconciled coverage. Batch O text, indexes, and metadata remain file-level
+provenance records; their presence in a navigation index is not substantive
+research or a claim classification.

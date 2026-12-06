@@ -8,3 +8,9 @@ The current mechanical-register gate is implemented by
 `00_ADMINISTRATION/TOOLS/validate_canonical_source_document_registers.py`; its
 result is recorded in
 `RECONCILIATION/CANONICAL_SOURCE_DOCUMENT_REGISTER_VALIDATION.md`.
+
+Batch O audit outputs include the SHA-256 manifest, duplicate analysis,
+source-workspace reconciliation, and the canonical register validation report.
+The canonical register validation currently passes with full destination
+rehashing; the Batch O reconciliation records 1,048 verified copies and
+14 deferred/incomplete source entries.
