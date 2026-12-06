@@ -39,6 +39,12 @@ The Batch H parliamentary-record review hashes 6 files, creates source-only
 provenance rows, and defers all 6 without canonical copies because provenance
 and privacy review remain outstanding.
 
+The Lake Eildon missing-file acquisition adds 37 reviewed project records from
+the `D:\INVESTIGATION_MASTER` comparison: source notes, two LFS-backed PDFs,
+Crawford records, gap-fill reports, and Phase 41 research records. Source and
+destination hashes and sizes were verified; excluded generated or restricted
+artifacts remain outside this additive batch.
+
 Case 35 Batch L hashes 7,622 files from
 `D:\INVESTIGATION_MASTER\CASE35_DOCHUNTER_DISCOVERY`, preserves 7,591
 hash-verified source-path copies totaling 339,330,196 selected bytes, excludes
@@ -86,12 +92,12 @@ page, timestamp, dimension, attribution, sensitivity, and limitation fields.
 It does not allocate entity, claim, case, relationship, event, or evidence-item
 IDs. Entity resolution and substantive claim/case registers remain gated.
 
-The archive-wide mechanical registers currently contain 14,445 coverage/source
-rows, 13,910 hash-reconciled document/crosswalk rows, and 28,355 allocation
+The archive-wide mechanical registers currently contain 14,482 coverage/source
+rows, 13,947 hash-reconciled document/crosswalk rows, and 28,429 allocation
 rows. These totals do not establish whole-PC completion: the remaining
 whole-PC scope is still separately governed, while the Hamilton-Byrne public
-search, C-drive captures, and LSIC government archive remain additive source
-batches.
+search, C-drive captures, LSIC government archive, and Lake Eildon records
+remain additive source batches.
 
 The root-level `MASTER_ARCHIVE_INVENTORY.csv` and
 `MASTER_ARCHIVE_INVENTORY.json` remain the preserved Phase 1 baseline snapshot.
@@ -104,6 +110,8 @@ Current controlled outputs:
 - `MASTER_ARCHIVE_INVENTORY.csv`
 - `MASTER_ARCHIVE_INVENTORY.json`
 - `MASTER_ARCHIVE_STRUCTURE_REPORT.md`
+- `01_MASTER_INDEX/INDEXES/PHASE_31_FULL_INDEX.csv`
+- `01_MASTER_INDEX/INDEXES/REPOSITORY_FULL_INDEX.csv`
 - `01_MASTER_INDEX/INDEXES/ARCHIVE_MIGRATION_COVERAGE.csv`
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_A_METADATA_DERIVED_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_A_METADATA_DERIVED_RECONCILIATION.md`
@@ -129,6 +137,15 @@ Current controlled outputs:
 - `13_ACQUISITION_LOGS/PROVENANCE/BATCH_G_WHOLE_PC_GOVDOCS_MIGRATION_MANIFEST.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_G_WHOLE_PC_GOVDOCS_SENSITIVITY_REVIEW.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_PUBLIC_POLICY_INVENTORY.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_PUBLIC_POLICY_INVENTORY_METADATA.json`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_I_WHOLE_PC_PUBLIC_POLICY_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/HASH_MANIFESTS/BATCH_I_WHOLE_PC_PUBLIC_POLICY_SHA256_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_I_WHOLE_PC_PUBLIC_POLICY_DUPLICATE_ANALYSIS.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_I_WHOLE_PC_PUBLIC_POLICY_RECONCILIATION.md`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_I_WHOLE_PC_PUBLIC_POLICY_SENSITIVITY_REVIEW.md`
+- `13_ACQUISITION_LOGS/PROVENANCE/BATCH_I_LAKE_EILDON_MISSING_FILES_MIGRATION_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_I_LAKE_EILDON_MISSING_FILES_RECONCILIATION.md`
 - `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC_MASTER_PARLIAMENTARY_RECORDS_INVENTORY.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_MASTER_PARLIAMENTARY_RECORDS_REVIEW_2026-12-03.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`
@@ -158,6 +175,8 @@ Current controlled outputs:
 - `14_AUDITS_VALIDATION/DUPLICATE_ANALYSIS/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_DUPLICATE_ANALYSIS.csv`
 - `14_AUDITS_VALIDATION/RECONCILIATION/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_RECONCILIATION.md`
 - `14_AUDITS_VALIDATION/RECONCILIATION/RHOWARDSTONE_EPSTEIN_RESEARCH_DATA_V6_EFTA_CROSSCHECK.json`
+- `13_ACQUISITION_LOGS/PROVENANCE/PEOPLE_ALIASES_COPY_MANIFEST.csv`
+- `14_AUDITS_VALIDATION/RECONCILIATION/PEOPLE_ALIASES_COPY_RECONCILIATION.md`
 
 ## Navigation axes
 

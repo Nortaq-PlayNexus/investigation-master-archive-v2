@@ -14,3 +14,6 @@ source-workspace reconciliation, and the canonical register validation report.
 The canonical register validation currently passes with full destination
 rehashing; the Batch O reconciliation records 1,048 verified copies and
 14 deferred/incomplete source entries.
+
+The merged archive also retains the Lake Eildon missing-file reconciliation
+and people-alias copy reconciliation from the remote archive updates.

@@ -1,6 +1,6 @@
 # Archive migration coverage and domain navigation
 
-- **Generated UTC:** `2026-12-06T07:04:54.971638+00:00`
+- **Generated UTC:** `2026-12-06T07:26:46.203533+00:00`
 - **Inputs:** `MASTER_ARCHIVE_INVENTORY.json`, reviewed supplemental inventories under `13_ACQUISITION_LOGS/PROVENANCE/`, and all migration manifests under that directory
 - **Operation:** generated indexes only; no source file was copied, moved, renamed, or overwritten
 
@@ -10,10 +10,10 @@
 |---|---:|
 | `deferred-review` | 483 |
 | `excluded-generated-or-backup` | 52 |
-| `verified-copy` | 13,910 |
-| **Inventory rows** | **14,445** |
+| `verified-copy` | 13,947 |
+| **Inventory rows** | **14,482** |
 
-Hash-reconciled copied records: **13,910**.
+Hash-reconciled copied records: **13,947**.
 The coverage CSV keeps source paths, declared sizes, hashes, LFS state,
 selected migration status, and canonical destination paths. It is a
 navigation and audit output, not a canonical document register.
@@ -33,20 +33,20 @@ altering the original migration record.
 
 | Navigation index | Records |
 |---|---:|
-| `08_LEGAL_RECORDS/COURT_PROCEEDINGS/LEGAL_DOCUMENT_NAVIGATION.csv` | 415 |
+| `08_LEGAL_RECORDS/COURT_PROCEEDINGS/LEGAL_DOCUMENT_NAVIGATION.csv` | 428 |
 | `08_LEGAL_RECORDS/FILINGS/FILING_AND_NOTICE_NAVIGATION.csv` | 42 |
 | `08_LEGAL_RECORDS/INQUESTS/INQUEST_NAVIGATION.csv` | 9 |
 | `08_LEGAL_RECORDS/JUDGMENTS/JUDGMENT_NAVIGATION.csv` | 14 |
 | `09_GOVERNMENT_RECORDS/ARCHIVES/GOVERNMENT_ARCHIVAL_NAVIGATION.csv` | 169 |
 | `09_GOVERNMENT_RECORDS/FOI/FOI_NAVIGATION.csv` | 6 |
-| `09_GOVERNMENT_RECORDS/REGISTERS/GOVERNMENT_REGISTER_NAVIGATION.csv` | 30 |
+| `09_GOVERNMENT_RECORDS/REGISTERS/GOVERNMENT_REGISTER_NAVIGATION.csv` | 31 |
 | `09_GOVERNMENT_RECORDS/REGULATORY/REGULATORY_NAVIGATION.csv` | 27 |
 | `10_MEDIA_ARCHIVE/AUDIO/MEDIA_AUDIO_NAVIGATION.csv` | 1 |
 | `10_MEDIA_ARCHIVE/CAPTURES/MEDIA_CAPTURE_NAVIGATION.csv` | 370 |
 | `10_MEDIA_ARCHIVE/IMAGES/MEDIA_IMAGE_NAVIGATION.csv` | 527 |
 | `10_MEDIA_ARCHIVE/VIDEO/MEDIA_VIDEO_NAVIGATION.csv` | 6 |
-| `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REPORT_NAVIGATION.csv` | 1,324 |
-| `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REGISTER_NAVIGATION.csv` | 1,634 |
+| `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REPORT_NAVIGATION.csv` | 1,344 |
+| `11_RESEARCH_ANALYSIS/INDEXES/RESEARCH_REGISTER_NAVIGATION.csv` | 1,651 |
 
 Source inventory IDs in these indexes remain inventory references.
 The separate mechanical source/document pass provides stable `S` and

@@ -10,10 +10,12 @@ evidence-item, and case registers remain gated for substantive review.
 
 ## Current register state
 
-The all-batch mechanical pass currently contains 14,445 coverage/source rows,
-13,910 hash-reconciled document and crosswalk rows, and 28,355 append-only
+The all-batch mechanical pass currently contains 14,482 coverage/source rows,
+13,947 hash-reconciled document and crosswalk rows, and 28,429 append-only
 allocation rows. Batch O contributes 1,062 source-workspace rows, 1,048
-complete document/crosswalk rows, and 14 explicitly deferred inventory rows.
+complete document/crosswalk rows, and 14 explicitly deferred inventory rows;
+the Lake Eildon missing-file acquisition contributes 37 additional
+hash-reconciled rows.
 `DOMAIN_NAVIGATION_SUMMARY.csv` and the subdirectory navigation CSVs are
 provisional routing aids generated from the same reconciled coverage.
 

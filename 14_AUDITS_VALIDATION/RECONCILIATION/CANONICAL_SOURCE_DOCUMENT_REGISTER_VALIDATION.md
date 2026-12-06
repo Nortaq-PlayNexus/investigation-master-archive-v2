@@ -1,7 +1,7 @@
 # Canonical source and document register validation
 
 - **Status:** **PASS**
-- **Generated UTC:** `2026-12-06T07:05:01.510147+00:00`
+- **Generated UTC:** `2026-12-06T07:30:08.978365+00:00`
 - **Full destination rehash:** `true`
 - **Scope:** mechanical source/document registers only; no substantive
   identity, claim, case, or evidence classification was inferred.
@@ -15,11 +15,11 @@
 | `file:01_MASTER_INDEX\REGISTERS\documents.csv` | **PASS** | present |
 | `file:01_MASTER_INDEX\REGISTERS\identifier_allocation_register.csv` | **PASS** | present |
 | `file:12_EVIDENCE_CROSS_REFERENCES\document_source_crosswalk.csv` | **PASS** | present |
-| `count:sources` | **PASS** | 14445 / 14445 |
-| `count:documents` | **PASS** | 13910 / 13910 |
-| `count:crosswalk` | **PASS** | 13910 / 13910 |
-| `count:allocations` | **PASS** | 28355 / 28355 |
-| `unique:coverage-inventory` | **PASS** | 14445 unique / 14445 rows |
+| `count:sources` | **PASS** | 14482 / 14482 |
+| `count:documents` | **PASS** | 13947 / 13947 |
+| `count:crosswalk` | **PASS** | 13947 / 13947 |
+| `count:allocations` | **PASS** | 28429 / 28429 |
+| `unique:coverage-inventory` | **PASS** | 14482 unique / 14482 rows |
 | `unique:source-ids` | **PASS** | no duplicate source IDs |
 | `unique:document-ids` | **PASS** | no duplicate document IDs |
 | `unique:allocation-ids` | **PASS** | no duplicate allocation IDs |
@@ -46,15 +46,15 @@
 
 | Measure | Count |
 |---|---:|
-| Coverage rows | 14,445 |
-| Source rows | 14,445 |
-| Document rows | 13,910 |
-| Crosswalk rows | 13,910 |
-| Allocation rows | 28,355 |
+| Coverage rows | 14,482 |
+| Source rows | 14,482 |
+| Document rows | 13,947 |
+| Crosswalk rows | 13,947 |
+| Allocation rows | 28,429 |
 | Exact-hash duplicate groups | 2,180 |
-| Destination files checked | 13,910 |
-| Destination sizes checked | 13,910 |
-| Destinations rehashed | 13,910 |
+| Destination files checked | 13,947 |
+| Destination sizes checked | 13,947 |
+| Destinations rehashed | 13,947 |
 
 Existing source evidence, legacy registers, classifications, and Git
 history were not modified by validation.

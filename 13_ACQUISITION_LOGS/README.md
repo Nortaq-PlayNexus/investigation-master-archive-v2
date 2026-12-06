@@ -11,3 +11,8 @@ The LSIC government-archive Batch O is documented by
 and `PROVENANCE/BATCH_O_WHOLE_PC_LSIC_GOVERNMENT_ARCHIVE_PROVENANCE.md`.
 These records account for all 1,062 source entries, including 14 deferred
 entries, without changing the source workspace.
+
+The Lake Eildon missing-file acquisition is separately documented by
+`PROVENANCE/BATCH_I_LAKE_EILDON_MISSING_FILES_MIGRATION_MANIFEST.csv` and its
+reconciliation report under `14_AUDITS_VALIDATION/RECONCILIATION/`. The
+separate batch name is retained exactly as recorded in provenance.
