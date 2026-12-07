@@ -4,7 +4,7 @@
   "source_root": "D:\\INVESTIGATION_MASTER\\99_UNSORTED_AND_QUARANTINE\\DOWNLOADS_INTAKE_REVIEW\\COMPLETION_REVIEW_INTAKE",
   "repository_checkout": "D:\\INVESTIGATION_MASTER\\14_ARCHIVE_HISTORY_AND_AUDITS\\investigation-master-archive-v2",
   "branch": "review/quarantine-classification-20261207",
-  "head": "73540e5563672d02e28d476dc25eb7b1febb39d0",
+  "head": "a8cb1c64644b7e65159693a4b2d1c45d3a69e896",
   "local_state_db": "D:\\INVESTIGATION_MASTER\\14_ARCHIVE_HISTORY_AND_AUDITS\\QUARANTINE_RECONCILIATION_20261207_WORK\\state.sqlite3",
   "files_discovered": 5750,
   "bytes_discovered": 40155810860,
@@ -30,7 +30,8 @@
     "UNRESOLVED_OFFICIAL_CANDIDATE": 4,
     "UNRESOLVED_OFFICIAL_CANDIDATE_COPIED_HASH_VERIFIED": 29
   },
-  "pull_request_url": "PENDING_VALIDATED_PUSH",
+  "pull_request_url": "https://github.com/Nortaq-PlayNexus/investigation-master-archive-v2/pull/2",
+  "commit": "a8cb1c64644b7e65159693a4b2d1c45d3a69e896",
   "reports": {
     "QUARANTINE_CANONICAL_BATCH_VALIDATION.md": "D:\\INVESTIGATION_MASTER\\14_ARCHIVE_HISTORY_AND_AUDITS\\investigation-master-archive-v2\\14_AUDITS_VALIDATION\\RECONCILIATION\\QUARANTINE_RECONCILIATION_20261207\\QUARANTINE_CANONICAL_BATCH_VALIDATION.md",
     "QUARANTINE_CLASSIFICATION_CORRECTION_20261207.md": "D:\\INVESTIGATION_MASTER\\14_ARCHIVE_HISTORY_AND_AUDITS\\investigation-master-archive-v2\\14_AUDITS_VALIDATION\\RECONCILIATION\\QUARANTINE_RECONCILIATION_20261207\\QUARANTINE_CLASSIFICATION_CORRECTION_20261207.md",
@@ -63,7 +64,6 @@
   },
   "remaining_work": [
     "Review conservative official verification statuses against official repositories.",
-    "Review near-duplicate/version flags and any unresolved public candidates.",
-    "Add the validated pull-request URL and final commit after push."
+    "Review near-duplicate/version flags and any unresolved public candidates."
   ]
 }
