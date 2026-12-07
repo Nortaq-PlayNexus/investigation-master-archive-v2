@@ -65,3 +65,35 @@ Batch I also records 1,878 older size mismatches associated with LFS/checkout re
 The current memory setup inspected metadata and selected text controls/reports only. It did not rehash originals, hydrate LFS, review every file or verify a local computer's inventory.
 
 Read [HANDOVER.md](memory/HANDOVER.md) for the next queue and [SESSION_LOG.md](memory/SESSION_LOG.md) for continuity. A future assistant must have access and read the current files; this is durable project context, not guaranteed permanent ChatGPT recall or automatic background operation.
+
+## 2026-12-07 quarantine reconciliation checkpoint
+
+- Working branch: `review/quarantine-classification-20261207`; inspected base
+  HEAD before the final batch commit: `73540e5563672d02e28d476dc25eb7b1febb39d0`.
+- Intake baseline is **5,750 flat files / 40,155,810,860 bytes**. The intake
+  remained unchanged; all rows are SHA-256 hashed and have explicit
+  dispositions. Local SQLite state is outside Git at
+  `D:\INVESTIGATION_MASTER\14_ARCHIVE_HISTORY_AND_AUDITS\QUARANTINE_RECONCILIATION_20261207_WORK`.
+- QRI-20261207 has **1,448 source-only/verified coverage rows**: 1,223
+  source-only rows and 225 hash-verified copies. Canonical allocations are
+  additive: sources `S014483`–`S015930`, documents `D013949`–`D014173`,
+  with no substantive entity, claim, case, relationship, or evidence IDs.
+- A conservative post-copy correction relabeled the 225 retained captures:
+  15 provisional public candidates, 35 excluded containers, 1 container-review
+  capture, 54 research-review captures, 91 unresolved local-review captures,
+  and 29 unresolved-official captures. No source bytes, destination hashes, or
+  provenance links changed; restricted/security rows remain outside Git.
+- QRI batch validation passes all identity, allocation, crosswalk, destination
+  existence/size/hash, source-only, and `UNKNOWN` evidence-classification
+  checks. The full canonical validator passes all register/link/classification
+  checks but retains the known historical checkout limitation: 14 missing or
+  unsafe legacy destinations and 2,035 legacy LFS/checkout size/hash
+  mismatches.
+- Bounded official-source verification recorded 709 rows (654 canonical hash
+  matches, 45 local-identifier-only rows, 4 reachable identifier matches,
+  1 reachable unmatched endpoint, 1 HTTP error, 1 unreachable endpoint, and
+  3 URL-policy exclusions). This does not establish authenticity or legal
+  effect.
+- The privacy audit found zero redaction failures across 4,302
+  restricted/security rows. Final commit, push, and PR #2 update remain
+  pending.

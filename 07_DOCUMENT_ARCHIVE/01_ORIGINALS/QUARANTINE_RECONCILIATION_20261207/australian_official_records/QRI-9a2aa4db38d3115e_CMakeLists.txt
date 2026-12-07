@@ -1,0 +1,89 @@
+cmake_minimum_required(VERSION 3.16)
+project(TrollCam CXX)
+
+# --- global settings ---------------------------------------------------------
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+if(NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
+  message(WARNING "TrollCam targets x64 (Discord is 64-bit). Configure with -A x64.")
+endif()
+
+add_definitions(-D_UNICODE -DUNICODE -D_CRT_SECURE_NO_WARNINGS)
+add_compile_options(/utf-8)
+
+set(BASECLASSES_DIR ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/baseclasses)
+
+# --- FFmpeg ------------------------------------------------------------------
+# Prefer imported targets (e.g. from vcpkg), else fall back to FFMPEG_ROOT.
+find_package(FFMPEG QUIET)
+if(TARGET FFMPEG::avformat)
+  set(FFMPEG_LIBS FFMPEG::avformat FFMPEG::avcodec FFMPEG::avutil FFMPEG::swscale)
+  get_target_property(FFMPEG_INC FFMPEG::avformat INTERFACE_INCLUDE_DIRECTORIES)
+else()
+  if(NOT FFMPEG_ROOT AND DEFINED ENV{FFMPEG_ROOT})
+    set(FFMPEG_ROOT $ENV{FFMPEG_ROOT})
+  endif()
+  find_path(FFMPEG_INCLUDE_DIR libavformat/avformat.h
+            HINTS ${FFMPEG_ROOT} PATH_SUFFIXES include)
+  set(FFMPEG_LIBS "")
+  foreach(L avformat avcodec avutil swscale)
+    find_library(FFMPEG_${L}_LIB NAMES ${L}
+                 HINTS ${FFMPEG_ROOT} PATH_SUFFIXES lib lib/x64 bin)
+    list(APPEND FFMPEG_LIBS ${FFMPEG_${L}_LIB})
+  endforeach()
+  set(FFMPEG_INC ${FFMPEG_INCLUDE_DIR})
+endif()
+message(STATUS "FFmpeg include: ${FFMPEG_INC}")
+message(STATUS "FFmpeg libs:    ${FFMPEG_LIBS}")
+
+# --- DirectShow base classes (static lib) ------------------------------------
+# The baseclasses are fetched into thirdparty/baseclasses by scripts/get_baseclasses.ps1.
+file(GLOB BASECLASSES_SRC ${BASECLASSES_DIR}/*.cpp)
+# dllentry.cpp provides DllMain; it is compiled into the filter DLL instead.
+list(FILTER BASECLASSES_SRC EXCLUDE REGEX "dllentry\\.cpp$")
+
+add_library(strmbase STATIC ${BASECLASSES_SRC})
+target_include_directories(strmbase PUBLIC ${BASECLASSES_DIR})
+target_compile_definitions(strmbase PUBLIC _WIN32_WINNT=0x0A00 _CRT_SECURE_NO_WARNINGS)
+target_compile_options(strmbase PRIVATE /wd4995 /wd4996 /wd4355 /wd4127 /wd4512 /wd4250)
+
+# --- TrollCamCam filter (virtual camera .dll) --------------------------------
+add_library(TrollCamCam SHARED
+  src/filter/TrollCamFilter.cpp
+  src/filter/TrollCamCam.def
+  src/common/sharedmem.cpp
+  ${BASECLASSES_DIR}/dllentry.cpp
+)
+target_include_directories(TrollCamCam PRIVATE
+  src/common src/filter ${BASECLASSES_DIR} ${FFMPEG_INC})
+target_link_libraries(TrollCamCam PRIVATE
+  strmbase strmiids ole32 uuid winmm gdi32 user32)
+set_target_properties(TrollCamCam PROPERTIES OUTPUT_NAME TrollCamCam SUFFIX .dll)
+
+# --- TrollCam host (GUI .exe) ------------------------------------------------
+add_executable(TrollCam WIN32
+  src/host/main.cpp
+  src/host/decoder.cpp
+  src/host/overlay.cpp
+  src/common/sharedmem.cpp
+)
+target_include_directories(TrollCam PRIVATE src/common src/host ${FFMPEG_INC})
+target_link_libraries(TrollCam PRIVATE
+  ${FFMPEG_LIBS} strmiids comctl32 gdi32 user32 ole32 shell32 shlwapi uuid)
+set_target_properties(TrollCam PROPERTIES OUTPUT_NAME TrollCam)
+
+# --- convenience post-build copies ------------------------------------------
+# Put the filter DLL next to the exe (so "Register" finds it) and copy FFmpeg DLLs.
+add_custom_command(TARGET TrollCam POST_BUILD
+  COMMAND ${CMAKE_COMMAND} -E copy_if_different
+          $<TARGET_FILE:TrollCamCam> $<TARGET_FILE_DIR:TrollCam>)
+
+if(FFMPEG_ROOT)
+  file(GLOB FFMPEG_DLLS "${FFMPEG_ROOT}/bin/*.dll")
+  if(FFMPEG_DLLS)
+    add_custom_command(TARGET TrollCam POST_BUILD
+      COMMAND ${CMAKE_COMMAND} -E copy_if_different
+              ${FFMPEG_DLLS} $<TARGET_FILE_DIR:TrollCam>)
+  endif()
+endif()

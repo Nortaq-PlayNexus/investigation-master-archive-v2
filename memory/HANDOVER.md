@@ -28,3 +28,41 @@ Date: 2026-12-06. Inspected base HEAD: `0460f3b453018ae066e481f072096e78d6f4895d
 ## Blockers
 
 No local filesystem or hydrated LFS validation was performed in this session. No substantive review gate was opened, and no scheduled researcher configured. Verify newer work and authorizations before proceeding.
+
+## 2026-12-07 current handover
+
+- Review checkout: `D:\INVESTIGATION_MASTER\14_ARCHIVE_HISTORY_AND_AUDITS\investigation-master-archive-v2`
+- Branch/base before final batch commit: `review/quarantine-classification-20261207` /
+  `73540e5563672d02e28d476dc25eb7b1febb39d0`
+- Intake source remains unchanged: 5,750 files and 40,155,810,860 bytes.
+- QRI-20261207 reports and tools are present under
+  `14_AUDITS_VALIDATION/RECONCILIATION/QUARANTINE_RECONCILIATION_20261207`
+  and `00_ADMINISTRATION/TOOLS/`.
+- Final QRI scope: 1,448 additive coverage/source rows; 1,223 source-only and
+  225 hash-verified copies; source IDs `S014483`–`S015930`; document IDs
+  `D013949`–`D014173`.
+- Conservative correction retained hashes/provenance and labeled the 225
+  copies as 15 provisional public candidates, 35 excluded containers, 1
+  container-review capture, 54 research-review captures, 91 unresolved
+  local-review captures, and 29 unresolved-official captures. No
+  restricted/security row was copied.
+- Passing checks: tool compilation, `git diff --check`, QRI batch validation,
+  full source count/byte/hash-state reconciliation, destination rehash for all
+  225 QRI copies, and restricted-report redaction audit.
+- Full canonical validator status is **FAIL only for pre-existing repository
+  checkout/LFS limitations**: 14 missing/unsafe legacy destinations and 2,035
+  legacy size/hash mismatches. Register counts, uniqueness, links, allocation
+  IDs, provenance, crosswalk, and mechanical classification checks pass.
+- Bounded official verification: 709 rows; no authenticity or legal-effect
+  conclusion.
+
+### Immediate next actions
+
+1. Confirm final source stat reconciliation output and review the staged file
+   list.
+2. Stage only the QRI tools, reports, canonical additive rows, and
+   hash-verified archive directory; verify LFS pointers and staged paths.
+3. Commit and push `review/quarantine-classification-20261207` without force.
+4. Update PR #2 with final counts, validation caveat, commit, and report links.
+5. After the push, append the final commit/remote/PR state to this handover and
+   `memory/SESSION_LOG.md`.
