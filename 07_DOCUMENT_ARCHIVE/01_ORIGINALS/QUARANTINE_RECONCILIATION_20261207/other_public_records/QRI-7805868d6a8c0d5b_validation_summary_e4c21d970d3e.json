@@ -1,0 +1,1582 @@
+{
+  "latest": {
+    "run_id": "validation_20261115_181344",
+    "timestamp": "20261115_181344",
+    "source_type": "rss",
+    "overall_status": "PASS",
+    "total_records": 25,
+    "valid_records": 25,
+    "invalid_records": 0,
+    "error_count": 0,
+    "warning_count": 0,
+    "duplicate_count": 0,
+    "missing_field_count": 0,
+    "quality_scores": {
+      "components": {
+        "schema_completeness": {
+          "score": 100.0,
+          "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+        },
+        "url_validity": {
+          "score": 100.0,
+          "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+        },
+        "record_integrity": {
+          "score": 100.0,
+          "method": "Percentage of records with no ERROR-level structural findings."
+        },
+        "duplicate_rate": {
+          "score": 100.0,
+          "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+          "main_duplicate_count": 0
+        },
+        "metadata_quality": {
+          "score": 100.0,
+          "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+        },
+        "report_consistency": {
+          "score": 100.0,
+          "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+          "status": "evaluated"
+        }
+      },
+      "average_score": 100.0,
+      "critical_error_count": 0,
+      "warning_count": 0,
+      "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+    },
+    "validation_json": "validation_20261115_181344.json",
+    "validation_md": "validation_20261115_181344.md",
+    "report_consistency": {
+      "checked": true,
+      "consistent": true,
+      "issues": [],
+      "details": {
+        "reported_relevant_count": 25,
+        "actual_relevant_count": 25,
+        "sample_missing_titles": 0,
+        "sample_missing_urls": 0,
+        "rejected_count": 0
+      }
+    }
+  },
+  "history": [
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "FAIL",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 75.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 95.83,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": false,
+        "issues": [
+          "report_unreadable"
+        ],
+        "details": {}
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "FAIL",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 75.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 95.83,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": false,
+        "issues": [
+          "report_unreadable"
+        ],
+        "details": {}
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    },
+    {
+      "run_id": "validation_20261115_181344",
+      "timestamp": "20261115_181344",
+      "source_type": "rss",
+      "overall_status": "PASS",
+      "total_records": 25,
+      "valid_records": 25,
+      "invalid_records": 0,
+      "error_count": 0,
+      "warning_count": 0,
+      "duplicate_count": 0,
+      "missing_field_count": 0,
+      "quality_scores": {
+        "components": {
+          "schema_completeness": {
+            "score": 100.0,
+            "method": "Percentage of required schema fields present and non-null per record (description gets 0.5 if present but empty)."
+          },
+          "url_validity": {
+            "score": 100.0,
+            "method": "Percentage of records with syntactically valid http/https URLs and valid domains (no live reachability checks)."
+          },
+          "record_integrity": {
+            "score": 100.0,
+            "method": "Percentage of records with no ERROR-level structural findings."
+          },
+          "duplicate_rate": {
+            "score": 100.0,
+            "method": "100 - (main duplicate detections / total records * 100), using exact URL, normalized URL, duplicate title, and duplicate repo detections.",
+            "main_duplicate_count": 0
+          },
+          "metadata_quality": {
+            "score": 100.0,
+            "method": "100 - (unexpected null/empty/type issues per record * 8), clamped; expected LLM nulls when disabled are not penalized."
+          },
+          "report_consistency": {
+            "score": 100.0,
+            "method": "100 if consistency checks pass (or not evaluated); -25 per detected consistency issue when evaluated.",
+            "status": "evaluated"
+          }
+        },
+        "average_score": 100.0,
+        "critical_error_count": 0,
+        "warning_count": 0,
+        "note": "Average/component scores are informational only; critical errors are reported independently and must not be concealed by averages."
+      },
+      "validation_json": "validation_20261115_181344.json",
+      "validation_md": "validation_20261115_181344.md",
+      "report_consistency": {
+        "checked": true,
+        "consistent": true,
+        "issues": [],
+        "details": {
+          "reported_relevant_count": 25,
+          "actual_relevant_count": 25,
+          "sample_missing_titles": 0,
+          "sample_missing_urls": 0,
+          "rejected_count": 0
+        }
+      }
+    }
+  ]
+}

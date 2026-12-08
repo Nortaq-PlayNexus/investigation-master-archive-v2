@@ -19,7 +19,7 @@ administrative records with SHA-256 verification. Batch B added 627 hydrated
 LFS-backed originals with SHA-256 verification. Generated backups, represented
 Phase 1 outputs, and one executable security candidate remain explicitly
 recorded with their dispositions in the migration manifests.
-The NXIVM/EFTA batch adds 13 hash-verified EFTA PDFs with separate collection
+The NXIVM/EFTA batch adds 15 hash-verified EFTA PDFs with separate collection
 registers, page/Bates mappings, acquisition records, duplicate analysis, and
 redacted research outputs. Raw API/OCR derivatives remain in the ignored
 `99_QUARANTINE/SENSITIVE_LOCAL_ONLY/NXIVM_EFTA/` area.
@@ -78,6 +78,18 @@ transcript rows were found. No new claim or corroboration was created.
 The remaining whole-PC Phase 1 inventory is still unprocessed; its scope boundary
 and next batch decision are recorded in
 `14_AUDITS_VALIDATION/RECONCILIATION/WHOLE_PC_ARCHIVE_CONTINUATION_2026-12-03.md`.
+
+## 2026-12-08 independent audits
+
+The Phase 2 adversarial quarantine audit and the read-only historical archive
+completeness audit are separate, checkpointed workstreams. Their reports,
+classification queues, duplicate registers, LFS verification results, privacy
+checks, and bounded historical collections index are under
+`14_AUDITS_VALIDATION/RECONCILIATION/PHASE2_ADVERSARIAL_QUARANTINE_AUDIT_20261208/`
+and
+`14_AUDITS_VALIDATION/RECONCILIATION/HISTORICAL_ARCHIVE_COMPLETENESS_20261208/`.
+They preserve originals and canonical registers, and make no completeness claim
+until hash-error, missing, privacy, and classification queues are resolved.
 
 The Hamilton-Byrne public-search acquisition adds 49 public assets
 (4 PDFs, 6 videos, and 39 images) under the canonical originals layer.

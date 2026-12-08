@@ -1,7 +1,7 @@
 # Canonical source and document register validation
 
-- **Status:** **PASS**
-- **Generated UTC:** `2026-12-06T07:34:45.404627+00:00`
+- **Status:** **FAIL**
+- **Generated UTC:** `2026-12-07T12:45:45.200563+00:00`
 - **Full destination rehash:** `true`
 - **Scope:** mechanical source/document registers only; no substantive
   identity, claim, case, or evidence classification was inferred.
@@ -15,11 +15,11 @@
 | `file:01_MASTER_INDEX\REGISTERS\documents.csv` | **PASS** | present |
 | `file:01_MASTER_INDEX\REGISTERS\identifier_allocation_register.csv` | **PASS** | present |
 | `file:12_EVIDENCE_CROSS_REFERENCES\document_source_crosswalk.csv` | **PASS** | present |
-| `count:sources` | **PASS** | 14482 / 14482 |
-| `count:documents` | **PASS** | 13947 / 13947 |
-| `count:crosswalk` | **PASS** | 13947 / 13947 |
-| `count:allocations` | **PASS** | 28429 / 28429 |
-| `unique:coverage-inventory` | **PASS** | 14482 unique / 14482 rows |
+| `count:sources` | **PASS** | 15930 / 15930 |
+| `count:documents` | **PASS** | 14172 / 14172 |
+| `count:crosswalk` | **PASS** | 14172 / 14172 |
+| `count:allocations` | **PASS** | 30102 / 30102 |
+| `unique:coverage-inventory` | **PASS** | 15930 unique / 15930 rows |
 | `unique:source-ids` | **PASS** | no duplicate source IDs |
 | `unique:document-ids` | **PASS** | no duplicate document IDs |
 | `unique:allocation-ids` | **PASS** | no duplicate allocation IDs |
@@ -37,24 +37,24 @@
 | `duplicate:provenance` | **PASS** | 0 duplicate-group mismatches |
 | `provenance:crosswalk` | **PASS** | 0 mismatched crosswalk rows |
 | `classification:mechanical-pass` | **PASS** | 0 non-UNKNOWN new classifications |
-| `orphan:destinations` | **PASS** | 0 missing or unsafe document destinations |
-| `size:destinations` | **PASS** | 0 destination size mismatches |
+| `orphan:destinations` | **FAIL** | 14 missing or unsafe document destinations |
+| `size:destinations` | **FAIL** | 2035 destination size mismatches |
 | `hash:declared-crosswalk` | **PASS** | all document crosswalk rows declare reconciled hashes |
-| `hash:full-rehash` | **PASS** | 0 rehashed destination mismatches |
+| `hash:full-rehash` | **FAIL** | 2035 rehashed destination mismatches |
 
 ## Counts
 
 | Measure | Count |
 |---|---:|
-| Coverage rows | 14,482 |
-| Source rows | 14,482 |
-| Document rows | 13,947 |
-| Crosswalk rows | 13,947 |
-| Allocation rows | 28,429 |
-| Exact-hash duplicate groups | 2,180 |
-| Destination files checked | 13,947 |
-| Destination sizes checked | 13,947 |
-| Destinations rehashed | 13,947 |
+| Coverage rows | 15,930 |
+| Source rows | 15,930 |
+| Document rows | 14,172 |
+| Crosswalk rows | 14,172 |
+| Allocation rows | 30,102 |
+| Exact-hash duplicate groups | 2,209 |
+| Destination files checked | 14,158 |
+| Destination sizes checked | 14,158 |
+| Destinations rehashed | 14,158 |
 
 Existing source evidence, legacy registers, classifications, and Git
 history were not modified by validation.

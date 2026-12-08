@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "sensitive_rows": 89251,
+  "raw_absolute_path_leaks_in_source_reports": 0,
+  "checked_reports": [
+    "HISTORICAL_COLLECTIONS_INDEX.csv.gz",
+    "HISTORICAL_MISSING_ORIGINALS.csv.gz",
+    "HISTORICAL_HASH_ERRORS.csv",
+    "HISTORICAL_UNCLASSIFIED_MATERIAL.csv.gz",
+    "HISTORICAL_DUPLICATE_FILES.csv.gz",
+    "HISTORICAL_MISCLASSIFICATION_REVIEW.csv.gz"
+  ],
+  "originals_modified": false,
+  "external_access_granted": false
+}

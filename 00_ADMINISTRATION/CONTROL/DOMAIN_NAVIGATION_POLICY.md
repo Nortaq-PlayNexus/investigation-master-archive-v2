@@ -32,3 +32,19 @@ It does not establish:
   rewriting the original migration manifest.
 - Empty buckets are retained with headers so absence is distinguishable from a
   missing index.
+
+## Neutral NXIVM/EFTA scope control
+
+NXIVM/EFTA is a bounded supplemental investigative stream, not a default
+classification for the archive. A keyword, filename fragment, repeated
+submission, derivative, OCR result, API relation, or navigation hit must not
+route an otherwise unrelated record, folder, tool, or global policy into that
+stream.
+
+Routing into the NXIVM/EFTA collection requires record-level provenance and a
+dated review record. A structured EFTA identifier is an identifier signal only;
+it does not establish authenticity, independent corroboration, identity,
+relationship, legal effect, or an investigative finding. Hamilton-Byrne, The
+Family, Lake Eildon, Newhaven, Whitaker, and other authorised workstreams remain
+separately navigable and must not be collapsed into NXIVM/EFTA because of
+subject-term overlap.
