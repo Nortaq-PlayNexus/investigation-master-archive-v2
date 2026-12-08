@@ -19,3 +19,11 @@ The generated research navigation indexes are refreshed from the archive-wide
 reconciled coverage. Batch O text, indexes, and metadata remain file-level
 provenance records; their presence in a navigation index is not substantive
 research or a claim classification.
+
+## NXIVM intake workstream
+
+The integrated, preservation-first AI department intake is maintained at
+`NXIVM_CENTRAL_INTELLIGENCE_COMMAND/`. It is linked to, but does not replace or
+broaden, the bounded `NXIVM_EFTA` collection. Raw reports, operational
+cross-indexes, verification candidates, recovery items, and follow-up prompts
+remain separate from canonical originals and reviewed findings.

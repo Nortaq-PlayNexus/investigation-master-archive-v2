@@ -1,6 +1,6 @@
 # Project memory — Investigation Master Archive v2
 
-Updated: 2026-12-06. Baseline before memory changes: `0460f3b453018ae066e481f072096e78d6f4895d`.
+Updated: 2026-12-08. Baseline before memory changes: `0460f3b453018ae066e481f072096e78d6f4895d`.
 
 ## Identity and purpose
 
@@ -51,7 +51,7 @@ GitHub returned a non-truncated recursive tree at the baseline commit: **4,438 t
 ## Recorded project state (reported by existing archive records)
 
 - Phase 1 and additive migration batches A/B complete: README reports 3,477 non-pointer copies and 627 hydrated LFS originals with hash verification.
-- NXIVM/EFTA: README reports 13 hash-verified PDFs with collection registers; restricted derivatives stay local-only.
+- NXIVM/EFTA: README reports 15 hash-verified PDFs with collection registers; restricted derivatives stay local-only. The prior 13-count was corrected against the live collection and validation report during the 2026-12-08 scope audit.
 - Whole-PC batches E/F/G: 7 reviewed source files copied out of 38 hashed; 405 Newhaven files hashed and deferred with zero copies; 14 public captures copied out of 35 hashed. Broader whole-PC archival remains incomplete.
 - Hamilton-Byrne public-search acquisition: README reports 49 assets (4 PDFs, 6 videos, 39 images), with original review and subsequent amendment preserved.
 - Batch I: reconciliation dated 2026-12-05 reports 37 additive Lake Eildon files, including two LFS PDFs, source IDs S004683–S004719, document IDs D004190–D004226, and 37 matching source/destination hashes.
@@ -97,3 +97,45 @@ Read [HANDOVER.md](memory/HANDOVER.md) for the next queue and [SESSION_LOG.md](m
 - The privacy audit found zero redaction failures across 4,302
   restricted/security rows. Final commit, push, and PR #2 update remain
   pending.
+
+## 2026-12-08 NXIVM intake setup
+
+- Added the additive research workstream
+  `11_RESEARCH_ANALYSIS/NXIVM_CENTRAL_INTELLIGENCE_COMMAND/` and the
+  preservation-first tool
+  `00_ADMINISTRATION/TOOLS/nxivm_research_intake.py`.
+- The initial audit confirmed 15/15 existing NXIVM/EFTA PDFs present with
+  matching source-register hashes and sizes (13,909,596 bytes), 92 page rows,
+  45 relation rows, 4 attachment references, and 7 duplicate-review rows.
+- Seeded a separate operational SQLite cross-index and timestamped exports with
+  existing collection S/D records only. No canonical register, original,
+  substantive entity/claim/relationship/event/evidence/case ID, or existing
+  report was changed.
+- Four baseline department prompts are present. Future reports must be saved
+  byte-for-byte as raw batches; candidate extraction and public retrievals
+  remain unreviewed until independent verification.
+
+## 2026-12-08 historical archive completeness checkpoint
+
+- The bounded historical audit covered 26 requested roots on accessible C: and
+  D: drives; it did not scan every byte of either drive. It found **238,745**
+  eligible candidates totaling **281,441,388,421** bytes, completed **238,738**
+  SHA-256 hashes, and retained **7** audit-work SQLite/WAL/SHM hash-error or
+  size-change rows for review.
+- The raw-HEAD repository manifest contained **14,467** tracked paths and
+  **2,520** current-branch LFS pointers. All 2,520 were locally available,
+  accepted by fresh-cache dry-runs, fetched into an audit-only cache, rehashed
+  against their OIDs/declared sizes, and passed pointer fsck.
+- Reconciliation found **39,548** byte-identity matches and **199,190**
+  no-match recovery leads. **152,904** candidates remain unclassified and
+  **200,793** are potential misclassification-review rows. Hash identity does
+  not establish originality, authenticity, provenance, or legal effect.
+- Historical reports are under
+  `14_AUDITS_VALIDATION/RECONCILIATION/HISTORICAL_ARCHIVE_COMPLETENESS_20261208/`;
+  their privacy validation passed with zero raw sensitive-path leaks. The
+  source intake, originals, and canonical registers were not modified.
+- Phase 2 remains independent and review-only: **5,750** rows audited, **3,742**
+  review proposals, **187** canonical-hash recovery candidates, **12** official
+  recovery leads, **0** strict recovered official records, and self-test
+  **8/8** passed. No canonical recovery or substantive-ID correction was
+  applied.

@@ -1,0 +1,47 @@
+{
+  "script_version": "phase2-20261208-v2",
+  "generated_utc": "2026-12-07T23:39:48+00:00",
+  "passed": true,
+  "tests": [
+    {
+      "name": "generic_COM_rejected",
+      "passed": true,
+      "detail": "Generic COM/PROV-like words produce no structured identifier."
+    },
+    {
+      "name": "structured_COM_accepted",
+      "passed": true,
+      "detail": "Structured Victorian commission identifier is retained."
+    },
+    {
+      "name": "EFTA_accepted",
+      "passed": true,
+      "detail": "EFTA identifier remains accepted."
+    },
+    {
+      "name": "generic_token_not_secret",
+      "passed": true,
+      "detail": "A prose token mention is not a credential."
+    },
+    {
+      "name": "credential_assignment_detected",
+      "passed": true,
+      "detail": "Credential assignment pattern is detected."
+    },
+    {
+      "name": "official_host_boundary",
+      "passed": true,
+      "detail": "Host suffix is checked at a DNS boundary."
+    },
+    {
+      "name": "pointer_signature",
+      "passed": true,
+      "detail": "Malformed pointer syntax is not accepted as a valid pointer."
+    },
+    {
+      "name": "nxivm_scope_keyword_is_not_routing_authority",
+      "passed": true,
+      "detail": "NXIVM/EFTA routing requires direct record provenance and a dated review."
+    }
+  ]
+}

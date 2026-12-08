@@ -66,3 +66,53 @@ Each entry records date, inspected base HEAD, task, actual changes, evidence add
   self-referential hash is required. Remaining work is limited to human
   review of conservative official statuses, near-duplicate/version flags,
   and unresolved public candidates.
+
+## 2026-12-08 | Historical archive completeness and independent Phase 2 audit
+
+- Inspected base HEAD: `8f13b84f72512764217160d991e00aceb82d4969` on
+  `review/quarantine-classification-20261207`; remote branch matched this
+  snapshot before the audit publication commit.
+- Completed the read-only historical scan across 26 explicitly supplied roots:
+  238,745 candidates / 281,441,388,421 bytes; 238,738 SHA-256 hashes
+  completed; 7 audit-work SQLite/WAL/SHM rows retained as hash-error or
+  size-change limitations.
+- Compared every successfully hashed candidate with a 14,467-path raw-HEAD
+  repository manifest and Git LFS OIDs: 39,548 byte-identity matches and
+  199,190 no-match recovery leads. No file was adjudicated an original.
+- Independently verified all 2,520 current-branch LFS pointers through local
+  fsck, fresh-cache dry-runs, actual audit-cache fetch, and OID/declared-size
+  rehash. Privacy validation passed with zero raw sensitive-path leaks in
+  source collection reports.
+- Historical outputs include the compressed collections index, missing/original
+  leads, duplicate register, unclassified queue, potential-misclassification
+  queue, exact metrics, bounded collections summary, privacy validation, scan
+  scope, drive inventory, and LFS verification reports.
+- Re-ran the independent Phase 2 self-test: **8/8** passed. Phase 2 remains
+  review-only: 187 canonical-hash recovery candidates and 12 official recovery
+  leads were not promoted; intake and canonical registers remain unchanged.
+- Pending: staged-path review, commit/push, PR #2 update as open/draft, and
+  final remote/PR continuity record.
+
+## 2026-12-08 | Establish NXIVM Central Intelligence Command intake
+
+- Inspected base HEAD: `8f13b84f72512764217160d991e00aceb82d4969`, branch
+  `review/quarantine-classification-20261207`; preserved the pre-existing dirty
+  working tree.
+- Audited the existing NXIVM/EFTA collection read-only: 15 canonical PDFs,
+  15 sources, 13,909,596 bytes, 92 pages, 45 relation rows, 4 attachment
+  references, 7 duplicate-review rows, and 15/15 live hash/size matches.
+- Added `11_RESEARCH_ANALYSIS/NXIVM_CENTRAL_INTELLIGENCE_COMMAND/` and the
+  preservation-first `nxivm_research_intake.py` tool. Raw reports, candidate
+  extraction, verification downloads, recovery, findings, department prompts,
+  SQLite state, and timestamped exports have separate layers.
+- Seeded only existing NXIVM/EFTA S/D metadata into the operational database.
+  Added no evidence, no new canonical IDs, and no substantive entity/claim/
+  relationship/event/evidence/case IDs. Reconciled the operational relation
+  projection to all 45 unchanged canonical relation rows.
+- Validation performed: Python compilation, Git whitespace check, database
+  count/hash seed check, read-only collection audit, and a synthetic intake
+  smoke test outside the final project state. The synthetic test was removed;
+  no user evidence was changed.
+- Next action: receive a complete department batch, preserve it byte-for-byte,
+  run the URL/source checks and public-only retrieval workflow, then conduct
+  independent review before any additive canonical migration.
