@@ -139,3 +139,21 @@ Read [HANDOVER.md](memory/HANDOVER.md) for the next queue and [SESSION_LOG.md](m
   recovery leads, **0** strict recovered official records, and self-test
   **8/8** passed. No canonical recovery or substantive-ID correction was
   applied.
+
+## 2026-12-08 historical audit publication completion
+
+- Final publication commit is
+  `69ded6dd18c868a2e92d8256ea9511382b233ec9`
+  (`Publish historical completeness and Phase 2 audit findings`). It was
+  pushed without force, and the local branch matches its remote tracking branch.
+- The publication contained **107** reviewed paths and excluded canonical
+  registers and source-intake paths. The branch now has **2,525** LFS-tracked
+  files; all-ref remote dry-run, fresh-cache all-ref fetch, and pointer fsck
+  passed after the push.
+- PR [#2](https://github.com/Nortaq-PlayNexus/investigation-master-archive-v2/pull/2)
+  contains the final report links and findings and remains **open, draft, and
+  unmerged**. Its verified head is
+  `69ded6dd18c868a2e92d8256ea9511382b233ec9`.
+- Reviewer work remains limited to the published unresolved queues. No
+  original, canonical register, intake byte, substantive identifier, or
+  recovery candidate was promoted or modified by this publication.

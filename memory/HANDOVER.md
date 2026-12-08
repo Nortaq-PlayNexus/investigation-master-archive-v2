@@ -149,3 +149,26 @@ separate authorization.
    verify no intake or canonical-register paths are staged.
 3. Commit and push without force, then update PR #2 while keeping it open and
    draft. Record the resulting commit and PR state below.
+
+### Publication completion
+
+- The intended **107-path** publication scope was staged after explicit review;
+  no canonical-register or source-intake paths were staged. Staged diff checks,
+  Python compilation, report row-count checks, privacy validation, and LFS
+  pointer checks passed.
+- Publication commit:
+  `69ded6dd18c868a2e92d8256ea9511382b233ec9`
+  (`Publish historical completeness and Phase 2 audit findings`). It was pushed
+  without force to `review/quarantine-classification-20261207`, and local HEAD
+  matches `origin` exactly.
+- Post-publication LFS verification found **2,525** tracked files; all-ref
+  remote dry-run, fresh-cache all-ref fetch, and `git lfs fsck --pointers`
+  passed. The push uploaded **5/5** newly introduced report objects.
+- PR [#2](https://github.com/Nortaq-PlayNexus/investigation-master-archive-v2/pull/2)
+  was updated with the historical and Phase 2 findings and report links. It
+  remains **open, draft, and unmerged**, with head
+  `69ded6dd18c868a2e92d8256ea9511382b233ec9`.
+- Next controlled action is reviewer assessment of the retained hash-error,
+  no-match, duplicate, unclassified, potential-misclassification, and Phase 2
+  recovery queues. No canonical promotion or substantive-ID correction is
+  authorized by this publication.

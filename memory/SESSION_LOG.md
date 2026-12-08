@@ -116,3 +116,27 @@ Each entry records date, inspected base HEAD, task, actual changes, evidence add
 - Next action: receive a complete department batch, preserve it byte-for-byte,
   run the URL/source checks and public-only retrieval workflow, then conduct
   independent review before any additive canonical migration.
+
+## 2026-12-08 | Publish historical and Phase 2 findings
+
+- Completed staged-path review for the final publication batch: **107**
+  intended paths, with no canonical-register or source-intake paths staged.
+  Staged whitespace checks, Python compilation, report row-count validation,
+  privacy validation, and local LFS pointer checks passed.
+- Committed and pushed
+  `69ded6dd18c868a2e92d8256ea9511382b233ec9`
+  (`Publish historical completeness and Phase 2 audit findings`) without force.
+  The local branch and `origin/review/quarantine-classification-20261207`
+  now agree at that commit.
+- After publication, the branch contained **2,525** LFS-tracked files.
+  All-ref remote dry-run, fresh-cache all-ref fetch, and
+  `git lfs fsck --pointers` passed; the push uploaded **5/5** new report
+  objects.
+- Updated [PR #2](https://github.com/Nortaq-PlayNexus/investigation-master-archive-v2/pull/2)
+  with the final historical audit, independent Phase 2 findings, report links,
+  limitations, and privacy boundary. Verified state: **open**, **draft**,
+  **unmerged**, head `69ded6dd18c868a2e92d8256ea9511382b233ec9`.
+- The historical and Phase 2 queues remain review-only. No canonical recovery,
+  original adjudication, or substantive-ID correction was performed. This
+  entry is recorded in the follow-up continuity commit; no self-referential
+  hash is required.
