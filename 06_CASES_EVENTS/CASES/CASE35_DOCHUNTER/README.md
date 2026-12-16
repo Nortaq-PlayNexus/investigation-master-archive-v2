@@ -13,6 +13,10 @@ This case workspace brings together the DocHunter discovery capture, government-
 - **Validation reports:** [CASE35_DOCHUNTER validation](../../../14_AUDITS_VALIDATION/VALIDATION_REPORTS/CASE35_DOCHUNTER/) — batch and readiness validation outputs.
 - **Acquisition and restructuring history:** [Batch L inventory and migration manifest](../../../13_ACQUISITION_LOGS/PROVENANCE/) — original source inventory and append-only relocation maps.
 
+## EFTA / DOJ submission research
+
+- [EFTA / Hamilton-Byrne research workspace](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_EFTA_HAMILTON_BYRNE/README.md) — checkpoint transcriptions, submission comparison, source logs, and C005 author-provenance analysis are consolidated here. The DOJ library is a repository of submitted materials, not DOJ endorsement; duplicates are not independent corroboration, and cross-case hypotheses remain unverified until independently supported.
+
 ## Phase 2 targeted recovery
 
 - [Phase 2 targeted recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE2_TARGETED_RECOVERY/README.md) — 60-target registry, 19 classification exceptions, 15 relationship conflicts, 25 ranked research actions, and a mock-only classifier validation. No live document fetches or acquisition were performed; the mock `all_pass` result is not live validation.

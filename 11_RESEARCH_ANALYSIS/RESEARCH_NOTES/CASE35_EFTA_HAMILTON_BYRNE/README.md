@@ -44,3 +44,10 @@ The Batch P EFTA restructuring manifest in
 maps every relocated file to its new path and records the unchanged Git blob
 ID, source SHA-256, and byte size. The earlier Batch L source inventory and
 migration manifest remain preserved as acquisition history.
+
+
+## Consolidated checkpoint research material
+
+The 37 legacy checkpoint work products have been integrated into this EFTA research workspace: executive status, submission forensic analysis, full/checkpoint transcriptions, analysis notes, Australian EFTA comparison outputs, and the C005 Jodie Steen / O'Neill author-provenance work. The external-source search log is in `13_ACQUISITION_LOGS/RECOVERY_LOGS/CASE35_EFTA_HAMILTON_BYRNE/`; the large relevant-text dump is a transcript derivative in `07_DOCUMENT_ARCHIVE/04_TRANSCRIPTS/CASE35_EFTA_HAMILTON_BYRNE/`.
+
+Maintain the evidence boundary throughout: these EFTA items are candidate submissions/research materials, not automatically authenticated facts. DOJ library inclusion is not DOJ endorsement; duplicate pages are not independent corroboration. Cross-case references to NXIVM, Assange, or other investigations remain separate investigative leads unless independently supported by primary records.

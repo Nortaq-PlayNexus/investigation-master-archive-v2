@@ -31,3 +31,8 @@ This workstream follows unresolved record leads through public interfaces, catal
 The 33-file relocation is recorded in `13_ACQUISITION_LOGS/PROVENANCE/BATCH_Q_CASE35_PHASE4_RESTRUCTURE.csv`. See [the Phase 4 restructuring audit](../../../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_PHASE4_RESTRUCTURE_AUDIT_2026-12-16.md).
 
 The raw source SHA-256 values have not been independently rehashed against all 33 Git blobs. The current Git blob IDs were preserved unchanged; original source-byte identity remains subject to the wider archive hash audit.
+
+
+## Consolidated research outputs
+
+The Phase 4 live-web scan, initial findings, unresolved-route follow-up, and user-supplied catalogue follow-up are under `REPORTS/`. The source-linked judgment note, catalogue route observations, lawful-enquiry drafts, and 11 Storey research outputs are in their corresponding subfolders. The former source README is preserved as `LEGACY_SOURCE_README_20261203.md`.

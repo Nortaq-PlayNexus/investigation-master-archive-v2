@@ -15,7 +15,11 @@ This workstream contains the Phase 3 public-source discovery/recovery run, downl
 - **Discovery queues and event log:** `13_ACQUISITION_LOGS/`
 - **Unavailable-record addenda:** `14_AUDITS_VALIDATION/RECONCILIATION/CASE35_PHASE3_LIVE_RECOVERY/`
 
-The 11 control files and seven provenance/register files were already in the administration/master-index layers. Four Phase 3 Markdown summaries were already in research analysis and remain there. Eight log files in the inventory were not tracked in Git and were not recreated.
+The 11 control files and seven provenance/register files were already in the administration/master-index layers. Four Phase 3 Markdown completion summaries and the Phase 3 research plan are now consolidated in this hub's `REPORTS/` and `PLANS/` subfolders. Eight log files in the inventory were not tracked in Git and were not recreated.
+
+## Reports and research plan
+
+Historical completion summaries are retained under `REPORTS/`; the 2 December research plan is under `PLANS/`. Read them with the 16 December correction below, not as a current authenticated-source count.
 
 ## Critical verification correction
 

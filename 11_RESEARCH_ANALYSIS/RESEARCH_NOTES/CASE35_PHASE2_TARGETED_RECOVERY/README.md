@@ -21,3 +21,8 @@ The 19 classification exceptions (7 HIGH, 12 MEDIUM) and 15 relationship conflic
 The dependency graph is a planning product, not evidence. The 75 missing sidecars remain unavailable; none were reconstructed or reacquired.
 
 See [the Phase 2 restructuring audit](../../../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_PHASE2_RESTRUCTURE_AUDIT_2026-12-16.md).
+
+
+## Additional Phase 2 research outputs
+
+The original acquisition-pilot proposal, readiness statement, independent audit, and positive-control recovery plan are now in the `REPORTS/` and `ANALYSIS/` subfolders. The Phase 3 research plan is in the Phase 3 hub's `PLANS/` folder. The original Phase 2 README is preserved as `LEGACY_SOURCE_README_20261202.md`.

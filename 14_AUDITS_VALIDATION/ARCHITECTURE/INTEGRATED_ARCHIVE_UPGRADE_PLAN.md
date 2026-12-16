@@ -102,7 +102,8 @@ This upgrade is additive and staged. The current main branch remains untouched d
 - [x] Disable Git text/EOL conversion for acquired and derived archive layers in `.gitattributes`.
 - [x] Route the ten remaining Phase 2 Targeted Recovery files into canonical registry, validation, provenance, cross-reference, and research domains; Batch S manifest and audit committed.
 - [ ] Resolve the 19 Phase 2 classification exceptions and 15 relationship conflicts only after the specified primary-source checks.
-- [ ] Reconcile the remaining Case Study 35 inventory rows.
+- [x] Consolidate 76 legacy report/work-product files into the canonical Phase 2, Phase 3, Phase 4, EFTA, validation, and reconciliation workspaces; Batch T manifest and audit committed.
+- [ ] Complete the final 253-row inventory reconciliation: verify 214 existing canonical control/register/source records, retain 27 documented runtime/backup exclusions, review four deferred tool scripts without executing them, and account for eight untracked log files.
 - [x] Reconcile and relocate the six residual files from the original 18-file Batch N C-drive refresh with source/destination Git blob identity preserved.
 - [ ] Complete Phase 3 challenge-response correction and rerun completion validation.
 - [x] Relocate 157 tracked Phase 3 files into canonical document, metadata, acquisition, and validation domains; Batch R manifest and audit committed.
