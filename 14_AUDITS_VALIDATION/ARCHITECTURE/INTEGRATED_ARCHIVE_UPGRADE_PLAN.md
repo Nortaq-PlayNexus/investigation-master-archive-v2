@@ -1,41 +1,15 @@
 # Integrated archive upgrade — baseline and execution map
 
-**Status:** architecture/baseline established; content migration not yet executed  
-**Baseline branch:** `main` at `2c7e78ca31a4071826e21b8a5ea86a2aee969990`  
+**Status:** active staged consolidation; Batch P restructuring independently checked against its recorded Git object metadata.  
 **Working branch:** `upgrade/integrated-archive-2026-12-16`
 
 ## Objective
 
 Upgrade this repository as one integrated investigation archive. Do not create a parallel archive, split the work into disconnected repositories, or treat the existing whole-PC capture as the final user-facing structure. The numbered top-level archive domains remain the canonical navigation architecture. Existing source collections and phase workspaces are inputs to that architecture, not competing master archives.
 
-## Baseline findings (16 December 2026)
-
-The recursive Git tree is complete (`truncated=false`) and contains 15,528 entries.
-
-The `99_QUARANTINE` subtree contains 7,624 tree entries. Its unclassified subtree contains 7,619 tracked entries in total, including directory entries and `.gitkeep` placeholders. There are 7,299 substantive files beneath `UNCLASSIFIED`, totaling 110,528,497 bytes:
-- 7,293 files / 110,495,578 bytes under the D-drive Case Study 35 DocHunter discovery capture.
-- 6 files under the C-drive Hamilton-Byrne refresh capture.
-- File types: 5,764 JSON; 1,323 TXT; 149 PNG; 43 HTML; 13 CSV; 2 JSONL; 2 RESPONSE; 1 SHA256; 1 JPG; 1 JS.
-
-These are inventory facts, not a classification of each file's evidentiary value.
-
-## Important existing integration already present
-
-Case Study 35 is not wholly absent from the canonical structure. The repository already contains a substantial copy at:
-
-`00_ADMINISTRATION/CONTROL/WHOLE_PC/D_DRIVE/CASE35_DOCHUNTER_DISCOVERY/`
-
-This includes control records, checkpoint history, source inventory, run manifests, acquisition/recovery logs, Phase 2/3/4 recovery material, and the DOJ Epstein Library / Hamilton-Byrne workstream. The quarantine capture contains another copy of the Case Study 35 discovery tree at:
-
-`99_QUARANTINE/UNCLASSIFIED/WHOLE_PC/D_DRIVE/CASE35_DOCHUNTER_DISCOVERY/`
-
-Therefore the next operation must be a path-and-hash reconciliation against the canonical copy. Do not blindly copy the quarantine tree again, and do not delete either copy until every source row has a verified destination and duplicate/provenance disposition.
-
-The six C-drive refresh files should be reconciled individually against existing Hamilton-Byrne / Newhaven / Epstein material. Filenames alone do not establish that they belong in a particular case or evidence class.
-
 ## Canonical destination model
 
-Use the existing numbered top-level domains; do not invent a new top-level archive:
+Use the existing numbered top-level domains:
 
 - `00_ADMINISTRATION`: governance, migration manifests, controls, reproducible tools.
 - `01_MASTER_INDEX`: canonical source/document registers and cross-domain navigation.
@@ -60,20 +34,39 @@ Treat these as connected workstreams in one archive, not separate repositories:
 
 A shared entity may be referenced by multiple cases. A cross-case link is a research relationship, not proof of coordination or wrongdoing.
 
+## Case Study 35 source inventory and restructuring audit
+
+The D-drive Case Study 35 inventory contains **7,622 source inventory rows**. Of these, 7,595 are marked SHA-256 verified and 27 runtime database/cache/bytecode or backup entries are marked excluded and were not hashed.
+
+The five existing Batch P restructuring manifests contain **7,094 distinct source inventory IDs**. They route material into the canonical archive as follows:
+
+| Collection | Rows | Destination |
+|---|---:|---|
+| EFTA / Hamilton-Byrne research | 496 | `11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_EFTA_HAMILTON_BYRNE/` |
+| Forensic sidecars | 1,881 | `07_DOCUMENT_ARCHIVE/05_METADATA/CASE35_FORENSIC_SIDECARS/` |
+| OCR derivatives | 40 | `07_DOCUMENT_ARCHIVE/03_OCR/CASE35_DOCHUNTER/` |
+| Reference extraction | 4,660 | `07_DOCUMENT_ARCHIVE/05_METADATA/CASE35_REFERENCE_EXTRACTION/` |
+| Validation reports | 17 | `14_AUDITS_VALIDATION/VALIDATION_REPORTS/CASE35_DOCHUNTER/` |
+| **Total** | **7,094** | |
+
+Every row in these five manifests has identical source/destination Git blob IDs, SHA-256 values, and byte sizes. No duplicate source inventory IDs or manifest discrepancies were found in the audit.
+
+The separate 528-row remainder consists of 144 control records, 45 register records, 25 source records, 283 provisionally local-only/unclassified records, 27 excluded runtime/backup records, and 4 tools awaiting review. These are inventory dispositions, not conclusions about evidentiary value. See [the Batch P restructuring audit](../RECONCILIATION/CASE35_BATCH_P_RESTRUCTURE_AUDIT_2026-12-16.md).
+
 ## Migration execution sequence
 
-### Batch A — reconcile the existing Case Study 35 copies
-1. Enumerate all files in the canonical administrative capture and quarantine capture.
-2. Compare relative paths, byte sizes, SHA-256 values, and Git blob IDs where available.
-3. Identify exact matches, same-path/different-content conflicts, source-only items, and items already represented in canonical registers.
-4. Create an append-only reconciliation CSV with source path, destination path, source hash, destination hash, disposition, and review status.
-5. Only after the report passes, register missing materials in the correct existing domain. Retain acquisition logs and checkpoint history in administration; place original source documents in the central document archive; link derivatives and reports to their source IDs.
+### Batch A — complete the Case Study 35 remainder
+1. Review the 528 inventory rows not covered by Batch P.
+2. Verify the 144 control and 45 register destinations and their links.
+3. Confirm the 25 source records have canonical original-document paths and source IDs.
+4. Review the 283 provisionally local-only/unclassified records individually; route each to the correct numbered domain only when content and provenance support that route.
+5. Keep 27 runtime/backup exclusions and 4 tool-review items explicitly recorded.
 
-### Batch B — reconcile the six C-drive refresh files
+### Batch B — reconcile the six C-drive Hamilton-Byrne refresh files
 Compare each HTML/JSON file with existing Hamilton-Byrne, Newhaven, and Epstein records. Preserve each source capture and record whether it is a new source, a derivative, an exact duplicate, or a version conflict. Do not infer factual status from the filename.
 
-### Batch C — complete canonical navigation
-Extend the existing source/document registers only from reconciled manifests. Add case, person, organisation, location, event, claim, and evidence relationships only where source-supported. Update the master index and domain navigation indexes so each record can be reached from the relevant case and entity pages.
+### Batch C — complete canonical navigation and registers
+The case-level navigation hubs now exist under `06_CASES_EVENTS/CASES/`. Extend the existing source/document registers only from reconciled manifests. Add person, organisation, location, event, claim, and evidence relationships only where source-supported. Update domain navigation indexes so each record can be reached from the relevant case and entity pages.
 
 ### Batch D — whole-archive integrity
 Run hash, duplicate-group, reference, missing-file, orphan, ID-allocation, and cross-index validators. Confirm no original has been overwritten and no duplicate provenance row has been silently collapsed. Publish a batch reconciliation report and update the master index's current-state summary.
@@ -95,12 +88,12 @@ This upgrade is additive and staged. The current main branch remains untouched d
 
 ## Current progress
 
-- [x] Confirm repository identity, privacy state, default branch, and baseline commit.
-- [x] Enumerate the complete Git tree and quantify the quarantine subtree.
-- [x] Identify the existing canonical Case Study 35 capture.
-- [x] Identify the quarantine mirror requiring reconciliation.
-- [x] Create a dedicated integration-upgrade working branch.
-- [ ] Generate file-by-file SHA-256 reconciliation for the two Case Study 35 trees.
+- [x] Confirm repository identity, privacy state, default branch, and working branch.
+- [x] Inspect the D-drive Case Study 35 source inventory (7,622 rows).
+- [x] Independently compare all five Batch P restructuring manifests (7,094 rows; all recorded blob IDs, SHA-256 values, and sizes agree).
+- [x] Add case-level navigation hubs for Case Study 35 and Hamilton-Byrne / The Family.
+- [x] Link the hubs and Batch P audit from the master index.
+- [ ] Reconcile the 528-row Case Study 35 remainder.
 - [ ] Reconcile the six C-drive refresh files.
 - [ ] Populate missing canonical document and entity links from verified manifests.
-- [ ] Update the integrated master index and run whole-archive validation.
+- [ ] Run whole-archive validation.
