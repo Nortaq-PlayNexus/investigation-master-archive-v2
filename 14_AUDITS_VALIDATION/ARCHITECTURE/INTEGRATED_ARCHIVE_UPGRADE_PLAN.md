@@ -62,8 +62,8 @@ The separate 528-row remainder consists of 144 control records, 45 register reco
 4. Review the 283 provisionally local-only/unclassified records individually; route each to the correct numbered domain only when content and provenance support that route.
 5. Keep 27 runtime/backup exclusions and 4 tool-review items explicitly recorded.
 
-### Batch B — reconcile the six C-drive Hamilton-Byrne refresh files
-Compare each HTML/JSON file with existing Hamilton-Byrne, Newhaven, and Epstein records. Preserve each source capture and record whether it is a new source, a derivative, an exact duplicate, or a version conflict. Do not infer factual status from the filename.
+### Batch B — reconcile the six C-drive Hamilton-Byrne refresh files — complete
+All six files have been individually reviewed and byte-preservingly relocated. Two EFTA JSON files are retained as distinct third-party transcription derivatives; three HTML files are Cloudflare challenge captures; one HTML file is an HTTP 404 response. The failure captures are stored as acquisition outcomes, not substantive source records. The manifest and audit are `13_ACQUISITION_LOGS/PROVENANCE/BATCH_C_CULTED_HAMILTON_BYRNE_REFRESH_20261204_MIGRATION.csv` and `14_AUDITS_VALIDATION/RECONCILIATION/C_DRIVE_HB_REFRESH_20261204_AUDIT.md`.
 
 ### Batch C — complete canonical navigation and registers
 The case-level navigation hubs now exist under `06_CASES_EVENTS/CASES/`. Extend the existing source/document registers only from reconciled manifests. Add person, organisation, location, event, claim, and evidence relationships only where source-supported. Update domain navigation indexes so each record can be reached from the relevant case and entity pages.
@@ -94,6 +94,6 @@ This upgrade is additive and staged. The current main branch remains untouched d
 - [x] Add case-level navigation hubs for Case Study 35 and Hamilton-Byrne / The Family.
 - [x] Link the hubs and Batch P audit from the master index.
 - [ ] Reconcile the 528-row Case Study 35 remainder.
-- [ ] Reconcile the six C-drive refresh files.
+- [x] Reconcile and relocate the six C-drive refresh files with source/destination Git blob identity preserved.
 - [ ] Populate missing canonical document and entity links from verified manifests.
 - [ ] Run whole-archive validation.

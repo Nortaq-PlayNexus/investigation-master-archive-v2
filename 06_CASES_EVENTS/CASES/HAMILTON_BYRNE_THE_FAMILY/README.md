@@ -15,6 +15,10 @@ This investigation stream covers research concerning Anne Hamilton-Byrne, The Fa
 - **Locations and properties:** [04_LOCATIONS_PROPERTIES](../../../04_LOCATIONS_PROPERTIES/README.md).
 - **Claims and evidence:** [12_EVIDENCE_CROSS_REFERENCES](../../../12_EVIDENCE_CROSS_REFERENCES/README.md).
 
+## 4 December 2026 source refresh
+
+The six-file C-drive refresh has been reconciled. Two EFTA transcription derivatives are linked from the Case Study 35 research collection; four failed retrieval captures are retained in acquisition logs. See [the refresh audit](../../../14_AUDITS_VALIDATION/RECONCILIATION/C_DRIVE_HB_REFRESH_20261204_AUDIT.md). The transcriptions are third-party derivatives, not original DOJ PDFs, and their contents remain unverified submission material.
+
 ## Research structure
 
 Treat these as connected subtopics within one investigation, not as separate archives:
