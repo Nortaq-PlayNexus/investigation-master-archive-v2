@@ -13,6 +13,10 @@ This case workspace brings together the DocHunter discovery capture, government-
 - **Validation reports:** [CASE35_DOCHUNTER validation](../../../14_AUDITS_VALIDATION/VALIDATION_REPORTS/CASE35_DOCHUNTER/) — batch and readiness validation outputs.
 - **Acquisition and restructuring history:** [Batch L inventory and migration manifest](../../../13_ACQUISITION_LOGS/PROVENANCE/) — original source inventory and append-only relocation maps.
 
+## Phase 2 targeted recovery
+
+- [Phase 2 targeted recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE2_TARGETED_RECOVERY/README.md) — 60-target registry, 19 classification exceptions, 15 relationship conflicts, 25 ranked research actions, and a mock-only classifier validation. No live document fetches or acquisition were performed; the mock `all_pass` result is not live validation.
+
 ## Phase 3 and Phase 4 recovery
 
 - [Phase 3 live recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE3_LIVE_RECOVERY/README.md) — public-source capture, OCR, metadata, and verification. A content-authentication audit found 19 HTTP 202 / 2,424-byte records incorrectly labelled authenticated; see the linked correction register before relying on those records.

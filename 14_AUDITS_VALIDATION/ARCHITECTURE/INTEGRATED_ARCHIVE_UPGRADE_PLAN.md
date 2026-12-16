@@ -100,8 +100,10 @@ This upgrade is additive and staged. The current main branch remains untouched d
 - [x] Add case-level navigation hubs for Case Study 35 and Hamilton-Byrne / The Family.
 - [x] Link the hubs and Batch P audit from the master index.
 - [x] Disable Git text/EOL conversion for acquired and derived archive layers in `.gitattributes`.
-- [ ] Reconcile the 528-row Case Study 35 remainder.
-- [x] Reconcile and relocate the six C-drive refresh files with source/destination Git blob identity preserved.
+- [x] Route the ten remaining Phase 2 Targeted Recovery files into canonical registry, validation, provenance, cross-reference, and research domains; Batch S manifest and audit committed.
+- [ ] Resolve the 19 Phase 2 classification exceptions and 15 relationship conflicts only after the specified primary-source checks.
+- [ ] Reconcile the remaining Case Study 35 inventory rows.
+- [x] Reconcile and relocate the six residual files from the original 18-file Batch N C-drive refresh with source/destination Git blob identity preserved.
 - [ ] Complete Phase 3 challenge-response correction and rerun completion validation.
 - [x] Relocate 157 tracked Phase 3 files into canonical document, metadata, acquisition, and validation domains; Batch R manifest and audit committed.
 - [x] Reconcile and relocate all 33 Phase 4 capture records into canonical domains; Batch Q manifest and audit committed.
