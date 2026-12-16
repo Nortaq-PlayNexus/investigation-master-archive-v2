@@ -20,7 +20,7 @@ out of the quarantine-only path and into the archive's research domain.
 
 ## 4 December 2026 transcription refresh
 
-Two additional six-page EFTA transcription JSON derivatives for EFTA00129247 and EFTA00129253 are retained at `04_TRANSCRIPTS/REFRESH_20261204/`. They are separate from the existing PDF text-extraction variants and must not overwrite them. The same C-drive refresh also contained three Cloudflare challenge pages and one HTTP 404 response; these are preserved as retrieval-failure captures under `13_ACQUISITION_LOGS/WEB_CAPTURE_FAILURES/`, not as substantive source pages. The relocation is recorded in `13_ACQUISITION_LOGS/PROVENANCE/BATCH_C_CULTED_HAMILTON_BYRNE_REFRESH_20261204_MIGRATION.csv`.
+Two additional six-page EFTA transcription JSON derivatives for EFTA00129247 and EFTA00129253 are retained at `04_TRANSCRIPTS/REFRESH_20261204/`. They are separate from the existing PDF text-extraction variants and must not overwrite them. The residual six-file subset of the original 18-file Batch N C-drive refresh also contained three blocked/403 challenge pages and one HTTP 404 response; these are preserved as retrieval-failure captures under `13_ACQUISITION_LOGS/WEB_CAPTURE_FAILURES/`, not as substantive source pages. Their second-stage relocation is recorded in `13_ACQUISITION_LOGS/PROVENANCE/BATCH_N_C_DRIVE_CULTED_HAMILTON_BYRNE_REFRESH_20261204_SUPPLEMENT_RELOCATION.csv`.
 
 ## Evidentiary handling
 
