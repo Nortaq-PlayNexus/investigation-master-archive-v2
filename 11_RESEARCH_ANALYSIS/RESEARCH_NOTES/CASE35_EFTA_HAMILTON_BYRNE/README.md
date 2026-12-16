@@ -1,0 +1,42 @@
+# Case Study 35 — EFTA / Hamilton-Byrne research collection
+
+This is the integrated research workspace for the DocHunter DOJ Epstein Library
+P0 / Hamilton-Byrne workstream. It preserves the original internal folder
+structure and file bytes from the source capture while moving the collection
+out of the quarantine-only path and into the archive's research domain.
+
+## Contents
+
+- `01_PRIMARY_SOURCES/` — extracted source-record metadata for the candidate
+  EFTA items. These are source pointers/extraction records, not a substitute
+  for the original DOJ-hosted PDFs.
+- `04_TRANSCRIPTS/` — OCR/transcription outputs and checkpoint-specific
+  variants. They are derivatives and must be checked against the original
+  source pages.
+- `14_AUSTRALIAN_EFTA_MASTER_COMPARISON/` — comparison work, registers,
+  page-render artifacts, and review outputs.
+- `17_JODIE_STEEN_AUTHOR_PROVENANCE_O_NEILL_C005/` — source/version and
+  author-provenance research materials.
+
+## Evidentiary handling
+
+- DOJ library inclusion does not establish authenticity, accuracy, or DOJ
+  endorsement of a submitted item.
+- Similar or duplicate EFTA submissions are not independent corroboration.
+- Parsed names, references, OCR text, and inferred matches are leads until
+  checked against the underlying document and independent sources.
+- Preserve candidate, verified, contradicted, and unresolved statuses
+  separately. Do not convert a candidate match into a factual assertion.
+- Any PNG blob of 131 bytes is a Git LFS pointer, not a rendered page image.
+  Hydrate the referenced LFS object before visual inspection; never describe
+  the pointer itself as an image or verified page.
+
+## Provenance
+
+The original source capture was
+`99_QUARANTINE/UNCLASSIFIED/WHOLE_PC/D_DRIVE/CASE35_DOCHUNTER_DISCOVERY/12_DOJ_EPSTEIN_LIBRARY_P0_HAMILTON_BYRNE/`.
+The Batch P EFTA restructuring manifest in
+`13_ACQUISITION_LOGS/PROVENANCE/BATCH_P_CASE35_EFTA_RESEARCH_RESTRUCTURE.csv`
+maps every relocated file to its new path and records the unchanged Git blob
+ID, source SHA-256, and byte size. The earlier Batch L source inventory and
+migration manifest remain preserved as acquisition history.

@@ -30,3 +30,12 @@ The active consolidation baseline and batch execution map are maintained at
 This plan reconciles existing source captures into the numbered archive
 domains; it does not establish a parallel archive or treat path-based routing
 as evidentiary classification.
+
+## Case Study 35 integration maps
+
+The DocHunter extraction, forensic sidecars, OCR, validation reports, and
+EFTA/Hamilton-Byrne research collection are integrated into the canonical
+archive domains. File-level path/hash maps are recorded as the five
+`BATCH_P_CASE35_*_RESTRUCTURE.csv` manifests in
+`13_ACQUISITION_LOGS/PROVENANCE/`. The integrated research collection is
+reachable from `11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_EFTA_HAMILTON_BYRNE/README.md`.

@@ -17,3 +17,11 @@ rehashing; the Batch O reconciliation records 1,048 verified copies and
 
 The merged archive also retains the Lake Eildon missing-file reconciliation
 and people-alias copy reconciliation from the remote archive updates.
+
+## Case Study 35 DocHunter reports
+
+The 17-file DocHunter validation/report bundle is now under
+`VALIDATION_REPORTS/CASE35_DOCHUNTER/`. Its contents retain their original
+bytes and are linked to their source paths by the Batch P restructuring
+manifest. These reports document prior process outputs; they do not replace
+a fresh validation of the integrated archive.

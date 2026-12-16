@@ -22,3 +22,19 @@ contains 520 source PDFs and preserves the source-relative paths and hashes;
 OCR/text derivatives never substitute for those originals. Acquisition indexes,
 manifests, and metadata remain under
 `13_ACQUISITION_LOGS/PROVENANCE/WHOLE_PC/LSIC_GOVERNMENT_ARCHIVE/`.
+
+## Case Study 35 DocHunter integration
+
+The DocHunter discovery derivatives have been placed into the central archive
+layers rather than left as a separate quarantine collection:
+
+- `05_METADATA/CASE35_REFERENCE_EXTRACTION/` — 4,660 structured reference
+  extraction JSON files.
+- `05_METADATA/CASE35_FORENSIC_SIDECARS/` — 1,881 forensic/verification
+  sidecars.
+- `03_OCR/CASE35_DOCHUNTER/` — 40 OCR text derivatives.
+
+These are derivative research/technical records, not original source
+documents and not independently verified findings. The Batch P path/hash
+manifests under `13_ACQUISITION_LOGS/PROVENANCE/` preserve the original
+relative paths, Git blob IDs, source SHA-256 values, sizes, and new locations.
