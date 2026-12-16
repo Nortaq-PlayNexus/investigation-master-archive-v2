@@ -18,6 +18,11 @@ This case workspace brings together the DocHunter discovery capture, government-
 - [Phase 3 live recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE3_LIVE_RECOVERY/README.md) — public-source capture, OCR, metadata, and verification. A content-authentication audit found 19 HTTP 202 / 2,424-byte records incorrectly labelled authenticated; see the linked correction register before relying on those records.
 - [Phase 4 unresolved-record recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE4_UNRESOLVED_RECORD_RECOVERY/README.md) — catalogue routes, public-interface captures, acquisition ledger, lawful enquiries, and unavailable-record follow-up.
 
+## Phase 3 and Phase 4 recovery
+
+- [Phase 3 live recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE3_LIVE_RECOVERY/README.md) — 157 tracked files are now in canonical domains. Its 42 verification records include 19 HTTP 202 / 2,424-byte responses incorrectly labelled authenticated; three sampled bodies are confirmed WAF/JavaScript challenges, and 16 remain suspected pending review. Two successful-response files are LFS pointers whose objects are not hydrated.
+- [Phase 4 unresolved-record recovery](../../../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_PHASE4_UNRESOLVED_RECORD_RECOVERY/README.md) — 33 records are integrated into canonical document, acquisition, evidence, research, and validation domains.
+
 ## Related investigation streams
 
 - [Hamilton-Byrne / The Family](../HAMILTON_BYRNE_THE_FAMILY/README.md) is a related research stream, not an assertion that every Case Study 35 source concerns the same event or establishes a connection.

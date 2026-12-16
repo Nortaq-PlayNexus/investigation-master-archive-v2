@@ -103,6 +103,7 @@ This upgrade is additive and staged. The current main branch remains untouched d
 - [ ] Reconcile the 528-row Case Study 35 remainder.
 - [x] Reconcile and relocate the six C-drive refresh files with source/destination Git blob identity preserved.
 - [ ] Complete Phase 3 challenge-response correction and rerun completion validation.
-- [ ] Reconcile Phase 4 capture records into canonical domains.
+- [x] Relocate 157 tracked Phase 3 files into canonical document, metadata, acquisition, and validation domains; Batch R manifest and audit committed.
+- [x] Reconcile and relocate all 33 Phase 4 capture records into canonical domains; Batch Q manifest and audit committed.
 - [ ] Populate missing canonical document and entity links from verified manifests.
 - [ ] Run whole-archive validation.
