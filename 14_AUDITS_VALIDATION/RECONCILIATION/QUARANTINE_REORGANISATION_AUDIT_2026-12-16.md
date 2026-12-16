@@ -1,84 +1,47 @@
 # Quarantine reorganisation audit — 16 December 2026
 
-## Scope and repository state
+## Completed on the working branch
 
 - Repository: `Nortaq-PlayNexus/investigation-master-archive-v2`
-- Audited branch: `main`
-- Main HEAD at audit: `2c7e78ca31a4071826e21b8a5ea86a2aee969990`
-- Repository visibility at audit: private
-- `99_QUARANTINE` tracked entries: **7625**
-- File entries: **7303**
-- Directory entries: **322**
-- Full repository tree: 15528 entries; GitHub reported the tree as not truncated.
+- Working branch: `audit/quarantine-reorg-2026-12-16`
+- Base branch: `main` (unchanged; no merge performed)
+- Before: 7,625 tracked entries (7,303 files; 322 directories).
+- Relocated: **7,300 files**.
+- Removed: **3 empty `.gitkeep` placeholders**.
+- Remaining under `99_QUARANTINE`: **0 entries**.
+- Relocation commit: `44fcc739d620b58e1ac77eba00ae178765f8f0e8`.
 
-## File distribution
+## Destination routing
 
-- `UNCLASSIFIED`: 7300 files
-- `DUPLICATES`: 1 files
-- `README.md`: 1 files
-- `SENSITIVE_LOCAL_ONLY`: 1 files
+| Collection | Destination |
+|---|---|
+| 4,660 reference-extraction files | `07_DOCUMENT_ARCHIVE/05_METADATA/...` |
+| 1,921 verification/OCR sidecars | `07_DOCUMENT_ARCHIVE/05_METADATA/...` (original internal structure retained) |
+| 17 reports | `14_AUDITS_VALIDATION/VALIDATION_REPORTS/...` |
+| 10 Phase 2 controls/registers | `14_AUDITS_VALIDATION/RECONCILIATION/...` |
+| 156 Phase 3 recovery files | `13_ACQUISITION_LOGS/PROVENANCE/...` |
+| 33 Phase 4 recovery files | `11_RESEARCH_ANALYSIS/REPORTS/...` |
+| 496 DOJ/EFTA research files | `11_RESEARCH_ANALYSIS/REPORTS/...` |
+| 6 C-drive refresh files | `07_DOCUMENT_ARCHIVE/01_ORIGINALS/...` |
+| Quarantine instructions | `00_ADMINISTRATION/CONTROL/ARCHIVE_NOTES` |
 
-The principal collection is `UNCLASSIFIED/WHOLE_PC/D_DRIVE/CASE35_DOCHUNTER_DISCOVERY` with 7,293 files:
-- `01_REFERENCE_EXTRACTION`: 4,660
-- `04_VERIFICATION`: 1,921
-- `12_DOJ_EPSTEIN_LIBRARY_P0_HAMILTON_BYRNE`: 496
-- `10_PHASE3_LIVE_RECOVERY`: 156
-- `11_PHASE4_UNRESOLVED_RECORD_RECOVERY`: 33
-- `06_REPORTS`: 17
-- `08_PHASE2_TARGETED_RECOVERY`: 10
+Existing destination collections were merged where necessary. The pre-existing destination files were retained; no same-path collisions were found in the source subtrees.
 
-The remaining six files are under the C-drive Cult Education refresh. The `DUPLICATES` and `SENSITIVE_LOCAL_ONLY` folders currently contain only placeholder files; their names do not describe the bulk of the 7,293-file collection.
+## Integrity
 
-## Existing provenance and duplication findings
+- Git subtree moves retained the original blob objects; file contents were not rewritten.
+- Existing Batch L SHA-256 values are included for 7293 Case35 files.
+- Existing duplicate groups were not collapsed.
+- The three empty placeholders were removed; no evidence files were deleted.
+- The original quarantine README was retained in the administration archive.
 
-The existing Batch L inventory records 7,622 source rows: 7,591 selected for copy, 27 excluded generated/backup/runtime items, and 4 deferred tool/script rows. Its reconciliation reports all 7,591 selected destination rows as already present with matching source/destination SHA-256 values. The 7,293 files in the main Case35 collection all match source-relative paths in that migration manifest and are currently stored at the quarantine destination paths. The prior duplicate analysis records 689 exact-hash duplicate groups; duplicate members were retained as separate provenance records.
+## File-level audit records
 
-The existing Batch L SHA-256 manifest and migration manifest should remain authoritative for their recorded values. The Git blob SHA values in the new map are Git object identifiers, **not** SHA-256 hashes.
+- `13_ACQUISITION_LOGS/PROVENANCE/QUARANTINE_REORGANISATION_MAP_2026-12-16.csv`
+- `13_ACQUISITION_LOGS/PROVENANCE/QUARANTINE_REORGANISATION_MOVE_MANIFEST_2026-12-16.csv`
 
-## Proposed routing
+The move manifest records source and destination paths, Git blob SHA, size, operation, and existing Batch L SHA-256 where available. Git blob SHA is not a substitute for SHA-256.
 
-The accompanying CSV maps every tracked file to a proposed destination based on its function:
-- extracted reference metadata: 4660
-- forensic verification sidecars: 1881
-- DOJ/EFTA OCR and transcript derivatives: 348
-- DOJ/EFTA metadata and provenance derivatives: 114
-- recovery logs, queues, verification and reports: 57
-- document metadata: 42
-- OCR verification derivatives: 40
-- captured source documents: 37
-- page images, renders and crops: 24
-- unresolved recovery research and reports: 22
-- extracted text and OCR: 20
-- validation and audit reports: 17
-- source-linked records and public interface captures: 11
-- phase 2 controls and integrity: 9
-- DOJ/EFTA analysis and output records: 8
-- C-drive public captures and EFTA source metadata: 6
-- unclassified root/placeholder: 2
-- source captures and extracted source records: 2
-- duplicate staging placeholder: 1
-- local-only staging placeholder: 1
-- target and recovery registers: 1
+## Validation
 
-Routing principles:
-- Extracted references and forensic metadata go to the metadata layer.
-- OCR and transcript derivatives go to the OCR/transcript layers.
-- Downloaded/public source captures go to originals.
-- Page renders and crops go to working copies.
-- Acquisition logs, controls and provenance go to acquisition/audit areas.
-- Research analysis and unresolved recovery outputs go to research reports.
-- Duplicate analysis and validation reports go to audit areas.
-
-## Actions taken
-
-- Read-only scan of the complete Git tree.
-- Generated a file-by-file routing map using current path, Git blob SHA, byte size, extension, functional classification and proposed destination.
-- Created a separate working branch for this audit.
-
-## Actions not taken
-
-- No file has been moved, renamed, deleted, overwritten or re-hashed.
-- No existing manifests or source records have been altered.
-- `main` has not been changed.
-
-The next migration step is to apply this map in batches on the working branch, preserve every original path in an append-only move manifest, and validate the resulting tree and all available SHA-256 records before proposing any merge.
+The full tree was re-fetched after the move. The quarantine subtree now has 0 tracked entries. Main remains untouched. This is a structural reorganisation, not a claim that extracted text, OCR, or investigative leads are independently verified facts.
