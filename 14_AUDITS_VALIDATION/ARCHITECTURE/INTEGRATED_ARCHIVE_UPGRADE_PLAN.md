@@ -65,10 +65,15 @@ The separate 528-row remainder consists of 144 control records, 45 register reco
 ### Batch B — reconcile the six C-drive Hamilton-Byrne refresh files — complete
 The original 18-file Batch N inventory and migration were reviewed. Twelve records already had canonical destinations; the six residual records have now been relocated byte-for-byte. Two EFTA JSON files are retained as distinct third-party transcription derivatives; two endpoint captures are HTTP 403 / Cloudflare challenge responses, one HTML file is a Whitepages challenge capture, and one HTML file is an HTTP 404 response. The failure captures are stored as acquisition outcomes, not substantive source records. The supplement and audit are `13_ACQUISITION_LOGS/PROVENANCE/BATCH_N_C_DRIVE_CULTED_HAMILTON_BYRNE_REFRESH_20261204_SUPPLEMENT_RELOCATION.csv` and `14_AUDITS_VALIDATION/RECONCILIATION/C_DRIVE_HB_REFRESH_20261204_AUDIT.md`.
 
-### Batch C — complete canonical navigation and registers
+### Batch C — Phase 3/4 content review and canonical routing
+1. Correct the Phase 3 verification layer: 19 of 42 verification records labelled `AUTHENTICATED_OFFICIAL` have HTTP 202 / 2,424-byte HTML responses; three sampled bodies are AWS WAF/JavaScript challenge pages. The other 16 require body-by-body review. Re-run the Phase 3 completion audit.
+2. Route verified Phase 3 source captures, challenge/failure responses, extracted text, OCR, metadata, and verification records into the corresponding canonical document, acquisition, and validation domains without overwriting the original capture.
+3. Review the 33 Phase 4 records and route public-interface captures, catalogue routes, acquisition ledgers, cross-reference matrices, lawful enquiries, Storey entity graph, and unavailable-record addenda into their canonical domains.
+
+### Batch D — complete canonical navigation and registers
 The case-level navigation hubs now exist under `06_CASES_EVENTS/CASES/`. Extend the existing source/document registers only from reconciled manifests. Add person, organisation, location, event, claim, and evidence relationships only where source-supported. Update domain navigation indexes so each record can be reached from the relevant case and entity pages.
 
-### Batch D — whole-archive integrity
+### Batch E — whole-archive integrity
 Rehash the 7,094 current Batch P Git blobs from raw bytes and compare with the original D-drive files or another trusted byte-identical source. Preserve and document mismatches; do not reconstruct content from guessed transformations. Then run hash, duplicate-group, reference, missing-file, orphan, ID-allocation, and cross-index validators. Confirm no original has been overwritten and no duplicate provenance row has been silently collapsed. Publish a batch reconciliation report and update the master index's current-state summary.
 
 ## Completion criteria
@@ -97,5 +102,7 @@ This upgrade is additive and staged. The current main branch remains untouched d
 - [x] Disable Git text/EOL conversion for acquired and derived archive layers in `.gitattributes`.
 - [ ] Reconcile the 528-row Case Study 35 remainder.
 - [x] Reconcile and relocate the six C-drive refresh files with source/destination Git blob identity preserved.
+- [ ] Complete Phase 3 challenge-response correction and rerun completion validation.
+- [ ] Reconcile Phase 4 capture records into canonical domains.
 - [ ] Populate missing canonical document and entity links from verified manifests.
 - [ ] Run whole-archive validation.
