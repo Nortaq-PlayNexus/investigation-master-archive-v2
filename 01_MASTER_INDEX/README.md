@@ -22,3 +22,11 @@ provisional routing aids generated from the same reconciled coverage.
 - `REGISTERS` — approved CSV/JSONL registers.
 - `SCHEMAS` — field definitions and controlled values.
 - `INDEXES` — generated navigation indexes and reconciliation summaries.
+
+## Integrated archive upgrade
+
+The active consolidation baseline and batch execution map are maintained at
+`14_AUDITS_VALIDATION/ARCHITECTURE/INTEGRATED_ARCHIVE_UPGRADE_PLAN.md`.
+This plan reconciles existing source captures into the numbered archive
+domains; it does not establish a parallel archive or treat path-based routing
+as evidentiary classification.
