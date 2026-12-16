@@ -1,6 +1,6 @@
 # Integrated archive upgrade — baseline and execution map
 
-**Status:** active staged consolidation; Batch P restructuring independently checked against its recorded Git object metadata.  
+**Status:** active staged consolidation; Batch P manifest consistency checked, but independent raw-blob SHA-256 spot-check found mismatches.  
 **Working branch:** `upgrade/integrated-archive-2026-12-16`
 
 ## Objective
@@ -49,7 +49,7 @@ The five existing Batch P restructuring manifests contain **7,094 distinct sourc
 | Validation reports | 17 | `14_AUDITS_VALIDATION/VALIDATION_REPORTS/CASE35_DOCHUNTER/` |
 | **Total** | **7,094** | |
 
-Every row in these five manifests has identical source/destination Git blob IDs, SHA-256 values, and byte sizes. No duplicate source inventory IDs or manifest discrepancies were found in the audit.
+Every row in these five manifests has equal source/destination Git blob IDs, equal recorded SHA-256 fields, and equal recorded byte sizes. However, an independent raw-byte SHA-256 spot-check of four representative current Git blobs found four mismatches against the recorded hashes. The manifests are internally consistent, but the recorded hashes are not yet independently verified against current Git blob bytes. Do not call the 7,094 files content-hash verified until the full set is rehashed and compared with the original D-drive files. See [the raw-blob SHA-256 spot-check](../RECONCILIATION/CASE35_BATCH_P_RAW_BLOB_SHA256_SPOTCHECK_2026-12-16.md).
 
 The separate 528-row remainder consists of 144 control records, 45 register records, 25 source records, 283 provisionally local-only/unclassified records, 27 excluded runtime/backup records, and 4 tools awaiting review. These are inventory dispositions, not conclusions about evidentiary value. See [the Batch P restructuring audit](../RECONCILIATION/CASE35_BATCH_P_RESTRUCTURE_AUDIT_2026-12-16.md).
 
@@ -69,7 +69,7 @@ The original 18-file Batch N inventory and migration were reviewed. Twelve recor
 The case-level navigation hubs now exist under `06_CASES_EVENTS/CASES/`. Extend the existing source/document registers only from reconciled manifests. Add person, organisation, location, event, claim, and evidence relationships only where source-supported. Update domain navigation indexes so each record can be reached from the relevant case and entity pages.
 
 ### Batch D — whole-archive integrity
-Run hash, duplicate-group, reference, missing-file, orphan, ID-allocation, and cross-index validators. Confirm no original has been overwritten and no duplicate provenance row has been silently collapsed. Publish a batch reconciliation report and update the master index's current-state summary.
+Rehash the 7,094 current Batch P Git blobs from raw bytes and compare with the original D-drive files or another trusted byte-identical source. Preserve and document mismatches; do not reconstruct content from guessed transformations. Then run hash, duplicate-group, reference, missing-file, orphan, ID-allocation, and cross-index validators. Confirm no original has been overwritten and no duplicate provenance row has been silently collapsed. Publish a batch reconciliation report and update the master index's current-state summary.
 
 ## Completion criteria
 
@@ -90,9 +90,11 @@ This upgrade is additive and staged. The current main branch remains untouched d
 
 - [x] Confirm repository identity, privacy state, default branch, and working branch.
 - [x] Inspect the D-drive Case Study 35 source inventory (7,622 rows).
-- [x] Independently compare all five Batch P restructuring manifests (7,094 rows; all recorded blob IDs, SHA-256 values, and sizes agree).
+- [x] Compare all five Batch P manifests internally (7,094 rows; source/destination Git blob IDs and recorded SHA-256 fields agree).
+- [ ] Complete raw-byte SHA-256 verification of all 7,094 Batch P destination blobs (four-file spot-check found four mismatches).
 - [x] Add case-level navigation hubs for Case Study 35 and Hamilton-Byrne / The Family.
 - [x] Link the hubs and Batch P audit from the master index.
+- [x] Disable Git text/EOL conversion for acquired and derived archive layers in `.gitattributes`.
 - [ ] Reconcile the 528-row Case Study 35 remainder.
 - [x] Reconcile and relocate the six C-drive refresh files with source/destination Git blob identity preserved.
 - [ ] Populate missing canonical document and entity links from verified manifests.

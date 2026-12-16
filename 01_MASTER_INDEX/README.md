@@ -29,6 +29,6 @@ The canonical case navigation layer is [06_CASES_EVENTS](../06_CASES_EVENTS/READ
 
 The DocHunter extraction, forensic sidecars, OCR, validation reports, and EFTA/Hamilton-Byrne research collection are integrated into the canonical archive domains. File-level path/hash maps are recorded as the five `BATCH_P_CASE35_*_RESTRUCTURE.csv` manifests in `13_ACQUISITION_LOGS/PROVENANCE/`.
 
-The five Batch P manifests contain 7,094 distinct source inventory IDs. The 7,094 rows have identical source/destination Git blob IDs and SHA-256 values. The audit and separate 528-row remainder are documented in [the Batch P restructuring audit](../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_BATCH_P_RESTRUCTURE_AUDIT_2026-12-16.md).
+The five Batch P manifests contain 7,094 distinct source inventory IDs and equal source/destination Git blob IDs. However, a raw-byte SHA-256 spot-check found four mismatches between current Git blobs and recorded hashes; full content-hash verification remains open. See the [Batch P restructuring audit](../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_BATCH_P_RESTRUCTURE_AUDIT_2026-12-16.md) and [raw-blob spot-check](../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_BATCH_P_RAW_BLOB_SHA256_SPOTCHECK_2026-12-16.md).
 
 The integrated EFTA research collection is reachable from [CASE35_EFTA_HAMILTON_BYRNE](../11_RESEARCH_ANALYSIS/RESEARCH_NOTES/CASE35_EFTA_HAMILTON_BYRNE/README.md). The audit does not validate OCR accuracy, claims, identity resolution, or the authenticity/endorsement of candidate DOJ submissions.

@@ -29,4 +29,4 @@ This case workspace brings together the DocHunter discovery capture, government-
 
 ## Migration audit
 
-The five Batch P restructuring manifests cover 7,094 distinct source inventory IDs. The audit found matching source/destination Git blob IDs and SHA-256 values for every row. The separate 528-row remainder is documented in [the Batch P audit](../../../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_BATCH_P_RESTRUCTURE_AUDIT_2026-12-16.md).
+The five Batch P restructuring manifests cover 7,094 distinct source inventory IDs. The manifests record matching source/destination Git blob IDs, but an independent raw-byte SHA-256 spot-check found four mismatches against the recorded hashes. Full content-hash verification remains open. See [the Batch P audit](../../../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_BATCH_P_RESTRUCTURE_AUDIT_2026-12-16.md) and [raw-blob spot-check](../../../14_AUDITS_VALIDATION/RECONCILIATION/CASE35_BATCH_P_RAW_BLOB_SHA256_SPOTCHECK_2026-12-16.md).

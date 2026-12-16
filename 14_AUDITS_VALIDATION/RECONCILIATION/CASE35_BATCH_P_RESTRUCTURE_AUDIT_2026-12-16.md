@@ -6,14 +6,11 @@
 
 ## Result
 
-<badge>PASS — manifest consistency</badge>
+<badge color="warning">Manifest consistent; independent SHA-256 verification open</badge>
 
-The five Batch P manifests contain **7,094 distinct source inventory IDs**. Every row records:
+The five Batch P manifests contain **7,094 distinct source inventory IDs**. Every row records equal source/destination Git blob IDs, equal source/destination SHA-256 fields, an unchanged recorded byte size, and status `git-tree relocation; blob unchanged`. No duplicate source inventory IDs occur across the five manifests.
 
-- identical source and destination Git blob IDs;
-- identical source and destination SHA-256 values;
-- an unchanged byte size; and
-- status `git-tree relocation; blob unchanged`.
+This is a manifest-level consistency result. It is **not** proof that the recorded SHA-256 values match the raw bytes currently stored in Git. A raw-byte spot-check of four representative files from four Batch P collections found that all four actual Git blob SHA-256 values differ from the corresponding manifest values. See [the raw-blob SHA-256 spot-check](CASE35_BATCH_P_RAW_BLOB_SHA256_SPOTCHECK_2026-12-16.md).
 
 The five batches are:
 
@@ -26,13 +23,11 @@ The five batches are:
 | Validation reports | 17 | `14_AUDITS_VALIDATION/VALIDATION_REPORTS/CASE35_DOCHUNTER/` |
 | **Total** | **7,094** | |
 
-No duplicate source inventory IDs occur across these five manifests. No source/destination blob, SHA-256, or status discrepancy was found.
-
 ## Source inventory coverage
 
 The Batch L inventory contains **7,622 source inventory rows** for the D-drive Case Study 35 discovery scope:
 
-- **7,595** rows are marked SHA-256 verified.
+- **7,595** rows are marked SHA-256 verified in the inventory.
 - **27** runtime database/cache/bytecode or backup entries are marked excluded and were not hashed.
 - **7,094** rows are covered by the five Batch P restructuring manifests.
 - **528** rows are not covered by those five restructuring manifests and remain a separate reconciliation queue.
@@ -53,13 +48,14 @@ These are inventory dispositions, not conclusions about evidentiary reliability 
 
 ## Interpretation
 
-The restructuring work is materially further along than the original upgrade plan's preliminary description suggested. Most of the reference-extraction, forensic-sidecar, OCR, EFTA research, and validation-report material already has canonical destinations. The correct next step is not to copy those 7,094 files again. It is to finish the 528-row remainder, validate the administrative/register/source destinations, and connect the resulting records to case-level navigation and source/document registers.
+Most of the reference-extraction, forensic-sidecar, OCR, EFTA research, and validation-report material already has canonical destinations. Do not copy those 7,094 files again. The recorded Batch P maps show source/destination Git object identity, but the raw SHA-256 discrepancy means the original source-byte identity is not yet independently established.
 
-The original acquisition capture and Batch L history remain useful provenance. A retained acquisition copy is not a second canonical document merely because its bytes remain available. The canonical destination is identified by the Batch P maps.
+The correct next step is to rehash the current raw Git blobs, compare them with the original D-drive files or another trusted byte-identical source, and retain any mismatched versions separately. In parallel, complete the 528-row remainder and connect verified records to case-level navigation and source/document registers.
 
 ## Limitations
 
-- This audit validates the five manifest rows against their recorded source/destination Git object IDs, SHA-256 values, sizes, and statuses. It does not independently re-hash external D-drive files.
+- The manifest comparison validates source/destination Git blob ID equality and equality of the recorded SHA-256 fields. The separate raw-byte spot-check found a mismatch in all four sampled files; full 7,094-file raw SHA-256 verification remains outstanding.
+- The audit does not independently re-hash external D-drive files.
 - It does not hydrate or visually inspect Git LFS objects.
 - It does not validate OCR accuracy, the truth of extracted references, identity resolution, claim support, or cross-case relationships.
 - It does not establish that a DOJ-submitted item is authentic or endorsed by DOJ.
