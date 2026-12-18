@@ -23,3 +23,15 @@ Each entry records date, inspected base HEAD, task, actual changes, evidence add
 - Evidence/source/document IDs allocated: none. Canonical registers, migration manifests, entity/claim/location records and historical source files unchanged.
 - Verification: repository paths and base HEAD inspected through GitHub connector. No local mailbox access, raw email acquisition, SHA-256 computation, hydrated-LFS check or full repository validation performed.
 - Next action: deposit original email object unaltered if available; otherwise retain this note as a transcript-derived correspondence record. A focused follow-up may be considered if a specific archival referral is needed.
+
+
+## 2026-12-19 | Gates–Epstein follow-up
+
+- Inspected base `main` governance and continuity records; created branch `research/gates-epstein-followup-2026-12-19`.
+- Added seven research files: one consolidated report, five individual person updates (Bill Gates, Boris Nikolic, Larry Cohen, Melanie Walker, Terje Rød-Larsen), and one IPI organisation update.
+- Primary-source lead EFTA02517554 describes the proposed DAF/supporting-organisation architecture. IPI forwarding examples recorded: EFTA00974227, EFTA00872158, EFTA01942619 and EFTA00651063.
+- EFTA02592694's exact fund/25% rule and EFTA00703267's complete content remain unresolved. Walker/Nikolic are candidate identities only for the two unnamed Foundation employees.
+- MIT $2m gift: bgC3/Gates Ventures source; reported 17 Oct registration and 7 Nov letter; reported correspondence about expected wire. Actual wire instructions and bank confirmation not matched in this session.
+- No raw source files downloaded, hashed or added. No canonical IDs, canonical profiles, registers, manifests or source originals changed; substantive entity/claim gates remain closed.
+- GitHub accepted all seven file writes. PR and independent post-write fetch verification outstanding at log creation.
+- Next actions are listed in `memory/HANDOVER.md`.
